@@ -468,6 +468,64 @@ test('the appendix entries of Emu, Kea and Southern Cassowary have the sentence 
   'Southern Cassowary\'s entry does not say, after the egg cost, what becomes of the discarded bird\'s eggs, cached food and tucked cards')
 })
 
+// Four passages of the base game stood on their birds in words that are not those of the printed
+// appendix, the same on every bird of the passage; the print says more, or says it better. The
+// birds of a passage carry one text, as one printed cell serves them.
+// - The birds that lay an egg when another player lays eggs (p. 8). The last sentence spoke of
+//   "The cowbird"; the print says "These birds", and three of the five are no cowbirds.
+// - The ten birds that hunt a card from the deck (p. 11). The print's last sentence says "equal to
+//   or larger than the size specified on your predator’s power".
+// - Gray Catbird and Northern Mockingbird (p. 12). The entry was the beginning of the passage, 21
+//   of its words; the print goes on to say where the repeated power may stand and gives an
+//   example. The print doubles one word of the example ("the the card is tucked"), a slip of the
+//   print: the entry has it once, so it is 75 words where the print has 76.
+// - The eight birds that move to another habitat (p. 12). The print's passage, 116 words, says
+//   that the bird may be the only one of its row, that its eggs travel with it and which habitat
+//   goes on being activated, and ends "to use this power!". The entry had a sentence in brackets
+//   that the print does not have, "(They can be in any column.)".
+// The two passages that were written from the print are held by their count of words and by the
+// words they gained, not by a second copy of the passage.
+const wordsOf = text => text.split(' ').filter(Boolean).length
+const oneText = names => {
+  const texts = new Set(names.map(entryOf))
+  assert.equal(texts.size, 1, `${names.join(', ')} do not carry one text: the printed appendix has one cell for them`)
+  return [...texts][0]
+}
+const LAY_WITH_ANOTHER_PLAYER = ['American Avocet', 'Barrow\'s Goldeneye', 'Bronzed Cowbird', 'Brown-Headed Cowbird', 'Yellow-Billed Cuckoo']
+const HUNT_A_CARD = ['Barred Owl', 'Cooper\'s Hawk', 'Golden Eagle', 'Great Horned Owl', 'Greater Roadrunner', 'Northern Harrier',
+  'Peregrine Falcon', 'Red-Shouldered Hawk', 'Red-Tailed Hawk', 'Swainson\'s Hawk']
+const REPEAT_A_POWER = ['Gray Catbird', 'Northern Mockingbird']
+const MOVE_TO_ANOTHER_HABITAT = ['Bewick\'s Wren', 'Blue Grosbeak', 'Chimney Swift', 'Common Nighthawk', 'Lincoln\'s Sparrow', 'Song Sparrow',
+  'White-Crowned Sparrow', 'Yellow-Breasted Chat']
+
+test('four passages of the base game\'s appendix stand on their birds in the words of the printed appendix', () => {
+  const lay = oneText(LAY_WITH_ANOTHER_PLAYER)
+  assert.ok(lay.endsWith(' no matter how many other players lay eggs. These birds can lay eggs on star nests.'),
+    'the entry of the birds that lay an egg with another player does not end "These birds can lay eggs on star nests."')
+  noEntrySays('The cowbird', 'is how the last sentence of that entry began until December 2026')
+
+  const hunt = oneText(HUNT_A_CARD)
+  assert.ok(hunt.endsWith('equal to or larger than the size specified on your predator’s power, discard the card instead.'),
+    'the entry of the birds that hunt a card does not say "the size specified on your predator’s power"')
+  noEntrySays('larger than your predator’s power', 'is what that entry said until December 2026')
+
+  const repeat = oneText(REPEAT_A_POWER)
+  assert.equal(wordsOf(repeat), 75, 'the entry of Gray Catbird and Northern Mockingbird is not the 75 words of the printed passage with its doubled word written once')
+  assert.ok(repeat.startsWith('A few birds have the power to repeat another bird’s brown power. The repeated bird must be in the same habitat and it can be to the left or to the right of the “repeat” brown power.'))
+  assert.ok(repeat.includes(' This “repeat” power allows a bird to activate twice in one turn. For example, if the Gray Catbird “repeats” a bird that tucks a card behind itself,'))
+  assert.ok(repeat.endsWith(' behind itself, the card is tucked behind that bird, not the Gray Catbird.'))
+  noEntrySays('the the', 'is the word that the print doubles in that passage')
+
+  const move = oneText(MOVE_TO_ANOTHER_HABITAT)
+  assert.equal(wordsOf(move), 116, 'the entry of the birds that move to another habitat is not the 116 words of the printed passage')
+  assert.ok(move.startsWith('These birds are able to live in a variety of habitats,'))
+  assert.ok(move.includes(' the last bird in that row (which includes being the only bird in the row). '))
+  assert.ok(move.includes(' Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful '))
+  assert.ok(move.endsWith(' or you won’t be able to use this power!'))
+  noEntrySays('(They can be in any column.)', 'is a sentence of that entry that the printed appendix does not have')
+  noEntrySays('These birds are all able to live', 'is how that entry began until December 2026')
+})
+
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
   for (const [file, cards] of [['bonus.json', bonuses], ['master.json', birds], ['hummingbirds.json', hummingbirds]]) {
