@@ -25,8 +25,10 @@
 //     Read by a person    the line's `read`
 //     Note                what else the files say of the text: a line that is still to be confirmed
 //                         (`check`), a second reading by a machine (`mcheck`), a line whose numbers a
-//                         script set to the English card's (i18n/aligned-with-english.json), and a text
-//                         of the interface that is the translation a script brings for it (BROUGHT)
+//                         script set to the English card's (i18n/aligned-with-english.json), a printed
+//                         text that was typed in for another card with the same English (the entry's
+//                         `o`, in a language a translation run has gone through), and a text of the
+//                         interface that is the translation a script brings for it (BROUGHT)
 //     Kind                the line's `kind`
 //     Correction          the address of the form for a better translation, filled in for the row by
 //                         the rules of src/app/correction/correction-address.ts
@@ -51,7 +53,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { crc32, deflateRawSync } from 'node:zlib'
-import { build, staysEnglish, lineTaken } from './build.mjs'
+import { build, staysEnglish, lineTaken, sharesPrinted } from './build.mjs'
 import { Memory, fromWorkbook } from './memory.mjs'
 import { buildRulings } from './rulings.mjs'
 import { BIRD_FIELDS, BONUS_FIELDS, FLAGS, GOAL_FIELDS, PRINTED_OTHER, orderOf, places, readSite, said, workbookOf } from './site.mjs'
@@ -118,6 +120,7 @@ export const beginning = (text, most = 60) => {
 
 const NOTES = {
   check: 'Made from an earlier English text. A person is still to confirm it.',
+  shared: 'Typed in for another card that prints the same English text.',
   aligned: 'A script set the numbers of this line to the English card\'s. No printed card of the language was read for it.',
 }
 
@@ -170,7 +173,8 @@ export const textsOf = (site, memory, { order = orderOf(site), stays = new Set()
   lineTaken.heard = (kind, card, field, line) => from.set(key(kind, card, field), line)
   let file
   try {
-    file = build(site, memory, { order, stays }).file
+    // As the builder builds the committed file: a language that a translation run has gone through has its printed texts shared.
+    file = build(site, memory, { order, stays, shared: sharesPrinted(memory) }).file
   } finally {
     lineTaken.heard = undefined
   }
@@ -197,8 +201,9 @@ export const textsOf = (site, memory, { order = orderOf(site), stays = new Set()
       // The entry's own marks and the line the builder took say the same, or the file is not the builder's.
       const marked = made.includes(field) ? 'machine' : field in theirs ? 'community' : kind === 'flag' ? line.from : 'official'
       if (marked !== line.from) throw new Error(`${language}: ${field} of ${card} is marked as ${marked} and was built from a line that is ${line.from}`)
+      // A printed text that the builder gave the card from another card that prints the same English (the entry's "o") says so.
       return { id: Number(id), card, text: field, english: original, translation: entry[field], line,
-        note: noteOf(line, scripted(id, field, entry[field]) ? [NOTES.aligned] : []),
+        note: noteOf(line, [...(scripted(id, field, entry[field]) ? [NOTES.aligned] : []), ...((entry.o ?? []).includes(field) ? [NOTES.shared] : [])]),
         form: { language, title: card, card: id, field, current: entry[field] } }
     }
     return [...fields.filter(([mine]) => entry[mine] !== null)

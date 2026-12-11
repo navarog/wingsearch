@@ -734,6 +734,8 @@ a goal,
 a word of the interface,
 a ruling and a heading among them,
 a flag that a bird has from the English card to being in the built file and no row,
+a printed text of a language that a run has gone through to a row on every card that prints its English,
+with a note where it was typed in for another card,
 a text that is not built to being no row,
 what a line's `read`,
 `check` and `mcheck` and the record of aligned lines put into a row,
@@ -4777,6 +4779,10 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
   `Note` says of a line that it is still to be confirmed (`check`),
   that a machine read it a second time (`mcheck`),
   and that a script set its numbers to the English card's (`i18n/aligned-with-english.json`).
+  **The maker builds a language as the builder builds its committed file.**
+  In a language that a translation run has gone through a printed text is given to every card that prints its English (`sharesPrinted()` in `build.mjs`),
+  so such a text is a row on each of those cards,
+  and on a card it was not typed in for the row's `Note` says that it was typed in for another card that prints the same English text.
 - **A text that came with the site's code says so in its `Note`.**
   Two records hold translations that a script writes into the empty cells of the translators' workbooks when a text of the interface is new:
   `scripts/count/strings.json` and `scripts/plates/strings.json` (`BROUGHT` in `sheets.mjs`).
