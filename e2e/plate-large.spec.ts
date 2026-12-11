@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { QUESTION } from './count-lines'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
-import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, searchBox, tiles } from './fixtures'
 import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -801,11 +801,11 @@ test('the larger picture of an edited plate: nothing moves when it arrives, the 
 
 // Only a card's page has a larger picture. Everything else that shows a plate shows the card's
 // picture, on a screen with three device pixels as on any other: the tiles of the list, the card
-// on its page, the note of the pack and the list of credits.
+// on its page and the list of credits.
 test.describe('with three device pixels to a CSS pixel', () => {
   test.use({ deviceScaleFactor: 3 })
 
-  test('the list, the card on its page, the pack\'s note and the list of credits ask for the card\'s pictures only', async ({
+  test('the list, the card on its page and the list of credits ask for the card\'s pictures only', async ({
     page, context, baseURL, guard,
   }) => {
     await withPlates(context, baseURL)
@@ -824,24 +824,20 @@ test.describe('with three device pixels to a CSS pixel', () => {
     expect(guard.requests.filter(url => PLATE.test(url)).length).toBeGreaterThan(10)
     expect(guard.requests.filter(url => LARGER.test(url)), 'larger pictures asked for by the list').toEqual([])
 
-    // The pack's note and the list of credits, from the filter panel.
+    // The list of credits, from the footer's line about the pictures: under a list of one card, where the footer is in reach.
     await page.evaluate(() => window.scrollTo(0, 0))
-    await searchBox(page).fill('images')
-    await openFilters(page)
-    await page.locator('.assetPack-select mat-select').click()
-    await page.getByRole('option', { name: 'Robbie\'s birds', exact: true }).click()
-    await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
-    await page.locator('.assetPack-select mat-select').click()
-    await page.getByRole('option', { name: 'Historical plates', exact: true }).click()
-    const note = page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
-    await note.getByRole('button', { name: 'Plate credits' }).click()
+    await searchBox(page).fill('Papasula abbotti')
+    await expect(tiles(page)).toHaveCount(1)
+    await page.locator('footer').getByRole('button', { name: 'Plate credits' }).click()
     const list = page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
     await expect(list.locator('li')).toHaveCount(IDS.length)
     // The list says of every upscaled picture that it is one, on any screen, and of no other.
     await expect(list.locator('li .upscaled')).toHaveCount(ENLARGED.length)
     await expect(list.locator('li .upscaled').first()).toHaveText(UPSCALED)
     await page.waitForLoadState('networkidle')
-    expect(guard.requests.filter(url => LARGER.test(url)), 'larger pictures asked for by the note or the list of credits').toEqual([])
+    expect(guard.requests.filter(url => LARGER.test(url)), 'larger pictures asked for by the list of credits').toEqual([])
+    await list.getByRole('button', { name: 'Close' }).click()
+    await expect(list).toHaveCount(0)
 
     // The card on a card's page, with the plate under it out of view: the card's picture.
     await page.setViewportSize({ width: 390, height: 844 })
@@ -905,14 +901,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(tiles(page)).toHaveCount(18)
       const question = page.getByRole('region', { name: QUESTION })
       await expect(question).toBeVisible()
-      // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
-      await searchBox(page).fill('images')
-      await openFilters(page)
-      await page.locator('.assetPack-select mat-select').click()
-      await page.getByRole('option', { name: 'Historical plates', exact: true }).click()
-      const about = page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
-      await about.getByRole('button', { name: 'Close' }).click()
-      await expect(about).toHaveCount(0)
+      // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
+      await expect(page.getByRole('dialog')).toHaveCount(0)
       await searchBox(page).fill(RECORDS[id].bird)
       const tile = tiles(page).filter({ has: page.locator(`[style*="birds-plates/${id}.webp"]`) })
       await expect(tile).toHaveCount(1)

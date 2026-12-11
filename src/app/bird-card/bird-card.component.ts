@@ -1,10 +1,11 @@
-import { Component, OnInit, Input, inject } from '@angular/core'
+import { Component, ElementRef, OnDestroy, OnInit, Input, inject, signal } from '@angular/core'
 import { Observable } from 'rxjs'
 import { Store } from '@ngrx/store'
 import { BirdCard, AppState, ExpansionType, PackType, englishOnly } from '../store/app.interfaces'
 import { POWER_TITLES } from '../store/card-words'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { cardArtUrl, showsPlate } from '../store/asset-packs'
+import { NearScreen } from '../near-screen'
 import { beakDirectionIcons } from '../store/fan-art'
 
 @Component({
@@ -13,8 +14,10 @@ import { beakDirectionIcons } from '../store/fan-art'
   templateUrl: './bird-card.component.html',
   styleUrls: ['./bird-card.component.scss']
 })
-export class BirdCardComponent implements OnInit {
+export class BirdCardComponent implements OnInit, OnDestroy {
   private translate = inject(TranslatePipe)
+  private nearScreen = inject(NearScreen)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef)
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
@@ -24,6 +27,18 @@ export class BirdCardComponent implements OnInit {
 
   @Input()
   showBeakDirection = false
+
+  /**
+   * For a card of the list: the bird's picture is asked for when the card comes near the screen
+   * and not before (near-screen.ts). Every other card paints its bird at once: the card of a
+   * bird's page, of the puzzle's reveal and of a link's preview picture is in sight when it is drawn.
+   */
+  @Input()
+  artWhenNear = false
+
+  /** Whether the card paints its bird yet. */
+  readonly paintsBird = signal(true)
+  private endWait = () => {}
 
   assetPack$: Observable<string>
 
@@ -52,6 +67,10 @@ export class BirdCardComponent implements OnInit {
     this.eggs = Array(this.card['Egg limit'])
     this.wingspan = this.card.Wingspan + (this.card.Wingspan !== '*' ? 'cm' : '')
     this.assetPack$ = this.store.select(({ app }) => app.assetPack)
+    if (this.artWhenNear) {
+      this.paintsBird.set(false)
+      this.endWait = this.nearScreen.watch(this.host.nativeElement, () => this.paintsBird.set(true))
+    }
     this.store.select(({ app }) => app.parameters)
       .subscribe(parameters =>
       {
@@ -114,9 +133,16 @@ export class BirdCardComponent implements OnInit {
     return '3.1cqh'
   }
 
-  /** The card's picture, as the style of its wrapper: the chosen pack's where it has this bird, else the silhouette. */
-  getBirdSilhouette(assetPack: string): string {
-    return `background-image: url(${cardArtUrl(assetPack, this.card.id)})`
+  ngOnDestroy(): void {
+    this.endWait()
+  }
+
+  /**
+   * The card's picture, as the style of its wrapper: the chosen pack's where it has this bird, else
+   * the silhouette. None yet for a card of the list that has not come near the screen.
+   */
+  getBirdSilhouette(assetPack: string): string | null {
+    return this.paintsBird() ? `background-image: url(${cardArtUrl(assetPack, this.card.id)})` : null
   }
 
   /**
