@@ -326,7 +326,10 @@ says whether the file in the repository is the one it makes. Neither makes a req
 language and fails on a character that no font the site serves for that language holds. It names
 the character, the file the text is in and the command to run. A text that loses a character
 leaves the character in the file until the file is next made; the test says so in a remark and
-does not fail.
+does not fail. One kind of character passes without a glyph: one that a row of the interface
+keeps from its English text and that stands nowhere else in the language's file (the heart of
+the footer's line). The English page shows it from a font of the device, and so does the page of
+the language; the test says in a remark which characters those are.
 
 **How a page comes by the font** is the second part of `src/_fonts.scss`:
 

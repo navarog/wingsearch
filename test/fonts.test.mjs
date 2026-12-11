@@ -641,12 +641,46 @@ const textsIn = data => (language) => {
   return found;
 };
 
+// A row of the interface (`other`) is filed under its English text, and a translation can keep a
+// character of that text which no font of the site has: the heart of the footer's "Created with 🖤
+// by {name}". The English page shows such a character from a font of the device, and the page of
+// the language shows the same, so no font is owed for it. Gives the characters of a language's file
+// that stand nowhere but in such a row, each with the English text of a row it stands in. A
+// character that a translation adds is not among them, and neither is one that also stands in a
+// card's text, in a row whose English text lacks it, in the species links or in the language's name.
+const keptFromEnglish = data => (language) => {
+  const kept = new Map();
+  const elsewhere = new Set(above(language.name));
+  const walk_ = (node, english) => {
+    if (typeof node === 'string') {
+      for (const c of above(node)) {
+        if (english !== null && english.includes(String.fromCodePoint(c))) { if (!kept.has(c)) kept.set(c, english); } else elsewhere.add(c);
+      }
+    } else if (node && typeof node === 'object') {
+      for (const value of Object.values(node)) walk_(value, english);
+    }
+  };
+  const file = path.join(data, 'i18n', `${language.code}.json`);
+  if (fs.existsSync(file)) {
+    for (const [sheet, rows] of Object.entries(JSON.parse(fs.readFileSync(file, 'utf8')))) {
+      if (sheet === 'other' && rows && typeof rows === 'object') for (const [english, row] of Object.entries(rows)) walk_(row, english);
+      else walk_(rows, null);
+    }
+  }
+  const species = path.join(data, 'species', `${language.code}.json`);
+  if (fs.existsSync(species)) walk_(JSON.parse(fs.readFileSync(species, 'utf8')), null);
+  for (const c of elsewhere) kept.delete(c);
+  return kept;
+};
+
 // The gate. A character of a language's texts has to have a glyph in a font the site serves for
 // that language: in a face of the three text families, or in the family the record names for the
 // language. A character of a language's own name, or of the sentence that offers the language,
 // has to have one in the text families or in the font of the languages' names, which is what
-// draws a name on the page of another language.
-function scriptProblems({ languages, record, faces, texts }) {
+// draws a name on the page of another language. A character that a row of the interface keeps
+// from its English text, and that stands nowhere else in the language's file, is the one thing let
+// through without a glyph (`kept`, above): the English page has no glyph for it either.
+function scriptProblems({ languages, record, faces, texts, kept = () => new Map() }) {
   const problems = [];
   const text = faces.filter(f => TEXT_FAMILIES.includes(f.family));
   const names = faces.filter(f => f.family === record.names.family);
@@ -657,8 +691,9 @@ function scriptProblems({ languages, record, faces, texts }) {
     const why = c => !face ? `No family of ${SCRIPT_RECORD} is for "${language.code}": ${RECIPE}, says what the first language of a script brings.`
       : inPairs(pairs, c) ? `It lies in the range of ${face.family}, and ${face.file} does not hold it: make the file again (scripts/fonts/script-subset.py ${language.code} <the package's files>).`
         : `It lies outside the range of ${face.family} (${face.range}) and no text family has it: widen the range in ${SCRIPT_RECORD} and in src/_fonts.scss, and make the file again.`;
+    const asEnglish = kept(language);
     for (const [c, file] of [...texts(language)].sort(([a], [b]) => a - b)) {
-      if (DRAWS_NOTHING.test(String.fromCodePoint(c)) || hasGlyph(text, c) || hasGlyph(own, c)) continue;
+      if (DRAWS_NOTHING.test(String.fromCodePoint(c)) || hasGlyph(text, c) || hasGlyph(own, c) || asEnglish.has(c)) continue;
       problems.push(`${language.code}: ${shown(c)}, in ${file}, has no glyph in a font the site serves for this language. ${why(c)}`);
     }
     for (const c of face ? typedOf(face) : []) {
@@ -706,8 +741,68 @@ test('every character of every language\'s texts and names has a glyph in a font
   const languages = siteLanguages();
   const texts = textsIn(path.join(root, 'src/assets/data'));
   assert.ok(languages.filter(l => texts(l).size > above(l.name).length).length >= 11, 'the language files of the list');
-  assert.deepEqual(scriptProblems({ languages, record: scriptRecord(), faces: fontFaces(), texts }), []);
+  const kept = keptFromEnglish(path.join(root, 'src/assets/data'));
+  assert.deepEqual(scriptProblems({ languages, record: scriptRecord(), faces: fontFaces(), texts, kept }), []);
   for (const line of leftOver({ languages, record: scriptRecord(), texts })) t.diagnostic(`${line}; it goes when the file is next made`);
+  // Said, and no fault: what a font of the device draws in a language because it draws it in English.
+  const faces = fontFaces().filter(f => TEXT_FAMILIES.includes(f.family));
+  const left = new Map();
+  for (const language of languages) {
+    for (const [c, english] of kept(language)) {
+      if (hasGlyph(faces, c)) continue;
+      if (!left.has(c)) left.set(c, { english, codes: [] });
+      left.get(c).codes.push(language.code);
+    }
+  }
+  for (const [c, { english, codes }] of [...left].sort(([a], [b]) => a - b)) {
+    t.diagnostic(`${shown(c)} is left to a font of the device, as on the English page, in ${codes.join(', ')}: its row keeps it from "${english}"`);
+  }
+});
+
+// The one thing the gate lets through without a glyph, tried on made-up files: a character that a
+// row of the interface keeps from its English text. The fonts are the repository's, which have no
+// heart and no clapping hands.
+test('the gate lets through a character that a row of the interface keeps from its English text, and nothing else without a glyph', () => {
+  const record = { ...scriptRecord(), faces: [] };
+  const faces = fontFaces();
+  const language = { code: 'xx', name: 'Made-up' };
+  const data = fs.mkdtempSync(path.join(os.tmpdir(), 'wingsearch-kept-from-english-'));
+  try {
+    fs.mkdirSync(path.join(data, 'i18n'));
+    fs.mkdirSync(path.join(data, 'species'));
+    const say = (file, species = {}, as = language) => {
+      fs.writeFileSync(path.join(data, 'i18n/xx.json'), JSON.stringify(file));
+      fs.writeFileSync(path.join(data, 'species/xx.json'), JSON.stringify(species));
+      return scriptProblems({ languages: [as], record, faces, texts: textsIn(data), kept: keptFromEnglish(data) });
+    };
+    const heart = { 'Created with 🖤 by {name}': { Translated: '{name} made it with 🖤', m: true } };
+    assert.ok(!hasGlyph(faces, 0x1F5A4) && !hasGlyph(faces, 0x1F44F), 'no font of the site has the heart or the clapping hands');
+    // Kept from the row's English text: nothing to say, whether the row is an entry or a plain text.
+    assert.deepEqual(say({ other: heart }), []);
+    assert.deepEqual(say({ other: { 'Created with 🖤 by {name}': '{name} made it with 🖤' } }), []);
+    assert.deepEqual([...keptFromEnglish(data)(language)], [[0x1F5A4, 'Created with 🖤 by {name}']]);
+    // Without the rule the gate names it: the rule is what lets it through.
+    assert.equal(scriptProblems({ languages: [language], record, faces, texts: textsIn(data) }).length, 1);
+    // A character that the translation adds: named, with its file.
+    const added = say({ other: { ...heart, Close: { Translated: 'Shut 👏' } } });
+    assert.equal(added.length, 1, added.join('\n'));
+    assert.match(added[0], /^xx: 👏 \(U\+1F44F\), in i18n\/xx\.json, has no glyph in a font the site serves for this language\./);
+    // The same character kept in one row and added in another: named, because the second row adds it.
+    const twice = say({ other: { ...heart, Close: { Translated: 'Shut 🖤' } } });
+    assert.equal(twice.length, 1, twice.join('\n'));
+    assert.match(twice[0], /^xx: 🖤 \(U\+1F5A4\), in i18n\/xx\.json/);
+    // The same character in a card's text, in the species links and in the language's name: named each time.
+    assert.match(say({ other: heart, birds: { 1: { 'Common name': 'Bird 🖤' } } })[0], /^xx: 🖤 \(U\+1F5A4\)/);
+    assert.match(say({ other: heart }, { 'Avis ficta': { w: '🖤' } })[0], /^xx: 🖤 \(U\+1F5A4\)/);
+    assert.match(say({ other: heart }, {}, { code: 'xx', name: 'Made-up 🖤' })[0], /^xx: 🖤 \(U\+1F5A4\)/);
+    // A letter of another script that a row keeps from its English text is let through as well: it is what English shows.
+    assert.deepEqual(say({ other: { 'Thai: ไทย': { Translated: 'ไทย, the language' } } }), []);
+    // And one that the translation writes where the English text has none is every letter's fault.
+    assert.equal(say({ other: { Thai: { Translated: 'ไทย' } } }).length, new Set('ไทย').size);
+  } finally {
+    for (const file of ['i18n/xx.json', 'species/xx.json']) fs.rmSync(path.join(data, file), { force: true });
+    for (const folder of ['i18n', 'species', '']) fs.rmdirSync(path.join(data, folder));
+  }
 });
 
 // The gate is tried on files of the test's own: made-up languages, each in a folder of temporary

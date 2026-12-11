@@ -538,6 +538,13 @@ and `ngsw-config.json` has the service worker fetch the first screen's fonts wit
 It also holds the fonts of other scripts (see "A script that the text families do not hold has a font of its own"):
 every character of every language's texts has a glyph in a font the site serves for that language,
 and every character of a language's own name in the text families or in the font of the names;
+a character that a row of the interface keeps from its English text and that stands nowhere else in the language's file passes without a glyph,
+because the English page has none for it either (the heart of the footer's line),
+which the test says in a remark and tries on made-up files (a character that is kept,
+one that the translation adds,
+one that is kept in one row and added in another,
+and one that also stands in a card's text,
+in the species links or in the language's name);
 the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
 a letter outside its family's range,
 a language whose script has no family,
@@ -8895,6 +8902,11 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   so "no more than the texts' characters and the typed letters" is held by `script-subset.py --check` alone,
   where the package is.
   A language in a script that no family of the record is for fails on every letter, with where the recipe is.
+  **One kind of character passes without a glyph: one that a row of the interface keeps from its English text and that stands nowhere else in the language's file.**
+  The footer's line about who made the site has a heart in it that no font of the site holds.
+  The English page shows it from a font of the device, and the page of a language whose translation keeps the heart shows it the same way, so no font is owed for it.
+  A character that a translation adds fails like any other, and so does one that also stands in a card's text, in the species links or in the language's name.
+  The test says in a remark which characters are left to the device that way, and in which languages.
 - **One file, two family names.**
   `Noto Sans JP` is the file at the weight its text asks for.
   `Noto Sans JP Bold` is the same file at weight 700 whatever its text asks for:
