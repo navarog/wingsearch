@@ -79,7 +79,11 @@ const BARBET = 376
 // that asks for credit, it was edited after the cut, which its licence's line then says, and its
 // plate prints another name than its card's, which is a sentence more. In a column 270px wide it is
 // as tall as the longest credit before it.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706]
+// The last two are prints of one collection whose first line names two artists, the one who drew the
+// plate and the one who engraved it or put it on stone, which is a line more where the column is
+// narrow: a hummingbird's, which is then as tall as the tallest credit of a hummingbird's page, in a
+// column 320px wide in every language, and a bird's.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
