@@ -27,6 +27,7 @@ npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence 
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
 npm run i18n:pages     # build a language's texts of the part about the bird from its pages memory; `start` and the builds begin with it (see "The part's texts in a language")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
+node scripts/images/share-picture.mjs   # draws the picture a shared link shows, src/assets/ogimage.jpg, in the tests' browser; `--check` writes nothing (see "The picture a shared link shows")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -628,6 +629,28 @@ a named colour,
 an entity,
 an instruction and a second namespace,
 and holds its own reading and the script's reader to refusing each.
+`test/share-picture.test.mjs` holds the picture that a shared link shows and the lines of the page's head that name it,
+as far as files show them (see "The picture a shared link shows"):
+the file is a JPEG of 1200 by 630 pixels,
+under 300,000 bytes,
+and not the screenshot of the list that it was,
+by that file's SHA-256;
+`src/index.html` says each line of a link's preview once,
+the title as the page's `<title>`,
+the picture at its address with the size the file has,
+for Twitter's card too,
+and in the two `alt` lines every line of words the picture has;
+the page that the picture's script draws from holds one picture and three lines of the decided words,
+in two faces that are files of `src/assets/fonts` with their rows in that folder's README,
+in the drawing's ground and its brown and no other colour,
+with no address but data;
+and the mark is the drawing's shapes at their own size on the drawing's ground,
+with the drawing's colours at its places,
+its ground where the tab's icon has its outline,
+in the picture's middle square above the name.
+It tries its reading of the file on a copy that is taller, on one that is too large, on one cut short and on a PNG.
+It tries its reading of the head without each line, with each line twice and with a line that says something else.
+It starts no browser.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -1320,6 +1343,30 @@ the service worker fetches the manifest and the tab's icon with every version an
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/share-picture.test.mjs`,
+part of `npm run test:pages` too,
+holds the build to the picture a shared link shows (see "The picture a shared link shows"):
+the build has the picture as the source has it,
+at the address the home page names,
+as a file the service worker fetches for nobody;
+the home page and `404.html` say every line of a link's preview once,
+as `src/index.html` says it;
+every card's page says each line once and of itself,
+with nothing of the home page's picture,
+and the rules question page and Birdle say the site's picture under their own title and address;
+and the build's picture is the picture its script makes,
+which the test has the script draw anew in the browser that draws the cards' link previews:
+its mark is the script's mark and a new run gives it again,
+each within its bound.
+It tries that check on the picture with its mark a pixel aside,
+with the outline of the tab's icon,
+with a word left out,
+with a word changed and with a line a pixel lower,
+on a card's link preview and on a file that is no JPEG,
+and fails on a fault that is not found.
+It tries the check's mean on a picture whose ground is 8 of 255 from the drawing's and on one whose words are 24 lighter, each of which puts too few pixels far off for their count to find it.
+It pins what neither of the check's bounds sees, a dark square of 12 by 12 pixels in a corner.
+It holds the script to stopping at a line of words that is too wide for the picture's margins and at one that reaches past its lower edge.
 `e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
 the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
 and no channel of any pixel may be more than 24 of 255 away;
@@ -2606,6 +2653,13 @@ Things that hold this together:
 - **It is a copy of the shell, not a prerender.**
   Nothing runs the app on a server, so nothing in the app has to be server-safe.
   The generator refuses (throws) if `index.html` loses the `<title>`, the description tags or an empty `<app-root>` it rewrites.
+- **The shell says the home page's own link preview, and a page that says a line of it for itself takes the shell's out.**
+  `src/index.html` says what a shared link to the home page shows (see "The picture a shared link shows").
+  Every page is a copy of that head with lines of its own after it, and a reader of a preview that finds a line twice may take the first, which would be the home page's.
+  So `withHead()` in `card-pages.mjs` takes out of the copy each line that the page says itself, whole, before it writes the page's own.
+  A card's page says every such line itself and keeps none of the shell's: it is, byte for byte, the page it was while the shell said a picture and a description and nothing else of a preview.
+  `rulings.html` and `birdle.html` have no picture of their own and keep the shell's lines about the picture, under their own title, address and description.
+  `card-pages.test.mjs` holds the three kinds of page to that on a stand-in shell, and `tools/card-pages/share-picture.test.mjs` every page of the build.
 - **The data comes from the build's own `assets/data`**, i.e. what the build ships.
   Card ids are positional (see "Card IDs are positional"), so the URLs inherit their stability: a regenerated `master.json` that shifts ids also moves every sitemap URL and every indexed page.
   `i18n.spec.ts` fails on such a shift until the translation sheets are re-synced, which is the moment to notice it.
@@ -7585,14 +7639,21 @@ The one real download saved is the bonus-card expansion indicators, which had no
 The logo is a round bird sitting on a search field, drawn on a teal ground.
 It is one drawing, `scripts/images/logo.svg`, 512 units wide.
 The icons of the installed app show it on that ground, and the tab's icon shows it on nothing.
+The picture that a shared link shows has it on that ground too, above the site's name.
 The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
 
-- **Two places show it, and no page draws it**: the tab's icon, `src/favicon.ico`, and the icons of the installed app (next section).
-  The head of every page names both, because every page of the build is a copy of the shell.
-  The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
+- **Three places show it,
+  and no page draws it**:
+  the tab's icon,
+  `src/favicon.ico`,
+  the icons of the installed app (next section) and the picture that a shared link shows,
+  `src/assets/ogimage.jpg` (the section after that).
+  The head of every page names the first two, because every page of the build is a copy of the shell.
+  The third is named by the head of the home page and of the two pages that have no picture of their own, the rules question page and Birdle; a card's page names the card's own picture.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
+  The picture that a shared link shows is the one file with the logo in it that another script writes: `share-picture.mjs` draws the mark with this script's functions and sets type under it.
   The script reads the drawing's shapes and draws them itself,
   as the file gives them,
   scaled as a whole about the middle:
@@ -7803,6 +7864,120 @@ What is here follows the documents, and they leave open which colour a given lau
   a page names one picture for each size of window with `apple-touch-startup-image`,
   more than 25 of them for all devices (web.dev, Learn PWA, "Enhancements"),
   and the site names none.
+
+### The picture a shared link shows
+
+A link to the site that is pasted into a chat or a post is shown with a picture, `src/assets/ogimage.jpg`, 1200 by 630 pixels, which the page's head names as its `og:image` and its `twitter:image`.
+It holds four things on one ground and nothing else: the logo's mark, the site's name, the line "Search every Wingspan card" and, small, "An unofficial fan site".
+Until December 2026 it was a screenshot of the list under a plain magnifying glass, beside the site's name and a painted great tit.
+The home page, the rules question page and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
+
+- **`node scripts/images/share-picture.mjs` makes the file, and it is made in no other way.**
+  **Run it by hand after a change of the drawing, of a face it sets or of its own tables, and commit the file**; `--check` writes nothing and says what is wrong with the file that is there.
+  It starts the tests' browser, so it is run where that browser is installed.
+  It asks nobody for anything: the page it draws from holds the mark and the two fonts as data, and the script fails if that page asked for an address.
+- **The mark is the logo's drawing,
+  drawn by the functions of `pwa-icons.mjs`**,
+  which draw the icons:
+  the drawing's shapes at the drawing's own size,
+  a pixel a unit,
+  on the drawing's own ground,
+  which is the picture's ground.
+  There is no square about the shapes and no outline.
+  The tab's icon has its outline because a tab strip is not the drawing's ground; on that ground the outline is a pale rim that tells nothing.
+  The script stops at a drawing whose shapes reach past the mark's square.
+- **The words are type,
+  and nothing is drawn for them**:
+  the name in Cardenio Modern Bold,
+  the face of the site's title,
+  and the two lines in Jost,
+  both files of `src/assets/fonts`,
+  in the drawing's brown.
+  The script stops where the words' colour is no colour of the drawing,
+  where a face did not load and where a line is nearer to the left or the right edge of the picture than its margin or reaches past its top or its lower edge.
+  It does not look at where the mark stands, at how near a line is to the top or the lower edge or at whether one thing lies on another.
+  Where the mark and each line stand is in the script's tables,
+  and `test/share-picture.test.mjs` holds those:
+  the lines one under the other,
+  the last of them above the lower margin,
+  and the mark in the middle square above the name.
+  The brown is 4.25 to 1 on the ground.
+  They are no words of the interface and no rows of the translators' sheets:
+  the picture is English in every language,
+  as the page it stands for is,
+  because the language is a cookie and a reader of a link's preview sends none.
+- **It reads small.**
+  An app may show a link's picture as a small square cut from its middle.
+  The mark stands in the picture's middle square,
+  which is 630 pixels wide,
+  and so do the name and both lines:
+  the widest of them,
+  the first line,
+  lies from 347 to 852 pixels across,
+  and the square from 285 to 915.
+  Cut to that square and made 50 pixels wide, the picture is the bird on the search field on teal; the words are read at full size and in a card 500 pixels wide.
+  That was looked at on mock-ups made when the picture was laid out (a card 500 px wide on a light and on a dark ground,
+  a card 300 px wide,
+  and thumbnails of 100 and 50 px,
+  cut to the middle and whole),
+  and in no chat app.
+- **A JPEG at quality 90, 41 kB.**
+  Every reader of a link's preview takes a JPEG (see "The app serves WebP only").
+  Some chat apps are reported to drop a picture over about 300 kB, and that is the most the script and the tests allow.
+- **What a new run gives.**
+  The mark's pixels are the script's own and the same on every machine; the letters are the browser's.
+  The script starts the browser with its font hinting off (`--font-render-hinting=none`), because hinting moves a letter's edges by a setting of each machine.
+  On the machine the picture was made on, two runs gave the same bytes, in one process of the browser and in two (10 Dec 2026); no other machine and no other version of the browser was tried.
+  So the file is held to a new run by bounds and not by its bytes, as the browser decodes the two.
+  At most 300 of the picture's 756,000 pixels may differ from a new run by more than 32 of 255 in a channel, and the channels of all its pixels by 0.3 of 255 in the mean (`BOUND`).
+  At most 60 of the mark's 121,104 pixels may differ from the script's own mark by more than 48,
+  and all of them by 2 in the mean (`MARK_BOUND`):
+  a JPEG keeps colour at half the sharpness,
+  so a pixel on an edge between two colours can be well off,
+  and in the file as made 18 are,
+  and the mean is 1.44.
+  Measured the same day:
+  the mark a pixel to the side puts 1,698 pixels over its step,
+  and the mark with the outline of the tab's icon 23,639;
+  the small line a pixel lower puts 793 pixels of the picture over its step,
+  its last word left out 1,943,
+  and the browser's hinting left on 607 to 4,056.
+  **The count finds what is somewhere else or not there, and the mean what is a little off over a wide area.**
+  The drawing's ground 8 of 255 lighter than the picture's,
+  which is a file left as it was after a colour of the logo was changed a little,
+  puts no pixel of the picture over its step and 29 of the mark's over theirs,
+  where 60 may be.
+  It is 7.31 in the mean over the picture and 5.68 over the mark, and a ground 1 lighter is still 0.95 over the picture.
+  The words 24 lighter put 198 pixels over and are 0.59 in the mean.
+  The counts alone pass both.
+  **Neither bound sees everything.**
+  A thing of fewer than 300 pixels passes whatever its colour: a dark square of 16 by 16 pixels in a corner puts 256 over and is 0.04 in the mean, and one of 17 by 17 is found.
+  The words up to about 8 lighter pass (0.23 in the mean, and 0.32 at 12 lighter).
+  So does one small shape of the mark a few shades off: the wing 8 lighter is 1.65 in the mean, with 29 pixels over.
+  The mark's eye a quarter of a unit to the side puts 38 pixels over,
+  which passes too:
+  the picture is held to showing the script's mark,
+  and `e2e/logo.spec.ts` is what holds a file of the logo that closely.
+  **A browser that does not take the switch, or that sets type another way, fails the check as a changed word does**: the picture is then made again with that browser, looked at, and committed.
+  So does a browser whose JPEG differs as much as one of quality 88 or 92 differs from one of 90: such a run is 0.39 to 0.40 in the mean, with no pixel over the step.
+- **The file keeps its name, so its address is the one in links that are already shared.**
+  An app that has shown a link keeps the picture it fetched for a time of its own, so such a link can go on showing the screenshot; how long was not checked.
+  No validator of link previews and no chat app was asked what it shows.
+  The service worker fetches the file for nobody: no page draws it, and it is a file of the lazy group.
+- **The head says all of a preview.**
+  `src/index.html` had the picture's address, its size and a description.
+  It also says `og:type`,
+  `og:site_name`,
+  `og:title`,
+  `og:url`,
+  `og:image:type`,
+  `og:image:alt`,
+  `twitter:card` (`summary_large_image`),
+  `twitter:image` and `twitter:image:alt`,
+  as a card's page says them of itself.
+  `og:title` is the page's `<title>`, `og:url` the plain address of the site, and the two `alt` lines say what the picture shows, its three lines of words among it.
+  A link to a filtered list or to a search is served the same file, so its preview names the plain address; whether an app then opens the plain address or the link as it was pasted was not checked.
+  **A change of the picture's words is a change of the two `alt` lines**: `test/share-picture.test.mjs` fails until they say the picture's words.
 
 ### Raster sizes are capped to what the layout actually paints
 
@@ -10013,14 +10188,21 @@ only with `PLATES_FETCHED` set,
 `plates/style/plate_style.py check`,
 and `plate-boxes.test.mjs` runs `plates/plate-boxes.mjs`,
 which needs Node and nothing else,
-on the committed pictures and on copies in a temp folder);
+on the committed pictures and on copies in a temp folder;
+`share-picture.test.mjs` has `images/share-picture.mjs` write the page it draws from and draw its mark,
+in memory and without a browser,
+and on the build `tools/card-pages/share-picture.test.mjs` has that script draw its picture anew,
+in the browser that draws the cards' link previews,
+and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with three additions:
+with four additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
 `images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
 which are committed as well (see "The site's logo");
+`images/share-picture.mjs` makes the picture that a shared link shows,
+which is committed as well (see "The picture a shared link shows");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
 **One script is run by a build**: `i18n/pages.mjs` (`npm run i18n:pages`), with which `start`, `build`, `build-local`, `build-pages` and `build-preview` begin.
@@ -10207,6 +10389,10 @@ reads the logo's drawing,
 `logo.svg` beside it,
 and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
 `src/favicon.ico` (see "The site's logo").
+`share-picture.mjs` makes the picture that a shared link shows,
+`src/assets/ogimage.jpg`:
+it draws the logo's mark with the functions of `pwa-icons.mjs` and has the tests' browser set the words under it,
+so it needs that browser and asks nobody for anything (see "The picture a shared link shows").
 
 ### Flag pictures
 
