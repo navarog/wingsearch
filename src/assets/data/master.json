@@ -18750,7 +18750,7 @@
     "Wildlife Gardener":"X",
     "id":109,
     "Native name":null,
-    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the specific food type. If the birdfeeder contains none of the specific food type, you gain nothing.",
+    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the [specific food type]. If the birdfeeder contains none of the [specific food type], you gain nothing.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -19879,7 +19879,7 @@
     "Wildlife Gardener":null,
     "id":117,
     "Native name":null,
-    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the specific food type. If the birdfeeder contains none of the specific food type, you gain nothing.",
+    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the [specific food type]. If the birdfeeder contains none of the [specific food type], you gain nothing.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -43008,7 +43008,7 @@
     "Wildlife Gardener":null,
     "id":421,
     "Native name":null,
-    "Note":"When rolling 2 dice, you cache only 1 [fish] even if both dice show [fish].<br>The second half of these powers is independent of the first: All players may discard a to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
+    "Note":"When rolling 2 dice, you cache only 1 [fish] even if both dice show [fish].<br>The second half of these powers is independent of the first: All players may discard a [card] to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
     "CardType":"Bird",
     "rulings":[
 
@@ -49814,7 +49814,7 @@
     "Wildlife Gardener":"X",
     "id":435,
     "Native name":null,
-    "Note":"Rolling the ([invertebrate]\/[seed]) face counts as rolling a [invertebrate].<br>The second half of these powers is independent of the first: All players may discard a to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
+    "Note":"Rolling the ([invertebrate]\/[seed]) face counts as rolling a [invertebrate].<br>The second half of these powers is independent of the first: All players may discard a [card] to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
     "CardType":"Bird",
     "rulings":[
       {
@@ -53346,7 +53346,7 @@
     "Wildlife Gardener":null,
     "id":439,
     "Native name":null,
-    "Note":"You may apply this power to [invertebrate] gained before or after activating the Verditer flycatcher. However, you may use the power only once per turn\u2014you gain just 1 [fruit] no matter how many you gained.",
+    "Note":"You may apply this power to [invertebrate] gained before or after activating the Verditer flycatcher. However, you may use the power only once per turn\u2014you gain just 1 [fruit] no matter how many [invertebrate] you gained.",
     "CardType":"Bird",
     "rulings":[
 
@@ -58227,7 +58227,7 @@
     "Wildlife Gardener":null,
     "id":447,
     "Native name":null,
-    "Note":"If you discard a [seed] you may lay the [egg] on any bird not necessarily on the Zebra Dove itself.",
+    "Note":"If you discard a [seed] you may lay the [egg] on any bird, not necessarily on the Zebra Dove itself.",
     "CardType":"Bird",
     "rulings":[
 

@@ -563,6 +563,45 @@ test('Brant carries the passage that the printed appendix gives it', () => {
   assert.equal(wordsOf(entryOf('Brant')), 25)
 })
 
+// Three entries of Asia lacked a symbol that the printed appendix has, and read broken without it.
+// - Verditer Flycatcher (p. 5): "no matter how many you gained" has a symbol between "many" and
+//   "you". It is the invertebrate, which the bird's power speaks of: "If you have gained a
+//   [invertebrate] from the birdfeeder on this turn".
+// - Rhinoceros Auklet and Sri Lanka Frogmouth (p. 10): "All players may discard a to gain a food"
+//   has a symbol between "a" and "to". It is the card, as in the birds' own power: "All players
+//   may discard 1 [card] from their hand".
+// The words of the two symbols were taken by reading: the symbols themselves were not looked at as
+// pictures.
+// Three entries had the print's words and lacked a mark.
+// - Eurasian Golden Oriole and Eurasian Tree Sparrow (European expansion, p. 4): the print writes
+//   "[specific food type]" in square brackets, twice. The site draws no picture for it: the
+//   brackets are read as they stand, as "[specified food type]" is on five birds of Asia.
+// - Zebra Dove (Asia, p. 6): a comma, "on any bird, not necessarily on the Zebra Dove itself".
+test('three appendix entries of Asia have the symbol that the printed appendix has there', () => {
+  assert.ok(entryOf('Verditer Flycatcher').endsWith('you gain just 1 [fruit] no matter how many [invertebrate] you gained.'),
+    'Verditer Flycatcher\'s entry does not end "no matter how many [invertebrate] you gained."')
+  assert.ok(birdNamed('Verditer Flycatcher')['Power text'].includes('gained a [invertebrate] from the birdfeeder'),
+    'Verditer Flycatcher\'s power no longer speaks of an invertebrate, which the symbol in its entry was taken from')
+  noEntrySays('how many you gained', 'is what Verditer Flycatcher\'s entry said, without its symbol, until December 2026')
+  for (const name of ['Rhinoceros Auklet', 'Sri Lanka Frogmouth']) {
+    assert.ok(entryOf(name).includes(' All players may discard a [card] to gain a food whether or not the die roll was successful.'),
+      `${name}'s entry does not say "All players may discard a [card] to gain a food"`)
+    assert.ok(birdNamed(name)['Power text'].includes('All players may discard 1 [card] from their hand'),
+      `${name}'s power no longer speaks of a card, which the symbol in its entry was taken from`)
+  }
+  noEntrySays('discard a to gain', 'is what the entries of Rhinoceros Auklet and Sri Lanka Frogmouth said, without their symbol, until December 2026')
+})
+
+test('three appendix entries have the brackets and the comma of the printed appendix', () => {
+  const entry = oneText(['Eurasian Golden Oriole', 'Eurasian Tree Sparrow'])
+  assert.equal(entry,
+    'If all dice in the birdfeeder show the same face, you may reset it before gaining the [specific food type]. If the birdfeeder contains none of the [specific food type], you gain nothing.')
+  noEntrySays('the specific food type', 'stands without the square brackets that the printed appendix has around it')
+  assert.ok(entryOf('Zebra Dove').endsWith(' you may lay the [egg] on any bird, not necessarily on the Zebra Dove itself.'),
+    'Zebra Dove\'s entry does not have the comma after "on any bird"')
+  noEntrySays('on any bird not necessarily', 'is what Zebra Dove\'s entry said, without its comma, until December 2026')
+})
+
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
   for (const [file, cards] of [['bonus.json', bonuses], ['master.json', birds], ['hummingbirds.json', hummingbirds]]) {
