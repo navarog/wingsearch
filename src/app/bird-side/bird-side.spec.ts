@@ -15,6 +15,7 @@ import { BIRD_TEXTS_WORDS } from './bird-texts-words'
 import Fixture from './bird-texts.fixture.json'
 import { BirdSightings } from '../bird-sightings/bird-sightings.service'
 import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
+import { CountService } from '../count.service'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
 import Index from '../../assets/data/bird-side/index.json'
@@ -858,6 +859,40 @@ describe('BirdSideComponent', () => {
           template: 'translation.yml', title: '[de] Trumpeter Swan', language: 'de', card: String(swan.id), field: 'The bird',
         })
         expect(host.querySelector('app-bird-texts-note').querySelectorAll('a, [href]').length).toBe(0)
+      })
+
+      // The frame tells the count without cookies of a press on a control of the part, from its one
+      // click listener. The mark stands inside the part and is the site's: of the controls that came
+      // with a language's own texts none has a name in the count's list.
+      it('tells the count without cookies nothing of a press on it or in its box, and a control of the part is told beside it', () => {
+        const used = spyOn(TestBed.inject(CountService), 'used')
+        inGerman()
+        mark().click()
+        mark().querySelector<HTMLElement>('mat-icon').click()
+        swap().click()
+        TestBed.tick()
+        box().querySelector<HTMLElement>('.texts-says p').click()
+        host.querySelector<HTMLButtonElement>('app-bird-texts-note app-correction button').click()
+        expect(opened).toHaveBeenCalledTimes(1)
+        expect(used).not.toHaveBeenCalled()
+
+        // A small "i" of the part is told as it is without the mark, by the section it stands in.
+        host.querySelector<HTMLElement>('#lead button.i').click()
+        expect(used.calls.allArgs()).toEqual([['bird-part-box', 'lead']])
+      })
+
+      it('would be told as a control of the part if the frame did not leave the mark alone: a link in its box', () => {
+        // The box holds no link today (the way to the form is a button). One that it came to hold
+        // would be a link that leaves the site to the frame's listener, a source, but for the mark's
+        // own line in that listener: this plants one and holds the line.
+        const used = spyOn(TestBed.inject(CountService), 'used')
+        inGerman()
+        const link = document.createElement('a')
+        link.href = 'https://example.invalid/'
+        link.addEventListener('click', event => event.preventDefault())
+        box().append(link)
+        link.click()
+        expect(used).not.toHaveBeenCalled()
       })
     })
 

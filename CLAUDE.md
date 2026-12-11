@@ -6850,6 +6850,11 @@ On the English site nothing is different: the part's files are the same byte for
 - **The page written at build time for a card is English**, like everything in it.
 - **Analytics hears nothing of it.**
   No event is sent for the mark, its box or its buttons, and no page asks another host for anything because of the texts.
+- **The count without cookies is told nothing of the mark** (see "The count without cookies").
+  The mark, its box and the two buttons in the box are controls that came with a language's own texts, and none of those has a name in the count's list.
+  The mark stands inside the part's element, where the frame tells the count of a press on a control of the part from its one click listener.
+  That listener leaves a press on the mark or in its box alone (`pressed()` in `BirdSideComponent`), whatever the box holds: a link in it would otherwise be told as a source.
+  A press on a control of the part itself is told as it is without the mark.
 
 ### The map of recorded sightings
 
@@ -8463,6 +8468,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the controls that came with the languages' own texts and that the site as it is shows to no visitor:
   the two buttons of a first visit's line about its language,
   the mark "About this translation" on a card's texts that are not printed with "Show the English text",
+  the same mark at the head of a part about the bird that shows a machine's texts,
+  with the same button in its box,
+  which stands inside the part's element and which the part's one listener leaves alone,
+  as it leaves the line the page puts after the part,
   "English original" under a ruling that is shown in translation,
   and every "Suggest a better translation";
   a language that ships with such texts brings controls that are used and not counted,
