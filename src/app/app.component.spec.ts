@@ -330,25 +330,28 @@ describe('AppComponent, started at an address', () => {
 // The count without cookies (CountService). The shell tells it the kind of page, one of four
 // words, when the page loads and whenever the router arrives somewhere; the address itself, with
 // whatever a visitor typed into it, is never handed over. Of a game of Birdle the shell tells it
-// nothing: the puzzle's page does. And the footer says for good what the question says once.
+// nothing: the puzzle's page does. And the footer says in one short line that visits are counted,
+// with a link to the part of the README that says what is counted.
 describe('AppComponent and the count without cookies', () => {
   const WORD = 'zzyzxq'
-  /** The sentence about Birdle, with the puzzle's name in its place. */
-  const PUZZLE = COUNT_WORDS.puzzle.replace('{name}', 'Birdle')
+  /** The footer's line as it is read: the sentence, a space, and the link's words. */
+  const LINE = `${COUNT_WORDS.footer} ${COUNT_WORDS.more}`
 
-  function startAt(path: string, countsVisits = true, countsViews = false) {
+  function startAt(path: string, countsVisits = true, countsViews = false, language = 'en', translated: Record<string, string> = {}) {
+    const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
     const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'guessed', 'ended'], { countsVisits, countsViews })
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent],
+      declarations: [AppComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
         address(),
         { provide: CountService, useValue: count },
-        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+        provideMockStore({ initialState: { app: { language, translatedContent } } }),
+        TranslatePipe,
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -413,21 +416,36 @@ describe('AppComponent and the count without cookies', () => {
     expect(count.ended).not.toHaveBeenCalled()
   })
 
-  it('says in the footer what is counted of every visit and of Birdle, above the cookie settings, to a visitor who answered', () => {
+  it('says in the footer, in one short line, that visits are counted without cookies, and after it a link to what is counted', () => {
     const { footer } = startAt('')
     const line = footer.querySelector('.counted')
+    const [sentence, link] = [line.querySelector(':scope > span'), line.querySelector('a')]
 
-    expect(line.textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
-    // Each sentence is an element of its own, which says for itself whether it is English.
-    expect([...line.querySelectorAll(':scope > span')].map(sentence => sentence.textContent)).toEqual([COUNT_WORDS.visits, PUZZLE])
+    expect(line.textContent.trim()).toBe(LINE)
+    expect(LINE).toBe('Visits are counted with GoatCounter, no cookies. What is counted')
+    // The sentence ends with the space that parts it from the link, as one run of text.
+    expect(sentence.textContent).toBe(`${COUNT_WORDS.footer} `)
+    expect(link.textContent).toBe(COUNT_WORDS.more)
+    expect(line.querySelectorAll('a').length).toBe(1)
     expect(line.compareDocumentPosition(footer.querySelector('.cookie-settings')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    // The sentences the footer had until the question became one line are the README's.
+    expect(footer.textContent).not.toContain('the site you came from')
     expect(footer.textContent).not.toContain('kind of page')
+    expect(footer.textContent).not.toContain('are counted too')
   })
 
-  it('adds the kinds of pages to the footer\'s line only where they are counted, before the sentence about Birdle', () => {
+  it('leads from that link to the part of the README of that name, in a tab of its own, and tells Analytics nothing of it', () => {
+    const link = startAt('').footer.querySelector<HTMLAnchorElement>('.counted a')
+
+    expect(link.getAttribute('href')).toBe('https://github.com/navarog/wingsearch#what-is-counted')
+    expect([link.target, link.rel]).toEqual(['_blank', 'noopener noreferrer'])
+    expect(link.hasAttribute('appAnalyticsEvent')).toBe(false)
+  })
+
+  it('says the same line whether the kinds of pages are counted or not', () => {
     const { footer } = startAt('', true, true)
 
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views} ${PUZZLE}`)
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(LINE)
   })
 
   it('has no such line where nothing is counted, and the footer is the one it was', () => {
@@ -442,7 +460,20 @@ describe('AppComponent and the count without cookies', () => {
   it('says the same on Birdle\'s page, whose footer is the shell\'s', () => {
     const { footer } = startAt('/birdle')
 
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(LINE)
+  })
+
+  // The sentence and the link are two rows of the translators' sheet, so each says for itself
+  // whether it is English: a mark on the whole line would speak for both.
+  it('says the line in the language\'s words, and of the sentence and of the link each for itself whether it is English', () => {
+    const german = { [COUNT_WORDS.footer]: 'Besuche werden mit GoatCounter gezählt, ohne Cookies.' }
+    const line = startAt('', true, true, 'de', german).footer.querySelector('.counted')
+    const [sentence, link] = [line.querySelector(':scope > span'), line.querySelector('a')]
+
+    expect(line.textContent.trim()).toBe(`Besuche werden mit GoatCounter gezählt, ohne Cookies. ${COUNT_WORDS.more}`)
+    expect([sentence.getAttribute('lang'), sentence.getAttribute('dir')]).toEqual([null, null])
+    expect([link.getAttribute('lang'), link.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect(line.hasAttribute('lang')).toBe(false)
   })
 })
 
