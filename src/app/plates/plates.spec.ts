@@ -21,8 +21,8 @@ import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from '
 import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
-  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, licenceInEnglish, licenceKey,
-  licenceName, licenceWords,
+  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
+  licenceInEnglish, licenceKey, licenceName, licenceWords,
   scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
@@ -150,6 +150,47 @@ describe('historical plates', () => {
       expect(GROUND_TEXT['died-by-1955'].match(/\{\w+\}/g)).toEqual(['{artist}', '{died}', '{year}'])
       for (const [ground, words] of Object.entries(GROUND_TEXT))
         if (ground !== 'died-by-1955') expect(words).withContext(ground).not.toContain('{')
+    })
+
+    // The whole line, as the page's plate and the list of credits show it. The line with places is filled like
+    // its neighbours: with a translation that has lost a place the credit would leave out a name or a year that
+    // the ground rests on, so such a translation is not used, and the line is then English and says so.
+    it('says a ground\'s line in the reader\'s language, and does not use a translation of the line of two years that lost a place', () => {
+      const english = (words: string) => words
+      const late: PlateCredit = { ...plate, ground: 'died-by-1955', last: 'Archibald Thorburn', died: 1935, year: '1895' }
+      const line = 'Public domain: Archibald Thorburn died in 1935, more than 70 years ago, '
+        + 'and the plate was published in 1895, before 1929'
+      const translatedTo = (translated: string) => (words: string) => words === GROUND_TEXT['died-by-1955'] ? translated : words
+      const whole = 'Gemeinfrei: Die Tafel erschien {year}, vor 1929, und {artist} starb {died}'
+
+      expect(groundLine(late, english)).toBe(line)
+      expect(groundLine(late, translatedTo(whole))).toBe('Gemeinfrei: Die Tafel erschien 1895, vor 1929, und Archibald Thorburn starb 1935')
+      expect(groundInEnglish(late, translatedTo(whole), () => false)).toBeFalse()
+      for (const broken of [
+        'Gemeinfrei: {artist} starb {died}',
+        'Gemeinfrei: Die Tafel erschien {year}, und {artist} ist gestorben',
+        'Gemeinfrei: Die Tafel erschien {year}, gestorben {died}',
+        'Gemeinfrei: {artist} und {artist} starben {died}, die Tafel erschien {year}',
+        'Gemeinfrei: {artist} starb {died}, die Tafel erschien {jahr}',
+        '',
+      ]) {
+        expect(groundLine(late, translatedTo(broken))).withContext(broken).toBe(line)
+        expect(groundInEnglish(late, translatedTo(broken), () => false)).withContext(broken).toBeTrue()
+      }
+      // A name is not a pattern.
+      expect(groundLine({ ...late, last: '$& Example' }, english)).toContain('Public domain: $& Example died in 1935')
+
+      // A line without places is the translation, and the ground that rests on an artist's death is followed by who and when.
+      const german = (words: string) => words === GROUND_TEXT.artist ? 'Gemeinfrei: Der Künstler starb vor mehr als 100 Jahren' : words
+      expect(groundLine(plate, english)).toBe('Public domain: the artist died more than 100 years ago (Edward Lear, 1888)')
+      expect(groundLine(plate, german)).toBe('Gemeinfrei: Der Künstler starb vor mehr als 100 Jahren (Edward Lear, 1888)')
+      expect(groundInEnglish(plate, german, () => false)).toBeFalse()
+      // The lookup says where a language has no row for a line.
+      expect(groundInEnglish(plate, english, () => true)).toBeTrue()
+      expect(groundInEnglish(late, english, () => true)).toBeTrue()
+      // A plate that rests on its licence alone has no such line.
+      expect(groundLine({ ...plate, ground: undefined }, english)).toBe('')
+      expect(groundInEnglish({ ...plate, ground: undefined }, english, () => true)).toBeFalse()
     })
 
     it('has words for every ground the manifest uses', () => {
@@ -932,6 +973,27 @@ describe('historical plates', () => {
 
       expect(text(el.querySelector('figcaption .ground')))
         .toBe('Gemeinfrei: Die Tafel erschien 1912, vor 1929, und Cora Example starb 1941')
+    })
+
+    // The plain lookup fills whatever translation it has: one without {year} would be shown without the year.
+    it('does not use a translation of that line that has lost one of its places: the line is the English one and says so', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: DIED_BY_1955 } }, false)
+      const ground = () => el.querySelector('figcaption .ground')
+      const german = (translated: string) => {
+        store.setState(state(PLATES, { language: 'de', translatedContent: { [GROUND_TEXT['died-by-1955']]: { Translated: translated } } }))
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+
+      for (const broken of ['Gemeinfrei: {artist} starb {died}', 'Gemeinfrei: Die Tafel erschien {year}, {artist} ist gestorben']) {
+        german(broken)
+        expect(text(ground())).withContext(broken).toBe(DIED_BY_1955_LINE)
+        expect([ground().getAttribute('lang'), ground().getAttribute('dir')]).withContext(broken).toEqual(['en', 'ltr'])
+      }
+      german('Gemeinfrei: Die Tafel erschien {year}, vor 1929, und {artist} starb {died}')
+      expect(text(ground())).toBe('Gemeinfrei: Die Tafel erschien 1912, vor 1929, und Cora Example starb 1941')
+      expect([ground().getAttribute('lang'), ground().getAttribute('dir')]).toEqual([null, null])
     })
 
     // An old plate whose page speaks as the holder of the file: the library the scan comes from, the account and
@@ -1843,6 +1905,23 @@ describe('historical plates', () => {
         '1927年にBen Exampleが死去。',
         'The source states no rights in its record of the book.',
       ])
+    })
+
+    // The row's line of the ground that rests on two years is the line under the plate: filled where the language
+    // has it whole, and English, marked, where its translation has lost a place.
+    it('does not use, in a row, a translation of the line of the two years that has lost one of its places', () => {
+      const robin = card('American Robin')
+      const file = { plates: { [robin.id]: DIED_BY_1955 } }
+      const ground = (translated: string) => {
+        const el = open({ language: 'de', translatedContent: { [GROUND_TEXT['died-by-1955']]: { Translated: translated } } }, file)
+        const line = rows(el)[0].querySelector('.ground')
+        return [text(line), line.getAttribute('lang'), line.getAttribute('dir')]
+      }
+
+      expect(ground('Gemeinfrei: Die Tafel erschien {year}, vor 1929, und {artist} starb {died}'))
+        .toEqual(['Gemeinfrei: Die Tafel erschien 1912, vor 1929, und Cora Example starb 1941', null, null])
+      TestBed.resetTestingModule()
+      expect(ground('Gemeinfrei: {artist} starb {died}')).toEqual([DIED_BY_1955_LINE, 'en', 'ltr'])
     })
 
     it('marks in a row what is English inside another language: the ground and the sentences beside it', () => {

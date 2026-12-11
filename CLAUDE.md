@@ -406,6 +406,9 @@ on a plate that is also in the public domain and on one that rests on its licenc
 the ground,
 and the sentences a ground can have beside it for a plate,
 with the name and the year where a language puts them and after a late language file;
+the line of the ground that rests on two years,
+which is the English one and says so where its translation has lost one of its three places,
+under the plate and in the bird's row of the list;
 the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
@@ -973,7 +976,9 @@ and this file names the one plate whose record has a later year for someone that
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
-and is held back where its file was uploaded again,
+and is held back where its file was uploaded again and a newer version is anything but a bot's turn of the file,
+this file names each plate of the pack whose file a bot turned,
+and no other,
 the folder's README names every such file that came into the pack later with an edit,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
@@ -1000,6 +1005,8 @@ which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
 on the Southern Rough-Winged Swallow's record with the author of its book in the line about the ground,
+which is refused,
+on a record that says its source names one artist and has the life dates of a second person,
 which is refused,
 on a record whose credit is changed to "artist not named",
 which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
@@ -1059,6 +1066,10 @@ a plate's record that says the source states no rights passes while the fetched 
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
+And with a made-up file page whose artist field names two people,
+each in a box of their own:
+a record that says the field names one artist is refused,
+and one that says every name is linked to life dates is refused with the life dates of one of the two.
 And with the made-up page of a picture whose licence stands in the words "I, the copyright holder of this work": a record with a licence that does not quote those words is refused.
 With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
 where numpy,
@@ -8808,7 +8819,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     with the one who died last of those who painted or drew the plate,
     that year,
     and the year or the span of years of the credit's first line (`groundFill()`);
-    a translation that has lost one of the three places is not used.
+    a translation that has lost one of the three places is not used (`groundLine()`):
+    the line is then the English one,
+    under the plate and in the list,
+    and says that it is English.
     Three things can be true of a plate that a reader of its ground should be told,
     and each is then a sentence of its own after the ground,
     under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit):
@@ -8998,7 +9012,20 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as the plates of the first import with such words are.
   So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
-  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
+  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry,
+  but for one kind of newer version.
+  **A bot's turn of the file keeps no plate out**, since 10 December 2026.
+  The file history enters such a version in fixed words, "Bot: Image rotated by 90°", and by those words the picture was turned and nothing else was done to it.
+  A record then says how many versions the file has and quotes the words of every entry after the first (`pageSays.turned`):
+  the import takes those words and no others,
+  `check-fetched.py` finds each at the end of its row of the fetched page's file history,
+  and the test asks for no line under `held`.
+  A bot turned the files of these plates of the pack: the Iberian Magpie's (card 514) and the Andean Cock-of-the-Rock's (card 603).
+  A file that was changed in any other way after the scan was made stays out, whatever is true of its ground.
+  **That a turn is no change of the scan is a reading,
+  and the site owner's to rule on**:
+  the rule that a file that was changed after its scan was made stays out is older than the first plate with a turn,
+  and it names no exception.
   `scripts/plates/decisions.json` is the hand review of those plates (56 left out for good,
   three of them files that were found later and stay out for a reason that the ground of the two years does not lift,
   and two files of the first import that were the card's record until another print took its place,
@@ -9872,6 +9899,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
   A page can also name no illustrator at all where its book has one, and no test can see that.
+  **A record that says its page names one artist was once taken at its word.**
+  The King Vulture's (card 641) and the Crimson Topaz's (card 2032) said so,
+  and the Artist field of each page names two people,
+  each in a box of their own with life dates:
+  the one who drew the plate and the one who put it on stone or engraved it.
+  Both records have both now, as the other prints of that collection do, and their credits name both.
+  `check-fetched.py` counts the people a fetched page's artist field names in a box of their own:
+  it refuses a record that says "one" where the field has a box for more than one,
+  and one that says every name is linked to life dates where the field has more boxes than the record has people.
+  The import refuses "one" beside the life dates of a second person under `pageSays.people`.
+  A name that the field gives in plain words has no box and is not counted, and the import reads no page: so a new record is done when both pass it.
   The Southern Rough-Winged Swallow's page (card 681) names nobody but the author of its book:
   who drew its plate was read on the Internet Archive's page of the volume that the file page links,
   and the plate's leaf has his initials,

@@ -3,7 +3,7 @@ import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
-  GROUND_TEXT, GroundFact, LicenceWords, SCAN_VIA, UPSCALED, creditLine, editedInEnglish, editedLine, groundDetail, groundFill,
+  GroundFact, LicenceWords, SCAN_VIA, UPSCALED, creditLine, editedInEnglish, editedLine, groundInEnglish, groundLine,
   licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords, shownGroundFacts,
 } from '../plates/plates.service'
 import { DEFAULT_LANGUAGE } from '../store/languages'
@@ -238,14 +238,12 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
 
   /** Why the plate may be shown, in the reader's language; nothing for a plate that rests on its licence alone. */
   get ground(): string {
-    const text = GROUND_TEXT[this.plate.credit.ground]
-    return text ? this.translate.transform(text, groundFill(this.plate.credit)) + groundDetail(this.plate.credit) : ''
+    return groundLine(this.plate.credit, text => this.translate.transform(text))
   }
 
   /** Whether the ground is said in English although the site is shown in another language. */
   get groundInEnglish(): boolean {
-    const text = GROUND_TEXT[this.plate.credit.ground]
-    return !!text && this.translate.inEnglish(text)
+    return groundInEnglish(this.plate.credit, text => this.translate.transform(text), text => this.translate.inEnglish(text))
   }
 
   /**

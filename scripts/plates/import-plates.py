@@ -501,6 +501,14 @@ def ground_problems(record):
             if not (field == text(record.get('artist')) == last):
                 found.append(f'"evidence.names": the source names {field!r} as the artist, which is not simply {last}; '
                              f'say who the names are ("review") or give the plate another ground')
+            # "One" is said of the source's artist field as a whole. A record that has the life dates of
+            # anyone else from it says with them that the field names more than one: two records came into
+            # the pack as "one" whose page's field names a second person, the one who put the plate on stone
+            # or engraved it. Whether the page has a second name is for the check of the fetched files, which reads it.
+            elif [str(person[0]) for person in people if isinstance(person, list) and person] not in ([], [last]):
+                found.append(f'"pageSays.people": the record has life dates of more than {last}, and "evidence.names" says that '
+                             f'the source names one artist; where its artist field names several, each with life dates, '
+                             f'the record says "linked" and the credit names them all')
         elif names == 'linked':
             if not people or ' / '.join(str(person[0]) for person in people) != field:
                 found.append(f'"pageSays.people": the life dates of everyone in {field!r}, in that order')

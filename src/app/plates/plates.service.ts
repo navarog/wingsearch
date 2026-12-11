@@ -380,6 +380,38 @@ export const groundDetail = (credit: PlateCredit): string =>
 export const groundFill = (credit: PlateCredit): { [name: string]: string | number } | undefined =>
   credit.ground === 'died-by-1955' ? { artist: credit.last ?? '', died: credit.died ?? '', year: credit.year } : undefined
 
+/** Whether a translation of a ground's line has each place of that line exactly once; so has every line without places. */
+const groundWhole = (credit: PlateCredit, translated: string): boolean =>
+  Object.keys(groundFill(credit) ?? {}).every(place => translated.split(`{${place}}`).length === 2)
+
+/**
+ * The line about a plate's ground, in the reader's language, with what follows it (`groundDetail()`),
+ * under a card's plate and in the list of all credits; nothing for a plate that rests on its licence
+ * alone. `words` is the translation. The line of `died-by-1955` has three places, and a translation
+ * that has lost one of them is not used: the credit would then leave out the name or a year that
+ * the ground rests on.
+ */
+export const groundLine = (credit: PlateCredit, words: (text: string) => string): string => {
+  const key = GROUND_TEXT[credit.ground]
+  if (!key)
+    return ''
+  const fill = groundFill(credit) ?? {}
+  const translated = words(key)
+  // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
+  return (groundWhole(credit, translated) ? translated : key)
+    .replace(/\{(\w+)\}/g, (place, name: string) => name in fill ? String(fill[name]) : place) + groundDetail(credit)
+}
+
+/**
+ * Whether that line is English inside another language, for the element that shows it: the language
+ * has no row for it (`inEnglish`, the lookup's own answer), or its translation lost a place and was
+ * not used.
+ */
+export const groundInEnglish = (credit: PlateCredit, words: (text: string) => string, inEnglish: (text: string) => boolean): boolean => {
+  const key = GROUND_TEXT[credit.ground]
+  return !!key && (inEnglish(key) || !groundWhole(credit, words(key)))
+}
+
 /**
  * The sentences that follow a plate's ground, in the reader's language: "Louis Agassiz Fuertes
  * died in 1927." beside a ground that rests on a year, and what the source's record of the book

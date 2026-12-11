@@ -6,9 +6,9 @@ import { map } from 'rxjs/operators'
 import { AppState, englishOnly } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, GroundFact, LicenceWords, PlateCredit, PlateLicence, PlatesService, SCAN_VIA, UPSCALED, creditLine, groundFill,
-  editedInEnglish, editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords,
-  shownGroundFacts,
+  GROUND_TEXT, GroundFact, LicenceWords, PlateCredit, PlateLicence, PlatesService, SCAN_VIA, UPSCALED, creditLine,
+  editedInEnglish, editedLine, groundInEnglish, groundLine, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish,
+  sceneWords, shownGroundFacts,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -46,11 +46,7 @@ export interface PlateCreditRow {
   line: string
   /** A key of the `Other` translation sheet; nothing for a plate that rests on its licence alone */
   ground?: string
-  /** " (Edward Lear, 1888)" or nothing */
-  detail: string
-  /** What fills the places of the ground's line, for the one ground whose line has places (`groundFill()`) */
-  fill?: { [name: string]: string | number }
-  /** The credit itself, for the sentences its ground has beside it and for what was done to an edited plate */
+  /** The credit itself, for its ground's line, the sentences that ground has beside it and what was done to an edited plate */
   credit: PlateCredit
   /** What the source is called, and the scan's page there */
   source: string
@@ -203,6 +199,21 @@ export class PlateCreditsDialogComponent {
   }
 
   /**
+   * Why a row's plate may be shown, as under a card's plate: the ground in the reader's language, with
+   * " (Edward Lear, 1888)" after the ground that rests on an artist's death, and with the name and both
+   * years in the line of the ground that rests on two years. A translation of that line that has lost
+   * one of its places is not used.
+   */
+  groundOf(row: PlateCreditRow): string {
+    return groundLine(row.credit, text => this.translate.transform(text))
+  }
+
+  /** Whether that line is English inside another language. */
+  groundInEnglish(row: PlateCreditRow): boolean {
+    return groundInEnglish(row.credit, text => this.translate.transform(text), text => this.translate.inEnglish(text))
+  }
+
+  /**
    * What a row's ground has beside it, as under a card's plate: what the record of the book says of
    * rights, the year an artist died. Each with whether it is said in English inside another language.
    */
@@ -225,8 +236,6 @@ export class PlateCreditsDialogComponent {
           english: englishOnly(card, 'Common name'),
           line: creditLine(credit),
           ground: GROUND_TEXT[credit.ground],
-          detail: groundDetail(credit),
-          fill: groundFill(credit),
           credit,
           source: credit.source,
           page: credit.page,

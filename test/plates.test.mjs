@@ -617,6 +617,54 @@ test('a plate found by the bird\'s name whose file was uploaded again is held ba
     }
 })
 
+// The project notes tell the rule above in two places, and told it without the bot's turn while two plates were in
+// the pack by it: they said that a file that was uploaded again is held back, and nothing more. So where the notes
+// tell the rule they tell the turn, and one sentence names each plate of the pack whose file a bot turned, by its
+// bird and its card. This holds the names to the records, in both directions: the next such plate is named where
+// a reader is told that a turn is taken for no change of the scan, which is a reading and not a ruling.
+const NAMED_AS_TURNED = /A bot turned the files of these plates of the pack: ([^.]+)\./
+const turnedProblems = (notes, records = plates) => {
+    const flat = notes.replace(/\s+/g, ' ')
+    const said = flat.match(NAMED_AS_TURNED)
+    if (!said) return ['CLAUDE.md no longer has the sentence that names the plates of the pack whose file a bot turned']
+    const turned = Object.keys(records).filter(id => records[id].pageSays?.turned !== undefined)
+    const named = [...said[1].matchAll(/\(card (\d+)\)/g)].map(match => match[1])
+    return [...turned.filter(id => !said[1].includes(`the ${records[id].bird}'s (card ${id})`))
+        .map(id => `CLAUDE.md does not name the ${records[id].bird}'s (card ${id}) among the plates whose file a bot turned`),
+    ...named.filter(id => !turned.includes(id))
+        .map(id => `CLAUDE.md names card ${id} among the plates whose file a bot turned, and the record of that plate quotes no such entry`),
+    // Each sentence that says such a file is held back says what a newer version may be.
+    ...[...flat.matchAll(/[^.]*(?:held back where its file was uploaded again|file has more than one version and that is not held back)[^.]*\./g)]
+        .filter(([sentence]) => !/a bot's turn of the file|but for one kind of newer version/.test(sentence))
+        .map(([sentence]) => `CLAUDE.md tells the rule without the bot's turn: ${sentence.trim()}`)]
+}
+
+test('the project notes name every plate of the pack whose file a bot turned, and tell the turn wherever they tell the rule', () => {
+    const notes = read('CLAUDE.md')
+    assert.deepEqual(turnedProblems(notes), [])
+    assert.ok(Object.keys(plates).some(id => plates[id].pageSays?.turned), 'no plate of the pack has a file that a bot turned')
+
+    // The sentence taken out; a name left out; a card that is none; a plate that comes later; the rule as it was told.
+    const flat = notes.replace(/\s+/g, ' ')
+    const sentence = flat.match(NAMED_AS_TURNED)[0]
+    const [first] = Object.keys(plates).filter(id => plates[id].pageSays?.turned)
+    const name = `the ${plates[first].bird}'s (card ${first})`
+    assert.ok(sentence.includes(name), name)
+    assert.match(turnedProblems(flat.replace(sentence, 'A bot turned the files of two plates of the pack.')).join('\n'),
+        /^CLAUDE\.md no longer has the sentence that names the plates of the pack whose file a bot turned$/)
+    assert.match(turnedProblems(flat.replace(sentence, sentence.replace(name, 'the Toco Toucan\'s (card 692)'))).join('\n'),
+        new RegExp(`^CLAUDE\\.md does not name ${name.replace(/[()]/g, '\\$&')} among the plates whose file a bot turned\n`
+            + 'CLAUDE\\.md names card 692 among the plates whose file a bot turned, and the record of that plate quotes no such entry$'))
+    const [later] = Object.keys(plates).filter(id => !plates[id].pageSays?.turned)
+    const more = structuredClone(plates)
+    more[later].pageSays = { ...more[later].pageSays, versions: 2, turned: ['Bot: Image rotated by 90°'] }
+    assert.match(turnedProblems(notes, more).join('\n'), new RegExp(`^CLAUDE\\.md does not name the .* \\(card ${later}\\) among the plates whose file a bot turned$`))
+    assert.match(turnedProblems(flat.replace('and is held back where its file was uploaded again and a newer version is anything but a bot\'s turn of the file,',
+        'and is held back where its file was uploaded again,')).join('\n'), /^CLAUDE\.md tells the rule without the bot's turn: .*held back where its file was uploaded again,/)
+    assert.match(turnedProblems(flat.replace(', but for one kind of newer version.', '.')).join('\n'),
+        /^CLAUDE\.md tells the rule without the bot's turn: .*whose file has more than one version and that is not held back with the words of the current version's entry\.$/)
+})
+
 // ---- The fetch table ------------------------------------------------------------------------------
 //
 // Every file a plate rests on was fetched, and scripts/plates/fetched.tsv has a row for each: the card,
@@ -1447,6 +1495,11 @@ const REFUSED = [
     ['artist: "one", but the source names someone else as well',
         changed(ONE, plate => { plate.pageSays.artist += '; Engraver, A. N.' }), /"evidence\.names": the source names '.+; Engraver, A\. N\.' as the artist, which is not simply/],
     ['artist: "one", but the credit prints another name than the source', changed(ONE, plate => { plate.artist = 'Somebody Else' }), /"evidence\.names"/],
+    ['artist: "one", but the record has the life dates of a second person',
+        changed(ONE, plate => { plate.pageSays.people = [[plate.evidence.last, plate.evidence.died], ['Engraver, A. N.', 1836]] }),
+        /"pageSays\.people": the record has life dates of more than .+, and "evidence\.names" says that the source names one artist/],
+    ['artist: "one", but the life dates in the record are someone else\'s',
+        changed(ONE, plate => { plate.pageSays.people = [['Engraver, A. N.', 1836]] }), /"pageSays\.people": the record has life dates of more than/],
     ['artist: "linked", but the life dates are not in the record', changed(LINKED, plate => delete plate.pageSays.people),
         /"pageSays\.people": the life dates of everyone in/],
     ['artist: "linked", but one of the names has no life dates', changed(LINKED, plate => plate.pageSays.people.pop()), /"pageSays\.people"/],
@@ -3384,8 +3437,9 @@ test('the strings of the switch and of the info button the plates once had, and 
 // scientific name that a book gives a bird, `{licence}`
 // and `{author}` a licence's name and whom the licence asks to be named. A translation that loses
 // one, or misspells it, shows a sentence without its number and nothing else notices; the lines
-// with the names fall back to English. `{what}` is where the line of an edited plate says what was
-// done to it, and that line falls back to English too.
+// with the names fall back to English, and so does the line of the ground that rests on two years,
+// with its name and its two years (`{artist}`, `{died}`, `{year}`). `{what}` is where the line of an
+// edited plate says what was done to it, and that line falls back to English too.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
@@ -3715,6 +3769,90 @@ test('a record that says nothing of a second version of its file is refused when
         assert.match(check(filePage(2), 3).stderr, /pageSays\.versions: the file history of the fetched page lists 2 version\(s\) and the record says 3;/)
         assert.match(check(filePage(1), 2).stderr, /pageSays\.versions: the file history of the fetched page lists 1 version\(s\) and the record says 2;/)
         assert.match(check(filePage(1, false)).stderr, /pageSays\.versions: the fetched page has no file history to count/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
+// What check-fetched.py makes of the artist field of a file page of Wikimedia Commons, shown on a folder the
+// test makes: a made-up file page that holds the words a record of the pack quotes, and an artist field that
+// names one person or two, each in a box of their own with life dates, as such a page draws a person who has a
+// page there. A record that says the field names one artist passes on the page with one box and is refused
+// on the page with two; it passes there once it says that every name is linked to life dates and has both
+// people, and is refused with one of them. Before this check a record could say "one" beside a field of two:
+// the King Vulture's (card 641) and the Crimson Topaz's (card 2032) did, and their credits named the one who
+// drew the plate and left out the one who put it on stone or engraved it, whom the page's field names as well.
+test('a record that says its page names one artist is refused when the artist field of the fetched page names two', needsPython, () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-artists-'))
+    try {
+        const id = Object.keys(plates).find(id => everything[id].evidence?.names === 'one' && everything[id].pageSays.versions === undefined
+            && everything[id].source.name === COMMONS)
+        assert.ok(id, 'no plate of the pack whose record says that its page names one artist')
+        const plate = structuredClone(everything[id])
+        // What the record quotes from its own page; a quote from another page has no page here.
+        plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
+        const quoted = Object.values(plate.read).flat().map(entry => entry.words)
+        assert.ok(quoted.length > 0)
+        const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        // A person's box, as a file page writes it: the name in an element with the id "creator", the life
+        // dates after it, and rows of the person's own under it.
+        const box = name => '<table class="toccolours collapsible"><tbody><tr><th colspan="4"><span class="fn" id="creator"><bdi>'
+            + `<a href="https://www.wikidata.org/wiki/Q1" title="d:Q1"><span title="painter (1800–1860)">${name}</span></a></bdi></span>`
+            + '&#160;(1800&#8211;1860)</th></tr><tr><th scope="row">Alternative names</th>'
+            + `<td id="fileinfotpl&#95;creator&#95;alt-name&#95;value">${name}</td></tr></tbody></table>`
+        const field = inside => `<tr><td id="fileinfotpl&#95;aut" class="fileinfo-paramfield" lang="en">Artist</td><td><div class="fn value">${inside}</div></td></tr>`
+        // The collection a print is kept in has a box of the same kind, in a field of its own: it is no artist.
+        const filePage = artistField => Buffer.from(`<!DOCTYPE html><html><body><p>${quoted.map(escaped).join('</p><p>')}</p>`
+            + `<table class="fileinfotpl-type-artwork"><tbody>${artistField}`
+            + `<tr><td id="fileinfotpl&#95;art&#95;collection" class="fileinfo-paramfield" lang="en">Collection</td><td>${box('A Library')}</td></tr></tbody></table>`
+            + '<h2 id="filehistory">File history</h2><table class="wikitable filehistory"><tr><th></th><th>Date/Time</th></tr>'
+            + '<tr><td>current</td><td>12:00, 9 May 2013</td></tr></table></body></html>')
+        const rendition = Buffer.from('the rendition of a file, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/rendition'), rendition)
+        const check = (page, change = () => {}) => {
+            writeFileSync(join(folder, 'files/page'), page)
+            const changed = structuredClone(plate)
+            changed.fetched.page.sha256 = sha256(page)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            change(changed)
+            const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: changed } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const counted = n => new RegExp(` ${n} artist fields of file pages name no more people in a box of their own than their records account for\\. `)
+        const linked = people => changed => { changed.evidence.names = 'linked'; changed.pageSays.people = people }
+
+        // One box, and the record says that the field names one artist: it passes, and the field was counted.
+        const one = check(filePage(field(box('Ann Example'))))
+        assert.equal(one.status, 0, one.stderr)
+        assert.match(one.stdout, counted(1))
+
+        // Two boxes, and the record says one: refused, by the field's name, with both people.
+        const two = check(filePage(field(box('Ann Example') + box('Ben Example'))))
+        assert.notEqual(two.status, 0, 'a second person in the artist field went unnoticed')
+        assert.match(two.stderr, new RegExp(`^${id} evidence\\.names: the artist field of the fetched page names 2 people in a box of their own `
+            + '\\(Ann Example, Ben Example\\) and the record says that it names one; .*\\n1 problem\\(s\\)\\.\\n$'))
+
+        // The record says that every name is linked to life dates, and has both: it passes. With one of them it does not.
+        const both = check(filePage(field(box('Ann Example') + box('Ben Example'))), linked([['Ann Example', 1860], ['Ben Example', 1860]]))
+        assert.equal(both.status, 0, both.stderr)
+        assert.match(check(filePage(field(box('Ann Example') + box('Ben Example'))), linked([['Ann Example', 1860]])).stderr,
+            new RegExp(`^${id} pageSays\\.people: the artist field of the fetched page names 2 people in a box of their own `
+                + '\\(Ann Example, Ben Example\\) and the record has the life dates of 1 '))
+
+        // A name in plain words has no box and is not counted, and a page without the field has none to count:
+        // the collection's box, in a field of its own, is nobody's artist.
+        const plain = check(filePage(field('Ann Example; Ben Example')))
+        assert.equal(plain.status, 0, plain.stderr)
+        assert.match(plain.stdout, counted(1))
+        const none = check(filePage(''))
+        assert.equal(none.status, 0, none.stderr)
+        assert.match(none.stdout, counted(0))
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }

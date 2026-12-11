@@ -2417,8 +2417,16 @@ file. In the plate's narrow column this credit is as tall as the tallest the pac
 pixels of the 322 the page holds.
 
 **The King Vulture's (card 641)** is a print of the *Iconographia Zoologica* in the Special
-Collections of the University of Amsterdam, drawn by Paul Louis Oudart ("P. Oudart del."), whose
-years, 1796 to 1860, the page's Artist field gives: the plate stands on the `artist` ground. A
+Collections of the University of Amsterdam, drawn by Paul Louis Oudart ("P. Oudart del.") and
+lithographed by C. Motte ("Litho de C. Motte"). The page's Artist field names both, each in a box
+of his own with life dates: Paul Louis Oudart, 1796 to 1860, and Charles Étienne Pierre Motte,
+who died in 1836. So the record has both (`names: "linked"`) and the credit names both, as the
+Rufous Hornero's does (card 670); the plate stands on the `artist` ground, and its line names
+Oudart, who died last. The record first named Oudart alone and said that the page names one
+artist, and so did the Crimson Topaz's of its draughtsman: nothing counted the names of a page's
+field. `check-fetched.py` now counts the people that field names in a box of their own and
+refuses a record that says "one" beside two, and the import refuses "one" beside the life dates
+of a second person. A
 second file of the bird, a scan that its uploader offers under a licence, may enter since 10
 December 2026 as well; the print with the plain ground is the card's plate. The print is lettered
 "Le Zopilote dit Roi des Vautours, Gypagus papa.", and the sheet it is pasted on has "Vultur
@@ -2449,7 +2457,11 @@ credit", above). Since 10 December 2026 such a file may be taken with the plate'
 licence together; the print with the plain ground is as good a picture and comes first, so it is
 the card's plate, and the file that was held is under `drop`. The print draws a yellow frame
 round the picture: the edit cuts just inside it and fades the mound the bird stands on, and one
-leaf's tip, where the frame cut them.
+leaf's tip, where the frame cut them. The plant's two upper twigs run into the frame's top as
+well. The box ends 18 scan pixels under that edge, to leave out a line that is ruled there, and
+each twig ends at the box in a cut one or two card pixels wide. No fade is set for them: the
+rules' measure of a straight cut is a run of more than 34 card pixels, and a fade over the upper
+28 pixels of the card would thin the twigs down to where the berries' stalk leaves them.
 
 **The Wood Stork's (card 256)** is plate 216 of Audubon's *The Birds of America* in the
 University of Pittsburgh's scan, which the page's Source field names. The page's Author field
@@ -2488,10 +2500,13 @@ a bot's quarter turn (`pageSays.turned`). The edit takes the painted vignette aw
 cock on a soft patch of its mound.
 
 **The Crimson Topaz's (card 2032)** is a print of the *Iconographia Zoologica* in the Special
-Collections of the University of Amsterdam, which the page's Artist field gives to George
-Edwards with the year of his death, 1773: the plate stands on the `artist` ground, and its date
-is "before 1773", because the page's own date is the collection's bracket, 1700 to 1880. The
-print is lettered "Avis mellivora, major, rubra, macroura." and "Le COLIBRI rouge, à
+Collections of the University of Amsterdam. The page's Artist field names two people, each in a
+box of his own: George Edwards, with the year of his death, 1773, and Johann Michael Seligmann,
+1720 to 1762. The print says who did what: "G. Edwards ad viv. del." and "J. M. Seligmann sculps.
+et excud. Norimb.". The record has both (`names: "linked"`) and the credit names both, as the
+American Redstart's does (card 10), a print of the same two: the plate stands on the `artist`
+ground, its line names Edwards, who died last, and its date is "before 1773", because the page's
+own date is the collection's bracket, 1700 to 1880. The print is also lettered "Avis mellivora, major, rubra, macroura." and "Le COLIBRI rouge, à
 longue-queuë."; "Topaza pella L. (Cayenne)" is written on the sheet by hand, and the page gives
 *Topaza pella*, the card's scientific name, as the print's old and its new Latin name. The
 card's plate of the first import was a plate of Gould's *Monograph of the Trochilidae*, held
