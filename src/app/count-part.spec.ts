@@ -13,8 +13,8 @@ import { TranslatePipe } from './translate.pipe'
 // What the count without cookies is told of a press in the part about the bird. The part's markup is
 // a file's, so its frame tells the count itself, from the one click listener it has. The page can put
 // a line of its own after the part, inside the frame's element: the way to the form that corrects the
-// part. That link is no control of the part and has no name in the count's list, so a press on it
-// tells nothing: left to the frame's listener it was a link that leaves the site, a source.
+// part. That link is no control of the part and says its own name by its own element, so a press on
+// it tells nothing from here: left to the frame's listener it was a link that leaves the site, a source.
 const PART = '<main class="bird sx" id="the-bird" data-top="bird">'
   + '<p class="kicker" data-label>The bird</p>'
   + '<nav class="sx-jump" aria-label="On this page"><a href="#lead" data-label>A bird nobody has seen</a>'
