@@ -13,7 +13,7 @@
     flex-direction: column;
     row-gap: 4px;
     padding: 10px 6px 12px;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 16px;
     color: #555555;
     text-align: center;

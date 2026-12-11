@@ -243,6 +243,14 @@ including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
 which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
+`src/app/iconize.pipe.spec.ts` holds the marks that a symbol in a text keeps on its own line:
+each of them,
+the marks of a Japanese or Chinese sentence among them,
+with the symbol in one piece that does not break,
+and a letter,
+a space,
+a digit and an opening bracket after a symbol,
+which are tied to nothing.
 `src/app/words.directive.spec.ts` holds the ways a template says a text of the interface to a stand-in page that is OnPush,
 as every component is:
 the text in English,
@@ -523,6 +531,27 @@ whose range is Google's less exactly the two marks U+0304 and U+0308;
 no face of Jost can draw in parts a letter that another face of Jost has whole (see "Fonts are files of the site");
 every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files);
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
+It also holds the fonts of other scripts (see "A script that the text families do not hold has a font of its own"):
+every character of every language's texts has a glyph in a font the site serves for that language,
+and every character of a language's own name in the text families or in the font of the names;
+the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
+a letter outside its family's range,
+a language whose script has no family,
+a letter that the record says is typed and the file lacks,
+a name with a character more),
+and has to name the character,
+the file its text is in and what to run;
+the Japanese family holds every kana,
+which a visitor types,
+whether a text of the site has it or not;
+`src/_fonts.scss` declares every family of `scripts/fonts/script-faces.json` as the record says and ties it to its languages;
+every list of families of a stylesheet that ends in a generic family names the script's property before it,
+which the check is held to on planted lists;
+a list of families of a stylesheet that ends in no generic family is one the test names,
+with why no text in another script is drawn by it;
+the picker's names and the line that offers a language are drawn from the font of the names and by no script's font;
+no group that the service worker fetches ahead holds a script's font;
+and the font files of the tree are under 5 MB together.
 `test/icon-font.test.mjs` holds the icon font to the list of icons beside it: every icon a template asks for is in the list, every listed icon is used, and the file holds exactly the list.
 `test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else,
 under a `unicode-range` of only those six,
@@ -863,6 +892,16 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+`test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
+because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
+every row that has a name,
+a native name or a note carries the name of the bird with its id,
+every bird's `Note` and `Native name` in `master.json` are what its row holds,
+and it plants faults in copies of the sheet (two rows swapped,
+five rows turned by one,
+a note moved under names that stay,
+a name written with a letter that only looks the same,
+a row no bird has) and fails on one that is not found.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -1928,6 +1967,8 @@ when a picture and the lands of the map are asked for,
 and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
 in a test for every five birds;
+that the picture of a map which that measure is handed begins on the map's first row as the browser paints it,
+read from the rows of the box's border above the picture;
 that the measure of a map's pixels sees a land a shade off its colour,
 and the look at a map's lines an area that is given a stroke;
 another language of the site;
@@ -2548,6 +2589,28 @@ in Polish and Ukrainian too),
 `e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has),
 that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn),
 and that no other language downloads the two files that see to it,
+`e2e/script-fonts.spec.ts` checks the fonts of other scripts (an English visit asks for the font files it asked for before there was one,
+on the list and on a card's page;
+the open picker,
+and a line that offers Japanese on an English page,
+add the font of the languages' names and no script's font;
+the picker's button that names Japanese on a page that is still English,
+its language's file held back,
+is drawn by the font of the names and asks for no script's font;
+a page in Japanese asks for its script's file once,
+and a visitor who has read the site in Japanese has the font when they come back without a connection;
+in Japanese no character of a tile,
+of a card's page with its folds open,
+or of the open filter panel with the cookie question under it is left to a font of the device,
+which the look is held to on a tile whose lists of families leave Japanese to the device,
+and no text reaches sideways out of its box;
+a word typed in kana that no Japanese text of the site has is drawn by the script's family alone,
+in the search field,
+where the page says the search back and,
+while the site has the rules question page,
+in the rules question box;
+a Japanese name in a title face is drawn at weight 700 and a text in italics upright;
+and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
 in each style and weight the site asks for,
@@ -8653,9 +8716,10 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 - **The licence texts are served with the fonts.**
   The Open Font License and the Apache License both ask that a copy of the licence goes wherever the font goes,
   and a visitor's browser is such a place,
-  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (50 kB, eight texts).
-  Ten families and eight texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
-  Three of the ten are the files of signs that come with the part about the bird (`bird-side-signs-a`, `-b` and `-c`), made from two fonts, each with its own text.
+  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (59 kB, ten texts).
+  Twelve families and ten texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
+  Three of the twelve are the files of signs that come with the part about the bird (`bird-side-signs-a`, `-b` and `-c`), made from two fonts, each with its own text.
+  The font of the languages' names has a text of its own, which names every family a glyph of it came from (next section).
   Nothing on the page links to them; that would be a design decision.
   [tools/card-pages/font-licences.test.mjs](tools/card-pages/font-licences.test.mjs),
   part of `npm run test:pages`,
@@ -8665,6 +8729,172 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   Every `.txt` in that folder is served, which is why the icon list beside the icon font is `material-icons.list`.
 - **Adding or updating a font**: put the file in `src/assets/fonts` with its licence text, add its README row (with its SHA-256, which the test compares with the file), and declare it in `_fonts.scss`.
   Never point a stylesheet at another host, and never let a script fetch font files from one; take them from a package.
+
+### A script that the text families do not hold has a font of its own
+
+Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek letters.
+Text in any other script was left to whatever font the visitor's device has: another font on every device, and on some none.
+A language in such a script has a family of its own, taken from an npm package like the other fonts, **and a page asks for the family's file only when the page is in that language**.
+Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.3.2, under the Open Font License.
+[src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
+
+- **The record is `scripts/fonts/script-faces.json`**,
+  one entry a family:
+  its name,
+  the codes of its languages,
+  its file,
+  its package,
+  whether it is cut,
+  its `unicode-range`,
+  and for a family that is cut the letters that are typed.
+  The two scripts that make the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
+- **A family of Japanese, Chinese or Korean is cut to its language's own texts.**
+  Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the characters of the site's file touch 45, 1,029,984 bytes.
+  `scripts/fonts/script-subset.py` makes one file of them:
+  every character above U+007F of the language's file,
+  of its species links' file and of its name that lies in the family's range,
+  each glyph taken from the part that has it.
+  **Beside the texts' characters the file holds the letters a visitor types,
+  whole** (`typed` in the record):
+  for Japanese every hiragana,
+  every katakana and the mark of a long vowel,
+  whether a text of the site has them or not.
+  A text box of a page in Japanese is set in the family, by Material's list, and so is what the page says back of a search ("No card matches …", "Not used: …").
+  A Japanese word is typed in kana before it is turned into anything else.
+  With the texts' characters alone the file had 52 of the 86 hiragana and 76 of the 90 katakana,
+  and one typed word was drawn by two fonts:
+  the family's for the letters the texts have and the device's for the others.
+  **A typed kanji that no text of the site has is still the device's**, beside letters of the family: nobody can list the kanji a visitor will type.
+  On 11 December 2026 the file was 458 characters, 410 of the texts and 48 more that are typed, in 106,336 bytes.
+  No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
+  The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
+  Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
+  as the part with the most characters has them (for Japanese the part with nearly all the kana),
+  and nothing for text that is set downwards.
+  A part of the package has the kerning of its own characters only, so the pairs between the characters of two parts are in no file of the package either.
+  Run again, the script gives the same file byte for byte, and `--check` says whether the file of the repository is the one it makes.
+  It needs the package, unpacked by hand, and makes no request; no test and no build runs it.
+- **The gate is in `test/fonts.test.mjs`**: every character of every language's texts has to have a glyph in a font the site serves for that language.
+  A Japanese text with a character that the file lacks fails there, with the character, the file its text is in and the command to run.
+  So does a letter that the record says is typed.
+  **The file is made again only then.**
+  A text that loses a character leaves it in the file until the file is next made,
+  which the test says in a remark and does not fail on,
+  so "no more than the texts' characters and the typed letters" is held by `script-subset.py --check` alone,
+  where the package is.
+  A language in a script that no family of the record is for fails on every letter, with where the recipe is.
+- **One file, two family names.**
+  `Noto Sans JP` is the file at the weight its text asks for.
+  `Noto Sans JP Bold` is the same file at weight 700 whatever its text asks for:
+  a card's name and a heading stand in a title face,
+  Cardenio Modern or Amatic SC,
+  which is bold in the letters it has and is set at weight 400.
+  Each has an italic rule that names the same file, so that a Japanese text inside italics (a flavour text, a note) is drawn upright; without it a browser slants the upright letters itself.
+  The four rules ask for the file once (measured in Chromium, with the browser's cache and without).
+  The rules name the family on the visitor's device first, `local('Noto Sans JP')`, so that a device that has it downloads nothing.
+  That was tried with a stand-in and on no real device: two static files of the family, one of each of the two names, under a fontconfig file of the test run's own (`FONTCONFIG_FILE`).
+  Chromium finds them, a page in Japanese then asks for no file of the script's, and `e2e/script-fonts.spec.ts` passes both ways.
+  **A device's copy has the weights it has**:
+  with a copy of one weight,
+  a Japanese text at weight 500 to 700 inside running text is drawn no heavier than at 400,
+  where the site's file has those weights;
+  a name is drawn by the device's bold face.
+- **`:lang()` ties the family to its language, through two custom properties.**
+  `:lang(ja)` sets `--script-face` and `--script-name-face` to the two names.
+  **Every list of families of a stylesheet that ends in a generic family names one of the two before it**:
+  `Jost, var(--script-face, sans-serif), sans-serif`,
+  and `CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif` where the list names a title face.
+  Where no rule sets the property the list ends in the generic family twice, which is the list it was.
+  Material's own list (`$wingsearch-typography` in `styles.scss`) has the property too, so a Japanese word of a dialog or a label is the family's.
+  A letter is drawn by the first family of a list that has it, and the script's family stands after the site's own with a `unicode-range` of its script alone, so a Latin letter never reaches it.
+  `test/fonts.test.mjs` fails on a list without the property, with the line and what to write.
+  Left as they are:
+  a list of generic families alone,
+  which asks for a font of the device on purpose (`system-ui, sans-serif`, for the cross of a card's page and the sign of a page that waits),
+  and the part about the bird,
+  which is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
+  The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
+  the icon font's class,
+  the three lists of a scientific name,
+  and the chip of a chosen bonus card,
+  whose label Material's list sets),
+  and fails on a new one.
+  It does not see such a list in a template or in code, or one that is written as the value of a variable or of a custom property.
+- **Angular writes the property's name in a component's stylesheet with a place for a namespace** (`--%NS%script-face`), and fills the place in when the page runs.
+  The namespace is empty unless the app provides `provideCssVarNamespacing()` of `@angular/platform-browser`, which it does not (read in the two packages, Angular 22).
+  **With it every component's list would name another property than the one `:lang()` sets in `src/_fonts.scss`**,
+  which is no component's stylesheet,
+  and a page in Japanese would be the device's font again in every component;
+  the drawing tests of `e2e/script-fonts.spec.ts` fail then.
+- **The property is read where a list is declared, not where a text stands.**
+  A custom property is inherited, and so is a list of families, but the list is inherited as it was worked out where it was declared.
+  So an element marked `lang="ja"` inside an English page is not set in the script's family unless a rule of its own names the property.
+  That is on purpose: such an element is a language's name, and a name must not fetch a script's font.
+- **The languages' names have a font of their own**, `site-language-names.woff2`, made by `scripts/fonts/language-names.py`.
+  The picker lists every language by its own name, and a first visit can be offered a language in a sentence of that language, both on a page in another language.
+  The font holds the characters of every `name` and every `offer` of `i18n/languages.json` that lie in the range of the language's family,
+  each glyph that family's at weight 400:
+  today the three characters of 日本語,
+  in 1,128 bytes.
+  Its rule has a `unicode-range` of exactly those characters,
+  so no page asks for it but one that shows such a name:
+  the open picker,
+  the picker's button of a page in Japanese,
+  which stands among the filters and is laid out while they are closed,
+  and the line that offers such a language.
+  The picker's rows, its button and that line name the font in lists of their own and never the two properties; the data test holds them to it.
+  Its weight is 400; a row of the picker that is set heavier is made bold by the browser.
+  Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
+- **Loading.**
+  An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
+  A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
+  **The file is in no list that the service worker fetches ahead**,
+  or every visitor's worker would download it:
+  it is a file of the lazy group,
+  handed to the worker by the page that loaded it (see "What the service worker keeps for a visit without a connection").
+  So a visitor who has read the site in Japanese with a connection has the font without one,
+  and a visitor whose worker has never seen a Japanese page with a connection gets the device's font,
+  as before.
+  The font of the names is left to the visit in the same way.
+- **What a Japanese page looks like with it** was looked at in the tests' browser alone:
+  a name and a heading are bold where the device's font drew them at its one weight,
+  and the texts are Noto Sans JP's letters.
+  The cards fit their texts as before (`FitTextDirective`), now to the widths of the site's own font and no longer to the device's.
+  **The Latin letters of the words set in Material's list of families are still the device's**:
+  no file of the site serves Roboto,
+  as before (see "Putting the Material 9 look back on the MDC components").
+- **A symbol in a Japanese sentence keeps its mark.**
+  `IconizePipe` ties a symbol to the mark that follows it, so that no line begins with a full stop.
+  Its list has the marks of a Japanese or Chinese sentence as well: `、 。 ， ： ； ！ ？ ） 」 』`.
+- **A new script's first language** adds,
+  in this order:
+  one `npm pack` of the family's package,
+  unpacked by hand;
+  an entry in `scripts/fonts/script-faces.json`;
+  a row for the file and a row for the package in the fonts' README;
+  the package's licence text in `src/assets/fonts`;
+  one run of `scripts/fonts/script-subset.py`,
+  which writes the file and its SHA-256;
+  the family's face,
+  four rules,
+  and one `:lang()` rule in the second part of `src/_fonts.scss`;
+  and one run of `scripts/fonts/language-names.py`,
+  which makes the font of the names again and prints the `unicode-range` for its rule.
+  A second language of a script that has a family adds its code to the entry and to the `:lang()` rule, and for a family that is cut one run of the script.
+  `npm run test:data` says what is missing at each step:
+  a character without a glyph,
+  a family that is not declared as the record says or is tied to no language,
+  a list of families without the property,
+  a file without its row or its licence text,
+  a script's font in a list the worker fetches ahead,
+  and more than 5 MB of font files in the tree.
+  **A family of a script that joins or stacks its letters is not cut** (`"cut": false`): it is the package's one file for the script, with its layout tables.
+  **Thai and Devanagari need their line heights measured in the change that brings them**:
+  they stack marks over and under their letters,
+  a line of them is taller than a line of Latin letters of the same size,
+  and the cards' texts are fitted to boxes of a fixed height.
+  Nothing here has measured them.
 
 ### What the service worker keeps for a visit without a connection
 
@@ -10637,9 +10867,10 @@ in the browser that draws the cards' link previews,
 and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
 with four additions:
-the two scripts in `fonts/` make three font files,
+the four scripts in `fonts/` make five font files,
 which are committed too:
-the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
+the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site"),
+and the font of the Japanese texts and the font of the languages' names (see "A script that the text families do not hold has a font of its own");
 `images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
 which are committed as well (see "The site's logo");
 `images/share-picture.mjs` makes the picture that a shared link shows,
@@ -10700,6 +10931,19 @@ when `additionalRulings` became row references).
 If you change it, re-verify that way before committing regenerated data: `git show HEAD:src/assets/data/<f>.json` into a temp dir, run the notebook, `cmp` each file.
 Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites.
 Use `df.loc[mask, 'col'] = x`.
+
+**The notes sheet is taken by position**:
+the notebook gives the bird with id N the `Native name` and the `Note` of row N of `wingspan-note-list.xlsx`,
+sheet `Birds`,
+and nothing sorts that sheet,
+so its rows have to stand in the order of the sorted birds (by set, then by name),
+each named as the card list names it,
+and a bird that is added to the card list needs its row put in at its place.
+The notebook stops at a row that does not carry its bird's name,
+and `test/note-sheet.test.mjs` holds the committed sheet and `master.json` to each other,
+because such a row gives its note to another bird with nothing looking wrong anywhere:
+five rows stood in an older order until December 2026,
+and Kea's appendix entry was shown on Kelp Gull's page.
 
 Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`.
 Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.

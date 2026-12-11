@@ -7,7 +7,7 @@ $soft: #73675d;
 
 h2 {
     margin: 0 0 4px;
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 27px;
     font-weight: normal;
     line-height: 1.15;
@@ -16,7 +16,7 @@ h2 {
 
     .subtitle {
         margin-left: 6px;
-        font-family: Jost, sans-serif;
+        font-family: Jost, var(--script-face, sans-serif), sans-serif;
         font-size: 14px;
         font-weight: 400;
         letter-spacing: 0;
@@ -54,7 +54,7 @@ h2 {
 
 .bonus-card-title {
     margin-top: 10px;
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     font-size: 18px;
     line-height: 1.2;
     color: #3d362f;
@@ -62,14 +62,14 @@ h2 {
 }
 
 .bonus-card-vp-average {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 19px;
     line-height: 1.3;
     color: #666666;
 }
 
 .bonus-card-condition {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 13.5px;
     font-weight: 400;
     line-height: 1.35;
