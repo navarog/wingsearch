@@ -4371,20 +4371,6 @@
       "Common name": "Kea",
       "Power text": "trek 1 bonuskaart. Je mag zoveel [wild] afleggen als je wilt om hetzelfde aantal extra bonuskaarten te trekken. Hou 1 van de getrokken kaarten en leg de rest af.",
       "Flavor text": "Van deze bedreigde papegaaien is waargenomen dat ze gereedschap maken en gebruiken.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Kelpmeeuw",
-      "Power text": "leg zoveel [wild] als je wilt af om hetzelfde aantal [card] te trekken.",
-      "Flavor text": "De Latijnse naam van deze zuidelijke meeuw verwijst naar dominicaanse monniken, die zwarte en witte gewaden dragen.",
       "Note": "Je trekt eerst 1 bonuskaart en beslist daarna hoeveel extra kaarten je wilt trekken, en legt het bijbehorende aantal voedsel af. Dit is een eenmalige beslissing.",
       "Anatomist": null,
       "Cartographer": null,
@@ -4393,6 +4379,20 @@
       "m": [
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Kelpmeeuw",
+      "Power text": "leg zoveel [wild] als je wilt af om hetzelfde aantal [card] te trekken.",
+      "Flavor text": "De Latijnse naam van deze zuidelijke meeuw verwijst naar dominicaanse monniken, die zwarte en witte gewaden dragen.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "m": [
+        "Flavor text"
       ]
     },
     "300": {

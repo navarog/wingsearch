@@ -4213,14 +4213,13 @@
       "Common name": "Goe\u0301land Dominicain",
       "Power text": "D\u00e9faussez autant de [wild] que vous le souhaitez pour piocher le m\u00eame nombre de [card].",
       "Flavor text": "Le nom latin de ce go\u00e9land austral fait r\u00e9f\u00e9rence aux moines dominicains, qui portent des robes noires et blanches.",
-      "Note": "Piochez d'abord 1 carte Bonus, puis d\u00e9cidez combien de cartes suppl\u00e9mentaires vous souhaitez piocher et d\u00e9faussez la quantit\u00e9 de nourriture correspondante. Cette d\u00e9cision ne peut \u00eatre prise qu'une seule fois.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {

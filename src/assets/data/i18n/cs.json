@@ -5550,24 +5550,6 @@
       "Common name": "Nestor kea",
       "Power text": "L\u00edzni 1 bonusovou kartu. M\u016f\u017ee\u0161 odhodit libovoln\u00fd po\u010det [wild] a l\u00edznout stejn\u00fd po\u010det dal\u0161\u00edch bonusov\u00fdch karet. Ponech si 1 z t\u011bchto l\u00edznut\u00fdch karet a zbytek odho\u010f.",
       "Flavor text": "Tito ohro\u017een\u00ed papou\u0161ci byli pozorov\u00e1ni, jak vyr\u00e1b\u011bj\u00ed a pou\u017e\u00edvaj\u00ed n\u00e1stroje.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Racek ji\u017en\u00ed",
-      "Power text": "Odho\u010f libovoln\u00fd po\u010det [wild], pak l\u00edzni stejn\u00fd po\u010det [card].",
-      "Flavor text": "Latinsk\u00fd n\u00e1zev tohoto ji\u017en\u00edho racka odkazuje na dominik\u00e1nsk\u00e9 mnichy, kte\u0159\u00ed nos\u00ed \u010dern\u00e9 a b\u00edl\u00e9 roby.",
       "Note": "Nejprve l\u00edzni 1 bonusovou kartu, pot\u00e9 se rozhodni, kolik dal\u0161\u00edch karet chce\u0161 l\u00edznout, a odho\u010f odpov\u00eddaj\u00edc\u00ed mno\u017estv\u00ed potravy. Toto je jednor\u00e1zov\u00e9 rozhodnut\u00ed.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5580,6 +5562,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Racek ji\u017en\u00ed",
+      "Power text": "Odho\u010f libovoln\u00fd po\u010det [wild], pak l\u00edzni stejn\u00fd po\u010det [card].",
+      "Flavor text": "Latinsk\u00fd n\u00e1zev tohoto ji\u017en\u00edho racka odkazuje na dominik\u00e1nsk\u00e9 mnichy, kte\u0159\u00ed nos\u00ed \u010dern\u00e9 a b\u00edl\u00e9 roby.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

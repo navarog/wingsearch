@@ -5553,24 +5553,6 @@
       "Common name": "Kea",
       "Power text": "Dra 1 bonuskort. Du f\u00e5r kasta valfritt antal [wild] f\u00f6r att dra lika m\u00e5nga ytterligare bonuskort. Beh\u00e5ll 1 av de kort du drog och kasta resten.",
       "Flavor text": "Dessa starkt hotade papegojor har observerats n\u00e4r de tillverkar och anv\u00e4nder verktyg.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Kelptrut",
-      "Power text": "Kasta valfritt antal [wild] f\u00f6r att dra lika m\u00e5nga [card].",
-      "Flavor text": "Denna sydliga m\u00e5s latinska namn syftar p\u00e5 dominikanermunkar, som b\u00e4r svarta och vita dr\u00e4kter.",
       "Note": "Du drar f\u00f6rst 1 bonuskort och best\u00e4mmer sedan hur m\u00e5nga ytterligare kort du vill dra, och kastar motsvarande m\u00e4ngd f\u00f6da. Detta \u00e4r ett eng\u00e5ngsbeslut.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5583,6 +5565,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Kelptrut",
+      "Power text": "Kasta valfritt antal [wild] f\u00f6r att dra lika m\u00e5nga [card].",
+      "Flavor text": "Denna sydliga m\u00e5s latinska namn syftar p\u00e5 dominikanermunkar, som b\u00e4r svarta och vita dr\u00e4kter.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

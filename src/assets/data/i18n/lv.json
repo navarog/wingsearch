@@ -5451,7 +5451,7 @@
       "Common name": "Kea",
       "Power text": "Izvelc 1 bonusa k\u0101rti. Vari izmest jebkuru [wild] skaitu, lai izvilktu tikpat papildu bonusa k\u0101r\u0161u. Paturi 1 no k\u0101rt\u012bm, ko izvilki, p\u0101r\u0113j\u0101s izmet.",
       "Flavor text": "\u0160ie apdraud\u0113tie papagai\u013ci nov\u0113roti, k\u0101 gatavo un izmanto r\u012bkus.",
-      "Note": null,
+      "Note": "Vispirms vilc 1 bonusa k\u0101rti, tad izlem, cik papildu k\u0101rtis v\u0113lies vilkt, un izmet atbilsto\u0161u bar\u012bbas daudzumu. \u0160is ir vienreiz\u0113js l\u0113mums.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5461,7 +5461,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "299": {
@@ -5469,15 +5470,14 @@
       "Common name": null,
       "Power text": "Izmet jebkuru [wild] skaitu, lai izvilktu tikpat [card].",
       "Flavor text": "\u0160\u012bs dienvidu kaijas lat\u012bniskais nosaukums attiecas uz dominik\u0101\u0146u m\u016bkiem, kas valk\u0101 melnbaltus t\u0113rpus.",
-      "Note": "Vispirms vilc 1 bonusa k\u0101rti, tad izlem, cik papildu k\u0101rtis v\u0113lies vilkt, un izmet atbilsto\u0161u bar\u012bbas daudzumu. \u0160is ir vienreiz\u0113js l\u0113mums.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {

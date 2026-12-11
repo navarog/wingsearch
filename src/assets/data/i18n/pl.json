@@ -4181,14 +4181,13 @@
       "Common name": "Mewa Po\u0142udniowa",
       "Power text": "Odrzu\u0107 dowoln\u0105 liczb\u0119 [wild] ze swoich zasob\u00f3w. Za ka\u017cdy odrzucony \u017ceton dobierz 1 [card].",
       "Flavor text": "\u0141aci\u0144ska nazwa tej po\u0142udniowej mewy odnosi si\u0119 do dominikan\u00f3w, kt\u00f3rzy nosz\u0105 czarno-bia\u0142e habity.",
-      "Note": "Najpierw dobierz 1 kart\u0119 bonusow\u0105, a nast\u0119pnie zdecyduj, ile dodatkowych kart chcesz dobra\u0107, i odrzu\u0107 odpowiadaj\u0105c\u0105 temu ilo\u015b\u0107 po\u017cywienia. To decyzja jednorazowa.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {

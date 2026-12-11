@@ -4320,24 +4320,6 @@
       "Common name": "Pap\u016bga k\u0117ja",
       "Power text": "Paimkite 1 premijos kort\u0105. Galite i\u0161mesti bet kiek [wild], kad paimtum\u0117te tiek papildom\u0173 premijos kort\u0173. Pasilikite 1 i\u0161 paimt\u0173 kort\u0173, o likusias i\u0161meskite.",
       "Flavor text": "\u0160ios nykstan\u010dios pap\u016bgos buvo pasteb\u0117tos gaminant ir naudojant \u012frankius.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Dominikinis kiras",
-      "Power text": "I\u0161meskite bet kiek [wild], kad paimtum\u0117te tiek [card].",
-      "Flavor text": "\u0160io pietinio kiro lotyni\u0161kas pavadinimas nurodo dominikon\u0173 vienuolius, kurie vilki juodais ir baltais drabu\u017eiais.",
       "Note": "Pirmiausia paimkite 1 premijos kort\u0105, tada nuspr\u0119skite, kiek papildom\u0173 kort\u0173 norite paimti, ir i\u0161meskite atitinkam\u0105 kiek\u012f maisto. Tai yra vienkartinis sprendimas.",
       "Anatomist": null,
       "Cartographer": null,
@@ -4350,6 +4332,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Dominikinis kiras",
+      "Power text": "I\u0161meskite bet kiek [wild], kad paimtum\u0117te tiek [card].",
+      "Flavor text": "\u0160io pietinio kiro lotyni\u0161kas pavadinimas nurodo dominikon\u0173 vienuolius, kurie vilki juodais ir baltais drabu\u017eiais.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

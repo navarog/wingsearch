@@ -5547,24 +5547,6 @@
       "Common name": "Papagaio-da-nova-zel\u00e2ndia",
       "Power text": "Tira 1 carta de b\u00f3nus. Podes descartar qualquer n\u00famero de [wild] para tirar tantas cartas de b\u00f3nus adicionais. Fica com 1 das cartas que tiraste e descarta as restantes.",
       "Flavor text": "Estes papagaios amea\u00e7ados de extin\u00e7\u00e3o foram observados a fabricar e a usar ferramentas.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Gaivota-meridional",
-      "Power text": "Descarta qualquer n\u00famero de [wild] para tirar tantas [card].",
-      "Flavor text": "O nome latino desta gaivota do sul refere-se aos monges dominicanos, que usam h\u00e1bitos pretos e brancos.",
       "Note": "Primeiro tiras 1 carta de b\u00f3nus, depois decides quantas cartas adicionais queres tirar e descartas a quantidade correspondente de alimento. Esta \u00e9 uma decis\u00e3o \u00fanica.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5577,6 +5559,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Gaivota-meridional",
+      "Power text": "Descarta qualquer n\u00famero de [wild] para tirar tantas [card].",
+      "Flavor text": "O nome latino desta gaivota do sul refere-se aos monges dominicanos, que usam h\u00e1bitos pretos e brancos.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

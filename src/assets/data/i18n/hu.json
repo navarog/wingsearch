@@ -5540,24 +5540,6 @@
       "Common name": "Kea",
       "Power text": "H\u00fazz 1 b\u00f3nuszk\u00e1rty\u00e1t. B\u00e1rmennyi [wild]-ot eldobhatsz, hogy annyi tov\u00e1bbi b\u00f3nuszk\u00e1rty\u00e1t h\u00fazz. A h\u00fazott k\u00e1rty\u00e1k k\u00f6z\u00fcl tarts meg 1-et, a t\u00f6bbit dobd el.",
       "Flavor text": "Megfigyelt\u00e9k, hogy ezek a vesz\u00e9lyeztetett papag\u00e1jok eszk\u00f6z\u00f6ket k\u00e9sz\u00edtenek \u00e9s haszn\u00e1lnak.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "D\u00e9li sir\u00e1ly",
-      "Power text": "Dobj el b\u00e1rmennyi [wild]-ot, hogy annyi [card]-ot h\u00fazhass.",
-      "Flavor text": "Ennek a d\u00e9li sir\u00e1lynak a latin neve a fekete-feh\u00e9r k\u00f6penyt visel\u0151 domonkos szerzetesekre utal.",
       "Note": "El\u0151sz\u00f6r h\u00fazol 1 b\u00f3nuszk\u00e1rty\u00e1t, majd eld\u00f6nt\u00f6d, h\u00e1ny tov\u00e1bbi k\u00e1rty\u00e1t szeretn\u00e9l h\u00fazni, \u00e9s eldobsz ennek megfelel\u0151 mennyis\u00e9g\u0171 t\u00e1pl\u00e1l\u00e9kot. Ez egyszeri d\u00f6nt\u00e9s.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5570,6 +5552,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "D\u00e9li sir\u00e1ly",
+      "Power text": "Dobj el b\u00e1rmennyi [wild]-ot, hogy annyi [card]-ot h\u00fazhass.",
+      "Flavor text": "Ennek a d\u00e9li sir\u00e1lynak a latin neve a fekete-feh\u00e9r k\u00f6penyt visel\u0151 domonkos szerzetesekre utal.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

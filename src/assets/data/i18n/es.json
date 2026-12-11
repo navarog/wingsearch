@@ -4598,24 +4598,6 @@
       "Common name": "Kea",
       "Power text": "Roba 1 carta de bonificaci\u00f3n. Puedes descartar cualquier n\u00famero de [wild] para robar esa cantidad de cartas de bonificaci\u00f3n adicionales. Qu\u00e9date con 1 de las cartas que robaste y descarta el resto.",
       "Flavor text": "Estos loros en peligro de extinci\u00f3n han sido observados fabricando y usando herramientas.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Gaviota cocinera",
-      "Power text": "Descarta cualquier n\u00famero de [wild] para robar esa misma cantidad de [card].",
-      "Flavor text": "El nombre latino de esta gaviota del sur hace referencia a los monjes dominicos, que visten t\u00fanicas negras y blancas.",
       "Note": "Primero robas 1 carta de bonificaci\u00f3n, luego decides cu\u00e1ntas cartas adicionales quieres robar y descartas la cantidad correspondiente de alimento. Esta es una decisi\u00f3n \u00fanica.",
       "Anatomist": null,
       "Cartographer": null,
@@ -4628,6 +4610,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Gaviota cocinera",
+      "Power text": "Descarta cualquier n\u00famero de [wild] para robar esa misma cantidad de [card].",
+      "Flavor text": "El nombre latino de esta gaviota del sur hace referencia a los monjes dominicos, que visten t\u00fanicas negras y blancas.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

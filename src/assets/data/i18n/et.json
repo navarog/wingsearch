@@ -5493,24 +5493,6 @@
       "Common name": "Kea",
       "Power text": "T\u00f5mba 1 boonuskaart. V\u00f5id \u00e4ra visata \u00fcksk\u00f5ik millise arvu [wild], et t\u00f5mmata sama palju t\u00e4iendavaid boonuskaarte. J\u00e4ta alles 1 t\u00f5mmatud kaartidest ja viska \u00fclej\u00e4\u00e4nud \u00e4ra.",
       "Flavor text": "Neid ohustatud papagoisid on t\u00e4heldatud t\u00f6\u00f6riistu valmistamas ja kasutamas.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "L\u00f5unakajakas",
-      "Power text": "Viska \u00e4ra \u00fcksk\u00f5ik milline arv [wild], et t\u00f5mmata sama palju [card].",
-      "Flavor text": "Selle l\u00f5unapoolse kajaka ladinakeelne nimi viitab dominiiklastest mungadele, kes kannavad musti ja valgeid r\u00f5ivaid.",
       "Note": "Esmalt t\u00f5mbad 1 boonuskaardi, seej\u00e4rel otsustad, mitu t\u00e4iendavat kaarti soovid t\u00f5mmata, ja viskad \u00e4ra vastava arvu toitu. See on \u00fchekordne otsus.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5523,6 +5505,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "L\u00f5unakajakas",
+      "Power text": "Viska \u00e4ra \u00fcksk\u00f5ik milline arv [wild], et t\u00f5mmata sama palju [card].",
+      "Flavor text": "Selle l\u00f5unapoolse kajaka ladinakeelne nimi viitab dominiiklastest mungadele, kes kannavad musti ja valgeid r\u00f5ivaid.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

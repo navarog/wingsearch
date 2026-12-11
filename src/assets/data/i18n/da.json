@@ -4193,14 +4193,13 @@
       "Common name": "Tangm\u00e5ge",
       "Power text": "Smid et valgrit antal [wild] for at tr\u00e6kke lige s\u00e5 mange [card].",
       "Flavor text": "Denne sydlige m\u00e5ges latinske navn henviser til dominikanermunke, der b\u00e6rer sorte og hvide dragter.",
-      "Note": "Du tr\u00e6kker f\u00f8rst 1 bonuskort, og bestemmer derefter, hvor mange ekstra kort du vil tr\u00e6kke, og smider den tilsvarende m\u00e6ngde f\u00f8de. Dette er en engangsbeslutning.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {

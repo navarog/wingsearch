@@ -3929,17 +3929,6 @@
       "Common name": "Kea",
       "Power text": "Ziehe 1 Bonuskarte. Du darfst X [wild] abwerfen, um X weitere Bonuskarten zu ziehen. Behalte 1 der gezogenen Bonuskarten und wirf den Rest ab.",
       "Flavor text": "Diese bedrohten Papageien k\u00f6nnen Werkzeuge herstellen und benutzen.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Dominikanerm\u00f6we",
-      "Power text": "Wirf X [wild] ab, um X [card] zu ziehen.",
-      "Flavor text": "Der Name dieser M\u00f6we spielt auf die schwarz-wei\u00dfen Kutten der Dominikanerm\u00f6nche an.",
       "Note": "Du ziehst zuerst 1 Bonuskarte, dann entscheidest du, wie viele zus\u00e4tzliche Karten du ziehen m\u00f6chtest, und wirfst die entsprechende Menge Futter ab. Dies ist eine einmalige Entscheidung.",
       "Anatomist": null,
       "Cartographer": null,
@@ -3948,6 +3937,17 @@
       "m": [
         "Note"
       ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Dominikanerm\u00f6we",
+      "Power text": "Wirf X [wild] ab, um X [card] zu ziehen.",
+      "Flavor text": "Der Name dieser M\u00f6we spielt auf die schwarz-wei\u00dfen Kutten der Dominikanerm\u00f6nche an.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null
     },
     "300": {
       "English name": "Kerer\u016b",

@@ -5549,24 +5549,6 @@
       "Common name": "Kea",
       "Power text": "Trekk 1 bonuskort. Du kan forkaste et valgfritt antall [wild] for \u00e5 trekke like mange ekstra bonuskort. Behold 1 av kortene du trakk og forkast resten.",
       "Flavor text": "Disse truede papeg\u00f8yene har blitt observert n\u00e5r de lager og bruker verkt\u00f8y.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Tarem\u00e5ke",
-      "Power text": "Forkast et valgfritt antall [wild] for \u00e5 trekke like mange [card].",
-      "Flavor text": "Denne s\u00f8rlige m\u00e5kens latinske navn viser til dominikanermunkene, som b\u00e6rer svarte og hvite kapper.",
       "Note": "Du trekker f\u00f8rst 1 bonuskort, og bestemmer deretter hvor mange ekstra kort du vil trekke, og forkaster tilsvarende mengde mat. Dette er en engangsbeslutning.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5579,6 +5561,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Tarem\u00e5ke",
+      "Power text": "Forkast et valgfritt antall [wild] for \u00e5 trekke like mange [card].",
+      "Flavor text": "Denne s\u00f8rlige m\u00e5kens latinske navn viser til dominikanermunkene, som b\u00e6rer svarte og hvite kapper.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

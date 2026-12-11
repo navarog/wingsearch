@@ -4737,7 +4737,7 @@
       "Common name": "Kea",
       "Power text": "Izvuci 1 bonus kartu. Mo\u017ee\u0161 odbaciti bilo koji broj [wild] da izvu\u010de\u0161 toliko dodatnih bonus karata. Zadr\u017ei 1 od karata koje si izvukao, a ostale odbaci.",
       "Flavor text": "Ovi ugro\u017eeni papagaji su zabele\u017eeni kako prave i koriste alate.",
-      "Note": null,
+      "Note": "Prvo izvuci 1 bonus kartu, pa odlu\u010di koliko dodatnih karata \u017eeli\u0161 da izvu\u010de\u0161 i odbaci odgovaraju\u0107u koli\u010dinu hrane. Ovo je jednokratna odluka.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4747,7 +4747,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "299": {
@@ -4755,15 +4756,14 @@
       "Common name": null,
       "Power text": "Odbaci bilo koji broj [wild] da izvu\u010de\u0161 toliko [card].",
       "Flavor text": "Latinski naziv ovog ju\u017enog galeba odnosi se na dominikanske monahe, koji nose crno-bele haljine.",
-      "Note": "Prvo izvuci 1 bonus kartu, pa odlu\u010di koliko dodatnih karata \u017eeli\u0161 da izvu\u010de\u0161 i odbaci odgovaraju\u0107u koli\u010dinu hrane. Ovo je jednokratna odluka.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {
