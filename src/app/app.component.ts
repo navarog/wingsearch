@@ -14,6 +14,7 @@ import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { openPlateCredits } from './plates/plate-credits-dialog.component'
 import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
+import { rulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
 import { ViewAddressService } from './view-address.service'
 
@@ -81,6 +82,14 @@ export class AppComponent implements OnInit {
         this.count.page(pageKind(event.urlAfterRedirects))
         this.count.drawn(pageKind(event.urlAfterRedirects), cardNumber(event.urlAfterRedirects))
       })
+  }
+
+  /**
+   * Whether the site has the rules question page, and with it the link to it above the list. The
+   * link's component is also what opens the page, so without it nothing does.
+   */
+  get hasRulesPage(): boolean {
+    return rulesPage()
   }
 
   /** The puzzle's title: its name and the site's, and between them the words as the site's language has them. */

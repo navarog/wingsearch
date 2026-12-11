@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANALYTICS, test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
 import { fromOwnServer } from './own-server'
 import { device } from './analytics-stand-in'
@@ -54,6 +55,10 @@ const LIST_IN_ENGLISH = ['language-shown-en', 'view-list']
 const sent = (name: string, mark = '&b=153') => name.startsWith('/') ? `${VISITS}?p=${encodeURIComponent(name)}${mark}` : `${VISITS}?p=${name}&e=true${mark}`
 /** The requests that carry this name, in the order they were read. */
 const named = (told: Counted, name: string) => told.counts.filter(({ fields }) => fields.p === name)
+/** What the address of the rules question page is counted as: the page while the site has it (src/app/store/rules-page.ts), the list otherwise. */
+const RULES = RULES_PAGE ? 'rulings' : 'list'
+/** The links under the search panel: the puzzle's, and the rules question page's while the site has that page. */
+const LINKS = RULES_PAGE ? 2 : 1
 
 /** The sentence about Google Analytics in Birdle's two sheets, which they always had. */
 const BIRDLE_GOOGLE = /^If you accepted cookies, Google Analytics counts/
@@ -240,19 +245,22 @@ test.describe('what is sent', () => {
     await expect(page.getByRole('dialog')).toHaveCount(0)
 
     // The rules question page, a card opened from a result, and back to the question: the page and the card.
-    await page.getByRole('link', { name: /Rules question\?/ }).click()
-    const finder = page.getByRole('dialog', { name: 'Rules questions' })
-    await expect(finder).toBeVisible()
-    await expect.poll(told.plain).toEqual([visit, view('list'), view('card'), view('card'), view('card'), view('rulings')])
-    await finder.getByRole('textbox', { name: 'Ask a rules question' }).fill('brown-headed cowbird lay egg')
-    await finder.locator('.finder-results > .ruling').first().getByRole('heading').getByRole('link').first().click()
-    await expect(page).toHaveURL(/\/card\/\d+/)
-    await expect.poll(told.plain).toEqual([visit, view('list'), view('card'), view('card'), view('card'), view('rulings'), view('card')])
-    await page.goBack()
-    await expect(finder).toBeVisible()
-    await finder.getByRole('button', { name: 'Close', exact: true }).click()
-    await expect(finder).toHaveCount(0)
-    const soFar = [visit, view('list'), view('card'), view('card'), view('card'), view('rulings'), view('card'), view('list')]
+    // While the site has no such page (src/app/store/rules-page.ts) the walk goes on without it.
+    if (RULES_PAGE) {
+      await page.getByRole('link', { name: /Rules question\?/ }).click()
+      const finder = page.getByRole('dialog', { name: 'Rules questions' })
+      await expect(finder).toBeVisible()
+      await expect.poll(told.plain).toEqual([visit, view('list'), view('card'), view('card'), view('card'), view('rulings')])
+      await finder.getByRole('textbox', { name: 'Ask a rules question' }).fill('brown-headed cowbird lay egg')
+      await finder.locator('.finder-results > .ruling').first().getByRole('heading').getByRole('link').first().click()
+      await expect(page).toHaveURL(/\/card\/\d+/)
+      await expect.poll(told.plain).toEqual([visit, view('list'), view('card'), view('card'), view('card'), view('rulings'), view('card')])
+      await page.goBack()
+      await expect(finder).toBeVisible()
+      await finder.getByRole('button', { name: 'Close', exact: true }).click()
+      await expect(finder).toHaveCount(0)
+    }
+    const soFar = [visit, view('list'), view('card'), view('card'), view('card'), ...(RULES_PAGE ? [view('rulings'), view('card'), view('list')] : [])]
     await expect.poll(told.plain).toEqual(soFar)
 
     // Birdle and back.
@@ -272,11 +280,13 @@ test.describe('what is sent', () => {
     await settled(told)
     expect(told.plain()).toEqual([...soFar, puzzle, view('birdle'), view('list'), view('birdle')])
     // The controls that were pressed on the way, each once though two tiles were pressed: to the visits
-    // address. The link to a card under a result of the rules question page is one of them.
-    expect(told.controls()).toEqual(['card-opened-bird', 'rules-link', 'card-link', 'birdle-link'])
+    // address. While the site has the rules question page, the link to it and the link to a card
+    // under one of its results are two of them.
+    expect(told.controls()).toEqual(['card-opened-bird', ...(RULES_PAGE ? ['rules-link', 'card-link'] : []), 'birdle-link'])
     // And the screens that were drawn, each once however often: to the visits address too, and none to the views address.
-    expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', 'view-rulings'])
-    expect(told.cards().length, 'the cards whose pages were drawn, each by its own name').toBe(3)
+    expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', ...(RULES_PAGE ? ['view-rulings'] : [])])
+    // Two cards from the list, and with the rules question page the card of one of its results.
+    expect(told.cards().length, 'the cards whose pages were drawn, each by its own name').toBe(RULES_PAGE ? 3 : 2)
     expect(told.languages()).toEqual(['language-shown-en'])
     // Every request is a POST of the same make, the views to the views address, and none carries a referrer or a cookie.
     for (const count of told.counts) {
@@ -290,7 +300,7 @@ test.describe('what is sent', () => {
     await leave(told)
   })
 
-  for (const [path, kind] of [[`card/${OSPREY}`, 'card'], ['rulings', 'rulings'], ['birdle', 'birdle']] as const)
+  for (const [path, kind] of [[`card/${OSPREY}`, 'card'], ['rulings', RULES], ['birdle', 'birdle']] as const)
     test(`with a views address, a visit that begins at ${path} is the visit and one view of ${kind}`, async ({ browser, baseURL }) => {
       const told = await counted(browser, baseURL, { views: VIEWS, consent: 'denied' })
       // On Birdle its own line stands between the two, at the visits address.
@@ -419,8 +429,10 @@ test.describe(`the build as it is (${STATE})`, () => {
     const first = cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
     expect(first.number, 'the first tile is not the bird this test guesses on Birdle').not.toBe(OSPREY)
     await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
-    await page.getByRole('link', { name: /Rules question\?/ }).click()
-    await page.getByRole('dialog', { name: 'Rules questions' }).getByRole('button', { name: 'Close', exact: true }).click()
+    if (RULES_PAGE) {
+      await page.getByRole('link', { name: /Rules question\?/ }).click()
+      await page.getByRole('dialog', { name: 'Rules questions' }).getByRole('button', { name: 'Close', exact: true }).click()
+    }
     await page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true }).click()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
     await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
@@ -443,10 +455,12 @@ test.describe(`the build as it is (${STATE})`, () => {
     // The tile, the link to the rules question page and the link to Birdle are controls: each is
     // named when it is pressed, before the page it opens is counted. A screen says its name the
     // first time it is drawn: the card's page and the rules question page once each, the list at
-    // the load and not again, and Birdle never (its own line is that count).
+    // the load and not again, and Birdle never (its own line is that count). The link to the
+    // rules question page and that page's name are sent only while the site has the page
+    // (src/app/store/rules-page.ts): without it the walk goes on from the card to Birdle.
     const everything = [
       ...loads('list'), ...uses('card-opened-bird'), ...opens('card'), ...draws('card', first),
-      ...uses('rules-link'), ...opens('rulings'), ...draws('rulings'), ...opens('list'),
+      ...(RULES_PAGE ? [...uses('rules-link'), ...opens('rulings'), ...draws('rulings'), ...opens('list')] : []),
       ...uses('birdle-link'), ...opens('birdle', true),
       ...guesses(1, solved), ...(solved ? [] : ends('gave-up')), ...opens('list'), ...opens('birdle'),
     ]
@@ -461,7 +475,8 @@ test.describe(`the build as it is (${STATE})`, () => {
     // that say which one it was (the language, the card's own name) and among everything else.
     // A name that says which one waits for its turn behind the fixed names: with a views address,
     // where a card that is opened is a request more, the card's own name leaves after the name
-    // of the rules question page, which was drawn after the card's page.
+    // of the rules question page, which was drawn after the card's page (while the site has
+    // that page).
     const kind = (address: string) => {
       const name = new URL(address).searchParams.get('p')
       return isControl(name) ? 'control' : isView(name) ? 'screen' : isUse(name) ? 'which one' : 'other'
@@ -717,19 +732,20 @@ test.describe('what is never sent', () => {
     await expect.poll(told.cards, { timeout: 10_000 }).toEqual([`view-card-bird-${OSPREY}`])
 
     await page.goto(`./rulings?ask=${WORD}%20${WORD}&find=${WORD}#${WORD}`)
-    await expect(page.getByRole('dialog', { name: 'Rules questions' })).toBeVisible()
-    await expect.poll(told.plain).toEqual([visit, view('list'), visit, view('card'), visit, view('rulings')])
+    // The page while the site has it, and otherwise the list: the question is a visitor's words either way.
+    await expect(page.getByRole('dialog', { name: 'Rules questions' })).toHaveCount(RULES_PAGE ? 1 : 0)
+    await expect.poll(told.plain).toEqual([visit, view('list'), visit, view('card'), visit, view(RULES)])
 
     // An address the site has no page for is the list, and its path is a visitor's word too.
     await page.goto(`./${WORD}/${WORD}?${words}#${WORD}`)
     await expect(searchBox(page)).toHaveValue(WORD)
-    await expect.poll(told.plain).toEqual([visit, view('list'), visit, view('card'), visit, view('rulings'), visit, view('list')])
+    await expect.poll(told.plain).toEqual([visit, view('list'), visit, view('card'), visit, view(RULES), visit, view('list')])
 
     await page.goto(`./birdle?${words}#${WORD}`)
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
     await settled(told)
     expect(told.plain())
-      .toEqual([visit, view('list'), visit, view('card'), visit, view('rulings'), visit, view('list'), visit, puzzle, view('birdle')])
+      .toEqual([visit, view('list'), visit, view('card'), visit, view(RULES), visit, view('list'), visit, puzzle, view('birdle')])
 
     // The control: the word was in the address each time, and the tab's title names the card.
     expect(page.url()).toContain(WORD)
@@ -741,7 +757,8 @@ test.describe('what is never sent', () => {
     // Of the address the count is told which screen it opened, and for a card's the card's number,
     // read as a number the card data has. An address the site has no page for is the list.
     expect(told.cards()).toEqual([`view-card-bird-${OSPREY}`])
-    expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', 'view-rulings', 'view-list'])
+    // The address of the rules question page is that page's screen while the site has it, and the list's otherwise.
+    expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', `view-${RULES}`, 'view-list'])
     // A search that the address brings is no use of the search field.
     expect(told.controls()).toEqual([])
     expect(told.members()).toEqual([])
@@ -1200,7 +1217,7 @@ test.describe('the question on a first visit', () => {
           await page.evaluate(() => document.fonts.ready)
 
           const { tried, missed } = await pressesMissed(page, 'app-consent .choice, .list-links a')
-          expect(tried).toBe(4 * 3)
+          expect(tried).toBe((2 + LINKS) * 3)
           expect(missed).toEqual([])
           const box = await page.evaluate(() => {
             const card = document.querySelector('app-consent mat-card').getBoundingClientRect()
@@ -1251,7 +1268,7 @@ test.describe('with no visits address the question is the same box with the line
       expect(before.sideways, 'the page does not scroll sideways').toBe(0)
 
       const { tried, missed } = await pressesMissed(page, 'app-consent .choice, .list-links a')
-      expect(tried).toBe(4 * 3)
+      expect(tried).toBe((2 + LINKS) * 3)
       expect(missed).toEqual([])
       // Its three texts are held to the plain ground under them.
       const texts = await paintedTexts(page, { root: 'app-consent', mark: true })

@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { GUESS_LIMIT } from '../src/app/daily/daily-clues'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
@@ -920,7 +921,7 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await expect(question(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       const BOTH = 'app-consent button, .list-links a'
-      const all = { looked: [...ASKED, 'a.finder-link', 'a.daily-link'], missed: [] }
+      const all = { looked: [...ASKED, ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link'], missed: [] }
       /** Where a link and the question lie over each other, if they do anywhere: a tap at the middle of each can miss that. */
       const shared = () => page.evaluate(() => {
         const asked = document.querySelector('app-consent mat-card').getBoundingClientRect()
@@ -958,9 +959,11 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
   // the cards stay where they are at the answer (question-leaves.spec.ts reads every frame of
   // it). On a phone the two links do not fit side by side: they are two rows of 48px, the cards
   // start that much lower than without them, and move up at the answer by what the question took.
+  // While the site has no rules question page (src/app/store/rules-page.ts) the puzzle's link has
+  // the row alone, which is one row of 48px on a phone.
   for (const [width, height, phone] of ON_THE_LIST.filter(([wide]) => wide !== 960)) {
-    const cost = phone ? 'two rows' : 'no room'
-    test(`at ${width}x${height} the links to the rules question page and to the puzzle cost the cards ${cost}`, async (
+    const cost = phone ? (RULES_PAGE ? 'two rows' : 'one row') : 'no room'
+    test(`at ${width}x${height} the links between the search panel and the cards cost the cards ${cost}`, async (
       { page, isMobile },
     ) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
@@ -970,13 +973,13 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       const places = () => page.evaluate(() => {
         const top = (selector: string) => Math.round(document.querySelector(selector).getBoundingClientRect().top * 10) / 10
         const row = document.querySelector<HTMLElement>('.list-links')
-        const here = { rules: top('app-ruling-finder-link a'), puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile') }
+        const here = { rules: top('.list-links a'), puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile') }
         row.style.display = 'none'
         const without = top('.card-grid .card-tile')
         row.style.removeProperty('display')
         return { ...here, without }
       })
-      const rows = phone ? 96 : 0
+      const rows = phone ? (RULES_PAGE ? 96 : 48) : 0
 
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
@@ -993,6 +996,8 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
 
       const times = [['with the question unanswered', asked], ['once it is answered', answered], ['on a later visit', later]] as const
       for (const [when, at] of times) {
+        // Alone in its row the puzzle's link is the row's first link: there is no second link to stand under or beside.
+        if (!RULES_PAGE) break
         if (phone) expect(at.puzzle - at.rules, `the puzzle's link under the rules link, ${when}`).toBe(48)
         else expect(at.puzzle, `the two links in one row, ${when}`).toBe(at.rules)
       }
