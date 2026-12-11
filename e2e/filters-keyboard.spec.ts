@@ -123,9 +123,22 @@ async function visit(page: Page, baseURL: string, answered: boolean, at = './') 
 
 const focused = (target: Locator) => target.evaluate(el => el === document.activeElement)
 
+/**
+ * The bonus cards field opens its suggestions when the keyboard comes to it, and they hear a key only
+ * once they are drawn: a Tab that comes sooner leaves them open behind the keyboard, over the buttons
+ * under the field. So wherever the keyboard is on that field, the next key waits for them.
+ */
+async function suggestionsHear(page: Page) {
+  const suggesting = page.locator('mat-form-field.long-field input:focus')
+  if (await suggesting.count()) await expect(suggesting).toHaveAttribute('aria-expanded', 'true')
+}
+
 /** Tab, or Shift+Tab, until the keyboard is on `target`. No pointer and no script moves it. */
 async function tabTo(page: Page, target: Locator, key: 'Tab' | 'Shift+Tab' = 'Tab') {
-  for (let presses = 0; presses < 70 && !await focused(target); presses++) await page.keyboard.press(key)
+  for (let presses = 0; presses < 70 && !await focused(target); presses++) {
+    await page.keyboard.press(key)
+    await suggestionsHear(page)
+  }
   await expect(target, `reached with ${key}`).toBeFocused()
 }
 
@@ -171,7 +184,10 @@ for (const { name, answered } of VISITS) {
         const all = controls(page)
         await expect(all[0].at).toBeFocused()
         for (const [index, { name: what, at, state, within }] of all.entries()) {
-          if (index) await page.keyboard.press('Tab')
+          if (index) {
+            await suggestionsHear(page)
+            await page.keyboard.press('Tab')
+          }
           // Found by its role and its name, which is what a screen reader says of it.
           await expect(at, `${what} is one control, with a role and a name`).toHaveCount(1)
           await expect(at, `${what} is stop ${index + 1} of Tab`).toBeFocused()
@@ -580,6 +596,8 @@ for (const { name, answered } of VISITS) {
         if (card) {
           await page.keyboard.type(card.slice(0, 7))
           await expect(page.getByRole('option')).toHaveCount(1)
+          // Enter chooses the marked card, and the one suggestion is marked a moment after it is drawn.
+          await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
           await page.keyboard.press('Enter')
           await expect(chosen).toHaveText(new RegExp(card))
           await expect(page).toHaveURL(/[?&]bonus=\d+/)
@@ -588,7 +606,9 @@ for (const { name, answered } of VISITS) {
           await page.keyboard.type(text)
           await expect(bonusField(page)).toHaveValue(text)
         }
-        // The cross is the next stop.
+        // The cross is the next stop. It is drawn in the pass after the card was chosen or the text typed,
+        // and Tab waits for it: sooner, the keyboard goes past where the cross will stand.
+        await expect(cross).toBeVisible()
         await page.keyboard.press('Tab')
         await expect(cross).toBeFocused()
         const before = await entries()
@@ -677,7 +697,10 @@ for (const { name, answered } of VISITS) {
           const walked = first ? all.slice(0, nests) : all.slice(nests)
           await tabTo(page, walked[0].at)
           for (const [index, { name: what, at, field }] of walked.entries()) {
-            if (index) await page.keyboard.press('Tab')
+            if (index) {
+              await suggestionsHear(page)
+              await page.keyboard.press('Tab')
+            }
             await expect(at).toBeFocused()
             const { strong, sides, box } = await ringOf(page, at)
 
@@ -718,7 +741,9 @@ for (const { name, answered } of VISITS) {
       // The list still opens on an option, in Material's shade: that is not the keyboard's place.
       await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
       expect(await ringedOptions(page), 'the expansions, opened by a press').toEqual([])
-      // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes.
+      // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes,
+      // once the layer is there to take it.
+      await expect(page.locator('.cdk-overlay-backdrop-showing')).toBeVisible()
       await page.mouse.click(2, 2)
       await expect(expansions).toHaveAttribute('aria-expanded', 'false')
 
@@ -727,6 +752,7 @@ for (const { name, answered } of VISITS) {
       await expect(displays).toHaveAttribute('aria-expanded', 'true')
       await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
       expect(await ringedOptions(page), 'the bird displays, opened by a press').toEqual([])
+      await expect(page.locator('.cdk-overlay-backdrop-showing')).toBeVisible()
       await page.mouse.click(2, 2)
       await expect(displays).toHaveAttribute('aria-expanded', 'false')
 
