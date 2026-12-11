@@ -6863,6 +6863,12 @@
     },
     "What is counted": {
       "Translated": "O que \u00e9 contado"
+    },
+    "All texts in this language as a spreadsheet": {
+      "Translated": null
+    },
+    "The spreadsheet could not be fetched.": {
+      "Translated": null
     }
   },
   "parameters": {

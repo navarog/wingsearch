@@ -6,8 +6,14 @@
 
 .translated {
     max-width: 38em;
-    margin: 0 auto 1em;
+    margin: 0 auto;
     text-wrap: balance;
+}
+
+// The line under the sentence, which ends the paragraph the sentence begins.
+.all-texts {
+    max-width: 38em;
+    margin: 0 auto 1em;
 }
 
 // The mark of a card's note, as a letter of the sentence.
