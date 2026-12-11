@@ -24,7 +24,7 @@
       "Common name": "Amerikaavosett",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00ablegg egg\u00bb, legg 1 [egg] p\u00e5 en annen fugl med et [ground]-rede.",
       "Flavor text": "Amerikaavosetter bygger egne reder, men de parasitterer ogs\u00e5 andre fuglers reder.",
-      "Note": "Disse fuglene er alle nestparasitter i naturen: de legger egg i andre fugler sine reder. Kuspurver bygger ikke engang sine egne reder.<br>N\u00e5r en annen spiller bruker [grassland]-handlingen for \u00e5 legge egg, kan du legge 1 egg. Du kan gj\u00f8re dette bare \u00e9n gang mellom dine turer, uansett hvor mange andre spillere som legger egg. Kuspurven kan legge egg p\u00e5 stjernereder.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -415,7 +414,7 @@
       "Common name": "H\u00f8vdingugle",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 75 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "H\u00f8vdinguglens gjennomtrengende rop h\u00f8res ut som \u00abHvem lager mat til deg?\u00bb",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -425,8 +424,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -434,7 +432,7 @@
       "Common name": "Islandsand",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00ablegg egg\u00bb, legg 1 [egg] p\u00e5 en annen fugl med et [cavity]-rede.",
       "Flavor text": "Disse andene legger eggene sine i redet til hvilken som helst and som hekker i hulreder.",
-      "Note": "Disse fuglene er alle nestparasitter i naturen: de legger egg i andre fugler sine reder. Kuspurver bygger ikke engang sine egne reder.<br>N\u00e5r en annen spiller bruker [grassland]-handlingen for \u00e5 legge egg, kan du legge 1 egg. Du kan gj\u00f8re dette bare \u00e9n gang mellom dine turer, uansett hvor mange andre spillere som legger egg. Kuspurven kan legge egg p\u00e5 stjernereder.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -444,8 +442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -491,7 +488,7 @@
       "Common name": "Langhalesmett",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Disse gjerdesmettene har i stor grad forsvunnet fra den \u00f8stlige delen av utbredelsesomr\u00e5det sitt p\u00e5 grunn av rovdyr som plyndrer reirene.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -501,8 +498,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -754,7 +750,7 @@
       "Common name": "Bl\u00e5tykknebb",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Kjernebitere foretrekker s\u00e6rlig tette slyngplanter og buskete omr\u00e5der i skogkanter.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -764,8 +760,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -920,7 +915,7 @@
       "Common name": "Bredvingev\u00e5k",
       "Power text": "Kast alle terninger som ikke er i fuglemateren. Hvis noen er [rodent], lagre 1 [rodent] fra forr\u00e5det p\u00e5 denne fuglen.",
       "Flavor text": "Denne hauken sees oftere under trekket enn n\u00e5r den er inne i skogens indre.",
-      "Note": null,
+      "Note": "Fugler som spiser gnagere eller fisk, kaster alle terninger som ikke er i fuglemateren. (Merk at du aldri kaster mer enn 4 terninger, fordi fuglemateren m\u00e5 tilbakestilles umiddelbart n\u00e5r alle 5 terninger er ute av den.) Kast terningene p\u00e5 bordet; de legges ikke tilbake i fuglemateren. Hvis en eller flere terninger viser den angitte typen, ta h\u00f8yst 1 brikke av den typen fra forr\u00e5det og lagre den p\u00e5 kortet ditt (se \u00ab\u00c5 lagre mat\u00bb). Hver brikke p\u00e5 et fuglekort er verdt 1 poeng ved spillslutt.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -930,7 +925,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -938,7 +934,7 @@
       "Common name": "Bronsetrupial",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00ablegg egg\u00bb, legg 1 [egg] p\u00e5 en fugl med et [bowl]-rede.",
       "Flavor text": "Kuspurver legger eggene sine i andre fuglers reder og knuser eller dytter ofte vertsfuglens egg ut.",
-      "Note": "Disse fuglene er alle nestparasitter i naturen: de legger egg i andre fugler sine reder. Kuspurver bygger ikke engang sine egne reder.<br>N\u00e5r en annen spiller bruker [grassland]-handlingen for \u00e5 legge egg, kan du legge 1 egg. Du kan gj\u00f8re dette bare \u00e9n gang mellom dine turer, uansett hvor mange andre spillere som legger egg. Kuspurven kan legge egg p\u00e5 stjernereder.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -948,8 +944,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -975,7 +970,7 @@
       "Common name": "Brunhodetrupial",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00ablegg egg\u00bb, legg 1 [egg] p\u00e5 en fugl med et [bowl]-rede.",
       "Flavor text": "Kuspurver lager ikke reder; de legger eggene sine i andre fuglers reder.",
-      "Note": "Disse fuglene er alle nestparasitter i naturen: de legger egg i andre fugler sine reder. Kuspurver bygger ikke engang sine egne reder.<br>N\u00e5r en annen spiller bruker [grassland]-handlingen for \u00e5 legge egg, kan du legge 1 egg. Du kan gj\u00f8re dette bare \u00e9n gang mellom dine turer, uansett hvor mange andre spillere som legger egg. Kuspurven kan legge egg p\u00e5 stjernereder.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -985,8 +980,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1107,7 +1101,7 @@
       "Common name": "Kanvasand",
       "Power text": "Alle spillere trekker 1 [card] fra kortstokken.",
       "Flavor text": "Den raskeste registrerte kanvasanden fl\u00f8y 116 kilometer i timen.",
-      "Note": null,
+      "Note": "Trekk med klokken, med start hos den aktive spilleren.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1117,7 +1111,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1313,7 +1308,7 @@
       "Common name": "Skorsteinsseiler",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Disse fuglene har tilpasset seg til \u00e5 hekke i piper i stedet for i hule tr\u00e6r.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1323,8 +1318,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1388,7 +1382,7 @@
       "Common name": "Svartmeis",
       "Power text": "F\u00e5 1 [seed] fra forr\u00e5det og lagre den p\u00e5 dette kortet. N\u00e5r som helst kan du bruke [seed] lagret p\u00e5 dette kortet.",
       "Flavor text": "Svartmeiser lagrer granfr\u00f8 (og noen ganger sm\u00e5dyr) til vinteren.",
-      "Note": "[seed] lagret p\u00e5 disse fuglene regnes ikke som en del av forr\u00e5det ditt ved poengsetting av rundem\u00e5l, selv om de kan brukes til \u00e5 spille flere fugler.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1398,8 +1392,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1559,7 +1552,7 @@
       "Common name": "Dvergr\u00f8rdrum",
       "Power text": "F\u00e5 1 [card] med forsiden opp som kan leve i [grassland].",
       "Flavor text": "Med bare 38 cm h\u00f8yde er dette en av de minste hegrene.",
-      "Note": "Hvis ingen med [card] i det habitatet er tilgjengelig, f\u00e5r du ingenting.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1569,8 +1562,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1635,7 +1627,7 @@
       "Common name": "Nordnatthauk",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Nattravner er skumringsaktive og jakter p\u00e5 flygende insekter ved daggry og skumring.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1645,8 +1637,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1746,7 +1737,7 @@
       "Common name": "Trostehauk",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 75 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Trostehauker jakter sv\u00e6rt snikende p\u00e5 skogsfugler og pattedyr.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1756,8 +1747,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2008,7 +1998,7 @@
       "Common name": "Pirol",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00abf\u00e5 mat\u00bb, f\u00e5 1 [invertebrate] eller [fruit] fra fuglemateren ved slutten av deres tur.",
       "Flavor text": "Denne fuglen bygger et koppformet rede som henger under en gren h\u00f8yt oppe i et tre.",
-      "Note": "Hvis alle terninger i fuglemateren viser samme side, kan du tilbakestille den f\u00f8r du f\u00e5r den bestemte mattypen. Hvis fuglemateren ikke inneholder noen av den bestemte mattypen, f\u00e5r du ingenting.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2018,8 +2008,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2159,7 +2148,7 @@
       "Common name": "Pilfink",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00abf\u00e5 mat\u00bb, f\u00e5 1 [seed] fra fuglemateren ved slutten av deres tur.",
       "Flavor text": "En tradisjonell japansk dans ble inspirert av pilfinkens fladdrende bevegelser.",
-      "Note": "Hvis alle terninger i fuglemateren viser samme side, kan du tilbakestille den f\u00f8r du f\u00e5r den bestemte mattypen. Hvis fuglemateren ikke inneholder noen av den bestemte mattypen, f\u00e5r du ingenting.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2169,8 +2158,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2386,7 +2374,7 @@
       "Common name": "Konge\u00f8rn",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 100 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Konge\u00f8rn spiser for det meste byttedyr p\u00e5 st\u00f8rrelse med kaniner, men kan angripe husdyr og fugler.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2396,8 +2384,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2423,7 +2410,7 @@
       "Common name": "Kattespottefugl",
       "Power text": "Gjenta en brun evne p\u00e5 en annen fugl i dette habitatet.",
       "Flavor text": "Kattefugler etterligner andre fugler, og de har ogs\u00e5 et rop som h\u00f8res ut som en mjauende katt.",
-      "Note": "Noen f\u00e5 fugler kan gjenta en annen fugls brune evne. Fuglen som gjentas m\u00e5 v\u00e6re i samme habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2433,8 +2420,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2517,7 +2503,7 @@
       "Common name": "Amerikahubro",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 100 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Disse sterke uglene kan drepe store byttedyr, blant annet skunker, katter og hunder.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2527,8 +2513,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2592,7 +2577,7 @@
       "Common name": "Storl\u00f8pegj\u00f8k",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 50 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Veil\u00f8pere flyr sjelden, men de kan hoppe opp for \u00e5 snappe byttet ut av luften.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2602,8 +2587,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2983,7 +2967,7 @@
       "Common name": "Gr\u00e5brynspurv",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Thomas Lincoln samlet inn denne spurven i Canada sammen med John James Audubon.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2993,8 +2977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3319,7 +3302,7 @@
       "Common name": "M\u00f8rkmyrhauk",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 75 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "M\u00f8rkmyrhauker flyr lavt over myrer og gressletter p\u00e5 jakt etter byttedyr.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3329,8 +3312,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3338,7 +3320,7 @@
       "Common name": "Sangspottefugl",
       "Power text": "Gjenta en brun evne p\u00e5 en annen fugl i dette habitatet.",
       "Flavor text": "En hannlig spottefugl kan l\u00e6re seg rundt 200 sanger i l\u00f8pet av livet.",
-      "Note": "Noen f\u00e5 fugler kan gjenta en annen fugls brune evne. Fuglen som gjentas m\u00e5 v\u00e6re i samme habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3348,8 +3330,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3450,7 +3431,7 @@
       "Common name": "Vandrefalk",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 100 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Ved \u00e5 dykke for \u00e5 angripe kan vandrefalken n\u00e5 hastigheter p\u00e5 opptil 320 kilometer i timen.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3460,8 +3441,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3694,7 +3674,7 @@
       "Common name": "Siland",
       "Power text": "Trekk 2 [card]. Hvis du gj\u00f8r det, forkast 1 [card] fra h\u00e5nden din ved slutten av turen din.",
       "Flavor text": "En r\u00f8dbrystet siland ble registrert med en flyvehastighet p\u00e5 160 kilometer i timen, den raskeste av alle ender.",
-      "Note": null,
+      "Note": "Denne evnen legger til kort i v\u00e5tmarkens handling for \u00e5 trekke kort, men den har en kostnad. Neste spiller kan starte sin tur mens du bestemmer hvilke kort du skal forkaste.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3704,7 +3684,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3806,7 +3787,7 @@
       "Common name": "R\u00f8dvingev\u00e5k",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 75 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Disse haukene jakter fra en sittepinne og sl\u00e5r ned n\u00e5r byttet er i n\u00e6rheten.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3816,8 +3797,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3825,7 +3805,7 @@
       "Common name": "R\u00f8dhalev\u00e5k",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 75 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Filmer bruker nesten alltid r\u00f8dhalev\u00e5kens rop for enhver rovfugl.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3835,8 +3815,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4181,7 +4160,7 @@
       "Common name": "Sangspurv",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "N\u00e5r det er rikelig med ressurser, kan sangspurver oppdra fire kull egg i l\u00f8pet av ett \u00e5r.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4191,8 +4170,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4275,7 +4253,7 @@
       "Common name": "Topphegre",
       "Power text": "F\u00e5 1 [card] med forsiden opp som kan leve i [wetland].",
       "Flavor text": "Under parringsoppvisninger reiser hannlige topphegrer sine lange, prangende fj\u00e6rbusker.",
-      "Note": "Hvis ingen med [card] i det habitatet er tilgjengelig, f\u00e5r du ingenting.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4285,8 +4263,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4313,7 +4290,7 @@
       "Common name": "Pr\u00e6riev\u00e5k",
       "Power text": "Se p\u00e5 et [card] fra kortstokken. Hvis mindre enn 75 cm, legg det under denne fuglen. Hvis ikke, forkast det.",
       "Flavor text": "Disse haukene gir ungene sm\u00e5 pattedyr og fugler, men voksne spiser for det meste insekter.",
-      "Note": "Disse fuglene spiser andre fugler. Se p\u00e5 vingespennet til det \u00f8verste kortet i kortstokken og sammenlign det med jaktevnen deres.<br>Hvis vingespennet til det \u00f8verste kortet i kortstokken er mindre enn fuglens jaktevne, legg det kortet under for \u00e5 vise at rovfuglen din jaktet vellykket. Hvert kort som er lagt under, er verdt 1 poeng ved spillslutt.<br>Hvis vingespennet til det \u00f8verste kortet er lik eller st\u00f8rre enn rovfuglens evne, forkast kortet i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4323,8 +4300,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4573,7 +4549,7 @@
       "Common name": "Hvitkronespurv",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Disse spurvene trives i buskomr\u00e5der i mange habitater, fra tundra til \u00f8rken.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4583,8 +4559,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4796,7 +4771,7 @@
       "Common name": "Gulnebbgj\u00f8k",
       "Power text": "N\u00e5r en annen spiller tar handlingen \u00ablegg egg\u00bb, legg 1 [egg] p\u00e5 en fugl med et [bowl]-rede.",
       "Flavor text": "Gulnebbgj\u00f8ker legger eggene sine i andre fuglers reder n\u00e5r maten er rikelig.",
-      "Note": "Disse fuglene er alle nestparasitter i naturen: de legger egg i andre fugler sine reder. Kuspurver bygger ikke engang sine egne reder.<br>N\u00e5r en annen spiller bruker [grassland]-handlingen for \u00e5 legge egg, kan du legge 1 egg. Du kan gj\u00f8re dette bare \u00e9n gang mellom dine turer, uansett hvor mange andre spillere som legger egg. Kuspurven kan legge egg p\u00e5 stjernereder.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4806,8 +4781,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4815,7 +4789,7 @@
       "Common name": "Gulbrystparula",
       "Power text": "Hvis denne fuglen er til h\u00f8yre for alle andre fugler i sitt habitat, flytt den til et annet habitat.",
       "Flavor text": "Fordi disse fuglene liker tett kratt, blir de oftere h\u00f8rt enn sett.",
-      "Note": "Disse fuglene kan alle leve i flere habitater, og evnen deres er \u00e5 flytte fra habitat til habitat \u2013 men bare hvis de er den siste fuglen i den raden. (De kan v\u00e6re i en hvilken som helst kolonne.) Dette kan v\u00e6re kraftig for \u00e5 \u00f8ke evnene dine i flere habitater, og for \u00e5 telle poeng p\u00e5 rundem\u00e5l. Pass p\u00e5 at du ikke spiller en annen fugl til h\u00f8yre for et av disse kortene, ellers kan du ikke bruke evnen!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4825,8 +4799,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5311,7 +5284,7 @@
       "Common name": "Emu",
       "Power text": "F\u00e5 alle [seed] som er i fuglemateren. Behold halvparten (avrundet opp), og velg deretter hvordan du fordeler resten mellom de andre spillerne.",
       "Flavor text": "Noen urfolkskulturer ser en emu i skyene i Melkeveien \u2013 den dukker opp i hekketiden.",
-      "Note": "Ikke forkast noen fr\u00f8brikker; de m\u00e5 deles ut til andre spillere.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5321,8 +5294,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5549,7 +5521,7 @@
       "Common name": "Kea",
       "Power text": "Trekk 1 bonuskort. Du kan forkaste et valgfritt antall [wild] for \u00e5 trekke like mange ekstra bonuskort. Behold 1 av kortene du trakk og forkast resten.",
       "Flavor text": "Disse truede papeg\u00f8yene har blitt observert n\u00e5r de lager og bruker verkt\u00f8y.",
-      "Note": "Du trekker f\u00f8rst 1 bonuskort, og bestemmer deretter hvor mange ekstra kort du vil trekke, og forkaster tilsvarende mengde mat. Dette er en engangsbeslutning.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5559,8 +5531,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5807,7 +5778,7 @@
       "Common name": "Maskevipe",
       "Power text": "Tilbakestill fuglemateren, og f\u00e5 deretter 1 av hver type mat som finnes i fuglemateren.",
       "Flavor text": "Disse fuglene forsvarer reirene sine med h\u00f8ylydte rop og angrep i dykk ved hjelp av sporene p\u00e5 vingene.",
-      "Note": "For terninger som viser to typer mat, kan du f\u00e5 begge typene. Men denne fuglens evne lar deg f\u00e5 h\u00f8yst 1 brikke av hver mattype. Fjern hver terning fra fuglemateren n\u00e5r du f\u00e5r mat.<br><br>Mens denne evnen l\u00f8ses, kast terningene bare \u00e9n gang i begynnelsen. Hvis terningene som er igjen i fuglemateren, etter at du har f\u00e5tt mat med denne fuglens evne, viser bare \u00e9n side, kan du ikke kaste dem p\u00e5 nytt som en del av handlingen til Maskevipe.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5817,8 +5788,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6336,7 +6306,7 @@
       "Common name": "Toflikkasuar",
       "Power text": "Forkast en fugl fra [forest] og sett denne fuglen p\u00e5 dens plass (ikke betal eggkostnad). Hvis du gj\u00f8r det, legg 4 [egg] p\u00e5 denne fuglen og f\u00e5 2 [fruit] fra forr\u00e5det.",
       "Flavor text": "Disse aggressive fuglene er viktige for \u00e5 spre fr\u00f8ene fra store frukter i regnskogen.",
-      "Note": "Du m\u00e5 betale matkostnaden for cassowary, men ikke eggkostnaden. Du kan spille cassowary p\u00e5 en tom plass, men da m\u00e5 du betale eggkostnaden, og du legger ikke egg eller f\u00e5r frukt.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6346,8 +6316,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7810,7 +7779,7 @@
       "Common name": "Neshornlunde",
       "Power text": "Kast hvilke som helst 2 [die]. Hvis du kaster minst 1 [fish], lagre 1 [fish] fra forr\u00e5det p\u00e5 denne fuglen. Alle spillere kan forkaste 1 [card] fra h\u00e5nden sin for \u00e5 f\u00e5 1 [fish] fra forr\u00e5det.",
       "Flavor text": "Til hekkesesongen utvikler disse flokkjagende fuglene en hornlignende struktur over nebbet.",
-      "Note": "N\u00e5r du kaster 2 terninger, lagrer du bare 1 [fish], selv om begge terningene viser [fish].<br>Den andre halvdelen av disse evnene er uavhengig av den f\u00f8rste: Alle spillere kan forkaste en for \u00e5 f\u00e5 en mat, uansett om terningkastet lyktes. Du er alltid inkludert i \u00aballe spillere\u00bb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7820,8 +7789,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -8071,7 +8039,7 @@
       "Common name": "Singaleserfroskemunn",
       "Power text": "Kast hvilken som helst 1 [die]. Hvis du kaster en [invertebrate], lagre 1 [invertebrate] fra forr\u00e5det p\u00e5 denne fuglen. Alle spillere kan forkaste 1 [card] fra h\u00e5nden sin for \u00e5 f\u00e5 1 [invertebrate] fra forr\u00e5det.",
       "Flavor text": "Som ugler jakter froskemunner om natten, men de fanger byttet med nebbet, ikke med f\u00f8ttene.",
-      "Note": "\u00c5 kaste siden ([invertebrate]/[seed]) regnes som \u00e5 kaste en [invertebrate].<br>Den andre halvdelen av disse evnene er uavhengig av den f\u00f8rste: Alle spillere kan forkaste en for \u00e5 f\u00e5 en mat, uansett om terningkastet lyktes. Du er alltid inkludert i \u00aballe spillere\u00bb.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -8081,8 +8049,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8147,7 +8114,7 @@
       "Common name": "Talassinfluesnapper",
       "Power text": "Hvis du har f\u00e5tt en [invertebrate] fra fuglemateren p\u00e5 denne turen, f\u00e5 1 [fruit] fra forr\u00e5det.",
       "Flavor text": "Fargen verditer er en intens bl\u00e5 farge laget ved \u00e5 tilsette kritt eller slemmekritt til en l\u00f8sning av kobbernitrat.",
-      "Note": "Du kan bruke denne evnen p\u00e5 [invertebrate] som du f\u00e5r f\u00f8r eller etter at du aktiverer Talassinfluesnapper. Du kan imidlertid bruke evnen bare \u00e9n gang per tur \u2013 du f\u00e5r bare 1 [fruit] uansett hvor mange du fikk.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8157,8 +8124,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8299,7 +8265,7 @@
       "Common name": "Sebradue",
       "Power text": "Alle spillere kan forkaste 1 [seed] fra sitt forr\u00e5d for \u00e5 legge 1 [egg].",
       "Flavor text": "Denne fuglen er godt kamuflert n\u00e5r den s\u00f8ker mat p\u00e5 \u00e5pen bakke.",
-      "Note": "Hvis du forkaster et [seed], kan du legge [egg] p\u00e5 en hvilken som helst fugl, ikke n\u00f8dvendigvis p\u00e5 selve Sebradue.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8309,8 +8275,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

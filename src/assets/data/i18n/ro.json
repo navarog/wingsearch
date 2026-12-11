@@ -24,15 +24,14 @@
       "Common name": null,
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201edepune ou\u0103\u201d, depune 1 [egg] pe o alt\u0103 pas\u0103re cu cuib [ground].",
       "Flavor text": "Avocetele americane \u00ee\u0219i construiesc propriile cuiburi, dar paraziteaz\u0103 \u0219i cuiburile altor p\u0103s\u0103ri.",
-      "Note": "Aceste p\u0103s\u0103ri sunt toate parazi\u021bi de cuib \u00een natur\u0103: depun ou\u0103 \u00een cuiburile altor p\u0103s\u0103ri. Cowbird-ii nu \u00ee\u0219i construiesc nici m\u0103car propriile cuiburi.<br>C\u00e2nd un alt juc\u0103tor folose\u0219te ac\u021biunea [grassland] pentru a depune ou\u0103, po\u021bi depune 1 ou. Po\u021bi face acest lucru doar o dat\u0103 \u00eentre turele tale, indiferent c\u00e2\u021bi al\u021bi juc\u0103tori depun ou\u0103. Cowbird-ul poate depune ou\u0103 pe cuiburi stea.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -376,15 +375,14 @@
       "Common name": null,
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 75cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Strig\u0103tul b\u00e2ntuitor al bufni\u021bei cu dungi sun\u0103 ca \u201eCine g\u0103te\u0219te pentru tine?\u201d",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -392,7 +390,7 @@
       "Common name": "Ra\u021b\u0103 sun\u0103toare islandez\u0103",
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201edepune ou\u0103\u201d, depune 1 [egg] pe o alt\u0103 pas\u0103re cu cuib [cavity].",
       "Flavor text": "Aceste ra\u021be \u00ee\u0219i depun ou\u0103le \u00een cuibul oric\u0103rei ra\u021be cu cuib \u00een scorbur\u0103.",
-      "Note": "Aceste p\u0103s\u0103ri sunt toate parazi\u021bi de cuib \u00een natur\u0103: depun ou\u0103 \u00een cuiburile altor p\u0103s\u0103ri. Cowbird-ii nu \u00ee\u0219i construiesc nici m\u0103car propriile cuiburi.<br>C\u00e2nd un alt juc\u0103tor folose\u0219te ac\u021biunea [grassland] pentru a depune ou\u0103, po\u021bi depune 1 ou. Po\u021bi face acest lucru doar o dat\u0103 \u00eentre turele tale, indiferent c\u00e2\u021bi al\u021bi juc\u0103tori depun ou\u0103. Cowbird-ul poate depune ou\u0103 pe cuiburi stea.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -402,8 +400,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -443,15 +440,14 @@
       "Common name": null,
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Ace\u0219ti p\u0103n\u021b\u0103ru\u0219i au disp\u0103rut \u00een mare parte din partea estic\u0103 a arealului lor, din cauza pr\u0103d\u0103rii cuiburilor.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -682,7 +678,7 @@
       "Common name": "Botgros albastru",
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Ciocogro\u0219ii prefer\u0103 \u00een special liane \u00eencurcate \u0219i zone arbustive de la marginea p\u0103durilor.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -692,8 +688,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -836,14 +831,15 @@
       "Common name": null,
       "Power text": "Arunc\u0103 toate zarurile care nu sunt \u00een hr\u0103nitoare. Dac\u0103 vreunul este [rodent], depoziteaz\u0103 pe aceast\u0103 pas\u0103re 1 [rodent] din rezerv\u0103.",
       "Flavor text": "Acest uliu este v\u0103zut mai des \u00een timpul migra\u021biei dec\u00e2t atunci c\u00e2nd se afl\u0103 \u00een interiorul p\u0103durii.",
-      "Note": null,
+      "Note": "P\u0103s\u0103rile care m\u0103n\u00e2nc\u0103 roz\u0103toare sau pe\u0219ti arunc\u0103 toate zarurile care nu se afl\u0103 \u00een hr\u0103nitoare. (Re\u021bine c\u0103 nu vei arunca niciodat\u0103 mai mult de 4 zaruri, deoarece c\u00e2nd toate cele 5 zaruri sunt \u00een afara hr\u0103nitoarei, aceasta trebuie resetat\u0103 imediat.) Arunc\u0103 zarurile pe mas\u0103; ele nu se \u00eentorc \u00een hr\u0103nitoare. Dac\u0103 unul sau mai multe zaruri arat\u0103 tipul specificat, ia cel mult 1 jeton de acel tip din rezerv\u0103 \u0219i depoziteaz\u0103-l pe cartea ta (vezi \u201eDepozitarea hranei\u201d). Fiecare jeton de pe o carte de pas\u0103re valoreaz\u0103 1 punct la finalul jocului.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -851,15 +847,14 @@
       "Common name": null,
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201edepune ou\u0103\u201d, depune 1 [egg] pe o pas\u0103re cu cuib [bowl].",
       "Flavor text": "P\u0103s\u0103rile-vac\u0103 \u00ee\u0219i depun ou\u0103le \u00een cuiburile altor p\u0103s\u0103ri \u0219i adesea sparg sau \u00eemping afar\u0103 ou\u0103le p\u0103s\u0103rii gazd\u0103.",
-      "Note": "Aceste p\u0103s\u0103ri sunt toate parazi\u021bi de cuib \u00een natur\u0103: depun ou\u0103 \u00een cuiburile altor p\u0103s\u0103ri. Cowbird-ii nu \u00ee\u0219i construiesc nici m\u0103car propriile cuiburi.<br>C\u00e2nd un alt juc\u0103tor folose\u0219te ac\u021biunea [grassland] pentru a depune ou\u0103, po\u021bi depune 1 ou. Po\u021bi face acest lucru doar o dat\u0103 \u00eentre turele tale, indiferent c\u00e2\u021bi al\u021bi juc\u0103tori depun ou\u0103. Cowbird-ul poate depune ou\u0103 pe cuiburi stea.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -885,15 +880,14 @@
       "Common name": null,
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201edepune ou\u0103\u201d, depune 1 [egg] pe o pas\u0103re cu cuib [bowl].",
       "Flavor text": "P\u0103s\u0103rile-vac\u0103 nu \u00ee\u0219i fac cuiburi; \u00ee\u0219i depun ou\u0103le \u00een cuiburile altor p\u0103s\u0103ri.",
-      "Note": "Aceste p\u0103s\u0103ri sunt toate parazi\u021bi de cuib \u00een natur\u0103: depun ou\u0103 \u00een cuiburile altor p\u0103s\u0103ri. Cowbird-ii nu \u00ee\u0219i construiesc nici m\u0103car propriile cuiburi.<br>C\u00e2nd un alt juc\u0103tor folose\u0219te ac\u021biunea [grassland] pentru a depune ou\u0103, po\u021bi depune 1 ou. Po\u021bi face acest lucru doar o dat\u0103 \u00eentre turele tale, indiferent c\u00e2\u021bi al\u021bi juc\u0103tori depun ou\u0103. Cowbird-ul poate depune ou\u0103 pe cuiburi stea.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1005,7 +999,7 @@
       "Common name": "Ra\u021b\u0103 cu spate alb",
       "Power text": "To\u021bi juc\u0103torii trag 1 [card] din pachet.",
       "Flavor text": "Cea mai rapid\u0103 ra\u021b\u0103 cu spate alb \u00eenregistrat\u0103 zbura cu 116 kilometri pe or\u0103.",
-      "Note": null,
+      "Note": "Trage \u00een sensul acelor de ceasornic, \u00eencep\u00e2nd cu juc\u0103torul activ.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1015,7 +1009,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1187,15 +1182,14 @@
       "Common name": null,
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Aceste p\u0103s\u0103ri s-au adaptat s\u0103 cuib\u0103reasc\u0103 \u00een hornuri, \u00een locul copacilor scorburo\u0219i.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1250,7 +1244,7 @@
       "Common name": "Pi\u021bigoi de br\u0103det",
       "Power text": "Ob\u021bine 1 [seed] din rezerv\u0103 \u0219i depoziteaz\u0103-o pe aceast\u0103 carte. Oric\u00e2nd, po\u021bi cheltui [seed] depozitate pe aceast\u0103 carte.",
       "Flavor text": "Pi\u021bigoii de br\u0103det depoziteaz\u0103 semin\u021be de molid (\u0219i uneori nevertebrate) pentru iarn\u0103.",
-      "Note": "[seed] depozitate pe aceste p\u0103s\u0103ri nu se num\u0103r\u0103 drept parte din rezerva ta \u00een scopul obiectivelor de final de rund\u0103, chiar dac\u0103 pot fi folosite pentru a juca mai multe p\u0103s\u0103ri.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1260,8 +1254,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1418,15 +1411,14 @@
       "Common name": null,
       "Power text": "Ob\u021bine 1 [card] cu fa\u021ba \u00een sus care poate tr\u0103i \u00een [grassland].",
       "Flavor text": "Cu doar 38 cm \u00een\u0103l\u021bime, este unul dintre cei mai mici st\u00e2rci.",
-      "Note": "Dac\u0103 nu este disponibil\u0103 nicio cu [card] pentru acel habitat, nu ob\u021bii nimic.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1491,15 +1483,14 @@
       "Common name": null,
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Caprimulgii sunt crepusculari, v\u00e2n\u00e2nd insecte zbur\u0103toare \u00een zori \u0219i \u00een amurg.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1596,15 +1587,14 @@
       "Common name": null,
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 75cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Uliii lui Cooper v\u00e2neaz\u0103 p\u0103s\u0103ri de p\u0103dure \u0219i mamifere cu mare discre\u021bie.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1831,7 +1821,7 @@
       "Common name": "Grangur",
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201eob\u021bine hran\u0103\u201d, ob\u021bine 1 [invertebrate] sau [fruit] din hr\u0103nitoare la sf\u00e2r\u0219itul turei sale.",
       "Flavor text": "Aceast\u0103 pas\u0103re construie\u0219te un cuib \u00een form\u0103 de cup\u0103, suspendat sub o ramur\u0103, sus \u00eentr-un copac.",
-      "Note": "Dac\u0103 toate zarurile din hr\u0103nitoare arat\u0103 aceea\u0219i fa\u021b\u0103, po\u021bi reseta hr\u0103nitoarea \u00eenainte de a ob\u021bine tipul de hran\u0103 specific. Dac\u0103 hr\u0103nitoarea nu con\u021bine deloc tipul de hran\u0103 specific, nu ob\u021bii nimic.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1841,8 +1831,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -1982,7 +1971,7 @@
       "Common name": "Vrabie de c\u00e2mp",
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201eob\u021bine hran\u0103\u201d, ob\u021bine 1 [seed] din hr\u0103nitoare la sf\u00e2r\u0219itul turei sale.",
       "Flavor text": "Un dans tradi\u021bional japonez a fost inspirat de f\u00e2lf\u00e2itul vr\u0103biei de c\u00e2mp.",
-      "Note": "Dac\u0103 toate zarurile din hr\u0103nitoare arat\u0103 aceea\u0219i fa\u021b\u0103, po\u021bi reseta hr\u0103nitoarea \u00eenainte de a ob\u021bine tipul de hran\u0103 specific. Dac\u0103 hr\u0103nitoarea nu con\u021bine deloc tipul de hran\u0103 specific, nu ob\u021bii nimic.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1992,8 +1981,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2200,7 +2188,7 @@
       "Common name": "Acvil\u0103 de munte",
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 100cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Acvilele de munte m\u0103n\u00e2nc\u0103 mai ales prad\u0103 de m\u0103rimea unui iepure, dar pot ataca animale domestice \u0219i p\u0103s\u0103ri.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2210,8 +2198,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2234,15 +2221,14 @@
       "Common name": null,
       "Power text": "Repet\u0103 o putere maro a unei alte p\u0103s\u0103ri din acest habitat.",
       "Flavor text": "Pisicarii imit\u0103 alte p\u0103s\u0103ri \u0219i au de asemenea un strig\u0103t care sun\u0103 ca un miorl\u0103it de pisic\u0103.",
-      "Note": "C\u00e2teva p\u0103s\u0103ri au puterea de a repeta puterea maro a unei alte p\u0103s\u0103ri. Pas\u0103rea repetat\u0103 trebuie s\u0103 se afle \u00een acela\u0219i habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2322,15 +2308,14 @@
       "Common name": null,
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 100cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Aceste bufni\u021be puternice pot ucide prad\u0103 mare, inclusiv mofete, pisici \u0219i c\u00e2ini.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2391,15 +2376,14 @@
       "Common name": null,
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 50cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Roadrunnerii rareori zboar\u0103, dar sar \u00een sus ca s\u0103 smulg\u0103 prada din aer.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2749,15 +2733,14 @@
       "Common name": null,
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Thomas Lincoln a colec\u021bionat aceast\u0103 vrabie \u00een Canada, al\u0103turi de John James Audubon.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3065,7 +3048,7 @@
       "Common name": "Erete v\u00e2n\u0103t american",
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 75cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Ere\u021bii v\u00e2n\u0103\u021bi americani zboar\u0103 jos peste mla\u0219tini \u0219i paji\u0219ti \u00een c\u0103utarea pradei.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3075,8 +3058,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3084,15 +3066,14 @@
       "Common name": null,
       "Power text": "Repet\u0103 o putere maro a unei alte p\u0103s\u0103ri din acest habitat.",
       "Flavor text": "Un mascul de mockingbird poate \u00eenv\u0103\u021ba aproximativ 200 de c\u00e2ntece pe parcursul vie\u021bii.",
-      "Note": "C\u00e2teva p\u0103s\u0103ri au puterea de a repeta puterea maro a unei alte p\u0103s\u0103ri. Pas\u0103rea repetat\u0103 trebuie s\u0103 se afle \u00een acela\u0219i habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3187,7 +3168,7 @@
       "Common name": "\u0218oim c\u0103l\u0103tor",
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 100cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "\u0218oimul c\u0103l\u0103tor poate atinge, c\u00e2nd se lanseaz\u0103 \u00een picaj pentru atac, viteze de p\u00e2n\u0103 la 320 de kilometri pe or\u0103.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3197,8 +3178,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3410,7 +3390,7 @@
       "Common name": "Ferestra\u0219 mo\u021bat",
       "Power text": "Trage 2 [card]. Dac\u0103 faci asta, la finalul turei tale decarteaz\u0103 1 [card] din m\u00e2na ta.",
       "Flavor text": "Un ferestra\u0219 mo\u021bat a fost \u00eenregistrat zbur\u00e2nd cu 160 de kilometri pe or\u0103, cel mai rapid dintre toate ra\u021bele.",
-      "Note": null,
+      "Note": "Aceast\u0103 putere adaug\u0103 c\u0103r\u021bi la ac\u021biunea de tragere a c\u0103r\u021bilor din zona umed\u0103, dar are un cost. Urm\u0103torul juc\u0103tor poate \u00eencepe tura sa \u00een timp ce tu decizi ce c\u0103r\u021bi s\u0103 decartezi.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3420,7 +3400,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3513,7 +3494,7 @@
       "Common name": "\u0218oim cu umeri ro\u0219ii",
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 75cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Ace\u0219ti ulii v\u00e2neaz\u0103 de pe un loc de p\u00e2nd\u0103, lans\u00e2ndu-se \u00een picaj c\u00e2nd prada se afl\u0103 aproape.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3523,8 +3504,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3532,15 +3512,14 @@
       "Common name": null,
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 75cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Filmele folosesc aproape \u00eentotdeauna strig\u0103tul uliului cu coad\u0103 ro\u0219ie pentru orice pas\u0103re de prad\u0103.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -3861,7 +3840,7 @@
       "Common name": "Vrabie c\u00e2nt\u0103toare",
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "C\u00e2nd resursele abund\u0103, vr\u0103biile c\u00e2nt\u0103toare pot cre\u0219te patru ponte de ou\u0103 pe an.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3871,8 +3850,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -3943,7 +3921,7 @@
       "Common name": "St\u00e2rc galben",
       "Power text": "Ob\u021bine 1 [card] cu fa\u021ba \u00een sus care poate tr\u0103i \u00een [wetland].",
       "Flavor text": "\u00cen afi\u0219\u0103rile de \u00eemperechere, masculii de st\u00e2rc galben \u00ee\u0219i ridic\u0103 penele lungi \u0219i spectaculoase.",
-      "Note": "Dac\u0103 nu este disponibil\u0103 nicio cu [card] pentru acel habitat, nu ob\u021bii nimic.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3953,8 +3931,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -3981,15 +3958,14 @@
       "Common name": null,
       "Power text": "Prive\u0219te o [card] din pachet. Dac\u0103 este mai mic\u0103 dec\u00e2t 75cm, strecoar\u0103-o sub aceast\u0103 pas\u0103re. Dac\u0103 nu, decarteaz\u0103-o.",
       "Flavor text": "Ace\u0219ti ulii hr\u0103nesc puii cu mamifere mici \u0219i p\u0103s\u0103ri, dar adul\u021bii m\u0103n\u00e2nc\u0103 mai ales insecte.",
-      "Note": "Aceste p\u0103s\u0103ri m\u0103n\u00e2nc\u0103 alte p\u0103s\u0103ri. Uit\u0103-te la anvergura c\u0103r\u021bii de sus din pachet \u0219i compar-o cu puterea lor de v\u00e2n\u0103toare.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus din pachet este mai mic\u0103 dec\u00e2t puterea de v\u00e2n\u0103toare a p\u0103s\u0103rii, strecoar\u0103 acea carte pentru a semnala c\u0103 pr\u0103d\u0103torul t\u0103u a reu\u0219it v\u00e2n\u0103toarea. Fiecare carte strecurat\u0103 valoreaz\u0103 1 punct la finalul jocului.<br>Dac\u0103 anvergura c\u0103r\u021bii de sus este egal\u0103 cu sau mai mare dec\u00e2t puterea pr\u0103d\u0103torului t\u0103u, decarteaz\u0103 cartea \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4223,7 +4199,7 @@
       "Common name": "Vrabie cu cre\u0219tet alb",
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Aceste vr\u0103bii prefer\u0103 zonele cu tufi\u0219uri din multe habitate, de la tundr\u0103 p\u00e2n\u0103 la de\u0219ert.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4233,8 +4209,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4425,15 +4400,14 @@
       "Common name": null,
       "Power text": "C\u00e2nd un alt juc\u0103tor ia ac\u021biunea \u201edepune ou\u0103\u201d, depune 1 [egg] pe o pas\u0103re cu cuib [bowl].",
       "Flavor text": "Cucii cu cioc galben \u00ee\u0219i depun ou\u0103le \u00een cuiburile altor p\u0103s\u0103ri atunci c\u00e2nd hrana este abundent\u0103.",
-      "Note": "Aceste p\u0103s\u0103ri sunt toate parazi\u021bi de cuib \u00een natur\u0103: depun ou\u0103 \u00een cuiburile altor p\u0103s\u0103ri. Cowbird-ii nu \u00ee\u0219i construiesc nici m\u0103car propriile cuiburi.<br>C\u00e2nd un alt juc\u0103tor folose\u0219te ac\u021biunea [grassland] pentru a depune ou\u0103, po\u021bi depune 1 ou. Po\u021bi face acest lucru doar o dat\u0103 \u00eentre turele tale, indiferent c\u00e2\u021bi al\u021bi juc\u0103tori depun ou\u0103. Cowbird-ul poate depune ou\u0103 pe cuiburi stea.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4441,15 +4415,14 @@
       "Common name": null,
       "Power text": "Dac\u0103 aceast\u0103 pas\u0103re este \u00een dreapta tuturor celorlalte p\u0103s\u0103ri din habitatul s\u0103u, mut\u0103-o \u00een alt habitat.",
       "Flavor text": "Pentru c\u0103 aceste p\u0103s\u0103ri prefer\u0103 tufi\u0219urile dese, sunt mai des auzite dec\u00e2t v\u0103zute.",
-      "Note": "Aceste p\u0103s\u0103ri pot tr\u0103i toate \u00een mai multe habitate, iar puterea lor este s\u0103 se mute dintr-un habitat \u00een altul \u2014 dar doar dac\u0103 sunt ultima pas\u0103re din acel r\u00e2nd. (Pot fi \u00een orice coloan\u0103.) Acest lucru poate fi puternic pentru cre\u0219terea abilit\u0103\u021bilor tale \u00een mai multe habitate \u0219i pentru a puncta la obiectivele de final de rund\u0103. Aten\u021bie s\u0103 nu joci o alt\u0103 pas\u0103re \u00een dreapta uneia dintre aceste c\u0103r\u021bi, altfel nu vei putea folosi puterea ei!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -4892,7 +4865,7 @@
       "Common name": "Emu",
       "Power text": "Ob\u021bine toate [seed] care se afl\u0103 \u00een hr\u0103nitoare. P\u0103streaz\u0103 jum\u0103tate (rotunjit \u00een sus), apoi alege cum s\u0103 \u00eempar\u021bi restul \u00eentre ceilal\u021bi juc\u0103tori.",
       "Flavor text": "Unele culturi indigene v\u0103d un emu \u00een norii C\u0103ii Lactee \u2013 acesta apare \u00een momentul cuib\u0103ritului.",
-      "Note": "Nu decarta niciun jeton de s\u0103m\u00e2n\u021b\u0103; acestea trebuie distribuite celorlal\u021bi juc\u0103tori.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4902,8 +4875,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5103,7 +5075,7 @@
       "Common name": "Kea",
       "Power text": "Trage 1 carte bonus. Po\u021bi decarta oric\u00e2te [wild] ca s\u0103 tragi at\u00e2tea c\u0103r\u021bi bonus suplimentare. P\u0103streaz\u0103 1 dintre c\u0103r\u021bile pe care le-ai tras \u0219i decarteaz\u0103 restul.",
       "Flavor text": "Ace\u0219ti papagali pe cale de dispari\u021bie au fost observa\u021bi fabric\u00e2nd \u0219i folosind unelte.",
-      "Note": "Mai \u00eent\u00e2i tragi 1 carte bonus, apoi decizi c\u00e2te c\u0103r\u021bi suplimentare vrei s\u0103 tragi \u0219i decartezi cantitatea corespunz\u0103toare de hran\u0103. Aceasta este o decizie unic\u0103.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5113,8 +5085,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5331,15 +5302,14 @@
       "Common name": null,
       "Power text": "Reseteaz\u0103 hr\u0103nitoarea, apoi, pentru fiecare tip de hran\u0103 din hr\u0103nitoare, ob\u021bine 1 din acel tip.",
       "Flavor text": "Aceste p\u0103s\u0103ri \u00ee\u0219i ap\u0103r\u0103 cuiburile cu strig\u0103te puternice \u0219i atacuri \u00een picaj, folosind pintenii de pe aripi.",
-      "Note": "Pentru zarurile care arat\u0103 dou\u0103 tipuri de hran\u0103, po\u021bi ob\u021bine ambele tipuri. Totu\u0219i, aceast\u0103 putere a p\u0103s\u0103rii \u00ee\u021bi permite s\u0103 ob\u021bii cel mult 1 jeton din fiecare tip de hran\u0103. Scoate fiecare zar din hr\u0103nitoare pe m\u0103sur\u0103 ce ob\u021bii hran\u0103.<br><br>C\u00e2nd rezolvi aceast\u0103 putere, arunc\u0103 zarurile o singur\u0103 dat\u0103, la \u00eenceput. Dac\u0103, \u00een urma ob\u021binerii hranei cu puterea acestei p\u0103s\u0103ri, zarurile r\u0103mase din hr\u0103nitoare arat\u0103 o singur\u0103 fa\u021b\u0103, nu le po\u021bi arunca din nou ca parte a ac\u021biunii Masked Lapwing.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -5785,15 +5755,14 @@
       "Common name": null,
       "Power text": "Decarteaz\u0103 o pas\u0103re din [forest] ta \u0219i plaseaz\u0103 aceast\u0103 pas\u0103re \u00een locul ei (nu pl\u0103ti costul \u00een ou\u0103). Dac\u0103 faci asta, depune 4 [egg] pe aceast\u0103 pas\u0103re \u0219i ob\u021bine 2 [fruit] din rezerv\u0103.",
       "Flavor text": "Aceste p\u0103s\u0103ri agresive sunt importante pentru dispersarea semin\u021belor fructelor mari din p\u0103durea tropical\u0103.",
-      "Note": "Trebuie s\u0103 pl\u0103te\u0219ti costul \u00een hran\u0103 al cassowary, dar nu \u0219i costul \u00een ou\u0103. Po\u021bi juca cassowary \u00eentr-un spa\u021biu gol, dar atunci trebuie s\u0103 pl\u0103te\u0219ti costul \u00een ou\u0103, iar tu nu depui ou\u0103 \u0219i nu ob\u021bii fructe.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7133,15 +7102,14 @@
       "Common name": null,
       "Power text": "Arunc\u0103 orice 2 [die]. Dac\u0103 arunci cel pu\u021bin 1 [fish], depoziteaz\u0103 1 [fish] din rezerv\u0103 pe aceast\u0103 pas\u0103re. To\u021bi juc\u0103torii pot decarta 1 [card] din m\u00e2n\u0103 pentru a ob\u021bine 1 [fish] din rezerv\u0103.",
       "Flavor text": "\u00cen sezonul de reproducere, aceste p\u0103s\u0103ri care v\u00e2neaz\u0103 \u00een stol dezvolt\u0103 o structur\u0103 asem\u0103n\u0103toare unui corn deasupra ciocului.",
-      "Note": "C\u00e2nd arunci 2 zaruri, depozitezi doar 1 [fish], chiar dac\u0103 ambele zaruri afi\u0219eaz\u0103 [fish].<br>A doua jum\u0103tate a acestor puteri este independent\u0103 de prima: To\u021bi juc\u0103torii pot decarta un pentru a ob\u021bine o hran\u0103, indiferent dac\u0103 aruncarea zarului a fost reu\u0219it\u0103. Tu e\u0219ti \u00eentotdeauna inclus \u00een \u201eto\u021bi juc\u0103torii\u201d.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7367,15 +7335,14 @@
       "Common name": null,
       "Power text": "Arunc\u0103 orice 1 [die]. Dac\u0103 arunci un [invertebrate], depoziteaz\u0103 1 [invertebrate] din rezerv\u0103 pe aceast\u0103 pas\u0103re. To\u021bi juc\u0103torii pot decarta 1 [card] din m\u00e2n\u0103 pentru a ob\u021bine 1 [invertebrate] din rezerv\u0103.",
       "Flavor text": "Ca bufni\u021bele, gurile-broa\u0219tei v\u00e2neaz\u0103 noaptea \u2013 dar \u00ee\u0219i prind prada cu ciocul, nu cu picioarele.",
-      "Note": "Aruncarea fe\u021bei ([invertebrate]/[seed]) conteaz\u0103 ca o aruncare de [invertebrate].<br>A doua jum\u0103tate a acestor puteri este independent\u0103 de prima: to\u021bi juc\u0103torii pot decarta un pentru a ob\u021bine o hran\u0103, indiferent dac\u0103 aruncarea zarului a fost reu\u0219it\u0103 sau nu. Tu e\u0219ti \u00eentotdeauna inclus \u00een \u201eto\u021bi juc\u0103torii\u201d.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -7431,15 +7398,14 @@
       "Common name": null,
       "Power text": "Dac\u0103 ai ob\u021binut un [invertebrate] din hr\u0103nitoare \u00een aceast\u0103 tur\u0103, ob\u021bine 1 [fruit] din rezerv\u0103.",
       "Flavor text": "Culoarea verditer este un albastru intens, ob\u021binut prin ad\u0103ugarea de cret\u0103 sau de alb de Spania \u00eentr-o solu\u021bie de azotat de cupru.",
-      "Note": "Po\u021bi aplica aceast\u0103 putere la [invertebrate] ob\u021binute \u00eenainte sau dup\u0103 activarea Verditer flycatcher. Totu\u0219i, po\u021bi folosi puterea doar o dat\u0103 pe tur\u0103: ob\u021bii doar 1 [fruit], indiferent c\u00e2te ai ob\u021binut.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7568,15 +7534,14 @@
       "Common name": null,
       "Power text": "To\u021bi juc\u0103torii pot decarta 1 [seed] din rezerva lor pentru a depune 1 [egg].",
       "Flavor text": "Aceast\u0103 pas\u0103re este bine camuflat\u0103 pentru a se hr\u0103ni pe sol deschis.",
-      "Note": "Dac\u0103 decartezi un [seed], po\u021bi depune [egg] pe orice pas\u0103re, nu neap\u0103rat pe Zebra Dove \u00eens\u0103\u0219i.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

@@ -21,15 +21,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201epolo\u017ei jaja\u201d, polo\u017ei 1 [egg] na drugu pticu sa [ground] gnezdom.",
       "Flavor text": "Ameri\u010dke avosete grade sopstvena gnezda, ali i parazitiraju na gnezdima drugih ptica.",
-      "Note": "Ove ptice su u divljini gnezdni paraziti: pola\u017eu jaja u gnezda drugih ptica. Kravarice \u010dak ni ne prave sopstvena gnezda.<br>Kada drugi igra\u010d koristi akciju [grassland] da polo\u017ei jaja, ti mo\u017ee\u0161 polo\u017eiti 1 jaje. Ovo mo\u017ee\u0161 uraditi samo jednom izme\u0111u svojih poteza, bez obzira na to koliko drugih igra\u010da pola\u017ee jaja. Kravarica mo\u017ee polagati jaja na zvezdasta gnezda.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -352,15 +351,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 75cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Jezivi poziv prugaste sove zvu\u010di kao \u201eKo kuva za tebe?\u201c",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -368,15 +366,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201epolo\u017ei jaja\u201d, polo\u017ei 1 [egg] na drugu pticu sa [cavity] gnezdom.",
       "Flavor text": "Ove patke pola\u017eu svoja jaja u gnezdo bilo koje patke koja se gnezdi u duplji.",
-      "Note": "Ove ptice su u divljini gnezdni paraziti: pola\u017eu jaja u gnezda drugih ptica. Kravarice \u010dak ni ne prave sopstvena gnezda.<br>Kada drugi igra\u010d koristi akciju [grassland] da polo\u017ei jaja, ti mo\u017ee\u0161 polo\u017eiti 1 jaje. Ovo mo\u017ee\u0161 uraditi samo jednom izme\u0111u svojih poteza, bez obzira na to koliko drugih igra\u010da pola\u017ee jaja. Kravarica mo\u017ee polagati jaja na zvezdasta gnezda.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -416,15 +413,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Ovi cari\u0107i su u velikoj meri nestali u isto\u010dnom delu svog areala usled predacije gnezda.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -646,15 +642,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Zrnojedi posebno vole isprepletane penja\u010dice i \u017ebunaste predele na ivicama \u0161uma.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -788,14 +783,15 @@
       "Common name": null,
       "Power text": "Baci sve kockice koje nisu u hranilici. Ako ijedna bude [rodent], sakrij 1 [rodent] iz zalihe na ovoj ptici.",
       "Flavor text": "Ovaj jastreb se \u010de\u0161\u0107e vi\u0111a tokom seobe nego kada je u unutra\u0161njosti \u0161ume.",
-      "Note": null,
+      "Note": "Ptice koje jedu glodare ili ribe bacaju sve kockice koje nisu u hranilici. (Napomena: nikada ne\u0107e\u0161 baciti vi\u0161e od 4 kockice, jer kada je svih 5 kockica van hranilice, ona se mora odmah resetovati.) Baci kockice na sto; one se ne vra\u0107aju u hranilicu. Ako jedna ili vi\u0161e kockica pokazuje odre\u0111enu vrstu, uzmi najvi\u0161e 1 \u017eeton te vrste iz zalihe i sakrij ga na svojoj karti (vidi \u201eSkrivanje hrane\u201d). Svaki \u017eeton na pti\u010djoj karti vredi 1 poen na kraju igre.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -803,15 +799,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201epolo\u017ei jaja\u201d, polo\u017ei 1 [egg] na pticu sa [bowl] gnezdom.",
       "Flavor text": "Kravarice pola\u017eu jaja u tu\u0111a gnezda i \u010desto razbijaju ili izbacuju jaja ptice doma\u0107ina.",
-      "Note": "Ove ptice su u divljini gnezdni paraziti: pola\u017eu jaja u gnezda drugih ptica. Kravarice \u010dak ni ne prave sopstvena gnezda.<br>Kada drugi igra\u010d koristi akciju [grassland] da polo\u017ei jaja, ti mo\u017ee\u0161 polo\u017eiti 1 jaje. Ovo mo\u017ee\u0161 uraditi samo jednom izme\u0111u svojih poteza, bez obzira na to koliko drugih igra\u010da pola\u017ee jaja. Kravarica mo\u017ee polagati jaja na zvezdasta gnezda.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -834,15 +829,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201epolo\u017ei jaja\u201d, polo\u017ei 1 [egg] na pticu sa [bowl] gnezdom.",
       "Flavor text": "Kravarice ne prave gnezda; jaja pola\u017eu u gnezda drugih ptica.",
-      "Note": "Ove ptice su u divljini gnezdni paraziti: pola\u017eu jaja u gnezda drugih ptica. Kravarice \u010dak ni ne prave sopstvena gnezda.<br>Kada drugi igra\u010d koristi akciju [grassland] da polo\u017ei jaja, ti mo\u017ee\u0161 polo\u017eiti 1 jaje. Ovo mo\u017ee\u0161 uraditi samo jednom izme\u0111u svojih poteza, bez obzira na to koliko drugih igra\u010da pola\u017ee jaja. Kravarica mo\u017ee polagati jaja na zvezdasta gnezda.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -945,14 +939,15 @@
       "Common name": null,
       "Power text": "Svi igra\u010di izvuku 1 [card] iz \u0161pila.",
       "Flavor text": "Najbr\u017ea zabele\u017eena platnenka letela je brzinom od 116 kilometara na sat.",
-      "Note": null,
+      "Note": "Izvla\u010denje ide u smeru kazaljke na satu, po\u010dev\u0161i od aktivnog igra\u010da.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1118,15 +1113,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Ove ptice su se prilagodile da se gnezde u dimnjacima umesto u \u0161upljim drvetima.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1181,15 +1175,14 @@
       "Common name": null,
       "Power text": "Dobij 1 [seed] iz zalihe i sakrij ga na ovu kartu. U bilo kom trenutku mo\u017ee\u0161 da potro\u0161i\u0161 [seed] sakriven na ovoj karti.",
       "Flavor text": "Crne senice skladi\u0161te semena smr\u010de (a ponekad i beski\u010dmenjake) za zimu.",
-      "Note": "[seed] sakriveni na ovim pticama ne broje se kao deo tvoje zalihe za potrebe ciljeva runde, iako mogu da se koriste za odigravanje vi\u0161e ptica.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1325,15 +1318,14 @@
       "Common name": null,
       "Power text": "Dobij 1 [card] licem nagore koja mo\u017ee da \u017eivi u [grassland].",
       "Flavor text": "Visok samo 38 cm, ovo je jedna od najmanjih \u010daplji.",
-      "Note": "Ako nijedna sa [card] za to stani\u0161te nije dostupna, ne dobija\u0161 ni\u0161ta.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1389,15 +1381,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "No\u0107ni kozodoji su sumra\u010dne ptice koje love lete\u0107e insekte u zoru i sumrak.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1488,15 +1479,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 75cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Cooper-ovi jastrebovi love \u0161umske ptice i sisare s velikom prikriveno\u0161\u0107u.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1714,15 +1704,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201edobij hranu\u201d, dobij 1 [invertebrate] ili [fruit] iz hranilice na kraju njegovog poteza.",
       "Flavor text": "Ova ptica gradi gnezdo u obliku \u0161olje, obe\u0161eno ispod grane visoko na drvetu.",
-      "Note": "Ako sve kockice u hranilici pokazuju istu stranu, mo\u017ee\u0161 je resetovati pre nego \u0161to dobije\u0161 odre\u0111enu vrstu hrane. Ako hranilica ne sadr\u017ei odre\u0111enu vrstu hrane, ne dobija\u0161 ni\u0161ta.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -1847,15 +1836,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201edobij hranu\u201d, dobij 1 [seed] iz hranilice na kraju njegovog poteza.",
       "Flavor text": "Tradicionalni japanski ples inspirisan je lepr\u0161anjem poljskog vrapca.",
-      "Note": "Ako sve kockice u hranilici pokazuju istu stranu, mo\u017ee\u0161 je resetovati pre nego \u0161to dobije\u0161 odre\u0111enu vrstu hrane. Ako hranilica ne sadr\u017ei odre\u0111enu vrstu hrane, ne dobija\u0161 ni\u0161ta.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2050,15 +2038,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 100cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Suri orlovi uglavnom jedu plen veli\u010dine zeca, ali mogu da napadnu stoku i ptice.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2081,15 +2068,14 @@
       "Common name": null,
       "Power text": "Ponovi braon mo\u0107 na drugoj ptici u ovom stani\u0161tu.",
       "Flavor text": "Ma\u010dje ptice opona\u0161aju druge ptice, a imaju i glas koji zvu\u010di kao mjaukanje ma\u010dke.",
-      "Note": "Nekoliko ptica ima mo\u0107 da ponovi braon mo\u0107 druge ptice. Ponovljena ptica mora biti u istom stani\u0161tu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2163,15 +2149,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 100cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Ove sna\u017ene sove mogu da ubiju krupan plen, uklju\u010duju\u0107i skunkove, ma\u010dke i pse.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2226,15 +2211,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 50cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Trkalice retko lete, ali ska\u010du uvis da bi zgrabile plen iz vazduha.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2560,15 +2544,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Tomas Linkoln je u Kanadi sakupljao ovog vrapca zajedno sa D\u017eonom D\u017eejmsom Odubonom.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -2849,7 +2832,7 @@
       "Common name": "Ameri\u010dka poljska eja",
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 75cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Ameri\u010dke poljske eje lete nisko iznad mo\u010dvara i livada tra\u017ee\u0107i plen.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2859,8 +2842,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -2868,15 +2850,14 @@
       "Common name": null,
       "Power text": "Ponovi braon mo\u0107 na drugoj ptici u ovom stani\u0161tu.",
       "Flavor text": "Mu\u017ejak rugalice mo\u017ee da nau\u010di oko 200 pesama tokom celog \u017eivota.",
-      "Note": "Nekoliko ptica ima mo\u0107 da ponovi braon mo\u0107 druge ptice. Ponovljena ptica mora biti u istom stani\u0161tu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -2962,15 +2943,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 100cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Ru\u0161e\u0107i se u napad, sokol selac mo\u017ee da dostigne brzinu do 320 kilometara na sat.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3167,14 +3147,15 @@
       "Common name": null,
       "Power text": "Izvuci 2 [card]. Ako to uradi\u0161, na kraju svog poteza odbaci 1 [card] iz svoje ruke.",
       "Flavor text": "Crvenogrudi ronac zabele\u017een je kako leti brzinom od 160 kilometara na sat, \u0161to ga \u010dini najbr\u017eim od svih pataka.",
-      "Note": null,
+      "Note": "Ova mo\u0107 dodaje karte akciji izvla\u010denja karata u mo\u010dvari, ali ima cenu. Slede\u0107i igra\u010d mo\u017ee zapo\u010deti svoj potez dok ti odlu\u010duje\u0161 koju kartu (ili karte) da odbaci\u0161.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3261,15 +3242,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 75cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Ovi jastrebovi love sa osmatra\u010dnice, strmoglavo se obru\u0161avaju\u0107i kada je plen u blizini.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3277,15 +3257,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 75cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Filmovi gotovo uvek koriste krik crvenorepog jastreba za bilo koju grabljivicu.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -3579,15 +3558,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Kada su resursi obilni, peva\u010dki vrapci mogu da odgaje \u010detiri legla jaja u jednoj godini.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -3658,15 +3636,14 @@
       "Common name": null,
       "Power text": "Dobij 1 [card] licem nagore koja mo\u017ee da \u017eivi u [wetland].",
       "Flavor text": "Tokom udvaranja, mu\u017ejaci \u017eute \u010daplje podi\u017eu svoje duge, upadljive perjanice.",
-      "Note": "Ako nijedna sa [card] za to stani\u0161te nije dostupna, ne dobija\u0161 ni\u0161ta.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -3690,15 +3667,14 @@
       "Common name": null,
       "Power text": "Pogledaj [card] iz \u0161pila. Ako je manje od 75cm, podmetni je iza ove ptice. Ako ne, odbaci je.",
       "Flavor text": "Ovi jastrebovi hrane pili\u0107e sitnim sisarima i pticama, ali odrasli jedu uglavnom insekte.",
-      "Note": "Ove ptice jedu druge ptice. Pogledaj raspon krila gornje karte \u0161pila i uporedi ga sa njihovom mo\u0107i lova.<br>Ako je raspon krila gornje karte u \u0161pilu manji od mo\u0107i lova ptice, podmetni tu kartu da ozna\u010di\u0161 da je tvoja grabljivica uspe\u0161no lovila. Svaka podmetnuta karta vredi 1 poen na kraju igre.<br>Ako je raspon krila gornje karte jednak ili ve\u0107i od mo\u0107i tvoje grabljivice, umesto toga odbaci kartu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -3908,15 +3884,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Ovi vrapci vole \u017ebunaste predele u mnogim stani\u0161tima, od tundre do pustinje.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4095,15 +4070,14 @@
       "Common name": null,
       "Power text": "Kada drugi igra\u010d izabere akciju \u201epolo\u017ei jaja\u201d, polo\u017ei 1 [egg] na pticu sa [bowl] gnezdom.",
       "Flavor text": "Kukavice \u017eutokljune pola\u017eu jaja u gnezda drugih ptica kada ima mnogo hrane.",
-      "Note": "Ove ptice su u divljini gnezdni paraziti: pola\u017eu jaja u gnezda drugih ptica. Kravarice \u010dak ni ne prave sopstvena gnezda.<br>Kada drugi igra\u010d koristi akciju [grassland] da polo\u017ei jaja, ti mo\u017ee\u0161 polo\u017eiti 1 jaje. Ovo mo\u017ee\u0161 uraditi samo jednom izme\u0111u svojih poteza, bez obzira na to koliko drugih igra\u010da pola\u017ee jaja. Kravarica mo\u017ee polagati jaja na zvezdasta gnezda.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4111,15 +4085,14 @@
       "Common name": null,
       "Power text": "Ako je ova ptica desno od svih ostalih ptica na svom stani\u0161tu, pomeri je na drugo stani\u0161te.",
       "Flavor text": "Po\u0161to ove ptice vole guste \u0161ikare, \u010de\u0161\u0107e se \u010duju nego vide.",
-      "Note": "Ove ptice mogu da \u017eive u raznim stani\u0161tima, a njihova mo\u0107 je da se pomere iz stani\u0161ta u stani\u0161te, ali samo ako su poslednja ptica u tom redu. (Mogu biti u bilo kojoj koloni.) Ovo mo\u017ee biti sna\u017eno za pove\u0107anje tvojih sposobnosti u vi\u0161e stani\u0161ta i za bodovanje na ciljevima runde. Pazi da ne odigra\u0161 drugu pticu desno od jedne od ovih karata, jer tada ne\u0107e\u0161 mo\u0107i da koristi\u0161 njenu mo\u0107!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -4532,7 +4505,7 @@
       "Common name": "Emu",
       "Power text": "Dobij sve [seed] koje su u hranilici. Zadr\u017ei polovinu (zaokru\u017eeno navi\u0161e), zatim izaberi kako da podeli\u0161 ostatak me\u0111u drugim igra\u010dima.",
       "Flavor text": "Neke autohtone kulture vide emua u oblacima Mle\u010dnog puta \u2013 on se pojavljuje u vreme gne\u017e\u0111enja.",
-      "Note": "Ne odbacuj nijedan \u017eeton semena; moraju se podeliti ostalim igra\u010dima.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4542,8 +4515,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -4737,7 +4709,7 @@
       "Common name": "Kea",
       "Power text": "Izvuci 1 bonus kartu. Mo\u017ee\u0161 odbaciti bilo koji broj [wild] da izvu\u010de\u0161 toliko dodatnih bonus karata. Zadr\u017ei 1 od karata koje si izvukao, a ostale odbaci.",
       "Flavor text": "Ovi ugro\u017eeni papagaji su zabele\u017eeni kako prave i koriste alate.",
-      "Note": "Prvo izvuci 1 bonus kartu, pa odlu\u010di koliko dodatnih karata \u017eeli\u0161 da izvu\u010de\u0161 i odbaci odgovaraju\u0107u koli\u010dinu hrane. Ovo je jednokratna odluka.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4747,8 +4719,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -4962,15 +4933,14 @@
       "Common name": null,
       "Power text": "Resetuj hranilicu, zatim za svaku vrstu hrane u hranilici dobij 1 te vrste hrane.",
       "Flavor text": "Ove ptice brane svoja gnezda glasnim pozivima i obru\u0161avanjem na napada\u010de, koriste\u0107i ostruge na krilima.",
-      "Note": "Za kockice koje pokazuju dve vrste hrane, mo\u017ee\u0161 dobiti obe vrste. Me\u0111utim, ova mo\u0107 ptice ti dozvoljava da dobije\u0161 najvi\u0161e 1 \u017eeton svake vrste hrane. Ukloni svaku kockicu iz hranilice dok dobija\u0161 hranu.<br><br>Dok re\u0161ava\u0161 ovu mo\u0107, baci kockice samo jednom, na po\u010detku. Ako, kao rezultat dobijanja hrane ovom mo\u0107i ptice, preostale kockice u hranilici pokazuju samo jednu stranu, ne sme\u0161 ih ponovo baciti u okviru akcije Masked Lapwing.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -5407,15 +5377,14 @@
       "Common name": null,
       "Power text": "Odbaci pticu iz svoje [forest] i stavi ovu pticu na njeno mesto (ne pla\u0107aj cenu u jajima). Ako to uradi\u0161, polo\u017ei 4 [egg] na ovu pticu i dobij 2 [fruit] iz zalihe.",
       "Flavor text": "Ove agresivne ptice va\u017ene su za rasejavanje semena krupnog vo\u0107a u pra\u0161umi.",
-      "Note": "Mora\u0161 da plati\u0161 cenu u hrani za cassowary, ali ne i cenu u jajima. Mo\u017ee\u0161 odigrati cassowary na prazno mesto, ali tada mora\u0161 da plati\u0161 njegovu cenu u jajima i ne pola\u017ee\u0161 jaja niti dobija\u0161 vo\u0107e.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -6653,15 +6622,14 @@
       "Common name": null,
       "Power text": "Baci bilo koje 2 [die]. Ako baci\u0161 najmanje 1 [fish], sakrij 1 [fish] iz zalihe na ovu pticu. Svi igra\u010di mogu odbaciti 1 [card] iz svoje ruke da dobiju 1 [fish] iz zalihe.",
       "Flavor text": "Za sezonu parenja, ove ptice koje love u jatu dobijaju strukturu nalik rogu iznad kljunova.",
-      "Note": "Kada baci\u0161 2 kockice, sakriva\u0161 samo 1 [fish], \u010dak i ako obe kockice prikazuju [fish].<br>Drugi deo ovih mo\u0107i nezavisan je od prvog: Svi igra\u010di mogu odbaciti a da bi dobili hranu, bez obzira na to da li je bacanje kockica bilo uspe\u0161no. Ti si uvek uklju\u010den u \u201esvi igra\u010di\u201c.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -6872,15 +6840,14 @@
       "Common name": null,
       "Power text": "Baci bilo koju 1 [die]. Ako baci\u0161 [invertebrate], sakrij 1 [invertebrate] iz zalihe na ovu pticu. Svi igra\u010di mogu odbaciti 1 [card] iz svoje ruke da dobiju 1 [invertebrate] iz zalihe.",
       "Flavor text": "Kao sove, \u017eabousti love no\u0107u \u2013 ali plen hvataju kljunom, a ne kand\u017eama.",
-      "Note": "Bacanje strane ([invertebrate]/[seed]) ra\u010duna se kao bacanje [invertebrate].<br>Drugi deo ovih mo\u0107i nezavisan je od prvog: Svi igra\u010di mogu odbaciti a da bi dobili hranu, bez obzira na to da li je bacanje kockice bilo uspe\u0161no. Ti si uvek uklju\u010den u \u201esvi igra\u010di\u201c.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -6936,15 +6903,14 @@
       "Common name": null,
       "Power text": "Ako si na ovom potezu dobio [invertebrate] iz hranilice, dobij 1 [fruit] iz zalihe.",
       "Flavor text": "Verditer je intenzivna plava boja, dobijena dodavanjem krede ili belila rastvoru bakar-nitrata.",
-      "Note": "Ovu mo\u0107 mo\u017ee\u0161 primeniti na [invertebrate] dobijene pre ili posle aktiviranja Verditer flycatcher. Me\u0111utim, mo\u0107 mo\u017ee\u0161 koristiti samo jednom po potezu\u2014dobija\u0161 samo 1 [fruit] bez obzira na to koliko si ih dobio.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7064,15 +7030,14 @@
       "Common name": null,
       "Power text": "Svi igra\u010di mogu odbaciti 1 [seed] iz svoje zalihe da bi polo\u017eili 1 [egg].",
       "Flavor text": "Ova ptica je dobro kamuflirana za hranjenje na otvorenom tlu.",
-      "Note": "Ako odbaci\u0161 [seed] mo\u017ee\u0161 polo\u017eiti [egg] na bilo koju pticu, ne nu\u017eno na samoj Zebra Dove.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

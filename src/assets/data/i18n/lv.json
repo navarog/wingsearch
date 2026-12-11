@@ -24,7 +24,7 @@
       "Common name": "Amerikas avozeta",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cizd\u0113t olas\u201d, izd\u0113j 1 [egg] uz cita putna ar [ground] ligzdu.",
       "Flavor text": "Amerikas avozetas pa\u0161as b\u016bv\u0113 savas ligzdas, bet t\u0101s ar\u012b parazit\u0113 citu putnu ligzd\u0101s.",
-      "Note": "\u0160ie putni dab\u0101 visi ir ligzdu paraz\u012bti: tie d\u0113j olas citu putnu ligzd\u0101s. Cowbirds pat nece\u013c savas ligzdas.<br>Kad cits sp\u0113l\u0113t\u0101js izmanto [grassland] darb\u012bbu olu izd\u0113\u0161anai, tu vari izd\u0113t 1 olu. To dr\u012bksti dar\u012bt tikai vienreiz starp taviem g\u0101jieniem neatkar\u012bgi no t\u0101, cik citu sp\u0113l\u0113t\u0101ju izd\u0113j olas. Cowbird var izd\u0113t olas uz zvaigznes ligzd\u0101m.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -415,7 +414,7 @@
       "Common name": "Amerikas p\u016bce",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 75cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "Amerikas p\u016bces spokainais sauciens skan k\u0101 \u201eKas tev gatavo?\u201d",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -425,8 +424,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -434,7 +432,7 @@
       "Common name": "Islandes nira",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cizd\u0113t olas\u201d, izd\u0113j 1 [egg] uz cita putna ar [cavity] ligzdu.",
       "Flavor text": "\u0160\u012bs p\u012bles izd\u0113j olas jebkuras dobuma ligzd\u0101 per\u0113jo\u0161as p\u012bles ligzd\u0101.",
-      "Note": "\u0160ie putni dab\u0101 visi ir ligzdu paraz\u012bti: tie d\u0113j olas citu putnu ligzd\u0101s. Cowbirds pat nece\u013c savas ligzdas.<br>Kad cits sp\u0113l\u0113t\u0101js izmanto [grassland] darb\u012bbu olu izd\u0113\u0161anai, tu vari izd\u0113t 1 olu. To dr\u012bksti dar\u012bt tikai vienreiz starp taviem g\u0101jieniem neatkar\u012bgi no t\u0101, cik citu sp\u0113l\u0113t\u0101ju izd\u0113j olas. Cowbird var izd\u0113t olas uz zvaigznes ligzd\u0101m.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -444,8 +442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -491,7 +488,7 @@
       "Common name": "Raibastes cepl\u012btis",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "Ligzdu pl\u0113s\u0113ju d\u0113\u013c \u0161ie pacepl\u012b\u0161i liel\u0101 m\u0113r\u0101 izzudu\u0161i sava are\u0101la austrumu da\u013c\u0101.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -501,8 +498,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -751,7 +747,7 @@
       "Common name": "Zilais kardin\u0101ls",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "Di\u017ekn\u0101bji \u012bpa\u0161i iecien\u012bju\u0161i sapinu\u0161os v\u012bte\u0146augus un kr\u016bmainas vietas me\u017ea mal\u0101s.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -761,8 +757,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -917,7 +912,7 @@
       "Common name": "Platsp\u0101rnu klij\u0101ns",
       "Power text": "Met visus kauli\u0146us, kas nav putnu barotav\u0101. Ja k\u0101ds no tiem ir [rodent], uzkr\u0101j 1 [rodent] no kr\u0101juma uz \u0161\u012b putna.",
       "Flavor text": "\u0160o vanagu redz bie\u017e\u0101k migr\u0101cijas laik\u0101 nek\u0101 me\u017ea dzi\u013cum\u0101.",
-      "Note": null,
+      "Note": "Putni, kas \u0113d grauz\u0113jus vai zivis, met visus kauli\u0146us, kas nav putnu barotav\u0101. (\u0145em v\u0113r\u0101, ka nekad nemet vair\u0101k par 4 kauli\u0146iem, jo, kad visi 5 kauli\u0146i ir \u0101rpus putnu barotavas, t\u0101 nekav\u0113joties j\u0101atjauno.) Met kauli\u0146us uz galda; tie neatgrie\u017eas putnu barotav\u0101. Ja viens vai vair\u0101ki kauli\u0146i r\u0101da nor\u0101d\u012bto veidu, pa\u0146em no kr\u0101juma ne vair\u0101k k\u0101 1 \u0161\u012b veida \u017eetonu un uzkr\u0101j to uz sava putna (skat. \u201eBar\u012bbas uzkr\u0101\u0161ana\u201d). Katrs uz putna k\u0101rts eso\u0161ais \u017eetons sp\u0113les beig\u0101s ir v\u0113rts 1 punktu.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -927,7 +922,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -935,7 +931,7 @@
       "Common name": "Bronzas govjputns",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cizd\u0113t olas\u201d, izd\u0113j 1 [egg] uz putna ar [bowl] ligzdu.",
       "Flavor text": "Govjputni izd\u0113j olas citu putnu ligzd\u0101s un bie\u017ei saboj\u0101 vai izspie\u017e saimnieka putna olas.",
-      "Note": "\u0160ie putni dab\u0101 visi ir ligzdu paraz\u012bti: tie d\u0113j olas citu putnu ligzd\u0101s. Cowbirds pat nece\u013c savas ligzdas.<br>Kad cits sp\u0113l\u0113t\u0101js izmanto [grassland] darb\u012bbu olu izd\u0113\u0161anai, tu vari izd\u0113t 1 olu. To dr\u012bksti dar\u012bt tikai vienreiz starp taviem g\u0101jieniem neatkar\u012bgi no t\u0101, cik citu sp\u0113l\u0113t\u0101ju izd\u0113j olas. Cowbird var izd\u0113t olas uz zvaigznes ligzd\u0101m.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -945,8 +941,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -972,7 +967,7 @@
       "Common name": "Br\u016bngalvas govjputns",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cizd\u0113t olas\u201d, izd\u0113j 1 [egg] uz putna ar [bowl] ligzdu.",
       "Flavor text": "Govjputni neveido ligzdas; tie izd\u0113j savas olas citu putnu ligzd\u0101s.",
-      "Note": "\u0160ie putni dab\u0101 visi ir ligzdu paraz\u012bti: tie d\u0113j olas citu putnu ligzd\u0101s. Cowbirds pat nece\u013c savas ligzdas.<br>Kad cits sp\u0113l\u0113t\u0101js izmanto [grassland] darb\u012bbu olu izd\u0113\u0161anai, tu vari izd\u0113t 1 olu. To dr\u012bksti dar\u012bt tikai vienreiz starp taviem g\u0101jieniem neatkar\u012bgi no t\u0101, cik citu sp\u0113l\u0113t\u0101ju izd\u0113j olas. Cowbird var izd\u0113t olas uz zvaigznes ligzd\u0101m.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -982,8 +977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1104,7 +1098,7 @@
       "Common name": "Lielais br\u016bnkaklis",
       "Power text": "Visi sp\u0113l\u0113t\u0101ji velk 1 [card] no kavas.",
       "Flavor text": "\u0100tr\u0101kais re\u0123istr\u0113tais lielais br\u016bnkaklis lidoja ar \u0101trumu 116 kilometri stund\u0101.",
-      "Note": null,
+      "Note": "Velc pulkste\u0146r\u0101d\u012bt\u0101ja virzien\u0101, s\u0101kot ar pa\u0161reiz\u0113jo sp\u0113l\u0113t\u0101ju.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1114,7 +1108,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1310,7 +1305,7 @@
       "Common name": "Skurste\u0146u sv\u012bre",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "\u0160ie putni ir piel\u0101goju\u0161ies ligzdot skurste\u0146os, nevis dobos kokos.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1320,8 +1315,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1385,7 +1379,7 @@
       "Common name": "Me\u017ea z\u012bl\u012bte",
       "Power text": "Ieg\u016bsti 1 [seed] no kr\u0101juma un uzkr\u0101j to uz \u0161\u012bs k\u0101rts. Jebkur\u0101 br\u012bd\u012b vari izt\u0113r\u0113t [seed], kas uzkr\u0101ts uz \u0161\u012bs k\u0101rts.",
       "Flavor text": "Me\u017ea z\u012bl\u012btes ziemai uzkr\u0101j eg\u013cu s\u0113klas (da\u017ek\u0101rt ar\u012b bezmugurkaulniekus).",
-      "Note": "[seed], kas uzkr\u0101ti uz \u0161iem putniem, neskait\u0101s k\u0101 tav\u0101 kr\u0101jum\u0101 raunda beigu m\u0113r\u0137u vajadz\u012bb\u0101m, lai gan ar tiem var izsp\u0113l\u0113t vair\u0101k putnu.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1395,8 +1389,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1556,7 +1549,7 @@
       "Common name": "Mazais dumpis",
       "Power text": "Ieg\u016bsti 1 atkl\u0101tu [card], kas var dz\u012bvot [grassland].",
       "Flavor text": "Tikai 38 cm augsts, \u0161is ir viens no maz\u0101kajiem g\u0101r\u0146iem.",
-      "Note": "Ja neviens ar [card] \u0161aj\u0101 dz\u012bvotn\u0113 nav pieejams, neieg\u016bsti neko.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1566,8 +1559,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1632,7 +1624,7 @@
       "Common name": "Amerikas l\u0113lis",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "Amerikas l\u0113\u013ci ir kr\u0113slas akt\u012bvi un med\u012b lidojo\u0161us kukai\u0146us r\u012btausm\u0101 un kr\u0113sl\u0101.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1642,8 +1634,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1743,7 +1734,7 @@
       "Common name": "K\u016bpera vanags",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 75cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "K\u016bpera vanagi \u013coti neman\u0101mi med\u012b me\u017ea putnus un z\u012bd\u012bt\u0101jus.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1753,8 +1744,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2002,7 +1992,7 @@
       "Common name": "V\u0101lodze",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cieg\u016bt bar\u012bbu\u201d, cita sp\u0113l\u0113t\u0101ja g\u0101jiena beig\u0101s ieg\u016bsti 1 [invertebrate] vai [fruit] no putnu barotavas.",
       "Flavor text": "\u0160is putns b\u016bv\u0113 kausa formas ligzdu, kas piek\u0101rta zem zara augstu kok\u0101.",
-      "Note": "Ja visi putnu barotavas kauli\u0146i r\u0101da vienu un to pa\u0161u skaldni, dr\u012bksti to atjaunot, pirms ieg\u016bt nor\u0101d\u012bto bar\u012bbas veidu. Ja putnu barotav\u0101 nav neviena nor\u0101d\u012bt\u0101 bar\u012bbas veida, neieg\u016bsti neko.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2012,8 +2002,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2153,7 +2142,7 @@
       "Common name": "Lauku zvirbulis",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cieg\u016bt bar\u012bbu\u201d, cita sp\u0113l\u0113t\u0101ja g\u0101jiena beig\u0101s ieg\u016bsti 1 [seed] no putnu barotavas.",
       "Flavor text": "Tradicion\u0101lo jap\u0101\u0146u deju iedvesmoja lauku zvirbu\u013ca plivin\u0101\u0161an\u0101s.",
-      "Note": "Ja visi putnu barotavas kauli\u0146i r\u0101da vienu un to pa\u0161u skaldni, dr\u012bksti to atjaunot, pirms ieg\u016bt nor\u0101d\u012bto bar\u012bbas veidu. Ja putnu barotav\u0101 nav neviena nor\u0101d\u012bt\u0101 bar\u012bbas veida, neieg\u016bsti neko.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2163,8 +2152,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2380,7 +2368,7 @@
       "Common name": "Klin\u0161u \u0113rglis",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 100cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "Klin\u0161u \u0113rg\u013ci galvenok\u0101rt \u0113d tru\u0161a lieluma laup\u012bjumu, bet var uzbrukt ar\u012b m\u0101jlopiem un putniem.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2390,8 +2378,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2417,7 +2404,7 @@
       "Common name": "Ka\u0137u putns",
       "Power text": "Atk\u0101rto br\u016bno sp\u0113ju citam putnam \u0161aj\u0101 dz\u012bvotn\u0113.",
       "Flavor text": "Ka\u0137putni atdarina citus putnus, un tiem ir ar\u012b sauciens, kas skan k\u0101 ka\u0137a \u0146aud\u0113\u0161ana.",
-      "Note": "Da\u017ei putni var atk\u0101rtot cita putna br\u016bno sp\u0113ju. Atk\u0101rtotajam putnam j\u0101b\u016bt taj\u0101 pa\u0161\u0101 dz\u012bvotn\u0113.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2427,8 +2414,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2511,7 +2497,7 @@
       "Common name": "Amerikas \u016bpis",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 100cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "\u0160\u012bs sp\u0113c\u012bg\u0101s p\u016bces var nogalin\u0101t lielu laup\u012bjumu, tostarp skunkus, ka\u0137us un su\u0146us.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2521,8 +2507,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2586,7 +2571,7 @@
       "Common name": "Liel\u0101 skr\u0113j\u0113jdzeguze",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 50cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "Ce\u013cu skr\u0113j\u0113ji reti lido, bet var uzl\u0113kt aug\u0161up, lai izraustu med\u012bjumu no gaisa.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2596,8 +2581,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2977,7 +2961,7 @@
       "Common name": "Linkolna zvirbulis",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "Tomass Linkolns \u0161o zvirbuli kop\u0101 ar D\u017eonu D\u017eeimsu Odubonu sav\u0101ca Kan\u0101d\u0101.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2987,8 +2971,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3311,7 +3294,7 @@
       "Common name": "Amerikas lauku l\u012bja",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 75cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "Amerikas lauku l\u012bjas lido zemu p\u0101ri purviem un p\u013cav\u0101m, mekl\u0113jot laup\u012bjumu.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3321,8 +3304,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3330,7 +3312,7 @@
       "Common name": "Dzied\u0101t\u0101j\u017eagaste",
       "Power text": "Atk\u0101rto br\u016bno sp\u0113ju citam putnam \u0161aj\u0101 dz\u012bvotn\u0113.",
       "Flavor text": "T\u0113vi\u0146\u0161 mimuss savas dz\u012bves laik\u0101 var apg\u016bt apm\u0113ram 200 dziesmu.",
-      "Note": "Da\u017ei putni var atk\u0101rtot cita putna br\u016bno sp\u0113ju. Atk\u0101rtotajam putnam j\u0101b\u016bt taj\u0101 pa\u0161\u0101 dz\u012bvotn\u0113.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3340,8 +3322,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3442,7 +3423,7 @@
       "Common name": "Lielais piek\u016bns",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 100cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "Metoties lejup uzbrukum\u0101, lielais piek\u016bns var sasniegt \u0101trumu l\u012bdz 320 kilometriem stund\u0101.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3452,8 +3433,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3686,7 +3666,7 @@
       "Common name": "Garkn\u0101bja gaura",
       "Power text": "Izvelc 2 [card]. Ja to izdari, sav\u0101 g\u0101jiena beig\u0101s izmet 1 [card] no savas rokas.",
       "Flavor text": "Garkn\u0101bja gaura lidojum\u0101 re\u0123istr\u0113ta ar \u0101trumu 160 kilometri stund\u0101, un t\u0101 ir vis\u0101tr\u0101k\u0101 no vis\u0101m p\u012bl\u0113m.",
-      "Note": null,
+      "Note": "\u0160\u012b sp\u0113ja pievieno k\u0101rtis mitr\u0101ja darb\u012bbai \u201cvilkt k\u0101rti(s)\u201d, bet tai ir cena. N\u0101kamais sp\u0113l\u0113t\u0101js dr\u012bkst s\u0101kt savu g\u0101jienu, kam\u0113r tu izlemj, kuras k\u0101rti(s) izmest.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3696,7 +3676,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3798,7 +3779,7 @@
       "Common name": "Rudais klij\u0101ns",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 75cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "\u0160ie vanagi med\u012b no s\u0113dvietas, metoties lejup, kad tuvum\u0101 ir laup\u012bjums.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3808,8 +3789,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3817,7 +3797,7 @@
       "Common name": "Rudastes klij\u0101ns",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 75cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "Film\u0101s gandr\u012bz vienm\u0113r jebkuram pl\u0113s\u012bgajam putnam izmanto rudastes klij\u0101na saucienu.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3827,8 +3807,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4170,7 +4149,7 @@
       "Common name": "Dzied\u0101t\u0101jzvirbulis",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "Kad resursu ir p\u0101rpiln\u012bb\u0101, dzied\u0101t\u0101jzvirbu\u013ci var izaudzin\u0101t \u010detrus olu d\u0113jumus gad\u0101.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4180,8 +4159,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4264,7 +4242,7 @@
       "Common name": "Dzeltenais g\u0101rnis",
       "Power text": "Ieg\u016bsti 1 atkl\u0101tu [card], kas var dz\u012bvot [wetland].",
       "Flavor text": "Riesta ritu\u0101l\u0101 dzelteno g\u0101r\u0146u t\u0113vi\u0146i pace\u013c savas gar\u0101s, grezn\u0101s rotas spalvas.",
-      "Note": "Ja neviens ar [card] \u0161aj\u0101 dz\u012bvotn\u0113 nav pieejams, neieg\u016bsti neko.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4274,8 +4252,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4302,7 +4279,7 @@
       "Common name": "Pr\u0113riju klij\u0101ns",
       "Power text": "Apl\u016bko [card] no kavas. Ja t\u0101 sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 75cm, pab\u0101z to zem \u0161\u012b putna. Ja n\u0113, izmet to.",
       "Flavor text": "\u0160ie vanagi baro c\u0101\u013cus ar maziem z\u012bd\u012bt\u0101jiem un putniem, bet pieaugu\u0161ie galvenok\u0101rt \u0113d kukai\u0146us.",
-      "Note": "\u0160ie putni \u0113d citus putnus. Apskati kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tumu un sal\u012bdzini to ar t\u0101 med\u012bbu sp\u0113ju.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir maz\u0101ks nek\u0101 putna med\u012bbu sp\u0113ja, pab\u0101z \u0161o k\u0101rti, lai nor\u0101d\u012btu, ka tava pl\u0113s\u0113ja med\u012bba izdev\u0101s. Katra pab\u0101zta k\u0101rts sp\u0113les beig\u0101s ir 1 punkta v\u0113rta.<br>Ja kavas virs\u0113j\u0101s k\u0101rts sp\u0101rnu pl\u0113tums ir vien\u0101ds vai liel\u0101ks nek\u0101 tava pl\u0113s\u0113ja sp\u0113ja, t\u0101 viet\u0101 izmet \u0161o k\u0101rti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4312,8 +4289,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4562,7 +4538,7 @@
       "Common name": "Baltgalvas zvirbulis",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "\u0160ie zvirbu\u013ci dod priek\u0161roku kr\u016bmain\u0101m vid\u0113m daudz\u0101s dz\u012bvotn\u0113s \u2013 no tundras l\u012bdz tuksnesim.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4572,8 +4548,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4785,7 +4760,7 @@
       "Common name": "Dzeltenkn\u0101bja dzeguze",
       "Power text": "Kad cits sp\u0113l\u0113t\u0101js izv\u0113las darb\u012bbu \u201cizd\u0113t olas\u201d, izd\u0113j 1 [egg] uz putna ar [bowl] ligzdu.",
       "Flavor text": "Dzeltenkn\u0101bja dzeguzes izd\u0113j savas olas citu putnu ligzd\u0101s, ja bar\u012bbas ir p\u0101rpiln\u012bb\u0101.",
-      "Note": "\u0160ie putni dab\u0101 visi ir ligzdu paraz\u012bti: tie d\u0113j olas citu putnu ligzd\u0101s. Cowbirds pat nece\u013c savas ligzdas.<br>Kad cits sp\u0113l\u0113t\u0101js izmanto [grassland] darb\u012bbu olu izd\u0113\u0161anai, tu vari izd\u0113t 1 olu. To dr\u012bksti dar\u012bt tikai vienreiz starp taviem g\u0101jieniem neatkar\u012bgi no t\u0101, cik citu sp\u0113l\u0113t\u0101ju izd\u0113j olas. Cowbird var izd\u0113t olas uz zvaigznes ligzd\u0101m.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4795,8 +4770,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4804,7 +4778,7 @@
       "Common name": "Dzeltenkr\u016b\u0161u \u0137au\u0137is",
       "Power text": "Ja \u0161is putns ir pa labi no visiem citiem putniem sav\u0101 dz\u012bvotn\u0113, p\u0101rvieto to uz citu dz\u012bvotni.",
       "Flavor text": "T\u0101 k\u0101 \u0161ie putni dod priek\u0161roku biez\u0101m kr\u016bm\u0101ju audz\u0113m, tos bie\u017e\u0101k dzird nek\u0101 redz.",
-      "Note": "Visi \u0161ie putni var dz\u012bvot da\u017e\u0101d\u0101s dz\u012bvotn\u0113s, un to sp\u0113ja ir p\u0101rvietoties no dz\u012bvotnes uz dz\u012bvotni \u2014 bet tikai tad, ja katrs no tiem ir p\u0113d\u0113jais putns attiec\u012bgaj\u0101 rind\u0101. (Tie var atrasties jebkur\u0101 kolonn\u0101.) Tas var b\u016bt sp\u0113c\u012bgi, lai palielin\u0101tu tavas sp\u0113jas vair\u0101k\u0101s dz\u012bvotn\u0113s un ieg\u016btu punktus raunda beigu m\u0113r\u0137os. Esi uzman\u012bgs, lai neizsp\u0113l\u0113tu citu putnu pa labi no vienas no \u0161\u012bm k\u0101rt\u012bm, cit\u0101di nevar\u0113si izmantot t\u0101s sp\u0113ju!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4814,8 +4788,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5246,7 +5219,7 @@
       "Common name": "Emu",
       "Power text": "Ieg\u016bsti visus [seed], kas ir putnu barotav\u0101. Paturi pusi (noapa\u013cojot uz aug\u0161u), tad izv\u0113lies, k\u0101 sadal\u012bt atliku\u0161o starp p\u0101r\u0113jiem sp\u0113l\u0113t\u0101jiem.",
       "Flavor text": "Da\u017eas pamatiedz\u012bvot\u0101ju kult\u016bras redz emu Piena Ce\u013ca m\u0101ko\u0146os \u2013 tas par\u0101d\u0101s per\u0113\u0161anas laik\u0101.",
-      "Note": "Neizmet nevienu s\u0113klas \u017eetonu; tie j\u0101iedod citiem sp\u0113l\u0113t\u0101jiem.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5256,8 +5229,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5451,7 +5423,7 @@
       "Common name": "Kea",
       "Power text": "Izvelc 1 bonusa k\u0101rti. Vari izmest jebkuru [wild] skaitu, lai izvilktu tikpat papildu bonusa k\u0101r\u0161u. Paturi 1 no k\u0101rt\u012bm, ko izvilki, p\u0101r\u0113j\u0101s izmet.",
       "Flavor text": "\u0160ie apdraud\u0113tie papagai\u013ci nov\u0113roti, k\u0101 gatavo un izmanto r\u012bkus.",
-      "Note": "Vispirms vilc 1 bonusa k\u0101rti, tad izlem, cik papildu k\u0101rtis v\u0113lies vilkt, un izmet atbilsto\u0161u bar\u012bbas daudzumu. \u0160is ir vienreiz\u0113js l\u0113mums.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5461,8 +5433,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5673,15 +5644,14 @@
       "Common name": null,
       "Power text": "Atjauno putnu barotavu, tad par katru bar\u012bbas veidu putnu barotav\u0101 ieg\u016bsti 1 no \u0161\u012b veida.",
       "Flavor text": "\u0160ie putni aizst\u0101v savas ligzdas ar ska\u013ciem saucieniem un pik\u0113jo\u0161iem uzbrukumiem, izmantojot pie\u0161us uz sp\u0101rniem.",
-      "Note": "Kauli\u0146iem, kas r\u0101da divus bar\u012bbas veidus, dr\u012bksti ieg\u016bt abus veidus. Tom\u0113r \u0161\u012b putna sp\u0113ja \u013cauj ieg\u016bt ne vair\u0101k k\u0101 1 \u017eetonu katra bar\u012bbas veida. Ieg\u016bstot bar\u012bbu, iz\u0146em katru kauli\u0146u no putnu barotavas.<br><br>Izpildot \u0161o sp\u0113ju, kauli\u0146us met tikai vienreiz \u2013 s\u0101kum\u0101. Ja, ieg\u016bstot bar\u012bbu ar \u0161\u012b putna sp\u0113ju, atliku\u0161ie putnu barotavas kauli\u0146i r\u0101da tikai vienu skaldni, tos nedr\u012bksti p\u0101rmest k\u0101 Masked Lapwing darb\u012bbas da\u013cu.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6118,15 +6088,14 @@
       "Common name": null,
       "Power text": "Izmet putnu no sava [forest] un ieliec \u0161o putnu t\u0101 viet\u0101 (olu cenu nemaks\u0101). Ja to izdari, uz \u0161\u012b putna izd\u0113j 4 [egg] un no kr\u0101juma ieg\u016bsti 2 [fruit].",
       "Flavor text": "\u0160iem agres\u012bvajiem putniem ir svar\u012bga loma lielu aug\u013cu s\u0113klu izplat\u012b\u0161an\u0101 lietusme\u017e\u0101.",
-      "Note": "Tev j\u0101samaks\u0101 cassowary bar\u012bbas cena, bet ne olu cena. Vari izsp\u0113l\u0113t cassowary tuk\u0161\u0101 viet\u0101, bet tad j\u0101samaks\u0101 t\u0101s olu cena, un tu neizd\u0113j olas un neieg\u016bsti aug\u013cus.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7517,7 +7486,7 @@
       "Common name": "Degunragalks",
       "Power text": "Met jebkurus 2 [die]. Ja uzmet vismaz 1 [fish], uzkr\u0101j 1 [fish] no kr\u0101juma uz \u0161\u012b putna. Visi sp\u0113l\u0113t\u0101ji dr\u012bkst izmest 1 [card] no savas rokas, lai ieg\u016btu 1 [fish] no kr\u0101juma.",
       "Flavor text": "Ligzdo\u0161anas sezonai \u0161ie baros med\u012bjo\u0161ie putni izaudz\u0113 ragveida izaugumu virs kn\u0101bja.",
-      "Note": "Metot 2 kauli\u0146us, tu uzkr\u0101j tikai 1 [fish], pat ja abos kauli\u0146os ir redzama [fish].<br>\u0160o sp\u0113ju otr\u0101 da\u013ca ir neatkar\u012bga no pirm\u0101s: visi sp\u0113l\u0113t\u0101ji dr\u012bkst izmest a, lai ieg\u016btu vienu bar\u012bbu neatkar\u012bgi no t\u0101, vai kauli\u0146a metiens bija veiksm\u012bgs. Tu vienm\u0113r esi iek\u013cauts j\u0113dzien\u0101 \u201cvisi sp\u0113l\u0113t\u0101ji\u201d.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7527,8 +7496,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7775,15 +7743,14 @@
       "Common name": null,
       "Power text": "Met jebkuru 1 [die]. Ja uzmet [invertebrate], uzkr\u0101j 1 [invertebrate] no kr\u0101juma uz \u0161\u012b putna. Visi sp\u0113l\u0113t\u0101ji dr\u012bkst izmest 1 [card] no savas rokas, lai ieg\u016btu 1 [invertebrate] no kr\u0101juma.",
       "Flavor text": "T\u0101pat k\u0101 p\u016bces, vardmutes med\u012b nakt\u012b, bet t\u0101s \u0137er laup\u012bjumu ar kn\u0101bi, nevis ar k\u0101j\u0101m.",
-      "Note": "Skaldnes ([invertebrate]/[seed]) metiens tiek skait\u012bts k\u0101 [invertebrate] metiens.<br>\u0160o sp\u0113ju otr\u0101 da\u013ca ir neatkar\u012bga no pirm\u0101s: visi sp\u0113l\u0113t\u0101ji dr\u012bkst izmest a, lai ieg\u016btu vienu bar\u012bbu neatkar\u012bgi no t\u0101, vai kauli\u0146a metiens bija veiksm\u012bgs. Tu vienm\u0113r esi iek\u013cauts j\u0113dzien\u0101 \u201cvisi sp\u0113l\u0113t\u0101ji\u201d.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -7845,7 +7812,7 @@
       "Common name": "Akvamar\u012bna mu\u0161\u0137\u0113r\u0101js",
       "Power text": "Ja \u0161aj\u0101 g\u0101jien\u0101 tu no putnu barotavas esi ieguvis [invertebrate], ieg\u016bsti 1 [fruit] no kr\u0101juma.",
       "Flavor text": "Kr\u0101sa verditers ir intens\u012bvi zils tonis, ko ieg\u016bst, pievienojot kr\u012btu vai kr\u012bta pulveri vara nitr\u0101ta \u0161\u0137\u012bdumam.",
-      "Note": "Vari attiecin\u0101t \u0161o sp\u0113ju uz [invertebrate], kas ieg\u016bta pirms vai p\u0113c akvamar\u012bna mu\u0161\u0137\u0113r\u0101ja aktiviz\u0113\u0161anas. Tom\u0113r sp\u0113ju vari izmantot tikai vienu reizi g\u0101jien\u0101: ieg\u016bsti tikai 1 [fruit], neatkar\u012bgi no t\u0101, cik ieguvi.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7855,8 +7822,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7991,15 +7957,14 @@
       "Common name": null,
       "Power text": "Visi sp\u0113l\u0113t\u0101ji dr\u012bkst izmest 1 [seed] no sava kr\u0101juma, lai izd\u0113tu 1 [egg].",
       "Flavor text": "\u0160is putns ir labi mask\u0113ts baro\u0161anai atkl\u0101t\u0101 zem\u0113.",
-      "Note": "Ja izmet [seed], dr\u012bksti izd\u0113t [egg] uz jebkura putna, ne oblig\u0101ti uz pa\u0161a Zebra Dove.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

@@ -5,7 +5,8 @@
     "firstVisit: what a visitor whose browser asks for the language gets on a first visit. \"shown\": the site in that language, by itself, and one line that says so. \"offered\": the English site, and one line that offers the language. \"english\": the English site and no line, because the language is only listed.",
     "machineTexts: whether the language's built files hold a text that a machine translated. Its cards then carry the mark of the note on texts that are not printed, its footer has the sentence about them, and it has a rulings file.",
     "noGlyph: where there is one, the letters of the language's texts that a text family of the site has no glyph for, by family. A browser takes such a letter from a font of the device, in another face than its neighbours.",
-    "heldBack: where there is one, why the language is only listed although its count of English card texts would make it shipped: the cards on which one of its texts leaves its box or is cut, by their English names, as they were measured when its texts came in. Such a language keeps what stands behind it in the list (its edition, or the sentence that offers it). When those cards are whole, this goes, and the language's state follows its count."
+    "heldBack: where there is one, why the language is only listed whatever its count of English card texts is: the cards on which one of its texts leaves its box or is cut, by their English names, as they were measured when its texts came in. Such a language keeps what stands behind it in the list (its edition, or the sentence that offers it). When those cards are whole, this goes, and the language's state follows its count.",
+    "englishTexts: where there is one, why the language is only listed though a translation run brought its texts: how many of its card texts are shown in English, of how many, where that is more than 2 in 100, and which texts they are. A card text is a text of a card that is not its name and whose English text has a word; it is shown in English where the language's built file has no text for it. Such a language keeps what stands behind it in the list as well. A language with a machine's texts says this exactly where it is past that line. test/languages.test.mjs holds the two numbers to the built file: when the texts have a translation again and at most 2 in 100 are left, this goes, and the language's state follows its count."
   ],
   "languages": {
     "da": { "firstVisit": "english", "machineTexts": false },
@@ -17,16 +18,16 @@
     "nl": { "firstVisit": "english", "machineTexts": false },
     "pl": { "firstVisit": "english", "machineTexts": false },
     "pt-BR": { "firstVisit": "offered", "machineTexts": true },
-    "tr": { "firstVisit": "shown", "machineTexts": true },
+    "tr": { "firstVisit": "english", "machineTexts": true, "englishTexts": "44 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and the conditions of three bonus cards (Forest Ranger, Grassland Ranger, Wetland Ranger)" },
     "uk": { "firstVisit": "english", "machineTexts": false },
-    "fi": { "firstVisit": "offered", "machineTexts": true },
-    "it": { "firstVisit": "offered", "machineTexts": true },
-    "sr": { "firstVisit": "offered", "machineTexts": true },
-    "sv": { "firstVisit": "offered", "machineTexts": true },
-    "et": { "firstVisit": "english", "machineTexts": true },
-    "id": { "firstVisit": "english", "machineTexts": true },
-    "lv": { "firstVisit": "english", "machineTexts": true },
-    "nb": { "firstVisit": "english", "machineTexts": true },
-    "ro": { "firstVisit": "english", "machineTexts": true }
+    "fi": { "firstVisit": "english", "machineTexts": true, "englishTexts": "46 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and five texts the language's texts lacked before (one flavour text, the conditions of three bonus cards and one bonus card's appendix entry)" },
+    "it": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" },
+    "sr": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" },
+    "sv": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" },
+    "et": { "firstVisit": "english", "machineTexts": true, "englishTexts": "53 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and 12 texts the language's texts lacked before (six bonus cards' conditions and six bonus cards' points lines)" },
+    "id": { "firstVisit": "english", "machineTexts": true, "englishTexts": "43 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and two texts the language's texts lacked before (two flavour texts)" },
+    "lv": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" },
+    "nb": { "firstVisit": "english", "machineTexts": true, "englishTexts": "42 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and one text the language's texts lacked before (one flavour text)" },
+    "ro": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" }
   }
 }

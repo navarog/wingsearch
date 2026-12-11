@@ -24,7 +24,7 @@
       "Common name": "Avocetta americana",
       "Power text": "Quando un altro giocatore compie l'azione \u201cdeporre uova\u201d, deponi 1 [egg] su un altro uccello con un nido [ground].",
       "Flavor text": "Le avocette americane costruiscono i propri nidi, ma parassitano anche i nidi di altri uccelli.",
-      "Note": "Questi uccelli sono tutti parassiti del nido in natura: depongono le uova nei nidi di altri uccelli. I cowbird non costruiscono nemmeno i propri nidi.<br>Quando un altro giocatore usa l'azione [grassland] per deporre uova, puoi deporre 1 uovo. Puoi farlo solo una volta tra i tuoi turni, indipendentemente da quanti altri giocatori depongono uova. Il cowbird pu\u00f2 deporre uova sui nidi a stella.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -415,7 +414,7 @@
       "Common name": "Allocco barrato",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 75cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Il richiamo inquietante dell'allocco barrato suona come \u201cChi cucina per te?\u201d",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -425,8 +424,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -434,7 +432,7 @@
       "Common name": "Quattrocchi d'Islanda",
       "Power text": "Quando un altro giocatore compie l'azione \u201cdeporre uova\u201d, deponi 1 [egg] su un altro uccello con un nido [cavity].",
       "Flavor text": "Queste anatre depongono le uova nel nido di qualsiasi anatra che nidifica in cavit\u00e0.",
-      "Note": "Questi uccelli sono tutti parassiti del nido in natura: depongono le uova nei nidi di altri uccelli. I cowbird non costruiscono nemmeno i propri nidi.<br>Quando un altro giocatore usa l'azione [grassland] per deporre uova, puoi deporre 1 uovo. Puoi farlo solo una volta tra i tuoi turni, indipendentemente da quanti altri giocatori depongono uova. Il cowbird pu\u00f2 deporre uova sui nidi a stella.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -444,8 +442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -491,7 +488,7 @@
       "Common name": "Scricciolo di Bewick",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "Questi scriccioli sono scomparsi in gran parte nella parte orientale del loro areale a causa della predazione dei nidi.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -501,8 +498,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -754,7 +750,7 @@
       "Common name": "Beccogrosso azzurro",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "I frosoni amano in particolare i rampicanti aggrovigliati e le zone cespugliose ai margini delle foreste.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -764,8 +760,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -920,7 +915,7 @@
       "Common name": "Poiana alilarghe",
       "Power text": "Tira tutti i dadi non nella mangiatoia. Se uno qualsiasi dei dadi \u00e8 [rodent], accantona 1 [rodent] dalla riserva su questo uccello.",
       "Flavor text": "Questo falco si vede pi\u00f9 spesso durante la migrazione che quando si trova nell'interno della foresta.",
-      "Note": null,
+      "Note": "Gli uccelli che mangiano roditori o pesci tirano tutti i dadi che non si trovano nella mangiatoia. (Nota che non tirerai mai pi\u00f9 di 4 dadi, perch\u00e9 quando tutti e 5 i dadi sono fuori dalla mangiatoia, essa deve essere azzerata immediatamente.) Tira i dadi sul tavolo; non tornano nella mangiatoia. Se uno o pi\u00f9 dadi mostrano il tipo specificato, prendi al massimo 1 segnalino di quel tipo dalla riserva e accantonalo sulla tua carta (vedi \u00abAccantonare il cibo\u00bb). Ogni segnalino su una carta uccello vale 1 punto alla fine della partita.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -930,7 +925,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -938,7 +934,7 @@
       "Common name": "Vaccaro bronzeo",
       "Power text": "Quando un altro giocatore compie l'azione \u201cdeporre uova\u201d, deponi 1 [egg] su un uccello con un nido [bowl].",
       "Flavor text": "I Cowbird depongono le uova nei nidi di altri uccelli e spesso rompono o spingono fuori le uova dell'uccello ospite.",
-      "Note": "Questi uccelli sono tutti parassiti del nido in natura: depongono le uova nei nidi di altri uccelli. I cowbird non costruiscono nemmeno i propri nidi.<br>Quando un altro giocatore usa l'azione [grassland] per deporre uova, puoi deporre 1 uovo. Puoi farlo solo una volta tra i tuoi turni, indipendentemente da quanti altri giocatori depongono uova. Il cowbird pu\u00f2 deporre uova sui nidi a stella.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -948,8 +944,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -975,7 +970,7 @@
       "Common name": "Molotro testabruna",
       "Power text": "Quando un altro giocatore compie l'azione \u201cdeporre uova\u201d, deponi 1 [egg] su un uccello con un nido [bowl].",
       "Flavor text": "I Cowbird non costruiscono nidi; depongono le uova nei nidi di altri uccelli.",
-      "Note": "Questi uccelli sono tutti parassiti del nido in natura: depongono le uova nei nidi di altri uccelli. I cowbird non costruiscono nemmeno i propri nidi.<br>Quando un altro giocatore usa l'azione [grassland] per deporre uova, puoi deporre 1 uovo. Puoi farlo solo una volta tra i tuoi turni, indipendentemente da quanti altri giocatori depongono uova. Il cowbird pu\u00f2 deporre uova sui nidi a stella.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -985,8 +980,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1107,7 +1101,7 @@
       "Common name": "Moriglione beccolungo",
       "Power text": "Tutti i giocatori pescano 1 [card] dal mazzo.",
       "Flavor text": "Il moriglione beccolungo pi\u00f9 veloce mai registrato volava a 116 chilometri orari.",
-      "Note": null,
+      "Note": "Pesca in senso orario, a partire dal giocatore attivo.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1117,7 +1111,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1310,7 +1305,7 @@
       "Common name": "Rondone dei camini",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "Questi uccelli si sono adattati a nidificare nei camini invece che negli alberi cavi.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1320,8 +1315,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1385,7 +1379,7 @@
       "Common name": "Cincia mora",
       "Power text": "Ottieni 1 [seed] dalla riserva e accantonalo su questa carta. In qualsiasi momento, puoi spendere i [seed] accantonati su questa carta.",
       "Flavor text": "Le Cincie more immagazzinano semi di abete rosso (e a volte invertebrati) per l'inverno.",
-      "Note": "I [seed] accantonati su questi uccelli non contano come presenti nella tua riserva ai fini degli obiettivi di fine round, anche se possono essere usati per giocare altri uccelli.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1395,8 +1389,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1556,7 +1549,7 @@
       "Common name": "Tarabusino",
       "Power text": "Ottieni 1 [card] scoperta che pu\u00f2 vivere in [grassland].",
       "Flavor text": "Con soli 38 cm di altezza, \u00e8 uno dei pi\u00f9 piccoli aironi.",
-      "Note": "Se non \u00e8 disponibile nessuna [card] con quell'habitat, non ottieni nulla.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1566,8 +1559,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1632,7 +1624,7 @@
       "Common name": "Succiacapre sparviere",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "I succiacapre americani sono crepuscolari e cacciano insetti volanti all'alba e al tramonto.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1642,8 +1634,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1743,7 +1734,7 @@
       "Common name": "Sparviere di Cooper",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 75cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Gli sparvieri di Cooper cacciano uccelli dei boschi e mammiferi con grande furtivit\u00e0.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1753,8 +1744,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2002,7 +1992,7 @@
       "Common name": "Rigogolo",
       "Power text": "Quando un altro giocatore compie l'azione \u201cottenere cibo\u201d, ottieni 1 [invertebrate] o [fruit] dalla mangiatoia alla fine del suo turno.",
       "Flavor text": "Questo uccello costruisce un nido a forma di coppa sospeso sotto un ramo, in alto su un albero.",
-      "Note": "Se tutti i dadi nella mangiatoia mostrano la stessa faccia, puoi azzerarla prima di ottenere il tipo di cibo specifico. Se la mangiatoia non contiene nessun tipo di cibo specifico, non ottieni nulla.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2012,8 +2002,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2153,7 +2142,7 @@
       "Common name": "Passera mattugia",
       "Power text": "Quando un altro giocatore compie l'azione \u201cottenere cibo\u201d, ottieni 1 [seed] dalla mangiatoia alla fine del suo turno.",
       "Flavor text": "Una danza tradizionale giapponese \u00e8 stata ispirata dal frullare della passera mattugia.",
-      "Note": "Se tutti i dadi nella mangiatoia mostrano la stessa faccia, puoi azzerarla prima di ottenere il tipo di cibo specifico. Se la mangiatoia non contiene nessun tipo di cibo specifico, non ottieni nulla.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2163,8 +2152,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2380,7 +2368,7 @@
       "Common name": "Aquila reale",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 100cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Le aquile reali si nutrono prevalentemente di prede delle dimensioni di un coniglio, ma possono attaccare il bestiame e altri uccelli.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2390,8 +2378,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2417,7 +2404,7 @@
       "Common name": "Uccello gatto capinero",
       "Power text": "Ripeti un potere marrone di un altro uccello in questo habitat.",
       "Flavor text": "Gli Uccelli gatto imitano altri uccelli e hanno anche un richiamo che suona come il miagolio di un gatto.",
-      "Note": "Alcuni uccelli hanno il potere di ripetere il potere marrone di un altro uccello. L'uccello ripetuto deve trovarsi nello stesso habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2427,8 +2414,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2511,7 +2497,7 @@
       "Common name": "Gufo reale della Virginia",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 100cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Questi gufi possenti possono uccidere prede grandi come moffette, gatti e cani.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2521,8 +2507,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2586,7 +2571,7 @@
       "Common name": "Mim\u00ec maggiore",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 50cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "I correcamino volano raramente, ma possono saltare in alto per afferrare le prede in volo.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2596,8 +2581,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2977,7 +2961,7 @@
       "Common name": "Passero di Lincoln",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "Thomas Lincoln ha raccolto questo passero in Canada insieme a John James Audubon.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2987,8 +2971,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3314,7 +3297,7 @@
       "Common name": "Albanella americana",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 75cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Le albanelle americane volano basso sopra paludi e praterie alla ricerca di prede.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3324,8 +3307,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3333,7 +3315,7 @@
       "Common name": "Mimo poliglotto",
       "Power text": "Ripeti un potere marrone di un altro uccello in questo habitat.",
       "Flavor text": "Un tordo schernitore maschio pu\u00f2 imparare circa 200 canti durante la sua vita.",
-      "Note": "Alcuni uccelli hanno il potere di ripetere il potere marrone di un altro uccello. L'uccello ripetuto deve trovarsi nello stesso habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3343,8 +3325,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3445,7 +3426,7 @@
       "Common name": "Falco pellegrino",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 100cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Gettandosi in picchiata per attaccare, un falco pellegrino pu\u00f2 raggiungere velocit\u00e0 fino a 320 chilometri orari.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3455,8 +3436,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3689,7 +3669,7 @@
       "Common name": "Smergo minore",
       "Power text": "Pesca 2 [card]. Se lo fai, alla fine del tuo turno scarta 1 [card] dalla tua mano.",
       "Flavor text": "Un esemplare di smergo minore \u00e8 stato registrato in volo a 160 chilometri orari, la velocit\u00e0 pi\u00f9 alta tra tutte le anatre.",
-      "Note": null,
+      "Note": "Questo potere aggiunge carte all'azione della zona umida di pescare carte, ma ha un costo. Il giocatore successivo pu\u00f2 iniziare il proprio turno mentre tu decidi quali carte scartare.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3699,7 +3679,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3801,7 +3782,7 @@
       "Common name": "Poiana spallerosse",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 75cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Questi falchi cacciano da un posatoio, lanciandosi in picchiata quando una preda \u00e8 nelle vicinanze.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3811,8 +3792,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3820,7 +3800,7 @@
       "Common name": "Poiana codarossa",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 75cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Nei film si usa quasi sempre il verso della poiana codarossa per qualsiasi rapace.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3830,8 +3810,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4176,7 +4155,7 @@
       "Common name": "Passero cantore",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "Quando le risorse sono abbondanti, i passeri cantori possono allevare quattro covate di uova in un anno.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4186,8 +4165,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4270,7 +4248,7 @@
       "Common name": "Sgarza ciuffetto",
       "Power text": "Ottieni 1 [card] scoperta che pu\u00f2 vivere in [wetland].",
       "Flavor text": "Durante le parate nuziali, i maschi di sgarza ciuffetto drizzano le loro lunghe e appariscenti piume a ciuffo.",
-      "Note": "Se non \u00e8 disponibile nessuna [card] con quell'habitat, non ottieni nulla.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4280,8 +4258,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4308,7 +4285,7 @@
       "Common name": "Poiana di Swainson",
       "Power text": "Guarda una [card] dal mazzo. Se inferiore a 75cm, infilala dietro questo uccello. Altrimenti, scartala.",
       "Flavor text": "Questi falchi nutrono i piccoli con piccoli mammiferi e uccelli, ma gli adulti mangiano per lo pi\u00f9 insetti.",
-      "Note": "Questi uccelli mangiano altri uccelli. Guarda l'apertura alare della carta in cima al mazzo e confrontala con il loro potere di caccia.<br>Se l'apertura alare della carta in cima al mazzo \u00e8 inferiore al potere di caccia dell'uccello, infila quella carta per indicare che il tuo predatore ha cacciato con successo. Ogni carta infilata vale 1 punto alla fine della partita.<br>Se l'apertura alare della carta in cima \u00e8 uguale o superiore al potere del tuo predatore, scartala invece.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4318,8 +4295,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4568,7 +4544,7 @@
       "Common name": "Passero coronabianca",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "Questi passeri prediligono le zone cespugliose di molti habitat, dalla tundra al deserto.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4578,8 +4554,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4791,7 +4766,7 @@
       "Common name": "Cuculo americano",
       "Power text": "Quando un altro giocatore compie l'azione \u201cdeporre uova\u201d, deponi 1 [egg] su un uccello con un nido [bowl].",
       "Flavor text": "I cuculi americani depongono le uova nei nidi di altri uccelli quando il cibo \u00e8 abbondante.",
-      "Note": "Questi uccelli sono tutti parassiti del nido in natura: depongono le uova nei nidi di altri uccelli. I cowbird non costruiscono nemmeno i propri nidi.<br>Quando un altro giocatore usa l'azione [grassland] per deporre uova, puoi deporre 1 uovo. Puoi farlo solo una volta tra i tuoi turni, indipendentemente da quanti altri giocatori depongono uova. Il cowbird pu\u00f2 deporre uova sui nidi a stella.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4801,8 +4776,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4810,7 +4784,7 @@
       "Common name": "Parula pettogiallo",
       "Power text": "Se questo uccello \u00e8 alla destra di tutti gli altri uccelli nel suo habitat, spostalo in un altro habitat.",
       "Flavor text": "Poich\u00e9 questi uccelli prediligono i fitti cespugli, vengono sentiti pi\u00f9 spesso di quanto vengano visti.",
-      "Note": "Questi uccelli possono tutti vivere in una variet\u00e0 di habitat, e il loro potere consiste nello spostarsi da un habitat all'altro, ma solo se sono l'ultimo uccello in quella riga. (Possono trovarsi in qualsiasi colonna.) Questo pu\u00f2 essere potente per aumentare le tue capacit\u00e0 in pi\u00f9 habitat e per segnare gli obiettivi di fine round. Fai attenzione a non giocare un altro uccello a destra di una di queste carte, altrimenti non potrai usare il suo potere!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4820,8 +4794,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5303,7 +5276,7 @@
       "Common name": "Em\u00f9",
       "Power text": "Ottieni tutti i [seed] presenti nella mangiatoia. Tieni la met\u00e0 (arrotondata per eccesso), poi scegli come distribuire il resto tra gli altri giocatori.",
       "Flavor text": "Alcune culture indigene vedono un em\u00f9 nelle nuvole della Via Lattea: appare al momento della nidificazione.",
-      "Note": "Non scartare nessun segnalino di seme; devono essere distribuiti agli altri giocatori.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5313,8 +5286,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5541,7 +5513,7 @@
       "Common name": "Kea",
       "Power text": "Pesca 1 carta bonus. Puoi scartare un numero qualsiasi di [wild] per pescare altrettante carte bonus aggiuntive. Tieni 1 delle carte che hai pescato e scarta le altre.",
       "Flavor text": "Questi pappagalli in pericolo sono stati osservati mentre costruiscono e usano strumenti.",
-      "Note": "Prima peschi 1 carta bonus, poi decidi quante carte aggiuntive vuoi pescare e scarta la quantit\u00e0 corrispondente di cibo. Questa \u00e8 una decisione una tantum.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5551,8 +5523,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5796,7 +5767,7 @@
       "Common name": "Pavoncella mascherata",
       "Power text": "Azzera la mangiatoia, poi, per ogni tipo di cibo nella mangiatoia, ottieni 1 di quel tipo.",
       "Flavor text": "Questi uccelli difendono i nidi con richiami forti e attacchi in picchiata, usando gli sproni sulle ali.",
-      "Note": "Per i dadi che mostrano due tipi di cibo, puoi ottenere entrambi i tipi. Tuttavia, il potere di questo uccello ti permette di ottenere al massimo 1 segnalino per ogni tipo di cibo. Rimuovi ogni dado dalla mangiatoia man mano che ottieni cibo.<br><br>Durante la risoluzione di questo potere, tira i dadi una sola volta, all'inizio. Se, come risultato dell'ottenimento di cibo con il potere di questo uccello, i dadi rimanenti nella mangiatoia mostrano una sola faccia, non puoi ritirarli come parte dell'azione della Pavoncella mascherata.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5806,8 +5777,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6325,7 +6295,7 @@
       "Common name": "Casuario meridionale",
       "Power text": "Scarta un uccello dalla tua [forest] e metti questo uccello al suo posto (non pagare un costo in uova). Se lo fai, deponi 4 [egg] su questo uccello e ottieni 2 [fruit] dalla riserva.",
       "Flavor text": "Questi uccelli aggressivi sono importanti per la dispersione dei semi dei frutti grandi nella foresta pluviale.",
-      "Note": "Devi pagare il costo in cibo del cassowary, ma non il costo in uova. Puoi giocare il cassowary in uno spazio vuoto, ma in tal caso devi pagare il suo costo in uova e non deponi uova n\u00e9 ottieni frutti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6335,8 +6305,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7799,7 +7768,7 @@
       "Common name": "Alchetta rinoceronte",
       "Power text": "Tira 2 qualsiasi [die]. Se tiri almeno 1 [fish], accantona 1 [fish] dalla riserva su questo uccello. Tutti i giocatori possono scartare 1 [card] dalla propria mano per ottenere 1 [fish] dalla riserva.",
       "Flavor text": "Durante la stagione riproduttiva, questi uccelli che cacciano in gruppo sviluppano una struttura simile a un corno sopra il becco.",
-      "Note": "Quando tiri 2 dadi, accantoni solo 1 [fish] anche se entrambi i dadi mostrano [fish].<br>La seconda met\u00e0 di questi poteri \u00e8 indipendente dalla prima: tutti i giocatori possono scartare un per ottenere un cibo, indipendentemente dal fatto che il tiro del dado abbia avuto successo o meno. Tu sei sempre incluso in \u201ctutti i giocatori.\u201d",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7809,8 +7778,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -8060,7 +8028,7 @@
       "Common name": "Bocca di rana di Sri Lanka",
       "Power text": "Tira 1 qualsiasi [die]. Se tiri un [invertebrate], accantona 1 [invertebrate] dalla riserva su questo uccello. Tutti i giocatori possono scartare 1 [card] dalla propria mano per ottenere 1 [invertebrate] dalla riserva.",
       "Flavor text": "Come i gufi, i podargi cacciano di notte \u2013 ma catturano le prede con il becco, non con le zampe.",
-      "Note": "Tirare la faccia ([invertebrate]/[seed]) conta come tirare un [invertebrate].<br>La seconda met\u00e0 di questi poteri \u00e8 indipendente dalla prima: tutti i giocatori possono scartare un per ottenere un cibo, indipendentemente dal fatto che il tiro del dado abbia avuto successo o meno. Tu sei sempre incluso in \u201ctutti i giocatori.\u201d",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -8070,8 +8038,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8136,7 +8103,7 @@
       "Common name": "Pigliamosche azzurrino",
       "Power text": "Se in questo turno hai ottenuto un [invertebrate] dalla mangiatoia, ottieni 1 [fruit] dalla riserva.",
       "Flavor text": "Il colore verditer \u00e8 un blu intenso ottenuto aggiungendo gesso o bianco di Spagna a una soluzione di nitrato di rame.",
-      "Note": "Puoi applicare questo potere agli [invertebrate] ottenuti prima o dopo aver attivato il Pigliamosche azzurrino. Tuttavia, puoi attivare il potere solo una volta per turno: ottieni solo 1 [fruit] indipendentemente da quanti ne hai ottenuti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8146,8 +8113,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8288,7 +8254,7 @@
       "Common name": "Tortora zebrata",
       "Power text": "Tutti i giocatori possono scartare 1 [seed] dalla propria riserva per deporre 1 [egg].",
       "Flavor text": "Questo uccello \u00e8 ben mimetizzato per nutrirsi su terreno aperto.",
-      "Note": "Se scarti un [seed] puoi deporre un [egg] su un qualsiasi uccello, non necessariamente sulla Tortora zebrata stessa.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8298,8 +8264,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

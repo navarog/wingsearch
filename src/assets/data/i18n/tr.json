@@ -21,15 +21,14 @@
       "Common name": "Amerikan K\u0131l\u0131\u00e7gagas\u0131",
       "Power text": "Ba\u015fka bir oyuncu \u201cyumurta koy\u201d eylemini yapt\u0131\u011f\u0131nda, [ground] yuval\u0131 ba\u015fka bir ku\u015fun \u00fczerine 1 [egg] koy.",
       "Flavor text": "Amerikan k\u0131l\u0131\u00e7gagalar\u0131 kendi yuvalar\u0131n\u0131 yapar, ancak ba\u015fka ku\u015flar\u0131n yuvalar\u0131nda parazitlik de yaparlar.",
-      "Note": "Bu ku\u015flar\u0131n hepsi do\u011fada yuva parazitleridir: ba\u015fka ku\u015flar\u0131n yuvalar\u0131na yumurta koyarlar. \u0130nek ku\u015flar\u0131 kendi yuvalar\u0131n\u0131 bile yapmazlar.<br>Ba\u015fka bir oyuncu yumurta koymak i\u00e7in [grassland] eylemini kulland\u0131\u011f\u0131nda, sen 1 yumurta koyabilirsin. Bunu, ka\u00e7 di\u011fer oyuncu yumurta koyarsa koysun, kendi s\u0131ralar\u0131n aras\u0131nda yaln\u0131zca bir kez yapabilirsin. \u0130nek ku\u015fu y\u0131ld\u0131z yuvalara yumurta koyabilir.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -352,15 +351,14 @@
       "Common name": "\u00c7izgili Bayku\u015f",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 75 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "\u00c7izgili bayku\u015fun \u00fcrk\u00fct\u00fcc\u00fc \u00e7a\u011fr\u0131s\u0131 \u201cSana kim yemek pi\u015firiyor?\u201d gibi duyulur.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -368,15 +366,14 @@
       "Common name": "Barrow'un Alt\u0131ng\u00f6z\u00fc",
       "Power text": "Ba\u015fka bir oyuncu \u201cyumurta koy\u201d eylemini yapt\u0131\u011f\u0131nda, [cavity] yuval\u0131 ba\u015fka bir ku\u015fun \u00fczerine 1 [egg] koy.",
       "Flavor text": "Bu \u00f6rdekler yumurtalar\u0131n\u0131, oyuk yuval\u0131 herhangi bir \u00f6rde\u011fin yuvas\u0131na koyar.",
-      "Note": "Bu ku\u015flar\u0131n hepsi do\u011fada yuva parazitleridir: ba\u015fka ku\u015flar\u0131n yuvalar\u0131na yumurta koyarlar. \u0130nek ku\u015flar\u0131 kendi yuvalar\u0131n\u0131 bile yapmazlar.<br>Ba\u015fka bir oyuncu yumurta koymak i\u00e7in [grassland] eylemini kulland\u0131\u011f\u0131nda, sen 1 yumurta koyabilirsin. Bunu, ka\u00e7 di\u011fer oyuncu yumurta koyarsa koysun, kendi s\u0131ralar\u0131n aras\u0131nda yaln\u0131zca bir kez yapabilirsin. \u0130nek ku\u015fu y\u0131ld\u0131z yuvalara yumurta koyabilir.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -416,15 +413,14 @@
       "Common name": "Bewick'in \u00c7itku\u015fu",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Bu \u00e7al\u0131ku\u015flar\u0131, yuvalar\u0131n\u0131n y\u0131rt\u0131c\u0131lar taraf\u0131ndan ya\u011fmalanmas\u0131 nedeniyle menzillerinin do\u011fu kesiminde b\u00fcy\u00fck \u00f6l\u00e7\u00fcde yok olmu\u015ftur.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -652,15 +648,14 @@
       "Common name": "Mavi Kocaba\u015f",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Kocaba\u015flar \u00f6zellikle orman kenarlar\u0131ndaki dola\u015f\u0131k sarma\u015f\u0131klar\u0131 ve \u00e7al\u0131l\u0131k alanlar\u0131 sever.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -797,14 +792,15 @@
       "Common name": "Geni\u015f Kanatl\u0131 \u015eahin",
       "Power text": "Yemlikte olmayan t\u00fcm zarlar\u0131 at. Herhangi biri [rodent] ise, stoktan 1 [rodent] bu ku\u015fta depola.",
       "Flavor text": "Bu \u015fahin, g\u00f6\u00e7 s\u0131ras\u0131nda orman\u0131n i\u00e7 kesimlerinde oldu\u011fundan daha s\u0131k g\u00f6r\u00fcl\u00fcr.",
-      "Note": null,
+      "Note": "Kemirgen veya bal\u0131k yiyen ku\u015flar, yemlikte olmayan t\u00fcm zarlar\u0131 atar. (T\u00fcm 5 zar yemli\u011fin d\u0131\u015f\u0131na \u00e7\u0131kt\u0131\u011f\u0131nda yemlik hemen s\u0131f\u0131rlanmak zorunda oldu\u011fundan, asla 4'ten fazla zar atmayaca\u011f\u0131n\u0131 unutma.) Zarlar\u0131 masaya at; yemli\u011fe geri konmazlar. Bir veya daha fazla zar belirtilen t\u00fcrde yiyecek g\u00f6steriyorsa, stoktan o t\u00fcrde en fazla 1 jeton al ve kart\u0131na depola (bkz. \u201cYiyecek depolama\u201d). Bir ku\u015f kart\u0131ndaki her jeton oyun sonunda 1 puan de\u011ferindedir.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -812,15 +808,14 @@
       "Common name": "Tun\u00e7 \u0130nekku\u015fu",
       "Power text": "Ba\u015fka bir oyuncu \u201cyumurta koy\u201d eylemini yapt\u0131\u011f\u0131nda, [bowl] yuval\u0131 bir ku\u015fun \u00fczerine 1 [egg] koy.",
       "Flavor text": "\u0130nekku\u015flar\u0131 yumurtalar\u0131n\u0131 di\u011fer ku\u015flar\u0131n yuvalar\u0131na koyar ve \u00e7o\u011fu zaman ev sahibi ku\u015fun yumurtalar\u0131n\u0131 k\u0131rar ya da d\u0131\u015far\u0131 iter.",
-      "Note": "Bu ku\u015flar\u0131n hepsi do\u011fada yuva parazitleridir: ba\u015fka ku\u015flar\u0131n yuvalar\u0131na yumurta koyarlar. \u0130nek ku\u015flar\u0131 kendi yuvalar\u0131n\u0131 bile yapmazlar.<br>Ba\u015fka bir oyuncu yumurta koymak i\u00e7in [grassland] eylemini kulland\u0131\u011f\u0131nda, sen 1 yumurta koyabilirsin. Bunu, ka\u00e7 di\u011fer oyuncu yumurta koyarsa koysun, kendi s\u0131ralar\u0131n aras\u0131nda yaln\u0131zca bir kez yapabilirsin. \u0130nek ku\u015fu y\u0131ld\u0131z yuvalara yumurta koyabilir.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -843,15 +838,14 @@
       "Common name": "Boz Ba\u015fl\u0131 \u0130nekku\u015fu",
       "Power text": "Ba\u015fka bir oyuncu \u201cyumurta koy\u201d eylemini yapt\u0131\u011f\u0131nda, [bowl] yuval\u0131 bir ku\u015fun \u00fczerine 1 [egg] koy.",
       "Flavor text": "\u0130nekku\u015flar\u0131 yuva yapmaz; yumurtalar\u0131n\u0131 di\u011fer ku\u015flar\u0131n yuvalar\u0131na koyarlar.",
-      "Note": "Bu ku\u015flar\u0131n hepsi do\u011fada yuva parazitleridir: ba\u015fka ku\u015flar\u0131n yuvalar\u0131na yumurta koyarlar. \u0130nek ku\u015flar\u0131 kendi yuvalar\u0131n\u0131 bile yapmazlar.<br>Ba\u015fka bir oyuncu yumurta koymak i\u00e7in [grassland] eylemini kulland\u0131\u011f\u0131nda, sen 1 yumurta koyabilirsin. Bunu, ka\u00e7 di\u011fer oyuncu yumurta koyarsa koysun, kendi s\u0131ralar\u0131n aras\u0131nda yaln\u0131zca bir kez yapabilirsin. \u0130nek ku\u015fu y\u0131ld\u0131z yuvalara yumurta koyabilir.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -957,14 +951,15 @@
       "Common name": "Yaban \u00d6rde\u011fi",
       "Power text": "T\u00fcm oyuncular desteden 1 [card] \u00e7eker.",
       "Flavor text": "Kaydedilmi\u015f en h\u0131zl\u0131 yaban \u00f6rde\u011fi saatte 116 kilometre h\u0131zla u\u00e7uyordu.",
-      "Note": null,
+      "Note": "Aktif oyuncudan ba\u015flayarak saat y\u00f6n\u00fcnde \u00e7ek.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1136,15 +1131,14 @@
       "Common name": "Baca Ebabili",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Bu ku\u015flar, i\u00e7i bo\u015f a\u011fa\u00e7lar yerine bacalara yuva yapmaya uyum sa\u011flam\u0131\u015ft\u0131r.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1199,7 +1193,7 @@
       "Common name": "\u00c7am ba\u015ftankaras\u0131",
       "Power text": "Stoktan 1 [seed] kazan ve bunu bu karta depola. Bu kartta depolanan [seed]'leri istedi\u011fin zaman harcayabilirsin.",
       "Flavor text": "\u00c7am ba\u015ftankaralar\u0131 k\u0131\u015f i\u00e7in ladin tohumlar\u0131n\u0131 (ve bazen omurgas\u0131zlar\u0131) depolar.",
-      "Note": "Bu ku\u015flarda depolanan [seed], daha fazla ku\u015f oynamak i\u00e7in kullan\u0131labilse de, tur sonu hedefleri a\u00e7\u0131s\u0131ndan sto\u011funda say\u0131lmaz.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1209,8 +1203,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1367,7 +1360,7 @@
       "Common name": "K\u00fc\u00e7\u00fck balaban",
       "Power text": "[grassland] alan\u0131nda ya\u015fayabilen, a\u00e7\u0131k duran 1 [card] kazan.",
       "Flavor text": "Sadece 38 santimetre boyunda olan bu t\u00fcr, en k\u00fc\u00e7\u00fck bal\u0131k\u00e7\u0131llardan biridir.",
-      "Note": "Bu ya\u015fam alan\u0131nda [card] ile uygun bir ku\u015f mevcut de\u011filse, hi\u00e7bir \u015fey kazanma.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1377,8 +1370,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1437,15 +1429,14 @@
       "Common name": "Amerikan \u00c7obanaldatan\u0131",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Gece atmacalar\u0131 alacakaranl\u0131k avc\u0131lar\u0131d\u0131r; \u015fafakta ve ak\u015fam\u00fcst\u00fc u\u00e7an b\u00f6ceklerle beslenirler.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1539,15 +1530,14 @@
       "Common name": "Cooper'\u0131n Atmacas\u0131",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 75 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Cooper'\u0131n atmacalar\u0131, orman ku\u015flar\u0131n\u0131 ve memelileri b\u00fcy\u00fck bir sinsilikle avlar.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1774,7 +1764,7 @@
       "Common name": "Baya\u011f\u0131 sar\u0131asma",
       "Power text": "Ba\u015fka bir oyuncu \u201cyiyecek kazan\u201d eylemini yapt\u0131\u011f\u0131nda, o oyuncunun s\u0131ras\u0131n\u0131n sonunda yemlikten 1 [invertebrate] veya [fruit] kazan.",
       "Flavor text": "Bu ku\u015f, a\u011fac\u0131n y\u00fcksek bir dal\u0131n\u0131n alt\u0131na as\u0131l\u0131, fincan bi\u00e7iminde bir yuva yapar.",
-      "Note": "Yemlikteki t\u00fcm zarlar ayn\u0131 y\u00fcz\u00fc g\u00f6steriyorsa, belirtilen yiyecek t\u00fcr\u00fcn\u00fc kazanmadan \u00f6nce yemli\u011fi s\u0131f\u0131rlayabilirsin. Yemlikte hi\u00e7 belirtilen yiyecek t\u00fcr\u00fc yoksa, hi\u00e7bir \u015fey kazanmazs\u0131n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1784,8 +1774,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -1925,7 +1914,7 @@
       "Common name": "A\u011fa\u00e7 ser\u00e7esi",
       "Power text": "Ba\u015fka bir oyuncu \u201cyiyecek kazan\u201d eylemini yapt\u0131\u011f\u0131nda, o oyuncunun s\u0131ras\u0131n\u0131n sonunda yemlikten 1 [seed] kazan.",
       "Flavor text": "Geleneksel bir Japon dans\u0131, a\u011fa\u00e7 ser\u00e7esinin kanat \u00e7\u0131rp\u0131\u015f\u0131ndan ilham al\u0131narak yap\u0131lm\u0131\u015ft\u0131r.",
-      "Note": "Yemlikteki t\u00fcm zarlar ayn\u0131 y\u00fcz\u00fc g\u00f6steriyorsa, belirtilen yiyecek t\u00fcr\u00fcn\u00fc kazanmadan \u00f6nce yemli\u011fi s\u0131f\u0131rlayabilirsin. Yemlikte hi\u00e7 belirtilen yiyecek t\u00fcr\u00fc yoksa, hi\u00e7bir \u015fey kazanmazs\u0131n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1935,8 +1924,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2140,15 +2128,14 @@
       "Common name": "Kaya Kartal\u0131",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 100 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Kaya kartallar\u0131 \u00e7o\u011funlukla tav\u015fan b\u00fcy\u00fckl\u00fc\u011f\u00fcnde avlar\u0131 yer, ama \u00e7iftlik hayvanlar\u0131na ve ku\u015flara da sald\u0131rabilir.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2171,15 +2158,14 @@
       "Common name": "Gri Kediku\u015fu",
       "Power text": "Bu ya\u015fam alan\u0131ndaki ba\u015fka bir ku\u015fun kahverengi g\u00fcc\u00fcn\u00fc tekrarla.",
       "Flavor text": "Kedi ku\u015flar\u0131 di\u011fer ku\u015flar\u0131 taklit eder; ayr\u0131ca kedi miyavlamas\u0131na benzeyen bir \u00f6t\u00fc\u015fleri de vard\u0131r.",
-      "Note": "Birka\u00e7 ku\u015fun, ba\u015fka bir ku\u015fun kahverengi g\u00fcc\u00fcn\u00fc tekrarlama g\u00fcc\u00fc vard\u0131r. Tekrarlanan ku\u015f ayn\u0131 ya\u015fam alan\u0131nda olmal\u0131d\u0131r.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2253,15 +2239,14 @@
       "Common name": "Amerikan Bayku\u015fu",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 100 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Bu g\u00fc\u00e7l\u00fc bayku\u015flar, kokarca, kedi ve k\u00f6pek dahil b\u00fcy\u00fck avlar\u0131 \u00f6ld\u00fcrebilir.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2322,15 +2307,14 @@
       "Common name": "Ko\u015far Guguk",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 50 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Yol ko\u015fucular\u0131 nadiren u\u00e7ar; ancak havadaki av\u0131n\u0131 kapmak i\u00e7in z\u0131playabilir.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2671,15 +2655,14 @@
       "Common name": "Lincoln'\u00fcn Ser\u00e7esi",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Thomas Lincoln, bu ser\u00e7eyi John James Audubon ile birlikte Kanada'da toplam\u0131\u015ft\u0131r.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -2975,15 +2958,14 @@
       "Common name": "G\u00f6k\u00e7e Tuygun",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 75 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "G\u00f6k\u00e7e tuygunlar, av aramak i\u00e7in batakl\u0131klar\u0131n ve \u00e7ay\u0131rlar\u0131n \u00fczerinde al\u00e7aktan u\u00e7ar.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -2991,15 +2973,14 @@
       "Common name": "Alayc\u0131 Ku\u015f",
       "Power text": "Bu ya\u015fam alan\u0131ndaki ba\u015fka bir ku\u015fun kahverengi g\u00fcc\u00fcn\u00fc tekrarla.",
       "Flavor text": "Erkek taklit\u00e7i ku\u015fu, ya\u015fam\u0131 boyunca yakla\u015f\u0131k 200 \u015fark\u0131 \u00f6\u011frenebilir.",
-      "Note": "Birka\u00e7 ku\u015fun, ba\u015fka bir ku\u015fun kahverengi g\u00fcc\u00fcn\u00fc tekrarlama g\u00fcc\u00fc vard\u0131r. Tekrarlanan ku\u015f ayn\u0131 ya\u015fam alan\u0131nda olmal\u0131d\u0131r.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3085,15 +3066,14 @@
       "Common name": "G\u00f6kdo\u011fan",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 100 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Sald\u0131rmak i\u00e7in dal\u0131\u015fa ge\u00e7en bir g\u00f6kdo\u011fan, saatte 320 kilometreye varan h\u0131zlara ula\u015fabilir.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3299,14 +3279,15 @@
       "Common name": "K\u0131rm\u0131z\u0131 G\u00f6\u011f\u00fcsl\u00fc \u00d6rdek",
       "Power text": "2 [card] \u00e7ek. Bunu yaparsan, s\u0131ran\u0131n sonunda elindeki 1 [card]'\u0131 \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Saatte 160 kilometre h\u0131zla u\u00e7tu\u011fu kaydedilen k\u0131rm\u0131z\u0131 g\u00f6\u011f\u00fcsl\u00fc \u00f6rdek, b\u00fct\u00fcn \u00f6rdekler aras\u0131nda en h\u0131zl\u0131s\u0131d\u0131r.",
-      "Note": null,
+      "Note": "Bu g\u00fc\u00e7, sulak alan\u0131n kart \u00e7ekme eylemine kart ekler, ancak bir bedeli vard\u0131r. Hangi kart\u0131(lar\u0131) \u0131skartaya \u00e7\u0131karaca\u011f\u0131na karar verirken bir sonraki oyuncu s\u0131ras\u0131n\u0131 ba\u015flatabilir.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3393,15 +3374,14 @@
       "Common name": "K\u0131z\u0131l Omuzlu \u015eahin",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 75 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Bu \u015fahinler bir t\u00fcnekten avlan\u0131r, av yak\u0131nlardayken a\u015fa\u011f\u0131 dalar.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3409,15 +3389,14 @@
       "Common name": "K\u0131z\u0131l Kuyruklu \u015eahin",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 75 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Filmlerde neredeyse her zaman herhangi bir y\u0131rt\u0131c\u0131 ku\u015f i\u00e7in k\u0131z\u0131l kuyruklu \u015fahinin \u00e7a\u011fr\u0131s\u0131 kullan\u0131l\u0131r.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -3723,15 +3702,14 @@
       "Common name": "\u00d6t\u00fcc\u00fc Ser\u00e7e",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Kaynaklar bol oldu\u011funda \u00f6t\u00fcc\u00fc ser\u00e7eler bir y\u0131lda d\u00f6rt kulu\u00e7kal\u0131k yumurtadan yavru yeti\u015ftirebilir.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -3802,7 +3780,7 @@
       "Common name": "Alaca bal\u0131k\u00e7\u0131l",
       "Power text": "[wetland] alan\u0131nda ya\u015fayabilen, a\u00e7\u0131k duran 1 [card] kazan.",
       "Flavor text": "\u00c7iftle\u015fme g\u00f6sterilerinde erkek alaca bal\u0131k\u00e7\u0131llar uzun ve g\u00f6steri\u015fli t\u00fcylerini dikle\u015ftirir.",
-      "Note": "Bu ya\u015fam alan\u0131nda [card] ile uygun bir ku\u015f mevcut de\u011filse, hi\u00e7bir \u015fey kazanma.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -3812,8 +3790,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -3837,15 +3814,14 @@
       "Common name": "Swainson'un \u015eahini",
       "Power text": "Desteden bir [card] bak. Kanat a\u00e7\u0131kl\u0131\u011f\u0131 75 cm'den azsa, bunu bu ku\u015fun alt\u0131na yerle\u015ftir. De\u011filse \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Bu \u015fahinler yavrular\u0131n\u0131 k\u00fc\u00e7\u00fck memeli ve ku\u015flarla besler, ancak yeti\u015fkinler \u00e7o\u011funlukla b\u00f6cek yer.",
-      "Note": "Bu ku\u015flar ba\u015fka ku\u015flar\u0131 yer. Destenin en \u00fcstteki kart\u0131n\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131na bak\u0131p bunu y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcyle kar\u015f\u0131la\u015ft\u0131r.<br>Destedeki en \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n avlanma g\u00fcc\u00fcnden azsa, y\u0131rt\u0131c\u0131n\u0131n avlanmada ba\u015far\u0131l\u0131 oldu\u011funu belirtmek i\u00e7in o kart\u0131 alt\u0131na yerle\u015ftir. Alt\u0131na yerle\u015ftirilen her kart oyun sonunda 1 puan de\u011ferindedir.<br>En \u00fcstteki kart\u0131n kanat a\u00e7\u0131kl\u0131\u011f\u0131, y\u0131rt\u0131c\u0131n\u0131n g\u00fcc\u00fcne e\u015fit veya ondan b\u00fcy\u00fckse, bunun yerine kart\u0131 \u0131skartaya \u00e7\u0131kar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4064,15 +4040,14 @@
       "Common name": "Porsuk \u00c7intesi",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Bu ser\u00e7eler, tundradan \u00e7\u00f6le kadar bir\u00e7ok ya\u015fam alan\u0131nda \u00e7al\u0131l\u0131k b\u00f6lgeleri sever.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4254,15 +4229,14 @@
       "Common name": "Sar\u0131 Gagal\u0131 Guguk",
       "Power text": "Ba\u015fka bir oyuncu \u201cyumurta koy\u201d eylemini yapt\u0131\u011f\u0131nda, [bowl] yuval\u0131 bir ku\u015fun \u00fczerine 1 [egg] koy.",
       "Flavor text": "Sar\u0131 gagal\u0131 guguklar, yiyecek bol oldu\u011funda yumurtalar\u0131n\u0131 ba\u015fka ku\u015flar\u0131n yuvalar\u0131na koyar.",
-      "Note": "Bu ku\u015flar\u0131n hepsi do\u011fada yuva parazitleridir: ba\u015fka ku\u015flar\u0131n yuvalar\u0131na yumurta koyarlar. \u0130nek ku\u015flar\u0131 kendi yuvalar\u0131n\u0131 bile yapmazlar.<br>Ba\u015fka bir oyuncu yumurta koymak i\u00e7in [grassland] eylemini kulland\u0131\u011f\u0131nda, sen 1 yumurta koyabilirsin. Bunu, ka\u00e7 di\u011fer oyuncu yumurta koyarsa koysun, kendi s\u0131ralar\u0131n aras\u0131nda yaln\u0131zca bir kez yapabilirsin. \u0130nek ku\u015fu y\u0131ld\u0131z yuvalara yumurta koyabilir.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4270,15 +4244,14 @@
       "Common name": "Sar\u0131 G\u00f6\u011f\u00fcsl\u00fc B\u00fclb\u00fcl",
       "Power text": "Bu ku\u015f, ya\u015fam alan\u0131ndaki di\u011fer t\u00fcm ku\u015flar\u0131n sa\u011f\u0131ndaysa, onu ba\u015fka bir ya\u015fam alan\u0131na ta\u015f\u0131.",
       "Flavor text": "Bu ku\u015flar yo\u011fun \u00e7al\u0131l\u0131klar\u0131 sevdiklerinden, g\u00f6r\u00fcld\u00fcklerinden daha s\u0131k duyulurlar.",
-      "Note": "Bu ku\u015flar\u0131n hepsi \u00e7e\u015fitli ya\u015fam alanlar\u0131nda ya\u015fayabilir ve g\u00fc\u00e7leri, yaln\u0131zca o sat\u0131rdaki son ku\u015f olduklar\u0131nda bir ya\u015fam alan\u0131ndan di\u011ferine ta\u015f\u0131nmakt\u0131r. (Herhangi bir s\u00fctunda olabilirler.) Bu, birden fazla ya\u015fam alan\u0131nda yeteneklerini art\u0131rmak ve tur sonu hedeflerinde puanlamak i\u00e7in g\u00fc\u00e7l\u00fc olabilir. Bu kartlardan birinin sa\u011f\u0131na ba\u015fka bir ku\u015f oynamamaya dikkat et, aksi takdirde g\u00fcc\u00fcn\u00fc kullanamazs\u0131n!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -4727,7 +4700,7 @@
       "Common name": "Emu",
       "Power text": "Yemlikte bulunan t\u00fcm [seed] kazan. Bunlar\u0131n yar\u0131s\u0131n\u0131 (yukar\u0131 yuvarlayarak) tut, ard\u0131ndan kalan\u0131 di\u011fer oyuncular aras\u0131nda nas\u0131l da\u011f\u0131taca\u011f\u0131n\u0131 se\u00e7.",
       "Flavor text": "Baz\u0131 yerli k\u00fclt\u00fcrler Samanyolu'nun bulutlar\u0131nda bir emu g\u00f6r\u00fcr; bu ku\u015f yuva yapma d\u00f6neminde ortaya \u00e7\u0131kar.",
-      "Note": "Herhangi bir tohum jetonunu \u0131skartaya \u00e7\u0131karma; bunlar di\u011fer oyunculara da\u011f\u0131t\u0131lmal\u0131d\u0131r.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4737,8 +4710,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -4935,7 +4907,7 @@
       "Common name": "Kea",
       "Power text": "1 bonus kart\u0131 \u00e7ek. \u0130stedi\u011fin say\u0131da [wild] \u0131skartaya \u00e7\u0131karabilirsin; bu say\u0131 kadar ek bonus kart\u0131 \u00e7ek. \u00c7ekti\u011fin kartlardan 1 tanesini tut, geri kalan\u0131n\u0131 \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Nesli t\u00fckenmekte olan bu papa\u011fanlar\u0131n alet yapt\u0131\u011f\u0131 ve kulland\u0131\u011f\u0131 g\u00f6zlemlenmi\u015ftir.",
-      "Note": "\u00d6nce 1 bonus kart\u0131 \u00e7ekersin, sonra ek olarak ka\u00e7 kart \u00e7ekmek istedi\u011fine karar verir ve buna kar\u015f\u0131l\u0131k gelen miktarda yiyece\u011fi \u0131skartaya \u00e7\u0131kar\u0131rs\u0131n. Bu, tek seferlik bir karard\u0131r.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4945,8 +4917,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5169,15 +5140,14 @@
       "Common name": null,
       "Power text": "Yemli\u011fi s\u0131f\u0131rla, ard\u0131ndan yemlikteki her yiyecek t\u00fcr\u00fcnden 1 tane kazan.",
       "Flavor text": "Bu ku\u015flar yuvalar\u0131n\u0131 y\u00fcksek sesli \u00f6t\u00fc\u015flerle ve kanatlar\u0131ndaki mahmuzlar\u0131 kullanarak yapt\u0131klar\u0131 dal\u0131\u015fl\u0131 sald\u0131r\u0131larla savunur.",
-      "Note": "\u0130ki t\u00fcr yiyecek g\u00f6steren zarlar i\u00e7in, her iki t\u00fcr\u00fc de kazanabilirsin. Ancak bu ku\u015fun g\u00fcc\u00fc, her yiyecek t\u00fcr\u00fcnden en fazla 1 jeton kazanman\u0131 sa\u011flar. Yiyecek kazan\u0131rken her zar\u0131 yemlikten \u00e7\u0131kar.<br><br>Bu g\u00fcc\u00fc uygularken zarlar\u0131 ba\u015fta yaln\u0131zca bir kez at. Bu ku\u015fun g\u00fcc\u00fcyle yiyecek kazanman\u0131n sonucunda yemlikteki kalan zarlar yaln\u0131zca tek bir y\u00fcz g\u00f6steriyorsa, Masked Lapwing'in eylemi s\u0131ras\u0131nda onlar\u0131 yeniden atamazs\u0131n.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -5632,15 +5602,14 @@
       "Common name": null,
       "Power text": "[forest]'\u0131ndaki bir ku\u015fu \u0131skartaya \u00e7\u0131kar ve bu ku\u015fu onun yerine yerle\u015ftir (yumurta bedelini \u00f6deme). Bunu yaparsan, bu ku\u015fa 4 [egg] koy ve stoktan 2 [fruit] kazan.",
       "Flavor text": "Bu sald\u0131rgan ku\u015flar, ya\u011fmur ormanlar\u0131nda b\u00fcy\u00fck meyvelerin tohumlar\u0131n\u0131n yay\u0131lmas\u0131nda \u00f6nemlidir.",
-      "Note": "cassowary\u2019nin yiyecek bedelini \u00f6demek zorundas\u0131n, ama yumurta bedelini \u00f6demek zorunda de\u011filsin. cassowary\u2019yi bo\u015f bir alana oynayabilirsin; ancak bu durumda yumurta bedelini \u00f6demek zorundas\u0131n ve yumurta koymaz ve meyve kazanmazs\u0131n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7007,15 +6976,14 @@
       "Common name": null,
       "Power text": "Herhangi 2 [die] at. En az 1 [fish] atarsan, stoktan 1 [fish] bu ku\u015fta depola. T\u00fcm oyuncular isterse elinden 1 [card] \u0131skartaya \u00e7\u0131kararak stoktan 1 [fish] kazanabilir.",
       "Flavor text": "\u00dcreme mevsimi i\u00e7in bu s\u00fcr\u00fc avc\u0131s\u0131 ku\u015flar, gagalar\u0131n\u0131n \u00fczerinde boynuz benzeri bir yap\u0131 b\u00fcy\u00fct\u00fcr.",
-      "Note": "2 zar atarken, her iki zar da [fish] g\u00f6sterse bile yaln\u0131zca 1 [fish] depolars\u0131n.<br>Bu g\u00fc\u00e7lerin ikinci k\u0131sm\u0131 birinci k\u0131s\u0131mdan ba\u011f\u0131ms\u0131zd\u0131r: Zar at\u0131\u015f\u0131 ba\u015far\u0131l\u0131 olsun ya da olmas\u0131n, t\u00fcm oyuncular bir yiyecek kazanmak i\u00e7in bir \u0131skartaya \u00e7\u0131karabilir. \u201cT\u00fcm oyuncular\u201d kapsam\u0131na her zaman sen de dahilsin.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7247,15 +7215,14 @@
       "Common name": null,
       "Power text": "Herhangi bir 1 [die] at. [invertebrate] atarsan, stoktan 1 [invertebrate] bu ku\u015fta depola. T\u00fcm oyuncular isterse elinden 1 [card] \u0131skartaya \u00e7\u0131kararak stoktan 1 [invertebrate] kazanabilir.",
       "Flavor text": "Bayku\u015flar gibi kurba\u011fa a\u011f\u0131zl\u0131lar da geceleri avlan\u0131r; ama avlar\u0131n\u0131 ayaklar\u0131yla de\u011fil gagalar\u0131yla yakalar.",
-      "Note": "([invertebrate]/[seed]) y\u00fcz\u00fcn\u00fc atmak, [invertebrate] atmak say\u0131l\u0131r.<br>Bu g\u00fc\u00e7lerin ikinci k\u0131sm\u0131 birinci k\u0131s\u0131mdan ba\u011f\u0131ms\u0131zd\u0131r: Zar at\u0131\u015f\u0131 ba\u015far\u0131l\u0131 olsun ya da olmas\u0131n, t\u00fcm oyuncular bir yiyecek kazanmak i\u00e7in bir \u0131skartaya \u00e7\u0131karabilir. \u201cT\u00fcm oyuncular\u201d kapsam\u0131na her zaman sen de dahilsin.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -7317,15 +7284,14 @@
       "Common name": null,
       "Power text": "Bu s\u0131rada yemlikten bir [invertebrate] kazand\u0131ysan, stoktan 1 [fruit] kazan.",
       "Flavor text": "Verditer rengi, bir bak\u0131r nitrat \u00e7\u00f6zeltisine tebe\u015fir veya tebe\u015fir tozu eklenmesiyle elde edilen yo\u011fun bir mavidir.",
-      "Note": "Bu g\u00fcc\u00fc, Verditer flycatcher\u2019\u0131 etkinle\u015ftirmeden \u00f6nce ya da sonra kazan\u0131lan [invertebrate] i\u00e7in uygulayabilirsin. Ancak g\u00fcc\u00fc s\u0131ra ba\u015f\u0131na yaln\u0131zca bir kez kullanabilirsin; ka\u00e7 tane kazanm\u0131\u015f olursan ol yaln\u0131zca 1 [fruit] kazan\u0131rs\u0131n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7454,7 +7420,7 @@
       "Common name": "Zebra kumrusu",
       "Power text": "T\u00fcm oyuncular, stoklar\u0131ndan 1 [seed] \u0131skartaya \u00e7\u0131kararak 1 [egg] koyabilirler.",
       "Flavor text": "Bu ku\u015f a\u00e7\u0131k zeminde beslenmek i\u00e7in iyi bir \u015fekilde kamufle olmu\u015ftur.",
-      "Note": "[seed] \u0131skartaya \u00e7\u0131kar\u0131rsan, [egg] herhangi bir ku\u015fa koyabilirsin; Zebra kumrusunun kendisine koymak zorunda de\u011filsin.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7464,8 +7430,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {
