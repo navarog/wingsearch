@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
+import { PNG } from 'pngjs'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
 import { fromOwnServer } from './own-server'
@@ -1045,15 +1046,6 @@ test('a map whose lands come late shows its places meanwhile, and nothing moves 
 // the edges. The count is the build's own (build/tools/page_maps.py says what is compared and what is
 // skipped); scripts/bird-side/site-maps.py hands it the pictures taken here.
 
-/** The colours down the first column of a picture, one for each of its rows, as the browser reads the picture. */
-const firstColumn = (page: Page, picture: Buffer) => page.evaluate(async base64 => {
-  const bitmap = await createImageBitmap(new Blob([Uint8Array.from(atob(base64), ch => ch.charCodeAt(0))], { type: 'image/png' }))
-  const context = new OffscreenCanvas(bitmap.width, bitmap.height).getContext('2d')
-  context.drawImage(bitmap, 0, 0)
-  const { data } = context.getImageData(0, 0, 1, bitmap.height)
-  return Array.from({ length: bitmap.height }, (_, row) => `rgb(${data[row * 4]}, ${data[row * 4 + 1]}, ${data[row * 4 + 2]})`)
-}, picture.toString('base64'))
-
 /**
  * A picture of the map where it stands in the page: what lies inside the map's border, from the map's first
  * pixel as the browser paints it.
@@ -1092,7 +1084,10 @@ async function mapPicture(page: Page, folder: string, name: string) {
         width: Math.floor(inner.width * scale + 0.5) / scale, height: Math.floor(inner.height * scale) / scale,
       },
       // The box's upper border at the box's middle: one CSS pixel wide, from a CSS pixel above the border to the border's end.
-      border: { colour: style.borderTopColor, rows: Math.round(top * scale), above: { x: Math.floor(box.x + box.width / 2), y: painted.y - 1, width: 1, height: top + 1 } },
+      border: {
+        colour: style.borderTopColor, rows: Math.round(top * scale),
+        above: { x: Math.floor(box.x + box.width / 2), y: painted.y - 1, width: 1, height: top + 1 },
+      },
       whole: box.top >= bar && box.bottom <= innerHeight && box.left >= 0 && box.right <= innerWidth,
     }
   }, scale)
@@ -1100,7 +1095,9 @@ async function mapPicture(page: Page, folder: string, name: string) {
   await twoFrames(page)
   // The picture begins where the map does: the device rows above it are the border's, as many as the border has, and
   // the row above those is not the border's.
-  const above = await firstColumn(page, await page.screenshot({ clip: map.border.above, scale: 'device' }))
+  const strip = PNG.sync.read(await page.screenshot({ clip: map.border.above, scale: 'device' }))
+  const colourOf = (row: number) => `rgb(${[0, 1, 2].map(k => strip.data[row * strip.width * 4 + k]).join(', ')})`
+  const above = Array.from({ length: strip.height }, (_, row) => colourOf(row))
   expect({ border: above.slice(-map.border.rows), before: above.at(-map.border.rows - 1) === map.border.colour },
     `${name}: the rows above the picture are the border of the map's box, and the row above them is not`)
     .toEqual({ border: Array.from({ length: map.border.rows }, () => map.border.colour), before: false })
