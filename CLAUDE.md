@@ -952,6 +952,9 @@ what a first visit gets in each language,
 and whether a language's built files hold a machine's texts,
 which the built files are held to in both directions,
 with a rulings file for exactly those languages;
+that a language which says how many of its card texts are shown in English says the numbers of its built file,
+which are then more than 2 in 100,
+with the count tried on made-up cards;
 that the footer's sentence that the site is no official app of the publisher's has a text in no language file,
 so that it is said in English in every language;
 and that every language has its flag,
@@ -5576,6 +5579,16 @@ the cards on which one of its texts leaves its box or is cut,
 as they were measured when its texts came in.
 Such a language keeps what stands behind it in the list, its edition or the sentence that offers it.
 **When those cards are whole, `heldBack` goes and the language's state follows its count**, in its line of the list, its line of that file and its row below.
+**A language's count is how many of its card texts are shown in English, and a language is shipped where that is at most 2 in 100.**
+A card text is a text of a card that is not its name and whose English text has a word, and it is shown in English where the language's built file has no text for it.
+A change of an English card text takes a translation run's line of that text out of the built file until the text is translated again,
+so a language whose texts a run brought can come to stand past that line.
+Its line then says how many of how many card texts are shown in English, and which they are (`englishTexts`), and the language is only listed, with what stands behind it in the list kept.
+Where its cards hold it back as well, its line keeps its `heldBack`.
+`test/languages.test.mjs` holds the two numbers to the built file:
+when the texts have a translation again and at most 2 in 100 are left,
+it fails and says that `englishTexts` can go,
+and the language's state then follows its count.
 `test/languages.test.mjs` holds the list of languages and the built files to the file, `test/fonts.test.mjs` the letters, and the Karma specs and the browser tests of today's state are made from it.
 **A language that changes its state changes its line of the list, its line of that file and its row below, and no line of a test.**
 What a language's own commit changes beside them is its place in the tests:

@@ -73,20 +73,26 @@ test('today each language is what test/languages-today.json says: shown by itsel
   for (const [code, language] of Object.entries(today.languages)) {
     assert.ok(['shown', 'offered', 'english'].includes(language.firstVisit), `${code}: firstVisit is ${language.firstVisit}`)
     assert.equal(typeof language.machineTexts, 'boolean', `${code}: machineTexts says whether the language has a machine's texts`)
-    assert.deepEqual(Object.keys(language).filter(key => !['firstVisit', 'machineTexts', 'noGlyph', 'heldBack'].includes(key)), [], `${code} says something no test reads`)
+    assert.deepEqual(Object.keys(language).filter(key => !['firstVisit', 'machineTexts', 'noGlyph', 'heldBack', 'englishTexts'].includes(key)), [], `${code} says something no test reads`)
     // A language that is held back is only listed, though its texts are there, and says which cards hold it back.
     if (language.heldBack !== undefined) {
       assert.match(String(language.heldBack), /\(card \d+\)/, `${code}: heldBack names the cards that hold the language back`)
       assert.equal(language.firstVisit, 'english', `${code} is held back, so it is only listed`)
       assert.ok(language.machineTexts, `${code} is held back for texts that a translation run brought`)
     }
+    // A language that shows too many of its card texts in English is only listed, though its texts are there, and says how many.
+    if (language.englishTexts !== undefined) {
+      assert.match(String(language.englishTexts), /^\d+ of \d+ card texts /, `${code}: englishTexts begins with how many of how many card texts are shown in English`)
+      assert.equal(language.firstVisit, 'english', `${code} shows too many of its card texts in English, so it is only listed`)
+      assert.ok(language.machineTexts, `${code}: englishTexts is said of a language that a translation run brought texts for`)
+    }
   }
   // A sentence that offers a language is drawn for a language that is offered and for no other, and
   // nobody is named as its reader who has not read it.
   for (const language of languages.filter(language => language.code !== 'en')) {
     if (byName[language.code] === 'offered') assert.ok(language.offer, `${language.code} is offered, so it has its sentence (offer)`)
-    else assert.ok(!language.offer || today.languages[language.code].heldBack,
-      `${language.code}: a language has its sentence (offer) while it is offered, and keeps it only while it is held back from that`)
+    else assert.ok(!language.offer || today.languages[language.code].heldBack || today.languages[language.code].englishTexts,
+      `${language.code}: a language has its sentence (offer) while it is offered, and keeps it only while its cards or its count of English card texts hold it back from that`)
     assert.ok(!language.read, `${language.code}: no person has read a language's texts for this list yet; say who and when in the same change as the test`)
   }
   // English is the language the site is written in: nobody is offered it, and nobody is named as its reader.
@@ -96,6 +102,64 @@ test('today each language is what test/languages-today.json says: shown by itsel
 
 // What a language's built files hold has to be what the record says of it: a text that a machine
 // translated is marked in the file (`m`), on a card's entry or on a row of the interface.
+// How many of a language's card texts are shown in English: of the texts of a card that are not its
+// name and whose English text has a word, those the language's built file has no text for. The states
+// of the languages of a translation run were decided by that count: shipped where it is at most 2 in
+// 100. A change of an English card text takes the run's line of that text out of the built file until
+// the text is translated again, so a language can come to stand past that line. It then says so in
+// today's record (englishTexts), with the two numbers, and this test holds them to the built file: on
+// the day its texts have followed, it fails here and says that the line can go.
+const CARD_TEXTS = { birds: ['Power text', 'Flavor text', 'Note'], bonuses: ['Condition', 'Explanatory text', 'VP', 'Note'] }
+const cardData = file => JSON.parse(readFileSync(join(root, 'src/assets/data', file), 'utf8'))
+/** Whether a text has a word: a letter is left when its [symbols], <tags> and {places} are taken out. */
+const hasWord = text => typeof text === 'string' && /\p{L}/u.test(text.replace(/\[[^\]]*\]|<[^>]*>|\{[^}]*\}/g, ''))
+/** [the card texts with a word that the language file has no text for, the card texts with a word] */
+const shownInEnglish = (file, cards) => {
+  let english = 0
+  let all = 0
+  for (const [part, fields] of Object.entries(CARD_TEXTS)) {
+    for (const card of cards[part]) {
+      for (const field of fields) {
+        if (!hasWord(card[field])) continue
+        all++
+        const text = file[part]?.[card.id]?.[field]
+        if (typeof text !== 'string' || text.trim() === '') english++
+      }
+    }
+  }
+  return [english, all]
+}
+
+test('a language that says how many of its card texts are shown in English says the numbers of its built file, which are more than 2 in 100', () => {
+  // The count itself, on made-up cards: a name, a text without a word and a card's empty field are no card texts.
+  const made = {
+    birds: [
+      { id: 1, 'Common name': 'A', 'Power text': 'Draw 1 [card].', 'Flavor text': 'A bird.', Note: null },
+      { id: 2, 'Common name': 'B', 'Power text': '[fish]', 'Flavor text': 'Another.', Note: 'An entry.' },
+    ],
+    bonuses: [{ id: 1000, 'Bonus card': 'C', Condition: 'Birds', 'Explanatory text': null, VP: '2[point]', Note: 'About it.' }],
+  }
+  assert.deepEqual(shownInEnglish({ birds: {}, bonuses: {} }, made), [6, 6])
+  assert.deepEqual(shownInEnglish({
+    birds: { 1: { 'Common name': 'Ein A', 'Power text': 'Zieh 1 [card].' }, 2: { Note: ' ' } },
+    bonuses: { 1000: { Condition: 'Vögel', Note: 'Dazu.' } },
+  }, made), [3, 6])
+
+  const cards = { birds: [...cardData('master.json'), ...cardData('hummingbirds.json')], bonuses: cardData('bonus.json') }
+  for (const [code, language] of Object.entries(today.languages)) {
+    if (language.englishTexts === undefined) continue
+    const [, said, of] = String(language.englishTexts).match(/^(\d+) of (\d+) card texts /).map(Number)
+    const [english, all] = shownInEnglish(JSON.parse(readFileSync(join(root, `src/assets/data/i18n/${code}.json`), 'utf8')), cards)
+    const within = english * 100 <= 2 * all
+    assert.deepEqual([said, of], [english, all],
+      `${code}: test/languages-today.json says that ${said} of ${of} card texts are shown in English, and its built file has no text for ${english} of ${all}. `
+      + (within
+        ? 'That is at most 2 in 100: englishTexts can go, and the language\'s state follows its count, in its line of the list, its line of that file and its row of the guide'
+        : 'Put the two numbers right'))
+    assert.ok(!within, `${code}: ${english} of ${all} card texts in English is at most 2 in 100: englishTexts can go, and the language's state follows its count`)
+  }
+})
+
 test('a language has a machine\'s texts exactly where test/languages-today.json says so, and then it has a rulings file', () => {
   for (const [code, language] of Object.entries(today.languages)) {
     const file = JSON.parse(readFileSync(join(root, `src/assets/data/i18n/${code}.json`), 'utf8'))
