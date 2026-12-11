@@ -83,7 +83,7 @@
 }
 
 .title {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 4.2cqh;
     line-height: 4.2cqh;
 }

@@ -12,7 +12,7 @@ $measure: 540px;
 .pack-beak {
     max-width: $measure;
     margin-top: 14px;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 17px;
     font-weight: 300;
     line-height: 1.58;
