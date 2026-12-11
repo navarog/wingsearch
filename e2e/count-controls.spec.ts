@@ -1,4 +1,7 @@
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { SHEETS_FOLDER, sheetFileName } from '../src/app/language-sheet/language-sheet-address'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import {
   ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
@@ -6,7 +9,8 @@ import {
 import { cardOf, cardsOf, isCard, isMember, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
-import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, languageButton, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { SITE_LANGUAGES } from './made-up-languages'
 import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
 import { serveMadeUp } from './made-up-sightings'
 
@@ -46,8 +50,10 @@ const NOT_ON_THE_SITE = RULES_PAGE ? [] : ['rules-link']
 const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
 const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
-/** The one name no walk sends: no bird of the build has the map of sightings yet, and the test of it makes its own. */
+/** A name no walk sends: no bird of the build has the map of sightings yet, and the test of it makes its own. */
 const MAP = 'bird-map-switched'
+/** The other: the button to a language's spreadsheet is drawn on a page that is not English, and the walks are English. Its test picks a language. */
+const SHEET = 'language-spreadsheet'
 
 const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
 
@@ -83,12 +89,12 @@ async function expectOnlyNames(told: Counted) {
   }
 }
 
-test('the walks of this file send every name of the list between them, and the map\'s test the last', () => {
-  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP])
+test('the walks of this file send every name of the list between them, and the map\'s test and the spreadsheet\'s the last two', () => {
+  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET])
   // Every name of the list but one that no control of the site sends as it is (the link to a page the site does not have).
   expect([...walked].sort()).toEqual(CONTROL_NAMES.filter(name => !NOT_ON_THE_SITE.includes(name)).sort())
   // The fold of the related rulings is a phone's: a wide page shows those rulings open.
-  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP]).has(name)))
+  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET]).has(name)))
     .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE])
 })
 
@@ -452,6 +458,78 @@ test('the two maps of a bird: a chip, an arrow or a finger that turns the frame 
 
   // The same after a page load whose first turn is the arrow's or the finger's: covered above by the
   // chip's. What a load starts anew is held by every walk of this file.
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+// "All texts in this language as a spreadsheet", at the foot of the language picker: a button that
+// fetches the workbook of the language the page is shown in and hands it to the browser to save
+// (src/app/language-sheet/). It is drawn on a page that is not English, so this test reads the
+// site in another language: the first of the site's list that the build has a workbook for.
+// The button has one fixed name and no family: the file is of the language the site is shown in,
+// which the page load has told already. Nothing of the file is in any request to the counter.
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const WITH_SHEET = SITE_LANGUAGES.find(language => existsSync(join(SITE, SHEETS_FOLDER, `${language.code}.xlsx`)))
+
+test('the button that fetches a language\'s texts as a spreadsheet says its name in one request, once, and nothing of the file or of the language', async ({ browser, baseURL }) => {
+  expect(WITH_SHEET, 'a language of the site\'s list that the build has a workbook for').toBeTruthy()
+  const { code } = WITH_SHEET
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  /** Every request for a workbook, or for anything of the workbooks' folder. */
+  const fetched: string[] = []
+  page.on('request', request => {
+    if (/\.xlsx(\?|$)/.test(request.url()) || request.url().includes(`/${SHEETS_FOLDER}/`))
+      fetched.push(`${request.method()} ${new URL(request.url()).pathname}`)
+  })
+  await page.goto(`./?lang=${code}`)
+  await expect(page.locator('html')).toHaveAttribute('lang', code)
+  await expect(tiles(page)).toHaveCount(18)
+  await openFilters(page)
+  await languageButton(page).click()
+  const button = languagePanel(page).locator('app-language-sheet button')
+  await expect(button).toHaveCount(1)
+  await button.scrollIntoViewIfNeeded()
+  await sent(told, ['filters-opened', 'language-opened'])
+  await page.waitForTimeout(1500)
+  // The button is drawn and not pressed: no name of its own, and no file.
+  expect(told.controls()).toEqual(['filters-opened', 'language-opened'])
+  expect(fetched).toEqual([])
+
+  // Pressed three times, each press a file that the browser is handed to save: the name leaves once.
+  for (let press = 1; press <= 3; press++) {
+    const [download] = await Promise.all([page.waitForEvent('download'), button.click()])
+    expect(download.suggestedFilename(), `the file of press ${press}`).toBe(sheetFileName(code))
+    await expect(button).not.toHaveAttribute('aria-busy', 'true')
+    if (press === 1) await sent(told, ['filters-opened', 'language-opened', SHEET])
+  }
+  await page.waitForTimeout(1500)
+  expect(told.controls()).toEqual(['filters-opened', 'language-opened', SHEET])
+  // The file came from the site itself, by its address there, once for each press.
+  expect(fetched).toEqual(Array(3).fill(`GET /wingsearch/${SHEETS_FOLDER}/${code}.xlsx`))
+
+  // The one request: a POST without a body to the address the visit goes to, with the name, that it is an event, and the mark of a test's browser.
+  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
+  const pressed = told.counts.filter(count => count.fields.p === SHEET)
+  expect(pressed).toHaveLength(1)
+  const [count] = pressed
+  expect(count.to).toBe(VISITS)
+  expect(count.method).toBe('POST')
+  expect(count.body).toBeNull()
+  expect(count.fields).toEqual({ p: SHEET, e: 'true', b: '153' })
+  expect(Object.keys(count.headers)).not.toContain('cookie')
+  expect(Object.keys(count.headers)).not.toContain('referer')
+  // The name is the same in every language: no member of a family follows it, and it holds no code.
+  expect(told.members()).toEqual([])
+  expect(SHEET.split('-')).not.toContain(code)
+  // Nothing of the file in any request to the counter: not its name, its folder or its kind, in an address or a header.
+  for (const each of told.counts) {
+    const whole = (decodeURIComponent(each.url) + JSON.stringify(each.headers)).toLowerCase()
+    for (const part of [sheetFileName(code), `${code}.xlsx`, '.xlsx', 'xlsx', SHEETS_FOLDER, 'wingsearch-'])
+      expect(whole, `${part} in ${each.url}`).not.toContain(part.toLowerCase())
+  }
+  // What the page load said of the language is the language's own name, as before there was a button.
+  expect(told.uses().filter(name => name.startsWith('language-'))).toEqual([member('language-shown', code), 'language-opened', SHEET])
   await expectOnlyNames(told)
   await leave(told)
 })

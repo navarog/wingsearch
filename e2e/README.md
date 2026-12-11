@@ -232,7 +232,7 @@ nothing at a views address but page views (the visitor who declined is handed on
 and no cookie but the site's own.
 The first test holds the walks to the list:
 between them,
-and with the test of a bird's two maps,
+and with the test of a bird's two maps and the test of the button to a language's spreadsheet,
 they send every name the service has,
 but for `rules-link` while the site has no rules question page:
 the name stays in the service's list,
@@ -295,6 +295,20 @@ and then by an arrow or,
 on the phone,
 by a finger;
 the frame as the page draws it says nothing.
+One presses the button at the foot of the language picker that fetches a language's texts as a spreadsheet,
+on a page in another language than English,
+where alone the button is drawn,
+which is why no walk presses it:
+the walks are English.
+The language is read from the build: the first of the site's list that the build has a workbook for.
+The press says `language-spreadsheet` in one request,
+a POST without a body with the fields `p`,
+`e` and the mark of a test's browser,
+a second and a third press say nothing,
+the file comes from the site itself,
+and no request to the counter holds the file's name,
+its folder or its kind,
+and the button's name holds no language.
 What is never in a name:
 one test types a made-up word into every field of the site (the search field,
 the field of the bonus cards,

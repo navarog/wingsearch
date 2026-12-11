@@ -112,6 +112,7 @@ export const CONTROL_NAMES = [
   'filter-habitats',
   'filter-reset',
   'language-opened',
+  'language-spreadsheet',
   // The list of cards.
   'card-opened-bird',
   'card-opened-hummingbird',

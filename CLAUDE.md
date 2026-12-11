@@ -302,6 +302,17 @@ a link to the bird on another site and a link to a source,
 nothing for a box's "Close" or a text,
 and nothing for a press on the line the page puts after the part,
 on its link or beside it.
+`src/app/count-sheet.spec.ts` holds what the button that fetches a language's texts as a spreadsheet tells the count,
+with the button as the site draws it,
+the real service and a stand-in browser:
+its name when it is pressed,
+in one request without a body,
+nothing while it is drawn,
+nothing more when the file arrives or cannot be had,
+once for a page load however often and in whichever place it is pressed,
+the same name in another language,
+and never the language,
+the file's name or its address.
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -2578,7 +2589,8 @@ one who declined and one who accepted,
 with each control's name once in the order of first use,
 no cookie but the site's own,
 and nothing of it at a views address;
-that the walks and the test of a bird's two maps send every name of the list between them,
+that the walks,
+the test of a bird's two maps and the test of the button to a language's spreadsheet send every name of the list between them,
 but for the name of the link to the rules question page while the site has no such page;
 every button of a row,
 every handle of a slider,
@@ -2607,6 +2619,12 @@ the language and a guess;
 a bird's two maps turned by a chip,
 an arrow and a finger,
 with made-up maps;
+the button at the foot of the language picker that fetches a language's texts as a spreadsheet,
+pressed on a page in another language on both screens,
+which says its name in one request without a body,
+once however often it is pressed,
+with the file fetched from the site and nothing of its name,
+of its address or of the language in the name;
 a made-up word typed into every field,
 a slider moved,
 a ruling's source and a ruling's link pressed,
@@ -4953,6 +4971,8 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
   A file that cannot be had is said in a `role="status"` line under the button, "The spreadsheet could not be fetched.", and the next press asks again.
   The two texts are rows of the `Other` sheet (`sheet` in `src/app/language-words.ts`) that no language has translated, so they are English and say so.
   The button sends no event, and Analytics hears nothing of a press.
+  The count without cookies is told that the button was pressed, by one fixed name, `language-spreadsheet`, once for a page load.
+  It is told nothing of the file: not the language, not the file's name or address, and not whether the file could be had (see "The count without cookies").
 - **No list of the service worker names a workbook.**
   The maker runs after the build has written `ngsw.json`, so the worker fetches none by itself, and no group of `ngsw-config.json` reaches one.
   The worker passes a press on to the server and keeps nothing of the answer; without a connection it answers 504, and the line says that the file could not be fetched.
@@ -5094,6 +5114,7 @@ A visitor who does not read English finds the button in the open filters, as the
   by the site's code for it,
   once its words are on the page.
   It is told nothing of what is typed into the picker's field, and no row has a name of its own (see "The count without cookies").
+  The button at the panel's foot that fetches the language's texts as a spreadsheet has a name of its own, `language-spreadsheet`.
 
 ### A first visit's language, and what is kept of a choice
 
@@ -7883,7 +7904,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   sixteen names of a guess,
   the two ends,
   the two paths,
-  the 36 names of controls,
+  the 37 names of controls,
   the 7 names of screens and a name for every member of the 17 families),
   and holds the service to it whatever it is handed.
   **No name holds anything typed, a value a slider or a field was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
@@ -7936,7 +7957,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 36 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 37 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
   **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no value a slider or a field was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
@@ -8005,12 +8026,13 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   which only narrows the list a card is picked from;
   the Expansions list as it is opened,
   since the pick is what is counted of it;
-  of the language picker everything but its button:
+  of the language picker everything but its button and the button to the spreadsheet of the language's texts:
   its search field,
   its rows,
   its cross,
   and the way to the dialog about helping with a language with everything in that dialog,
-  since what is counted of the picker is its opening and the language the site is then shown in;
+  since what is counted of the picker is its opening,
+  the language the site is then shown in and a press on the button to the spreadsheet;
   a chip of a search read as a sentence;
   the "Bird display" list at the foot of the filter panel,
   with everything in the note it opens,
@@ -8119,7 +8141,14 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   which is never read;
   the language picker,
   whose pick is told by the language the site is then shown in (below);
+  the button that fetches a language's texts as a spreadsheet (`language-spreadsheet`),
+  because the file is of the language the site is shown in,
+  which the same page load has told (`language-shown-<code>`, below):
+  a name of its own for each language would tell the counter nothing more,
+  and would be a second request for a press;
   and every control of Birdle.
+  **Where a visitor changes the language and then presses that button, the page load has told two languages, and the file is of the later one.**
+  The button's name is sent once for a page load, so a second file, of another language, is not told.
 - **A screen that is drawn is counted by a fixed name, without a press.**
   `VIEW_NAMES` in the service is the list,
   7 names of screens (the second table below):
@@ -8311,6 +8340,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
 | `filter-reset` | The Reset button | The filter panel | `src/app/search/search.component.html` |
 | `language-opened` | The button of the language picker, which opens the picker | The filter panel | `src/app/language-picker/language-picker.component.html` |
+| `language-spreadsheet` | The button "All texts in this language as a spreadsheet", which fetches the texts of the language the site is shown in as a file | The foot of the language picker on a page that is not English; and the note on a card's texts that are not printed and the line under the footer's sentence about them, which no language of the site has today | `src/app/language-sheet/language-sheet.component.html` |
 | `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-hummingbird` | The tile of a hummingbird card pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-bonus` | The tile of a bonus card pressed | The list | `src/app/display/display.component.html` |

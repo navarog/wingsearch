@@ -171,7 +171,7 @@ const CONTROLS = [
   'filter-power', 'filter-food', 'filter-nest', 'filter-beak',
   'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost',
   'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
-  'language-opened',
+  'language-opened', 'language-spreadsheet',
   'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link',
   'card-words-fold', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
@@ -1975,7 +1975,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(36)
+      expect(CONTROL_NAMES.length).toBe(37)
       expect(VIEW_NAMES.length).toBe(7)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
     })

@@ -1,7 +1,7 @@
 @if (shown()) {
   <!-- A button, and no link: nothing of the page holds the file's address (language-sheet.component.ts). -->
-  <button type="button" class="sheet" [attr.aria-busy]="fetching() ? 'true' : null" [appEnglish]="english(WORDS.all)"
-    (click)="fetch()">{{ words(WORDS.all) }}</button>
+  <button type="button" class="sheet" appCount="language-spreadsheet" [attr.aria-busy]="fetching() ? 'true' : null"
+    [appEnglish]="english(WORDS.all)" (click)="fetch()">{{ words(WORDS.all) }}</button>
   <!-- For a screen reader too: there from the start, and given its words when a file could not be had. -->
   <span class="failed" role="status" [appEnglish]="toldInEnglish()">{{ told() }}</span>
 }
