@@ -14,6 +14,20 @@ footer {
     margin-top: auto;
 }
 
+// What stands under the list is never what the browser keeps the page's place by. When something
+// above the window's content changes its height, a browser holds the page still by the first thing
+// in view (its scroll anchor), and the list's next cards are such a change for everything under the
+// list. At the page's end in a window no taller than the footer nothing but the footer is in view:
+// the browser then moved the page down with the footer, to its end again, and the list, which takes
+// its next cards when it hears a scroll near its end, went on by itself until it held every card.
+// With no anchor under the list the page stays where it is when the cards come, as it does in a
+// taller window, where the list's own box is in view and is the anchor: the new cards are where the
+// footer was, and the footer under them. (The daily puzzle's page has no list, and its footer is as
+// it was.)
+app-display ~ * {
+    overflow-anchor: none;
+}
+
 .image-wrapper {
     max-width: 400px;
     margin: 0 -10px 0 20px;
@@ -42,18 +56,29 @@ footer {
             text-decoration: unset;
         }
 
-        // What is counted of every visit, above the button that opens the question about the rest.
-        // No wider than the lines above it, so that it does not widen the footer's text. Its lines
-        // are made alike in length: the sentence is a little longer than the width, and broken where
-        // the width ends its last line was the one word "country." (a browser that does not know
-        // `balance` still breaks it there).
-        .counted {
+        // The one line about the count without cookies and the link after it, above the button that
+        // opens the question about the rest, and the line about the painted birds. Neither is wider
+        // than the lines above it, so that it does not widen the footer's text. Where one takes two
+        // rows, on a phone, they are made alike in length (a browser that does not know `balance`
+        // breaks it where the width ends).
+        .counted,
+        .pictures {
             display: inline-block;
             max-width: 38em;
             text-wrap: balance;
         }
 
-        .cookie-settings {
+        // The footer's links are told by their place in a sentence. The count's link stands after
+        // a sentence, so it is underlined as the button under it is.
+        .counted a {
+            text-decoration: underline;
+            text-decoration-style: dotted;
+        }
+
+        // The line about the painted birds ends with the way to the list of their credits, a button
+        // that looks like the one that opens the cookie question.
+        .cookie-settings,
+        .plate-credits {
             padding: 0;
             border: none;
             background: none;
@@ -73,7 +98,8 @@ footer {
 }
 
 // In the flow of the page, at the right as it was when it floated in the corner, and the same size:
-// shrink-to-fit up to the card's 347px, flush left on a screen narrower than that plus 5px.
+// shrink-to-fit, as wide as its one line and its two buttons take, and no wider than the screen
+// less 5px.
 app-consent {
     display: block;
     align-self: flex-end;

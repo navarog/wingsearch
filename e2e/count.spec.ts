@@ -5,9 +5,9 @@ import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANALYTICS, test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
 import { fromOwnServer } from './own-server'
 import { device } from './analytics-stand-in'
-import { onPictures, paintedTexts } from './contrast'
+import { paintedTexts } from './contrast'
 import {
-  BIRDLE, COUNTS, GOOGLE, HEADING, LINE, LINES, LINES_AS_BUILT, MORE, OLD_HEADING, PUZZLE, PUZZLE_ROW, QUESTION, SAYS, STATE, ends, guesses,
+  BIRDLE, COUNTS, FOOTER, HEADING, LINES, LINES_AS_BUILT, OLD_HEADING, QUESTION, SAYS, STATE, WHAT, WHAT_ADDRESS, ends, guesses,
   loads, opens, says,
 } from './count-lines'
 import {
@@ -68,7 +68,7 @@ async function open(told: Counted, path = './') {
 /** Every request to the counter so far, as its address: in the order of the addresses, not of the sending. */
 const asked = (told: Counted) => told.counts.map(count => count.url).sort()
 
-/** The footer's line about the count: the sentence, or no line at all where the site counts nothing. */
+/** The footer's line about the count: the sentence and the words of its link, or no line at all where the site counts nothing. */
 async function footerSays(page: Page, line: string) {
   if (line) await expect(page.locator('footer .counted')).toHaveText(line)
   else await expect(page.locator('footer .counted')).toHaveCount(0)
@@ -554,8 +554,8 @@ test.describe('where nothing is counted', () => {
     const { page } = told
     await open(told)
     await expect(page.getByRole('region', { name: OLD_HEADING })).toBeVisible()
-    await expect(question(page).locator('.counted')).toHaveCount(0)
-    await expect(question(page).locator('.text')).toHaveText(GOOGLE)
+    await expect(question(page).locator('#consent-heading')).toHaveText(OLD_HEADING)
+    await expect(question(page)).not.toContainText('GoatCounter')
     await expect(page.locator('footer .counted')).toHaveCount(0)
     await expect(page.locator('footer')).not.toContainText('GoatCounter')
     await tiles(page).first().click()
@@ -869,32 +869,42 @@ test.describe('with the service worker', () => {
 })
 
 // What the pages say about counting is what is sent, in each of the three states a build can be in.
+// The question asks in one line and says nothing of the count without cookies; the footer says in
+// one line that visits are counted, and its link leads to the part of the README that says what.
 test.describe('the words', () => {
   const said = async (page: Page) => ({
     heading: await question(page).locator('#consent-heading').innerText(),
-    // No line at all where the site counts nothing.
-    line: (await question(page).locator('.counted').allInnerTexts()).join(' | '),
-    google: await question(page).locator('.text').innerText(),
+    choices: await question(page).locator('button').allInnerTexts(),
   })
+  const CHOICES = ['Accept', 'Decline']
   /** The sentences of one of Birdle's sheets about what is counted: the count's own, wherever visits are counted, and Google Analytics'. */
   const sheetSays = (games: boolean) => games ? [BIRDLE, BIRDLE_GOOGLE] : [BIRDLE_GOOGLE]
-  /** The line about the count sentence by sentence: each is an element of its own, in the question and in the footer. */
-  const sentences = (page: Page, where: 'app-consent' | 'footer') => page.locator(`${where} .counted > span`)
+  /** The footer's sentence and the link after it: each is an element of its own. */
+  const sentence = (page: Page) => page.locator('footer .counted > span')
+  const link = (page: Page) => page.locator('footer .counted > a')
 
   test(`the build as it is (${STATE}): the question, the footer and Birdle's sheets say that, and that is what is sent`, async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { asBuilt: true })
     const { page } = told
     await open(told)
     await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
-    expect(await said(page)).toEqual({ heading: SAYS.heading, line: SAYS.line, google: GOOGLE })
-    await expect(sentences(page, 'app-consent')).toHaveText(SAYS.sentences)
-    // The same line stands in the footer, above the button that opens the question again.
+    expect(await said(page)).toEqual({ heading: SAYS.heading, choices: CHOICES })
+    // The question does not name the counter. The footer does, above the button that opens the
+    // question again, and after its sentence stands the link to what is counted.
+    await expect(question(page)).not.toContainText('GoatCounter')
     await footerSays(page, SAYS.line)
-    await expect(sentences(page, 'footer')).toHaveText(SAYS.sentences)
-    // Nothing is said of what this build does not count: of a count at all, of page views by kind.
+    if (COUNTS.visits) {
+      await expect(sentence(page)).toHaveText(FOOTER)
+      await expect(link(page)).toHaveText(WHAT)
+      // The link is read and not followed: it leads to another site.
+      expect(await link(page).evaluate((a: HTMLAnchorElement) => [a.getAttribute('href'), a.target, a.rel]))
+        .toEqual([WHAT_ADDRESS, '_blank', 'noopener noreferrer'])
+    }
+    // Nothing is said of a count where this build counts nothing, and no page says the sentences
+    // that are the README's: what is counted of a visit, of Birdle, of the kinds of pages.
     if (!COUNTS.visits) await expect(page.locator('body')).not.toContainText('GoatCounter')
-    if (!COUNTS.visits) await expect(page.locator('body')).not.toContainText('are counted too')
-    if (!COUNTS.views) await expect(page.locator('body')).not.toContainText('kind of page')
+    await expect(page.locator('body')).not.toContainText('are counted too')
+    await expect(page.locator('body')).not.toContainText('kind of page')
     // On the English site no sentence says of itself that it is English.
     await expect(page.locator('app-consent [lang], footer .counted [lang]')).toHaveCount(0)
     await page.goto('birdle')
@@ -914,14 +924,14 @@ test.describe('the words', () => {
   })
 
   for (const consent of ['granted', 'denied'] as const)
-    test(`a visitor who answered long ago (${consent}) is not asked again and reads the footer, which says what this build counts`, async ({ browser, baseURL }) => {
+    test(`a visitor who answered long ago (${consent}) is not asked again and reads the footer, which says that this build counts`, async ({ browser, baseURL }) => {
       const told = await counted(browser, baseURL, { asBuilt: true, consent })
       await open(told)
       await expect(question(told.page)).toHaveCount(0)
       await footerSays(told.page, SAYS.line)
-      // The footer's button brings the question back, with the same line.
-      await told.page.locator('footer .cookie-settings').evaluate((link: HTMLElement) => link.click())
-      expect(await said(told.page)).toEqual({ heading: SAYS.heading, line: SAYS.line, google: GOOGLE })
+      // The footer's button brings the question back, with its one line.
+      await told.page.locator('footer .cookie-settings').evaluate((button: HTMLElement) => button.click())
+      expect(await said(told.page)).toEqual({ heading: SAYS.heading, choices: CHOICES })
       await expect.poll(() => told.counts.length).toBe(loads('list').length)
       await leave(told)
     })
@@ -933,10 +943,10 @@ test.describe('the words', () => {
     test(`handed ${visits ? 'a visits address' : 'no visits address'} and ${views ? 'a views address' : 'no views address'}, the pages say what such a build counts`, async ({ browser, baseURL }) => {
       const told = await counted(browser, baseURL, { visits, views })
       const { page } = told
-      const state = says(!!visits, !!visits && !!views)
+      const state = says(!!visits)
       await open(told)
       await expect(page.getByRole('region', { name: state.heading })).toBeVisible()
-      expect(await said(page)).toEqual({ heading: state.heading, line: state.line, google: GOOGLE })
+      expect(await said(page)).toEqual({ heading: state.heading, choices: CHOICES })
       await footerSays(page, state.line)
       await page.goto('birdle')
       await expect(page.locator('app-daily-help dialog')).toBeVisible()
@@ -946,13 +956,13 @@ test.describe('the words', () => {
       await leave(told)
     })
 
-  test('with a views address: the question and the footer say what else is counted, between the two sentences they always have', async ({ browser, baseURL }) => {
+  test('with a views address the question and the footer say what they say without one: what else is counted is the README\'s to say', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await open(told)
-    expect(await said(page)).toEqual({ heading: HEADING, line: `${LINE} ${MORE} ${PUZZLE}`, google: GOOGLE })
-    await expect(page.locator('footer .counted')).toHaveText(`${LINE} ${MORE} ${PUZZLE}`)
-    await expect(sentences(page, 'footer')).toHaveText([LINE, MORE, PUZZLE])
+    expect(await said(page)).toEqual({ heading: HEADING, choices: CHOICES })
+    await expect(page.locator('footer .counted')).toHaveText(`${FOOTER} ${WHAT}`)
+    await expect(page.locator('body')).not.toContainText('kind of page')
     await page.goto('birdle')
     await expect(page.locator('app-daily-help dialog')).toBeVisible()
     await expect(page.locator('app-daily-help .counted')).toHaveText([BIRDLE, BIRDLE_GOOGLE])
@@ -962,33 +972,33 @@ test.describe('the words', () => {
     await leave(told)
   })
 
-  // Each sentence of the line is a row of the language's file. One the language has is shown in
-  // that language; one it lacks is shown in English, and says so (`lang="en"`), each for itself.
-  test('in a translated language the heading and each sentence of the line are that language\'s where it has them, and say that they are English where not', async ({ browser, baseURL }) => {
+  // The question's line, the footer's sentence and its link are three rows of the language's file.
+  // One the language has is shown in that language; one it lacks is shown in English, and says so
+  // (`lang="en"`), each for itself. The question names the counter in no language.
+  test('in another language the question\'s line, the footer\'s sentence and its link are that language\'s where it has them, and say that they are English where not', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
-    for (const language of ['de', 'ja', 'uk']) {
+    for (const language of ['de', 'ja', 'uk', 'tr']) {
       const { other }: { other: Record<string, { Translated: string | null }> } =
         JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'i18n', `${language}.json`), 'utf8'))
       const words = (english: string) => other[english].Translated
-      // A sentence as the page shows it: the language's, unless it has none or its translation lost the place of the puzzle's name.
-      const shown = (row: string) => {
-        const translated = words(row)
-        const used = translated && translated.includes('{name}') === row.includes('{name}') ? translated : row
-        return { text: used.replace('{name}', 'Birdle'), lang: used === row ? 'en' : null }
-      }
-      const line = [LINE, MORE, PUZZLE_ROW].map(shown)
+      /** A text as the page shows it: the language's, or the English one where it has none. */
+      const shown = (row: string) => ({ text: words(row) || row, lang: words(row) ? null : 'en' })
+      const [heading, counted, more] = [HEADING, FOOTER, WHAT].map(shown)
       await page.goto(`./?lang=${language}`)
-      await expect(question(page).locator('#consent-heading')).toHaveText(words(HEADING))
-      for (const where of ['app-consent', 'footer'] as const) {
-        await expect(sentences(page, where)).toHaveText(line.map(({ text }) => text))
-        expect(await sentences(page, where).evaluateAll(all => all.map(sentence => sentence.getAttribute('lang'))), `${language}, ${where}`)
-          .toEqual(line.map(({ lang }) => lang))
-        await expect(page.locator(`${where} .counted`)).toHaveText(line.map(({ text }) => text).join(' '))
-      }
-      expect(words(HEADING), `${language}: the heading names Google Analytics`).toMatch(/Google/)
-      expect(words(LINE), `${language}: the line names the counter`).toContain('GoatCounter')
-      expect(line[0].lang, `${language}: the sentence about visits is the language's`).toBeNull()
+      await expect(page.locator('html')).toHaveAttribute('lang', language)
+      await expect(question(page).locator('#consent-heading')).toHaveText(heading.text)
+      expect(await question(page).locator('#consent-heading').getAttribute('lang'), `${language}: the question's line`).toBe(heading.lang)
+      await expect(question(page)).not.toContainText('GoatCounter')
+      await expect(sentence(page)).toHaveText(counted.text)
+      await expect(link(page)).toHaveText(more.text)
+      expect(await page.locator('footer .counted > *').evaluateAll(all => all.map(part => part.getAttribute('lang'))), `${language}: the footer's line`)
+        .toEqual([counted.lang, more.lang])
+      await expect(page.locator('footer .counted')).toHaveText(`${counted.text} ${more.text}`)
+      if (words(HEADING)) expect(words(HEADING), `${language}: the question's line names Google Analytics`).toMatch(/Google/)
+      if (words(FOOTER)) expect(words(FOOTER), `${language}: the footer's sentence names the counter`).toContain('GoatCounter')
+      // Three languages that had the question in their own words before it was one line have it still.
+      if (language !== 'tr') expect([heading.lang, counted.lang, more.lang], `${language}: the three texts are the language's`).toEqual([null, null, null])
     }
     await leave(told)
   })
@@ -1007,37 +1017,37 @@ test.describe('the words', () => {
     await leave(told)
   })
 
-  // The footer's sentence is a little longer than the footer's text is wide. Broken where the width
-  // ends, its last line was the one word "country."; its lines are made alike in length instead.
-  for (const views of ['', VIEWS])
-    test(`the footer's line ${views ? 'with a views address' : 'about visits'} does not end on a word alone: its lines are alike in length`, async ({ browser, baseURL, isMobile }) => {
-      test.skip(isMobile, 'the line is two lines or more at every width; measured in the wide window')
-      const told = await counted(browser, baseURL, { views, consent: 'denied' })
-      const { page } = told
-      await open(told, './?find=osprey')
-      await expect(page.locator('footer .counted')).toHaveText(says(true, !!views).line)
-      await page.evaluate(() => document.fonts.ready)
-      for (const width of [1280, 1000, 720]) {
-        await page.setViewportSize({ width, height: 800 })
-        const lines = await page.locator('footer .counted').evaluate(line => {
-          // One box for each line of each run of text (a sentence is an element of its own, and a
-          // range over the whole line would count its box beside its text's): the boxes that share
-          // a top are one line.
-          const wide = new Map<number, number>()
-          const range = document.createRange()
-          const texts = document.createTreeWalker(line, NodeFilter.SHOW_TEXT)
-          for (let text = texts.nextNode(); text; text = texts.nextNode()) {
-            range.selectNodeContents(text)
-            for (const box of Array.from(range.getClientRects()))
-              wide.set(Math.round(box.top), (wide.get(Math.round(box.top)) ?? 0) + box.width)
-          }
-          return [...wide.values()].map(Math.round)
-        })
-        expect(lines.length, `${width}px: lines of the footer's sentence`).toBeGreaterThanOrEqual(2)
-        expect(Math.min(...lines), `${width}px: the shortest of the lines ${lines.join(', ')}px`).toBeGreaterThan(Math.max(...lines) * 0.6)
-      }
-      await leave(told)
-    })
+  // The footer's line is short: one row in a wide window. Where it takes two, in a window 720px
+  // wide, where the footer's picture stands beside its text, and on a phone, the rows are made
+  // alike in length, so that the last is not a word alone.
+  test('the footer\'s line is one row in a wide window, and on a narrow one its rows are alike in length', async ({ browser, baseURL, isMobile }) => {
+    const told = await counted(browser, baseURL, { consent: 'denied' })
+    const { page } = told
+    await open(told, './?find=osprey')
+    await expect(page.locator('footer .counted')).toHaveText(says(true).line)
+    await page.evaluate(() => document.fonts.ready)
+    for (const width of isMobile ? [390, 320] : [1280, 1000, 720]) {
+      await page.setViewportSize({ width, height: 800 })
+      const rows = await page.locator('footer .counted').evaluate(line => {
+        // One box for each row of each run of text (the sentence and the link are elements of
+        // their own, and a range over the whole line would count each box beside its text's):
+        // the boxes that share a top are one row.
+        const wide = new Map<number, number>()
+        const range = document.createRange()
+        const texts = document.createTreeWalker(line, NodeFilter.SHOW_TEXT)
+        for (let text = texts.nextNode(); text; text = texts.nextNode()) {
+          range.selectNodeContents(text)
+          for (const box of Array.from(range.getClientRects()))
+            wide.set(Math.round(box.top), (wide.get(Math.round(box.top)) ?? 0) + box.width)
+        }
+        return [...wide.values()].map(Math.round)
+      })
+      if (width >= 1000) expect(rows.length, `${width}px: rows of the footer's line`).toBe(1)
+      expect(rows.length, `${width}px: rows of the footer's line`).toBeLessThanOrEqual(2)
+      expect(Math.min(...rows), `${width}px: the shortest of the rows ${rows.join(', ')}px`).toBeGreaterThan(Math.max(...rows) * 0.6)
+    }
+    await leave(told)
+  })
 
   // Birdle's sentence about the count is two lines of the how-to-play sheet on such a phone. A
   // third line, which a longer sentence was, made the sheet taller than the screen leaves it, and
@@ -1067,14 +1077,11 @@ test.describe('the words', () => {
   })
 })
 
-// A first visit, with the question unanswered and its new line: the question is whole in the window,
-// its two buttons and what stands near it each take a press of their own, and the line stands
-// clear of the falcon in the card's corner. As the build ships and with a views address, in English
-// and in German, whose question is the longest.
+// A first visit, with the question unanswered: the question is whole in the window, and its two
+// buttons and what stands near it each take a press of their own. As the build ships and with a
+// views address, in English and in German, whose words are longer.
 test.describe('the question on a first visit', () => {
   const SIZES = [[1280, 800], [1000, 800], [390, 844]] as const
-  /** The falcon is drawn 148px tall from the card's foot. */
-  const FALCON = 148
 
   for (const [width, height] of SIZES)
     for (const views of ['', VIEWS])
@@ -1093,39 +1100,31 @@ test.describe('the question on a first visit', () => {
           expect(missed).toEqual([])
           const box = await page.evaluate(() => {
             const card = document.querySelector('app-consent mat-card').getBoundingClientRect()
-            const line = document.querySelector('app-consent .counted').getBoundingClientRect()
-            const text = document.querySelector('app-consent .text').getBoundingClientRect()
             return {
               left: card.left, right: card.right, wide: document.documentElement.clientWidth,
-              lineToFoot: card.bottom - line.bottom, textRight: card.right - text.right,
               sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
             }
           })
           expect(box.left, 'the question begins inside the window').toBeGreaterThanOrEqual(0)
           expect(box.right, 'the question ends inside the window').toBeLessThanOrEqual(box.wide)
           expect(box.sideways, 'the page does not scroll sideways').toBe(0)
-          expect(box.lineToFoot, 'the line about the count ends above the falcon').toBeGreaterThanOrEqual(FALCON)
 
-          // The question stands on a picture that is darker in places, and which place lies under a
-          // text follows the question's size: each of its texts is held to the pixels under it.
+          // The question's ground is one plain colour, and each of its texts is held to it.
           const texts = await paintedTexts(page, { root: 'app-consent', mark: true })
-          expect(texts.length, 'the heading, each sentence about the count, the words about Google Analytics and the two choices')
-            .toBe(4 + says(true, !!views).sentences.length)
-          await onPictures(page, texts)
-          expect(texts.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)
+          expect(texts.length, 'the line and the two choices').toBe(3)
+          expect(texts.map(text => text.ratio), 'no text of the question stands on a picture').not.toContain(null)
           expect(texts.filter(text => text.ratio < text.line).map(text => `"${text.text}": ${text.ratio.toFixed(2)} to 1 on ${text.ground}`)).toEqual([])
           await leave(told)
         })
 })
 
-// A site that counts nothing has the question it always had, and its box: 347px at the most and,
-// in English, 200px tall, which with the links under it is exactly what the room under the search
-// panel takes once the question has left. So the list of such a site does not move at the answer.
-// (With its line about the count the question is wider and taller, and the list goes up by what it
-// is taller: question-leaves.spec.ts.)
-test.describe('with no visits address the question has the box it always had', () => {
+// A site that counts nothing has the same box with the line it always had, "May we count your
+// visit?". From 850px the question stands in the room the search panel keeps under itself, which
+// is as tall with the question as without it, so the list does not move at the answer.
+// (question-leaves.spec.ts holds the same for a site that counts.)
+test.describe('with no visits address the question is the same box with the line it always had', () => {
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]] as const)
-    test(`${width}x${height}: 347 by 200px, every control near it takes its press, and the list stays where it is at the answer`, async ({ browser, baseURL, isMobile }) => {
+    test(`${width}x${height}: one line and two buttons, every control near it takes its press, and the list stays where it is at the answer`, async ({ browser, baseURL, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'each size in the project that has its kind of screen')
       const told = await counted(browser, baseURL, { visits: '', views: VIEWS, more: { viewport: { width, height } } })
       const { page } = told
@@ -1142,16 +1141,18 @@ test.describe('with no visits address the question has the box it always had', (
         }
       })
       const before = await box()
-      expect([before.wide, before.tall], 'the question\'s box').toEqual([347, 200])
+      // One row from 850px, and on a phone the line with the two buttons under it or beside it.
+      expect(before.tall, 'how tall the question\'s box is').toBeLessThanOrEqual(width >= 850 ? 72 : 120)
+      expect(before.wide, 'how wide the question\'s box is').toBeLessThanOrEqual(width - 5)
       expect(before.sideways, 'the page does not scroll sideways').toBe(0)
 
       const { tried, missed } = await pressesMissed(page, 'app-consent .choice, .list-links a')
       expect(tried).toBe((2 + LINKS) * 3)
       expect(missed).toEqual([])
-      // Its four texts (no line about a count) are held to the pixels of the picture under them.
+      // Its three texts are held to the plain ground under them.
       const texts = await paintedTexts(page, { root: 'app-consent', mark: true })
-      expect(texts.length, 'the heading, the words about Google Analytics and the two choices').toBe(4)
-      await onPictures(page, texts)
+      expect(texts.length, 'the line and the two choices').toBe(3)
+      expect(texts.map(text => text.ratio), 'no text of the question stands on a picture').not.toContain(null)
       expect(texts.filter(text => text.ratio < text.line).map(text => `"${text.text}": ${text.ratio.toFixed(2)} to 1 on ${text.ground}`)).toEqual([])
 
       await question(page).getByRole('button', { name: 'Decline' }).click()

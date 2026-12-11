@@ -44,7 +44,22 @@
                   "**/*.jpeg",
                   "**/.gitkeep",
                   "fonts/**",
-                  "cards/birds-diffusion/**"
+                  "cards/birds-diffusion/**",
+                  "icons/i18n/bg.*",
+                  "icons/i18n/cs.*",
+                  "icons/i18n/el.*",
+                  "icons/i18n/et.*",
+                  "icons/i18n/fi.*",
+                  "icons/i18n/hu.*",
+                  "icons/i18n/id.*",
+                  "icons/i18n/it.*",
+                  "icons/i18n/lv.*",
+                  "icons/i18n/nb.*",
+                  "icons/i18n/pt-BR.*",
+                  "icons/i18n/pt-PT.*",
+                  "icons/i18n/ro.*",
+                  "icons/i18n/sr.*",
+                  "icons/i18n/sv.*"
                 ]
               },
               {
@@ -124,7 +139,22 @@
                     "**/*.jpg",
                     "**/*.jpeg",
                     "**/.gitkeep",
-                    "fonts/**"
+                    "fonts/**",
+                    "icons/i18n/bg.*",
+                    "icons/i18n/cs.*",
+                    "icons/i18n/el.*",
+                    "icons/i18n/et.*",
+                    "icons/i18n/fi.*",
+                    "icons/i18n/hu.*",
+                    "icons/i18n/id.*",
+                    "icons/i18n/it.*",
+                    "icons/i18n/lv.*",
+                    "icons/i18n/nb.*",
+                    "icons/i18n/pt-BR.*",
+                    "icons/i18n/pt-PT.*",
+                    "icons/i18n/ro.*",
+                    "icons/i18n/sr.*",
+                    "icons/i18n/sv.*"
                   ]
                 },
                 {

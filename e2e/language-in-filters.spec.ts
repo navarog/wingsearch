@@ -49,15 +49,19 @@ async function openPicker(page: Page) {
 
 test('the header holds the search field and the arrow and nothing of the language, which stands among the filters', async ({ page, isMobile }) => {
   await start(page)
-  // Everything in the header that takes a press or the keyboard for itself: the search field alone.
+  // Everything in the header that takes a press or the keyboard for itself: the search field, and
+  // on the desk the six counts, which are buttons and stand in the header there. A count is told
+  // by its own class, so that nothing else can pass for one.
   const controls = () => header(page).locator('button, [role="button"], a[href], select, input, textarea, [aria-haspopup]')
-    .evaluateAll(els => els.map(el => el.getAttribute('aria-label') || (el as HTMLInputElement).type || el.tagName))
-  expect(await controls()).toEqual(['text'])
+    .evaluateAll(els => els.map(el => el.matches('app-stats button.stats-entry') ? 'count'
+      : el.getAttribute('aria-label') || (el as HTMLInputElement).type || el.tagName))
+  const counts = Array(isMobile ? 0 : 6).fill('count')
+  expect(await controls()).toEqual(['text', ...counts])
   await expect(header(page).locator('.mat-expansion-indicator')).toHaveCount(1)
   await expect(header(page).locator('app-language-picker, [aria-label^="Language"], img[src*="icons/i18n"]')).toHaveCount(0)
   // With a text in the field, the field's own button to clear it.
   await searchBox(page).fill('heron')
-  expect(await controls()).toEqual(['text', 'Clear'])
+  expect(await controls()).toEqual(['text', 'Clear', ...counts])
   await searchBox(page).fill('')
 
   // The picker: after the beaks, before the expansions, inside the filters.

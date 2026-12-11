@@ -25,11 +25,24 @@
 }
 
 .stats-entry {
+    // A button, for the keyboard and for a screen reader, with nothing of a button's looks: it is
+    // drawn as the number and the picture it was while it was a span. What a button does not take
+    // from around it by itself (its font, its line, its cursor) it is told to take.
+    appearance: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    font: inherit;
+    letter-spacing: inherit;
+    cursor: inherit;
     font-family: Pangolin, sans-serif;
     text-transform: uppercase;
     font-size: 28px;
-    // Not the #666666 of the other counts on the page: from 600px these stand in the panel's header,
-    // which turns #dbdcd8 while the keyboard is on it, and the small ones were 4.17 to 1 there.
+    // Not the #666666 of the other counts on the page: in a window wide enough these stand in the
+    // panel's header, which turns #dbdcd8 while the keyboard is on it, and the small ones were 4.17
+    // to 1 there.
     color: #606060;
     display: flex;
     align-items: center;
@@ -38,6 +51,13 @@
     img {
         height: 36px;
         margin-left: 4px;
+    }
+
+    // Where the keyboard is. #555555 is 6.8 to 1 on the panel's header, 5.4 to 1 on the header
+    // while the pointer or the keyboard is on it, and 7.5 to 1 on the white panel of a phone.
+    &:focus-visible {
+        outline: 2px solid #555555;
+        outline-offset: 2px;
     }
 }
 
@@ -56,6 +76,12 @@
             height: 20px;
             margin-left: 4px;
             border-radius: 2px;
+        }
+
+        // The three stand close under one another in the header: a ring any further out would
+        // lie on the count above and the count below.
+        &:focus-visible {
+            outline-offset: 0;
         }
     }
 }

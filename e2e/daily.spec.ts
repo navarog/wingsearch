@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { Page } from '@playwright/test'
+import { BrowserContext, Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { GUESS_LIMIT } from '../src/app/daily/daily-clues'
@@ -13,7 +13,7 @@ import {
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
-import { COUNTS, QUESTION } from './count-lines'
+import { QUESTION } from './count-lines'
 
 // Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
 // both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
@@ -339,15 +339,15 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expect(tiles(page).first()).toBeVisible()
 })
 
-// The historical plates are a "Bird display" a visitor chooses, and the puzzle draws its birds in
-// the chosen display, on the reveal's card as beside a guess. A card has no place for a plate's
-// credit; the bird's page has, and that page shows the bird's plate with its credit to every
-// visitor. So on a day whose bird has a plate, a visitor who chose nothing is sent nothing of the
-// plates while the game is played and at its reveal: no plate's file, and not the file of the
-// plates' credits. The bird's own page, which the reveal's card opens, then shows the plate whole
-// with its credit under it, beside a card that is still the silhouette. A visitor who chose the
-// plates sees the plate on the reveal's card, as on a card of the list, and the card opens the
-// page where the plate stands with its credit.
+// The puzzle draws its birds in the visitor's "Bird display", on the reveal's card as beside a
+// guess, and a visitor who has chosen nothing is shown the historical plates. A card has no place
+// for a plate's credit; the bird's page has, and that page shows the bird's plate with its credit
+// to every visitor. So on a day whose bird has a plate, a visitor who chose nothing sees the plate
+// on the reveal's card, as on a card of the list, and the card opens the page where the plate
+// stands with its credit; so does a visitor whose stored choice is the plates. A visitor who chose
+// the silhouettes is sent nothing of the plates while the game is played and at its reveal: no
+// plate's file, and not the file of the plates' credits. The bird's own page then shows the plate
+// whole with its credit under it, beside a card that is still the silhouette.
 test.describe('on a day whose bird has a historical plate', () => {
   const PLATES: Record<string, unknown> =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'extra-assets.json'), 'utf8')).plates
@@ -392,8 +392,16 @@ test.describe('on a day whose bird has a historical plate', () => {
   const thumbs = (page: Page) => rows(page).locator('img.thumb')
     .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
 
-  test('a visitor who chose no display is sent nothing of the plates by the game and its reveal, and the bird\'s page shows the plate with its credit',
-    async ({ page, guard }) => {
+  /** A visitor who has answered the cookie question and whose stored choice of a display is `pack`. */
+  async function chose(context: BrowserContext, baseURL: string, pack: string) {
+    const { hostname } = new URL(baseURL)
+    await context.addCookies(Object.entries({ consent: 'denied', assetPack: pack })
+      .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  }
+
+  test('a visitor who chose the silhouettes is sent nothing of the plates by the game and its reveal, and the bird\'s page shows the plate with its credit',
+    async ({ page, context, baseURL, guard }) => {
+      await chose(context, baseURL, 'silhouette')
       const ofThePlates = () => guard.requests.filter(url => OF_THE_PLATES.test(url)).map(url => url.replace(/^.*\/assets\//, 'assets/'))
       expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
       expect(await solve(page)).toBe(silhouette(BIRD))
@@ -427,13 +435,13 @@ test.describe('on a day whose bird has a historical plate', () => {
       expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
     })
 
-  test('a visitor who chose the historical plates sees the plate on the reveal\'s card, and its credit on the bird\'s page', async ({
-    page, context, baseURL, guard,
-  }) => {
-    const { hostname } = new URL(baseURL)
-    await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
-      .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  for (const [who, stored] of [['chose nothing', ''], ['has the plates stored as their choice', 'plates']]) test(
+    `a visitor who ${who} sees the plate on the reveal's card, and its credit on the bird's page`, async ({ page, context, baseURL, guard }) => {
+    if (stored) await chose(context, baseURL, stored)
+    expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
     expect(await solve(page)).toBe(plate(BIRD))
+    // The game asked for the plates of its birds and never for the file of the plates' credits.
+    expect(guard.requests.filter(url => /\/assets\/data\/plates\.json/.test(url)), 'requests for the plates\' credits by the game').toEqual([])
     // The plate's file arrived, and the card says which way the printed card faces, as a card of the list does.
     expect(guard.requests.filter(url => url.endsWith('/' + plate(BIRD))).length).toBeGreaterThan(0)
     await expect(reveal(page).locator('.card app-bird-card .beak.printed')).toHaveCount(1)
@@ -946,14 +954,13 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
 
   // The two links between the search panel and the cards are one row where both fit. From 850px
   // that row is in the foot of the room the closed panel keeps free, so the cards start where they
-  // start without the links. With the question unanswered they start lower, by what the question
-  // with its line about the count is taller than that room leaves it, and go up by that at the
-  // answer, in one step (question-leaves.spec.ts holds the step). A build that counts nothing has no
-  // such line (count-lines.ts says which this build is): its question is as tall as the room leaves
-  // it, and the cards stay where they are at the answer. On a phone the two do not fit side
-  // by side: they are two rows of 48px, the cards start that much lower than without them, and move
-  // up at the answer by what the question took. While the site has no rules question page
-  // (src/app/store/rules-page.ts) the puzzle's link has the row alone, which is one row of 48px on a phone.
+  // start without the links. With the question unanswered they start there too: the question is
+  // one line and two buttons in the corner of that room, which is as tall with it as without, and
+  // the cards stay where they are at the answer (question-leaves.spec.ts reads every frame of
+  // it). On a phone the two links do not fit side by side: they are two rows of 48px, the cards
+  // start that much lower than without them, and move up at the answer by what the question took.
+  // While the site has no rules question page (src/app/store/rules-page.ts) the puzzle's link has
+  // the row alone, which is one row of 48px on a phone.
   for (const [width, height, phone] of ON_THE_LIST.filter(([wide]) => wide !== 960)) {
     const cost = phone ? (RULES_PAGE ? 'two rows' : 'one row') : 'no room'
     test(`at ${width}x${height} the links between the search panel and the cards cost the cards ${cost}`, async (
@@ -996,10 +1003,10 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       }
       expect(answered.card - answered.without, 'what the links cost the cards once the question is answered').toBe(rows)
       expect(later, 'a later visit against the page just after the answer').toEqual(answered)
-      // The cards move up at the answer: on a phone the question was in the flow above the links, and
-      // on a desk it was taller than the room it leaves, by its line about the count. Without that line
-      // it is as tall as the room, and the cards do not move.
-      if (phone || COUNTS.visits) expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
+      // The cards move up at the answer on a phone, where the question was in the flow above the
+      // links. On a desk it stood in the room under the panel, which is as tall without it, and
+      // the cards do not move.
+      if (phone) expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
       else expect(asked.card, 'the cards stay where they are at the answer').toBe(answered.card)
     })
   }

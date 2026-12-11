@@ -7510,9 +7510,6 @@
     "\u00d7": {
       "Translated": null
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "Mag Google Analytics je bezoek ook tellen?"
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Elk bezoek wordt zonder cookies geteld door GoatCounter: de site waar je vandaan kwam en je land."
     },
@@ -7781,9 +7778,6 @@
       "Translated": null
     },
     "Rulings on the page of {card}": {
-      "Translated": null
-    },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
       "Translated": null
     },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
@@ -8349,6 +8343,18 @@
     },
     "Correct or add to this page": {
       "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
+      "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": "Mag Google Analytics je bezoek tellen?"
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": "Bezoeken worden geteld met GoatCounter, zonder cookies."
+    },
+    "What is counted": {
+      "Translated": "Wat er wordt geteld"
     }
   },
   "parameters": {

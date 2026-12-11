@@ -28,7 +28,7 @@ import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
 import { fanArtFilter } from './fan-art-filter'
-import { DEFAULT_ASSET_PACK } from './asset-packs'
+import { displayFor } from './asset-packs'
 import { CookiesService } from '../cookies.service'
 
 const SLICE_WINDOW = 18
@@ -183,7 +183,7 @@ export const initialState: AppState = {
     query: UNFILTERED_QUERY,
     expansion: UNFILTERED_QUERY.expansion,
     promoPack: UNFILTERED_QUERY.promoPack,
-    assetPack: cookies.getCookie('assetPack') || DEFAULT_ASSET_PACK,
+    assetPack: displayFor(cookies.getCookie('assetPack')),
     // English until the effect's `setLanguage` arrives, which is also what the translated card text does.
     language: 'en',
 }
@@ -273,9 +273,12 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
     const displayedCardsHidden = displayedCards.slice(SLICE_WINDOW)
     displayedCards = displayedCards.slice(0, SLICE_WINDOW)
 
+    // The list takes its next cards on a scroll only while it has cards it does not show: a result
+    // that fits the first page, an empty one included, has nothing to take, and a scroll over it is
+    // none the list hears (DisplayComponent.onScroll tells Analytics of each one it does hear).
     return {
-        ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: false, expansion: query.expansion,
-        suggestionsFor, understood,
+        ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: !displayedCardsHidden.length,
+        expansion: query.expansion, suggestionsFor, understood,
     }
 }
 

@@ -26,6 +26,7 @@ npm run lint           # eslint (angular-eslint); clean, and blocking in CI — 
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
+node scripts/images/share-picture.mjs   # draws the picture a shared link shows, src/assets/ogimage.jpg, in the tests' browser; `--check` writes nothing (see "The picture a shared link shows")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -187,9 +188,32 @@ its half second by the stylesheet's clock,
 its line told to a screen reader once,
 and its name and its line saying when they are English.
 `search.component.spec.ts` also renders the real search template,
-to cover the toggle's keyboard handling and the rows of filter buttons,
+to cover the toggle's keyboard handling,
+the counts standing in the header from the width the row holds them at and inside the panel in a narrower window,
+and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
+It holds the rulings switch to being a button with a name and to saying whether it is on,
+a food to the line that describes each of its three states,
+and the form to telling a press on a food or on a habitat's count,
+once,
+in the language's name for it and a line that says it is English,
+and to telling nothing of it any more after Back or Forward,
+the bonus cards field to saying whether the keyboard works it,
+and the cross of that field to handing the keyboard to the field when a key pressed it,
+once the chosen card is gone,
+to giving the field no focus of its own for a pointer,
+and to an Enter that is held on it choosing no bonus card,
+whether the field held a chosen card,
+a card and a text or only a text,
+with the Enter after it a press of its own.
+`src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
+a count of a kind of card to saying whether it is pressed,
+a habitat's count to its three states,
+its name in the third,
+which leaves its number out,
+and the line of each,
+and a click and a held Enter on a count to being the count's alone (see "Every control of the panel takes the keyboard").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
@@ -200,7 +224,8 @@ the names of a guess of a game of Birdle and of a game's end,
 everything that can ever be sent as a list made from the game's limit of guesses,
 the names of a page view,
 the limit of four requests a second,
-and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
+and the sentences about the count,
+as they are put together with each of the two addresses set and empty (see "The count without cookies").
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -239,7 +264,7 @@ the line about the beak of a Fan Art Pack card,
 the chips of a search read as a sentence with their notes,
 the "Fan art" part,
 the note beside a ruling,
-the lines about the count without cookies,
+the cookie question's one line,
 the power in words under a card's fold,
 the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
@@ -252,6 +277,12 @@ one that is offered and one that is only listed,
 a choice that counts only once the cookie question has an answer,
 when the first visit's line is there,
 and what the picker lists and finds.
+It also holds what a page view that opens off the list holds back (`heldBack`):
+on each kind of page,
+for a visitor who never chose,
+one who keeps a choice,
+an address that names a language,
+and a browser the site shows English to.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
@@ -330,6 +361,16 @@ The specs of a bird's page and of a bonus card's dialog also hold where the note
 and the rules question kept there with it:
 what is written and read,
 and when (see "View in the address").
+`src/app/view-address.service.spec.ts` also holds a page view that opens off the list (see "A first visit's language, and what is kept of a choice"):
+English on a card,
+on the rules question page and on the daily puzzle,
+the browser's language told to the list's form once,
+when the router is at the list's own address and the form listens,
+which coming from the puzzle is after the router has arrived,
+a choice that is kept,
+a language the address names and a pick followed on every page,
+filters alone and a search text,
+and a reload off the list.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -404,7 +445,46 @@ the beak icon of a page's card that shows none,
 for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
-and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
+which is in the panel whatever the search text is,
+after the language's button,
+the Expansions list and the promo packs and before Reset,
+and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there that is neither the silhouettes nor the plates,
+under the pack's name.
+`src/app/store/default-display.spec.ts` holds who is shown which birds,
+by what the visitor's browser has stored (see "The display a visitor starts with"),
+against the test browser's real `document.cookie`:
+the plates for a visitor who never chose,
+with the cookie question unanswered and answered either way,
+with nothing opened and nothing stored;
+a stored choice of the plates or of Robbie's birds kept and honoured;
+the plates for a visitor who chose the plates and went back to the silhouettes while the silhouettes were what nothing stored meant;
+the plates for a stored pack the site no longer has,
+which is taken away;
+the silhouettes chosen before an answer,
+which last as long as the page,
+and after one,
+which are stored and are the next page's display;
+the plates chosen again,
+which takes the stored choice away;
+and the note opening for Robbie's birds alone.
+`src/app/near-screen.spec.ts` holds the wait of a list's card for its bird's picture (see "A card of the list asks for its picture when it is near"):
+a card in sight told once,
+a card that is drawn within a window's height below the window told in the turn it is drawn in,
+one just past that left to wait,
+the cards that are drawn together looked at once,
+a card far down the page told when the page is scrolled to it,
+a wait that was ended,
+every waiting card told when the page goes to paper,
+a bird's and a hummingbird's card that paint no bird while they wait and print their beak direction all the same,
+a card of the list's first screen painting its bird in the turn it is drawn in,
+a card that is not the list's painting its bird at once,
+and a card that follows a change of the display once it paints.
+`src/app/app.component.spec.ts` holds the footer's line about the painted birds:
+its sentence,
+which is said whatever the display,
+its place,
+the button that ends it opening the list of plate credits,
+and in another language the sentence saying that it is English beside a button that is translated.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -456,8 +536,23 @@ written so that `<base href>` puts it under the site's own folder,
 and its `theme-color` is the manifest's `theme_color`;
 the page names the tab's icon once,
 as `favicon.ico`,
-which holds three opaque pictures of 16,
-32 and 48 px;
+which holds three pictures of 16,
+32 and 48 px,
+each without a ground:
+its four corners are clear,
+and the drawing's outer edge is 3 to 1 or more from what is around it as the picture is seen on a light tab,
+a light tab strip,
+a dark tab and a dark tab strip;
+the outline of the tab's icon has a colour of the drawing's own,
+and with it the drawing fills its tile and stays inside it;
+each pixel of the tab's icon is the drawing's shapes over the outline's one colour,
+with its colour as it is;
+at 16 px the drawing's outer edge is 3.11 to 1 on the dark strip and 2.96 on pure black,
+which is under the line and darker than a strip,
+and at 32 and 48 px it is over the line on black too;
+the icons of the installed app and the manifest are,
+by their SHA-256,
+the files they were when the tab's icon lost its ground;
 the manifest's `background_color` is the ground of the drawing;
 every named file is one the build copies,
 no PNG of the folder that the build copies is named by nothing,
@@ -483,10 +578,20 @@ beak,
 wing and tail,
 the search field,
 its rim,
-the word typed into it and the magnifying glass) and nothing but the ground beside the drawing;
+the word typed into it and the magnifying glass) and nothing but the ground beside the drawing,
+or in the tab's icon nothing at all beside the drawing and its outline;
 and no PNG or `.ico` under `src` or beside the script is a file of the logo the site had before (`scripts/images/logo-before.json` has their SHA-256).
-It tries the check on copies with one fault each (a transparent pixel in an icon and in the tab's icon,
-an icon and a tab's icon on no ground,
+It tries the check on copies with one fault each (a transparent pixel in an icon,
+an icon on no ground,
+the tab's icon on its square ground,
+which is the file the site had,
+one of its three pictures left on that ground,
+a corner of it that shows something,
+the tab's icon without its outline,
+which is told on a light strip and not on a dark one,
+as a black shape on nothing,
+with its colours multiplied by how much of each pixel shows,
+and with an outline of another colour,
 a dark pixel past the safe zone,
 a ground as dark as the drawing's lines,
 a ground that is not the drawing's,
@@ -526,6 +631,28 @@ a named colour,
 an entity,
 an instruction and a second namespace,
 and holds its own reading and the script's reader to refusing each.
+`test/share-picture.test.mjs` holds the picture that a shared link shows and the lines of the page's head that name it,
+as far as files show them (see "The picture a shared link shows"):
+the file is a JPEG of 1200 by 630 pixels,
+under 300,000 bytes,
+and not the screenshot of the list that it was,
+by that file's SHA-256;
+`src/index.html` says each line of a link's preview once,
+the title as the page's `<title>`,
+the picture at its address with the size the file has,
+for Twitter's card too,
+and in the two `alt` lines every line of words the picture has;
+the page that the picture's script draws from holds one picture and three lines of the decided words,
+in two faces that are files of `src/assets/fonts` with their rows in that folder's README,
+in the drawing's ground and its brown and no other colour,
+with no address but data;
+and the mark is the drawing's shapes at their own size on the drawing's ground,
+with the drawing's colours at its places,
+its ground where the tab's icon has its outline,
+in the picture's middle square above the name.
+It tries its reading of the file on a copy that is taller, on one that is too large, on one cut short and on a PNG.
+It tries its reading of the head without each line, with each line twice and with a line that says something else.
+It starts no browser.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -562,6 +689,56 @@ the rulings files to the rulings memories,
 the four templates that draw a ruling to asking for its text in the visitor's language,
 and the English rulings to a hash,
 whose message says what a changed ruling does to its translations.
+`test/flags.test.mjs` holds the flag pictures that came in with their source on record to that record,
+`scripts/flags/flags.json` (see "Flag pictures"):
+every flag of the record has its two files,
+each 80 px high,
+as wide as the proportions of the fetched file make that,
+and the file its entry pins;
+a code has the flag of the country the test names for it;
+no flag file is in the folder without an entry,
+but for the files that were there before the record,
+which the test names by their twelve codes and holds to being the files they were,
+so that no flag and no other picture comes in under them;
+an entry names a file page of Wikimedia Commons and the file of that page as it was uploaded,
+each with the time of its request,
+its size and its SHA-256,
+and quotes words of the page that say public domain,
+with every licence box of the page named public domain or CC0,
+and the two lines about rights of the page's structured data;
+what an entry says of its page is held to a mark of what was read there,
+so that a changed word fails until it was held to the fetched page again;
+the one entry whose page says something else than public domain in its structured data is named,
+with the words (Serbia's, whose page says "copyrighted" there beside its statements of public domain);
+and the table of the folder's README is the record's,
+row for row.
+It tries the check of `scripts/flags/flags.mjs` on copies with one fault each (an entry taken out,
+a file missing,
+a file of another size,
+a file that was encoded again,
+a file without an entry,
+a page under a licence,
+a rendition in the file's place,
+a host that only looks like the file host and others) and fails on a fault that is not found.
+A record that is not in order ends the script with what is wrong there, by name, also when it is handed the fetched files, which it then leaves alone.
+So do a record that is no record and a folder of fetched files that is not there.
+It starts the script by a path that has a link in it, where the script once did nothing and ended without a word, and holds it to checking there as well.
+It holds the script's readers to made-up pages and drawings:
+a picture's size from its own header,
+a page's words,
+the names of its licence boxes,
+its notices and the lines of its structured data,
+a page that writes its structured data in a way the reader does not know,
+which is named and not read as a page without the lines,
+and what an SVG holds that could run or fetch while it is drawn.
+With `FLAGS_FETCHED=<folder>` it runs the script on a folder that holds the fetched pages and files,
+which are not in the repository:
+every quoted word is looked up on its page,
+every box a page sets as a notice has to be quoted,
+and the two lines of the structured data have to be the page's.
+A test of its own is about the pictures, which are made again there; on a machine whose ImageMagick is not the one the record names it is skipped and says so.
+It runs the making with a folder of temporary files of its own and holds it to leaving nothing there, also no link of ImageMagick's.
+Which flags a build ships is not that test's: `test/languages.test.mjs` holds the folder to the list of languages and to the build.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
@@ -571,7 +748,8 @@ every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name (English alone has shipped),
 and that every language has its flag,
-which the picker names by the language's code and every build ships.
+which the picker names by the language's code and every build ships,
+and that no build copies a flag of the folder whose language is not in the list.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
 their kinds,
@@ -667,10 +845,16 @@ that no script comes from another host,
 what the service's code reads of the page and that it names no cookie and no store,
 the sentences about the count,
 which are rows of every language file and keep their names in every translation,
-that none of them promises a count of every guess,
+that the cookie question's one line names the counter without cookies in no language,
+and that its template draws that line,
+the two choices and nothing else,
+that none of the sentences promises a count of every guess,
 that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
-and that no browser test writes the cookie question's heading itself (see "The count without cookies").
+that no browser test writes the cookie question's heading itself,
+that the footer's link leads to the part of the README that has the link's words as its heading,
+and that this part says everything the question and the footer said before they were short,
+each once (see "The count without cookies").
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
 the card's entry in the German appendix is its `Note`,
 character for character,
@@ -698,6 +882,20 @@ the link is in the shell's template under the flag's `@if` and in no other templ
 and the page's code,
 the route's name,
 the link's words in every language file and the count's word for the page are still there.
+`test/bird-display.test.mjs` holds what the display a visitor starts with has in files beside the app (see "The display a visitor starts with"):
+the footer's line about the painted birds,
+said through the lookup and ended by the button to the list of plate credits,
+is a row of every workbook and every language file,
+and `scripts/bird-display/strings.py` names it;
+the title that spoke of a hidden pack is gone from the workbooks,
+the language files,
+the translation memories and the app;
+the pack's note is headed by the chosen pack's name;
+the "Bird display" select stands under no condition and the form's template does not name the word `images`,
+with the reading tried on a planted condition;
+only the list hands its bird and hummingbird cards the wish to wait for their picture until they are near;
+and the link previews are drawn for a visitor whose stored choice is the silhouettes,
+which the store's first state honours.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -1118,11 +1316,41 @@ the service worker fetches the manifest and the tab's icon with every version an
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/share-picture.test.mjs`,
+part of `npm run test:pages` too,
+holds the build to the picture a shared link shows (see "The picture a shared link shows"):
+the build has the picture as the source has it,
+at the address the home page names,
+as a file the service worker fetches for nobody;
+the home page and `404.html` say every line of a link's preview once,
+as `src/index.html` says it;
+every card's page says each line once and of itself,
+with nothing of the home page's picture,
+and the rules question page and Birdle say the site's picture under their own title and address;
+and the build's picture is the picture its script makes,
+which the test has the script draw anew in the browser that draws the cards' link previews:
+its mark is the script's mark and a new run gives it again,
+each within its bound.
+It tries that check on the picture with its mark a pixel aside,
+with the outline of the tab's icon,
+with a word left out,
+with a word changed and with a line a pixel lower,
+on a card's link preview and on a file that is no JPEG,
+and fails on a fault that is not found.
+It tries the check's mean on a picture whose ground is 8 of 255 from the drawing's and on one whose words are 24 lighter, each of which puts too few pixels far off for their count to find it.
+It pins what neither of the check's bounds sees, a dark square of 12 by 12 pixels in a corner.
+It holds the script to stopping at a line of words that is too wide for the picture's margins and at one that reaches past its lower edge.
 `e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
 the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
 and no channel of any pixel may be more than 24 of 255 away;
+a picture of the tab's icon,
+which has no ground,
+is compared as it is seen on a light ground and on a dark one,
+with its outline drawn by the browser as a line made wider,
+and has to be clear in its four corners;
 it tries that look on the drawing with its eye a quarter of a pixel off,
-without its beak and with its wing in the body's colour.
+without its beak and with its wing in the body's colour,
+and on each of the three pictures of the tab's icon without its outline and with an outline a quarter wider.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -1154,7 +1382,8 @@ removable by tap and by keyboard,
 never over the cards) and that sentence beside the rest of the form (in the address and in a link,
 with Enter,
 with a misspelt name,
-with the panel's filters and with the word `images`),
+with the panel's filters and with the word `images`,
+which is a word like any other),
 the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
 Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
 the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
@@ -1178,25 +1407,44 @@ at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
 the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
+the search bar and the filter panel with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
+Tab to every control in the order of the screen,
+the six counts in the search row or inside the open filters as the window's width says,
+each whole in the window and taking a press at its middle at six widths on either side of that width,
+Space and Enter on it and the list's counts before and after,
+the three states of a food and of a habitat's count,
+said and told,
+the ring read from the pixels,
+the ring on the option the keyboard is on in an open list and none after a press with a pointer,
+the keyboard in the field after the cross that cleared it,
+an Enter held on that cross,
+which chooses no bonus card and adds nothing to the address or the history,
+on a first visit and with the cookie question answered),
 and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
 a card over a filtered list,
 and nothing of the view or of a rules question in any request to an analytics host),
 and the historical plates (with nothing chosen,
-or another pack chosen:
+in two languages:
+the plate on a bird that has one,
+with the printed beak direction,
+and the silhouette on every other card of the list,
+nothing opened and nothing stored,
+the "Bird display" field saying "Historical plates",
+and on the bird's page the plate whole with its credit under it,
+with the library the scan comes from named before the source where the scan's page names one,
+and a page without a plate for a bird that has no plate or whose plate is held back;
+with the silhouettes or Robbie's birds chosen:
 no plate on a card of the list and nothing of the pack requested by the list,
 and on the page of a bird that has a plate the plate with its credit,
 beside a card that is painted as chosen;
-chosen in the "Bird display" list,
-in two languages:
-the plate on a bird that has one and,
-on its page,
-the plate whole with its credit under it,
-with the library the scan comes from named before the source where the scan's page names one,
-the silhouette and a page without a plate for a bird that has no plate or whose plate is held back,
-and the pack's note with its count and its way to the credits list,
+no note for the plates or the silhouettes picked in the list and the note of Robbie's birds under the pack's name;
+the footer's line about the painted birds and its way to the credits list,
 which names where each scan comes from in the same words;
+a choice of the silhouettes stored and the plates stored as nothing,
+a stored choice of the plates or of Robbie's birds kept,
+and a choice made before the cookie question is answered lasting as long as the page;
 the select's names and the credit's words following the language when it is changed in the panel or its file arrives after they are drawn;
 the select's closed field showing each pack's name whole at 1280,
 390 and 320px;
@@ -1282,16 +1530,17 @@ no such line for the three plates that were looked at and left;
 as many rows of the list with the line as the build's file of credits has edited plates;
 the list's first paragraph;
 the line following the language file under the plate and in the list;
-and for a visitor who has not chosen the plates the edited plate on the bird's page,
+and for a visitor who chose the silhouettes the edited plate on the bird's page,
 which on a screen with more device pixels is the larger picture of the same edit where the build has one,
 asked for as that page's one file of the pack,
 with the line that says what was done,
 beside a card that stays the silhouette.
-`e2e/display-and-plate.spec.ts` holds the plate of a bird's page for the visitors who have not chosen the plates (see "The historical plates"):
-the plate with its credit beside a card that is painted as the visitor chose,
+`e2e/display-and-plate.spec.ts` holds the plate of a bird's page by who the visitor is (see "The historical plates"):
+the plate with its credit beside a card that is painted with the visitor's display,
 for one who has not answered the cookie question,
-one who chose nothing,
-one who chose Robbie's birds and one whose stored choice is a pack the site no longer has,
+one who chose nothing and one whose stored choice is a pack the site no longer has,
+whose cards are painted with the plates,
+and for one who chose the silhouettes and one who chose Robbie's birds,
 with the pack asked for the credits,
 the boxes and that bird's picture and the list painting no plate;
 a card without a plate,
@@ -1299,11 +1548,12 @@ whose page asks the pack for nothing;
 the place given up when the credits cannot be fetched,
 and the next page asking again;
 the place given up in sight when the credits fail once the page is shown,
-which from 1200px takes the sheet from three columns to two;
+which from 1200px takes the sheet from three columns to two,
+each of the three for a visitor who chose nothing and for one who chose the silhouettes;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
-with the cookie question answered and unanswered,
-and on every sixth bird whose page goes on with the part about the bird;
+for a visitor who chose the silhouettes and on a first visit with the cookie question unanswered,
+and for a visitor who chose the silhouettes on every sixth bird whose page goes on with the part about the bird;
 on a first visit,
 at 1280,
 1000 and 390px,
@@ -1313,8 +1563,11 @@ the link to its scan and "Plate credits" taking a press at the middle,
 the link and the button then pressed,
 and no cookie written;
 a bird that faces neither way,
-whose card has no beak icon unless the plates are chosen while its credit speaks of one;
-and in every other language of the site the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
+whose card has no beak icon for a visitor who chose the silhouettes while its credit speaks of one,
+and has both icons struck through for a visitor who chose nothing;
+and in every other language of the site,
+for a visitor who chose the silhouettes,
+the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
 in the language's words,
 with nothing wider than the plate's column,
 nothing cut and nothing over another thing.
@@ -1491,7 +1744,7 @@ the page a card's address is served with,
 in a browser that runs no script;
 and a bonus card's dialog,
 which has neither.
-`e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
+`e2e/card-page-scrollbar.spec.ts` runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
@@ -1505,11 +1758,13 @@ or does not tell it where the bird has one;
 on the page of a card that has a historical plate it also holds the frame of the plate to its bird (in the middle,
 up to the margin,
 and no taller than the bird takes) and the credit to the room the page keeps for it,
-and it fails on a plate on the page of a card that has none and on a card that is painted with a plate nobody chose;
+and it fails on a plate on the page of a card that has none and on a card of such a page that is not painted with its plate,
+which a visitor who has chosen nothing is shown there as well;
 then,
-with the historical plates chosen,
-the page of every card that has one once more,
-whose card is then painted with the plate as well.
+with the silhouettes chosen,
+the page of every card that has a plate once more,
+whose card is then the silhouette beside the plate;
+and the plates with the longest credits at more widths.
 On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
 `e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
 from the list and at their own address (see "Internationalization"):
@@ -1554,7 +1809,6 @@ that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
 the card on its page,
-the pack's note,
 the list of credits and the daily puzzle ask for the card's pictures only,
 at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
@@ -1701,8 +1955,9 @@ the open panel has no switch,
 no room for one,
 no Tab stop and no word of it,
 at five widths;
-Reset ends its line at every width up to 460px,
-with the "Bird display" field in the row too;
+the "Bird display" field follows the promo packs and Reset follows the field,
+which is the one Tab stop between the packs and Reset;
+Reset ends its line at every width up to 460px;
 a link,
 a card's link,
 Back and Forward and the typed words `fan art` each narrow nothing,
@@ -1748,6 +2003,28 @@ The tests of the row of links under the search panel hold the links the site has
 `e2e/question-leaves.spec.ts`,
 `e2e/first-visit.spec.ts`,
 `e2e/daily.spec.ts` and `e2e/count.spec.ts`.
+`e2e/default-display.spec.ts` holds a first visit to the display a visitor starts with (see "The display a visitor starts with"),
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844:
+the first card on the first screen,
+cards painted with plates,
+no dialog put into the page since its first script and nothing stored,
+and under a list of one card the footer's line about the painted birds inside the footer,
+with a press at the middle of each of its lines landing on it,
+its button taking a press at its middle and just inside either end,
+and the button then pressed,
+which opens the list of plate credits,
+the one dialog of the visit.
+`e2e/near-screen.spec.ts` holds on the build that a card of the list asks for its bird's picture when it comes near the screen (see "A card of the list asks for its picture when it is near"):
+a first visit asking for the pictures of the cards within a window's height of the window and for no other,
+at four sizes of the window,
+with a card that waits whole but for its bird;
+a scroll bringing the pictures of the cards that come near,
+each asked for once,
+and moving no card;
+a visitor who chose the silhouettes asked to wait the same way and sent no plate;
+and a page on its way to paper painting every card that still waits.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -1773,7 +2050,11 @@ and with the cookie question unanswered the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
 `e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
 the header of the filter panel holding the search field,
-that field's own button and the arrow and nothing of the language,
+that field's own button,
+on the desk the six counts,
+which are buttons,
+and the arrow,
+and nothing of the language,
 twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
 with a mouse and with a finger,
 the picker after the beaks and before the Expansions field,
@@ -1788,6 +2069,30 @@ before its name,
 in a row of one line,
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
+`e2e/search-row-counts.spec.ts` holds the search row to what it has room for (see "The search field sits inside the filter panel's header"):
+at ten widths of window from 599 to 1280px,
+the width the counts come into the row at and the one before it among them,
+a test a width,
+no count cut off,
+none under the arrow's drawing or over the search field,
+each taking a press at its middle,
+the page no wider than its window,
+and a press at the arrow opening and closing the filters;
+the counts in the row from that width and inside the filters below it,
+on a page that is loaded so and on one whose window changes;
+the row with the widest numbers each count can show,
+at that width,
+at 849,
+850 and 1280px;
+a press on each count in the row being that count's own;
+the counts inside the filters taking the same room under the whole list,
+a short one and one without a bird,
+at 640px and at the last width at which they stand there;
+and on a first visit at 620 and 700px,
+with the cookie question unanswered,
+each count in the open filters and the arrow taking their presses.
+`e2e/search-row-scrollbar.spec.ts` holds that width in a browser that draws its scrollbars, where the row is narrower than the window, with the widest numbers.
+`e2e/search-row.ts` is the measure the two share: where the search field, the counts and the arrow's drawing lie, and what is wrong with a count's place.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways,
@@ -1807,6 +2112,30 @@ in a window from 850px wide;
 and what Analytics is told,
 which is nothing before an answer and after Decline and no language after Accept.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
+`e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
+with a list of its own in which German has shipped,
+brought the same way,
+and a German browser:
+the daily puzzle,
+a bird's page,
+a bonus card's dialog and the rules question page in English,
+with no language file asked for;
+the list in German with its line when a card or the rules question page is closed and when the puzzle is left for it,
+with the language file asked for then;
+the puzzle after the list in German,
+with the birds that were guessed under their German names;
+a page loaded again off the list,
+which is English again;
+"English" and "Keep German" on the list that is seen after a card;
+a card's address with filters alone and with a search text;
+a choice that is kept and a language the address names on every kind of page;
+a language that is offered;
+the build as it is;
+the line and everything beside it taking their own presses with the question unanswered at three sizes,
+and the picker's button its own in the filters once they are open;
+and what Analytics is told,
+which is nothing before an answer and after Decline,
+and after Accept the language it was always told and no address with a language in it.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -1819,6 +2148,19 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
+at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+each with the footer as it is and with the footer made 120px taller by a style of the test's own,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+one scroll to the page's end brings 18 more cards and no more in the three seconds after them,
+the page stands where it stood with some of the new cards in the window,
+and a second scroll to the end brings the next 18;
+and for a search that finds one card and one that finds none,
+a scroll takes nothing and tells Analytics nothing,
+with the same scroll over the whole list as the control.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -1915,7 +2257,7 @@ a bird's page (the line about the pack card's beak, the power in words, the "Fan
 a German bonus card of the Asia expansion,
 the newer lines of a plate's credit under the plate and in the list,
 the sentence about a book's name for a plate's bird and the list's second paragraph (as German has them, and with their rows emptied),
-the lines about the count without cookies,
+the cookie question's line and the footer's line about the count with its link,
 the buttons of the filter rows in the open panel (a food that must not be there and the way back of a row among them),
 and the line about an upscaled picture on a screen with two device pixels to a CSS pixel;
 a text the language has carries no mark and one it lacks says `lang="en" dir="ltr"`.
@@ -1971,6 +2313,32 @@ and the words about the count and the question's place on a first visit (see "Th
 `e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
 Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
 So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
+`e2e/consent-one-line.spec.ts` holds the cookie question to one line and two buttons (see "Cookies, consent, and preferences"):
+its box on a first visit no taller than 72px at 1280×800,
+with the line and both buttons in one row,
+in every language of the site;
+in a window 1100 and 1000px wide,
+in every language,
+the line on one row with the buttons beside it or under it,
+in a box no wider than half the window and 10px;
+no taller than 120px at 390×844,
+with the English line on one row and the buttons under it or beside it;
+nothing of it cut off and nothing out of the window at 320×568;
+no element with words but the line and the two buttons,
+no picture and not the counter's name;
+the two buttons one size,
+a finger's height and side by side;
+in every language of `i18n/languages.json`,
+at 390 and at 320px,
+the line in the language's words on two rows at the most,
+in a box no taller than 150px;
+the footer's one line about the count with its link,
+where the link leads and how it opens,
+read and never followed;
+and on a first visit at 1280,
+1000 and 390px that the link,
+"Cookie settings" and the question's two buttons each take a press at their middle,
+with no cookie written.
 `e2e/daily.spec.ts` holds what the count is told of a game of Birdle:
 a game won,
 a game lost at the limit and a game given up,
@@ -2014,13 +2382,15 @@ which is known and held to that;
 and after one visit the first screen,
 the open filter panel and a card opened from the list come back with every picture and no failed request,
 which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place);
-and the page of a bird that has a historical plate,
-for a visitor who chose nothing:
-the page of a bird without a plate where the worker has neither the credits nor the boxes,
+and the page of a bird that has a historical plate:
+for a visitor who chose nothing the page of a bird without a plate,
+beside a card that is painted with the plate,
+where the worker has neither the credits nor the boxes,
 the page as with a connection where a visit has read it down to its plate,
-and the plate's frame,
+and the plate drawn from the picture the bird's card in the list was painted with where the page was not read;
+and for a visitor who chose the silhouettes the plate's frame,
 empty,
-over its credit for a bird whose picture the worker does not have.
+over its credit for a bird whose page was not read.
 In CI they run in a job of their own,
 `browser-tests`,
 on the site the build job built,
@@ -2314,6 +2684,13 @@ Things that hold this together:
 - **It is a copy of the shell, not a prerender.**
   Nothing runs the app on a server, so nothing in the app has to be server-safe.
   The generator refuses (throws) if `index.html` loses the `<title>`, the description tags or an empty `<app-root>` it rewrites.
+- **The shell says the home page's own link preview, and a page that says a line of it for itself takes the shell's out.**
+  `src/index.html` says what a shared link to the home page shows (see "The picture a shared link shows").
+  Every page is a copy of that head with lines of its own after it, and a reader of a preview that finds a line twice may take the first, which would be the home page's.
+  So `withHead()` in `card-pages.mjs` takes out of the copy each line that the page says itself, whole, before it writes the page's own.
+  A card's page says every such line itself and keeps none of the shell's: it is, byte for byte, the page it was while the shell said a picture and a description and nothing else of a preview.
+  `rulings.html` and `birdle.html` have no picture of their own and keep the shell's lines about the picture, under their own title, address and description.
+  `card-pages.test.mjs` holds the three kinds of page to that on a stand-in shell, and `tools/card-pages/share-picture.test.mjs` every page of the build.
 - **The data comes from the build's own `assets/data`**, i.e. what the build ships.
   Card ids are positional (see "Card IDs are positional"), so the URLs inherit their stability: a regenerated `master.json` that shifts ids also moves every sitemap URL and every indexed page.
   `i18n.spec.ts` fails on such a shift until the translation sheets are re-synced, which is the moment to notice it.
@@ -2368,11 +2745,11 @@ Things that hold this together:
     and the files of the bird's historical plate,
     whatever the choice,
     and a renderer that refused every request for an art pack stopped the build at the first such bird.
-    Without that,
-    changing `DEFAULT_ASSET_PACK` (see "The historical plates") would redraw every preview of a bird that has a plate;
-    tried with the default set to plates,
-    all 808 came out byte for byte the same.
-    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and holds the card in it to the silhouette.
+    The cookie is the one a visitor's own choice of the silhouettes is stored in, and the store's first state honours a stored choice (`displayFor` in `asset-packs.ts`).
+    So the previews did not change when `DEFAULT_ASSET_PACK` became the plates (see "The display a visitor starts with"):
+    the 808 of the build that first had the plates as the default are byte for byte those of the build before it.
+    The card of a preview is the card of a bird's page, which paints its bird at once: only a card of the list waits until it is near the screen.
+    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and a historical plate, and holds the card in it to the silhouette.
   - 808 pictures take ~33 s with four pages on four cores.
     **English only**,
     like the pages:
@@ -2497,6 +2874,29 @@ Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
 `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
 and `scrollDisabled` flips true when the hidden list empties.
+**The list listens for a scroll only while it has cards it does not show.**
+`applySearch` sets `scrollDisabled` by the same rule as `scroll` does, so a result that fits the first page, an empty one among them, is not armed.
+`search` used to arm whatever it found, and the next scroll over a list with nothing to take was still told to Analytics as `Scroll cards`, which `onScroll` sends for every page the list takes.
+**One arrival at the page's end is one page of cards, in every window.**
+The library takes a page when it hears a scroll within its distance of the list's end,
+once for each height the list has had,
+and it hears a scroll the browser makes by itself like one a visitor makes.
+A browser holds a page still by the first thing in view when something above it changes its height (its scroll anchor), and the list's next cards are such a change for everything under the list.
+In a window no taller than the footer nothing but the footer is in view at the page's end.
+There the browser moved the page down with the footer when the cards came, to its end again, and the list went on by itself until it held every card.
+So nothing under the list is what the browser keeps its place by: `app-display ~ *` in `app.component.scss` is `overflow-anchor: none`.
+The page then stays where it stood when the cards come,
+as it does in a taller window,
+where the list's own box is in view and is the anchor (its tiles are no anchor, for a reload's sake: `display.component.scss`).
+The new cards are where the footer was and the footer is under them.
+In a window lower than the footer the first of the new cards begin above the window's top, by what the footer is taller than the window.
+**What it costs**: while nothing but the footer is in view and the page is not at its end, the page no longer follows a change of height above the footer.
+One such change was found: the cookie question leaving the search form when the footer's "Cookie settings" is pressed before the question is answered.
+The footer then goes up in the window by what the page lacked to its end, where it used to stay in its place.
+That is at most what the footer is taller than the window (100px where the page was 100px short of its end at 390×700).
+With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
+**Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
+`e2e/list-end.spec.ts` holds both points.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
@@ -2650,7 +3050,12 @@ The Fan Art Pack's phrase is one it knows only while the site has that filter (s
   so it is one of `VIEW_PARAMS` and is kept from Analytics with the rest of the view;
   `e2e/view-address.spec.ts` types a sentence,
   removes a chip and fails if a word of either reaches the stand-in tag.
-  A misspelt name alone (`?find=ospray`) is still answered by the name guess and `images` alone still only shows the pack select: neither is read as a sentence, from a link either.
+  A misspelt name alone (`?find=ospray`) is still answered by the name guess,
+  and `images` alone,
+  the word that used to draw the pack select,
+  finds no card and names no filter:
+  neither is read as a sentence,
+  from a link either.
 - **A card's name beats the vocabulary.**
   `Forest Owlet`, `White Stork` and `Fish Crow` are made of filter words.
   `nameIndex` holds every run of two or more words of a bird's name that has a telling word in it (longer than three letters and not grammar) and that neither starts nor ends on grammar or a word of one or two letters,
@@ -2788,44 +3193,71 @@ also,
 while the row has two links,
 with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
-The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, its place in the grid of a first visit and the `room-opens` keyframes.
+The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, and its place in the grid of a first visit.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
-The form's stylesheet keeps how tall the room is (`--room-below`) and the grid (`.below-panel`); a rule for the row that has to know the form's state says so with `:host-context()`.
+The form's stylesheet keeps how tall the room is (`--room-below`),
+the grid (`.below-panel`) and that box's least height on a first visit,
+which is what slides with the panel there;
+a rule for the row that has to know the form's state says so with `:host-context()`.
 
 **On a first visit the row shares that room with the cookie question, and the two are columns of one grid.**
 `AppComponent` hands the unanswered question to `app-search` as its content and sets `with-question` on it;
 the form renders it in `.below-panel`,
 after the row (see "Cookies, consent, and preferences").
 From 850px, with the panel closed, `.below-panel` is then a grid: the panel's left margin, the panel's column (the row's), what is left over, and a column as wide as the question.
-So the row is as wide as the question's column leaves it (302px on a window 850px wide, 517px at 1280px, the panel's whole 700px from 1646px) and wraps its chips sooner;
+So the row is as wide as the question's column leaves it (beside the English question 331px on a window 850px wide, 546px at 1280px, the panel's whole 700px from 1588px) and wraps its chips sooner;
 no chip,
 cross or note can be under the question,
 however many there are and however long,
 because they are not in its column.
+The question never leaves the row less than 327px:
+there its box is at most half the window and 10px wide,
+and a line that has no room beside its buttons has them under it (see "Cookies, consent, and preferences").
 Nothing moves when the first chip appears:
-the room is as tall as the question there,
-the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
-and only a row taller than the question pushes the links and the cards down.
-The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-Without a views address the question is 254px tall there,
-in every language of the site (see "Cookies, consent, and preferences" for its size),
-so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
-Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
-It was 234px while that line was the sentence about visits alone, before the sentence about Birdle came after it.
-With a views address the question has a sentence more and is 274px tall, 254px in Danish, Spanish and Portuguese, and the cards of a first visit start that much lower.
+the grid is as tall as the room is for everyone else,
+less the links' 64px (the `min-height` of `.below-panel`),
+the row of links follows the form in the flow (it is not pulled up while the form holds the question, which a link pulled up could lie on where the question is tall),
+and only a row or a question taller than that pushes the links and the cards down.
+The room for everyone else is 300px, which has 200px for a question with its margin and the links' 64px.
+The question is one row of 56px there,
+and 84px where its buttons stand under its line (see "Cookies, consent, and preferences" for its size),
+so the cards of a first visit start where those of a visitor who has answered start:
+616px down the page at 1280×800.
+While the question had a paragraph about the count without cookies and one about Google Analytics it was 274px tall there with a views address (254px without one),
+more than the room has for it,
+and the cards of a first visit started 74px lower,
+690px down the page at 1280×800 (54px lower without a views address).
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
-and the cards are where every other visitor has them in one step:
-54px further up,
-in every language,
-or with a views address 74px and in Danish,
-Spanish and Portuguese 54px.
+and the cards are where they were.
+A question taller than the 200px would put the cards lower by what it is taller, and they would go up by that in one step.
 Only the panel's opening and closing slide the room.
-That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
+That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not a length: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
-The one slide the keyword costs,
-the room growing from nothing to 100px while the panel opens on a first visit,
-is the `room-opens` keyframes beside that rule;
-they are outside the width's media query so that a window made wider cannot start them.
+**On a first visit what slides with the panel is the least height of `.below-panel`**,
+the box that holds the row and the question,
+which has one in both states and a transition between them (`search.component.scss`).
+With the panel closed it is the grid's 236px.
+With the panel open it is 177px: the row's 100px and under it the question of one row with its margins (77px), which is what the box holds there.
+So the list goes with the panel both ways, and the room under the panel is in step with it in every frame.
+For a time the opening alone slid, by keyframes on the row that began at 159px (the 236px less those 77px).
+The closing did not: the closed panel's 236px were there in its first frame, 59px more than the box had held, and the list stepped down by that and then went up with the panel.
+**The 177px are made for a question of one row.**
+A question whose buttons stand under its line,
+which a long translation's do in a narrow window,
+is 28px taller,
+and the list goes up by those 28px in the first frame of the closing,
+which is with the panel;
+the opening is smooth for it too.
+The transition is the box's only while the form holds the question,
+so nothing slides when the question leaves,
+and a window made wider cannot start it:
+there the least height comes from none,
+and nothing slides from none.
+**Answering while the filters are open is another matter and is as it was**:
+the question's room goes in one step,
+and the list then slides up by 63px more,
+which is the row's own least height going from its 100px to what it is over the links' foot;
+on `master` before the one-line question it did the same (measured at 1280×800 and 1000×800 on 11 Dec 2026).
 With the panel open, below 850px, and for the row of a visitor who has answered, `.below-panel` is a plain block and the question follows the row.
 A chip is at most as wide as the row and a long word in a label or a note breaks (`overflow-wrap: anywhere`), so nothing reaches out of the row sideways either.
 The question reopened from the footer floats over the corner of the window, as it does over the cards, and is not part of this.
@@ -2845,7 +3277,18 @@ with nothing typed and with six chips,
 at 1280×800,
 1024×768 and 1920×1080 and on a phone,
 and on the German site.
-The list goes up by what the question was taller than the 200px the room has for it: it may be where it was or where it rests and nowhere between, and nothing on the row may be animating.
+The list goes up by what the question is taller than the 200px the room has for it,
+which for a question of one row is nothing:
+it may be where it was or where it rests and nowhere between,
+and nothing on the row or on the box that holds it may be animating.
+It also opens and closes the filters with the question still in the form,
+at the three wide sizes and on the German site at 1000×800,
+and reads where the list starts and where the panel ends in every frame:
+the list never goes against the panel,
+the room under the panel stays between what it was and what it comes to,
+but for what a question is taller than one row in the closing's first frame,
+with a question of one row the room is within 2px of where the panel's own progress puts it,
+and the list ends where it began.
 
 `sentence-search.eval.spec.ts` measures all of this through the reducer on the 398 queries of `sentence-search.fixture.json`,
 each with the cards that answer it by grade,
@@ -3257,7 +3700,8 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   That rule asks for a form that holds no question,
   because on a first visit the cookie question is in that space,
   as content of the form (see "Cookies, consent, and preferences");
-  a link pulled up behind the question would lie on the question on a screen 850 to 1500px wide (on its Accept button, up to about 1000px, while the question was 347px wide).
+  a link pulled up behind the question can lie on the question where the question is tall (it did on a screen 850 to 1500px wide while the question was a box of 200px and more,
+  on its Accept button up to about 1000px).
   With the question there the link follows the form,
   and so the question,
   in the flow,
@@ -4104,18 +4548,17 @@ A visitor who does not read English finds the button in the open filters, as the
   which is there while the filters are closed too.
 - **The header is the one the site had before the picker.**
   The search field is 300px wide, 70% of the window at the most, with 16px after it.
-  The counts are 16px apart and stand in the row from 600px of window (`STATS_IN_THE_ROW` in `search.component.ts`).
+  The counts are 16px apart and stand in the row where the row has room for them, which is from 706px of window (`STATS_IN_THE_ROW`; see "The search field sits inside the filter panel's header").
   On a build of the commit before the picker and on one with the picker in the filters,
   the header,
   the search field,
-  the counts and the arrow have the same boxes at 1280x800,
+  the counts and the arrow had the same boxes at 1280x800,
   1000x800,
   600x800,
   390x844 and 320x640.
-  That is also the row with what it cannot hold.
-  The six counts end 640px across the window,
-  so up to 671px of window they reach under the arrow,
-  and up to 640px the three counts of the habitats are cut off at the row's end and take no press (measured at 600, 620 and 640px; at 660px all six take one).
+  That was also the row with what it cannot hold:
+  the counts stood in it from 600px of window,
+  where the three counts of the habitats were cut off at the row's end and the last count lay under the arrow.
   While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
   The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
@@ -4168,6 +4611,10 @@ A visitor who does not read English finds the button in the open filters, as the
   The flag is `src/assets/icons/i18n/<code>.webp`, one for each language of the list.
   They are the pictures the language select showed: none was chosen or drawn anew.
   (The `.jpg` beside each is its master and is not shipped; see "The app serves WebP only".)
+  **No build ships a flag of the folder whose language is not in the list yet** (see "Flag pictures"):
+  `angular.json` leaves each such flag out of both of its copies of `src/assets`,
+  by a line of its own (`"icons/i18n/<code>.*"`),
+  so no visitor's worker fetches it.
   The picker draws the flag of the language in use on its button and each language's flag at the start of its row, before the language's own name.
   A flag is drawn 16px high, as the select's options drew it, whole in a box of 32 by 16px: the files are 80 or 81px high and 107 to 160px wide, so the flags are not of one shape.
   The `<img>` has its `width` and `height`, so the box is there before the picture and no row moves when it arrives.
@@ -4177,10 +4624,11 @@ A visitor who does not read English finds the button in the open filters, as the
   `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
   so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
   `test/languages.test.mjs` holds every language of the list to its flag file,
-  the folder to holding no other flag,
   the picker's template to naming a flag by its language's code,
-  and `angular.json` to shipping the folder in every one of its copies of `src/assets`.
+  `angular.json` to shipping the flag of every language of the list in every one of its copies of `src/assets`,
+  and to leaving out of every one of them a flag of the folder that is no language's of the list.
   **A language that joins the list needs its flag**: the test fails until the file is there, and says its name.
+  Where the flag is in the folder already, the test fails until its two lines are out of `angular.json`, and names the language.
   A browser test that brings a made-up list answers the flags of its made-up languages with the build's flag of English (`e2e/made-up-languages.ts`).
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
@@ -4235,6 +4683,32 @@ the browser's languages and the choice;
   a pick in this page view,
   or an address that named the language when the page opened.
   From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered.
+- **A page view that opens off the list is English until the list is seen.**
+  The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
+  The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
+  So where no choice is kept and the address names no language,
+  a page view that opens on a card's address,
+  on the rules question page or on the puzzle holds the browser's language back (`heldBack()` in `language-choice.ts`) and is English.
+  It asks for no language file.
+  **The list is seen when the router is at the list's own address and the list's form is on the page** (`seeList()` in `ViewAddressService`).
+  From then on the page view is as one that opened on the list: in the browser's language, with the line.
+  The form is told through `moved`, as it is told the view of a Back or Forward, and the language file is asked for then.
+  Coming from a card or from the rules question page that is when the router arrives at the list.
+  Coming from the puzzle the form is drawn after the router has arrived, so it is when the form begins to listen.
+  A page that is opened later in the same page view is in the browser's language:
+  a card from the list,
+  and the puzzle,
+  where the birds that were guessed stand under their names in that language from then on.
+  **Nothing is kept for it**: no cookie, no store and no mark in the history.
+  So a page that is loaded again off the list is a page view that opens off the list, and is English again until the list is seen once more.
+  "Keep German" and a pick in the picker are a choice, and once one is made the page view holds nothing back.
+  A choice that is kept and a language the address names are followed on every page, as they always were.
+  A pick that is made before the cookie question is answered is held by the address alone, and the puzzle's address carries nothing: the puzzle loaded again after such a pick is English.
+  A card's address with filters alone is English, and the list behind it is in the browser's language, with the filters, once the card is closed.
+  One with a search text is English on the list too, as a link with a text always was.
+  A card's address that names no card shows the list at that address: English, with the picker among its filters and no line, until the list's own address is opened.
+  A language that is offered was never shown by itself, on the list or off it, and nothing changed for it.
 - **A choice is a pick in the picker, "English", or "Keep German"**, and all three go through `ViewAddressService.choose()`.
   English is a choice like any other: before, no cookie meant English, and now no cookie means "never chose".
   Once the cookie question has an answer the choice is kept in the `language` cookie for 180 days.
@@ -4560,7 +5034,9 @@ or the card before this one.
   With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
   From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
-  No other button of the site has the rule.
+  One other button of the site has the rule,
+  the cross of the bonus cards field in the filter panel,
+  and there the repeats are heard by nothing as well (see "Every control of the panel takes the keyboard").
   What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
   So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
@@ -4627,7 +5103,7 @@ A bonus card keeps its dialog.
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
   because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
-  Playwright starts Chromium with `--hide-scrollbars`, so no other test and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
 - **The page scrolls, not the dialog.**
   `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
   Three things follow.
@@ -4756,6 +5232,11 @@ A bonus card keeps its dialog.
   with nothing requested,
   for a card without one (`plateOf()` is the one place that decides who is shown a plate on a page; see "The historical plates").
   The choice paints the cards, the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`): the plate stands beside that card or after what it says and never in its place.
+  A visitor who has chosen nothing has the plates on the cards too (see "The display a visitor starts with"),
+  so on the page of a bird that has a plate that visitor's card is painted with the plate,
+  cut to the card,
+  and the plate stands whole beside it;
+  the card is another picture for a visitor who chose the silhouettes or Robbie's birds.
   Which cards have a plate is the `plates` entry of `extra-assets.json`,
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
@@ -4777,13 +5258,14 @@ A bonus card keeps its dialog.
     from 1200px the sheet goes from three columns to two,
     and the card and the text beside it grow wider under the reader (at 1280px the card from 330 to 380px and the text's column from 496 to 640px);
     below 1200px nothing above the plate moves.
-    A visitor who had chosen the plates always had that, and every visitor has it now: the place cannot be kept for a credit that never comes, and the page does not wait for the file.
+    The place cannot be kept for a credit that never comes, and the page does not wait for the file.
+    The card beside the place is painted all the same, with the plate for a visitor whose display is the plates: a card's picture needs no file of credits.
     `app-page-plate` holds the picture's place,
     a frame of the shape of what the plate shows (next point),
     and puts the `<img>` in only when the credit is there and that place comes into view:
     a picture is never shown without its credit.
-    For a visitor who has chosen the plates the file is the one the card above is painted with, and is downloaded for the card either way.
-    For every other visitor it is a download of the page's plate alone,
+    For a visitor whose cards are painted with the plates, which is one who has chosen nothing, the file is the one the card above is painted with, and is downloaded for the card either way.
+    For a visitor who chose the silhouettes or Robbie's birds it is a download of the page's plate alone,
     and putting the `<img>` in late saves it on a page whose plate never comes into view:
     below 1200px that is a page that is not read down to its plate.
   - **The frame has the shape of the bird, not of the picture.**
@@ -4896,7 +5378,7 @@ A bonus card keeps its dialog.
     and nothing moves when the larger file arrives:
     the frame has its height before any picture.
     **A larger picture that does not arrive is given up** (`onLost()`):
-    a visitor without a connection who has chosen the plates has the card's file,
+    a visitor without a connection whose cards are painted with the plates has the card's file,
     which the card above the plate is painted with,
     and may never have asked for the larger one,
     and the frame would stay empty on exactly the screens the larger picture is for.
@@ -5426,7 +5908,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   for every bird at the widths of each layout in English,
   and in every other language for one bird of every twenty on a screen 320px wide,
   where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
-  Those tests choose the plates; `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose nothing, on every sixth of those birds.
+  The visitor of those tests has the plates stored as their choice,
+  so their cards are painted as the cards of a visitor who chose nothing;
+  `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose the silhouettes,
+  on every sixth of those birds.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -5965,9 +6450,10 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 54px taller than the room has for it (with a views address 74px, and 54px in Danish, Spanish and Portuguese),
-  so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
-  and go up by it in one step at the answer (see "Reading a search as a sentence").
+  The question is one line and two buttons,
+  and the room has more than enough for it,
+  so in a window from 850px wide the cards start on a first visit where they start once the question is answered,
+  and do not move at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
   with the question unanswered the links of that row,
@@ -6092,17 +6578,17 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   the silhouette otherwise,
   as the list's tiles do it.
   The reveal has no picture of its own: it draws the day's bird's card (below), which is painted by the same choice (`cardArtUrl` in `asset-packs.ts`).
-  **The puzzle itself sends a historical plate to nobody who has not chosen the plates** (see "The historical plates"):
-  with nothing chosen,
-  or another pack,
-  its rows and its reveal ask for no plate's file and not for `plates.json`,
-  on a day whose bird has a plate too.
-  The bird's page that a row or the reveal's card opens is a bird's page like any other, and shows the bird's plate with its credit to every visitor (see "A bird's page").
-  With the plates chosen the reveal's card is painted with the bird's plate and prints the beak's direction under it,
+  **With nothing chosen that display is the historical plates** (see "The display a visitor starts with"):
+  a row shows the plate of a guessed bird that has one,
+  cut to the card,
+  and the reveal's card is painted with the day's bird's plate where it has one and prints the beak's direction under it,
   as a tile of the list does,
   without the plate's credit:
   the credit is on the bird's page,
   which the card opens.
+  The puzzle itself never asks for `plates.json`.
+  **It sends a historical plate to nobody who chose the silhouettes or Robbie's birds**: for such a visitor its rows and its reveal ask for no plate's file, on a day whose bird has a plate too.
+  The bird's page that a row or the reveal's card opens is a bird's page like any other, and shows the bird's plate with its credit to every visitor (see "A bird's page").
   `daily-picture.spec.ts` holds the rule to this build's own index, for every bird the pack has, and `e2e/daily.spec.ts` plays the first day whose bird has a plate both ways.
 - **A guessed bird's card opens over the puzzle**, from the one button of its row.
   The button holds the bird's picture and the name beside it is its `<label>`,
@@ -6276,7 +6762,7 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
 
 ### The search field sits inside the filter panel's header
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and from 600px up the count chips.
+`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and in a window wide enough for them the count chips.
 It holds nothing of the language: the language picker's button stood at its end for a time and stands among the filters (see "The language picker").
 The header is a button:
 it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
@@ -6293,10 +6779,41 @@ because a click on that empty space is how the panel is opened,
 so each control stops its own:
 the field's `mat-form-field` in the template,
 the count chips in `StatsComponent`.
-The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
-So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
+The chips are buttons (see "Every control of the panel takes the keyboard"):
+the browser clicks one at Enter and at Space,
+so the key that stops at the title is not cancelled there,
+or the chip would not be pressed.
+A chip that was clicked with a mouse has the focus, in a browser that gives a clicked button the focus, so an Enter or Space after that click presses the chip again.
+While the chips could not take the focus it stayed on the header, and that key opened the panel.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
 And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
+**The counts stand in the header only where it has room for them**,
+which is from 706px of window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, a file that imports nothing, so that the browser tests read the number).
+In a narrower window they stand inside the open panel, above the rows of filter buttons, as they always did on a phone.
+The number is a sum that was measured on a build.
+The header holds its two paddings of 24px,
+the search field's 300px with the 16px after it,
+the six counts,
+and the arrow,
+whose box is 8px wide and whose drawing reaches 1.7px past the box on either side.
+The counts are 299.81px wide with the numbers of the whole list,
+in every language of the site,
+and 314.81px with the widest numbers each of them can show:
+Pangolin draws `20` wider than `61` and `200` wider than `707`,
+so a list that a search has made shorter can need more of the row than the whole list.
+That is 689px of the header's own width, where the whole list's numbers need 674px.
+The form goes by the window's width (`window.innerWidth`),
+and a browser that draws its scrollbar as part of the window leaves the header that much less:
+15px in the tests' browser,
+and the other 17px of the number are for that.
+So with the widest numbers the last count ends 19px before the arrow's box at 706px, 4px in the tests' browser with its scrollbar drawn, and 13px in the 700px panel of a window from 850px.
+**Not covered:** a scrollbar wider than 17px, and a letter size that the visitor's own settings make larger; no scrollbar but the tests' browser's was measured.
+Until this the counts stood in the header from 600px of window,
+as they had before the picker:
+up to 671px a part of each of the three habitat counts was cut off at the header's end,
+up to 643px none of the three took a press at its middle,
+and up to 673px the last count lay under the arrow's drawing.
+**Whatever is added to the header, or made wider in it, changes that sum**, and `e2e/search-row-counts.spec.ts` fails until the number has followed.
 The search field's part of the header is larger than its box.
 The line under the field holds the field's hint,
 which is part of the field and keeps its clicks,
@@ -6339,8 +6856,8 @@ a bird's page with the credit under its plate,
 and the line about another beak on the page of a bird that has one.
 Nothing else is held by it:
 not the rules question page,
-not the note of the historical plates' pack,
-which a visitor who chooses the plates is shown,
+not the note of a pack,
+which a visitor who chooses Robbie's birds is shown,
 and not the list of plate credits,
 which the page of every bird that has a plate opens.
 The credit under the plate of the bird's page it opens is text of that page for every visitor, and is held with it.
@@ -6369,12 +6886,11 @@ So:
 - **The ground is not always the panel's.**
   The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
   `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
-- **Not held to the line:**
-  the faces of the cards,
-  which follow the printed cards,
-  and text on a picture,
-  with one exception that the spec measures from the pixels of a screenshot taken with the letters hidden:
-  the cookie question.
+- **Not held to the line:** the faces of the cards, which follow the printed cards, and text on a picture.
+  The cookie question stood on a picture until it became one line,
+  and the spec then measured it from the pixels of a screenshot taken with the letters hidden;
+  its ground is one plain colour now,
+  and it is held to the line like any other text.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
   One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
@@ -6505,6 +7021,10 @@ The three kinds:
   the row's comes back when the mouse has left the row and entered it again.
   Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
   Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
+  A promo pack's tooltip lies the same way on what stands under the packs from 461px, which is the "Bird display" field: on its top 24px, and on its top 40px where the pack's name takes two lines.
+  With the mouse brought straight down from "Birds of Continental Europe" a press at the field's middle lands on that tooltip and the list stays shut until the mouse has left the tooltip;
+  from the five other packs the list opens (read with a mouse at 1280, 1000, 860, 700 and 500px wide).
+  While the field was hidden the same tooltips lay on Reset, which stood in that place.
 - **The names are texts of the translators' sheet**, like every other name in this panel (the tooltips, the sliders' handles; see "Internationalization").
   A button's `name` in the component's lists is marked `phrase()` and the template hands it to `appLabel`,
   so the button says the name in the visitor's language,
@@ -6522,7 +7042,10 @@ The three kinds:
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
 **On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
-They stand there below 600px (`STATS_IN_THE_ROW`), in two lines, the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
+They stand there in every window narrower than the search row needs to hold them,
+which is below 706px (`STATS_IN_THE_ROW`),
+in two lines,
+the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
 Left to wrap by themselves,
 the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
 and the first click in a row now makes the list short:
@@ -6532,6 +7055,7 @@ aimed at where a button had been,
 set the eggs slider or a food.
 From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
 `e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
+`e2e/search-row-counts.spec.ts` holds them in place at 640px and at the last width at which the chips stand there.
 
 **The rows' rules are in a stylesheet of their own**,
 `src/app/search/filter-rows.scss`,
@@ -6547,6 +7071,163 @@ through the real reducer and cards,
 the lists a newcomer's clicks give;
 `search.component.spec.ts` renders the rows;
 `e2e/filter-buttons.spec.ts` makes the clicks in a browser (see [e2e/README.md](e2e/README.md)).
+
+### Every control of the panel takes the keyboard
+
+The search bar and the open panel hold 49 controls before anything is filtered:
+the panel's header,
+the two text fields,
+the six counts of the list,
+the 27 buttons of the rows,
+the eight handles of the sliders,
+the rulings switch,
+the language picker's button,
+the list of expansions,
+the "Bird display" list and Reset.
+The Fan Art Pack's switch is one more, between the promo packs and the "Bird display" list, while the site has that filter (see "The Fan Art Pack").
+Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
+Seven were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`) and the rulings switch.
+Tab passed them by, and a screen reader was told a number and nothing else.
+
+- **Those seven are `<button type="button">`.**
+  A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
+  The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
+  a browser clicks a button again at every repeat of an Enter that is held,
+  and the repeats are cancelled,
+  as they are on the buttons of the rows.
+  What a button looks like by itself is taken off in the stylesheet (`appearance`, padding, border, ground and the font),
+  so each stands and looks as the element it was:
+  with the keyboard nowhere,
+  pictures of the panel from before and after differ in no pixel,
+  closed and open at 1280x800 and 390x844 and on a first visit at 1280,
+  1000 and 390px wide.
+- **Names.**
+  A count is named by what it holds, its number and its picture's `alt`: "707 birds", "403 forest birds".
+  The rulings switch is its count and "Official rulings", in a span that is not drawn.
+  The cross of a chosen bonus card's chip is "Remove"; it was "cancel", the name of its icon.
+  Every one of those words is a row the sheets had.
+- **States.**
+  A count of a kind of card says `aria-pressed`, and is pressed while that kind is in the list.
+  The rulings switch is `role="switch"` with `aria-checked`.
+  It does not say "pressed":
+  `search.component.spec.ts` holds the form to nothing but the buttons of the rows saying that,
+  which is how it holds the Fan Art Pack's switch to being gone while that filter is hidden.
+  The tooltip of each ("Filter out all birds", "Show official rulings") says what the next press does, and is its description for a screen reader, because Material describes an element by its tooltip.
+- **A food and a habitat's count have three states, and `aria-pressed` has two values.**
+  Not a filter (0), only the birds that have it (1), only the birds that do not (2): a click, a tap, Space or Enter goes one state further, and from the third to the first.
+  The way back of the foods' row and Reset put it at 0 from anywhere.
+  A mouse reaches each state as it always did, and so does a finger.
+  The button says "pressed" in states 1 and 2,
+  its name says "excluded" in state 2 ("fish excluded", "forest birds excluded": the row `{food} excluded`, with the name of the count's picture in the food's place),
+  and it is described by the line of its state (`aria-describedby`, to one of three elements that are not drawn),
+  which also says what the next press does (`THREE_STATES` in `three-states.ts`):
+  the second says that the button keeps only the birds that match,
+  and that a press leaves those birds out instead.
+  A screen reader does not read a description again when it changes,
+  so a press is told:
+  the form has a line with `role="status"` (`.three-state-told`),
+  which says the button's name as it is now and the line of its new state.
+  **A habitat's count in state 2 is named without its number.**
+  The list has no bird of that habitat then, so the number is 0, and "0 forest birds excluded" says that no forest bird is left out.
+  The number is still drawn, and the button's name is what the line told: "forest birds excluded".
+  What the line says is made anew at every press, so that two presses that lead to the same words are two announcements, and is taken away by any other change of the form (`onQueryChange()`).
+  Back and Forward take it away as well (`onMoved()`): they put another view into the form, and the line would go on saying a press that was just undone.
+  The line is outside the panel, which a habitat's count is pressed without opening, and after the row of chips, which follows the panel directly.
+  The counts' own three lines are in `StatsComponent`, with ids of their own for each place the counts are drawn in.
+- **The three lines are English in every language, and say so** (`appEnglish`).
+  They are rows of no translators' sheet: rows were being added to every workbook by another change when they were written, and a workbook cannot be merged.
+  `NOT_WORDS` in `test/interface-words.test.mjs` names the three with that reason.
+  **On the day they get rows**,
+  add them by a script as the other parts add theirs,
+  say them through the lookup (`words()` in the two components),
+  mark each element by `english()` of its text,
+  and take the three entries out of `NOT_WORDS`,
+  which fails on an entry that fits nothing.
+- **The ring is one for the whole form**: `src/app/search/keyboard.scss`, 2px of `#555555`, under `:focus-visible` alone, so that a press with a pointer draws none.
+  It is 6.9 to 1 on the panel.
+  On a faint button of a row it is black:
+  `opacity: 0.5` is on the button itself there (`e2e/filter-buttons.spec.ts` reads it on the button),
+  so the ring is at half strength too,
+  and black at half strength is 3.9 to 1 (a browser draws it `#797a77` or `#7a7b78` on the panel, 3.98 or 3.92 to 1).
+  The header's ring is inside its edge, because the panel cuts off what reaches out of it.
+  The panel's header,
+  Reset and the two crosses that clear a field used to show a shade of their own ground (1.3 to 1.4 to 1),
+  and the buttons of the rows the browser's own ring,
+  which is another ring in every browser.
+  A text field and a list keep the line Material draws under them, 8 to 1 on the panel.
+  The counts' ring is in `stats.component.scss`.
+  **Up to 460px a rule of `search.component.scss` sets `margin-top` on every `button` of the right-hand column.**
+  It was written for Reset and reaches the rulings switch now that it is a button; `keyboard.scss` puts it back where it stood.
+  The rules are in a file of their own because `search.component.scss` is at the size at which the build warns.
+- **In an open list the option the keyboard is on has the ring too, and only while the keyboard works the list.**
+  Material shows that option by a shade of its ground, 1.27 to 1 beside the options around it, whether a key or a pointer opened the list.
+  The rule for a list of the form (Expansions and "Bird display") asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
+  The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
+  So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
+  when a key brought the focus to it and from the first key pressed in it,
+  and not after a press with a pointer,
+  whose list looks as it always did.
+  A press on the field's label gives the field the focus with no press on the field itself,
+  so what brought the focus is read from what the visitor last used on the page,
+  a key or a pointer,
+  which the CDK keeps (`InputModalityDetector`).
+  A list is drawn outside the form, in a layer of the page's own, so the two rules begin at the page (`html:has(…)`, under `::ng-deep` in `keyboard.scss`).
+- **The cross of the bonus cards field hands the keyboard to the field, when it was pressed from the keyboard.**
+  The cross is gone with what it clears.
+  Material's field gives the focus to the first chosen card at a click inside the field,
+  and the cross has just taken that card away:
+  the keyboard was then on nothing (`document.activeElement` was the page's body),
+  and a screen reader had lost its place.
+  `backToField()` in `search.component.ts` gives the field the focus once the form is drawn again,
+  when the click came from a key,
+  which a browser says by a click that counts no press (`MouseEvent.detail` of 0).
+  The suggestions open then, as they do when Tab comes to the field.
+  A pointer's press is left as it was: with a chosen card it leaves the focus on nothing, and a text field with the focus opens a phone's keyboard over the list.
+  With a text and no chosen card Material's field puts the focus in the field itself, for a key and for a pointer, and so it does for the cross of the search box.
+  **An Enter that pressed the cross chooses nothing while it is held.**
+  A browser clicks the cross when Enter goes down, and the key is still down when the keyboard is in the field, where the first suggestion is marked and Enter chooses the marked card.
+  A held Enter cleared the field and then chose the first bonus card of the list, with a chosen card through the form's hand-over and with only a text through Material's own.
+  So the cross hands its keys to `enterPressesOnce()` (`crossKey()` in `search.component.ts`; see "Leaving a card"),
+  with the repeats `'unheard'`:
+  they are cancelled and end at the window,
+  before anything in the page hears them,
+  until Enter is let go.
+  Cancelled alone is not enough there: Material's list chooses at an Enter whether or not the key was cancelled.
+  Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
+- **A press on a count in the header is the count's.**
+  The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
+- **Where the counts stand follows the window's width.**
+  They stand in the search row from the width at which the row holds them, and inside the open panel in a narrower window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, `canFitStats`).
+  "The search field sits inside the filter panel's header" has the width and how it was measured.
+  The counts are made anew when a window crosses that width.
+  Either way they are the six stops of Tab after the search field: in the row they follow the field, and in the panel they stand above the bonus cards field.
+  **No count that Tab stops on is out of sight.**
+  While the counts stood in the row from 600px,
+  a part of each habitat's count was cut off at the row's end in a window up to 671px wide,
+  and a count that is a button is a stop of Tab whether it can be seen or not.
+  `e2e/filters-keyboard.spec.ts` walks the counts at six widths on either side of that width and holds each to standing where the width says,
+  whole in the window,
+  with nothing cut off,
+  a press at its middle its own,
+  and the search field where it stood,
+  because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
+  The keyboard's place on a count is lost at that crossing, as it is on any element that leaves the page.
+  A picture of the whole page makes the headless browser of the tests report a window of 1 by 1 for a moment,
+  which is such a crossing:
+  a test that takes one loses its counts,
+  so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
+- **The language picker's button is a stop of the walk, and the picker's own in everything else** (see "The language picker").
+  It stands among the filters, after the beaks and before the list of expansions, and is the stop between them at every width.
+  It shows the keyboard by a ring of its own, 2px of the picker's ink.
+  `controls()` holds it to its place in the order of the screen, to its role and name and to showing the keyboard; what it opens is held by the picker's tests.
+- **A control added to the panel** is a real button or input where the markup allows,
+  is named by a row of the sheets,
+  says its state,
+  and goes into `controls()` of `e2e/filters-keyboard.spec.ts` at its place in the order of the screen,
+  where the walk fails until it has the keyboard and a ring.
+  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
+  and no test of the file names how many controls there are,
+  so a build with the flag set is held to its own panel by the same tests.
 
 ### Cookies, consent, and preferences
 
@@ -6598,54 +7279,50 @@ The things worth knowing before touching it:
   and reopens the banner at the end of the full list;
   floating the first-visit banner again turns it red.
   `e2e/chips-first-visit.spec.ts` does the same for the chips of a sentence (see "Reading a search as a sentence").
-  **The question is 460px wide at most** (`mat-card.counting` in `consent.component.scss`).
-  It was 347px until it had a line of its own about the count without cookies (see "The count without cookies").
-  On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
-  Everything below is about the question with its line.
-  At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line without a views address is three lines in every language of the site,
-  the sentence about visits and after it the sentence about Birdle,
-  and the sentence under it at most four,
-  so from 850px the question is then one height in all of them:
-  254px,
-  where it was 200px in English and up to 240px in translation.
-  (With the sentence about visits alone the line was two lines and the question 234px.)
-  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 254 to 310px tall by the language,
-  where it was 200 to 240px;
-  on a screen 320px wide it is 330 to 390px,
-  where it was 220 to 280px.
-  With a views address it has one sentence more: 274px from 850px (254px in Danish, Spanish and Portuguese), 274 to 330px on a screen of 390px and 350 to 410px on one of 320px.
-  **The two choices are `#005a00` and not `darkgreen`.**
-  The picture the question stands on has a darker patch at its lower left,
-  where the choices are,
-  and how much of it shows follows the question's size:
-  on the wider question `darkgreen` on it was 4.47 to 1.
-  `#005a00` is 4.5 to 1 and more on the darkest place of the picture that is as large as a choice's word, at every size the picture is drawn in.
-  `e2e/count.spec.ts` holds every text of the question to the pixels under it at 1280×800, 1000×800 and 390×844, in English and German, with a views address and without.
+  **The question is one line and two buttons, and its box is no larger than that takes.**
+  Asked on 10 Dec 2026: a much smaller cookie question.
+  It is the line "May Google Analytics count your visit?"
+  (`COUNT_WORDS.heading`; "May we count your visit?" on a site that counts nothing without cookies), then "Accept" and "Decline", on a plain ground of the search panel's colour.
+  It has no paragraph, no list and no picture, and it names the counter without cookies in no language.
+  What is counted, and what an answer changes, is said by the part "What is counted" of the README, which the footer's line about the count leads to (see "The count without cookies").
+  Until then it was a heading,
+  a paragraph about the count,
+  a paragraph about Google Analytics and the two choices,
+  on a picture with a falcon in its corner:
+  460 by 254px from 850px wide (274px with a views address),
+  385px wide and 254 to 310px tall on a phone 390px wide,
+  and 330 to 390px tall on one of 320px.
+  The box is a row that wraps (`consent.component.scss`): the line and the two buttons in one row where it has the room, and the buttons under the line where it has not.
+  From 850px it is 56px tall and as wide as its words take, 431px in English and 590px in Japanese, whose line is the longest: one row in every language of the site at 1280×800.
+  It is at most 640px wide, and in the search form from 850px at most half the window and 10px, which leaves the row of chips beside it 327px (see "Reading a search as a sentence").
+  In a window too narrow for a line beside its buttons the buttons stand under the line and the box is 84px tall:
+  at 1100px the Japanese question,
+  at 1000px the German,
+  the Polish and the Ukrainian too;
+  the English one is one row from 850px.
+  Which languages those are follows the letters of the device the page is drawn on, because the question is set in a font of the device: these were read in the tests' browser on one machine.
+  On a phone 390px wide it is as wide as the screen leaves it (385px) and 84px tall, the line and under it the buttons, and 104px in Japanese, whose line takes two rows there.
+  On a screen 320px wide it is 84px tall, and 104px in German, French, Japanese, Polish and Ukrainian.
+  **The two buttons are one size and a finger's height**: each is as wide as the longer of the two words needs (`grid-auto-columns: 1fr`), 44px tall on every screen, and its word stays on one row.
+  They are `#005a00` on the box's `#f5f6f1`, 7.8 to 1 by the two colours; `e2e/count.spec.ts` and `e2e/readable-text.spec.ts` hold every text of the question to its ground.
+  While the question stood on a picture those tests read the pixels under its texts, and the choices were `#005a00` and not `darkgreen` for the picture's darkest patch.
+  The picture's two files are still in `src/assets` and are drawn by nothing.
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
-  From 850px the room under the closed panel is then the 300px it is for every other visitor,
-  with the row of links in its foot,
-  which has 200px for the question;
-  the question is 254px tall there in every language without a views address,
-  and the list goes up by those 54px,
-  or with one by 74px and in Danish,
-  Spanish and Portuguese by 54px;
-  the list is at its place in one step,
-  as it was when the question was a sibling of the form.
-  On a phone the links and the list go up to the panel in one step.
+  From 850px the room under the closed panel is as tall with the question in it as without (see "Reading a search as a sentence"), so the list does not move.
+  On a phone the question stands in the flow between the panel and the row of links,
+  and the links and the list go up by it in one step:
+  by 105px at 390×844,
+  where with both links in the row the first card of a first visit starts 305px down the page and that of a visitor who has answered 200px (495px while the question was the tall box).
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
+  `e2e/consent-one-line.spec.ts` holds the box to its sizes and to holding its line, its two buttons and nothing else, in every language of the site.
   **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
   The row of links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - The lookup that `TranslatePipe` reads is kept in signals.
   The banner is usually on screen before the language file arrives.
-  Its heading,
-  its line about the count and its sentence call `transform()` from a method,
-  and its two choices are written by `appWords`,
-  whose effect runs again when the lookup changes;
-  a plain field left the banner in English.
+  Its line calls `transform()` from a method, and its two choices are written by `appWords`, whose effect runs again when the lookup changes; a plain field left the banner in English.
 
 ### The count without cookies
 
@@ -6813,30 +7490,49 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   address and headers (measured in `e2e/count.spec.ts`, where the first load's count comes from the page and the second's from the worker).
   Behind the worker a counter that cannot be reached is a 504 the worker answers the page with, which is again one console line.
 - **The words follow the two lines, not the host.**
-  With a visits address the cookie question is about Google Analytics alone, and its heading says so: "May Google Analytics count your visit too?".
-  Its first paragraph is what is counted either way (`COUNT_WORDS.visits`), and the footer has the same sentence for good, above "Cookie settings", because the question is gone once it is answered.
-  The footer's sentence is a little longer than the footer's text is wide,
-  so its lines are made alike in length (`text-wrap: balance`):
-  broken where the width ends,
-  its last line was the one word "country.".
-  A second sentence follows in both places, about Birdle (`COUNT_WORDS.puzzle`): a visit to it, a game's guesses and how it ends are counted too.
-  With a views address the sentence about kinds of pages stands between the two (`COUNT_WORDS.views`).
+  With a visits address the cookie question is about Google Analytics alone, and its one line says so: "May Google Analytics count your visit?".
+  It says nothing of the count without cookies, which nobody is asked about (see "Cookies, consent, and preferences").
+  The footer says it, for good, above "Cookie settings": one short line, "Visits are counted with GoatCounter, no cookies."
+  (`COUNT_WORDS.footer`), and after it in the same line the link "What is counted" (`COUNT_WORDS.more`).
+  The link leads to the part of that name in the README on GitHub,
+  `https://github.com/navarog/wingsearch#what-is-counted`,
+  and opens as the footer's other links to GitHub do:
+  a tab of its own,
+  with `rel="noopener noreferrer"`.
+  Its address is written in the footer's template and nowhere else in the app.
+  It has a dotted underline, like the button under it: the footer's other links are told by their place in a sentence, and this one stands after a sentence.
+  It sends no event.
+  The line is one row in a window from 1000px wide, and two rows at 720px and on a phone, where the rows are made alike in length (`text-wrap: balance`).
+  **The README's part "What is counted" says what the question and the footer said until they were made short** (asked on 10 Dec 2026):
+  the three sentences about the count,
+  word for word (`COUNT_WORDS.visits`, `.views` and `.puzzle`, the last with Birdle's name),
+  what Google Analytics counts after a yes,
+  that nothing is requested from Google before an answer or after a no,
+  and that the language and expansion settings are kept in cookies either way.
+  It says each once, and after them what exactly is sent.
+  `test/count.test.mjs` holds the part to those sentences, and the link's address to the part's heading.
+  **The three sentences are still in `count.service.ts`, with `countLines()`, which puts them together by what a build counts, and no page draws them.**
+  The change to that file was kept to the two new texts, and the README's part is held to the sentences as the file has them.
+  Their rows stay in the translators' sheets, each with a note that no page shows it at present.
+  So does the row of the paragraph about Google Analytics that the question had (`If you accept, …`).
   Birdle's how-to-play and results sheets have a sentence of their own wherever visits are counted (`countedAll` in `daily-words.ts`):
   a guess's number and result,
   how a game ended,
   no bird and nothing typed.
-  **Each sentence of the line is an element of its own** (`countLines()`),
-  in the question and in the footer,
+  **The footer's sentence and its link are an element each**,
+  written by `appWords`,
   so that each says for itself whether it is English:
-  nine languages have the sentence about visits and none has the two others,
-  and a mark on the whole line would call the translated sentence English,
-  or the English ones the language's.
-  With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
+  a language can have one and lack the other,
+  and a mark on the whole line would speak for both.
+  With no visits address the question has the line it always had, the footer has no line about a count, and no page speaks of a count.
   **A visitor must never read that something is counted while it is not, nor the reverse.**
-  So no sentence about kinds of pages is drawn while `count-views` is empty, none about Birdle while `count-visits` is, and a sentence that is drawn says only what the service sends.
+  So the footer's line is drawn only while `count-visits` holds an address, and it says only that visits are counted.
+  The README's part is a document and cannot follow the two lines as a page does.
+  It is written for the site with both lines set, names the two switches, and says that where a line is empty, what it switches is not counted, whatever its list says.
+  So it is true of a build with a line emptied, nothing holds it to the state of the lines, and either line is still the whole change.
   A local build, which sends nothing, shows what the published site says, because it is the same build.
   No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
-  The five sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  The seven texts are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
   **A sentence that is reworded gets a new key**,
   and its old key is listed under `retired` in `strings.json` with why:
   the script takes its row out of the template and of every language's workbook,
@@ -6845,6 +7541,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the sentence about page views,
   which also spoke of games started and finished and which nine languages had translated,
   and Birdle's sentence about a game's start and end with the puzzle's number.
+  A third went when the question became one line: the heading it had, "May Google Analytics count your visit too?", whose `too` spoke of the paragraph about the count that stood under it.
   `i18n/README.md` tells translators about the rows:
   a note for each,
   where Birdle's sentence stands and the five things it says,
@@ -6853,22 +7550,20 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
-  The heading and the sentence about visits are translated in the nine languages that have the rest of the question translated,
-  by machine,
-  read by no native speaker;
-  Lithuanian and Turkish show them in English,
-  as they show the question's other paragraph.
-  The sentence about kinds of pages and the sentence about Birdle are English in every language, and say so, until a translator has their rows.
+  The question's line, the footer's line and the words of its link are translated in the nine languages that have the question's two choices translated, by machine, read by no native speaker.
+  The question's line is each language's translation of the heading it took the place of, with its word for `too` taken out and nothing else changed; the other two were made new.
+  Lithuanian and Turkish show all three in English, as they show "Accept" and "Decline".
+  The three sentences that no page draws keep the translations they had: nine languages have the sentence about visits, and none has the two others.
   Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
-  The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
+  The question reads its line through a method (`heading()`) and the footer's line is written by `appWords`, neither through `| translate`, because both are on screen before the language file arrives.
   The sentence about Birdle names it,
   and Birdle's name is no row of the sheets (see "The daily puzzle"):
   its row has the place `{name}`,
   `countLines()` puts the name in after the translation,
   and a translation that has lost the place is not used.
-  `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name).
+  `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name), and the question's line to naming the counter in no language.
 
 ### Cards size their own typography with container queries
 
@@ -7059,17 +7754,29 @@ The one real download saved is the bonus-card expansion indicators, which had no
 
 ### The site's logo
 
-The logo is a round bird sitting on a search field, on a teal ground.
+The logo is a round bird sitting on a search field, drawn on a teal ground.
 It is one drawing, `scripts/images/logo.svg`, 512 units wide.
+The icons of the installed app show it on that ground, and the tab's icon shows it on nothing.
+The picture that a shared link shows has it on that ground too, above the site's name.
 The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
 
-- **Two places show it, and no page draws it**: the tab's icon, `src/favicon.ico`, and the icons of the installed app (next section).
-  The head of every page names both, because every page of the build is a copy of the shell.
-  The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
+- **Three places show it,
+  and no page draws it**:
+  the tab's icon,
+  `src/favicon.ico`,
+  the icons of the installed app (next section) and the picture that a shared link shows,
+  `src/assets/ogimage.jpg` (the section after that).
+  The head of every page names the first two, because every page of the build is a copy of the shell.
+  The third is named by the head of the home page and of the two pages that have no picture of their own, the rules question page and Birdle; a card's page names the card's own picture.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
-  The script reads the drawing's shapes and draws them itself: a ground of the drawing's own colour, and on it the shapes as the file gives them, scaled as a whole about the middle.
+  The picture that a shared link shows is the one file with the logo in it that another script writes: `share-picture.mjs` draws the mark with this script's functions and sets type under it.
+  The script reads the drawing's shapes and draws them itself,
+  as the file gives them,
+  scaled as a whole about the middle:
+  on a ground of the drawing's own colour for an icon of the installed app,
+  and on nothing for the tab's icon.
   No shape is changed, left out or recoloured, and a pixel is the plain average of what the shapes cover of it.
   It needs Node and nothing else.
   It gives the same bytes on every machine:
@@ -7092,20 +7799,22 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   which is what the script's pixel is:
   drawn at the file's own size the browser's picture was up to 64 of 255 away at single pixels along the curves,
   and drawn finer 13 at the most (9 Dec 2026).
+  A picture of the tab's icon is clear in places, so the spec lays the file and the browser's drawing each on a light ground and on a dark one and compares what is seen: 8 of 255 at the most.
 - **The drawing does not ship.**
   It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
   The build has the pictures made of it.
   The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
 - **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
   In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
-  In the tab's icon it is three eighths larger and reaches the tile's sides:
+  In the tab's icon it is five sixteenths larger and reaches,
+  with the outline about it,
+  the tile's sides:
   a tab shows that picture whole and 16 pixels wide,
   where the bird,
   from its back to the tip of its beak,
   is then seven pixels wide and not five.
 - **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
-  It stands on the drawing's ground like the icons.
-  Without a ground the drawing's brown lines would stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`).
+  The fourth byte of a pixel says how much of it shows.
   The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
   **No browser test and no screenshot of the visual comparison loads the tab's icon.**
   The tests' headless browser asks for no tab's icon by itself,
@@ -7113,6 +7822,55 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   as every test's has,
   Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
   So the spec above is handed the file's bytes.
+- **The tab's icon has no ground.**
+  What is beside the drawing's shapes is clear, and the tab strip shows there.
+  It stood on a square of the drawing's ground at first, like the icons, and that square was a teal tile on every tab strip, a light one and a dark one.
+  Without a ground the drawing's brown lines stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`, 1.3 to 1 against `#35363a`).
+  **So the shapes have an outline about them**:
+  every shape once more,
+  under the shapes,
+  20 units of the drawing larger all round,
+  in the light colour the drawing has,
+  `#f5f6f1`,
+  which is the search field's and the eye's (`TAB.outline` and `outlined()` in the script).
+  It is as wide as the rim of the search field: 0.8 of a pixel in the picture of 16 px, 1.6 in the one of 32 px and 2.5 in the one of 48 px.
+  On a light strip it hardly shows (1.1 to 1 on white, 1.2 to 1 on `#dee1e6`), and on a dark one it is the light edge that the bird is told by (14.8 to 1 on `#202124`).
+  **No shape is redrawn for it and no colour is new.**
+  A shape made larger all round is what a browser paints when the shape's line is made that much wider on either side with round joins,
+  which is how `e2e/logo.spec.ts` has the browser draw it,
+  and the script stops at an outline's colour that no shape of the drawing has.
+  **Three pictures were drawn and measured,
+  and this one was built**:
+  the shapes on nothing,
+  with an outline and without,
+  the shapes on a round ground of the drawing's teal,
+  and the shapes on a rounded square of it.
+  The measure is the drawing's outer edge in the picture of 16 px as it is seen on a strip:
+  for every pair of neighbouring pixels of which one is the shapes' and the other is not,
+  how far apart the two are,
+  and of those numbers the middle one.
+  On its square the icon was at 2.7 to 1.
+  Without a ground and without an outline it is at 3.6 to 4.5 to 1 on a light strip and at 1.1 to 1.7 to 1 on a dark one, where the bird is not told at all.
+  With the outline it is at 3.4 to 3.5 to 1 on a light strip and at 3.1 to 3.3 to 1 on a dark one.
+  On a round ground, where the drawing has to be smaller to stay inside the circle, it was at 1.9 to 2.4 to 1, and on a rounded square at 2.1 to 2.7 to 1, by the corners' radius and the drawing's size.
+  The light strips were white, `#dee1e6` and `#f0f0f4`, and the dark ones `#35363a`, `#42414d`, `#202124` and `#1c1b22`: approximations of two browsers' themes.
+  **No real tab strip was measured or photographed**, and the icon was not looked at in a browser's own tab.
+  The data test holds each picture to 3 to 1 or more on two of the light grounds and two of the dark ones.
+  **At 16 px that is close to the line.**
+  On `#202124` the middle step is 3.11 and half of the steps are under 3, and on pure black, which is darker than every strip that was measured, it is 2.96: under the line.
+  The outline is 0.8 of a pixel wide there, so the pixel beside the bird is part outline and part strip, and the measure falls as the strip gets darker.
+  In the pictures of 32 and 48 px it does not depend on the ground: 4.98 and 4.19 to 1.
+  Two heavier outlines were measured that stay over the line on black, each with a smaller drawing: 24 units at five fourths of its size (3.29 to 1 on black) and 32 units at nineteen sixteenths (3.40).
+  At those sizes both rims of the search field fall between lines of pixels at 16 px.
+  The data test pins the 3.11 and the 2.96 (`AT_16_PX`),
+  and its floor of 3 to 1 is 0.11 under the icon as it is:
+  whoever changes the outline's width or the drawing's size in the tab (`TAB`) meets one or the other.
+  The same test holds each pixel of the three pictures to being the drawing's shapes over the outline's one colour,
+  with its colour as it is:
+  a file whose colours are multiplied by how much of each pixel shows does not pass.
+  At 16 px the lower rim of the search field falls across two lines of pixels and is softer than it was on the square,
+  where the drawing was three eighths larger and each rim lay on a line of pixels of its own;
+  the outline needs the room.
 - **The two colours.**
   The manifest's `background_color` is the drawing's ground, `#67c1b8`, so the icons and the splash have one ground; the script's `--check` and the test fail where the two differ.
   The `theme_color`, and with it the page's `<meta name="theme-color">`, is `#62430f`, the brown of the drawing's lines, which is the brown of the site's own palette (`src/styles.scss`).
@@ -7225,6 +7983,120 @@ What is here follows the documents, and they leave open which colour a given lau
   more than 25 of them for all devices (web.dev, Learn PWA, "Enhancements"),
   and the site names none.
 
+### The picture a shared link shows
+
+A link to the site that is pasted into a chat or a post is shown with a picture, `src/assets/ogimage.jpg`, 1200 by 630 pixels, which the page's head names as its `og:image` and its `twitter:image`.
+It holds four things on one ground and nothing else: the logo's mark, the site's name, the line "Search every Wingspan card" and, small, "An unofficial fan site".
+Until December 2026 it was a screenshot of the list under a plain magnifying glass, beside the site's name and a painted great tit.
+The home page, the rules question page and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
+
+- **`node scripts/images/share-picture.mjs` makes the file, and it is made in no other way.**
+  **Run it by hand after a change of the drawing, of a face it sets or of its own tables, and commit the file**; `--check` writes nothing and says what is wrong with the file that is there.
+  It starts the tests' browser, so it is run where that browser is installed.
+  It asks nobody for anything: the page it draws from holds the mark and the two fonts as data, and the script fails if that page asked for an address.
+- **The mark is the logo's drawing,
+  drawn by the functions of `pwa-icons.mjs`**,
+  which draw the icons:
+  the drawing's shapes at the drawing's own size,
+  a pixel a unit,
+  on the drawing's own ground,
+  which is the picture's ground.
+  There is no square about the shapes and no outline.
+  The tab's icon has its outline because a tab strip is not the drawing's ground; on that ground the outline is a pale rim that tells nothing.
+  The script stops at a drawing whose shapes reach past the mark's square.
+- **The words are type,
+  and nothing is drawn for them**:
+  the name in Cardenio Modern Bold,
+  the face of the site's title,
+  and the two lines in Jost,
+  both files of `src/assets/fonts`,
+  in the drawing's brown.
+  The script stops where the words' colour is no colour of the drawing,
+  where a face did not load and where a line is nearer to the left or the right edge of the picture than its margin or reaches past its top or its lower edge.
+  It does not look at where the mark stands, at how near a line is to the top or the lower edge or at whether one thing lies on another.
+  Where the mark and each line stand is in the script's tables,
+  and `test/share-picture.test.mjs` holds those:
+  the lines one under the other,
+  the last of them above the lower margin,
+  and the mark in the middle square above the name.
+  The brown is 4.25 to 1 on the ground.
+  They are no words of the interface and no rows of the translators' sheets:
+  the picture is English in every language,
+  as the page it stands for is,
+  because the language is a cookie and a reader of a link's preview sends none.
+- **It reads small.**
+  An app may show a link's picture as a small square cut from its middle.
+  The mark stands in the picture's middle square,
+  which is 630 pixels wide,
+  and so do the name and both lines:
+  the widest of them,
+  the first line,
+  lies from 347 to 852 pixels across,
+  and the square from 285 to 915.
+  Cut to that square and made 50 pixels wide, the picture is the bird on the search field on teal; the words are read at full size and in a card 500 pixels wide.
+  That was looked at on mock-ups made when the picture was laid out (a card 500 px wide on a light and on a dark ground,
+  a card 300 px wide,
+  and thumbnails of 100 and 50 px,
+  cut to the middle and whole),
+  and in no chat app.
+- **A JPEG at quality 90, 41 kB.**
+  Every reader of a link's preview takes a JPEG (see "The app serves WebP only").
+  Some chat apps are reported to drop a picture over about 300 kB, and that is the most the script and the tests allow.
+- **What a new run gives.**
+  The mark's pixels are the script's own and the same on every machine; the letters are the browser's.
+  The script starts the browser with its font hinting off (`--font-render-hinting=none`), because hinting moves a letter's edges by a setting of each machine.
+  On the machine the picture was made on, two runs gave the same bytes, in one process of the browser and in two (10 Dec 2026); no other machine and no other version of the browser was tried.
+  So the file is held to a new run by bounds and not by its bytes, as the browser decodes the two.
+  At most 300 of the picture's 756,000 pixels may differ from a new run by more than 32 of 255 in a channel, and the channels of all its pixels by 0.3 of 255 in the mean (`BOUND`).
+  At most 60 of the mark's 121,104 pixels may differ from the script's own mark by more than 48,
+  and all of them by 2 in the mean (`MARK_BOUND`):
+  a JPEG keeps colour at half the sharpness,
+  so a pixel on an edge between two colours can be well off,
+  and in the file as made 18 are,
+  and the mean is 1.44.
+  Measured the same day:
+  the mark a pixel to the side puts 1,698 pixels over its step,
+  and the mark with the outline of the tab's icon 23,639;
+  the small line a pixel lower puts 793 pixels of the picture over its step,
+  its last word left out 1,943,
+  and the browser's hinting left on 607 to 4,056.
+  **The count finds what is somewhere else or not there, and the mean what is a little off over a wide area.**
+  The drawing's ground 8 of 255 lighter than the picture's,
+  which is a file left as it was after a colour of the logo was changed a little,
+  puts no pixel of the picture over its step and 29 of the mark's over theirs,
+  where 60 may be.
+  It is 7.31 in the mean over the picture and 5.68 over the mark, and a ground 1 lighter is still 0.95 over the picture.
+  The words 24 lighter put 198 pixels over and are 0.59 in the mean.
+  The counts alone pass both.
+  **Neither bound sees everything.**
+  A thing of fewer than 300 pixels passes whatever its colour: a dark square of 16 by 16 pixels in a corner puts 256 over and is 0.04 in the mean, and one of 17 by 17 is found.
+  The words up to about 8 lighter pass (0.23 in the mean, and 0.32 at 12 lighter).
+  So does one small shape of the mark a few shades off: the wing 8 lighter is 1.65 in the mean, with 29 pixels over.
+  The mark's eye a quarter of a unit to the side puts 38 pixels over,
+  which passes too:
+  the picture is held to showing the script's mark,
+  and `e2e/logo.spec.ts` is what holds a file of the logo that closely.
+  **A browser that does not take the switch, or that sets type another way, fails the check as a changed word does**: the picture is then made again with that browser, looked at, and committed.
+  So does a browser whose JPEG differs as much as one of quality 88 or 92 differs from one of 90: such a run is 0.39 to 0.40 in the mean, with no pixel over the step.
+- **The file keeps its name, so its address is the one in links that are already shared.**
+  An app that has shown a link keeps the picture it fetched for a time of its own, so such a link can go on showing the screenshot; how long was not checked.
+  No validator of link previews and no chat app was asked what it shows.
+  The service worker fetches the file for nobody: no page draws it, and it is a file of the lazy group.
+- **The head says all of a preview.**
+  `src/index.html` had the picture's address, its size and a description.
+  It also says `og:type`,
+  `og:site_name`,
+  `og:title`,
+  `og:url`,
+  `og:image:type`,
+  `og:image:alt`,
+  `twitter:card` (`summary_large_image`),
+  `twitter:image` and `twitter:image:alt`,
+  as a card's page says them of itself.
+  `og:title` is the page's `<title>`, `og:url` the plain address of the site, and the two `alt` lines say what the picture shows, its three lines of words among it.
+  A link to a filtered list or to a search is served the same file, so its preview names the plain address; whether an app then opens the plain address or the link as it was pasted was not checked.
+  **A change of the picture's words is a change of the two `alt` lines**: `test/share-picture.test.mjs` fails until they say the picture's words.
+
 ### Raster sizes are capped to what the layout actually paints
 
 No icon is drawn larger than about 60 CSS px:
@@ -7278,6 +8150,7 @@ Two consequences that have already bitten once each:
 37 fonts (722,064 bytes),
 which have no copy under `assets/` because of the exclusion above,
 and 10 pictures that only stylesheets reference (268,264 bytes).
+Two of the ten were the cookie question's, which draws no picture since it became one line, so `media/` no longer has them (111,684 bytes less).
 The pictures' `assets/` twins still ship,
 unrequested;
 that is ~270 kB of artifact and no download,
@@ -7534,7 +8407,6 @@ Two things keep the pictures now, the same two as for the fonts:
   the worker keeps them as a data group of their own,
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
-  The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
   The icons of the installed app (`assets/icons/pwa/`):
   no page draws them,
   a phone asks for them when the site is installed,
@@ -7542,7 +8414,7 @@ Two things keep the pictures now, the same two as for the fonts:
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
 - **What the page has loaded is handed to the worker**:
   [src/app/offline-files.ts](src/app/offline-files.ts) asks again for every file under `assets/` and `media/` that the page loaded before the worker took control.
-  That is how the worker comes by the birds of the cards on screen, the language file of a visitor who reads the site in another language, and the cookie question's pictures.
+  That is how the worker comes by the birds of the cards on screen and the language file of a visitor who reads the site in another language.
   It costs no download, and only works while the page is open and the browser's cache still has the files, which is why the symbols are not left to it.
   A file that is still arriving when the worker takes control is asked for again once it has arrived:
   the page asked for it before the worker was there,
@@ -7571,7 +8443,6 @@ So without a connection the page of a bird that has a plate is one of three page
 Where the worker has neither file, the two requests fail at once, the place is given up before the page is shown, and the page is the page of a bird without a plate.
 Where it has the files and the bird's picture, the page is what it is with a connection.
 Where it has the files and not the picture,
-which for a visitor who chose nothing is every bird with a plate whose page was not read down to the plate,
 the plate's frame stands empty over the plate's whole credit:
 the worker answers the picture with 504 (a screen that is given the larger picture asks for that first, gives it up and asks for the card's),
 the `<img>` stays in the frame without a picture,
@@ -7582,7 +8453,19 @@ as a place of the "Fan art" part whose picture did not arrive keeps its credit;
 whether the place should be given up then is for the site's owner to rule,
 and giving it up would move the page in sight from 1200px,
 as a file of credits that fails late does.
-Until 8 December 2026 only a visitor who had chosen the plates could meet these pages; now every visitor can.
+**Which visitor meets the empty frame follows the display.**
+A visitor who has chosen nothing is shown the plates on the cards of the list,
+and the picture a card is painted with is the file the page's plate is drawn from on a screen with one device pixel,
+and the file it falls back on where the larger picture does not arrive.
+The page hands the worker the pictures of the cards it has loaded, and the worker keeps a plate in its group of data as it keeps a silhouette in its lazy group.
+So for that visitor the plate of every bird whose card a visit with a connection was near is drawn on the bird's page without a connection,
+from the card's picture,
+with its credit,
+once a visit has asked for the two files;
+on a screen with more device pixels the larger picture is asked for first,
+in vain.
+The frame is empty only for a bird whose card no such visit was near: a card further down the list, or one that a search without a connection brings up.
+A visitor who chose the silhouettes or Robbie's birds has the picture only of a page that was read down to its plate, and meets the empty frame on every other.
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
 The picture of a bird beside a guess is an `<img>`, which hides itself when it does not arrive (`pictureLost` in the row).
@@ -7679,27 +8562,36 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     the tests of the other state are skipped,
     so the browser tests of the filter shown run only on a build made with the flag set,
     which CI does not make.
-  - **In the panel** the switch's row goes and nothing takes its place.
-    From 461px the open panel is 42px shorter and Reset stands 42px further up;
-    the nest symbols and the four sliders share the left-hand column's height,
-    so each slider stands 10.5px closer to what is above it.
-    The promo packs stand 8px nearer to the Expansions list there: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
-    Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
-    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 40px shorter, and the packs stay where they stood, in a line that is as tall as their row with the room under their marks.
-    It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
-    There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
-    `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
+  - **In the panel** the switch's row goes, and what follows the promo packs is the "Bird display" field, with Reset after it (see "Asset packs").
+    Until the field was in the panel for every search text,
+    nothing took the row's place:
+    from 461px the open panel was 42px shorter without the switch and Reset stood 42px further up,
+    and up to 460px Reset went up beside the promo packs wherever it fitted there.
+    With the field,
+    from 461px the field stands under the promo packs and Reset under the field,
+    and the nest symbols and the four sliders,
+    which share the left-hand column's height,
+    stand further apart for it (at 1280x800 each slider 16.6px further from what is above it than while the field was hidden).
+    The promo packs stand 8px nearer to the Expansions list there than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
+    Up to 460px the right-hand column is a row that wraps:
+    up to 435px the field starts the line that Reset ends,
+    and from 436 to 460px the field fits beside the promo packs and Reset is alone on the line under it.
+    `margin-left: auto` keeps Reset at the right end of whichever line it is on, because a lone item of that row stands at the left.
     Reset stood there at some widths while the switch was drawn:
     from 454 to 460px,
     alone under the line of the packs and the switch,
-    and with `images` typed up to 417px,
-    alone under the switch and the "Bird display" field.
+    and up to 417px,
+    alone under the switch and the "Bird display" field,
+    which was then drawn only for one search text.
     At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
     The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    They were read while the language select stood in the panel's right-hand column.
+    Those with the switch drawn were read while the language select stood in the panel's right-hand column.
     The language picker's button stands there now and is as wide as the name of the language in use,
-    so the widths follow the language as well,
+    so those widths follow the language as well,
     and they were not read again;
+    the two of the field without the switch were read again with the button there,
+    in English,
+    and were 451 and 452px while the select stood there;
     `e2e/fan-art-filter.spec.ts` holds the rule,
     Reset at the right end of its line up to 460px,
     and not the widths.
@@ -7913,29 +8805,33 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   The repository is in one of the two states at a time, so the test's last part tries its rule on both.
   Nothing fails as the pack grows: whether many such pictures stay files of the `assets` group or become a data group, as the plates are, is still to be decided.
 
-### Asset packs (hidden feature)
+### Asset packs
 
-Default art is `silhouette` (`assets/cards/birds/<id>.webp`).
-The public site has two alternative packs:
+A card's bird is painted from one of the packs.
+The silhouettes are `assets/cards/birds/<id>.webp`, one for every card.
+The public site has two more packs:
 Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical plates in `assets/cards/birds-plates/` (which have a section of their own below);
 `src/assets/data/extra-assets.json` indexes which ids a pack actually covers,
 and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id.
+**A visitor who has chosen nothing is shown the historical plates** (`DEFAULT_ASSET_PACK`; see "The display a visitor starts with").
 Robbie's drawing of a bird is also on that bird's page, in its "Fan art" part, whatever is chosen here (see "The Fan art part of a bird's page").
 So is the bird's historical plate, where the site has one, with its credit under it (see "The historical plates").
-A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
+A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it ("The AI-made pack is for a local build only", below); its index is `src/ai-pack/pictures.json`.
 Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art;
 it rebuilds every pack listed in its `PACKS` from the `.webp` files,
 and writes the packs of its `LOCAL_ONLY` to the second file.
 Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`.
-The pack selector, the "Bird display" select, is only rendered when the search box contains exactly `images` (see `search.component.html`).
-The search text is kept in the address (see "View in the address"),
-so a page opened or loaded again at `?find=images` draws the select at once,
-before the language file is there,
+The pack selector, the "Bird display" select, stands at the foot of the filter panel, between the promo packs and Reset, whatever the search text is (see `search.component.html`).
+Until December 2026 it was drawn only while the search box held exactly the word `images`; that word is a search text like any other now.
+The select is part of the panel from the start,
+so it is drawn before the language file is there,
 which is why its names are said with `appWords`,
 which follows the file when it arrives (see "Internationalization").
 The pack itself is not in the address.
 On the public site it lists Silhouettes, Robbie's birds and Historical plates, in that order; a pack that only a local build has comes after them.
-Choosing any but the silhouettes opens `AssetPackDialogComponent`, which says what the pack is and, for every pack, that it is not the game's art.
+Choosing a pack that is neither the silhouettes nor the plates opens `AssetPackDialogComponent`,
+which says under the pack's name what the pack is and that it is not the game's art:
+on the public site that is Robbie's birds.
 The field is 144px wide (`.assetPack-wrapper`), which shows the longest name there is whole ("Historische Bildtafeln", 131px); at 94px it cut every name but "Silhouettes" short.
 Up to 460px of screen it takes what the row has left beside the Fan Art toggle (`flex: 1 1 94px`),
 which on a 320px screen is 95px:
@@ -7945,9 +8841,17 @@ so the field's box in the row is as tall as with a short name and nothing beside
 That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
-Up to 451px it starts the line that Reset ends.
-From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
-(Those two widths were read while the language select stood in that column, and were not read again since the language picker's button stands there.)
+Up to 435px it starts the line that Reset ends.
+From 436 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than at 435px.
+(Those two widths were read in English with the language picker's button in that column; while the language select stood there they were 451 and 452px.)
+**With the field in it the open panel is taller than it was while the field was hidden**: by 66px at 1280x800 and at 390x844 and by 26px at 320x568, measured on a first visit.
+From 461px the field stands where Reset stood, under the promo packs, and Reset under the field.
+The right-hand column holds the language picker's button too and is the taller of the panel's two columns there, so the panel grows by the field's whole row.
+**At 1280x800 Reset then ends 24px under the window's lower edge while the page is at its top**, where it ended 43px above it: the page has to be scrolled that far for the whole button.
+(While the language's control stood in the search row the left-hand column was the taller one, the panel grew by 35px, and Reset ended 26px above that edge.)
+From 379 to 460px Reset stood beside the promo packs while the field was hidden and is on the line under them now,
+so the panel is taller by more there (66px up to 435px, 63px from 436px) than up to 378px (26px).
+The closed panel and the first card are where they were.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
@@ -7957,8 +8861,128 @@ Reset and the panel to standing where they stand with "Silhouettes" chosen,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
 
-`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`) and which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`).
+`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`),
+which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`) and which display a stored choice asks for (`displayFor`).
 `SearchComponent` deletes the `assetPack` cookie rather than writing it when the choice equals the default, so the cookie only ever records a deliberate other choice.
+
+### The display a visitor starts with
+
+A visitor who has chosen nothing is shown the historical plates:
+a card that has a plate is painted with it,
+in the list,
+on the card of its page and in the daily puzzle,
+and a card without one keeps its silhouette (see "The historical plates" for how many cards have one).
+Until December 2026 it was the silhouettes, and the plates were a pack to be chosen.
+`DEFAULT_ASSET_PACK` in `asset-packs.ts` is the one constant that says so.
+
+- **A choice is stored only when it is not what nothing stored means.**
+  `SearchComponent` writes the `assetPack` cookie for a choice that differs from the default and deletes it for the default.
+  So "Silhouettes" is a choice like any other: stored as `silhouette` for 180 days, once the cookie question has been answered, either way, and honoured when it is found stored.
+  Choosing "Historical plates" stores nothing and takes a stored choice away.
+  Before the question is answered a choice lasts as long as the page, as every preference does, and an answer given afterwards does not store it.
+- **`displayFor(stored)` is the display a stored value asks for**: the stored pack where the build has it, the silhouettes where they are stored, and otherwise the default.
+  The store's first state reads the cookie through it (`app.reducer.ts`), so a page that draws no search form, the daily puzzle's, is not handed a pack the build lacks either.
+- **Who is shown what.**
+  One who never chose: the plates.
+  One who chose the plates while they were a pack among others: the plates, with the stored choice left as it is, to run out.
+  One who chose Robbie's birds: Robbie's birds.
+  One who chooses the silhouettes: the silhouettes.
+  One whose stored choice is a pack the site no longer has: the plates, and the stored value is taken away at the list.
+  **A visitor who chose the plates and went back to the silhouettes before the plates were the default has nothing stored, and cannot be told from one who never chose**: both are shown the plates.
+  The way back to the silhouettes is the "Bird display" list at the foot of the filter panel.
+  `default-display.spec.ts` has a spec for each of these.
+- **Nothing opens for it.**
+  No note opens on a first visit, and none when the plates or the silhouettes are picked in the list.
+  What the pictures are is said in the footer,
+  in one line:
+  "The painted birds are plates from old bird books, not the game's art.",
+  which ends with the button "Plate credits",
+  the way to the list of every plate's credit (`openPlateCredits`).
+  The sentence is a row of the `Other` sheets that `scripts/bird-display/strings.py` added,
+  translated in no language yet,
+  so every other language shows it in English and says so;
+  the button's name is the row the credit under a plate already had.
+  A plate's own credit is under the plate on the bird's page, one press from the bird's card in the list (see "A bird's page").
+  **The line is drawn whatever the display.**
+  A visitor who chose the silhouettes has no painted bird on a card,
+  and one who chose Robbie's birds has Robbie's drawings there,
+  of which the line says nothing:
+  the plates such a visitor is shown are those of the birds' pages.
+  Whether the line should follow the display is for the site's owner to rule.
+  **The plates' own note is shown by nothing while the plates are the default**: the part of `AssetPackDialogComponent` that says what the plates are, how many birds have one and where the credits are.
+  Its strings are still rows of the sheets and its spec still holds what it says.
+  The note opens for a pack that is neither the silhouettes nor the default, so it is one condition in `SearchComponent.assetPackChange` to show it when the plates are picked by hand.
+  The title the note had,
+  which spoke of a hidden pack,
+  is gone:
+  the note is headed by the chosen pack's name,
+  and the script took the old title's row out of the template and of every language's workbook,
+  where no language had translated it.
+- **The link previews are still the silhouettes** (see "A real page for every card"), and the page of a bird still shows its plate whole to every visitor (see "A bird's page").
+  The card on that page is painted with the plate for a visitor who has chosen nothing,
+  with the printed beak direction under it,
+  so the credit's sentence about the beak icon is about an icon that visitor's card has (see "Beak direction" under "The historical plates").
+
+### A card of the list asks for its picture when it is near
+
+A plate is a file some twenty times the size of a silhouette, and the list draws eighteen cards at a time, most of them below the first screen on a phone.
+So a bird or a hummingbird card of the list paints its bird when the card comes within a window's height of the window, above or below, and not before.
+`NearScreen` ([src/app/near-screen.ts](src/app/near-screen.ts)) is the one observer for every card that waits (`rootMargin: '100% 0px'`).
+
+- **A card that is near when it is drawn does not wait for the observer.**
+  The observer speaks a frame or more after a card is drawn.
+  Left to it, the pictures of the first screen were asked for later than everything else the page draws.
+  On a first visit that could be after the service worker had taken control of the page:
+  the worker then held each such request until it had fetched its own lists,
+  which it does at once at a local address,
+  and the browser tests of a visit without a connection,
+  which wait for the network to rest before the worker is there,
+  waited for ever on a busy machine (5 of 12 visits of a test made for it, against none of 12 on the build before the wait).
+  So the service looks once where the cards of a turn stand,
+  when they are all in the page (`look()`, one reading of each card's box in one microtask),
+  and tells those within a window's height of the window at once.
+  The first screen's pictures are asked for when they always were, and only a card that is far is left to the observer.
+
+- **Only the list says so**: `[artWhenNear]="true"` on the two cards in `display.component.html`.
+  The card of a bird's page, of the daily puzzle's reveal and of a link's preview picture is handed no such wish and paints its bird at once.
+- **A card that waits has no picture at all**, so the browser asks for nothing.
+  Everything else of the card is drawn: its name, its numbers, its symbols, and the printed beak direction of a card that will show a plate.
+  The bird is a background of the card, so its arrival moves nothing.
+- **Once it is told, a card paints for good** and follows the chosen display from then on; a card that is taken out of the list ends its wait.
+- **It holds for every display**: the silhouettes and Robbie's birds wait the same way.
+- A browser without `IntersectionObserver` paints every card at once, and a page on its way to paper (`beforeprint`) paints every card that still waits.
+- **A test that reads the picture of a tile brings the tile near first**, and a count of requests for card pictures is a count of the cards that were near.
+  The Karma specs run in a frame of the test runner's page,
+  where the browser's observer counts nothing as near that the frame's edge cuts off:
+  the first look at a card is by where it stands and is held there to the window's height,
+  after a scroll a card is near there when it is in sight,
+  and `e2e/near-screen.spec.ts` holds what a scroll brings on the built site.
+- **What a first visit asks for** was measured on 10 Dec 2026, on local builds at a server that answers as Pages does, with the cookie question unanswered and the service worker kept out.
+  At 1280×800 the first eighteen cards are all within a window's height of the window,
+  and the list asks for their 18 pictures as it did before:
+  460 kB where the silhouettes were 26 kB,
+  15 of them plates.
+  At 390×844 it asks for 10 pictures (226 kB) and for 6 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  The scroll at 390×844 brought 4 more while the cookie question was the tall box, under which the list started 190px lower.
+  Without the wait each of the three sizes asked for all 18.
+  With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
+  After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
+- **So a returning visitor's plates wait for the server, where a kept silhouette is drawn at once.**
+  The worker draws a plate it has kept only when the server has answered or the group's four seconds are over.
+  Measured the same day at 1280×800 with the worker in place,
+  on loads that come later than a browser may keep a file:
+  with a server that answers at once each of the 15 plates of the first screen took 51 to 81 ms and each of the 3 silhouettes 16 ms or less;
+  with one that answers a card's picture 1.5 s late each plate took 1.5 to 4.0 s;
+  and with one that never answers a card's picture every plate took those four seconds,
+  the last of them there 4.5 s after the load began.
+  On the build before, the 18 silhouettes took 15 ms or less each in all three.
+  Without a connection at all the worker's request fails and the kept plate is drawn, which `e2e/offline-pictures.spec.ts` holds; how soon was not timed.
+  The group's strategy was chosen for the pack before the plates were what a visitor starts with (see "Offline" under "The historical plates"),
+  and was left as it is:
+  whether the worker should answer a plate from what it has kept first is for the site's owner to rule.
+- **Not done.**
+  The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
+  On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
 
 ### The AI-made pack is for a local build only
 
@@ -8001,13 +9025,13 @@ What keeps them out of the site, and in a local build:
   and deletes the cookie:
   on the page's own folder and on the base path,
   because the select wrote it at the list's address and a visit can start at a card's.
-  Left in place,
-  the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`);
-  the cards were never the problem,
-  since the index has no such pack and they fall back to the silhouette.
+  Left in place, the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`).
+  The cards are painted as for a visitor who has chosen nothing,
+  with the plate where the bird has one and the silhouette otherwise:
+  the store's first state takes a stored value the build does not have for no choice (`displayFor`; see "The display a visitor starts with").
   The daily puzzle's page does not draw the search form,
   so there the cookie stays until the visitor is at the list;
-  the puzzle's pictures fall back the same way (`daily-picture.ts`),
+  the puzzle's pictures are those of a visitor who has chosen nothing as well,
   and `e2e/ai-pack.spec.ts` plays a game with the stored choice to hold it.
 - **The proof is by content.**
   `tools/card-pages/ai-pack.test.mjs`,
@@ -8026,13 +9050,13 @@ What keeps them out of the site, and in a local build:
   the ones the worker had kept are shown,
   the others answer 404 and their cards are drawn without a bird,
   with nothing broken in their place and no error thrown.
-  The next load is the new page: silhouettes, and the cookie gone.
+  The next load is the new page: the display of a visitor who has chosen nothing, and the cookie gone.
   The caches of the version before, with the pictures it had kept, are deleted the next time the worker starts.
   A visitor who never chose the pack sees no difference at any point.
 
 ### The historical plates
 
-One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
+The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
 509 public-domain plates from old bird books (473 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
@@ -8044,9 +9068,9 @@ which no list names and only that page asks for ("The larger picture" below).
 423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 22 plates have a record and are held back ("A plate can be held back" below).
-Chosen, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
+With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
-With the silhouettes or another pack chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
+With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
 While the pack was being built it had a switch of its own in the filter panel.
 That is gone, and the panel is the one the site had before the plates.
 The credits' service and the credits list are in [src/app/plates/](src/app/plates/),
@@ -8054,31 +9078,35 @@ the plate of a card's page in [src/app/page-plate/](src/app/page-plate/) (see "A
 tooling in [scripts/plates/](scripts/plates/README.md).
 
 - **It is the `assetPack` state, not a new one.**
-  Choosing "Historical plates" sets `assetPack` to `plates` through the same action and cookie as the other packs, and choosing "Silhouettes" sets it back.
+  Choosing "Historical plates" sets `assetPack` to `plates` through the same action as the other packs, and choosing "Silhouettes" sets it to the silhouettes.
   It is a display option, not a filter: it is not in `SearchQuery`, Reset leaves it alone, and it changes no result.
-  Like every preference it is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
-- **Off by default,** by `DEFAULT_ASSET_PACK`.
-  Turning it on for everyone is that one constant;
-  the cookie logic and the link previews (pinned to the silhouettes in `card-previews.mjs`) already allow for it,
-  `asset-packs.spec.ts`,
-  `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
+  Like every preference a choice is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
+- **On for everyone who has chosen nothing,** by `DEFAULT_ASSET_PACK` (see "The display a visitor starts with").
+  It was off by default until December 2026.
+  Putting the silhouettes back for everyone is that one constant:
+  the cookie logic stores whichever choice is not the default,
+  the link previews are pinned to the silhouettes in `card-previews.mjs`,
+  and `asset-packs.spec.ts`,
+  `default-display.spec.ts`,
+  `search.component.spec.ts`,
+  the first test of `e2e/plates.spec.ts` and `e2e/display-and-plate.spec.ts` are the ones that say which it is.
 - **The page's plate does not follow the choice.**
   The page of a card shows the card's plate to every visitor, whatever pictures they have chosen for the cards.
   `PagePlates.plateOf()` reads no choice, and it is the one place that decides who is shown a plate on a page.
   Until 8 December 2026 it asked `pageShowsPlate(assetPack)` (in `asset-packs.ts`, gone since), and only a visitor who had chosen the plates was shown one.
-  The choice goes on painting the cards:
+  The display goes on painting the cards:
   the list's,
-  the page's own card and the daily puzzle's rows and reveal are painted with a plate for a visitor who has chosen the plates and for nobody else (`showsPlate`, `cardArtUrl`),
+  the page's own card and the daily puzzle's rows and reveal are painted with a plate for a visitor whose display is the plates and for nobody else (`showsPlate`, `cardArtUrl`),
   and none of them asks for anything of the pack otherwise.
-  So a visitor who chose nothing is sent,
+  So a visitor who chose the silhouettes or Robbie's birds is sent,
   by the first page of a visit that has a plate,
   the file of credits and the file of boxes,
   and by each such page the plate's picture when the plate's place comes into view.
   The page of a card without a plate asks for nothing.
-  The pack is still an option of the hidden "Bird display" list and off by default there.
   The link previews did not change: their renderer sets the silhouettes and fails only when the card it copies into a picture is drawn with an art pack, which the page's plate is not.
-  `e2e/display-and-plate.spec.ts` holds the page for the visitors who have not chosen the plates.
-  **What it costs a visitor who chose nothing** was measured on 8 Dec 2026,
+  `e2e/display-and-plate.spec.ts` holds the page by who the visitor is.
+  **What the page's plate costs a visitor whose cards are no plates** was measured on 8 Dec 2026,
+  when that was a visitor who had chosen nothing,
   on local builds from before the change and after it,
   at a server that answers as Pages does (gzip, `max-age=600`),
   on a first visit that opens the Demoiselle Crane's page by its address with the cookie question unanswered.
@@ -8092,6 +9120,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which on that screen is the larger picture (79 kB for this bird).
   The scripts of the first load are about 50 bytes smaller, gzipped.
 - **The pack's note.**
+  It is shown by nothing while the plates are what a visitor starts with (see "The display a visitor starts with"): the note opens for a pack that is neither the silhouettes nor the default.
   For the plates,
   `AssetPackDialogComponent` says what the pictures are,
   that a bird's page shows its plate whole with the credit under it,
@@ -8101,7 +9130,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The sentence is one translatable string with `{plates}` and `{birds}` where the numbers go,
   so that a language can put them in its own order;
   `test/plates.test.mjs` fails on a translation that loses one.
-  The other packs' texts and the dialog's title are as they were.
+  The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
   `assets/data/plates.json` (176 kB, 16 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
@@ -8127,7 +9156,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so the button,
   its icon in the icon font and its string are gone,
   and the credit has one place.
-  `PlateCreditsDialogComponent` is the list, every plate with the same things and the link, generated from the manifest; the button in the pack's note opens it too.
+  `PlateCreditsDialogComponent` is the list,
+  every plate with the same things and the link,
+  generated from the manifest;
+  the button that ends the footer's line about the painted birds opens it too,
+  and so does the one in the plates' note.
   Above its rows the list says what the pictures are,
   what this site did to some of them after the cut and how,
   that a painted scene was left out by the cut where a credit says "painted scene removed",
@@ -8232,9 +9265,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
   in the grid and on the card of the bird's page,
   and the credit under the page's plate says so in words.
-  **That sentence of the credit was written for a visitor who has chosen the plates, and the page's plate is shown to every visitor.**
-  The card of a visitor who has not chosen them shows no plate, so it has the beak icon a card on its page always had, under the eggs, and that icon is drawn for a beak that faces left, right or both.
-  On the pages of 21 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
+  **That sentence of the credit is about a card that is painted with the plate, and the page's plate is shown to every visitor.**
+  The card of a visitor who has chosen nothing is such a card, and for that visitor the sentence is true of every bird.
+  The card of a visitor who chose the silhouettes or Robbie's birds shows no plate,
+  so it has the beak icon a card on its page always had,
+  under the eggs,
+  and that icon is drawn for a beak that faces left,
+  right or both.
+  On the pages of 21 birds that have a plate such a visitor's card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
   the direction is under the fold "The card in words".
   The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
@@ -9239,6 +10277,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
+`flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
@@ -9252,6 +10291,9 @@ with `--check` and on copies in a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
 which needs Node and nothing else,
 in memory,
+`flags.test.mjs` runs the check of `flags/flags.mjs`,
+which needs Node and nothing else,
+on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
@@ -9261,14 +10303,21 @@ only with `PLATES_FETCHED` set,
 `plates/style/plate_style.py check`,
 and `plate-boxes.test.mjs` runs `plates/plate-boxes.mjs`,
 which needs Node and nothing else,
-on the committed pictures and on copies in a temp folder);
+on the committed pictures and on copies in a temp folder;
+`share-picture.test.mjs` has `images/share-picture.mjs` write the page it draws from and draw its mark,
+in memory and without a browser,
+and on the build `tools/card-pages/share-picture.test.mjs` has that script draw its picture anew,
+in the browser that draws the cards' link previews,
+and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with three additions:
+with four additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
 `images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
 which are committed as well (see "The site's logo");
+`images/share-picture.mjs` makes the picture that a shared link shows,
+which is committed as well (see "The picture a shared link shows");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
@@ -9451,6 +10500,68 @@ reads the logo's drawing,
 `logo.svg` beside it,
 and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
 `src/favicon.ico` (see "The site's logo").
+`share-picture.mjs` makes the picture that a shared link shows,
+`src/assets/ogimage.jpg`:
+it draws the logo's mark with the functions of `pwa-icons.mjs` and has the tests' browser set the words under it,
+so it needs that browser and asks nobody for anything (see "The picture a shared link shows").
+
+### Flag pictures
+
+`src/assets/icons/i18n/` holds a flag for a language, two files a code, `<code>.webp` and `<code>.jpg`.
+The language picker draws the `.webp` of every language of the site's list, and a build ships those flags and no other (see "The language picker").
+Twelve of them are the pictures the language select showed, and no file of the repository says where they are from.
+The others are there for languages that are being added, and each came in with its source on record.
+**Until its language is in the list such a flag is copied by no build**:
+`angular.json` leaves its files out of both of its copies of `src/assets`,
+by a line of its own in each (`"icons/i18n/<code>.*"`),
+so no build holds it and no visitor's service worker fetches it.
+`test/languages.test.mjs` fails on a build that would copy it, and once the language is in the list it fails until the flag's two lines are taken out.
+No build copies a `.jpg`, and nothing of the site reads the `.jpg` of a flag: it is in the folder because the flags from before stand in both forms.
+`scripts/flags/flags.json` is the record:
+for each flag the country,
+the title and the address of the file's page on Wikimedia Commons,
+what that page states about the file's rights,
+quoted,
+the address of the file that was fetched,
+the time of each request,
+the size and the SHA-256 of what came,
+and the two pictures made of it.
+The twelve from before are listed there by their codes and nothing else is said of them.
+The test names those twelve and holds each of their files to being the file it was, so the list never grows.
+**A flag comes in only where its page states that the file is in the public domain or under CC0**: every licence box of the page is named so, and the entry quotes the page's words.
+An entry also quotes the two lines about rights of the page's part "Structured data", "copyright status" and "copyright license", which volunteers and programs fill in apart from the page's own text.
+**Serbia's page says "copyrighted" there**, as a second value beside "copyrighted, dedicated to the public domain by copyright holder", while its licence box and its licence line say public domain.
+The flag is in the folder with that on record: the check says it at every run, and the test names it, so that a second such page is looked at before its flag comes in.
+What a page says beside that about laws other than copyright (most say that the use of a flag is restricted in many countries, whatever its copyright) is quoted in the entry as well,
+under `also`,
+and keeps no flag out.
+A flag stands for a country and a language is not one,
+so which flag a language has is a choice:
+the flag of the country the language is named after,
+and Brazil's and Portugal's for the two kinds of Portuguese.
+The pictures are 80 px high and as wide as the fetched file's own proportions make that, with no border, no rounded corner, no shadow and nothing drawn on them.
+`node scripts/flags/flags.mjs make <folder>` makes them from the fetched files,
+which are SVGs,
+with ImageMagick,
+in the versions the record names:
+the file drawn large,
+on white,
+and averaged down,
+the `.webp` lossless and the `.jpg` at quality 95.
+No model draws or changes a pixel.
+`node scripts/flags/flags.mjs --check` holds the record to the files and needs Node and nothing else; `npm run test:data` runs it (`test/flags.test.mjs`).
+The script asks no server for anything,
+and the fetched pages and files are not in the repository;
+with a folder that holds them,
+`--check <folder>` looks every quoted word up on its page,
+holds the page's notices and the two lines of its structured data to the entry,
+names a page whose structured data its reader cannot read,
+and makes every picture again.
+The pictures are drawn in a scratch folder that the script makes among the temporary files and takes away again whatever stops it;
+ImageMagick is handed that folder as its own,
+because it leaves a link for every SVG it reads where it keeps its temporary files.
+**A flag file that is put into the folder needs its entry**, or the test fails, and so does another picture under the name of one of the twelve from before.
+[scripts/flags/README.md](scripts/flags/README.md) has the table of the flags, how to read an entry and how to add one.
 
 ### Bird art sent by players
 

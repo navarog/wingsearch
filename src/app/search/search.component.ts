@@ -1,5 +1,5 @@
 import {
-  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject
+  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject, signal
 } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
@@ -13,6 +13,7 @@ import { Observable } from 'rxjs'
 import { LabelType, Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
+import { InputModalityDetector } from '@angular/cdk/a11y'
 import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { LOCAL_PACKS } from '../store/local-packs'
@@ -23,18 +24,22 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
+import { STATS_IN_THE_ROW } from './stats-in-the-row'
+import { enterOnce, stateLine } from './three-states'
+import { enterPressesOnce } from '../held-enter'
 
-/**
- * The width from which the counts stand in the search row, beside the search field. In a narrower
- * window they stand inside the open panel.
- */
-export const STATS_IN_THE_ROW = 600
+// The names of the habitats' counts (stats.component.html): what a press on one is told by.
+const HABITAT_NAMES = {
+  forest: phrase('forest birds'),
+  grassland: phrase('grassland birds'),
+  wetland: phrase('wetland birds'),
+}
 
 @Component({
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss', './filter-rows.scss'],
+  styleUrls: ['./search.component.scss', './filter-rows.scss', './keyboard.scss'],
   // While the row of chips shows anything, what follows the form follows the row: the page's shell
   // does not pull the links up into the room under the panel then (app.component.scss).
   host: { '[class.with-chips]': 'showsRow()' }
@@ -79,9 +84,8 @@ export class SearchComponent implements OnInit {
     { value: 'americas', display: phrase('Americas expansion') },
   ]
 
-  // The "Bird display" select, which the form shows only while the search text is `images`. The
-  // template says each name with `appWords`, which follows a language file that arrives after the
-  // select is drawn (a page opened at `?find=images` draws it before the file is there).
+  // The "Bird display" select at the foot of the open panel. The template says each name with
+  // `appWords`, which follows a language file that arrives after the select is drawn.
   readonly assetPacks = [
     { value: SILHOUETTES, display: phrase('Silhouettes') },
     { value: 'robbie', display: phrase('Robbie\'s birds') },
@@ -304,6 +308,8 @@ export class SearchComponent implements OnInit {
   }
 
   onQueryChange() {
+    // What the last press on a button of three states was told is true until the form changes.
+    this.told.set([])
     // A removed chip stays plain text for as long as its words are in the box, and no longer:
     // typed again later, or after the box was cleared, they are read as the filter again.
     if (this.query.asText?.length) {
@@ -329,6 +335,9 @@ export class SearchComponent implements OnInit {
   /** Back or Forward reached an entry with another view: show it, without adding an entry. */
   private onMoved(view: AddressView) {
     const language = this.language
+    // What the last press on a button of three states was told is of the view that Back or Forward
+    // has just left: the button says another state now.
+    this.told.set([])
     this.take(view)
     this.store.dispatch(search(this.query))
     this.onBonusChange()
@@ -397,8 +406,14 @@ export class SearchComponent implements OnInit {
   }
 
   onStatsChange(stats) {
+    const was = this.query.stats.habitat
     this.query.stats = stats
     this.onQueryChange()
+    // A habitat's count has three states, like a food: a press on one is told.
+    const habitat = Object.keys(HABITAT_NAMES).find(name => stats.habitat[name] !== was[name])
+    if (habitat) {
+      this.tell(HABITAT_NAMES[habitat], stats.habitat[habitat])
+    }
   }
 
   // The other stats toggles are the stats bar's own; this one lives in the filter form, so it
@@ -485,6 +500,50 @@ export class SearchComponent implements OnInit {
   toggleFood(food: string) {
     this.query = { ...this.query, food: { ...this.query.food, [food]: (this.query.food[food] + 1) % 3 } }
     this.onQueryChange()
+    this.tell(this.foodButtons.find(button => button.food === food).name, this.query.food[food])
+  }
+
+  /**
+   * What a press on a button of three states changed, for a screen reader (three-states.ts): the
+   * button's name as it is now, and its new state. A list of one, made anew at every press, so that
+   * the status line draws it anew and a press that leads to the same words is told again.
+   */
+  readonly told = signal<{ name: string, english: boolean, state: number }[]>([])
+
+  private tell(name: string, state: number) {
+    const excluded = state === 2
+    this.told.set([{
+      name: excluded ? this.translate.transform('{food} excluded', { food: this.words(name) }) : this.words(name),
+      english: this.english(name) && (!excluded || this.english('{food} excluded')),
+      state,
+    }])
+  }
+
+  /** The line that describes a button of three states in a state. */
+  lineOf(state: number): string {
+    return stateLine(state)
+  }
+
+  // The rulings switch is a real button, which Enter and Space press by themselves; a held Enter
+  // is one press, as on the buttons of the rows.
+  once(event: Event) {
+    enterOnce(event)
+  }
+
+  /**
+   * Whether the keyboard works the bonus cards field: the keyboard came to it, or a key was pressed
+   * in it. Its suggestions then show which one the keyboard is on (keyboard.scss), and show
+   * nothing new to a visitor who pressed the field with a pointer and picks with one. A text field
+   * is `:focus-visible` however it was reached, so the stylesheet cannot tell the two apart, and
+   * a press on the field's label or beside its text gives the field the focus with no press on
+   * the field itself: what brought the focus is what the visitor last used, a key or a pointer,
+   * which the CDK keeps track of for the whole page.
+   */
+  readonly bonusByKeys = signal(false)
+  private lastUsed = inject(InputModalityDetector)
+
+  bonusFocused() {
+    this.bonusByKeys.set(this.lastUsed.mostRecentModality === 'keyboard')
   }
 
   toggleNest(nest: string) {
@@ -508,6 +567,34 @@ export class SearchComponent implements OnInit {
     this.onQueryChange()
     const first = (event.currentTarget as HTMLElement).closest('.filter-row')?.querySelector<HTMLElement>('[role="button"]')
     first?.focus({ preventScroll: true })
+  }
+
+  /**
+   * The cross of the bonus cards field goes with what it cleared. Material's field then gives the
+   * focus to the first chosen card, which the cross has just taken away, and the focus is left on
+   * nothing: a keyboard starts again at the top of the page, and a screen reader has lost its place.
+   * Pressed from the keyboard, the cross hands the keyboard to the field once the form is drawn
+   * again, as a way back hands it to its row. A browser's click from a key counts no press of a
+   * pointer (`detail` is 0). A press with a pointer is left as it was: the field opens its
+   * suggestions when it has the focus, and a text field with the focus opens a phone's keyboard.
+   */
+  backToField(field: HTMLElement, press: MouseEvent) {
+    if (press.detail === 0) {
+      afterNextRender(() => field.focus(), { injector: this.injector })
+    }
+  }
+
+  /**
+   * Every key on the cross of the bonus cards field. A browser clicks the cross when Enter goes
+   * down, and the key is still down when the keyboard is in the field: handed over by the form, or
+   * by Material's field where only a text was typed. The field's suggestions are open then, with
+   * the first card marked, and Enter in the field chooses the marked card. So an Enter that pressed
+   * the cross presses nothing else while it is held, and its repeats are heard by nothing: Material
+   * chooses at an Enter that was cancelled too (`enterPressesOnce()`). Space clicks when it is let
+   * go, and an Enter that was let go is over: the next one is a press of its own.
+   */
+  crossKey(key: KeyboardEvent) {
+    enterPressesOnce(key, this.host.nativeElement.ownerDocument.defaultView, 'unheard')
   }
 
   // The buttons of the filter rows are spans, which a key does not press by itself. Enter and Space
@@ -553,9 +640,12 @@ export class SearchComponent implements OnInit {
     this.address.show({ query: this.query, language }, false)
   }
 
-  // Remembered like the language: only a choice that differs from the default is stored, so the
-  // default can change later for everyone who never chose. Every pack but the silhouettes says
-  // what it is in a dialog.
+  // Only a choice that differs from the default is stored, so the default can change later for
+  // everyone who never chose.
+  // A choice is stored when it is not what a visitor who chose nothing sees, the silhouettes among
+  // them, and once the cookie question is answered; choosing that default again takes the stored
+  // choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:
+  // the display every visitor starts with is no pack somebody "just selected".
   assetPackChange(assetPack: string) {
     this.assetPack = assetPack
     if (assetPack === DEFAULT_ASSET_PACK)
@@ -563,8 +653,10 @@ export class SearchComponent implements OnInit {
     else
       this.cookies.setCookie('assetPack', assetPack, 180)
     this.store.dispatch(changeAssetPack({ assetPack }))
-    if (assetPack !== SILHOUETTES)
-      this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
+    if (assetPack !== SILHOUETTES && assetPack !== DEFAULT_ASSET_PACK)
+      this.dialog.open(AssetPackDialogComponent, {
+        closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: { assetPack, name: this.currentAssetPackDisplay() },
+      })
   }
 
   /** A text of the interface as a plain string, for a binding that takes one. */

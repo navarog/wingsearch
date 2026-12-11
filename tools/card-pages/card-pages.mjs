@@ -507,6 +507,24 @@ function replaceOnce(html, pattern, replacement, what) {
   return html.replace(pattern, () => replacement)
 }
 
+// The shell says what a shared link to the home page shows (src/index.html): its kind, the site's
+// name, its title, its address, and its picture with its type and what it shows. A page written
+// here says some of that for itself. Each line it says, it first takes out of the shell, so that
+// no page says a thing twice: an app that reads the first of two lines would show the home
+// page's. What a page does not say it keeps from the shell: the rules question page and Birdle
+// have no picture of their own, so they keep the site's, with its type and what it shows.
+// `tags` are the page's own lines, which go to the end of the head.
+function withHead(html, tags) {
+  for (const tag of tags) {
+    const named = /^<meta (property|name)="([^"]+)" /.exec(tag)
+    if (!named) continue
+    const name = named[2].replace(/[^a-z0-9_]/gi, '\\$&')
+    // The whole line, with what stands before it and its end, so that nothing is left where it stood.
+    html = html.replace(new RegExp(`[ \\t]*<meta ${named[1]}="${name}" content="[^"]*"\\s*/?>(?:\\r?\\n)?`, 'g'), '')
+  }
+  return replaceOnce(html, /<\/head>/, tags.map(tag => '  ' + tag).join('\n') + '\n</head>', '</head>')
+}
+
 export function renderPage(shell, info) {
   const title = escapeHtml(info.title)
   const description = escapeHtml(info.description)
@@ -524,7 +542,7 @@ export function renderPage(shell, info) {
     `<meta name="twitter:card" content="summary_large_image">`,
     `<meta name="twitter:image" content="${image}">`,
     `<meta name="twitter:image:alt" content="${alt}">`,
-  ].map(tag => '  ' + tag).join('\n')
+  ]
 
   let html = shell
   html = replaceOnce(html, /<title>[^<]*<\/title>/, `<title>${title}</title>`, '<title>')
@@ -539,7 +557,7 @@ export function renderPage(shell, info) {
     `<meta property="og:image:width" content="${PREVIEW.width}">`, 'og:image:width')
   html = replaceOnce(html, /<meta property="og:image:height" content="[^"]*"\s*\/?>/,
     `<meta property="og:image:height" content="${PREVIEW.height}">`, 'og:image:height')
-  html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
+  html = withHead(html, head)
   html = replaceOnce(html, /<app-root><\/app-root>/,
     `<app-root>\n${renderSummary(info)}\n</app-root>`, 'empty <app-root>')
   return html
@@ -565,7 +583,7 @@ export function renderRulingsPage(shell) {
     `<meta property="og:site_name" content="Wingsearch">`,
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:url" content="${url}">`,
-  ].map(tag => '  ' + tag).join('\n')
+  ]
   const summary = [
     '<article class="card-summary" lang="en">',
     '<h1>Wingspan rules questions</h1>',
@@ -581,7 +599,7 @@ export function renderRulingsPage(shell) {
     `<meta name="description" content="${description}">`, 'meta description')
   html = replaceOnce(html, /<meta property="og:description" content="[^"]*"\s*\/?>/,
     `<meta property="og:description" content="${description}">`, 'og:description')
-  html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
+  html = withHead(html, head)
   html = replaceOnce(html, /<app-root><\/app-root>/, `<app-root>\n${summary}\n</app-root>`, 'empty <app-root>')
   return html
 }
@@ -623,7 +641,7 @@ export function sitemapUrls(cards, rulesPage) {
 //
 // The page is the same every day, and it names no bird: which bird is the day's is worked out in
 // the visitor's browser from their own date, so neither this file nor its link preview can give
-// it away. The preview keeps the site's own picture.
+// it away. The preview keeps the site's own picture, the one the home page's link shows.
 export const DAILY_FILE = 'birdle.html'
 export const DAILY_URL = SITE + 'birdle'
 export const DAILY_NAME = 'Birdle'
@@ -642,7 +660,7 @@ export function renderDailyPage(shell) {
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:url" content="${url}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
-  ].map(tag => '  ' + tag).join('\n')
+  ]
   const summary = [
     '<article class="card-summary" lang="en">',
     `<h1>${escapeHtml(DAILY_NAME)}</h1>`,
@@ -659,7 +677,7 @@ export function renderDailyPage(shell) {
     `<meta name="description" content="${description}">`, 'meta description')
   html = replaceOnce(html, /<meta property="og:description" content="[^"]*"\s*\/?>/,
     `<meta property="og:description" content="${description}">`, 'og:description')
-  html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
+  html = withHead(html, head)
   html = replaceOnce(html, /<app-root><\/app-root>/, `<app-root>\n${summary}\n</app-root>`, 'empty <app-root>')
   return html
 }
