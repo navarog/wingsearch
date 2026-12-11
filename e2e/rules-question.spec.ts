@@ -1,6 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, birdTile } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, firstPage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
@@ -67,7 +67,7 @@ test('the list links to the rules question page, which opens over it', async ({ 
 // question in that room, it would lie over the question's buttons on a screen up to about 1000px wide.
 async function expectLinkClearOfCookieQuestion(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
@@ -132,7 +132,7 @@ const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-fin
 // question's rulings.
 async function expectEveryControlTakesItsPress(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await page.evaluate(() => document.fonts.ready)

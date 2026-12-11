@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage, firstPage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -1814,7 +1814,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   }
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeVisible()
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
