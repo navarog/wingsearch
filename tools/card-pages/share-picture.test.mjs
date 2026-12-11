@@ -19,7 +19,9 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { SITE, DAILY_FILE, DAILY_TITLE, DAILY_URL, RULINGS_FILE, RULINGS_TITLE, RULINGS_URL, cardUrl, previewUrl } from './card-pages.mjs'
+import {
+  SITE, DAILY_FILE, DAILY_TITLE, DAILY_URL, RULINGS_FILE, RULINGS_TITLE, RULINGS_URL, cardUrl, previewUrl, readRulesPage,
+} from './card-pages.mjs'
 import { LOGO, TAB, colour, compose, drawing, drawn, outlined, png } from '../../scripts/images/pwa-icons.mjs'
 import { BOUND, HEIGHT, INK, LINES, MARK, MARK_BOUND, PICTURE, WIDTH, drawnBy, faults, jpegSize, launch, mark, page } from '../../scripts/images/share-picture.mjs'
 
@@ -30,6 +32,9 @@ assert.ok(existsSync(join(dist, 'index.html')), `no build at ${dist}; run npm ru
 
 const inBuild = PICTURE.replace(/^src\//, '')
 const read = file => readFileSync(join(dist, file), 'utf8')
+// Whether the site has the rules question page: one line of the app's source, which the generator
+// reads too. Without the page the file of its address is the list's own page under that name.
+const rulesPage = readRulesPage()
 
 // The lines of a head that a link's preview reads, by name. A page says each once.
 const PREVIEW = [
@@ -74,7 +79,7 @@ test('the home page says every line of its link preview once, as src/index.html 
   for (const line of LINES) assert.ok(source['og:image:alt'][0].includes(line.words), `og:image:alt says ${JSON.stringify(line.words)}`)
 })
 
-test('every page says each line of a link preview once: a card\'s page its own, the rules question page and Birdle the site\'s picture under their own title and address', () => {
+test('every page says each line of a link preview once: a card\'s page its own, the rules question page (while the site has it) and Birdle the site\'s picture under their own title and address', () => {
   const shell = said(read('index.html'))
   const wrong = []
   const cards = readdirSync(join(dist, 'card')).filter(file => file.endsWith('.html'))
@@ -90,7 +95,7 @@ test('every page says each line of a link preview once: a card\'s page its own, 
     }
     if (html.includes(inBuild)) wrong.push(`card/${file} names ${inBuild}`)
   }
-  for (const [file, title, url] of [[RULINGS_FILE, RULINGS_TITLE, RULINGS_URL], [DAILY_FILE, DAILY_TITLE, DAILY_URL]]) {
+  for (const [file, title, url] of [...(rulesPage ? [[RULINGS_FILE, RULINGS_TITLE, RULINGS_URL]] : []), [DAILY_FILE, DAILY_TITLE, DAILY_URL]]) {
     const lines = said(read(file))
     for (const name of PREVIEW) if (lines[name].length !== 1) wrong.push(`${file}: ${name} is said ${lines[name].length} times`)
     for (const name of OF_THE_PICTURE) if (lines[name][0] !== shell[name][0]) wrong.push(`${file}: ${name} is ${lines[name]}, and the site's is ${shell[name]}`)
@@ -98,6 +103,14 @@ test('every page says each line of a link preview once: a card\'s page its own, 
     if (lines['og:url'][0] !== url) wrong.push(`${file}: og:url is ${lines['og:url']}`)
     if (lines['og:description'][0] === shell['og:description'][0]) wrong.push(`${file}: og:description is the home page's`)
     if (lines['twitter:card'][0] !== 'summary_large_image') wrong.push(`${file}: twitter:card is ${lines['twitter:card']}`)
+  }
+  // While the site has no rules question page the file of its address is the list's page: a link
+  // from before previews as the home page does, each line said once and the home page's own.
+  if (!rulesPage) {
+    const lines = said(read(RULINGS_FILE))
+    for (const name of PREVIEW) {
+      if (lines[name].length !== 1 || lines[name][0] !== shell[name][0]) wrong.push(`${RULINGS_FILE}: ${name} is ${lines[name]}, and the home page's is ${shell[name]}`)
+    }
   }
   assert.deepEqual(wrong, [])
 })
