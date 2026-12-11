@@ -207,7 +207,10 @@ for (const [name, kind] of Object.entries(KINDS)) {
       const filled = Object.keys(form(tab[0])).filter(part => !['at', 'template', 'title'].includes(part))
       expect(filled.filter(part => !FORM_IDS.includes(part)), 'parameters that are no field of the form').toEqual([])
     }
-    // Nothing on the page holds the form's address, and the box holds no link at all.
+    // Nothing on the page holds the form's address, and the box holds no link at all. The presses draw
+    // nothing that could be waited for, so the page's next pass is: it comes before the second frame,
+    // and what it could write is read after it.
+    await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
     await expect(box(page).locator('a, [href]')).toHaveCount(0)
     expect(await page.evaluate(() => document.documentElement.outerHTML.includes('translation.yml'))).toBe(false)
     // The box is still open, and none of this asked a server for anything.
@@ -217,7 +220,8 @@ for (const [name, kind] of Object.entries(KINDS)) {
     // A press on the mark puts the box away, and the tint with it.
     await mark(page).click()
     await expect(box(page)).toBeHidden()
-    expect(await tinted(page)).toEqual([])
+    // The box is put away inside the press, and the tint is taken off in the page's next pass.
+    await expect.poll(() => tinted(page)).toEqual([])
   })
 }
 
@@ -358,7 +362,7 @@ test.describe('"Show the English text"', () => {
     expect([...new Set(await tinted(page))].sort()).toEqual(['condition', 'explanation'])
 
     await swap(page).click()
-    expect(await texts(page, parts)).toEqual(before)
+    await expect.poll(() => texts(page, parts)).toEqual(before)
   })
 })
 
