@@ -37,7 +37,8 @@ describe('the families of the count without cookies', () => {
     expect(members('view-card-bird')).toEqual(birdCards.map(card => String(card.id)))
     expect(members('view-card-hummingbird')).toEqual(HummingbirdCards.map(card => String(card.id)))
     expect(members('view-card-bonus')).toEqual(BonusCards.map(card => String(card.id)))
-    expect(members(SHOWN_IN)).toEqual(LANGUAGES.map(language => language.code))
+    // A code is said as every member is, in small letters: a code with a region (`xx-YY`) too.
+    expect(members(SHOWN_IN)).toEqual(LANGUAGES.map(language => language.code.toLowerCase()))
     expect(FAMILIES.length).toBe(17)
   })
 
