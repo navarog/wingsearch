@@ -2036,7 +2036,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Emu, whose plate is held back, keep their silhouettes and their pages have no plate.
 No note opens when the plates or the silhouettes are picked in the list.
 The footer says in one line what the painted birds are,
 in both languages (in German the sentence in English, as the language file has it, before a button with the German name),
@@ -2257,6 +2257,16 @@ One serves a person's own picture under CC BY 4.0,
 whose credit names no offered licence,
 and then a picture under CC0,
 whose credit and row say that its maker waived all rights in it and have no line about a licence.
+One serves a plate that rests on two years ([made-up-plate.mjs](made-up-plate.mjs)):
+under the plate and in the bird's row the credit names who painted it,
+says in one line the year the painter died and the year the plate was published,
+and has the link to its source,
+with no word past the credit or the row and no sentence about a death beside the ground.
+One serves an old plate whose page speaks as the holder of the file:
+the credit and the row name the library the scan comes from,
+the account and the licence,
+whose address is read from its link,
+beside the ground of the plate itself.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
 at 1200 and 1424px:
@@ -2292,7 +2302,8 @@ the plate's place has the larger picture of the same edit where the build's file
 and the card still has the pack's file.
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those seven,
-in as many rows as the build's file of credits has edited plates and in none of the three,
+in as many rows as the build's file of credits has edited plates that are under no licence and in none of the three,
+with what was done said in the licence's line of an edited plate that is under one,
 and says above its rows what was done to some plates and how,
 and after that,
 in the same paragraph,
