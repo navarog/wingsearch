@@ -4,6 +4,10 @@
 //     i18n/tm/<code>.jsonl           ->  src/assets/data/i18n/<code>.json      the language file
 //     i18n/tm/<code>.rulings.jsonl   ->  src/assets/data/rulings/<code>.json   the rulings, where a language has any (rulings.mjs)
 //
+// A language's texts of the part "The bird" of a card's page are a memory of their own too
+// (i18n/tm/<code>.pages.jsonl). Their files are not built here and are not committed: pages.mjs
+// builds them, with the site. What is written here is which birds have one, in the language file.
+//
 //     node scripts/i18n/build.mjs            every language that has a memory
 //     node scripts/i18n/build.mjs de uk      these two
 //     node scripts/i18n/build.mjs --check    write nothing; fail where a file is not what its memory builds
@@ -33,6 +37,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { Memory, byCodePoints, fromWorkbook } from './memory.mjs'
+import { HAS_PAGES, pagesOf, readPages } from './pages.mjs'
 import { HAS_RULINGS, buildRulings } from './rulings.mjs'
 import { BIRD_FIELDS, BONUS_FIELDS, FLAGS, GOAL_FIELDS, memoryCodes, orderOf, places, readSite, said, workbookOf } from './site.mjs'
 
@@ -188,6 +193,7 @@ export const run = ({ at = places(), codes = [], check = false, shared = false, 
   const rulingsFiles = out ? path.join(out, 'rulings') : at.rulingsFiles
   const result = {}
   const all = fs.existsSync(memories) ? memoryCodes({ memories }) : []
+  let birds
   for (const code of codes.length ? codes : all) {
     const beside = name => path.join(memories, `${code}.${name}`)
     if (!fs.existsSync(beside('jsonl'))) throw new Error(`${code}: no memory (${path.relative(at.root, beside('jsonl'))})`)
@@ -199,6 +205,10 @@ export const run = ({ at = places(), codes = [], check = false, shared = false, 
     // rulings file of no other language.
     const rulings = fs.existsSync(beside('rulings.jsonl')) ? buildRulings(Memory.load(beside('rulings.jsonl')), stays) : undefined
     if (rulings?.count) file.get('parameters').set(HAS_RULINGS, { Value: true })
+    // A language that has texts of the part about the bird names the birds whose part has a file, and
+    // the site asks for the file of no other bird. The files themselves are pages.mjs's to write.
+    const pages = fs.existsSync(beside('pages.jsonl')) ? pagesOf(birds ??= readPages(at), memories, code, stays) : undefined
+    if (pages?.files.size) file.get('parameters').set(HAS_PAGES, { Value: [...pages.files.keys()] })
     const wanted = [[path.join(languageFiles, `${code}.json`), dump(file)]]
     if (rulings?.count) wanted.push([path.join(rulingsFiles, `${code}.json`), dump(rulings.file)])
     const differs = []
@@ -218,7 +228,7 @@ export const run = ({ at = places(), codes = [], check = false, shared = false, 
     }
     result[code] = { differs, counted, birds: file.get('birds').size, bonuses: file.get('bonuses').size, goals: file.get('goals').size,
       interface: [...file.get('other').values()].filter(row => row.Translated !== null).length,
-      rulings: rulings?.count ?? 0, problems: rulings?.problems ?? [] }
+      rulings: rulings?.count ?? 0, problems: rulings?.problems ?? [], pages: pages?.files.size ?? 0, pagesProblems: pages?.problems ?? [] }
   }
   return result
 }
@@ -236,8 +246,10 @@ const main = argv => {
     const counted = `${built.birds} birds, ${built.bonuses} bonus cards, ${built.goals} goals, ${built.interface} texts of the interface; `
       + `texts: ${by.official} printed, ${by.community} by people, ${by.machine} by a machine`
       + (built.rulings ? `; ${built.rulings} rulings and headings` : '')
+      + (built.pages ? `; the part about the bird of ${built.pages} birds` : '')
     for (const problem of built.problems) console.error(`${code}, a ruling that is not built: ${problem}`)
-    if (built.problems.length) wrong++
+    for (const problem of built.pagesProblems) console.error(`${code}, the pages: ${problem}`)
+    if (built.problems.length || built.pagesProblems.length) wrong++
     if (!built.differs.length) console.log(`${code}: as the memory builds it. ${counted}`)
     else if (!check) console.log(`${code}: written ${built.differs.join(', ')}. ${counted}`)
     else {

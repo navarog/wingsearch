@@ -1,0 +1,23 @@
+<!-- The mark. Its name is what a screen reader says for it, and the box's sentences are its
+     description, so that they are read with the button whether the box is drawn or not. -->
+<button #mark type="button" class="texts-mark" [attr.aria-label]="words(NOTE.name)" [appEnglish]="inEnglish(NOTE.name)"
+  [attr.aria-expanded]="open()" [attr.aria-controls]="id" [attr.aria-describedby]="id + '-says'" (click)="press()">
+  <mat-icon aria-hidden="true">info_outline</mat-icon>
+</button>
+<!-- The box can take the focus itself (not by Tab), so that a press on its words does not hand the
+     focus to something outside the note, which would close it. -->
+<div #box class="texts-box" popover="manual" role="group" tabindex="-1" [id]="id" [attr.aria-labelledby]="id + '-title'">
+  <p class="texts-title" [id]="id + '-title'" [appWords]="NOTE.name"></p>
+  <div class="texts-says" [id]="id + '-says'">
+    <p [appWords]="WORDS.machine"></p>
+    @if (rest) {
+      <p class="texts-rest" [appWords]="WORDS.rest"></p>
+    }
+    <p class="texts-checked" [appWords]="WORDS.checked"></p>
+  </div>
+  <p class="texts-actions">
+    <button type="button" class="texts-swap" [attr.aria-pressed]="english" [appWords]="english ? NOTE.hideEnglish : NOTE.showEnglish"
+      (click)="toggle()"></button>
+    <app-correction [form]="form" [about]="id + '-says'"></app-correction>
+  </p>
+</div>
