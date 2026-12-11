@@ -12,7 +12,7 @@
         <app-ruling-card [card]="card"></app-ruling-card>
       </div>
     } @else {
-      <div class="card-tile">
+      <div class="card-tile" [class.asks-for-art]="asksForArt(card)">
         @if (isBirdCard(card)) {
           <mat-card appAnalyticsEvent="Bird detail" [eventLabel]="card['Common name']" appCount="card-opened-bird"
             class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">

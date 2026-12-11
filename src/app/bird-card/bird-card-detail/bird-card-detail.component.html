@@ -17,7 +17,7 @@
          held until they are known, and for a card that was drawn before they were. -->
     <div class="rail" [class.links-pending]="links() === 'pending'" [class.links-late]="links() === 'late'">
       <mat-card class="card-wrapper">
-        <div class="card-content">
+        <div class="card-content" [class.asks-for-art]="asksForArt(data.card)">
           @for (card of cards; track card.id) {
             @if (hummingbird) {
               <app-hummingbird-card [card]="card"></app-hummingbird-card>

@@ -349,6 +349,17 @@ describe('the list', () => {
     expect(woodstar.querySelector('mat-card').children[0].localName).toBe('app-hummingbird-card')
   })
 
+  it('makes a positioned box of the tile of a card that hand-made art is asked for, and of no other tile', () => {
+    const [booby, woodpecker, plover, woodstar, bonus] = draw()
+    const positions = (tiles: Element[]) => tiles.map(tile => getComputedStyle(tile).position)
+
+    // The sign is laid out in its card's tile, so that tile is a positioned box.
+    expect(positions([booby, woodstar])).toEqual(['relative', 'relative'])
+    // A browser paints a positioned box in a later pass: every other tile is laid out and painted as it was.
+    expect(positions([woodpecker, plover, bonus])).toEqual(['static', 'static', 'static'])
+    expect(getComputedStyle(booby.querySelector('app-art-wanted')).position).toBe('absolute')
+  })
+
   it('has no link inside a card\'s control', () => {
     const tiles = draw()
 
@@ -465,6 +476,17 @@ describe('a bird\'s page', () => {
     expect(links[0].getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
     expect(links[0].getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Abbott\'s Booby (opens GitHub in a new tab)')
     expect(place.querySelector('app-bird-card a')).toBeNull()
+  })
+
+  it('makes a positioned box of the card\'s place on the page of a card that hand-made art is asked for, and on no other page', () => {
+    configure()
+
+    expect(getComputedStyle(open(BOOBY)).position).toBe('relative')
+    expect(getComputedStyle(open(WOODSTAR)).position).toBe('relative')
+    // A positioned box is painted in a later pass than what follows it, so the card's shadow then
+    // lies over the line under the card: the page of every other card is painted as it was.
+    expect(getComputedStyle(open(WOODPECKER)).position).toBe('static')
+    expect(getComputedStyle(open(PLOVER)).position).toBe('static')
   })
 
   it('has it on a hummingbird\'s card of the list too', () => {
