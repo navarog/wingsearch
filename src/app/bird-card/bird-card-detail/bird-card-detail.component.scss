@@ -159,6 +159,8 @@ $measure: 540px;
     overflow: hidden;
     background-color: $paper;
     box-shadow: 0 3px 14px rgba(40, 30, 20, 0.35);
+    // The box the sign that asks for hand-made art is laid out in (`app-art-wanted`).
+    position: relative;
 }
 
 // The species links are fetched when the first card is opened. They are a title and one line of links,

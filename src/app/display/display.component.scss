@@ -94,6 +94,8 @@
     align-items: center;
     justify-content: center;
     overflow: hidden;
+    // The box the sign that asks for hand-made art is laid out in (`app-art-wanted`), over the card.
+    position: relative;
 }
 
 :host {

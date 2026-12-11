@@ -25,6 +25,13 @@
             <app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card>
           </mat-card>
         }
+        <!-- A bird for which no free painted plate was found: the sign that asks for a hand-made
+        picture of it. It is a link to the form, so it stands here, beside the card's control and
+        never inside it, and lies over the silhouette. After the card, so that Tab comes to the
+        card first. -->
+        @if (asksForArt(card)) {
+          <app-art-wanted [card]="card"></app-art-wanted>
+        }
         @if (isBonusCard(card)) {
           <mat-card appAnalyticsEvent="Bonus detail" [eventLabel]="card.CardType"
             class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Bonus card']">

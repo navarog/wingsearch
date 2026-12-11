@@ -9,7 +9,9 @@ import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard, notPrinted } from '../../store/app.interfaces'
 import { withEnglish } from '../../store/english-card'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
+import { artWanted } from '../../art-wanted/art-wanted'
 import { CommunityArtService } from '../../fan-art/community-art.service'
+import { communityRecords } from '../../fan-art/fan-art'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
@@ -329,6 +331,24 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   get proposable(): boolean {
     return !this.birdSides.has(this.data.card['Scientific name'])
+  }
+
+  /**
+   * Whether the page's card is one that hand-made art is asked for: a bird for which no free
+   * painted plate was found and that has no plate. Such a card has the sign over it
+   * (`app-art-wanted`), which shows itself while the cards are painted with the plates.
+   */
+  asksForArt(card: BirdCard): boolean {
+    return artWanted(card.id)
+  }
+
+  /**
+   * Whether the players' file, as far as it is known now, has a picture of this card's bird. The
+   * page shows such a picture in its "Fan art" part, and the card's sign then asks for none. The
+   * file is the one the page asks for anyway; read as a signal, so the page follows a late answer.
+   */
+  sentByPlayer(card: BirdCard): boolean {
+    return communityRecords(this.communityArt.answer(), card.id).length > 0
   }
 
   // The heading the dialog always gave the general rulings a card shares with others.

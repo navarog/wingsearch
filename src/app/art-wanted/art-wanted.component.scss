@@ -1,0 +1,95 @@
+// The sign that asks for hand-made art, on a card's silhouette. It is set as the site's own
+// controls are and not as the card is: the site's text face and its link colour, on white, inside a
+// dashed line. Nothing of a card looks so, and that is the point: the sign is not part of the
+// printed card.
+$link: #33627a;
+
+// The element is the room the sign has on a card: the part of the card's picture that none of the
+// card's marks reach, on a bird card and on a hummingbird card alike. Whoever draws the sign puts
+// it into a box that is the card's (the card's tile in the list, the card's place on a bird's
+// page), and the room is laid out in shares of that box.
+//
+// Measured on every card of the list, in the list and on its page, at windows from 320 to 1280px
+// wide: a bird card's left column (points, nest, eggs, beak) ends at 19.2% of the card's width; its
+// name box and a hummingbird card's end at 27.3% of the height at the most; the wingspan begins at
+// 63.5% of the height and a hummingbird card's benefit column at 65.5%. The room is inside all of
+// them, with a margin, and ends far enough above the wingspan for the ring the keyboard draws
+// round the sign. e2e/art-wanted.spec.ts holds the sign to lying on none of those marks.
+//
+// The room takes no press: a press beside the sign is the card's.
+:host {
+    position: absolute;
+    left: 22%;
+    right: 5%;
+    top: 28%;
+    bottom: 39.5%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    // The sign's letters follow the card's size (`cqh` below): the room is a share of the card.
+    container-type: size;
+    pointer-events: none;
+}
+
+// The sign stands at the foot of the room, over the lower part of the silhouette, so that the
+// bird's head stays in sight. It is as wide as its words, and never wider or taller than the room.
+.art-wanted {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    max-height: 100%;
+    // A mouse's size at the least. A finger's is below.
+    min-width: 44px;
+    min-height: 24px;
+    padding: 0.3em 0.6em;
+    overflow: hidden;
+    border: 1.5px dashed $link;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 4px rgba(40, 30, 20, 0.25);
+    color: $link;
+    font-family: Jost, sans-serif;
+    // 4.2% of the card's height (the room is 32.5% of it), and never under 11px: where a card is
+    // small the words go onto more lines, and the sign keeps its size for a mouse or a finger.
+    font-size: clamp(11px, 12.9cqh, 16px);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: normal;
+    text-align: center;
+    text-decoration: none;
+    text-wrap: balance;
+    pointer-events: auto;
+
+    &:hover .words,
+    &:focus-visible .words {
+        text-decoration: underline;
+    }
+
+    // Where the keyboard is: a ring in the link's colour with white inside it, so that it shows on
+    // the card's paper and on the grey of a silhouette alike.
+    &:focus-visible {
+        outline: 3px solid $link;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 2px #ffffff;
+    }
+}
+
+// The words: on as many lines as the room's width asks for, up to four. A translation that is
+// longer than that ends in dots: the words give way, the sign's size does not.
+.words {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
+// Tall and wide enough for a finger.
+@media (max-width: 599px), (pointer: coarse) {
+    .art-wanted {
+        min-height: 44px;
+    }
+}

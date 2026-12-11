@@ -66,6 +66,7 @@ import { DailyLinkComponent } from './daily/daily-link.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { FanArtComponent } from './fan-art/fan-art.component'
+import { ArtWantedComponent } from './art-wanted/art-wanted.component'
 import { CorrectPageComponent } from './bird-page-forms/correct-page.component'
 import { ProposePageComponent } from './bird-page-forms/propose-page.component'
 import { BirdSideComponent } from './bird-side/bird-side.component'
@@ -116,6 +117,7 @@ import { SitePlatformLocation } from './browser-history'
     PlateCreditsDialogComponent,
     PagePlateComponent,
     FanArtComponent,
+    ArtWantedComponent,
     ProposePageComponent,
     CorrectPageComponent,
     BirdSideComponent,

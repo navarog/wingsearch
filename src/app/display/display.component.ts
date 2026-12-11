@@ -5,6 +5,7 @@ import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
+import { artWanted } from '../art-wanted/art-wanted'
 import { Observable } from 'rxjs'
 import { filter } from 'rxjs/operators'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
@@ -54,6 +55,15 @@ export class DisplayComponent implements OnInit {
 
   get noteInEnglish(): boolean {
     return this.translate.inEnglish('No card matches') && this.translate.inEnglish('Showing the closest names instead.')
+  }
+
+  /**
+   * Whether a card of the list is one that hand-made art is asked for: a bird or a hummingbird for
+   * which no free painted plate was found and that has no plate. Such a card's tile holds the sign
+   * (`app-art-wanted`), which shows itself while the cards are painted with the plates.
+   */
+  asksForArt(card: BirdCard | BonusCard | RulingCard): boolean {
+    return (isBirdCard(card) || isHummingbirdCard(card)) && artWanted(card.id)
   }
 
   private readonly BIRD_DIALOG_ID = '0'

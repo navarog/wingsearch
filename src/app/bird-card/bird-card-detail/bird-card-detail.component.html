@@ -24,6 +24,12 @@
             } @else {
               <app-bird-card [card]="card" [showBeakDirection]="true"></app-bird-card>
             }
+            <!-- A bird for which no free painted plate was found: the sign that asks for a hand-made
+                 picture of it, over the silhouette as in the list. After the card: the card stays
+                 the first thing in its place. Not while the page knows of a picture a player sent. -->
+            @if (asksForArt(card)) {
+              <app-art-wanted [card]="card" [sent]="sentByPlayer(card)"></app-art-wanted>
+            }
           }
         </div>
         <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
