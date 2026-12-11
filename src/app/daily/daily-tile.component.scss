@@ -72,7 +72,7 @@
 }
 
 .text {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: var(--tile-text, 15px);
     line-height: 1.1;
     font-weight: 500;
@@ -110,7 +110,7 @@
     line-height: var(--tile-mark, 18px);
     background-color: daily.$miss;
     color: #ffffff;
-    font-family: CardenioModernBold, sans-serif;
+    font-family: CardenioModernBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: calc(var(--tile-mark, 18px) * 0.9);
     font-weight: 700;
     text-align: center;
@@ -130,7 +130,7 @@
     // The equals sign is Jost's: Cardenio Modern's is half the size of its other marks.
     .mark {
         background-color: daily.$hit;
-        font-family: Jost, sans-serif;
+        font-family: Jost, var(--script-face, sans-serif), sans-serif;
         font-size: var(--tile-mark, 18px);
         letter-spacing: 0;
     }
