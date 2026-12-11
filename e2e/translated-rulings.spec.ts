@@ -975,6 +975,9 @@ for (const code of ['en', ...LANGUAGES]) {
       const before = guard.requests.length
       const { texts } = await PLACES[place](page, code)
       await expect(page.locator('html')).toHaveAttribute('lang', code)
+      // The language is written when its file arrives, and the rulings are drawn in it, and their file asked for,
+      // in the page's next pass: two frames in the page, which that pass comes before.
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
       expect(await texts.count(), `${place}: rulings are shown`).toBeGreaterThan(0)
       const asked = guard.requests.slice(before).filter(url => RULINGS_FILE.test(url)).map(url => new URL(url).pathname)
       expect(asked, `${place}: the rulings files asked for`)
