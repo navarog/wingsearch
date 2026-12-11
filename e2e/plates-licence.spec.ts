@@ -1,7 +1,9 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, ANALYTICS } from './fixtures'
-import { flatPicture } from './made-up-plate.mjs'
-import { ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, WAIVED_CREDIT } from './made-up-licensed-plate.mjs'
+import { MADE_UP_1955_CREDIT, flatPicture } from './made-up-plate.mjs'
+import {
+  ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, SPEAKS_AS_HOLDER_CREDIT, WAIVED_CREDIT,
+} from './made-up-licensed-plate.mjs'
 import { QUESTION } from './count-lines'
 
 // A historical plate whose scan is under a licence that asks for credit (src/app/plates/,
@@ -59,6 +61,28 @@ const EDITED = {
   ...OWN,
   licence: 'Adapted (cut to the card, background removed, edges softened) from "Bittern in the Reeds", a picture by Pat Sample, '
     + 'under CC BY-SA 3.0. © 2011 Pat Sample. This adapted picture is offered under CC BY-SA 4.0.',
+}
+
+// A made-up plate on the ground that rests on two years that were read: its painter died in 1941, less than
+// 100 years ago and not later than 1955, and its book is of 1912, before 1929. The line about the ground says
+// who painted it and both years.
+const TWO_YEARS = {
+  name: 'American Bittern',
+  credit: 'Cora Example · A Made-Up Book of the Birds of the Straits · 1912',
+  source: 'Scan: Example Town Library, via Internet Archive',
+  ground: 'Public domain: Cora Example died in 1941, more than 70 years ago, and the plate was published in 1912, before 1929',
+  page: 'https://archive.org/details/madeupbirdsofthestraits/page/n77/mode/1up',
+}
+// A made-up old plate whose page speaks as the holder of the file, and names that holder only as the account
+// that put the file there. The plate stands on a ground of its own; the credit names the library the scan
+// comes from, the account and the licence the page states, and the licence this site's picture is offered under.
+const HOLDER = {
+  name: 'American Bittern',
+  credit: 'Ann Example · A Made-Up History of Shore Birds · 1862',
+  source: 'Scan: Example National Library, via Example Picture Commons',
+  licence: 'Adapted (cut to the card) from a scan by Platekeeper under CC BY-SA 3.0. This adapted picture is offered under CC BY-SA 4.0.',
+  ground: 'Public domain: the artist died more than 100 years ago (Ann Example, 1890)',
+  page: 'https://pictures.example/file/shore-birds-plate-12',
 }
 
 // The pack's strings, as the site prints them in English.
@@ -475,6 +499,97 @@ test('a person\'s own picture under CC BY 4.0 names no offered licence, and a pi
   const row = rowOf(page, 'American Bittern')
   await expect(row.locator('.ground')).toHaveText('Public domain: its maker waived all rights in it (CC0 1.0)')
   await expect(row.locator('.licence')).toHaveCount(0)
+})
+
+// A plate whose painter died by 1955 and that was published before 1929 (answered on 10 December 2026). No such
+// plate need be in the pack for this: the made-up one of e2e/made-up-plate.mjs goes through the import in
+// test/plates.test.mjs, and this test serves the credit the import wrote. Under the plate and in the bird's row
+// of the list the credit names the painter, the year of her death and the year the plate was published, and
+// links the scan's page.
+test('a plate that rests on two years says who painted it, when the painter died and when it was published, under the plate and in the list', async ({
+  page, context, baseURL, guard,
+}) => {
+  await withPlates(context, baseURL)
+  await serveMadeUp(page, MADE_UP_1955_CREDIT)
+  const dialog = await openCard(page, Number(LICENSED_ID))
+
+  await expect.poll(() => said(lines(dialog))).toEqual([TWO_YEARS.credit, TWO_YEARS.source, TWO_YEARS.ground])
+  const ground = credit(dialog).locator('.ground')
+  await expect(ground).toHaveCount(1)
+  for (const part of ['Cora Example', '1941', '1912', '1929']) await expect(ground).toContainText(part)
+  await expect(credit(dialog)).not.toContainText(/[{}]/)
+  await expect(credit(dialog).locator('.licence')).toHaveCount(0)
+  expect(await linksOf(credit(dialog))).toEqual([link('Internet Archive', TWO_YEARS.page)])
+
+  // Nothing of it is cut off, it stands under its plate in the room the page holds for a credit, and the
+  // link takes a press at the middle of each of its lines.
+  await ground.scrollIntoViewIfNeeded()
+  expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
+  expect(await fitOf(credit(dialog))).toEqual(FITS)
+  for (const pressed of await credit(dialog).locator('a').all())
+    expect(await misses(pressed), 'a press on the link of the credit').toEqual([])
+
+  // The bird's row in the list of credits: the same lines, with the same link.
+  await openList(page, dialog)
+  await expect(creditsList(page).locator('li')).toHaveCount(1)
+  const row = rowOf(page, TWO_YEARS.name)
+  await expect(row.locator('.credit')).toHaveText(TWO_YEARS.credit)
+  await expect(row.locator('.source')).toHaveText(TWO_YEARS.source)
+  await expect(row.locator('.ground')).toHaveText(TWO_YEARS.ground)
+  await expect(row).not.toContainText(/[{}]/)
+  expect(await linksOf(row)).toEqual([link('Internet Archive', TWO_YEARS.page)])
+  expect(await cut(row), 'words of the row that reach past it').toEqual([])
+  for (const pressed of await row.locator('a').all())
+    expect(await misses(pressed), 'a press on the link of the row').toEqual([])
+
+  await page.waitForLoadState('networkidle')
+  expect(guard.requests.filter(outside(baseURL)), 'requests that left the site').toEqual([])
+})
+
+// An old plate whose page speaks as the holder of the file (answered on 10 December 2026): the record holds the
+// plate's ground and the licence the page states together. Under the plate and in the bird's row the credit
+// names the library the scan comes from, the account that put the file there and the licence, whose name is
+// the link to its text, and the licence this site's picture is offered under. The addresses are read from the
+// links, and the ground stands after the licence's line as on every licensed plate.
+test('an old plate whose page speaks as the holder: the credit names the library, the account and the licence with its link, under the plate and in the list', async ({
+  page, context, baseURL, guard,
+}) => {
+  await withPlates(context, baseURL)
+  await serveMadeUp(page, SPEAKS_AS_HOLDER_CREDIT)
+  const dialog = await openCard(page, Number(LICENSED_ID))
+
+  await expect.poll(() => said(lines(dialog))).toEqual([HOLDER.credit, HOLDER.source, HOLDER.licence, HOLDER.ground])
+  // The three names: the library, the account, the licence.
+  await expect(credit(dialog).locator('.source')).toContainText('Example National Library')
+  await expect(credit(dialog).locator('.licence')).toContainText('Platekeeper')
+  await expect(credit(dialog)).not.toContainText('same licence')
+  const three = [link('Example Picture Commons', HOLDER.page), link(CC_BY_SA_3.name, CC_BY_SA_3.address), link(CC_BY_SA.name, CC_BY_SA.address)]
+  expect(await linksOf(credit(dialog))).toEqual(three)
+
+  await credit(dialog).locator('.ground').scrollIntoViewIfNeeded()
+  expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
+  expect(await fitOf(credit(dialog))).toEqual(FITS)
+  for (const pressed of await credit(dialog).locator('a').all())
+    expect(await misses(pressed), 'a press on a link of the credit').toEqual([])
+  for (const name of await credit(dialog).locator('.licence a').all())
+    expect(await linesOf(name), 'the lines the name of a licence stands on, under the plate').toBe(1)
+
+  const [underThePlate] = await said(credit(dialog).locator('.licence'))
+  await openList(page, dialog)
+  const row = rowOf(page, HOLDER.name)
+  await expect(row.locator('.credit')).toHaveText(HOLDER.credit)
+  await expect(row.locator('.source')).toHaveText(HOLDER.source)
+  expect(await said(row.locator('.licence'))).toEqual([underThePlate])
+  await expect(row.locator('.ground')).toHaveText(HOLDER.ground)
+  expect(await linksOf(row)).toEqual(three)
+  expect(await cut(row), 'words of the row that reach past it').toEqual([])
+  for (const pressed of await row.locator('a').all())
+    expect(await misses(pressed), 'a press on a link of the row').toEqual([])
+  for (const name of await row.locator('.licence a').all())
+    expect(await linesOf(name), 'the lines the name of a licence stands on, in the list').toBe(1)
+
+  await page.waitForLoadState('networkidle')
+  expect(guard.requests.filter(outside(baseURL)), 'requests that left the site').toEqual([])
 })
 
 // A licensed plate's credit is the longest there is: it has a line more than the others. From
