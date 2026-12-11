@@ -58,7 +58,9 @@ const soon = { timeout: 15_000, intervals: [200] }
 /** Every request to the counter is a POST with the fields `p`, `e` and the mark of a test's browser, or a path; and only a view by kind is at the views address. */
 async function expectOnlyNames(told: Counted) {
   // A request is in `arrived` the moment it comes and in `counts` once its headers are read: the newest may be between the two.
-  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
+  // Both lists are read at every look: a request can still arrive while this waits, and a number of
+  // requests that was read once when the wait began could then never be met.
+  await expect.poll(() => told.arrived.length - told.counts.length, { message: 'every request that arrived has been read' }).toBe(0)
   for (const count of told.counts) {
     expect(count.method).toBe('POST')
     expect(count.body).toBeNull()

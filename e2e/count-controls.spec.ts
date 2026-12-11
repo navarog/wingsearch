@@ -73,7 +73,9 @@ const sinceLoad = (told: Counted, which = false) => {
  */
 async function expectOnlyNames(told: Counted) {
   // A request is in `arrived` the moment it comes and in `counts` once its headers are read: the newest may be between the two.
-  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
+  // Both lists are read at every look: a request can still arrive while this waits, and a number of
+  // requests that was read once when the wait began could then never be met.
+  await expect.poll(() => told.arrived.length - told.counts.length, { message: 'every request that arrived has been read' }).toBe(0)
   for (const count of told.counts) {
     expect(count.method).toBe('POST')
     expect(count.body).toBeNull()
@@ -509,7 +511,7 @@ test('the button that fetches a language\'s texts as a spreadsheet says its name
   expect(fetched).toEqual(Array(3).fill(`GET /wingsearch/${SHEETS_FOLDER}/${code}.xlsx`))
 
   // The one request: a POST without a body to the address the visit goes to, with the name, that it is an event, and the mark of a test's browser.
-  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
+  await expect.poll(() => told.arrived.length - told.counts.length, { message: 'every request that arrived has been read' }).toBe(0)
   const pressed = told.counts.filter(count => count.fields.p === SHEET)
   expect(pressed).toHaveLength(1)
   const [count] = pressed
