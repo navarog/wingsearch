@@ -2536,7 +2536,9 @@ which the look is held to on a tile whose lists of families leave Japanese to th
 and no text reaches sideways out of its box;
 a word typed in kana that no Japanese text of the site has is drawn by the script's family alone,
 in the search field,
-where the page says the search back and in the rules question box;
+where the page says the search back and,
+while the site has the rules question page,
+in the rules question box;
 a Japanese name in a title face is drawn at weight 700 and a text in italics upright;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,

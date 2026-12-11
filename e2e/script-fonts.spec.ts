@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, tiles, openFilters, languageButton, languageName, languagePanel, SiteGuard } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 import { fromOwnServer } from './own-server'
@@ -410,7 +411,9 @@ test.describe('drawing', () => {
   // whether a text of the site has it or not. With a cut of the texts' characters alone, one typed
   // word was drawn by two fonts: the family's for the letters the texts have, the device's for the
   // others. A typed kanji that no text has is still the device's.
-  test('a word typed in kana is drawn by the script\'s family alone: in the search field, where the page says it back, and in the rules question box', async ({ page }) => {
+  // The rules question page is behind a flag (src/app/store/rules-page.ts): its box is typed into
+  // while the site has the page, as rules-question.spec.ts runs only then.
+  test('a word typed in kana is drawn by the script\'s family alone: in the search field, where the page says it back, and in the rules question box of a site that has one', async ({ page }) => {
     expect(IN_NO_TEXT.length, 'kana that no Japanese text of the site has').toBeGreaterThan(8)
     // Hiragana and katakana that no text has, as one word.
     const word = [...IN_NO_TEXT.slice(0, 5), ...IN_NO_TEXT.slice(-3)].join('')
@@ -446,7 +449,8 @@ test.describe('drawing', () => {
     expect(leftToTheDevice(said)).toEqual([])
     expect(said[0].fonts.filter(font => font.family === JAPANESE.family).reduce((sum, font) => sum + font.glyphs, 0), told(said[0])).toBe([...word].length)
 
-    // The rules question page: its box is set in the same list.
+    // The rules question page, while the site has it: its box is set in the same list.
+    if (!RULES_PAGE) return
     await page.goto('rulings?lang=ja')
     const question = '.ruling-finder-panel input[enterkeyhint="search"]'
     await expect(page.locator(question)).toBeVisible()

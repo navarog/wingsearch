@@ -239,10 +239,13 @@ The filter panel's own labels are English in Japanese today, which is why the co
 The look is tried on a tile whose lists of families are changed to leave Japanese to the device, and has to name the card's name.
 One test types.
 The search field and the rules question box of a page in Japanese are set in the script's family, and so is the note in which the page says back the words of a search that no card has.
+The rules question page is behind a flag (`src/app/store/rules-page.ts`), and the test types into its box only while the site has the page.
 The test types a word of hiragana and katakana that no Japanese text of the site has (it reads the language's files of the source for that),
 and requires the browser to have drawn all of it with the script's family,
 in the search field,
-in that note and in the rules question box:
+in that note and,
+on a site that has the page,
+in the rules question box:
 the family's file holds every kana,
 whether a text has it or not.
 With a file of the texts' characters alone the test fails and names the font of the device beside the family.
