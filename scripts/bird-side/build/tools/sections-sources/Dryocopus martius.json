@@ -1,0 +1,26 @@
+{
+ "bird": "Dryocopus martius",
+ "files": {
+  "sections/wikipedia/Black_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_woodpecker",
+   "fetched": "2026-12-07T15:11:06Z",
+   "bytes": 239928,
+   "sha256": "5c2ef9247506aec6075a461d12e0d96ff2edb37dd9752653518a2e7a85993470",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q143284.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q143284.json",
+   "fetched": "2026-12-05T02:49:43Z",
+   "bytes": 223954,
+   "sha256": "2a3e4fc2f146b99433b86577b6f664b02848069ef6984293cedd8230e460a8ed",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q143284.html": {
+   "url": "https://www.wikidata.org/wiki/Q143284",
+   "fetched": "2026-12-07T15:11:16Z",
+   "bytes": 795376,
+   "sha256": "27fde6a902ab6aed76772479b63b6f760c8429c47f523e845c3b22fddc56f95c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

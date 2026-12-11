@@ -1,0 +1,437 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Regulus regulus",
+ "common": "Goldcrest",
+ "card": {
+  "id": 128,
+  "common": "Goldcrest",
+  "set": "european",
+  "points": 1.0,
+  "wingspan_cm": 15,
+  "egg_limit": 6.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Legends said these tiny birds would hitch a ride in the tailfeathers of eagles or owls.",
+  "power": "Discard 1 [card] from your hand. If you do, play another bird in your [forest]. Pay its normal food and egg cost.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 20,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     20,
+     3
+    ],
+    [
+     20,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 20,
+     "page": "unnumbered page",
+     "text_layer": "The Gold-crest (Regudus regulus).",
+     "text": "The Gold-crest (Regulus regulus).",
+     "differences": [
+      {
+       "text_layer": "Regudus",
+       "scan": "Regulus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Gold-crest (Regulus regulus)”: the lettering of a figure at the head of the chapter, over the book’s passage on the Gold-crest; the card’s bird under its scientific name of today",
+   "scan": "https://archive.org/details/cu31924022567279/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 21,
+   "page": "2",
+   "lines": [
+    [
+     21,
+     12
+    ],
+    [
+     21,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "2",
+     "text_layer": "The Gold-crest is a common enough bird in Great Britain, and I have often seen it in a wild state, but certainly I never realized what a beautiful little creature it really was, until I had the opportunity of examining it in captivity.",
+     "text": "The Gold-crest is a common enough bird in Great Britain, and I have often seen it in a wild state, but certainly I never realized what a beautiful little creature it really was, until I had the opportunity of examining it in captivity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 21,
+   "page": "2",
+   "lines": [
+    [
+     21,
+     16
+    ],
+    [
+     21,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "2",
+     "text_layer": "Then again arose the thought of the incidence of its capture—in the middle of a big city in the darkness—and the remembrance of this tiny being’s migration; for, of course, it was proceeding south by night, when the fatal glare of the electric light at a great elevation lured it to its capture.",
+     "text": "Then again arose the thought of the incidence of its capture—in the middle of a big city in the darkness—and the remembrance of this tiny being’s migration; for, of course, it was proceeding south by night, when the fatal glare of the electric light at a great elevation lured it to its capture.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 21,
+   "page": "2",
+   "lines": [
+    [
+     21,
+     27
+    ],
+    [
+     21,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "2",
+     "text_layer": "Heligoland is an isolated rock standing out in the Baltic Sea, off the mouth of the Elbe, and in 1876 possessed but a single tree of any size, which was growing half-way down the staircase which connects the upland with the shore.",
+     "text": "Heligoland is an isolated rock standing out in the Baltic Sea, off the mouth of the Elbe, and in 1876 possessed but a single tree of any size, which was growing half-way down the staircase which connects the upland with the shore.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 21,
+   "page": "2",
+   "lines": [
+    [
+     21,
+     30
+    ],
+    [
+     21,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "2",
+     "text_layer": "In this tree, during the daytime, settled many little weary birds after their long journey across the sea, and as we went down each day to the shooting-ground on Sandy Island, several Gold-crests would be laid out for purchase by the small boys of the island, who shot them with catapults.",
+     "text": "In this tree, during the daytime, settled many little weary birds after their long journey across the sea, and as we went down each day to the shooting-ground on Sandy Island, several Gold-crests would be laid out for purchase by the small boys of the island, who shot them with catapults.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 22,
+   "page": "3",
+   "lines": [
+    [
+     22,
+     1
+    ],
+    [
+     22,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "3",
+     "text_layer": "Truly wonderful little travellers, if only their migration to Heligoland is considered; but we know that on the east coast of England also, the Gold-crests arrive during the autumn in vast numbers, travelling across the North Sea to our shores.",
+     "text": "Truly wonderful little travellers, if only their migration to Heligoland is considered; but we know that on the east coast of England also, the Gold-crests arrive during the autumn in vast numbers, travelling across the North Sea to our shores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n22/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n22/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 20,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     20,
+     13
+    ],
+    [
+     21,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 20,
+     "page": "unnumbered page",
+     "text_layer": "I well remember a gentleman calling on me at the Natural History Museum in October 1897, bringing with him a small bird in a cage. It was a little Gold-crest (Regulus regulus), which had flown into the topmost car of",
+     "text": "I well remember a gentleman calling on me at the Natural History Museum in October 1897, bringing with him a small bird in a cage. It was a little Gold-crest (Regulus regulus), which had flown into the topmost car of",
+     "differences": []
+    },
+    {
+     "leaf": 21,
+     "page": "unnumbered page",
+     "text_layer": "the Gigantic Wheel at the Earl’s Court Exhibition on the preceding night, about 10 p.m.",
+     "text": "the Gigantic Wheel at the Earl’s Court Exhibition on the preceding night, about 10 p.m.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n20/mode/1up",
+    "https://archive.org/details/cu31924022567279/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 21,
+   "page": "2",
+   "lines": [
+    [
+     21,
+     5
+    ],
+    [
+     21,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "2",
+     "text_layer": "As it hopped backwards and forwards in its cage, it carried its brilliant orange crest in a manner not depicted in any drawing of the species with which I am acquainted, and, instead of displaying the crest as an ornament of the male sex, as most people imagine, the brilliant crown was overshadowed by the raised feathers on the sides of the head, and was by no means in evidence as one would have expected it to be.",
+     "text": "As it hopped backwards and forwards in its cage, it carried its brilliant orange crest in a manner not depicted in any drawing of the species with which I am acquainted, and, instead of displaying the crest as an ornament of the male sex, as most people imagine, the brilliant crown was overshadowed by the raised feathers on the sides of the head, and was by no means in evidence as one would have expected it to be.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "voice2",
+     "range3",
+     "habitat1",
+     "habits4",
+     "size1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 20,
+   "parts": [
+    [
+     "It is a difficult",
+     "birds appear."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 20,
+   "parts": [
+    [
+     "I well remember",
+     "in a cage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 21,
+   "parts": [
+    [
+     "And then I recalled",
+     "a migrant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 22,
+   "parts": [
+    [
+     "Thus in every",
+     "general economy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "voice2",
+  "range3",
+  "habitat1",
+  "habits4",
+  "size1"
+ ]
+}

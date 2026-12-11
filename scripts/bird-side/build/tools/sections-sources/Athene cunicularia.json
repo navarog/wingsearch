@@ -1,0 +1,26 @@
+{
+ "bird": "Athene cunicularia",
+ "files": {
+  "sections/wikipedia/Burrowing_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Burrowing_owl",
+   "fetched": "2026-12-07T15:10:01Z",
+   "bytes": 416315,
+   "sha256": "4f05875d6c150bf53758df45424ce9ad274c4f664d8f878aaecc6a686cfdb925",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q467068.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q467068.json",
+   "fetched": "2026-12-05T02:38:48Z",
+   "bytes": 158255,
+   "sha256": "2c268ac16fa3daafa671de61ac7c7f5fa8e6554fad9942841a9741170a6704d7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q467068.html": {
+   "url": "https://www.wikidata.org/wiki/Q467068",
+   "fetched": "2026-12-07T15:10:14Z",
+   "bytes": 576671,
+   "sha256": "460e7ba74ff3e4ae0e7266625e4ab7cbf20e089c14310250ed877671a57d109f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

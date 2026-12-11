@@ -1,0 +1,26 @@
+{
+ "bird": "Serinus pusillus",
+ "files": {
+  "sections/wikipedia/Red-fronted_serin.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-fronted_serin",
+   "fetched": "2026-12-07T16:36:05Z",
+   "bytes": 105479,
+   "sha256": "f2c2aea64ef7f0e0a3bf24e366a9f2f2669bf48d24c077ac9937a10d01effdca",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q621833.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q621833.json",
+   "fetched": "2026-12-05T05:24:28Z",
+   "bytes": 141528,
+   "sha256": "82f07d17a48dbba90b9e35526f6173916d36d880552ed4270758c64cd2f489c5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q621833.html": {
+   "url": "https://www.wikidata.org/wiki/Q621833",
+   "fetched": "2026-12-07T16:36:11Z",
+   "bytes": 496895,
+   "sha256": "62772e977c8f44f0b987d4b9427d93137098fabccbf72fca22cfefa6e7fc44d7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

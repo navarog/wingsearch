@@ -1,0 +1,62 @@
+{
+ "bird": "Junco hyemalis",
+ "fills": [
+  {
+   "area": "US-ME",
+   "kind": "lives",
+   "words": "in the province of Maine",
+   "fact": "map4"
+  },
+  {
+   "area": "US-LA",
+   "kind": "winters",
+   "words": "makes its appearance in Louisiana about the beginning of November, to remain a few months",
+   "fact": "map2"
+  },
+  {
+   "area": "US-SC",
+   "kind": "winters",
+   "words": "arrives in South Carolina in November, and departs in March",
+   "fact": "map3"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "eastern California",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "far up the Arkansas",
+   "why": "a river, and a limit along it (“far up”); the book does not name the State",
+   "fact": "nd1"
+  },
+  {
+   "words": "on our Upper Lakes",
+   "why": "lakes, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the range of the Alleghany Mountains, and their spurs, commencing in the State of Virginia, and continuing eastward",
+   "why": "a range of mountains, with the State where the breeding places begin and a direction (“commencing in … continuing eastward”): a limit, not a State named as a place of its own",
+   "fact": "nd3"
+  },
+  {
+   "words": "Breeds from Maryland eastward, on the mountains",
+   "why": "a starting point and a direction (“from … eastward”), and mountains that the book does not name",
+   "fact": "nd4"
+  },
+  {
+   "words": "over the Southern, Western, and Middle Districts, as far as the base of the Rocky Mountains, and in the Fur Countries",
+   "why": "districts told by their direction, a limit at the foot of a range of mountains (“as far as”), and “the Fur Countries”: no area of the map’s set has any of these names",
+   "fact": "nd5"
+  },
+  {
+   "words": "in the Union",
+   "why": "the book says that everyone there knows the bird, not plainly that the bird is found all over that land",
+   "fact": "nd6"
+  }
+ ]
+}

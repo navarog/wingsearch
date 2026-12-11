@@ -1,0 +1,1056 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pycnonotus cafer",
+ "common": "Red-Vented Bulbul",
+ "card": {
+  "id": 419,
+  "common": "Red-Vented Bulbul",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This bird lays pink eggs with maroon spots.",
+  "power": "If you have at least 1 [fruit] in your supply, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 582,
+   "page": "482",
+   "lines": [
+    [
+     582,
+     0
+    ],
+    [
+     582,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "482",
+     "text_layer": "PYCNONOTUS HEMORRHOUS. (THE MADRAS BULBUL.)",
+     "text": "PYCNONOTUS HÆMORRHOUS. (THE MADRAS BULBUL.)",
+     "differences": [
+      {
+       "text_layer": "HEMORRHOUS",
+       "scan": "HÆMORRHOUS"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Pycnonotus hæmorrhous, “The Madras Bulbul”: the card's bird under its older name, as found in Ceylon",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n581/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 582,
+   "page": "482",
+   "lines": [
+    [
+     582,
+     18
+    ],
+    [
+     582,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "482",
+     "text_layer": "Length 7-6 to 8-0 inches; wing 3°75; tail 3-2; tarsus 0°85; mid toe and claw 0°85; hind toe and claw 0°6; bill to gape 0°78.",
+     "text": "Length 7·6 to 8·0 inches; wing 3·75; tail 3·2; tarsus 0·85; mid toe and claw 0·85; hind toe and claw 0·6; bill to gape 0·78.",
+     "differences": [
+      {
+       "text_layer": "7-6",
+       "scan": "7·6"
+      },
+      {
+       "text_layer": "8-0",
+       "scan": "8·0"
+      },
+      {
+       "text_layer": "3°75",
+       "scan": "3·75"
+      },
+      {
+       "text_layer": "3-2",
+       "scan": "3·2"
+      },
+      {
+       "text_layer": "tarsus 0°85",
+       "scan": "tarsus 0·85"
+      },
+      {
+       "text_layer": "mid toe and claw 0°85",
+       "scan": "mid toe and claw 0·85"
+      },
+      {
+       "text_layer": "0°6",
+       "scan": "0·6"
+      },
+      {
+       "text_layer": "0°78",
+       "scan": "0·78"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     4
+    ],
+    [
+     583,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "Distribution.—This very common bird is found abundantly throughout the whole of the island to a general altitude of about 3500 feet, and in Uva ranges to about 5900 feet, its highest point being the neighbourhood of Hakgala, to which it extends from the Fort-MacDonald patnas, a portion of the Kandyan Province where many low-country birds are located.",
+     "text": "Distribution.—This very common bird is found abundantly throughout the whole of the island to a general altitude of about 3500 feet, and in Uva ranges to about 5900 feet, its highest point being the neighbourhood of Hakgala, to which it extends from the Fort-MacDonald patnas, a portion of the Kandyan Province where many low-country birds are located.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     7
+    ],
+    [
+     583,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "It is most numerous in open and cultivated districts, particularly in the west and south of the island and in the maritime portions of the eastern and northern divisions.",
+     "text": "It is most numerous in open and cultivated districts, particularly in the west and south of the island and in the maritime portions of the eastern and northern divisions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     17
+    ],
+    [
+     583,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "Of this Bulbul Jerdon says that it is one of the most common and generally-spread birds in the south of India, extending throughout the southern part of the peninsula to the Nerbudda river, and beyond. it apparently to the north-west.",
+     "text": "Of this Bulbul Jerdon says that it is one of the most common and generally-spread birds in the south of India, extending throughout the southern part of the peninsula to the Nerbudda river, and beyond it apparently to the north-west.",
+     "differences": [
+      {
+       "text_layer": "beyond. it",
+       "scan": "beyond it"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     21
+    ],
+    [
+     583,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "To the north-west it extends as far as Sindh, to the avifauna of which: province Mr. Blanford has recently added it, stating that it is found in the deserts of Umarkot.",
+     "text": "To the north-west it extends as far as Sindh, to the avifauna of which province Mr. Blanford has recently added it, stating that it is found in the deserts of Umarkot.",
+     "differences": [
+      {
+       "text_layer": "which: province",
+       "scan": "which province"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     28
+    ],
+    [
+     583,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "Habits —The Madras Bulbul affects gardens, compounds, cinnamon-plantations, the vicinity of roads, low jungle, open scrubby land, and the edges of forest.",
+     "text": "Habits.—The Madras Bulbul affects gardens, compounds, cinnamon-plantations, the vicinity of roads, low jungle, open scrubby land, and the edges of forest.",
+     "differences": [
+      {
+       "text_layer": "Habits —The",
+       "scan": "Habits.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     29
+    ],
+    [
+     583,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "It is a fearless and very sprightly bird, most active and animated in its manners, erecting its conspicuous crest to full height as it sits on the top of a bush chirping to its companions.",
+     "text": "It is a fearless and very sprightly bird, most active and animated in its manners, erecting its conspicuous crest to full height as it sits on the top of a bush chirping to its companions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     33
+    ],
+    [
+     583,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "As a matter of fact, however, its notes have but little music in them; but it is constantly uttering its quick chirruping warble, which, in the breeding-season, is to a certain extent more melodious than at other times.",
+     "text": "As a matter of fact, however, its notes have but little music in them; but it is constantly uttering its quick chirruping warble, which, in the breeding-season, is to a certain extent more melodious than at other times.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     35
+    ],
+    [
+     583,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "Its food consists of insects, as well as fruit and seeds of all kinds, the berry of the Lantana-plant being a favourite dict, a fact which conduces to the propagation and spreading of this horticultural pest.",
+     "text": "Its food consists of insects, as well as fruit and seeds of all kinds, the berry of the Lantana-plant being a favourite diet, a fact which conduces to the propagation and spreading of this horticultural pest.",
+     "differences": [
+      {
+       "text_layer": "favourite dict",
+       "scan": "favourite diet"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     37
+    ],
+    [
+     583,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "In the evening little parties of this Bulbul assemble, and after a great deal of excitement and chattering they choose a roosting-place in some thick bush or umbrageous shrub.",
+     "text": "In the evening little parties of this Bulbul assemble, and after a great deal of excitement and chattering they choose a roosting-place in some thick bush or umbrageous shrub.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 583,
+   "page": "483",
+   "lines": [
+    [
+     583,
+     47
+    ],
+    [
+     583,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "483",
+     "text_layer": "Nidification—In the western and southern portions of the island this bird breeds, as a rule, between January and May, and on the eastern side during the north-east rains at the end of the year.",
+     "text": "Nidification.—In the western and southern portions of the island this bird breeds, as a rule, between January and May, and on the eastern side during the north-east rains at the end of the year.",
+     "differences": [
+      {
+       "text_layer": "Nidification—In",
+       "scan": "Nidification.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n582/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 584,
+   "page": "484",
+   "lines": [
+    [
+     584,
+     2
+    ],
+    [
+     584,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "484",
+     "text_layer": "Its nest is a loosely-made cup-shaped structure of fine twigs, grass, and bents, with a scanty liming of grass or vegetable fibre, fixed in the fork of a branch in low bushes a few feet from the ground.",
+     "text": "Its nest is a loosely-made cup-shaped structure of fine twigs, grass, and bents, with a scanty lining of grass or vegetable fibre, fixed in the fork of a branch in low bushes a few feet from the ground.",
+     "differences": [
+      {
+       "text_layer": "scanty liming",
+       "scan": "scanty lining"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n583/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n583/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 584,
+   "page": "484",
+   "lines": [
+    [
+     584,
+     8
+    ],
+    [
+     584,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "484",
+     "text_layer": "The eggs are three or four in number, and vary somewhat in shape, the usual form being a poimted oval.",
+     "text": "The eggs are three or four in number, and vary somewhat in shape, the usual form being a pointed oval.",
+     "differences": [
+      {
+       "text_layer": "poimted",
+       "scan": "pointed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n583/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n583/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 584,
+   "page": "484",
+   "lines": [
+    [
+     584,
+     11
+    ],
+    [
+     584,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "484",
+     "text_layer": "They measure from 0°84 to 0°87 inch in length by 0°64 to 0°66 in breadth.",
+     "text": "They measure from 0·84 to 0·87 inch in length by 0·64 to 0·66 in breadth.",
+     "differences": [
+      {
+       "text_layer": "0°84",
+       "scan": "0·84"
+      },
+      {
+       "text_layer": "0°87",
+       "scan": "0·87"
+      },
+      {
+       "text_layer": "0°64",
+       "scan": "0·64"
+      },
+      {
+       "text_layer": "0°66",
+       "scan": "0·66"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n583/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n583/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size5",
+     "range2",
+     "habitat4",
+     "range4",
+     "habitat6",
+     "habitat7",
+     "nest3",
+     "food1",
+     "habitat8",
+     "range5",
+     "size7",
+     "nest6",
+     "size8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 582,
+   "parts": [
+    [
+     "A. S. B. p. 209",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 582,
+   "parts": [
+    "Hist. 1854, xiii. p. 125; Horsf. & Moore, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 582,
+   "parts": [
+    [
+     "E. I. Co. i.",
+     "(1863); id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 582,
+   "parts": [
+    [
+     "Ibis, 1867, p.",
+     "Ball, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 582,
+   "parts": [
+    "Feath. 1874, p. 292; Butler & Hume, ibid. 1875, p. 475."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 582,
+   "parts": [
+    "Molpastes pusillus, Hume, Nests and Eggs, ii. p. 291 (1874)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 582,
+   "parts": [
+    "Zool. pl. 31. fig. 1 (1776)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 582,
+   "parts": [
+    [
+     "Iris deep brown;",
+     "or sepia-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 582,
+   "parts": [
+    [
+     "The black of",
+     "tail-coverts reddish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 582,
+   "parts": [
+    [
+     "This peculiarly Indian",
+     "of Tenasserim."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 582,
+   "parts": [
+    [
+     "The first-named bird",
+     "4:2 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 582,
+   "parts": [
+    [
+     "P, nigropileus, a",
+     "margins to the"
+    ],
+    {
+     "leaf": 583,
+     "p": [
+      "feathers, like the",
+      "3-7 (Hume)."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 583,
+   "parts": [
+    [
+     "In the extensive",
+     "White-eyebrowed Bulbul."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 583,
+   "parts": [
+    [
+     "In Dumbara and",
+     "as in Uva."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 583,
+   "parts": [
+    [
+     "Neither Kelaart nor",
+     "the plain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 583,
+   "parts": [
+    [
+     "It ascends the",
+     "the Deccan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 583,
+   "parts": [
+    [
+     "Captain Butler remarks",
+     "and Kattiawar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 583,
+   "parts": [
+    [
+     "It locates itself",
+     "Ceylon Nightingale”!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 583,
+   "parts": [
+    "It is said to imitate the notes of other birds when caged."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 583,
+   "parts": [
+    [
+     "J am not aware",
+     "by hand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 583,
+   "parts": [
+    [
+     "It is, according",
+     "soft fruit.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 583,
+   "parts": [
+    "It appears, 249 3) Q pe)",
+    {
+     "leaf": 584,
+     "p": [
+      "however, to have",
+      "or September."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 584,
+   "parts": [
+    [
+     "In a rest-house",
+     "to behold."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 584,
+   "parts": [
+    [
+     "The ground is",
+     "than others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 584,
+   "parts": [
+    [
+     "In India the",
+     "as April."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 584,
+   "parts": [
+    [
+     "Its nest is much",
+     "same tree.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 584,
+   "parts": [
+    [
+     "Mr. Hume gives",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size5",
+  "range2",
+  "habitat4",
+  "range4",
+  "habitat6",
+  "habitat7",
+  "nest3",
+  "food1",
+  "habitat8",
+  "range5",
+  "size7",
+  "nest6",
+  "size8"
+ ]
+}

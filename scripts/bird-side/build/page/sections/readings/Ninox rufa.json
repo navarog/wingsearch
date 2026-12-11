@@ -1,0 +1,661 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ninox rufa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a large owl, named for the rufous feathers that cover a grown bird. No other owl in Australia lives only in the tropics.",
+   "key_sha256": "d86f0f82433892981490ccc84c7464f4c96e0f96a319af41df219c122bda9f60",
+   "note": "Matches \"a large owl species\", \"rufous-coloured feathers […]\" and \"the only exclusively […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, often: 46–57 cm",
+   "key_sha256": "3e68ba6076605cca2d12d5766dfc472b58390abd07c9f1c488a2c5b87e0f7d60",
+   "note": "The sentence says \"often growing to […] … in length\": the hedge, figures and unit are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wingspan, often: 100–120 cm",
+   "key_sha256": "9f346bc884024624fa15662c827c127c249b1829886cadfb9880dc6e2b9cdcd1",
+   "note": "The sentence gives \"a wingspan of […]\" and the figure is said of the wingspan. The \"often\" can be read as covering it, and in any case it only weakens the claim.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s largest owl, Ninox strenua, is called the powerful owl. The rufous owl is just a little smaller.",
+   "key_sha256": "cc3cdf533bef219086ce5889de1ba8387535627777650c313a09d40c805c7903",
+   "note": "Matches \"only slightly smaller […])\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 calls it “a most powerful species”, fully as big as the owl it names Athene strenua.",
+   "key_sha256": "dda6bbe06aeab5befffaadb880a5a914e934c6b72777a3acdcb63541faece99d",
+   "note": "Gould's Birds of Australia, 1848, says \"It is a most powerful species, fully equalling in size the Athene strenua\". The kind of source and the year match.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: usually 700–1,050 g",
+   "key_sha256": "96e61a815e036e4d1635932d555386e921b38e06c11226ab5bc9ca1eca8da7a5",
+   "note": "\"Females typically weigh […]\": \"usually\" keeps the hedge, and the figures and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: usually 1,050–1,300 g",
+   "key_sha256": "1b40152423e1d059c560829afc1263519312a27d0f5cde748373bc5ba3ae6f0d",
+   "note": "\"the males typically […]\": the hedge, figures and unit are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "size-w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By these typical weights the male is the heavier.",
+   "key_sha256": "42f578001fce2f06af34b469ef58f99445aafa19adaf1540a5961a2861f4f827",
+   "note": "The typical male range of 1,050–1,300 g lies above the female range of 700–1,050 g, so the line follows directly from the stated typical weights.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, from forehead to upper wings, a grown bird is usually dark reddish-brown, sprinkled with light brown bars.",
+   "key_sha256": "6775d2d33d16e114cc5b6d36cd1e1ce08d3e2f9194973f19f38053fc92b38f6d",
+   "note": "Matches \"forehead, neck, back […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face is dark brown. The rufous underparts and breast carry thin bars of cream; the eyes are golden-yellow.",
+   "key_sha256": "7f13c2ea3f3330a5d32dc58d4a03d08deb1abd68734afb25f28456eca340b1f3",
+   "note": "Matches \"The face is […]\" and \"golden-yellow eyes\". Leaving out the neck is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 has it dark brown above, crossed by narrow bars of reddish brown, and “sandy red” below.",
+   "key_sha256": "8544b92e88c9e0ce865f7fe677d4eb644d9ce96c172cb2033af9458bf984ae1d",
+   "note": "Gould 1848: \"all the upper surface dark brown, crossed by numerous narrow bars of reddish brown\" and \"all the under surface sandy red\". Leaving out \"numerous\" is an omission, not a fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in rainforest and along rainforest edges.",
+   "key_sha256": "bfdeacf6aef89db88f3de529fc675466ee92df5b4f17a85d0bcdbf4861f024b3",
+   "note": "\"mainly found in […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 tells of a single specimen, which Mr. Gilbert shot “in a thicket amidst the swamps” near the settlement at Port Essington.",
+   "key_sha256": "9e6f2cce009123f29964b603e854ef0d8127b24655c1ae7635a14eb2ff819893",
+   "note": "\"A single specimen ... obtained at Port Essington by Mr. Gilbert, who shot it in a thicket amidst the swamps in the neighbourhood of the settlement\" (Gould 1848).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a strong, skilled hunter with a very mixed diet: small mammals, insects, and birds.",
+   "key_sha256": "013726dfddb53d888c59d104762bb1c4cbfcbf5169bf216b6f601c727be88ca9",
+   "note": "\"skilled and powerful hunter\" and \"diet is extremely […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds on its list include the orange-footed scrubfowl and the eclectus parrot.",
+   "key_sha256": "f41b2c608e12fdf8a3bcbb9a444f70e4c7ab100b4a28db5230690debf77e6ce6",
+   "note": "\"They also take […] ... and eclectus parrot\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its mammal prey on record runs from small rodents that weigh 5 to 15 g up to the northern brushtail possum, at 1,100 to 2,000 g. Of such large prey it typically hunts the young.",
+   "key_sha256": "121b5384caad2f04e0788fc05f5a2b703e0ecb0eae7183861fc9b029b39d1ca5",
+   "note": "\"from small rodents […])\" and \"Typically, the rufous […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "e442c6ab0a009980acaed53ffa26660468892d36d11b653f38e15c2c90d488c2",
+   "note": "\"the female will […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 37 days",
+   "key_sha256": "dc7952db96f939f30950dc219cf9bea0ffc7d8fd310527135e3c360905ca01d3",
+   "note": "\"The eggs require […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is typically in the trunk or a limb of a tree. The male picks it.",
+   "key_sha256": "29278b6f041fe779f377cf15244b568b48060f70323d242ed7415a13c43dcba2",
+   "note": "\"typically laid in […]\" and \"The male owl […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays her eggs there, in a regular breeding season between June and September, depending on how warm the bird’s home is.",
+   "key_sha256": "5f50b0ebb3240af59ab4389c4752a9c185239242546f9b026f715c39ce201b60",
+   "note": "\"the female will […]\" and \"regular breeding season […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "chick",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth the young are usually 49–54 mm long and covered in white down.",
+   "key_sha256": "84f29b0271b87a02fba3b0966d679d35b07d3e7a1ba4b040a5b222a1707ffe75",
+   "note": "The grounds say \"usually 49–54 […]\". The line keeps the hedge, the span and the unit.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active almost only at night. By day it stays in its nest or at its roost.",
+   "key_sha256": "da32da5e270d255a5be2ec5ae1a2458c69fa2a30f7bd96a93a8a002b1f6cac3f",
+   "note": "\"Almost exclusively nocturnal\" and \"will remain […]\" match the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rather shy and hard to find, but known to turn aggressive when threatened.",
+   "key_sha256": "cbf154b774db6ee70fa468449e39fa5d3f9af562b36b627945e26604f6067c5c",
+   "note": "\"Rather shy and […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally calls little, except in the breeding season. Then male and female call to each other at various pitches; her voice is the higher.",
+   "key_sha256": "40c98b48d8224f2ed8f20b927273900b2e3093557bdf8e1e03306ebd48ac3b3d",
+   "note": "\"Generally not very […]\", \"calls of various pitches\" and \"voice of the […]\" all match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To start breeding, the male gives a double call that draws a female; flying to him, she answers with excited trills.",
+   "key_sha256": "417c491de02327ab2bf35f7644f62f3319b68c5d17f4e8279ab9ff21dd66ee73",
+   "note": "\"The male will […]\" and \"As she flies […]\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen to hunt in several ways: it may take prey from a perch, snatch it from a tree’s leaves or chase it in flight, or swoop to catch it on the ground or on water.",
+   "key_sha256": "26187cb767f6b850713fe37b2a818669e2187bdc16b04449294c19edaa527a52",
+   "note": "The line keeps \"have been observed […]\" and the hedge \"may\". Dropping \"while in flight\" from the snatching is only an omission.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Queensland is filled whole, though only its east is named. New Guinea is drawn as the areas listed above.",
+   "key_sha256": "d4e3a4afb4ed64feb657b3865b106b118151f83b68d8370251a34294435ef2dc",
+   "note": "The legend maps \"eastern Queensland\" to all of Queensland, and \"New Guinea\" to Papua, Papua Barat and Papua New Guinea (main part). The line describes this correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is at home in New Guinea, on the Aru Islands and in northern Australia. In Australia it is found in the Mackay Region in Queensland’s east, the east of the Cape York Peninsula, Arnhem Land and the northern Kimberleys.",
+   "key_sha256": "1495d962ca77f70a8b915a7d03e8c8ef0915840456c6780248405a9af5f2da31",
+   "note": "\"Native to the […]\" and the four Australian regions match the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other specimen was procured while Mr. Gilbert lived in the colony, the 1848 book says, and collections sent from that place after he left held no more.",
+   "key_sha256": "6fc2ff55abb80c7f75446201302bc221beaac914dcb206238eb136f4bd1bea35",
+   "note": "Gould's \"The Birds of Australia\", vol. 1, 1848, says \"No other specimen was procured during Mr. Gilbert's residence in the colony, neither have the collections transmitted from that locality since his departure furnished us with additional examples\". The source kind and year are right.",
+   "rests_on": [
+    "habitat1",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its latest classing, least concern, dates from 2016.",
+   "key_sha256": "cae0e3b3f95a9b9e4129a2038bbb3f1d2c32ab45c5c135eb7c55295ea59f5c0b",
+   "note": "\"Most recently classified […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers do seem to be falling, but not fast enough for it to count as vulnerable: by less than 30% in the past ten years, or in three generations.",
+   "key_sha256": "609e4a5a9e242a79606f762ba543eb061afc8003a633bd920f71378baa813bab",
+   "note": "Matches \"does appear to […]\" and \"less than 30 […]\". The hedge is kept as \"do seem\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting, forest clearing and, in the dry season, forest fires all threaten it.",
+   "key_sha256": "0ef4a54768192ce1cf4c5e5a10d7d5138a77523a8b81aca748c58ac9d10d6d09",
+   "note": "Matches \"subject to the […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats flying foxes: the little red and the black flying fox are both among the mammals it is known to feed on.",
+   "key_sha256": "7ffc98710f8ae46f071ec2ce8072f4520c2c80c3c0f0b1f455e641a34e29fd59",
+   "note": "The grounds name \"little red flying fox\" and \"black flying fox\" among the mammals it \"has been documented […]\", and give \"small mammals such […]\" in its diet.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young owls need their parents for a long time: many months, often right up to the next breeding season.",
+   "key_sha256": "5621e3cde9499c0f898fe2fe63d0a23414eb9df22c859d30ad2c7f660d8eb975",
+   "note": "Matches \"dependent on their […]\". The \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some nests are as high as thirty metres up, to keep them safe from predators on the ground.",
+   "key_sha256": "f930b0db8145f8dda0042def99cde2d0d69a0c0cfa6dffdcbb7421a36af1ae32",
+   "note": "Matches \"Some nests are […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rufous boobook is another name for it.",
+   "key_sha256": "0d767e379787848713990a579ca997e5eff7baa46d717818592b854f1c9a0b9e",
+   "note": "Matches \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1846 the English ornithologist John Gould described the species.",
+   "key_sha256": "695e31687e748bf09f2c74917f5950e2798bb35f0d1bb97d785faaf170f6fad1",
+   "note": "Matches \"described in 1846 […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s book of 1848 heads its account “ATHENE RUFA, Gould. Rufous Owl.” The article’s name for the bird is Ninox rufa.",
+   "key_sha256": "1d3a567e1160a5fd820f3492af6f70c9d4e737513187e059470b7ede6d8256d1",
+   "note": "The heading \"ATHENE RUFA, Gould. Rufous Owl.\" stands in Gould's The Birds of Australia, vol. 1, 1848, so the kind of source and the year are right. The article's name is \"Ninox rufa\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “insects”.",
+   "key_sha256": "6c8316266a163f767a0dbb28a890c72247620672e9321e9628ec0ba6e9cc2d20",
+   "note": "The rat picture stands under \"small mammals\" and the beetle under \"insects\", both held as stand-ins. Both words are in \"ranging from birds […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s. The rest of Australia is not filled: for Arnhem Land and the Kimberleys the sentence names no state. The Aru Islands are not drawn: it names no land for them. Port Essington is not filled: it is a settlement (“the settlement”, in the 1848 book’s words), not a land.",
+   "key_sha256": "29fbe6739a2763d92e46791e93bdf740e363c6278172f80e5ae2427ca7f01a80",
+   "note": "The fills (Papua, Papua Barat, Papua New Guinea, Queensland) come from \"New Guinea\" and \"eastern Queensland\" in the one sentence. That sentence names no state for Arnhem Land or the Kimberleys and no land for the Aru Islands. The book's \"in the neighbourhood of the settlement\" supports calling Port Essington a settlement.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua”, “Papua Barat” and “Papua New Guinea (main part)” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f962a2cbfb17076e57967b5550f6016dfa7c53db8118f0fa43bf7d8c2905ea40",
+   "note": "The sentence says the bird \"is native to ... New Guinea\" without a hedge. The island takes in Papua, Papua Barat and the main part of Papua New Guinea, so all three can be filled under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5998c5fe4ab479d11ec2dd50351cf6ca8a13f46145f165be5e349a2ad9829faa",
+   "note": "The sentence says it \"is found in ... the eastern Cape […]\", both parts of Queensland. That is only a part of the land, which the page's rule lets fill it whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "26626c550a0402654a489c27e34d2a3d19d4d8995c9204632b62e08311608cd6",
+   "note": "\"Not listed as […]\" states no other Red List status and no year, and it does not go against \"least concern\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "be395ebd9ea926dbbb0f08f427aa968eacd9a73ad7a24eccc47fd82905757f0f",
+   "note": "The sentence says the decline is \"not […]\". It names no Red List status of the bird and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big rufous owl of the tropics",
+   "key_sha256": "1f5fe23eb473d57d11334280c4e5009ad4f99c0e3926c699308a87180c417781",
+   "note": "The grounds carry each word of the title: \"a large owl species\", \"the rufous-coloured feathers\" of adults, and \"the only exclusively […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s2",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b2423613d4daf5356795688234cc268a47128c2a549bbc946fa7835b34ca3ce7",
+   "note": "Everything under the title is weights and plumage: the \"typically weigh\" figures and the descriptions of colour, barring and eyes, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "4869a4f64628cdefa6d480b613d9b0b7402a82f6f1491c3bfb2aef8064ec7dff",
+   "note": "What follows is Wikidata's own statement \"litter size: 2\" with its named source, so \"Wikidata has:\" is accurate.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Ninox rufa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

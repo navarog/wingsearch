@@ -1,0 +1,26 @@
+{
+ "bird": "Egretta novaehollandiae",
+ "files": {
+  "sections/wikipedia/White-faced_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/White-faced_heron",
+   "fetched": "2026-12-08T00:11:53Z",
+   "bytes": 201290,
+   "sha256": "95905ee922ce3c9e5c4001307bd7daf56a9957fb52c841731fbd2c181d77376d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q392236.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q392236.json",
+   "fetched": "2026-12-05T00:43:39Z",
+   "bytes": 142299,
+   "sha256": "0407182aa7d8d821f4e85bdeeebb79d88ec98dfad70e5c5d24ba6e2e64d01429",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q392236.html": {
+   "url": "https://www.wikidata.org/wiki/Q392236",
+   "fetched": "2026-12-08T00:12:03Z",
+   "bytes": 514563,
+   "sha256": "4d4d411e61a7439fbd2a14fa43167fd8b4e1e4efc0a86cc577df41a706ad9c8c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'MILVUS REGALIS.', then 'Kite or Glead.', then the synonym line 'Falco milvus, Linn. Faun. Suec., p. 20.' ('Falco milvus' in italics). A faint smudge stands low after the S of MILVUS; it reads as a stain, not a hyphen or point.",
+   "words": "MILVUS REGALIS. Kite or Glead. Falco milvus, Linn. Faun. Suec., p. 20."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Hyphens in 'short-winged' and 'quick-dashing' are in the print; 'fledgeling' spelt so; 'gallinaceæ' ends in the ligature æ, as given; semicolon after 'Kestrel' agrees.",
+   "words": "The short-winged Hawk, with its quick-dashing low flight, differs from the hovering Kestrel; the impetuous stoops of the true Falcons differ from the soaring, buoyant, and gracefully circling flights of the Kites, birds which suddenly descend upon, but never pursue, their prey, which live partly on carrion, dead fish, insects, small rodents, and fledgeling gallinaceæ, but have neither the courage nor the disposition to encounter even so little formidable an opponent as the domestic Hen, the Pheasant, or the Partridge."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Double curly quotation marks round 'docile' in the print, as given; 'farm-steads' has its hyphen within the line.",
+   "words": "They have been called “docile” birds, because it is the nature of some, if not of all the species, to sit about on the branches of trees near cities, villages, cantonments, and farm-steads, and thence to make forays into the very streets, and sometimes to become so bold as to suddenly descend and clutch the passing joint while being carried from the kitchen to the house or tent."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Curly apostrophe in 'Harting's' and single curly quotation marks round 'Birds of Middlesex,' with the comma inside the closing mark, as given; year 1571. A hairline scratch runs down through 'forbidden' without hiding any letter.",
+   "words": "That something like this was the conduct of our bird in olden times, we may justly conclude from a statement of Clusius, who, according to Mr. Harting’s ‘Birds of Middlesex,’ visited England in 1571, during the reign of Elizabeth, and who says that the Kite was formerly abundant in the streets of London, and that it was forbidden to kill it on account of its acting the part of a scavenger."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In further confirmation of how common the Kite must have been, and how intimately its disposition and habits were known, especially to Shakespeare, we have abundant evidence in the many allusions made and the reproachful terms applied by him to the bird."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'aërial' carries the two dots over the e in the print, as given.",
+   "words": "In olden times the Kite was not only around and in the metropolis, but the citizens could not take a jaunt to Highgate or Epping Forest without witnessing its charming aërial flight and circling evolutions between them and the azure sky, a sight that would gladden the eyes of every naturalist, but which is not now to be seen."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "Semicolon after 'Ireland' agrees.",
+   "words": "Of course in the great forests and large clumps of trees in every English county the bird was equally numerous, and not less so in most parts of Scotland, Wales, and Ireland; sanitary science, the clearance of woods and forests, extended cultivation, and the preservation of game have, however, so thinned its numbers that it is almost extirpated."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Year 1868; semicolons after 'sealed' and 'probability' agree. The print goes on after 'I know not' with a colon, which is outside the words given.",
+   "words": "From the moment these measures commenced, the fate of the bird was sealed; and were I to affirm that now, in 1868, there are not five pairs of Kites in the British Islands, I should scarcely exceed the chances of probability; and where to look for a breeding pair, either in the New Forest or in any part of the Highlands, Wales, Scotland, or Ireland, I know not"
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Milvus govinda' is in italics in the print; semicolon after 'Europe' agrees.",
+   "words": "The persecution to which the bird has been subjected in Britain has been less relentlessly carried out on the continent of Europe; and in North Africa and many other countries it still holds its own. Lord Lilford observed it to be rather abundant in Acarnania, and states that it is very common and a constant resident in Sicily and Calabria. It is not found so far to the eastward as India, its place there being occupied by the Milvus govinda."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Colon after 'colouring' and semicolon after 'breadth' agree; 'two, and sometimes three eggs,' pointed as given.",
+   "words": "To this short history of our Kite I may add that it is the finest species of its genus, that the sexes are very similar in colour, that it usually builds its nest on the fork of a large tree, of sticks, lined with dry grass, wool, and other soft materials, and lays two, and sometimes three eggs, which are subject to much diversity of colouring: they are of a short oval form, measuring two inches and two lines in length by one inch and nine lines in breadth; of a dull white hue, marked with a few reddish spots over the larger end."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Corvus brachyrhynchos",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, wide mouth line, bent hind legs at the sides, webbed feet (could also be: a toad; frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front.",
+   "round": "9a-1"
+  }
+ ]
+}

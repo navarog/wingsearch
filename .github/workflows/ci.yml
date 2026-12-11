@@ -222,33 +222,65 @@ jobs:
   # shards 12.5 minutes of tests on that machine and 19 by that most; of thirty-eight, 8.9
   # minutes and about 12 and a half by that most, with four more shards over 10 by it.
   #
-  # The list of 9 Dec 2026 is about a tenth longer again, by the tests of other changes, and a
-  # test added anywhere moves every cut after it: one of the thirty-eight shards now holds every
+  # The list of 9 Dec 2026 was about a tenth longer again, by the tests of other changes, and a
+  # test added anywhere moves every cut after it: one of the thirty-eight shards then held every
   # test of the maps on the phone and another every test of the maps on the desktop, where the
   # cuts of the day before had dealt each screen's over two shards. One machine's times of a run
-  # of that list make the first of them the slowest: 12.8 minutes of tests on that machine and
-  # about 17 by that most, with three more shards over 10 by it. No run of the workflow has timed
-  # either list. Three of those four hold tests of e2e/bird-side.spec.ts and nothing else, short
-  # tests that stand together in the list by the hundred: the tests of four or five maps, on
-  # each screen, and on the phone the tests of the late credit in a language (one for every
-  # twenty birds with a plate, in each language). The fourth holds the desktop tests of
-  # e2e/plate-large.spec.ts and of the files beside it in the list. A shard of the first kind is
-  # slow by the number of its tests and not by a long test, so more shards make it shorter, but
-  # only as the cuts fall: by the same times the slowest of forty-four takes about 13 and a half
-  # minutes by that most, of forty-eight 15, of fifty-two 11 and a half, of sixty 10 and a half
-  # and of seventy just under 10. Those tests standing apart in the list, a few among the tests
-  # a bird, would do more than more shards: the slowest of thirty-eight would then take about 13
-  # minutes by that most, and of sixty 9 and a half. The limit is for a stuck run, not for a
-  # slow machine or a suite that has grown: it is more than twice the 11 to 18 minutes expected
-  # for the slowest job (its tests and about a minute's set-up). A shard that is slow by the
-  # tests of the plates' files named above gets shorter only when their tests do. When a shard
-  # that holds none of the tests named here takes over 8 minutes, add shards.
+  # of that list made the first of them the slowest: 12.8 minutes of tests on that machine and
+  # about 17 by that most, with three more shards over 10 by it. No run of the workflow had
+  # timed either list when it was reckoned. Three of those four held tests of
+  # e2e/bird-side.spec.ts and nothing else, short tests that stand together in the list by the
+  # hundred: the tests of four or five maps, on each screen, and on the phone the tests of the
+  # late credit in a language (one for every twenty birds with a plate, in each language). The
+  # fourth held the desktop tests of e2e/plate-large.spec.ts and of the files beside it in the
+  # list. A shard of the first kind is slow by the number of its tests and not by a long
+  # test, so more shards make it shorter, but only as the cuts fall: by the same times the
+  # slowest of forty-four took about 13 and a half minutes by that most, of forty-eight 15, of
+  # fifty-two 11 and a half, of sixty 10 and a half and of seventy just under 10. Those tests
+  # standing apart in the list, a few among the tests a bird, would do more than more shards:
+  # the slowest of thirty-eight would then have taken about 13 minutes by that most, and of
+  # sixty 9 and a half.
+  #
+  # A hundred and forty for the list of 10 Dec 2026 with 568 birds, which is a sixth longer
+  # again. One machine's times of a run of that list, laid on the runner's own cut and played
+  # the same way, make the slowest of thirty-eight shards 17.9 minutes of tests on that machine
+  # and about 25 by that most, with fourteen more shards over 10 by it. It holds tests of the
+  # maps on the phone and nothing else: such a test takes about 21 seconds on that machine and
+  # 27 by that most, and a shard runs two at a time, so such a shard is as long as its tests are
+  # many. By the same times, cut plainly, the slowest of forty-eight takes about 19 minutes by
+  # that most, of sixty 21, of seventy-six 17, of a hundred 13, of a hundred and twenty 11 and
+  # of a hundred and thirty 10. Of a hundred and forty, by the runner's own cut, it takes 7.2
+  # minutes on that machine and 9.4 by that most: three more shards are over 8 by that most (two
+  # more of the maps on the phone, and one of e2e/every-card.spec.ts on the desktop, with 8.1)
+  # and a hundred are under 3. No run of the workflow has timed that list.
+  #
+  # The list of 11 Dec 2026 is about a twentieth longer again: the maps' tests at the phone's
+  # size were cut to four maps a test and two more tests of e2e/bird-side.spec.ts to a test a
+  # bird. One machine's times of runs of 10 and 11 Dec 2026, laid on the runner's own cut of
+  # that list into a hundred and forty, make the slowest shard 6.7 minutes of tests on that
+  # machine and 8.7 by that most (tests of e2e/bird-side.spec.ts on the phone): two more shards
+  # are over 8 by that most and sixty-six are under 3. No run of the workflow has timed that
+  # list either.
+  #
+  # The limit is for a stuck run, not for a slow machine or a suite that has grown: it is about
+  # four times the 8 to 10 and a half minutes expected for the slowest job (its tests and about
+  # a minute's set-up). A shard that is slow by the tests of the plates' files named above gets
+  # shorter only when their tests do. When a shard that holds none of the tests named here
+  # takes over 8 minutes, add shards.
   #
   # Every time above is of a shard that has a machine as soon as the build job has passed. The
-  # run of a pull request then has 40 jobs that want one at once (these shards, bird-pages and
-  # the visual comparison), where it had 20 with nineteen shards, and a push to master has 39.
-  # Whether GitHub gives this repository that many machines at once was not checked: where it
-  # gives fewer, shards wait for a machine and the last of them ends that much later.
+  # run of a pull request then has 142 jobs that want one at once (these shards, bird-pages and
+  # the visual comparison), where it had 40 with thirty-eight shards and 20 with nineteen, and
+  # a push to master has 141. Whether GitHub gives this repository that many machines at once
+  # was not checked: where it gives fewer, shards wait for a machine and the last of them ends
+  # that much later. By the times above and a minute's set-up a shard, the shards take about
+  # 560 minutes of machines by that most as a hundred and forty and 450 as thirty-eight. With
+  # twenty machines at once the last of a hundred and forty would end about 31 minutes after
+  # the build job and the last of thirty-eight about 34; with a machine for each, about 10 and
+  # a half minutes after it and about 26.
+  # By the times of the list of 11 Dec 2026 the shards take about 596 minutes of machines as a
+  # hundred and forty and 487 as thirty-eight, and those ends are about 34 minutes and 35, and
+  # about 10 and 22.
   browser-tests:
     needs: build
     runs-on: ubuntu-latest
@@ -260,7 +292,7 @@ jobs:
       # A red shard does not stop the others: one run shows every failing test.
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140]
 
     steps:
       - uses: actions/checkout@v4

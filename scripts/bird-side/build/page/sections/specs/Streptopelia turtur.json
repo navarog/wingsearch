@@ -1,0 +1,828 @@
+{
+ "bird": "Streptopelia turtur",
+ "slug": "european-turtle-dove",
+ "name": "European Turtle Dove",
+ "sources": {
+  "wikipedia": "European_turtle_dove",
+  "wikidata": "Q168514"
+ },
+ "why": [
+  "The lead is the song: the article derives the word “turtle” in the bird’s name from a Latin word that copies its purring, and the 1899 book describes the same low coo. A child can say the name and hear the bird in it.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the two falls in numbers on one ruler of a hundred. Nesting rests on the 1899 book, since the article has no sentence on nest or eggs. The map is the book’s, but for north Africa, which is filled for the article’s words."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf761",
+  "alt": "An old black-and-white engraving of two doves perched on branches, one above the other. The upper dove is seen from the side and has a patch of dark and light stripes on its neck and scale-like marks on its wing; the lower one looks back over its shoulder, and a large house stands in the distance.",
+  "credit": "From Saunders, 1899, p. 485, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song in its name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The “turtle” in this dove’s name is no reptile. It goes back to the Latin word turtur, a word that copies the bird’s song.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Distribution_and_habitat/p3/s2",
+      "from": "a rather deep",
+      "to": "turrr\""
+     },
+     "lead_in": "The song, as the article writes it"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In spring this song is the sign that the doves have arrived: a purring or cooing sound.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book calls the note a low, plaintive coo, heard above all from the male.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "26–28",
+        "unit": "cm",
+        "as": "26–28 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "47–53",
+        "unit": "cm",
+        "as": "47–53 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "100–156",
+        "unit": "g",
+        "as": "100–156 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "of": "span",
+        "label": "Wing tip to wing tip",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a smaller, slimmer bird than many other doves. Look for brown colouring and a neck patch striped black and white.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book describes the male’s patch: black feathers tipped with white, on each side of the neck.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Head, neck, rump and flanks of a grown bird are blue-grey. Its wings are cinnamon with black mottling. The bill is black; the legs, and the rings round its eyes, are red.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes open woodland better than dense woodland.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Now and then it nests in a large garden. Usually, though, it is extremely timid, probably because it is hunted so heavily on migration.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "“Grain” and “seeds” are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says it is partial to grain, pulse and seeds, the seeds of many weeds among them.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The doves feed on the seeds and shoots of weeds; fumitory is the weed the article names.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It is often on the ground when it feeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book says that it drinks regularly, as others of its family do.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest4",
+        "from": "2 eggs",
+        "to": "2 eggs"
+       },
+       "whose": "An 1899 book’s words."
+      },
+      {
+       "kicker": "Days of sitting on the eggs",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book calls the nest a very slight thing of slender twigs. It is usually not far above the ground, on the branches of a tree or in a thick bush.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Sometimes, the book says, an old nest of a Rook is used.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book says the eggs are laid late in May or early in June. They are of a somewhat creamy white and rather pointed at one end.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest5",
+      "say": "An 1899 book says the parents take turns at sitting on the eggs, which lasts about a fortnight, and that two broods are sometimes raised in a season.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "How it flies",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "People often say it flies like an arrow, but a specially fast flier it is not.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "An 1899 book calls its flight rapid, and remarkably twisting when the bird is among trees.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly2",
+      "say": "In its courtship flight it circles high up, and its wings, flicked downward, crack like a whip.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range5",
+       "from": "rare to the north of the Baltic",
+       "to": "throughout the rest of Europe"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. On this page a land where a book calls the bird rare is filled like any other: rare is not missing. So Europe is filled whole",
+       "on": [
+        "range5"
+       ]
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "only a summer-visitor to the British Islands",
+       "to": "only a summer-visitor to the British Islands"
+      }
+     },
+     {
+      "area": [
+       "TUR",
+       "IRN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range6",
+       "from": "plentiful in Asia Minor, Palestine and Persia",
+       "to": "plentiful in Asia Minor, Palestine and Persia"
+      }
+     },
+     {
+      "area": [
+       "su-PMD",
+       "su-ESC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "nest2",
+       "from": "occurs in Madeira and its islets",
+       "to": "the Canaries"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range5",
+       "from": "has been obtained at Quickiock in Lapland",
+       "to": "has been obtained at Quickiock in Lapland"
+      },
+      "why": "one place where a bird was once got, and no area of the map’s set has the name Lapland"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range6",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "an old name of a region, not of one land with today’s borders; the map draws lands of today, so the book’s Palestine is not drawn"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range6",
+       "from": "has been obtained as far east as Yarkand",
+       "to": "has been obtained as far east as Yarkand"
+      },
+      "why": "a limit (“as far east as”), and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range7",
+       "from": "Its migrations extend to",
+       "to": "the highlands of Abyssinia"
+      },
+      "why": "limits (“extend to”): a line of latitude in a sea and the high ground of a land tell how far the book has its migrations go"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, also north of the Baltic, where the book calls the bird rare. For the British Islands the United Kingdom is listed; Ireland keeps the fill of Europe. Turkey and Iran are filled for the book’s “Asia Minor” and “Persia”. The book’s Northern Africa and Egypt lie in the Northern Africa that is filled for Wikipedia’s words. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range5",
+     "range6",
+     "nest2",
+     "range1",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-northern-africa",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "north Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for Northern Africa, marked “Breeds” for words of Wikipedia’s. Europe is filled whole, as a continent; no source of this page names Iceland or the Faroe Islands for the bird. Of the Middle East, named in the first line below, only Turkey and Iran are filled, and Russia has no fill of its own. The winter lands south of the Sahara are not filled: the article names no land there, the book only how far the migrations reach.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range covers the Middle East and the greater part of Europe, with Turkey and the north of Africa. Northern Scandinavia and Russia are lands where it is rare.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The area where it breeds is wide and takes in north Africa. It migrates: winter is spent south of the Sahara, in the northern part of sub-Saharan Africa.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Few migrants come later. It is rarely seen in Northern Europe until April is ending, and in September it heads back south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1899 book calls it only a summer visitor to the British Islands, reaching the southern districts about the end of April or early in May.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "United Kingdom, from 1994 on",
+        "stat": {
+         "id": "fall-uk",
+         "fig": "93",
+         "unit": "%",
+         "as": "93%",
+         "on": [
+          "wp:Status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Across Europe, 1980 to 2013",
+        "other": true,
+        "stat": {
+         "id": "fall-eu",
+         "fig": "78",
+         "unit": "%",
+         "as": "78%",
+         "on": [
+          "wp:Status/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "How far the numbers of turtle doves fell."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Groups that work for nature name two main causes of the fall in Europe: farming has changed, leaving fewer weed seeds and shoots to eat, and the doves are shot in countries round the Mediterranean.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "A study of 2001, which the European Commission cites, has two to four million turtle doves shot each year in six countries, among them France, Italy, Spain and Malta.",
+      "on": [
+       "wp:Status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "In 2021 a temporary stop to hunting was advised by the European Commission; it was enforced in France, Spain and Portugal. From 2021 to 2025 the doves breeding in western Europe grew in number by about 47%.",
+      "on": [
+       "wp:Status/p4/s1",
+       "wp:Status/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The song of the twelve Christmas days has turtle doves in it: they are the gift on the second day, and on the days after it.",
+      "on": [
+       "wp:In_culture/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "For people the turtle dove stands for devoted love.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Perhaps that comes from the Bible, from its mournful voice, and from the strong bonds that pairs form.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Carl Linnaeus, who formally described this dove in 1758, gave “India” as its place. That was an error, and England has been named instead.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Linnaeus coined the name Columba turtur for it: he put it in the genus Columba, alongside every other pigeon.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it stands in the genus Streptopelia, set up in 1855 by Charles Lucien Bonaparte, an ornithologist from France. The name is put together from old Greek words for “collar” and “dove”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Old English took the word from Latin: turtla for a male turtle dove, turtle for a female.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Turtle-Dove” and gives the scientific name Túrtur commúnis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book has its migrations reach about 12° north in the Red Sea, and the highlands of Abyssinia.",
+   "on": [
+    "range7"
+   ],
+   "why": "the page ran long; “About this map” shows these words of the book, and Abyssinia is a name the page cannot explain"
+  },
+  {
+   "say": "An 1899 book: rare north of the Baltic, generally spread through the rest of Europe, and especially abundant in the south at migration time.",
+   "on": [
+    "range5"
+   ],
+   "why": "the map’s legend shows these words of the book, and the page ran long"
+  },
+  {
+   "say": "In Latin, turtur means a turtle dove.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the lead says where the word comes from; the page ran long"
+  },
+  {
+   "say": "As it flies away, look at the tail: wedge-shaped, dark in the middle, white at the edges and tips.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the neck patch is the mark a child looks for"
+  },
+  {
+   "say": "Further east, in the breeding lands of central and eastern Europe, hunting went on, on a smaller scale, and numbers kept falling.",
+   "on": [
+    "wp:Status/p4/s3"
+   ],
+   "why": "the page ran long; the line keeps to what the pause in hunting did in the west"
+  },
+  {
+   "say": "A young bird is duller and browner, with brown legs, and its neck has no black-and-white patch.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "Size and look has four tiles already; the adult’s marks are the ones a child looks for"
+  },
+  {
+   "say": "As it stoops to drink it lifts its spread tail; seen from below, the tail then shows a blackish chevron on white.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long, and a chevron needs explaining"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as 1·2 by ·9 in.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the packet gives no metric number for it, and the line on the eggs is full"
+  },
+  {
+   "say": "An 1899 book: the male’s mantle feathers are chiefly cinnamon-brown with dark centres, the throat and breast pale vinaceous, the tail feathers broadly tipped with white.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s colours stand on the face; from the book the page takes the neck patch"
+  },
+  {
+   "say": "A few have strayed to North America, where they are rare vagrants: Massachusetts, Florida, and Saint Pierre and Miquelon each have a record.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "stray birds, which the map does not fill; Range has its three lines"
+  },
+  {
+   "say": "Environmentalists single out spring hunting in Malta, the one country of the EU allowed to shoot the birds on their way to the breeding grounds.",
+   "on": [
+    "wp:Status/p2/s3"
+   ],
+   "why": "needs the EU’s rules explained; not for a child of ten"
+  },
+  {
+   "say": "A study of 2007 lists four possible threats: loss of habitat, droughts and a changing climate, hunting, and the collared dove as a rival.",
+   "on": [
+    "wp:Status/p3/s1"
+   ],
+   "why": "a list with a weight for each item; Conservation has four tiles"
+  },
+  {
+   "say": "Britain’s trust for ornithology, the BTO, names a parasite disease, trichomonosis, as a further threat.",
+   "on": [
+    "wp:Status/p3/s2"
+   ],
+   "why": "Conservation has four tiles, and the word needs explaining"
+  },
+  {
+   "say": "In April 2025 hunting on the western route was allowed again, with a cap on how many birds may be taken.",
+   "on": [
+    "wp:Status/p5/s1"
+   ],
+   "why": "a detail of rules; the page says how the numbers answered the pause"
+  },
+  {
+   "say": "The Romans’ goddess of good faith and trust, Fides, had the turtle dove as one of her emblems.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about people’s beliefs; the love emblem says as much for a child"
+  },
+  {
+   "say": "A poem of Shakespeare’s about a phoenix and a “turtle” means the turtle dove.",
+   "on": [
+    "wp:In_culture/p2/s5"
+   ],
+   "why": "the poem’s title is five words of the article’s; three fun facts stand already"
+  },
+  {
+   "say": "Turtur also serves as the genus name of some doves of tropical Africa, which are less closely related.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "the page ran long; Its names has four tiles"
+  },
+  {
+   "say": "Four subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the article’s list of them is not among its sentences, and the word needs explaining"
+  },
+  {
+   "say": "Wikidata: the bird is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 26–28 cm, the 1899 book 11·25 inches, which is 28.6 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”. The book’s “wing 6·8 in.” is the folded wing, not the spread wings, and is not shown.",
+  "The wingspan: Wikipedia’s 47–53 cm stands alone. Wikidata’s 50 cm (its source is the BTO’s BirdFacts) lies inside it and is not shown; the card prints 51.",
+  "The weight: Wikipedia’s 100–156 g stands alone. Wikidata’s 136 gram (marked “adult weight”) lies inside it and is not shown; its 8.2 gram is marked “birth weight” and is not shown.",
+  "The clutch: the article has no sentence on eggs or nest. The 1899 book’s “2 eggs” stands as the figure. Wikidata’s “litter size” of 2 (from a paper on clutch sizes) agrees and is not shown: the page ran long.",
+  "Days on the eggs: Wikidata’s 15 days (its source: the BTO, Britain’s trust for ornithology) is the figure; the 1899 book says about a fortnight, in the line under it. They nearly agree.",
+  "The flight: the article denies that the bird is especially fast, the 1899 book calls its flight rapid. Both are shown, the book’s in the small line.",
+  "The neck patch: the article speaks of black and white stripes, the 1899 book of black feathers tipped with white. Both are shown; they describe one thing.",
+  "Wikidata’s “endemic to: Baisipali Wildlife Sanctuary” is plainly at odds with every other source (a bird of Europe, Asia and Africa) and is not shown. Its range map image is a file of someone else’s and has no source.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. The article’s first sentence calls the bird threatened or vulnerable, and its part on status says only that the global status is red-listed; neither names a year.",
+  "The map, Europe: the book’s words (rare north of the Baltic, generally distributed through the rest) fill the continent whole, by the row “Throughout Europe” of the rulings of 7 Dec 2026 and the row that a land the book calls rare is filled. A first reader doubted the fill for the lands north of the Baltic; the legend now carries a small line that names the ruling. The set’s Europe holds Iceland, the Faroe Islands, and with Norway Svalbard and Jan Mayen, which no source names. A reader of the line under the map is not given what the set’s Europe holds and could not check that these are filled; the line now says only that Europe is filled whole as a continent and that no source names Iceland or the Faroe Islands for the bird. Russia is filled in its European part alone, as a part of that Europe; the line says that Russia has no fill of its own.",
+  "The map, the British Islands: the book’s “only a summer-visitor” lists the United Kingdom under “Lives”, with the season in the legend’s words (the row of the summer visitor to Italy). A reader would not take the words for Ireland, which the book does not name by itself; Ireland keeps the fill of Europe. Both lie inside the filled Europe, so the fill changes no colour.",
+  "The map, Turkey and Iran: filled for the book’s “Asia Minor” and “Persia”, where the book has the bird plentiful at the periods of migration; the article names Turkey and the Middle East for the range. “Palestine”, in the same words, is not drawn (the ruling’s row).",
+  "The map, Africa: Madeira and the Canaries are filled as “Lives” for the book’s “occurs”. Northern Africa is filled as “Breeds” for the article’s words; a first reader doubted the book’s “Northern Africa” for every land of the set’s area, which holds Sudan and Western Sahara. The book’s Egypt (“even breeding”) has no fill of its own, since a fill of Wikipedia’s may not paint over a book’s fill inside it. The winter lands are not filled: the article names only Africa south of the Sahara, a part too small beside the continent, and the book’s Abyssinia and Red Sea are limits.",
+  "The book’s other dove of Egypt, named in the passage by an old scientific name, is left out: no ground in the packet explains the name.",
+  "The lead: the song and the name are taken as what the bird is known for; that it stands for devoted love is among the fun facts, and its fall in numbers under Conservation."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "says only that the global status is red-listed: it names no category and no year"
+  },
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "calls the bird threatened or vulnerable: vulnerable is Wikidata’s status, threatened the wider word for it; no year"
+  }
+ ]
+}

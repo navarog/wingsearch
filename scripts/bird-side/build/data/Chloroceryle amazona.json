@@ -1,0 +1,541 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chloroceryle amazona",
+ "common": "Amazon Kingfisher",
+ "card": {
+  "id": 599,
+  "common": "Amazon Kingfisher",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 51,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds dive for fish and crustaceans, then take them back to their perch to eat them.",
+  "power": "Reset the birdfeeder. Cache all [fish] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     1
+    ],
+    [
+     57,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "262. CERYLE AMAZONA (Lath.). (AMAZONIAN KINGFISHER.)",
+     "text": "262. CERYLE AMAZONA (Lath.). (AMAZONIAN KINGFISHER.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Amazonian Kingfisher”, Ceryle amazona: the card’s Amazon Kingfisher under its older genus",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     7
+    ],
+    [
+     57,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "Description. — Above dark green, with a white neck-band: beneath white, with a broad chestnut pectoral band; flanks striped with green; under surface of wings white; tail beneath slaty, with white bars on the inner webs: whole length ll'O inches, wing 5'3, tail 3'4.",
+     "text": "Description.—Above dark green, with a white neck-band: beneath white, with a broad chestnut pectoral band; flanks striped with green; under surface of wings white; tail beneath slaty, with white bars on the inner webs: whole length 11·0 inches, wing 5·3, tail 3·4.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "length ll'O inches",
+       "scan": "length 11·0 inches"
+      },
+      {
+       "text_layer": "wing 5'3",
+       "scan": "wing 5·3"
+      },
+      {
+       "text_layer": "tail 3'4",
+       "scan": "tail 3·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     15
+    ],
+    [
+     57,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "These canals are in places bordered with brushwood and trees, and are tolerably deep, with a swiftly flowing current, and abound in small fishes, so that this bird seems to prefer them as hunting-grounds to the rocky river-bed.",
+     "text": "These canals are in places bordered with brushwood and trees, and are tolerably deep, with a swiftly flowing current, and abound in small fishes, so that this bird seems to prefer them as hunting-grounds to the rocky river-bed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     22
+    ],
+    [
+     57,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "C. amazona is also found as far south as Buenos Ay res, where I have always seen them singly or in pairs.",
+     "text": "C. amazona is also found as far south as Buenos Ayres, where I have always seen them singly or in pairs.",
+     "differences": [
+      {
+       "text_layer": "Buenos Ay res",
+       "scan": "Buenos Ayres"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     23
+    ],
+    [
+     57,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "Its usual cry is exceedingly loud, hard, and abrupt, and so rapidly reiterated as to give it a sound resembling that of a policeman's rattle.",
+     "text": "Its usual cry is exceedingly loud, hard, and abrupt, and so rapidly reiterated as to give it a sound resembling that of a policeman’s rattle.",
+     "differences": [
+      {
+       "text_layer": "policeman's",
+       "scan": "policeman’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     25
+    ],
+    [
+     57,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "But this is not its only language, and I was greatly surprised one day at hearing one warbling long clear notes, somewhat flute-like in quality, as it flew from tree to tree along the borders of a stream.",
+     "text": "But this is not its only language, and I was greatly surprised one day at hearing one warbling long clear notes, somewhat flute-like in quality, as it flew from tree to tree along the borders of a stream.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     28
+    ],
+    [
+     57,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "It seems very strange that there should be a melodious Kingfisher; but Mr. Barrows also heard the allied Ceryle americana sing",
+     "text": "It seems very strange that there should be a melodious Kingfisher; but Mr. Barrows also heard the allied Ceryle americana sing",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     30
+    ],
+    [
+     57,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "My belief is, that the birds of this group possess a singing faculty, but very rarely exercise it; with C. americana I am well acquainted, yet I never heard it utter any note except its hard, rattling cry, resembling that of C. amazona, but less powerful.",
+     "text": "My belief is, that the birds of this group possess a singing faculty, but very rarely exercise it; with C. americana I am well acquainted, yet I never heard it utter any note except its hard, rattling cry, resembling that of C. amazona, but less powerful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     12
+    ],
+    [
+     57,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "South America.",
+     "text": "South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     13
+    ],
+    [
+     57,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "This Kingfisher was found by White at Cosquin, where it is usually met with along the acequias, or canals made for the purpose of irrigating the cultivated lands.",
+     "text": "This Kingfisher was found by White at Cosquin, where it is usually met with along the acequias, or canals made for the purpose of irrigating the cultivated lands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 57,
+   "page": "27",
+   "lines": [
+    [
+     57,
+     10
+    ],
+    [
+     57,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 57,
+     "page": "27",
+     "text_layer": "Female without the red pectoral band, which is incompletely replaced by dark green.",
+     "text": "Female without the red pectoral band, which is incompletely replaced by dark green.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n56/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "food1",
+     "voice1",
+     "voice2",
+     "voice3",
+     "voice4",
+     "voice5",
+     "range1",
+     "habitat2",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 57,
+   "parts": [
+    [
+     "Nomencl p. 103;",
+     "Sharpe, Man."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "food1",
+  "voice1",
+  "voice2",
+  "voice3",
+  "voice4",
+  "voice5",
+  "range1",
+  "habitat2",
+  "look2"
+ ]
+}

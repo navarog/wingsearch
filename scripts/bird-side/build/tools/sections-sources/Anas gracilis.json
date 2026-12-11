@@ -1,0 +1,26 @@
+{
+ "bird": "Anas gracilis",
+ "files": {
+  "sections/wikipedia/Grey_teal.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey_teal",
+   "fetched": "2026-12-07T15:13:16Z",
+   "bytes": 256856,
+   "sha256": "37158bf92afe5140d898a12b8624b2c8a251146296dc0405d5286790a68fc0d3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q783125.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q783125.json",
+   "fetched": "2026-12-05T03:02:28Z",
+   "bytes": 134517,
+   "sha256": "0e1d908077ac6b750a8a939e4a7f098c48b290c9d0561d19f5f3e21f05f31958",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q783125.html": {
+   "url": "https://www.wikidata.org/wiki/Q783125",
+   "fetched": "2026-12-07T15:13:27Z",
+   "bytes": 490335,
+   "sha256": "a384b5af4234dec797cbef52bc1fea66acd2180849eb8d769ca260c8bb51b55e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

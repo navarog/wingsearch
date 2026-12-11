@@ -1,0 +1,1032 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Vultur gryphus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few birds that fly are as big as the Andean condor. It is generally counted as the biggest bird of prey on Earth.",
+   "key_sha256": "a12d7d0ffe12a155386fc5c2922d0bf4352c83625612982212e05fb7e8415178",
+   "note": "The grounds say \"one of the […]\". The line keeps the hedge \"generally\" and says nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 100–130 cm",
+   "key_sha256": "76b02013e5bf79480cd6910f857b0f076b23eb41c7534740960bd1c51566df73",
+   "note": "The grounds say \"overall length ... can range from […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, on average: about 283 cm",
+   "key_sha256": "d343bb0e7db01586382b7e719ab6f7c64fb9c20040c002245872d1a34bb6f3ff",
+   "note": "The grounds say \"The mean wingspan […]\". The line keeps both the average and the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flaps to get off the ground. Once it is fairly high it flaps very rarely and lets thermals, warm rising air, hold it up.",
+   "key_sha256": "c963c31c59144bab4087c2fe01f738ad1598d728a919d8b820ed4904f7fc2704",
+   "note": "The grounds say \"flaps its wings […]\". \"Fairly high\" is a plain wording of \"moderate elevation\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3",
+    "wp:Ecology_and_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Darwin wrote that for half an hour he kept his eyes on condors and never saw a wing flap.",
+   "key_sha256": "aa35b66770615cc3eb529d29f73e00e0fb3bd1da6aa8d468bf906f1842ce8cf5",
+   "note": "The grounds say Darwin \"mentioned watching […], which carries \"wrote\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "flap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying time spent flapping: 1%",
+   "key_sha256": "fdf7be4c81e20126c3783b00fce50d62c908fd449a17b3ec5d0b5c6d7212623d",
+   "note": "The grounds say \"flaps its wings […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "spanmax",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Widest wingspan: 3.3 m",
+   "key_sha256": "6bd352d2a48effd760f78718cec6d5dc49b598e299a22028b6f1143db2e8b97d",
+   "note": "The grounds say \"a maximum wingspan […]\". The line's \"Widest wingspan\" matches the maximum.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "wmale",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 12.5 kg",
+   "key_sha256": "35be26d18ad2dbfbae4ec1da885c5df05d7115d1b7018a9f05f472a15f5c578d",
+   "note": "The grounds say \"males averaging ... at 12.5 kg\". The \"about\" in the source hedges only the one-kilogram difference, not the 12.5 kg figure.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "wfemale",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 10.1 kg",
+   "key_sha256": "9eef1563f777cdacfd5d2cbf547fc71dd50b072f4e9228a50c576af9f3f999be",
+   "note": "The grounds say \"the females two […]\", given as part of the averages.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female condor is not as big as a male. Among birds of prey that is an exception to the rule.",
+   "key_sha256": "fdf62054358476034c245c97890a2b611db959546cf65dcfab07e13e08bbd88a",
+   "note": "The grounds say \"The female condor […]\", which carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown condor is black, with a white ruff of feathers round the base of its neck and big white bands on its wings, which show most on a male.",
+   "key_sha256": "30a3274b4237ced0e285b29e466eda7d57fa6936745784af303afc75c4f34fc0",
+   "note": "The grounds say the adult plumage […]'. 'Show most on a male' fairly renders 'especially in the male'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes glossy black plumage, a white neck-ruff, and a bare head and neck.",
+   "key_sha256": "1e1fabea736e0e9f7c51eeebf35c5fb0f9c8394cf82bfd8170e77b1f923cbdce",
+   "note": "The book gives 'General plumage glossy black … neck-ruff white; head, neck, and centre of chest bare', and the source and year 1888–89 match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it lives: up to 5,000 m",
+   "key_sha256": "6c04e56c8765a448f546bd7495a4c532f71f6ebcbcdab32b739fbbb1f23613d0",
+   "note": "The sentence gives 'open grasslands and […]'. The number, the unit and the 'up to' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is mainly open grassland and high mountain country.",
+   "key_sha256": "e0d4f68d64302d075d90a6905d8cf5c1f42b4351c17e1c6cfb97b67157f0e163",
+   "note": "'Its habitat is […]' is matched, with the hedge 'mainly' kept and 'alpine areas' given plainly as high mountain country.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a journey to a river inland on which condors were commonly seen wherever the rocks were high and steep.",
+   "key_sha256": "d4dcada10f8c42966a43f3cd6a4f15b31ee26472ba0f2a576ae3fffc966180d0",
+   "note": "The book says 'excursion to the Sengel river in the interior, the Condor was commonly observed throughout the journey wherever the rocks were high and steep', which the line follows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The writer of that account had seen only one condor: it was flying above the sea-shore.",
+   "key_sha256": "c4908d3ddbea2b7b6e82bd7cb980a19b5f4e922d9781da8eb81dd87b79ba3ee9",
+   "note": "'My own experience … is restricted to seeing one individual, flying above the sea-shore' is the book writer's own, while the Sengel journey was 'his' excursion, another man's, on which condors were 'commonly observed'. Calling the one-bird writer 'the writer of that account' can be read as pinning it on the man who saw many.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The condor is a scavenger. Its main food is carrion: the bodies of dead animals.",
+   "key_sha256": "b7eea7d5e9d07c9d884924a9cc79bd9dd822e6355b577dac7d49f5b744770015",
+   "note": "The grounds say 'a scavenger, feeding […]', and the line keeps 'main'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inland it prefers large carcasses. Left to nature it eats the largest it can find: deer, armadillos, guanacos, llamas, alpacas and rheas can be among them.",
+   "key_sha256": "fe520c263a3009d0c81c1aa829d633041db1e5000f7bedd08b58f7d58f37a48e",
+   "note": "'In inland areas […]' and 'Naturally, they feed […], alpacas, rheas, guanacos, deer and armadillos' carry the line, with the 'can' kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today most condors that live inland feed largely on domestic animals such as sheep, goats, horses and cattle.",
+   "key_sha256": "649c4088aada254189ae3fd7fc2f05b1f767378b93627a48461a7842a66817b9",
+   "note": "The grounds say 'most inland condors […] … such as cattle, horses … sheep … goats'. 'Most', 'largely' and 'now' are kept, and the examples are from the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 passes on a report that when colonists hunt near the sea-coast, the condor is the first of the scavenging birds to turn up once game has been killed.",
+   "key_sha256": "a46f55bc83fb83523231577185f535a52f18a7b257a123cbf1da50afa213f8b8",
+   "note": "The book has 'Durnford … tells us that when the colonists are hunting in the neighbourhood of the sea-coast the Condor is the first of the bird-scavengers to make its appearance after game has been killed', so 'passes on a report' fits.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1–2 eggs",
+   "key_sha256": "5a0d2282c441862e4aba099b1d3183019e170929534ffaf8146c493b78e7d1b1",
+   "note": "\"One or two […]\" carries \"usually 1–2 eggs\", and the hedge is kept.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "clutch2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch Another sentence of the article has:: 1 egg",
+   "key_sha256": "aea8aa461311845d17c558335cf9ead00c91bdfefdd17c662215e715b4ff18a1",
+   "note": "\"It deposits one […]\" carries the figure 1 egg. But the sentence does not say \"clutch\", and the page's name for the figure is garbled (\"Eggs in a clutch Another sentence of the article has::\"), so it is unclear what the row claims.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: 54–58 days",
+   "key_sha256": "0fa35c9877503f51380f0620efd7163a6fa8af0522d3a9e48676f8632af5a61a",
+   "note": "\"hatches after 54 […]\" matches 54–58 days.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is bluish-white and weighs about 280 g. Both parents sit on it.",
+   "key_sha256": "47a4f2eeaeb75d266e4a02f90e2311dc71582bb7cbadfc032288dd8726f8e853",
+   "note": "\"one bluish-white […]\" and \"incubation by both parents\" carry both sentences, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is no more than a few sticks set round the eggs, on a rock ledge that is hard to reach.",
+   "key_sha256": "3d1ad2f3f13681d9b9d98f5fd8fcc78bad01a0755dc33515adaa8ac45c1c4922",
+   "note": "\"consists of a […]\" is plainly restated.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of several pairs seen nesting on 16 November; nobody could get to the nests.",
+   "key_sha256": "4ce426893c479b4af3c7b46c8b8c64036e60dae85ae688e8008a099eb0a55f43",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89: \"Several pairs were noticed nesting on Nov. 16th, but the nests could not be reached.\" The kind of source and the years are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Condors breed about every second year. The young can fly after six months, yet they stay with their parents until the age of two.",
+   "key_sha256": "1a6221e3a66d33b94b92ce4da64337a9051ed41b9b27c72fab18220a8946c1d4",
+   "note": "\"Breeding occurs about […]\" and \"able to fly […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It soars on wings held level, with the tips of its primary feathers turned upwards.",
+   "key_sha256": "24a7de1171cd42ae7ddf852081933fecef0ae1778de94a4837f58197fd5dffd5",
+   "note": "\"wings held horizontally […]\" matches.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "daily",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often travelled in a day: over 200 km",
+   "key_sha256": "a92b0e7255fa970bc7051052fefe99f986347b12850b00f474632e7fb956ffe8",
+   "note": "\"often traveling more […]\" keeps \"often\" and \"more than\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To find a carcass it uses its eyes, or it goes after other scavengers. Among the scavengers of its range the condor always comes out on top.",
+   "key_sha256": "51706b6ec0b53ab0c8a3aa5b4e171b42515d628df564dd3d4e1d8e690945885d",
+   "note": "\"by spotting it […]\" and \"the condor is […]\" carry \"uses its eyes\" and \"always comes out on top\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina is filled whole for the book’s “La Plata”, where the book names only ranges of mountains. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "b339ea7817dc4888baa382eab64cf726c174d84977bb5b13e875116b7e8937c9",
+   "note": "The La Plata phrase is indeed only \"adjacent ranges in La Plata\". But \"where the book names only ranges of mountains\" can be read as covering Argentina as a whole, and the book also names non-mountain Argentine places where it met the bird: the sea-coast at Ninfas Point in Chupat and the sea-shore south of the Rio Negro.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its range begins in the north, in Colombia and Venezuela, and there the bird is extremely rare. It then follows the Andes southwards through Bolivia, Chile, Ecuador, Peru and the west of Argentina, as far as Tierra del Fuego.",
+   "key_sha256": "88dcf07e5a4162d7bbb28d5ce869456c1f957cc36fa75704838ed84acbd32b20",
+   "note": "\"its present range […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it ranges to lowlands in the east of Bolivia, the north of Peru and the south-west of Brazil.",
+   "key_sha256": "1fca1db220189cde30e93024bbfb6d43bbb760f98b1faed7893342c4b6849330",
+   "note": "\"It occasionally ranges […]\"; \"now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "in 2020 the bird was moved from Near Threatened to Vulnerable.",
+   "key_sha256": "8594beb300673863ed496a16a64d933b587699838de307fd47f106c21a5bfecd",
+   "note": "\"its status was […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "left",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Condors left: about 10,000 birds",
+   "key_sha256": "b20bc48ed149581c78261a9121b5975357b09a860de09a2fa2424efad48a6797",
+   "note": "\"only about 10,000 […]\": the number and the hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its dangers: the loss of land it needs for finding food, poisoning by lead from carcasses of animals that hunters killed, and persecution.",
+   "key_sha256": "0891886431803056cf46c3fbb888fcd04d1572ac33f159bebf352731cbb51f87",
+   "note": "\"loss of habitat […]\" and \"secondary poisoning from […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4",
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Condors hatched in zoos have been set free in Argentina, Colombia and Venezuela to strengthen the wild populations. The first went free in 1989.",
+   "key_sha256": "065fb0252f57a0d12c0d566c98ac35c35c324b05514ab03eb7030edff6dcdf1a",
+   "note": "\"release birds hatched […]\" and \"The first captive […]\". Leaving out \"North American\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s8",
+    "wp:Conservation_status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Glove puppets shaped like adult condors are used to feed the chicks, so that the young birds do not grow up trusting people.",
+   "key_sha256": "103fe713dc2240edea7df5ff69e58a5e40ffc3198f55b172f60a51eb8146aeb7",
+   "note": "\"chicks are fed […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male condor nicknamed Thaao lived in a zoo. Captive-born in 1930, he died in 2010 aged 79: the greatest age ever proved for any bird.",
+   "key_sha256": "1a6260b05b314475e4053f47d063a029b697291b4a4d24910698915aa0f66941",
+   "note": "\"a male, nicknamed […]\" and \"the greatest verified […]\".",
+   "rests_on": [
+    "wp:Longevity/p1/s7",
+    "wp:Longevity/p1/s8",
+    "wp:Longevity/p1/s9"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild condor often eats nothing for a few days. Then it stuffs itself, sometimes so full that it cannot get off the ground.",
+   "key_sha256": "bb23ec54b5e52334188a309140d89f9e02ef0be25818fbe8e8182444aed63a4c",
+   "note": "\"often going for […]\"; the hedges \"often\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study found that condors apparently take over pumas’ kills as a matter of routine. The pumas, it seems, have been driven to kill more often to make up for their losses.",
+   "key_sha256": "434dceb759f8944d9bb56dc48c54b350bdd69b34476eeef047436ae75e3debb7",
+   "note": "The grounds say \"apparently by routinely […]\". \"Apparently\" and \"it seems\" keep the source's hedges, and leaving out Patagonia is allowed.",
+   "rests_on": [
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kuntur is a Quechua word, and “condor” was made from it.",
+   "key_sha256": "e73d9769301179e094e4713c95f91ed67050df0502f8a88d0b2cef96c0437025",
+   "note": "\"The word condor […].\"",
+   "rests_on": [
+    "wp:Etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it the Great Condor.",
+   "key_sha256": "9976efecaed392b1101bdcdadc2af1f54975bb450c1dab06781b83254ca7d90c",
+   "note": "The 1888–89 Argentine Ornithology gives \"SARCORHAMPHUS GRYPHUS (Linn.). (GREAT CONDOR.)\", so the year and the kind of source match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four countries have made it their national bird: Ecuador, Colombia, Chile and Bolivia.",
+   "key_sha256": "20dac898d7aa21d3c63c93a8b72b8ae7e661f231a5eaab0d40283e56b4ec9cc5",
+   "note": "\"It is the […].\" The same four countries, in another order.",
+   "rests_on": [
+    "wp:Role_in_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s figure, 38 inches in its own measure, lies a little under the article’s 100–130 cm.",
+   "key_sha256": "c0a5cd6f0bdfb4faae2459850343d0551a0fd0555d7d88513df99325ff522ebd",
+   "note": "The book gives \"length 38·0 inches\", which is 96.5 cm and a little under the article's \"100–130 cm\"; both figures are the overall length.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Andes of South America”, and the map does not draw it: a range of mountains; the book names the continent only to say where those mountains lie.",
+   "key_sha256": "f0997b3ed3dc508785a86b79cd44cc9c475b97495aef0fccc2b6477be091a660",
+   "note": "The book's \"Andes of South America\" names a mountain range, and \"South America\" only says where that range lies.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the territory of Chupat, Durnford met with it at Ninfas Point”, and the map does not draw it: a territory under the name the book gives it, and one point in it; the map marks no such place.",
+   "key_sha256": "e884508523fec8ca9a49d17802bf3a1acad142dfd3b01302b1584eb1d07a4948",
+   "note": "The book's \"In the territory of Chupat, Durnford met with it at Ninfas Point\" names a territory under the book's own spelling and one point in it, and neither is drawn on the map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the Sengel river in the interior”, and the map does not draw it: a river, and a direction (“in the interior”).",
+   "key_sha256": "95c270a590e3d7a9a14117b0c3fc899ccb838f85da6dfa5cdded6b20fdbb7043",
+   "note": "The book's \"excursion to the Sengel river in the interior\" names a river and a direction, not an area the map can fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “above the sea-shore, south of the Rio Negro”, and the map does not draw it: a shore told only by a direction from a river (“south of”).",
+   "key_sha256": "a8cf73aab98c30fe0cf3aeaa9ed261b5837bf64e096bf7231a15d90aa21541c0",
+   "note": "The book's \"flying above the sea-shore, south of the Rio Negro\" places a shore only by a direction from a river.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina is filled from a book of 1888–89; the six other lands for a sentence of Wikipedia’s. Argentina is painted whole, though the first line below names only its west. Colombia and Venezuela are filled although the bird is extremely rare there. Brazil is not filled: the bird ranges only now and then to lowlands of its south-west. Not marked by themselves: the Andes, which are mountains; Tierra del Fuego; and the book’s other places, a territory it calls “Chupat”, a river and a sea-shore south of another river.",
+   "key_sha256": "610ffb549d7632ce49f0fa05257edf0090fada6262de5b63414e25ef555e7f5a",
+   "note": "Argentina is filled from the book's \"adjacent ranges in La Plata\", which names ranges and not \"its west\"; only the Wikipedia line says \"western Argentina\". So it is unclear which \"first line below\" is meant and whether it is right. The rest holds: the other six lands are filled from the Wikipedia sentence, Colombia and Venezuela are \"extremely rare\", and Brazil's lowlands are reached only \"occasionally\".",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “adjacent ranges in La Plata”. The legend’s word rests on: “the Condor was commonly observed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0b19a05f4b063c151cea47905eaa4efeb15a1a0645b574ebe079e17735d05269",
+   "note": "The book's words \"adjacent ranges in La Plata\" name mountain ranges, and \"La Plata\" may mean the wider Plata region rather than Argentina alone. The book is a catalogue of the Argentine Republic, so Argentina is probably meant, and the book's words would then cover only part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela” and “Colombia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela and Colombia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "cbe9ac1abd833adfa19c8b4147b4676c8efff83d6398c06062620968252ec4d1",
+   "note": "\"its present range […]\" says the bird lives in both lands, though rarely.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ecuador”, “Peru” and “Chile” are filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador, Peru, and Chile”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bb4e8abea1f9abee4c324568d28092a429a50bbe20c273332f40597525c78b09",
+   "note": "\"continues south along […]\" names these lands as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7caf3f0dfa95329ecd8cdae144e48967f93c00f4bb45f9cf9539ba1b2114dcdb",
+   "note": "\"through Bolivia\" names Bolivia as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b26438c14b904683de71e2bd2951c27c8bada814beab20e27e5119b3991be17f",
+   "note": "\"considered vulnerable by […]\" is the same status and gives no newer year.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0e1f2acc2dbe5d441878f3e76cfad4b12fc7359812012438fc367b5df24c9517",
+   "note": "The IUCN status is \"vulnerable\". The Peruvian Conservation Organization is not the Red List, and no newer year is given.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7f9a4c95c014edc0b02f4d02143dbfb7c9c1dc1fd1d468bb0844a4b2417b141d",
+   "note": "The sentence speaks only of the \"United States […]\" of 1970, which is not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in a book of 1888–89",
+   "key_sha256": "5dfe1403265881861f4481d959693bfb572532d90d27862d4ba79fd04c481a3e",
+   "note": "\"length 38·0 inches\" from the 1888–89 book is about 96.5 cm, so the row's name fits what stands under it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Measured with flight recorders.",
+   "key_sha256": "a338409c75caa38b1d5228c85d610d03a5d2f6dbffcd53699ffb2fc37809c80d",
+   "note": "\"Flight recorders have […]\" carries the line.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A giant that soars",
+   "key_sha256": "e7db754767ba26d58765b406c47db0a58753db90332118028a2fb60856e85605",
+   "note": "\"one of the […]\" and \"largest bird of prey\" carry \"giant\". \"soaring near rock cliffs\" and \"relying on thermals\" carry \"soars\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s8",
+    "wp:Ecology_and_behavior/p1/s3",
+    "wp:Ecology_and_behavior/p1/s6",
+    "wp:Ecology_and_behavior/p1/s4",
+    "wp:Ecology_and_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1e80004b92a76a04738a9a4b71050fafb1001d622c97ed3d3abca159a37169e3",
+   "note": "The title covers what stands under it: the maximum wingspan of […], the male and female mean weights, the female being smaller than the male, and the black plumage with a white ruff and wing bands. Each is size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s4",
+    "wp:Description/p3/s6",
+    "wp:Description/p2/s1",
+    "wp:lead/p2/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The words lead into what the card prints, \"nest: ground\", and claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its head and neck have next to no feathers. The dull red skin may flush, changing colour with the mood the bird is in.",
+   "key_sha256": "0812934626a55cfbe828eb3b0f090f28fc4b96f82ed79e2123dce24ddb4a1122",
+   "note": "The line keeps the source's 'nearly featherless', 'dull red' and the hedge 'may flush … in response to […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Whoever wrote the book’s account had seen only one condor personally: it was flying above the sea-shore.",
+   "key_sha256": "ddcf834964d37084cec1e8b5a94ad088a35f7a5a0e489f6e9f27d5a4b07abc2a",
+   "note": "'My own experience of the Condor is restricted to seeing one individual, flying above the sea-shore' carries the line. It only leaves out 'south of the Rio Negro'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "By the sea their food is mainly the bodies of sea mammals washed up on the beach.",
+   "key_sha256": "210ad7254a66d24f672b03db9472ebe2d11f4c5503b9333c51c4bed634d947a9",
+   "note": "'For condors who […]' carries the line, and it keeps 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "clutch2",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch Another sentence has it lay:: 1 egg",
+   "key_sha256": "7134e0074d962b1e64ecd423fe3454456043d23b5ef1e3f1952d74ee5d6b0e9b",
+   "note": "'It deposits one […]' carries 1 egg. The name 'Another sentence has it lay:' points to a sentence or a disagreement that the grounds do not show, and its run-together form is unclear.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina is filled whole, though the sentence names only its west.",
+   "key_sha256": "4392caa3e64dcdac0caff9974467a236e6359464e6cb42b40e033a48e97633f9",
+   "note": "The sentence says 'western Argentina', and the map's legend fills 'Argentina' whole, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives its home as the Andes, and ranges of mountains next to them in what the book calls “La Plata”.",
+   "key_sha256": "8107e6279997ae283a50f1e1fea435e4016422e4b7255dd3530ec1133ca894fa",
+   "note": "The book says 'Andes of South America, and adjacent ranges in La Plata', and the line names the book as 1888–89.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s. Colombia and Venezuela are filled although the bird is extremely rare there. Tierra del Fuego is not marked by itself. Nothing is filled for the book of 1888–89: the map marks no mountains, and none of the book’s other places: a territory it calls “Chupat”, a river and a sea-shore south of another river.",
+   "key_sha256": "dc0ac1f9f125bf97a85f0e5d0edb89cc271b487f8db48809f629cc44b6565ce9",
+   "note": "The legend fills only for the one sentence: Venezuela and Colombia […]') are filled and Tierra del Fuego is not listed. No area is filled for the book's Andes, ranges, Chupat, the Sengel river or the sea-shore south of the Rio Negro.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ecdc17a6b7f5ff905fa58a409c5f0529613c8896e413242e5ead4dd08d5c2299",
+   "note": "The range runs 'through Bolivia and […]', which says the bird lives in a part of Argentina. The page's stated rule lets a part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A giant that soars",
+   "key_sha256": "a765defc401ac13531cec30f606d9213cc4aba2e080bca52b3fb421fad9bf249",
+   "note": "Under the title stand 'generally considered to […]' and 'often seen soaring … relying on thermals', which carry 'a giant that soars'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s8",
+    "wp:Ecology_and_behavior/p1/s3",
+    "wp:Ecology_and_behavior/p1/s6",
+    "wp:Ecology_and_behavior/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Ecology_and_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8cce22496c1d84b529e08ef41c570975385db0d33a019406302859ca19197b6e",
+   "note": "Under the title stand weights, the difference in size between the sexes, plumage and the bare head and neck, so 'Size and look' claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s4",
+    "wp:Description/p3/s6",
+    "wp:Description/p2/s1",
+    "wp:lead/p2/s1",
+    "size1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In one place the article has it lay one egg, bluish-white and about 280 g in weight. Both parents sit on the egg.",
+   "key_sha256": "b2d68e6a54e732758be30ceef4bd9594feada8527a5233df72e9bb75d9756df8",
+   "note": "The grounds say \"It deposits one […]\" and \"incubation by both parents\", which carry every part of the line, hedge included. \"In one place the article has it\" claims only that the article says so somewhere, which the first ground shows.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Vultur gryphus",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the sentence has the range run along the Andes and names only the west of Argentina.",
+   "key_sha256": "f97b5e5fc887f70e850e21a74c2ca0792d13cacdc2092aa879b621fb597b27cb",
+   "note": "The legend fills Argentina whole for \"western Argentina\" and lists the other lands whole. The sentence does say the range \"continues south along […]\" and names \"western Argentina\", so the line claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

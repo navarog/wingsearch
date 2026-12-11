@@ -1,0 +1,26 @@
+{
+ "bird": "Podilymbus podiceps",
+ "files": {
+  "sections/wikipedia/Pied-billed_grebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Pied-billed_grebe",
+   "fetched": "2026-12-07T14:42:19Z",
+   "bytes": 239112,
+   "sha256": "c6b90f4ead5f9c8979a4b0898cf3e977b5fb9e97fb23757968d9222bf33d0fa1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q579718.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q579718.json",
+   "fetched": "2026-12-05T02:44:44Z",
+   "bytes": 168113,
+   "sha256": "2eda654911b7c8458c8b161f573a8738b9b14fdfb76e2caee0d9821cc556ea0a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q579718.html": {
+   "url": "https://www.wikidata.org/wiki/Q579718",
+   "fetched": "2026-12-07T14:42:25Z",
+   "bytes": 615510,
+   "sha256": "f357933031f4130975f47ab23cda2d5a59e016469d0dc557af9ec897ff62e524",
+   "licence": "CC0 1.0"
+  }
+ }
+}

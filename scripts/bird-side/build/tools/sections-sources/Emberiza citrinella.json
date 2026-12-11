@@ -1,0 +1,26 @@
+{
+ "bird": "Emberiza citrinella",
+ "files": {
+  "sections/wikipedia/Yellowhammer.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellowhammer",
+   "fetched": "2026-12-07T16:30:07Z",
+   "bytes": 348304,
+   "sha256": "0db4e9e69b97ba229dffd4ae0ed67bd2cc740cfd1ed1c6d4dc52e437b33417f1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26205.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26205.json",
+   "fetched": "2026-12-05T02:58:29Z",
+   "bytes": 200046,
+   "sha256": "728b40267860c0850b47d5d29881892cfea09b87eb7dd7a0e965eae3b69997cc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26205.html": {
+   "url": "https://www.wikidata.org/wiki/Q26205",
+   "fetched": "2026-12-07T16:30:12Z",
+   "bytes": 716981,
+   "sha256": "31c2a6c44234642eb368a919826123cb1886c09ef9dc4c2fe178633f928b7fba",
+   "licence": "CC0 1.0"
+  }
+ }
+}

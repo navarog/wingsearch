@@ -1,0 +1,570 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Grandala coelicolor",
+ "common": "Grandala",
+ "card": {
+  "id": 391,
+  "common": "Grandala",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 36,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This bird breeds above the tree line in the Himalayas.",
+  "power": "If you laid an [egg] on this bird this turn, tuck 1 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     1
+    ],
+    [
+     149,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "GRANDALA CQCELICOLOR, Ades. Celestial Grandala.",
+     "text": "GRANDALA CŒLICOLOR, Hodgs. Celestial Grandala.",
+     "differences": [
+      {
+       "text_layer": "CQCELICOLOR, Ades.",
+       "scan": "CŒLICOLOR, Hodgs."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Celestial Grandala”, Grandala cœlicolor, Hodgson: the card’s bird under the same scientific name, the species word spelt with œ",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     16
+    ],
+    [
+     149,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "Who for a moment would suppose that this beautiful bird is an inhabitant of the lofty snow-clad ranges of the Himalayas, and that it never leaves these icy regions, neither the temperate valleys nor the hot terri having any temptation for it?",
+     "text": "Who for a moment would suppose that this beautiful bird is an inhabitant of the lofty snow-clad ranges of the Himalayas, and that it never leaves these icy regions, neither the temperate valleys nor the hot terri having any temptation for it?",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     18
+    ],
+    [
+     149,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "In its habits it is truly Saxicoline, and, like the Rock Thrushes (Petrocincline) and Stone Chats (Savicoline), frequents the most rocky and sterile places; consequently it is never seen in a state of nature, except by those who traverse the lofty passes, or ascend the alpine districts, of the magnificent range of mountains which afford it a congenial habitat.",
+     "text": "In its habits it is truly Saxicoline, and, like the Rock Thrushes (Petrocinclinæ) and Stone Chats (Saxicolinæ), frequents the most rocky and sterile places; consequently it is never seen in a state of nature, except by those who traverse the lofty passes, or ascend the alpine districts, of the magnificent range of mountains which afford it a congenial habitat.",
+     "differences": [
+      {
+       "text_layer": "(Petrocincline)",
+       "scan": "(Petrocinclinæ)"
+      },
+      {
+       "text_layer": "(Savicoline)",
+       "scan": "(Saxicolinæ)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     25
+    ],
+    [
+     149,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "Iam indebted to the brothers Robert and Hermann de Schlagintweit (whose scientific reputation, acquired among the lofty alpine regions of Europe and Asia, is too well known to need any comment from me) for the fine specimens from which my figures were taken.",
+     "text": "I am indebted to the brothers Robert and Hermann de Schlagintweit (whose scientific reputation, acquired among the lofty alpine regions of Europe and Asia, is too well known to need any comment from me) for the fine specimens from which my figures were taken.",
+     "differences": [
+      {
+       "text_layer": "Iam indebted",
+       "scan": "I am indebted"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     30
+    ],
+    [
+     149,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Blyth states that it occurs in Simla, and probably frequents the whole of the elevated portions of the Himalayas, from east to west.",
+     "text": "Mr. Blyth states that it occurs in Simla, and probably frequents the whole of the elevated portions of the Himalayas, from east to west.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     36
+    ],
+    [
+     149,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "The whole of the body-plumage of the male is rich, shining, lazuline blue; the wings, tail, bill and feet being black, and the eyes dark or blackish brown.",
+     "text": "The whole of the body-plumage of the male is rich, shining, lazuline blue; the wings, tail, bill and feet being black, and the eyes dark or blackish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "snow1",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     12
+    ],
+    [
+     149,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "At the same time we | , do not fail to observe that these laws, like all others, have their exceptions; and thus we occasionally find brilliantly coloured birds inhabiting regions so elevated that they are almost perpetually clothed with snow.",
+     "text": "At the same time we do not fail to observe that these laws, like all others, have their exceptions; and thus we occasionally find brilliantly coloured birds inhabiting regions so elevated that they are almost perpetually clothed with snow.",
+     "differences": [
+      {
+       "text_layer": "we | , do not",
+       "scan": "we do not"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     22
+    ],
+    [
+     149,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "The sexes present a marked difference in their colouring, in which respect they also resemble the Rock Thrushes and Stone Chats: these differences will be readily seen on reference to the accompanying drawing; I need not, therefore, trouble my readers with a lengthened description of what the eye will at once detect.",
+     "text": "The sexes present a marked difference in their colouring, in which respect they also resemble the Rock Thrushes and Stone Chats: these differences will be readily seen on reference to the accompanying drawing; I need not, therefore, trouble my readers with a lengthened description of what the eye will at once detect.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     38
+    ],
+    [
+     149,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "In the female the entire plumage is brown, striated with white on the head, neck, upper part of the back, chin, throat, and under surface; a broad band of white crosses the primaries and secondaries, near their bases; the bill, legs, and eyes are the same as in the male.",
+     "text": "In the female the entire plumage is brown, striated with white on the head, neck, upper part of the back, chin, throat, and under surface; a broad band of white crosses the primaries and secondaries, near their bases; the bill, legs, and eyes are the same as in the male.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate1",
+   "kind": "quotation",
+   "volume": "gould1883-4",
+   "leaf": 149,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     149,
+     41
+    ],
+    [
+     149,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents the two sexes, of the size of life.",
+     "text": "The Plate represents the two sexes, of the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIVGoul/page/n148/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "range2",
+     "range3",
+     "size1",
+     "snow1",
+     "look1",
+     "look2",
+     "plate1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 149,
+   "parts": [
+    [
+     "Beng., vol. xii.",
+     "to Brit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 149,
+   "parts": [
+    "Gen. of Birds, vol. 1. p. 184, pl. 50.—Blyth, Journ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 149,
+   "parts": [
+    "Beng., vol. xxi. p. 132.—Id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 149,
+   "parts": [
+    "Av., tom. i. p. 289.—Horsf. and Moore, Cat. of Birds in Mus."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 149,
+   "parts": [
+    "Comp., vol. i. p. 281, ———— schistacea, Hodgs. (young)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 149,
+   "parts": [
+    [
+     "Thus the birds",
+     "snow-clad hills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 149,
+   "parts": [
+    [
+     "Mr. Hodgson states",
+     "the stomach.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 149,
+   "parts": [
+    [
+     "F. J. Shore,",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "range2",
+  "range3",
+  "size1",
+  "snow1",
+  "look1",
+  "look2",
+  "plate1"
+ ]
+}

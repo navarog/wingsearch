@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals on two lines: FULIGULA NOVÆ ZEALANDIÆ. / (NEW-ZEALAND SCAUP.); both Æ are ligatures in the print, NOVÆ and ZEALANDIÆ are two words.",
+   "words": "FULIGULA NOVÆ ZEALANDIÆ. (NEW-ZEALAND SCAUP.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Adult male."
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Irides bright yellow; bill bluish black; feet dark brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Adult male."
+  },
+  "size2-2": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (7·5, 2·5, 1·5, 1·9, 1·25, 2·25).",
+   "words": "Total length 17 inches; extent of wings 26; wing, from flexure, 7·5; tail 2·5; bill, along the ridge 1·5, along the edge of lower mandible 1·9; tarsus 1·25; middle toe and claw 2·25."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Adult male."
+  },
+  "number1-2": {
+   "same": true,
+   "words": "Total length 17 inches"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print opens the chapter with 'THIS' in small capitals as type style; the words have 'This'. Not counted as a difference.",
+   "words": "This small Duck has all the habits of a true Scaup, although it is generally called by other names."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It is freely distributed over the country, frequenting most of the rivers and lagoons, but seldom being met with in the bush-creeks, and never on the open sea-shore."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In winter it associates in large flocks, mingling freely with the Grey Duck and other species; but at other times it is more generally met with in pairs or in parties of four or five together."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Its powers of flight are very feeble; it takes wing with reluctance, and never rises high in the air, generally only skimming the surface; but it is a very expert diver, and usually trusts to this faculty for eluding pursuit."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Long dash after 'water'; 'quack-quack' in italics in the print.",
+   "words": "It is interesting to watch a flock of these birds disporting together in the water—standing up on their feet and flapping their wings, splashing the water as they chase one another, swimming under the surface, and performing other playful antics, accompanying them with a soft sibilant note and, at intervals, a feeble quack-quack."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "This Duck is semi-nocturnal in its habits, and when the eel-fishing parties light their fires on the banks of the stream this inquisitive bird swims close up to the spot, and manifests the utmost curiosity in what is going on."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "It is naturally a fearless bird, and in waters where it is protected it becomes very tame."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "Raised points in 2·5 and 1·75.",
+   "words": "The eggs vary in number from five to seven, or even more, and are of a rather large size for such a bird, measuring 2·5 inches in length by 1·75 in breadth; they are of a rich dark cream-colour."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Long dash after 'fact'.",
+   "words": "He remarked this very curious fact—that, during incubation, the duck was accustomed on leaving the nest to conceal the eggs by a covering of duck-weed taken dripping wet from the lake."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "He observed this on several occasions, and on examining the eggs afterwards he found that although quite wet they were perfectly warm."
+  },
+  "native1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks, set with a little space inside them, round Black Teal and Widgeon; the words have the same curly marks.",
+   "words": "Papango, Tetepango, Matapouri, Titiporangi, and Raipo; “Black Teal” and “Widgeon” of the colonists."
+  }
+ }
+}

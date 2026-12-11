@@ -1,0 +1,26 @@
+{
+ "bird": "Bucanetes githagineus",
+ "files": {
+  "sections/wikipedia/Trumpeter_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Trumpeter_finch",
+   "fetched": "2026-12-07T16:29:25Z",
+   "bytes": 155713,
+   "sha256": "714377803fabb280b576dd669975bbb522092e786492039e68b8e6bee98ef0f1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q559883.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q559883.json",
+   "fetched": "2026-12-05T05:28:31Z",
+   "bytes": 153771,
+   "sha256": "1f60050f9cbafab1d48acb3e66f34b5a1d99fdaeb878b68884484f957aa70b7a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q559883.html": {
+   "url": "https://www.wikidata.org/wiki/Q559883",
+   "fetched": "2026-12-07T16:29:30Z",
+   "bytes": 536571,
+   "sha256": "9eb60748523db8912602ee6c32be41f1abcd82ceafbfbde8ffe69cf41e86b17c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

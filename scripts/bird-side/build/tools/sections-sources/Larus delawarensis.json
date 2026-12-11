@@ -1,0 +1,26 @@
+{
+ "bird": "Larus delawarensis",
+ "files": {
+  "sections/wikipedia/Ring-billed_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Ring-billed_gull",
+   "fetched": "2026-12-07T16:34:42Z",
+   "bytes": 198718,
+   "sha256": "a167e3bd7e177b6ee1b2c4d54feb32b29e0d2c0e5486d8fe3a0c3544fb022698",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q754885.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q754885.json",
+   "fetched": "2026-12-05T02:46:07Z",
+   "bytes": 171055,
+   "sha256": "319894774b0084a645e67503a88726c455eeefc75b84962097849331f405d21c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q754885.html": {
+   "url": "https://www.wikidata.org/wiki/Q754885",
+   "fetched": "2026-12-07T16:34:53Z",
+   "bytes": 623378,
+   "sha256": "6812596ccfd49ee2e4ed1c886bd9e8bf6ae9d38c6b2efe5b9f22744d1b21ba40",
+   "licence": "CC0 1.0"
+  }
+ }
+}

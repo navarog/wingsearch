@@ -1,0 +1,985 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the rarest shorebirds on Earth. Once it lived right round the coast of New Zealand; today it is found only on a few islands off the shore.",
+   "key_sha256": "792219eda2b7796f8464ee8447710730db8291ad2f5de6e188b3f78d0fbcbeae",
+   "note": "The grounds say \"one of the […]\" and \"Once found all […]\", which the line follows faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alive in the world: about 250 birds",
+   "key_sha256": "7f7ee94e0fb030e26988e1fe8268d5d4cbdc213af5d43ff7b9a6a958d695b280",
+   "note": "The grounds give \"a global population […]\"; the line keeps the hedge as \"about 250\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species held on at just one island: Rangatira, among the Chatham Islands. From there people have taken it back to other islands.",
+   "key_sha256": "ca148fe70eee57574aa42f9b8b9aa766d366bcc47cbb770823d47aee5a32f2a9",
+   "note": "The grounds say it \"survived on only […]\"; \"taken it back\" is a plain rendering of \"reintroduced\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 20 cm",
+   "key_sha256": "d39f0922d76b362efd0547cd8216b1c512921f09f006d5950146c1701aaf03fd",
+   "note": "The grounds say \"about 20 cm long\", with the same figure, unit and hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book measured the bird in inches:",
+   "key_sha256": "af7097297f1a22aefc27029ff0773a8d6016f284b4b6e08ad0b060d5f81a2eca",
+   "note": "Buller's 1888 second edition gives \"Length 7·5 inches\" and other measures; the line names the right kind of source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is brown on top and white underneath. A male wears a black mask, a female a brown one. A white band that stands out runs round the head, beneath a brown cap.",
+   "key_sha256": "a57b3eb04ef5b1e421887f22a80a57a40a23c05f20160f53c32c0b177850602f",
+   "note": "The grounds give \"brown above and […]\" and \"a distinctive white […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The legs are a bright orange-red. The bill is orange-red too, brighter in males, and its dark tip is sharply set off.",
+   "key_sha256": "559f808d348bc345a4f6f58732daa8eda6285ff5f38b3b726c573272cd77680f",
+   "note": "The grounds say \"legs are bright […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888 book gives the adult a red eyelid, and calls the female slightly smaller and duller, with less orange on bill and feet.",
+   "key_sha256": "cbd2e831e6a200c77d19484fd3d3b5bdbb4b7623963ade37fbe3305c2af3d1e7",
+   "note": "Buller 1888 gives the adult \"Irides black, with red eyelid\", and says the female \"is slightly smaller... has all the colours of the plumage duller, and less orange in the bill and feet\".",
+   "rests_on": [
+    "size4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the past it was found on the coast of New Zealand, and only there.",
+   "key_sha256": "8c1e6ae2402a5641427e08437782351a7d005d245df2490acf36b3b0c5a678bf",
+   "note": "The source says \"historically found only […]\" but adds at once that subfossil bones were found \"many kilometres inland\". The line's \"In the past... only there\" can be read to cover prehistoric times, which those bones go against.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book tells of flocks in spring and autumn at a river’s mouth, on a harbour’s broad flats and on sandspits.",
+   "key_sha256": "b9a6385878eebb90f2c75c4de5d53d8d770aaaa29541cafe282392b69eb109c4",
+   "note": "Buller 1888 names \"The mouth of the Piako river... the broad flats of Manukau harbour, and the sandspits off Tauranga\" as places where \"flocks have been met with in the spring and autumn\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book has it hunting very diligently for its food among sand and dry ooze.",
+   "key_sha256": "65996cdbf0eb0437577ea8180e841b009f968969fc520f9d6d9f3393a3124cf5",
+   "note": "The book says \"hunts about for its food among the sand and dry ooze in a very diligent manner\"; the line keeps this.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is under cover, which is unusual for a shorebird: beneath driftwood or plants, for example, or in a burrow under boulders.",
+   "key_sha256": "85126664505c5e71a400d672859116e32fab2816d9167e281d03797c38139030",
+   "note": "The sentence says \"(unusually for shorebirds […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cover probably protects it from hunting birds: gulls and skuas, where it lives now.",
+   "key_sha256": "2a771b1f880009d988246a8e863f1636108d6998e4cd1b06f47bd351dee4df2b",
+   "note": "\"Likely to be […]\" is carried by \"probably\" and \"where it lives now\". Leaving out the past predators is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "T. H. Potts, whom the 1888 book quotes, wrote that it is content with a few leaves of grass, bent and twisted into a ring just about big enough for the eggs.",
+   "key_sha256": "79ce72152054f95bd99eb4dedd9b6909e021445d046b79e14a0fdadc1c5a86d4",
+   "note": "The words about the grass ring match \"a few leaves of grass, which are bent and twisted into a circular form just about large enough to contain the eggs\". But the grounds do not show that T. H. Potts wrote them or that the book quotes him.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Potts tells of one nesting place: a wave-beaten islet some 150 feet high, of only about five acres.",
+   "key_sha256": "51abcd997e407cb6ced9c1757ff820bdf1ac067e507050dd99379baa8a6d0495",
+   "note": "The islet details match \"wave-beat islets, rising to some 150 feet above the sea, having an area of about five acres only\". The grounds do not name Potts as the teller.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book gives it an alarm cry of “click-click”: the same peculiar cry, it says, that tells of a Banded Dottrel on the sands.",
+   "key_sha256": "b8b518e6bbf38dfa8567124417c4bc89df3c6bb823e5071581324d2844ba3e22",
+   "note": "The book (1888 per the grounds) says \"the same peculiar alarm-cry of ‘click-click’ which denotes the presence on the sands of the Banded Dottrel\"; the line matches.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird utters this cry on the wing too, several times in quick succession.",
+   "key_sha256": "d86c0664e59c166a541dcaace7f6ec8843c5825390e4768c96014c93b8a83173",
+   "note": "The book says \"also uttered on the wing, being repeated several times in rapid succession\"; the line matches.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book has it mix freely with flocks of godwits, where they feed and on the high banks where godwits crowd as the tide changes.",
+   "key_sha256": "eeb630ac9438a873e3cc735d293c5299e2a76e2ccfb1601464db4efe6c62ab07",
+   "note": "The book says it \"associates freely with the flocks of Godwit, both on their common feeding-ground and when the latter crowd upon the high banks, during the alternation of the tides\"; the line is a fair plain rendering.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer admired the way it moves:",
+   "key_sha256": "f682bcf5299400e8976c368dcaf72a41542ead657ce79c7745128e0515d88dfd",
+   "note": "The book says \"its movements are very graceful and it is undoubtedly the most beautiful of our Plovers\", which carries that the writer admired its movements.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole, though the book names only a sound and some inlets there. The book’s other places (a river’s mouth, a harbour’s flats, sandspits) are not drawn.",
+   "key_sha256": "3ef302750d7f1ce7d5e9c14fff271d54fb11715d4cd67cc6ff0aef489c0fc8a0",
+   "note": "The legend fills the South Island from \"In the South Island\", and the places the book names there are \"Queen Charlotte’s Sound and the various inlets\". The map's list of places not drawn includes the Piako river mouth, the Manukau harbour flats and the Tauranga sandspits.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere in the world but New Zealand.",
+   "key_sha256": "80bd6d0240c4c48e865a1297d27d61143e1fbc2fc97c63b4ccc16db8f59a0a96",
+   "note": "Both grounds say 'endemic to New Zealand' (Wikidata: 'endemic to: New Zealand'), which the line restates.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1800s people reported it from the South Island; from the North Island too, in several parts. By the 1870s it was gone from the mainland. It lived on only in the Chatham Islands.",
+   "key_sha256": "105b6ac337bb2ac93ee960060f26cc1135a45093d5680983954a856711a04f2d",
+   "note": "Matches '19th century reports ... from the South […].'",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book names some of its favourite resorts in the South Island: Queen Charlotte’s Sound and inlets of the eastern and south-eastern coasts.",
+   "key_sha256": "88e86c004cbda10866c62f4dfbef324a4313b55728fa7a5aea106d84038c464e",
+   "note": "Buller's book, second edition, 1888, says 'some of the favourite resorts are Queen Charlotte's Sound and the various inlets on the eastern and south-eastern coasts'. The line keeps 'some' and names the right kind of source and year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Islands that have got shore plovers back include Motutapu, near Auckland; Mana Island, close to Wellington; and, in the Chathams, Mangere Island.",
+   "key_sha256": "d2eeebb7521e038126d2cb4448070992d34c205eb9e0e0d6dfa4eff40efdf11e",
+   "note": "'reintroduced to other […]'. 'Include' keeps 'such as', and 'got back' fits 'reintroduced'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2016, 56 of the 66 wild breeding pairs were in the Chatham Islands.",
+   "key_sha256": "b2f428c5a1b255623b30d0e6b5fd9ca93bec8b18344ba9bc1261d9754616fac6",
+   "note": "'As of 2016 […].'",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "pairs-1937",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1937: about 70 pairs",
+   "key_sha256": "074229f1b8d2cbd7b96826061ce4d9dfb24d0f99e4fc1f47e4eac021ec2dfd78",
+   "note": "'roughly 70 breeding […]'. The hedge is kept as 'about'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "pairs-1982",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1982: 40 pairs",
+   "key_sha256": "92f42acdefdf35cb7ae16aa51fdacb2ecbadedf6cc0a6b9a2ce3c4b01e2b5d1c",
+   "note": "'only 40 breeding […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "pairs-1987",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1987: 80 pairs",
+   "key_sha256": "8e0e54d030aaf166c69c0fb02480072cf270c0a407ba8e2721dc7698ac7ac013",
+   "note": "'rising to 80 […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "pairs-2010",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2010: 94 pairs",
+   "key_sha256": "c8d43989c9e896c5e57fc1c48caee6bc414085fcbb36a479cb26605f28719db7",
+   "note": "'a high of […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "pairs-2016",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2016, in the wild: 66 pairs",
+   "key_sha256": "72f721fc147fa5aa268cd67d8c799b8510d92e4603f293d24e2778b2a8119cb5",
+   "note": "'As of 2016 […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main cause of its decline was predators that people brought in, such as cats gone wild and brown rats.",
+   "key_sha256": "8bfc09d157bfa4eef6e2a5ce37c0d0f5b333e5968a0244812dba8c808480e02e",
+   "note": "The grounds say \"Introduced predators such […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its covered nests are part of the reason: mammals that hunt get at such nests more easily.",
+   "key_sha256": "1161171e9364bf516007c4a1ef8cc688918c3d204d189f19aa69bdfaa2cf003b",
+   "note": "The grounds say nesting \"under cover\" is \"one of […]\"; the line keeps \"part of the reason\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since early in the 1990s shore plovers have been bred in captivity, in a programme the Department of Conservation started. More than 500 young birds bred this way have been set free in the wild.",
+   "key_sha256": "bf2e4055c15c76336b12cdbca1bd4e64ba1ce07d8e778d4f84778dababf660ac",
+   "note": "The grounds say DOC \"started a […]\" and \"over 500 captive […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bones of shore plovers from long ago have been found far from the sea: many kilometres inland, close to rivers, where laughing owls, now extinct, used to roost.",
+   "key_sha256": "b0c788db9b07bb52a6d220300d83a5d0570efc3918ffa2d51d6f600b22150bf1",
+   "note": "The grounds say \"subfossil shore plover […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On Mana Island the shore plovers once numbered 87. Then the effects of one single brown rat cut them to just 10.",
+   "key_sha256": "1783e60f3a9a176af5aa35f70cb89b66c89635319d93072a80641c03b8443a71",
+   "note": "The sentence \"From a high […]\" does not itself name Mana Island. The grounds do not make clear that this population is the Mana Island one.",
+   "rests_on": [
+    "wp:Conservation/p2/s3",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2026 a chick grew up to fly on Pitt Island. As was confirmed, no chick had done so there for 150 years.",
+   "key_sha256": "997a6b2c4419e3be8ccbdb0b94011490a576dc6a2b41e3d80b7902afc620264a",
+   "note": "The grounds say \"In 2026 the […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori name is tūturuatu, its Moriori name tchūriwat’. It is also called the shore dotterel.",
+   "key_sha256": "0d3bd0ceb64163618b60bc3ef9143253b77800910d63c5284776f6289fc38dac",
+   "note": "The grounds give \"Māori: tūturuatu, Moriori: tchūriwat'\" and \"also known as […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book calls it the New-Zealand Shore-Plover and gives two native names: Kohutapu and Tuturuatu.",
+   "key_sha256": "cc7286eef5229c4619dc4b4fe4cd5bc1f66c5063160242ac1b4974e3fc51e683",
+   "note": "Buller's 1888 book has the title \"(NEW-ZEALAND SHORE-PLOVER.)\" and \"Native names.—Kohutapu and Tuturuatu.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "name4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says Forster’s original specimen came from Queen Charlotte’s Sound, where, as he states, the native people called the bird Tuturuatu.",
+   "key_sha256": "5e5e3389d32ce9a0dde0698b90818ae88e3354fe2ecd663de0712d490a1bd215",
+   "note": "The book says \"Forster’s original specimen was obtained at Queen Charlotte’s Sound, where, as he states, it was called Tuturuatu by the natives\"; the line matches.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789.",
+   "key_sha256": "b179448b4fb8ef11d8c6d4eb130b434448fa2317e64e154dae76f80ac75b6298",
+   "note": "The grounds say it was \"formally described […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Shore plover”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q11842208 (revision 2555243948): no wingspan among the statements read. Buller, 1888, vol. 2, p. 11: the folded wing only (“wing, from flexure, 4·75”).",
+   "key_sha256": "b32df6719b6a1caa84abca4ef02c5b3ff1e8f76cb052146c04698652229b54bd",
+   "note": "No sentence, list, caption or box of the article gives a wingspan. Wikidata has no P2050. Buller gives only \"wing, from flexure, 4·75\"."
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Shore plover”, the revision of 15 November 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q11842208 (revision 2555243948): no mass among the statements read. Buller, 1888, vol. 2, pp. 11–12: none.",
+   "key_sha256": "0811f3d86f2720aedbd087e689ff1b7ad9aa1e317e626287bdfa0756cbb6c7e2",
+   "note": "No weight stands anywhere in the article, and Wikidata has no P2067. The Buller passages given show no weight, though pp. 11–12 can be checked only so far as the passages show."
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Not shown: how many eggs make a clutch. Wikipedia’s article counts twelve eggs that people rescued on one island, and gives no number of eggs for a clutch. Read for it: Wikipedia, “Shore plover”, the revision of 15 November 2026: one sentence under Conservation has the word “eggs” (twelve of them, rescued and moved to another island); none says how many eggs a clutch holds, and no list, table, caption or box gives a number. Wikidata, item Q11842208 (revision 2555243948): nothing on eggs among the statements read. Buller, 1888, vol. 2, pp. 11–12: the nest is said to be just about large enough to hold the eggs; no number.",
+   "key_sha256": "e35b762199f981659afd1be905ca58d1a550999054498d61f4c7488012458684",
+   "note": "The article gives no clutch size; the caption has only \"Egg, Auckland Museum collection\", with no number. But the sentence says \"Twelve eggs were […]\", which gives the purpose, not that the eggs were moved, so \"rescued and moved to another island\" says a little more than the ground."
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Queen Charlotte’s Sound”, and the map does not draw it: a sound, which is a water and no land; no area of the map’s set has that name, and the South Island, where the book places it, is filled.",
+   "key_sha256": "016e43acc8d5d31c5d5701efd00f9ecf26075049d9271ccdf6bbf35db0d01eb0",
+   "note": "Buller: \"In the South Island, some of the favourite resorts are Queen Charlotte’s Sound…\". A sound is a water, and the map fills the South Island under Lives.",
+   "rests_on": [
+    "range2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the various inlets on the eastern and south-eastern coasts”, and the map does not draw it: inlets of coasts that the book tells only by direction; they have no name of their own, and their island is filled.",
+   "key_sha256": "7bf598dbe0443961200b9d5d9346b7320f2a0023f7e7e8f286f40c4110f75ed6",
+   "note": "\"the various inlets on the eastern and south-eastern coasts\" are told only by direction, within \"In the South Island\", which the map fills.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “The mouth of the Piako river, in the Hauraki Gulf”, and the map does not draw it: the mouth of a river in a gulf; no area of the map’s set has either name.",
+   "key_sha256": "51c7b56867488099734fb5c26c5df7997b5e3409f5827f2dbec37f62aaecd4da",
+   "note": "\"The mouth of the Piako river, in the Hauraki Gulf\" is a river mouth in a gulf, both waters and not lands. The map's set is not among the grounds, but neither name is a land that could fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the broad flats of Manukau harbour”, and the map does not draw it: the flats of a harbour; no area of the map’s set has that name.",
+   "key_sha256": "45ac377395c63dc14a069975f450464113268e4ad2a591a4b1ded23e1b0d6498",
+   "note": "\"the broad flats of Manukau harbour\" are the flats of a harbour and name no area of a land set; the set itself is not shown in the grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the sandspits off Tauranga”, and the map does not draw it: sandspits off a place called Tauranga; no area of the map’s set has that name.",
+   "key_sha256": "547b86de38a496670d61a9971d1a3196c5c7f71c84169396cb09ea4db97d6544",
+   "note": "\"the sandspits off Tauranga\" are sandspits off a named place. The grounds do not show the set, but a town's sandspits are not a map area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888. The South Island’s fill shows where the bird lived once: by Wikipedia’s article it was gone from the mainland by the 1870s. Of New Zealand only these two parts are filled. The North Island is left plain: the article has only reports of the 1800s from it. So are Auckland and Wellington, which the last line names only to place two small islands. No small island has a fill of its own.",
+   "key_sha256": "210e2698e21baea90cc067a9b3c5a1a4ba8c5f800f02170349cde973e4c970b7",
+   "note": "The map says \"Lives: South Island. Breeds: Chatham Islands\" from Buller 1888. The article says \"by the 1870 […]\" and has \"19th century reports… several parts of […]\". Auckland and Wellington are named only to place Motutapu and Mana Island.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs, year by year. The 94 pairs of 2010 were a high.",
+   "key_sha256": "e7b77f450866629ad219808a520f4c130d8b22d393dd7b9fa7691f11a714ec2b",
+   "note": "\"roughly 70 breeding […]\", and \"As of 2016 […]\" all carry the rows and \"a high\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "684630b6889c59f2c8b9a184b77f4704dd44da10cfd16600b406a4afa1cbbca4",
+   "note": "The book says \"In the South Island, some of the favourite resorts are Queen Charlotte’s Sound and the various inlets\", so the bird is found there, which carries \"Lives\". The book means only a sound and some inlets, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the Chatham Islands, where it has been found breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d71d1e17fa74e98f463a80c5d36fb2f4c8812eaaa47d15f1c1c94636f04376be",
+   "note": "\"It is also recorded from the Chatham Islands, where it has been found breeding\" names the area and says the bird nests there, which carries \"Breeds\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2022). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7b0eebcac61674926e258c678066b9221618ed9069e85067f03df41ccb5ca525",
+   "note": "\"Shore plovers are endangered\" states no other Red List status and no year, so nothing in it is newer than Wikidata's 2022 \"endangered\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Down to one island",
+   "key_sha256": "239356094a24599043438cf0ab3195e58d5be4f18ca5c96386abe7f3ce802b57",
+   "note": "The grounds say it \"survived on only […]\" but is \"now restricted […]\" after reintroductions. The title \"Down to one island\" can be read as its present state, which the grounds go against.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "155d4ce2b3a1e360bd3914e01ed4a4c910e33595c0eba4c57267898b3500d75a",
+   "note": "What stands under the title is length (\"about 20 cm\", \"Length 7·5 inches\") and plumage, mask, leg and bill colours, all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the shore",
+   "key_sha256": "4190829916c0ce4161370925ad9fd2f1f60b6ca30c31fbe503e669ac76b4690f",
+   "note": "The part speaks of the \"New Zealand coast\", a river's mouth, harbour flats, sandspits and feeding \"among the sand and dry ooze\", all on the shore.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The words introduce what the card prints, \"nest: ground\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cce656638a87f6d6b3ded65e2acd8b00eae79b8252de489a325ec4146c5a9c34",
+   "note": "The part gives the alarm cry \"click-click\" uttered on the wing, its mixing with godwit flocks and its graceful movements, which is behaviour and voice.",
+   "rests_on": [
+    "voice3",
+    "voice4",
+    "food1",
+    "habits1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "81f22c889e9f75d93d6ef7620b9509dc32a5515e1979d785533d1cb2dafd50ea",
+   "note": "The part gives where it is found: \"endemic to New Zealand\", the book's South Island and Chatham places, its 19th-century range and the islands it lives on now. The title claims no more than these.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range2",
+    "voice2",
+    "range2",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "range2",
+    "nest1",
+    "habitat1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s3",
+    "range2",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In historic times it was found on the coast of New Zealand and nowhere else.",
+   "key_sha256": "c2614ca01a9d7a7cfa21252fa8c0b8699dfe274aa09d8c54d2612eaa03769abe",
+   "note": "\"historically found only […]\" carries \"in historic times… on the coast of New Zealand and nowhere else\". The line leaves out the subfossil inland bones, which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An account printed in the 1888 book has it content with a few leaves of grass, bent and twisted into a ring just about big enough for the eggs.",
+   "key_sha256": "106da27fa211cf918182013ba7406a062cbf830a79d03f648a04be4df6cbce86",
+   "note": "Buller 1888: \"content with collecting a few leaves of grass, which are bent and twisted into a circular form just about large enough to contain the eggs\". A ring is a plain word for the circular form, and the book and year match.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book tells of one nesting place: a wave-beaten islet some 150 feet high, of only about five acres.",
+   "key_sha256": "85f962c91f7512dbef8be047c3f8e92311a482d3ad2c3d1fcb6ebbfe30db7057",
+   "note": "\"One of these wave-beat islets, rising to some 150 feet above the sea, having an area of about five acres only, affords a nesting-place\". The hedges \"some\" and \"about\" are kept, and \"only\" is the book's own.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The effects of one single brown rat cut a population of shore plovers from 87 birds at its highest to just 10.",
+   "key_sha256": "00696730541ba07c27890935981d6fdb4f2d5faead3a742d16f6618991613947",
+   "note": "\"From a high […].\" The numbers and the cause match.",
+   "rests_on": [
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Not shown: how many eggs make a clutch. Wikipedia’s article tells of twelve eggs that were rescued, and gives no number of eggs for a clutch. Read for it: Wikipedia, “Shore plover”, the revision of 15 November 2026: one sentence under Conservation has the word “eggs” (twelve of them, rescued so that they could be taken to an island); none says how many eggs a clutch holds, and no list, table, caption or box gives a number. Wikidata, item Q11842208 (revision 2555243948): nothing on eggs among the statements read. Buller, 1888, vol. 2, pp. 11–12: the nest is said to be just about large enough to hold the eggs; no number.",
+   "key_sha256": "67a0e789817f3b2d3865bf930c594b4d1063f6d6bc004dff7f5d92dd403697bc",
+   "note": "Only [Conservation/p3/s3] \"Twelve eggs were […]\" has \"eggs\", and the caption \"Egg, Auckland Museum collection\" gives no number. Wikidata has no litter-size (P7725) statement, and Buller gives no number, so no clutch size is found anywhere."
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Once down to one island",
+   "key_sha256": "401660d73a2a3ff75546e6aa5ff27f4ed4dab511af8e5284a431a95eea29eea0",
+   "note": "\"The species survived […]\" carries \"Once down to one island\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the shore",
+   "key_sha256": "d01d65d061668e844daee61894b12e17a1fbe22719eeb9bb31bcc13014c9f34d",
+   "note": "The parts under it speak of \"the New Zealand coast\", a river's mouth, \"the broad flats of Manukau harbour\", \"the sandspits\" and \"sand and dry ooze\". All are shore places, so the title claims no more than they say.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the shore",
+   "key_sha256": "44aaeb7edd5c5bd89b746ad2dabdc19481886f75fdebf74960e1448ee9e5bd39",
+   "note": "The heading stands over lines about flocks at 'the mouth of the Piako river', 'the broad flats of Manukau harbour' and 'the sandspits off Tauranga', and about feeding 'among the sand and dry ooze' with the tides. All of these are shore places, so 'On the shore' claims nothing more than the book's words.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1888. The South Island’s fill shows where the bird lived once: by Wikipedia’s article it was gone from the mainland by the 1870s. Of New Zealand only these two parts are filled. The North Island is left plain: the article has only reports of the 1800s from it. So are Auckland and Wellington, which a line below names only to place two small islands. No small island has a fill of its own.",
+   "key_sha256": "2c07b2821ac667c5a8fe2c3d9c775f991a93e4a64aa4eefbb939ec2b070457df",
+   "note": "Most of the note matches its grounds: the map is from Buller 1888 and fills only 'Lives: South Island. Breeds: Chatham Islands'; the article says 'by the 1870 […]'; and Auckland and Wellington are named only to place Motutapu and Mana Island. But the reason given for leaving the North Island plain, 'the article has only reports of the 1800s from it', is not what the grounds show: the article has only 19th-century reports from the South Island too, which is filled, and the map rule fills from the book, whose North Island places (Piako river, Manukau harbour, Tauranga) are listed as 'named in the book, not drawn'.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888. The South Island’s fill shows where the bird lived once: by Wikipedia’s article it was gone from the mainland by the 1870s. Of New Zealand only these two parts are filled. The North Island is left plain: none of the book’s words fills it. So are Auckland and Wellington, which a line below names only to place two small islands. No small island has a fill of its own.",
+   "key_sha256": "5bb3830a230f07e0e7455e77565c9521bde9ad9afbd22f49722eda83d946580a",
+   "note": "The map lists only \"Lives: South Island\" and \"Breeds: Chatham Islands\" from Buller's 1888 book. The article says that \"by the 1870 […]\". The North Island places the book names (Piako, Manukau, Tauranga) are \"named in the book, not drawn\", so no fill comes from them. Auckland and Wellington appear only to place Motutapu and Mana Island, and no small island has a fill of its own.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4def1782634731e8115b91e4575b4f782798a02eb954063e96109538c6da037f",
+   "note": "The book says \"The eggs, three in number\", which carries a clutch of three eggs, and the label over \"three\" claims no more than that.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Thinornis novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "From an account printed in an 1888 book.",
+   "key_sha256": "b08574cd39cdd47aa9dd4f3ce080f2276552314a8afc0b70f2c875bc0f8cee63",
+   "note": "The ground is Buller's A History of the Birds of New Zealand, second edition, vol. 2, 1888, so \"an account printed in an 1888 book\" names the right kind of source and the right year.",
+   "rests_on": [
+    "nest6"
+   ]
+  }
+ ]
+}

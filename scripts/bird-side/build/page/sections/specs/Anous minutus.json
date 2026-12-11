@@ -1,0 +1,487 @@
+{
+ "bird": "Anous minutus",
+ "slug": "black-noddy",
+ "name": "Black Noddy",
+ "sources": {
+  "wikipedia": "Black_noddy",
+  "wikidata": "Q1273772"
+ },
+ "why": [
+  "The article opens with the bird’s look and with its second name, the white-capped noddy. So the lead is the white cap on a black bird, with its look-alike, the lesser noddy, beside it; the nodding that may have given noddies their name stands under Behaviour and under Its names.",
+  "The bird has no book and no picture: the page rests on a short article of 25 sentences, on the item’s status, wingspan and daily rhythm, and on the card’s nest. The article has no part on conservation, so that part holds the status and the width of the range; the map is filled for the one name of the map’s set that a sentence has, the Caribbean, and its line names the seas that are left plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white cap",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This seabird is black, with a white cap.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a kind of tern. Another name for it is the white-capped noddy.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It looks very much like the lesser noddy. Once the two were counted as a single species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Its feathers are a little darker than the lesser noddy’s, and its lores (the patches between eye and bill) are dark where the other’s are pale.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "35–37",
+        "unit": "cm",
+        "as": "35–37 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "98–144",
+        "unit": "g",
+        "as": "98–144 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "of": "len"
+       },
+       {
+        "label": "Its wings, spread",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "66–72",
+         "unit": "cm",
+         "as": "66–72 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "span-wd",
+           "wd": "P2050"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A white spot sits over each eye, and a small crescent of white under it.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its bill is black and comes to a sharp point.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its wings are long and narrow towards the tip, and its tail ends as if it were cut off.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Its feet are webbed all the way. In most subspecies they are black; in the one called melanogenys they are orange.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the sea, in the tropics and the subtropics.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Usually it is seen near its breeding colonies when at sea, no farther than 80 km from shore.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is squid and fish.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It flies low over the sea and picks its food up from the surface.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It may join other seabirds in places where hunting fish chase small fish up to the surface.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "One egg",
+        "on": [
+         "wp:Behaviour/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a flat platform, often built in the branches of a tree.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Often it is made of dried leaves that are covered with bird droppings.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each season a single egg is laid.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The same nest is used again in later years.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Many kinds of tree serve for nesting, Pisonia trees most often. A large tree often holds several nests.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In their breeding display, male and female dip their heads again and again.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "At night the birds come back to roost, at their colonies or on other islands.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Wikidata calls it active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Caribbean"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The Caribbean is filled whole, though the sentence says only that colonies are scattered across it.",
+    "on": [
+     "wp:Distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, which names seas. Of its names, only the Caribbean is also a region of lands in the map’s set, so its islands are filled. The Pacific Ocean, where the line below says the colonies are widespread, the central Atlantic and the north-east of the Indian Ocean are left plain: the sentence names no land there.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the Pacific Ocean its colonies are found far and wide.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Across the Caribbean, the central Atlantic and the north-east of the Indian Ocean they are more thinly scattered.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is wide: it is found right round the world.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "These birds put up with people so well that one can even be picked up from its nest.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Their droppings, called guano, put a great deal of plant food into the soil. For the plants of coral islands that matters very much.",
+      "on": [
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Anous, the first half of its scientific name, means “stupid” or “foolish” in ancient Greek.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “noddy” may come from the way both sexes keep dipping their heads in the breeding display.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Friedrich Boie, a German naturalist and lawyer, first described it in 1844, under the scientific name it still has.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The second half of that name, minutus, is Latin for “small”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It comes in seven subspecies.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It belongs to the family Laridae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a family’s Latin name tells a child little; the lead says that it is a tern"
+  },
+  {
+   "say": "It is a seabird of medium size.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the figures under Size and look say how big it is"
+  },
+  {
+   "say": "Its feathers are dark and the crown of its head is pale.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the lead says the same after the article’s opening, which has black for dark and a white cap for the pale crown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Black noddy”, the revision of 16 November 2026: no sentence speaks of either. Wikidata, item Q1273772, as it stood on 8 September 2026: of how the bird fares, the status alone."
+  }
+ ],
+ "doubts": [
+  "The cap: the article’s opening has black feathers and a white cap, its description dark feathers and a pale crown. The lead keeps the opening’s words; the description’s are in the candidates.",
+  "The wingspan: the article has 66 to 72 cm; Wikidata has 69 cm, from the Global Register of Migratory Species, and the card prints 69 cm too. They agree; the article’s span stands on the ruler and Wikidata’s figure in the box behind it.",
+  "The clutch: the article says that one egg is laid in a season and does not use the word clutch. The page shows it as the eggs in a clutch and says the season in the line beside it.",
+  "“Noddy”: the article gives the nodding as a possible reason for the name (“may”), and says it of noddies, not of this species alone. The page keeps the “may”.",
+  "The lores: the article’s word is one a child does not know; the page tells it as the patches between eye and bill, which is this site’s own gloss and stands in no sentence.",
+  "The map rests on one sentence, which names four seas as the places of the colonies: the Pacific Ocean, the Caribbean, the central Atlantic and the north-east of the Indian Ocean. Of these only the Caribbean is a name of the map’s set (a region of 28 island lands), and it is filled whole as “lives”, by the clause “named”: the sentence speaks of colonies there and does not say in so many words that they are breeding colonies. Its colonies there are called more scattered, which is no hedge of doubt. The map so shows the Caribbean alone, while the page’s line says the colonies are widespread in the Pacific: the line under the map says so.",
+  "Lands that only the article’s list of subspecies and its captions name (Australia, New Guinea, the Philippines, Palau, Micronesia, the Hawaiian Islands, Mexico, Costa Rica) are not filled and not told on the page: a list and a caption are no sentence, and no line may cite them. The fifth line of the description’s part in the pinned copy is the file name of a picture, not a sentence about the bird; nothing rests on it.",
+  "The status is Wikidata’s, of the Red List’s edition 2021.3. No sentence of the article speaks of a status; only its box does, with the same status and no year.",
+  "The food pictures: the build holds no picture of a fish or of a squid, so the food is said in lines and Food has no pictures.",
+  "Wikidata’s “diurnality” has a source of its own, an item whose name the pinned copy does not give; the page tells it as Wikidata’s word, under the line on the night roost."
+ ],
+ "status_read": []
+}

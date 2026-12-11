@@ -1,0 +1,763 @@
+{
+ "bird": "Leptopoecile sophiae",
+ "slug": "white-browed-tit-warbler",
+ "name": "White-Browed Tit-Warbler",
+ "sources": {
+  "wikipedia": "White-browed_tit-warbler",
+  "wikidata": "Q1590939"
+ },
+ "why": [
+  "The article’s description begins with the male’s colour, and its account of where the bird lives with the heights it prefers: so the colour and the heights are the lead. The leaves of the old book’s account hold no figure in hand, so the page opens with the lead and a ruler of those heights.",
+  "The old book gives little (an older name, where the bird was then known, who found it, how its plate was drawn), and each of these stands where it belongs. The article gives the rest; its study of nests in Tibet carries Nesting, Behaviour and Conservation."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Violet-blue feathers, high in the mountains",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is brightly coloured: his chest and his underparts are violet-blue.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "look1b",
+      "say": "The rump is violet-blue too, and so are the upper tail-coverts, small feathers that cover the base of the tail.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Heights it prefers",
+        "stat": {
+         "id": "alt",
+         "fig": "2,000–5,000",
+         "unit": "m",
+         "as": "2,000–5,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brow1",
+      "say": "Male and female alike have a white eyebrow, and a crown of light brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "An old book, John Gould’s The Birds of Asia (1850–83), calls this bird by an older name, the Yarkand Tit. It speaks of a “very curious little bird”.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "book1b",
+      "say": "The figures on the book’s plate were drawn “of the size of life”, from a male specimen that Captain Biddulph had lent.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8.5–10",
+        "unit": "cm",
+        "as": "8.5–10 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "w",
+         "fig": "6–8",
+         "unit": "g",
+         "as": "6–8 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "One egg, on average",
+        "stat": {
+         "id": "eggw",
+         "fig": "1.14",
+         "unit": "g",
+         "as": "average 1.14 g",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s7"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "Its tail is comparatively long.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "sex1",
+      "say": "The female is generally the duller bird. Her pale underparts tell her from the male, whose underparts and chest are violet-blue.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Dry shrubland in the mountains is the kind of country it prefers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "In winter the birds tend to spread out to lower ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Another sentence of the article gives its natural habitat as boreal forests, the forests of the north.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A study in Karakoram National Park found it an uncommon resident, a bird that stays all year. In winter, more birds flowed in.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly small insects and spiders. Most of them it catches on the ground.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It searches for food with great energy, looking under roots and under rocks. Some insects, though, may be taken in the air.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In the colder months it also eats seeds and berries, in small amounts. The chicks are given nothing but insect food.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch (nine at the most)",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "Four to six whitish eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Nest above the ground",
+       "stat": {
+        "id": "nesth",
+        "fig": "0.9",
+        "unit": "m",
+        "as": "about 0.9 m",
+        "on": [
+         "wp:Breeding_and_nesting/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "20.5",
+         "unit": "days",
+         "as": "around 20.5 days",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s8"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Age at fledging (leaving the nest)",
+        "stat": {
+         "id": "fledge",
+         "fig": "17.5",
+         "unit": "days",
+         "as": "around 17.5 days",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s9"
+         ],
+         "q": "about"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are whitish, and their tips are spotted with red-brown. As many as nine may be laid.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "The chicks hatch naked. Their eyes stay shut until they are about 7 days old; at that age, males can be told from females.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s11",
+       "wp:Breeding_and_nesting/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a dome and set in a shrub. Male and female build it together, over two weeks.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s4",
+       "wp:Breeding_and_nesting/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The birds are monogamous: one male pairs with one female. The pair share the duties of nesting.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season it generally lives as one of a pair. When the season ends, the birds gather in flocks that number 25 or more.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In winter, birds of other species may join these flocks.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In Tibet’s mountains, a study found that no other local songbird starts to breed so early: generally in early April. The breeding runs on through July. Higher up, it starts later.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1",
+       "wp:Breeding_and_nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "At one nest, the study in Tibet saw two females in attendance. It means that “cooperative breeding” may be a practice of this species.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Even so, nesting together is rare: under 1% of the nests have it. In a relative, the black-throated bushtit, the figure is 50%.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Northwest China is filled whole, though its sentence says only “much of” it. Tibet, which the map calls Xizang, is filled whole, though its sentence names only the mountains there.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Breeding_and_nesting/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CN-region-northwest-china",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Northwest China"
+     }
+    },
+    {
+     "area": "CN-XZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Breeding_and_nesting/p1/s1",
+      "from": "Tibet"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from two sentences of Wikipedia’s; the old book’s words fill no land. Northwest China and Tibet (Xizang on the map) are each filled whole: one sentence says “much of” Northwest China, the other names the mountains of Tibet. Of China, only these two parts are filled; “central China”, named in the first line below, is not drawn. Not drawn either: the Tian Shan and the Himalayas (mountains), the Tibetan Plateau, Karakoram National Park, and the old book’s Central Asia, Turkestan and Yarkand. The book, of 1850–83, names Central Asia for the bird’s genus.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "hab3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all year round in the Tian Shan mountains and in central China. The Himalayas have it too, mainly in winter.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Much of Northwest China lies within its range, and so do the Himalayas and the plateau of Tibet.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The old book knew the bird “only in Turkestan and Yarkand”. So it appeared to stand for a genus, a group of related birds, found in Central Asia alone.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From 2005 to 2007, the study in Tibet saw nests decline significantly. It was not certain what lay behind so steep a loss.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest failure from predation",
+        "stat": {
+         "id": "pred",
+         "fig": "34",
+         "unit": "%",
+         "as": "only 34%",
+         "on": [
+          "wp:Survival/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Average for birds of similar habitats",
+        "stat": {
+         "id": "pred-others",
+         "fig": "80",
+         "unit": "%",
+         "as": "average of 80%",
+         "on": [
+          "wp:Survival/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Nest failure through predators is relatively low for this bird. The reason may be that its nests are well camouflaged, or simply that predators are lacking where it lives.",
+      "on": [
+       "wp:Survival/p1/s1",
+       "wp:Survival/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The climate it lives in is very cold. Yet it lacks a special blood vessel that, in many birds fitted for the cold, runs through the skull in a way that keeps heat loss as small as can be.",
+      "on": [
+       "wp:Survival/p1/s3",
+       "wp:Survival/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "That it has none points to other ways of getting through the cold.",
+      "on": [
+       "wp:Survival/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One discovery was “egg dumping”: the whole clutch of one female lay in a nest that was not hers.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Late in the season, the broods tended to hold a larger share of females.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Nikolai Severtzov, a Russian ornithologist (a scientist who studies birds), was the first to describe the species. That was in 1873.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The old book spells him “Dr. Severtzoff”, calls him “the celebrated Russian traveller”, and says that he discovered the bird in Turkestan.",
+      "on": [
+       "range2",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Leptopoecile, the first word of its scientific name, goes back to the Greek word leptos: “slender” or “delicate”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The second word, sophiae, comes from the woman’s name Sophia: so James A. Jobling supposed, and he thought it might refer to a tsarina (an empress) of Russia. More likely, though, it refers to Severtzov’s own wife, Sofia Alexandrovna Poltoratskaya.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In 1865–1866, for about a year, she was a member of his Tian Shan expedition. She gathered insects and plants; and, being a talented artist, she drew many sketches.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s4",
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It belongs to the bushtit family, the Aegithalidae. Four subspecies of it are recognised; the exact borders between their ranges are not well known.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p3/s1",
+       "wp:Taxonomy_and_systematics/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "On average an egg measures 15.6 mm by 11.6 mm.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s7"
+   ],
+   "why": "the egg’s weight stands on a ruler beside the bird’s own; one measure of the egg is enough for a child"
+  },
+  {
+   "say": "On average 4.3 eggs hatch, and 3.8 of the young live to fledge.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s9"
+   ],
+   "why": "two means with fractions, hard for a child; the page would pass 60 statements"
+  },
+  {
+   "say": "The chicks’ eyes open at roughly 7 days, as a third row on the ruler of days.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s11"
+   ],
+   "why": "the line on the chicks already says it; a row would spend three more of Wikipedia’s words"
+  },
+  {
+   "say": "A paper of 2016 placed the bird in a forest-steppe community of the middle heights of the Tian Shan.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a term of the paper’s that a child would not follow, and no plain word for it is sourced"
+  },
+  {
+   "say": "One sentence calls the male’s underparts blue-mauve, another violet-blue.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ],
+   "why": "two words for one colour; the lead keeps the one the article uses three times"
+  },
+  {
+   "say": "Wikidata has a clutch of 6 and 15 days on the eggs.",
+   "on": [
+    "wd:P7725",
+    "wd:P7770"
+   ],
+   "why": "the only source Wikidata names for both is a handbook that this site never copies from; neither may be shown"
+  },
+  {
+   "say": "Wikidata calls the bird endemic to the Sela Pass.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "a bird that the article spreads over several mountain ranges cannot be found only at one pass; and the statement’s one reference is a web address of a site this site links and never reads"
+  },
+  {
+   "say": "The tsarina whom Jobling had in mind is named in the article.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "a third long name in one line; the line keeps the wife’s, which the article thinks the likelier"
+  },
+  {
+   "say": "The expedition of 1865–1866 also went to Issyk-Kul.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "one more place name in a line about a person; the Tian Shan is the place the rest of the page speaks of"
+  },
+  {
+   "say": "The four subspecies fall into two groups, a dark one of high altitudes and a light one of lower ground, and the proposal has been made that the two may really be two species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s2",
+    "wp:Taxonomy_and_systematics/p4/s3"
+   ],
+   "why": "Its names was the longest part of the page, and the page passed 60 statements; a split that is only proposed is the easiest thing to leave out"
+  },
+  {
+   "say": "The old book repeats the describer’s own remarks on the bird, from an essay that Mr. Dresser had mostly put into English.",
+   "on": [
+    "range2"
+   ],
+   "why": "the remarks themselves are not among the passages in hand, so the page has nothing to show for them; the line on the describer already quotes this passage"
+  },
+  {
+   "say": "The blood vessel that the bird lacks is one that helped songbirds to settle in cold climates.",
+   "on": [
+    "wp:Survival/p1/s5"
+   ],
+   "why": "said of songbirds at large; the fun fact is long enough without it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-browed tit-warbler”, the revision of 26 November 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q1590939, as it stood on 20 September 2026: no wingspan. Gould, 1850–83, vol. 2, the unnumbered page of the account: none in the passages in hand."
+  }
+ ],
+ "doubts": [
+  "The habitat: one sentence of the article has the bird prefer dry shrubland in the mountains, the opening names boreal forests as its natural habitat, and the game card has forest. Both sentences are on the page, the second named as another sentence of the article; “the forests of the north” is this page’s plain word for boreal, from general knowledge.",
+  "The Himalayas: the opening can be read two ways (the bird stays there all year; or it is there mainly as a winter bird). The Range line keeps both halves and decides nothing.",
+  "The 34% and the 80%: the sentence can be read as the share of nests that fail through predators, or as predators’ share among the nests that fail. The names of the two rows keep the sentence’s own terms and decide nothing.",
+  "Days on the eggs: Wikipedia has around 20.5, Wikidata 15. Wikidata’s names as its only source a handbook that this site never copies from, so it is not shown; Wikipedia’s stands. The same holds for Wikidata’s clutch of 6, which lies inside Wikipedia’s four to six.",
+  "Wikidata’s “endemic to: Sela Pass” is not shown: the article gives the bird several mountain ranges, and the statement’s reference is a web address of a site that this site links and never reads. The packet marks it as one that may be shown; this page leaves it out.",
+  "The describer’s name: the article writes Severtzov and, in three sentences, Severtsov; the old book writes Severtzoff. The page uses Severtzov in its own lines and gives the book’s spelling as the book’s.",
+  "The book’s year: the packet’s citation gives 1850–83 for the whole work, and the page says so. The account itself cannot be older than 1873, the year the article gives for the first description; the page gives no single year for it.",
+  "The map, the book: the passage names Central Asia for the bird’s genus and gives the bird itself “only in Turkestan and Yarkand”. Central Asia is the name of an area of the set (five lands, Kazakhstan to Turkmenistan), and a first build filled it by the rule of names. The second reader of that fill doubted it in round 601: the book says the region of the genus, confines the bird to its two places, and its Central Asia is wider than the set’s five lands (Yarkand lies outside them). A doubt is not argued with: the book now fills nothing, the map is filled from the two sentences alone, and the book’s three names stand in a line of the Range and in the line under the map. A builder may rule otherwise.",
+  "The map, Turkestan and Yarkand: no area of the set has either name. Turkestan is an old name for a wide stretch of inner Asia and matches no one area; Yarkand is a town and its district. The spec has no map of the book’s (the box “About this map” may speak of no book where no book fills a place), so the two are named as not drawn in the line under the map.",
+  "The map and the ruling of 7 Dec 2026 on a far land that only an old book names: it did not decide here. Central Asia is named by the old book alone, but it is no far land: it borders Northwest China, which the article names. It is left unfilled for the reader’s doubt about the book’s words, not for that ruling.",
+  "The map, China: one sentence names much of Northwest China, a region the set has; it is filled whole by the clause “part”. Another names the mountains of Tibet for a study of the bird’s breeding; the set has Tibet as Xizang, filled whole by the clause “part”, as “lives” (a bird that breeds there lives there; the opening calls it resident). The opening names central China, a part the set does not have (its South Central China is another region). As the sentences name parts of China that the set has, China is filled in those parts only and not whole, and the line under the map says so.",
+  "The map, the lists: the article’s list of the four subspecies names lands and provinces for each (among them lands of Central Asia and of the Himalayas, and provinces of China). They stand in a list, not in sentences, and nothing can be cited from them; the map draws none of them for the article.",
+  "The status: no sentence of the article speaks of one (the article’s box does, with the same status as Wikidata’s, and a box is not cited). Nothing is added to the status tile.",
+  "Food pictures: the build has no picture of a spider, so the spiders are said in a line. The three pairs of picture and word used here were all read before (a flying beetle as a stand-in for insects; grain for seeds and a blackcurrant for berries as fitting).",
+  "The old book’s plate: the passage says its figures were drawn life-size from a male lent by Captain Biddulph. The leaves in hand hold no figure, so the page tells this and shows no picture.",
+  "“Fledging” is kept as the article’s word in the name of a row, with “leaving the nest” beside it as this page’s plain word; the terms “upper tail-coverts” and “monogamous” each come with what they mean, from general knowledge. The second reader held all three as true.",
+  "The clutch: a first name of the figure, “Eggs in a clutch”, over 4–6 eggs was doubted in round 601, since the sentence adds that as many as nine may be laid; the name now carries the nine.",
+  "Cooperative breeding: a first wording explained the term in words of this page’s own, and was doubted in round 601; the line now shows what the study saw and gives the term as the article’s."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Ramphastos toco",
+ "files": {
+  "sections/wikipedia/Toco_toucan.html": {
+   "url": "https://en.wikipedia.org/wiki/Toco_toucan",
+   "fetched": "2026-12-07T20:05:34Z",
+   "bytes": 505130,
+   "sha256": "6df84ae016ff7aeb0ea022be96d93c7d060783460e33d260d103d107d0e85cc2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q376038.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q376038.json",
+   "fetched": "2026-12-07T20:05:44Z",
+   "bytes": 141923,
+   "sha256": "71aaec11cd1491743fa52c559b1e1c2aa24b972ce5c55eb219ad9ccf142bd6cc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q376038.html": {
+   "url": "https://www.wikidata.org/wiki/Q376038",
+   "fetched": "2026-12-07T20:05:39Z",
+   "bytes": 507395,
+   "sha256": "e3fd55fcc938f1a746aa67c84e43d29c1a96ef7d9e2c07c62b2e00dda6d8a704",
+   "licence": "CC0 1.0"
+  }
+ }
+}

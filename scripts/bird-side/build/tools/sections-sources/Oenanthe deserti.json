@@ -1,0 +1,26 @@
+{
+ "bird": "Oenanthe deserti",
+ "files": {
+  "sections/wikipedia/Desert_wheatear.html": {
+   "url": "https://en.wikipedia.org/wiki/Desert_wheatear",
+   "fetched": "2026-12-07T12:37:44Z",
+   "bytes": 160863,
+   "sha256": "e127d43030b3b7fbce93578ca60db66922c0ab654da78bba79bb131a958c31ac",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q769934.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q769934.json",
+   "fetched": "2026-12-05T05:23:52Z",
+   "bytes": 167656,
+   "sha256": "644237f9fb0457f0cc146972b39d2351c68fd63c31ed9ad0292e18f6b82e0fb1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q769934.html": {
+   "url": "https://www.wikidata.org/wiki/Q769934",
+   "fetched": "2026-12-07T12:38:20Z",
+   "bytes": 590567,
+   "sha256": "884bf964fc618b4d30486310258dcd54c09940c52c21d4bd8540504c29c48906",
+   "licence": "CC0 1.0"
+  }
+ }
+}

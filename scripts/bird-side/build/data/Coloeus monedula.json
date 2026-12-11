@@ -1,0 +1,724 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coloeus monedula",
+ "common": "Western Jackdaw",
+ "card": {
+  "id": 569,
+  "common": "Western Jackdaw",
+  "set": "promoUK",
+  "points": 3.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Jackdaws love eye contact and communicate with other corvids via their eyes.",
+  "power": "Cache up to 3 [wild] from your supply on this bird. For each, gain 1 [die] from the birdfeeder.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 245,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     245,
+     0
+    ],
+    [
+     245,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 245,
+     "page": "unnumbered page",
+     "text_layer": "CORVUS MONEDULA, Linn. Jackdaw.",
+     "text": "CORVUS MONEDULA, Linn. Jackdaw.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Corvus monedula, “Jackdaw”: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 245,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     245,
+     14
+    ],
+    [
+     245,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 245,
+     "page": "unnumbered page",
+     "text_layer": "To say that the Jackdaw is strictly indigenous to the British Islands, that it is gregarious, and that it associates with Rooks for the greater part of the year will not be adding to the information regarding it already recorded; yet such affirmations are necessary whenever the subject is treated of in an independent work.",
+     "text": "To say that the Jackdaw is strictly indigenous to the British Islands, that it is gregarious, and that it associates with Rooks for the greater part of the year will not be adding to the information regarding it already recorded; yet such affirmations are necessary whenever the subject is treated of in an independent work.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 245,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     245,
+     32
+    ],
+    [
+     245,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 245,
+     "page": "unnumbered page",
+     "text_layer": "The formidable Raven is the first to breed, its nest being formed in January or in the beginning of the ensuing month; the Crow is a little later; the Rook, when Valentine’s day comes round, may be seen coquetting with his mate; the impulses of the Daw do not, however, prompt him to perform this duty so early, and it is fully a month later before he weds; and the pairs betake themselves, for the purpose of breeding, to belfries, towers, church-steeples, precipitous rocks on the sea-shore, pits of chalk, old gateways in towns, holes of pollard trees, or deserted rabbit- and fox-holes on the hillside.",
+     "text": "The formidable Raven is the first to breed, its nest being formed in January or in the beginning of the ensuing month; the Crow is a little later; the Rook, when Valentine’s day comes round, may be seen coquetting with his mate; the impulses of the Daw do not, however, prompt him to perform this duty so early, and it is fully a month later before he weds; and the pairs betake themselves, for the purpose of breeding, to belfries, towers, church-steeples, precipitous rocks on the sea-shore, pits of chalk, old gateways in towns, holes of pollard trees, or deserted rabbit- and fox-holes on the hillside.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 245,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     245,
+     37
+    ],
+    [
+     245,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 245,
+     "page": "unnumbered page",
+     "text_layer": "It is not until the beginning of April that they collect sticks and roots to make a platform for the future nest, and wool, old rags, or other soft materials to line it with.",
+     "text": "It is not until the beginning of April that they collect sticks and roots to make a platform for the future nest, and wool, old rags, or other soft materials to line it with.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 245,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     245,
+     46
+    ],
+    [
+     245,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 245,
+     "page": "unnumbered page",
+     "text_layer": "Apparently the sole aim of the bird is to build on from time to time, and pile up from year to year sufficient to raise its nest to the mouth of the opening; and if left undisturbed for a number of years, it generally succeeds in accomplishing its object.",
+     "text": "Apparently the sole aim of the bird is to build on from time to time, and pile up from year to year sufficient to raise its nest to the mouth of the opening; and if left undisturbed for a number of years, it generally succeeds in accomplishing its object.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n244/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 246,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     246,
+     7
+    ],
+    [
+     246,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are four or five in number, of a regular oval form, and of a pale greenish blue, covered, particularly at the larger end, with round, distinct spots of dark brown and pale purplish brown; their length varies from one inch and a third to one inch and a half.",
+     "text": "The eggs are four or five in number, of a regular oval form, and of a pale greenish blue, covered, particularly at the larger end, with round, distinct spots of dark brown and pale purplish brown; their length varies from one inch and a third to one inch and a half.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 246,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     246,
+     11
+    ],
+    [
+     246,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "unnumbered page",
+     "text_layer": "Besides his love for the society of man, the popularity of the Jackdaw is enhanced by its graceful and buoyant flight round and about church and other towers, its loquacious cackling, the readiness with which it becomes domesticated, its powers of imitating the human voice, and its droll and comical ways; while in the sheep-walk he is no less interesting for the inquisitive manner with which he probes the close-cropped turf before the nose of the sheep, and perches on their backs with the utmost complacency.",
+     "text": "Besides his love for the society of man, the popularity of the Jackdaw is enhanced by its graceful and buoyant flight round and about church and other towers, its loquacious cackling, the readiness with which it becomes domesticated, its powers of imitating the human voice, and its droll and comical ways; while in the sheep-walk he is no less interesting for the inquisitive manner with which he probes the close-cropped turf before the nose of the sheep, and perches on their backs with the utmost complacency.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 246,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     246,
+     22
+    ],
+    [
+     246,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "unnumbered page",
+     "text_layer": "As a feeder, the Jackdaw may be said to be omnivorous; for he disdains not to eat carrion, insects, grubs, worms, shelled mollusks, and crustaceans; to which are added grain, seeds, and fruits, eggs, and even weakly birds.",
+     "text": "As a feeder, the Jackdaw may be said to be omnivorous; for he disdains not to eat carrion, insects, grubs, worms, shelled mollusks, and crustaceans; to which are added grain, seeds, and fruits, eggs, and even weakly birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 246,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     246,
+     25
+    ],
+    [
+     246,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "unnumbered page",
+     "text_layer": "As regards distribution, if the Jackdaw of Macedonia (Corous collaris, Drumm.) be regarded as a mere local variety, then the present bird ranges over central Europe (as far north as nearly to the 65th degree of latitude), the islands of the Mediterranean, North Africa, Cashmere, and Amoorland.",
+     "text": "As regards distribution, if the Jackdaw of Macedonia (Corvus collaris, Drumm.) be regarded as a mere local variety, then the present bird ranges over central Europe (as far north as nearly to the 65th degree of latitude), the islands of the Mediterranean, North Africa, Cashmere, and Amoorland.",
+     "differences": [
+      {
+       "text_layer": "Corous",
+       "scan": "Corvus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 246,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     246,
+     9
+    ],
+    [
+     246,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "unnumbered page",
+     "text_layer": "They are laid in May, and the young are able to fly by the end of June.",
+     "text": "They are laid in May, and the young are able to fly by the end of June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 246,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     246,
+     16
+    ],
+    [
+     246,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "unnumbered page",
+     "text_layer": "The young have no trace of the hoary hind head until after the first moult; but as they increase in age the crown becomes of a steel-blue, the hinder part of the head and neck hoary; and the irides during the first autumn are generally of a dark brown, which ultimately gives place to pearly white.",
+     "text": "The young have no trace of the hoary hind head until after the first moult; but as they increase in age the crown becomes of a steel-blue, the hinder part of the head and neck hoary; and the irides during the first autumn are generally of a dark brown, which ultimately gives place to pearly white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits2",
+     "nest1",
+     "nest2",
+     "nest4",
+     "size2",
+     "voice1",
+     "food1",
+     "range1",
+     "nest10",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 245,
+   "parts": [
+    [
+     "Deutschl., p. 172.",
+     "ib., p. 173."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 245,
+   "parts": [
+    [
+     "The Carrion-Crow and",
+     "with all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 245,
+   "parts": [
+    [
+     "If left unmolested,",
+     "the other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 245,
+   "parts": [
+    [
+     "It is true that",
+     "in Cornwall."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 245,
+   "parts": [
+    [
+     "In the spring,",
+     "two species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 245,
+   "parts": [
+    [
+     "At this time,",
+     "been engaged."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 245,
+   "parts": [
+    [
+     "Mr. Wolley informed",
+     "the foundation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 245,
+   "parts": [
+    [
+     "Taking its rise",
+     "support a nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 245,
+   "parts": [
+    [
+     "Referring to the",
+     "the Crow"
+    ],
+    {
+     "leaf": 246,
+     "p": [
+      "kind cover their",
+      "Windsor Forest."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 246,
+   "parts": [
+    [
+     "In the course",
+     "of nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 246,
+   "parts": [
+    [
+     "On the first",
+     "or not.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 246,
+   "parts": [
+    [
+     "The Corvus monedula",
+     "of Corvus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 246,
+   "parts": [
+    [
+     "Many a time has",
+     "liked it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 246,
+   "parts": [
+    [
+     "The garden was",
+     "for insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 246,
+   "parts": [
+    "Earwigs and spiders were his favourite food."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 246,
+   "parts": [
+    [
+     "I recollect his",
+     "of eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 246,
+   "parts": [
+    [
+     "The Jackdaws from",
+     "his abode."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 246,
+   "parts": [
+    [
+     "Jack was a very",
+     "human voice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits2",
+  "nest1",
+  "nest2",
+  "nest4",
+  "size2",
+  "voice1",
+  "food1",
+  "range1",
+  "nest10",
+  "size3"
+ ]
+}

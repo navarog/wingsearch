@@ -1,0 +1,996 @@
+{
+ "bird": "Mycteria americana",
+ "slug": "wood-stork",
+ "name": "Wood Stork",
+ "sources": {
+  "wikipedia": "Wood_stork",
+  "wikidata": "Q990175"
+ },
+ "why": [
+  "The lead is the way it feeds: the article gives two paragraphs to hunting without sight, with the depth of the water and two ways of walking, and the bird’s nesting hangs on shallow water full of fish. The page has no picture, so the lead opens on a line and a ruler of that depth.",
+  "Where the sources give numbers they are drawn: height against wingspan, the days on the eggs against the days to fledging, one glide against a trip to feed, a family’s need against what one chick eats. That it is the one stork breeding in North America stands first under Range, over a map filled from the 1903 book with three breeding places from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Fishing without looking",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This stork hunts without using its eyes. In the dry season it generally walks slowly forward with its bill under the water, groping for food.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s2",
+       "wp:Diet_and_feeding/p2/s5",
+       "wp:Diet_and_feeding/p3/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "That is why it needs shallow water, crowded with fish, to feed well.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Dry season, on average",
+        "stat": {
+         "id": "deep-dry",
+         "fig": "17",
+         "unit": "cm",
+         "as": "about 17 centimetres",
+         "on": [
+          "wp:Diet_and_feeding/p3/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Wet season, usually",
+        "other": true,
+        "stat": {
+         "id": "deep-wet",
+         "fig": "10",
+         "unit": "cm",
+         "as": "about 10 centimetres",
+         "on": [
+          "wp:Diet_and_feeding/p3/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "How deep the water is where it feeds."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Another way, used in the wet season, is foot stirring: it moves very slowly, bill held in the water, and pumps a foot up and down ahead of every step.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s3",
+       "wp:Diet_and_feeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall an adult stands",
+       "stat": {
+        "id": "tall",
+        "fig": "83–115",
+        "unit": "cm",
+        "as": "83–115 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "140–180",
+        "unit": "cm",
+        "as": "140–180 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "tall",
+        "label": "Standing height"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s weight",
+       "stat": {
+        "id": "wt-m",
+        "fig": "2.5–3.3",
+        "unit": "kg",
+        "as": "typically weighs 2.5–3.3 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "A female’s weight",
+       "stat": {
+        "id": "wt-f",
+        "fig": "2–2.8",
+        "unit": "kg",
+        "as": "weighs 2.0–2.8 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An adult has a bare head and neck: scaly, dark grey skin. The long black bill curves downward. The feathers are mostly white; the tail and some feathers of the wings are black and shine greenish and purplish.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book gives its weight as 10 or 12 pounds, and the female as smaller than the male.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can adapt to many kinds of wetland in the tropics and subtropics whose water level rises and falls.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Breeding starts when the water level drops and the fish crowd closer together. Then there is food enough for the nestlings.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its nesting trees stand over water or have water all round. In fresh water it nests mainly in Taxodium forests (in the U.S.); in estuaries, generally in mangroves.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s2",
+       "wp:Distribution_and_habitat/p6/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are most of its food in the dry season; insects add to them.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In the wet season fish are about half of what it eats and crabs about 30%; the rest is insects and frogs.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Daily food, estimated",
+       "stat": {
+        "id": "need",
+        "fig": "520",
+        "unit": "g",
+        "as": "an estimated 520 grams",
+        "on": [
+         "wp:Diet_and_feeding/p1/s4"
+        ]
+       },
+       "whose": "What one adult needs."
+      },
+      {
+       "kicker": "It can travel to feed",
+       "stat": {
+        "id": "far",
+        "fig": "80",
+        "unit": "km",
+        "as": "over 80 kilometres",
+        "on": [
+         "wp:Diet_and_feeding/p3/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A family’s need, one breeding season",
+        "stat": {
+         "id": "fam",
+         "fig": "200",
+         "unit": "kg",
+         "as": "about 200 kilograms",
+         "on": [
+          "wp:Diet_and_feeding/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "One chick eats, before fledging",
+        "other": true,
+        "stat": {
+         "id": "chick",
+         "fig": "16.5",
+         "unit": "kg",
+         "as": "about 16.5 kilograms",
+         "on": [
+          "wp:Diet_and_feeding/p4/s5"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five cream-coloured eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "Eggs 2–3",
+         "to": "Eggs 2–3"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "27–32",
+        "unit": "days",
+        "as": "27 to 32 days",
+        "on": [
+         "wp:Breeding/p5/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "60–65",
+        "unit": "days",
+        "as": "60 to 65 days",
+        "on": [
+         "wp:Breeding/p6/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in colonies: one tree may hold up to 25 nests. The male builds the nest of sticks and green twigs; it measures about 1 metre across.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book calls the nest a platform of sticks in trees.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cream-coloured, roughly 68 by 46 mm. Both parents sit on them.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "On warm, clear days it flaps steadily upward, to 610 metres at least, and then glides. While gliding it need not flap at all, since the thermals can bear its weight.",
+      "on": [
+       "wp:Flight/p1/s3",
+       "wp:Flight/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book: at times it “mounts high in air and performs the most beautiful evolutions, with motionless wings, like a Turkey-buzzard”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "One glide can cover",
+       "stat": {
+        "id": "glide",
+        "fig": "16–24",
+        "unit": "km",
+        "as": "16 to 24 kilometres",
+        "on": [
+         "wp:Flight/p1/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Resident in Florida",
+       "to": "Resident in Florida"
+      }
+     },
+     {
+      "area": "sub-caribbean",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "West Indies",
+       "to": "West Indies"
+      }
+     },
+     {
+      "area": [
+       "sub-central-america",
+       "con-south-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "Mexico, Central and South America",
+       "to": "Mexico, Central and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "S. Atlantic and Gulf States",
+       "to": "S. Atlantic and Gulf States"
+      },
+      "why": "two groups of States, and no area of the map’s set has the name of either"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest1",
+       "from": "the Gulf States",
+       "to": "the Gulf States"
+      },
+      "why": "a group of States, and no area of the map’s set has that name; Florida, named beside it, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "across in corresponding latitudes",
+       "to": "the Colorado River"
+      },
+      "why": "a direction and a limit (“across … to”), and the limit is a river"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "N. regularly coastwise to the Carolinas",
+       "to": "up the Mississippi to the Ohio"
+      },
+      "why": "limits (“N. … to”, “up … to”): the book says how far north the bird goes regularly, along the coast and up a river"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "casually to Pennsylvania",
+       "to": "New England"
+      },
+      "why": "the book has the bird there only casually: a straggler"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Caribbean is filled whole for “West Indies”. Of the United States the book’s words fill Florida alone; what else it names there is listed as named in the book, not drawn.",
+    "on": [
+     "range1",
+     "nest1",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-GA",
+      "US-NC",
+      "US-SC"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Georgia",
+      "to": "North and South Carolina"
+     }
+    },
+    {
+     "area": "CUB",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p4/s1",
+      "from": "Cuba"
+     }
+    },
+    {
+     "area": [
+      "US-AL",
+      "US-MS"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Alabama",
+      "to": "Mississippi"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a 1903 book, except where the legend says Wikipedia: its sentences add Georgia, the Carolinas and Cuba as breeding lands, and Alabama and Mississippi. The book’s fills show more than the lines below: South America whole, not only south to northern Argentina; the Caribbean whole, Hispaniola too, where the bird is gone. Six states of the United States are filled, as the legend lists them; the rest of the United States is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other stork breeds in North America. Today this one lives in South America (as far south as northern Argentina), Central America, Mexico, Cuba and the south-east of the United States.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the United States small populations breed in Florida, Georgia and both Carolinas. After breeding, birds may be met farther west, as far as Mississippi and Alabama.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the Caribbean it is known to breed at just two places, both in Cuba. It is gone from Hispaniola and only a vagrant on other islands there.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "in the United States it counts as threatened. From 1984 to 2014 its status there was endangered, after habitat loss and drought had cut its numbers.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Florida’s Everglades were once its stronghold in the United States. Levees and drains there changed the timing of high and low water; nesting shifted with it, and numbers fell.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Threats/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Visitors can make nests fail: in one study, nests that boats went by at about 20 metres or closer fledged 0.1 chicks on average, where that area’s usual rate was about 0.9 chicks a nest.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In hot weather an adult cools itself with its own droppings: it squirts them, watery, onto a leg bent backward, one leg and then the other, where they run down and evaporate.",
+      "on": [
+       "wp:Excretion_and_thermoregulation/p1/s4",
+       "wp:Excretion_and_thermoregulation/p1/s5",
+       "wp:Excretion_and_thermoregulation/p1/s6",
+       "wp:Excretion_and_thermoregulation/p1/s7",
+       "wp:Excretion_and_thermoregulation/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then, storks without a nest of their own gang up and try to take one over. Within about 15 minutes its eggs and young are thrown out.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Chicks grow fast: at 3 to 4 weeks they are about half as tall as an adult.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In 1758 Linnaeus named it twice in one book, from two differing accounts: Mycteria americana and Tantalus loculator. Later the two proved to be one species; americana, which comes first, is the name kept.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s2",
+       "wp:Taxonomy_and_etymology/p1/s3",
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book has it as T. loculator, with the English names American Wood Stork, Wood Ibis and “Colorado Turkey”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It used to be called the “wood ibis”, likely because its bill curves downward. It is no ibis.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Local names for it include “preacher”, “gourdhead”, “ironhead”, “stonehead” and “flinthead”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p3/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wet-season shares of its time: groping about 40%, foot stirring about 35%.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s3",
+    "wp:Diet_and_feeding/p2/s4"
+   ],
+   "why": "the page ran long; the lead keeps the two ways and the depth of the water"
+  },
+  {
+   "say": "It takes big fish more often than small ones, in some cases even where small ones are the more plentiful.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On the way to feed it averages about 24.5 km an hour; flapping it does 34.5, gliding about 20.",
+   "on": [
+    "wp:Flight/p2/s1",
+    "wp:Flight/p2/s2"
+   ],
+   "why": "the sentences write the unit out in words, which the generator’s list of units does not know, so the three cannot stand on a ruler; as a line it was cut for length"
+  },
+  {
+   "say": "When the day is not warm and clear enough, late in the afternoon or under cloud, it flaps and glides in turn, for short spells.",
+   "on": [
+    "wp:Flight/p1/s2"
+   ],
+   "why": "the page ran long; the 1903 book’s “alternate flapping and sailing” says as much"
+  },
+  {
+   "say": "It flies with neck stretched out, legs and feet trailing.",
+   "on": [
+    "wp:Flight/p1/s7"
+   ],
+   "why": "read true in the first round; cut for length"
+  },
+  {
+   "say": "Outside breeding it usually feeds in flocks; when breeding, alone or in small groups. The 1903 book calls it gregarious.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s1",
+    "nest1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Taxodium trees the nests are generally near the top, often 18 to 24 metres up; in mangroves some are at about 2.5 metres, others at about 6.5.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "a hedge stands far before the figures, and the page ran long"
+  },
+  {
+   "say": "The green twigs usually go in once the frame of sticks is done and before the eggs; they help keep the nest insulated.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A chick hatches helpless, at 62 grams on average.",
+   "on": [
+    "wp:Breeding/p6/s1"
+   ],
+   "why": "the page ran long; Food shows what a chick eats"
+  },
+  {
+   "say": "Around 62% of pairs hatch one egg or more in a year, on average; about 31% of nests fledge a bird.",
+   "on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p7/s3"
+   ],
+   "why": "the article’s own definition of hatching success is hard for a child of ten"
+  },
+  {
+   "say": "Raccoons and caracaras take many eggs and chicks.",
+   "on": [
+    "wp:Breeding/p7/s4",
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It is mature at 4 years, but usually raises no young before its fifth year.",
+   "on": [
+    "wp:Breeding/p6/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Breeding adults also give their chicks shade with their wings when it is hot.",
+   "on": [
+    "wp:Excretion_and_thermoregulation/p1/s10"
+   ],
+   "why": "the fun fact on cooling is long already"
+  },
+  {
+   "say": "From three weeks old, chicks are big enough to stay alone and guard the nest.",
+   "on": [
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p6/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Mexico colonies breed only on the Pacific coast, lately confirmed in Colima and Oaxaca; birds that are not breeding are found on the Atlantic coast too.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "cut for length, together with the two states’ mark on the map; Mexico is filled from the book"
+  },
+  {
+   "say": "Santa Catarina, a state of Brazil, had no storks from the late 1960s until the mid-1990s; now they are met there regularly again.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "one state of one land; Conservation keeps to the United States, where the listing is"
+  },
+  {
+   "say": "In South America, hunting and the collecting of eggs by people have been blamed as one cause of its decline.",
+   "on": [
+    "wp:Threats/p1/s1"
+   ],
+   "why": "read true in the first round; cut for length"
+  },
+  {
+   "say": "People watching on foot from 75 metres or more made no significant difference to nesting.",
+   "on": [
+    "wp:Threats/p1/s3"
+   ],
+   "why": "read true in the first round; cut for length"
+  },
+  {
+   "say": "Habitat change is held to be the main threat to the storks of the United States.",
+   "on": [
+    "wp:Threats/p2/s1"
+   ],
+   "why": "the line on the Everglades tells what changed"
+  },
+  {
+   "say": "A 1903 book says it frequents the most thickly wooded swamps and bayous, fairly swarming where it breeds.",
+   "on": [
+    "nest1"
+   ],
+   "why": "read true in the first round; cut for length"
+  },
+  {
+   "say": "A 1903 book has it resident and abundant in Florida and the Gulf States, and regularly north along the coast to the Carolinas.",
+   "on": [
+    "nest1",
+    "habitat2"
+   ],
+   "why": "cut for length; the legend quotes the book’s words on Florida, and the box of the map lists the rest"
+  },
+  {
+   "say": "A 1903 book measures a male at nearly 4 feet of length and 5.50 feet of extent, the bill at 9.00 and 2.00 or more deep at its base.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures inside a quotation, so no figures; the passage names inches only for the wing; the article’s height and wingspan are drawn"
+  },
+  {
+   "say": "A 1903 book: the eggs are elliptical, 2.75 × 1.75, rough with a flaky substance, dead white with brownish stains.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the passage names no unit; the article’s colour and size are told (see the doubts)"
+  },
+  {
+   "say": "Mycteria is from a Greek word that means snout or trunk; americana tells where the bird lives.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ],
+   "why": "Its names has three tiles already"
+  },
+  {
+   "say": "A new chick’s thin grey down gives way to thick, woolly white down in about 10 days; a fledged young bird still has feathers on its head, and its bill is yellow.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It has 72 chromosomes.",
+   "on": [
+    "wp:Genome/p1/s1"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "In Florida it may be eaten by snakes that people brought in, Burmese pythons among them.",
+   "on": [
+    "wp:Predators_and_parasites/p3/s1"
+   ],
+   "why": "a hedged list of nine snakes"
+  },
+  {
+   "say": "Breeding can begin at any time from November to August and lasts about 4 months.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Both parents bring food back up onto the floor of the nest for the chicks, mainly fish 2 to 25 cm long.",
+   "on": [
+    "wp:Diet_and_feeding/p4/s1",
+    "wp:Diet_and_feeding/p4/s2"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: hunting without sight is taken as what the bird is known for; the article gives it two paragraphs. That no other stork breeds in North America, which the article’s opening has, stands first under Range; the bare head stands under Size and look.",
+  "The weight: Wikipedia gives a male 2.5–3.3 kg (with “typically”) and a female 2.0–2.8 kg; the 1903 book gives 10 or 12 pounds, about 4.5 to 5.4 kg, well above both. Wikipedia’s stand as the figures, the book’s in a small line under the look, named as the book’s. The article’s mean weights (2.7 kg, 2.42 kg, and 2.64 kg by another estimate) are not shown.",
+  "The size: the article gives a standing height and a wingspan; the 1903 book a length of the male (nearly 4 feet) and an extent of 5.50 feet, which is 167.6 cm and lies inside the article’s 140–180 cm. The book’s measures stand inside a quotation and are no figures; they are among the candidates. Wikidata’s wingspan of 150 cm names a work this site links and never copies, and is not shown; the card prints 155.",
+  "The clutch: Wikipedia has three to five eggs, the 1903 book 2–3. Both are shown, the book’s under the figure.",
+  "The eggs: the article calls them cream-coloured and about 68 by 46 mm; the 1903 book has them dead white with brownish stains and 2.75 × 1.75 with no unit named. The page tells the article’s colour and size; the book’s are among the candidates.",
+  "Foot stirring: the sentence that describes it names its season only as the period spoken of before; the wet season is named in the sentence before it. A second reader doubted the line until that sentence was cited too.",
+  "The depth of the water: the dry-season figure is an average, the wet-season one stands with “usually”. The generator’s hedge for both is “about”; the names of the two rows carry the rest.",
+  "The 200 kg for a family: its sentence does not say of what; the sentence before it speaks of what one adult needs each day. The row’s name says “need” and no more, and the ruler stands under Food.",
+  "Thermals: the page keeps the article’s word and does not explain it; its sources do not.",
+  "Flying speeds (about 24.5 km/h on the way to feed, 34.5 flapping, about 20 gliding): the sentences write the unit out in words, which the generator’s list of units does not know, so they cannot stand as figures. They are among the candidates.",
+  "The trip to feed (over 80 km) first stood under the part titled “Flight”. A second reader doubted the title, since the sentence does not say that the bird flies there; the figure now stands under Food.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year. The United States’ own listing stands beside it as the article’s part on conservation has it: threatened today, endangered from 1984 to 2014. The article’s opening calls that step a downlisting; the game card says the bird left the endangered species list of the United States in 2014. The page keeps the article’s fuller sentence.",
+  "The map, the book’s fills: Florida as “All year” for “Resident in Florida”; the Caribbean for “West Indies”; Central America (which in the map’s set holds Mexico) and South America for “Mexico, Central and South America”. Each is filled whole by the rule of names.",
+  "The map, the Gulf States: the book has the bird resident in “Florida and the Gulf States”. A first form filled Alabama, Mississippi, Louisiana and Texas as “All year” for that group name, as a name that holds several areas; second readers doubted each of the four, since the words name none of those States. The fills were taken out, and the group names stand among the words not drawn. Louisiana and Texas are therefore not filled; no line of the page names them.",
+  "The map, Alabama and Mississippi: filled as “Lives” for the article’s sentence that has birds reach them once breeding is over (clause “end”: the western end of the range in the United States, which joins Florida and Georgia on the map). The sentence speaks of birds after breeding only, so the kind is “Lives”, not “Breeds”.",
+  "The map, Georgia and the Carolinas: filled as “Breeds” for the article’s sentence on the small breeding populations (clause “named”). Florida, named in the same sentence, keeps the book’s “All year”: a sentence does not paint over the whole of a book’s fill.",
+  "The map, the Caribbean: Cuba is marked “Breeds” inside the book’s fill, for the sentence on its two breeding places, the only ones known in the Caribbean. The other islands stay filled as “Lives” for the 1903 book’s “West Indies”, though the article has the bird gone from Hispaniola and a vagrant elsewhere: the set has no area for Hispaniola (two lands share the island), and no sentence names another island. The ruling of 7 Dec 2026 on a far land that only an old book names was read not to reach this: the Caribbean is no far land, and the article names Cuba in it. The line under the map says that the fill shows more than the lines below.",
+  "The map, South America: filled whole for the book’s words; the article’s own sentence on the range names the continent too, and has the bird south only to northern Argentina, which the line under the map says. Brazil is not marked “Breeds”: its sentence speaks of two regions of the land, and the page names neither.",
+  "The map, Mexico: a first form marked Oaxaca and Colima as “Breeds” for the sentence on confirmed colonies there, with a line on the Pacific colonies. Both were cut for length and are among the candidates. Mexico is drawn as part of the map’s Central America.",
+  "The map, not drawn from the book: the South Atlantic and Gulf States (group names), the stretch across to the Colorado River (a direction and a river), north to the Carolinas and up the Mississippi to the Ohio (limits), and Pennsylvania, New York, Wisconsin and New England (casual). The ruled row “Western U. S.” fills the United States for a region that holds the land’s name; these group names hold no name of the land, so they were not taken for words of that kind, and the guide’s rule was followed.",
+  "The line under the legend (which) was worded four times. Second readers doubted that Florida is one of the Gulf States in the book’s words, and then that the Gulf States “are not drawn” while Alabama and Mississippi are filled from Wikipedia. It now says only what the book’s words fill.",
+  "Food pictures: none. The build holds no picture of a fish, the main food, and a row of crab, frog and insect alone would mislead.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: cathemeral”, whose source is given only as an item number.",
+  "The length: 57 statements and about 1,070 words on the face, a little above the guide’s 1,000; the map with its six places in the legend and its two lines takes about 250 of them, and three rulers stand on the page. Cut for length: the rulers of Nesting and of Flight (their figures stand as large figures), the Mexican colonies, the 1903 book’s line on the range, and what stands among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p2/s2",
+   "why": "a listing of one country that has ended, not the Red List"
+  },
+  {
+   "on": "wp:lead/p2/s3",
+   "why": "one country’s list, not the Red List; the line beside the status tells of that listing"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p4/s3",
+   "why": "it speaks of an island the bird is gone from, and states no status on any list"
+  }
+ ]
+}

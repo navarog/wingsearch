@@ -1,0 +1,26 @@
+{
+ "bird": "Aeronautes saxatalis",
+ "files": {
+  "sections/wikipedia/White-throated_swift.html": {
+   "url": "https://en.wikipedia.org/wiki/White-throated_swift",
+   "fetched": "2026-12-07T16:35:24Z",
+   "bytes": 187771,
+   "sha256": "4527f839aaf76b4e88a7ae7004e91b98539fad6da8463bed8226900699878990",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q606956.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q606956.json",
+   "fetched": "2026-12-05T02:48:36Z",
+   "bytes": 120949,
+   "sha256": "54aec38d08c6c789d5e770849f6b316c0bdac5d8cc64ff0835a1c1f992dcb79a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q606956.html": {
+   "url": "https://www.wikidata.org/wiki/Q606956",
+   "fetched": "2026-12-07T16:35:34Z",
+   "bytes": 442207,
+   "sha256": "89b3b164948184ee86fc4fd6730eb60b17ec217753df28ee615578c3a024ea1b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

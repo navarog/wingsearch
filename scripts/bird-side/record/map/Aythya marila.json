@@ -1,0 +1,150 @@
+{
+ "bird": "Aythya marila",
+ "fills": [
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "In Iceland the Scaup breeds freely",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "the maritime portion of Britain",
+   "fact": "map2",
+   "why": "“strictly a winter visitant”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "winters",
+   "words": "the maritime portion of Britain",
+   "fact": "map2",
+   "why": "“strictly a winter visitant”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "the maritime portion of Britain",
+   "fact": "map2",
+   "why": "“strictly a winter visitant”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "GRL",
+   "kind": "lives",
+   "words": "found in Greenland",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "lives",
+   "words": "especially abundant in Holland and in all the fluviatile portions of Austria, Hungary",
+   "fact": "map6"
+  },
+  {
+   "area": "AUT",
+   "kind": "lives",
+   "words": "especially abundant in Holland and in all the fluviatile portions of Austria, Hungary",
+   "fact": "map6"
+  },
+  {
+   "area": "HUN",
+   "kind": "lives",
+   "words": "especially abundant in Holland and in all the fluviatile portions of Austria, Hungary",
+   "fact": "map6"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "northern Russia and Siberia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "northern Russia and Siberia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-region-northern-canada",
+   "kind": "breeds",
+   "words": "northern Canada",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "Japan",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Sutherlandshire",
+   "why": "one report of a female with her young, from June 1834, which the book itself thinks may be a mistake",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Lapland",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the whole of the northern regions of America, as well as all the countries in the same latitude in the Old World, from Norway to Siberia, China, and Japan",
+   "why": "parts of two continents told by a direction and a latitude, and the two ends of a span (“from … to …”): not lands named for themselves, and no area of the map’s set has such a name",
+   "fact": "nd3"
+  },
+  {
+   "words": "as far south as Amoy, in China",
+   "why": "a limit (“as far south as”), not a place named for itself",
+   "fact": "nd4"
+  },
+  {
+   "words": "in all parts of Southern Europe",
+   "why": "a region named as a whole; the book names no single land of it here",
+   "fact": "nd8"
+  },
+  {
+   "words": "in Algeria and in most of the other provinces of Africa north of the line",
+   "why": "these are lands of Africa, another continent than the Southern Europe named just before them; the map leaves that whole continent plain",
+   "fact": "nd5"
+  },
+  {
+   "words": "In India it is scarce and, according to Mr. Jerdon, is only found on the northern hills",
+   "why": "scarce there and found only on the northern hills, a small part of the land, so the land is left plain",
+   "fact": "nd6"
+  },
+  {
+   "words": "Turkey",
+   "why": "named with Austria and Hungary, after “the southern part of the European continent”: the book may mean the Turkey in Europe of its day, which is not the land the map has under that name",
+   "fact": "nd7"
+  }
+ ]
+}

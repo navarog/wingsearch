@@ -1,0 +1,762 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pluvialis apricaria",
+ "common": "European Golden Plover",
+ "card": {
+  "id": 553,
+  "common": "European Golden Plover",
+  "set": "promoUK",
+  "points": 5.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "These plovers are very sociable birds, forming large flocks to forage for food in winter.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, each player gains 1 [die] from the birdfeeder, starting with the player of your choice.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 839,
+   "page": "547",
+   "lines": [
+    [
+     839,
+     2
+    ],
+    [
+     839,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 839,
+     "page": "547",
+     "text_layer": "THE GOLDEN PLOVER. Charadrius pluvialis, Linnaius.",
+     "text": "THE GOLDEN PLOVER. Charádrius pluviális, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Charadrius pluvialis, Linnaius",
+       "scan": "Charádrius pluviális, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Golden Plover”, Charadrius pluvialis, Linnæus: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n838/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 839,
+   "page": "547",
+   "lines": [
+    [
+     839,
+     4
+    ],
+    [
+     839,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 839,
+     "page": "547",
+     "text_layer": "The Golden Plover breeds in the British Islands, but it is most plentifully and generally distributed on its migrations and during the colder months of the year.",
+     "text": "The Golden Plover breeds in the British Islands, but it is most plentifully and generally distributed on its migrations and during the colder months of the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n838/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n838/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     3
+    ],
+    [
+     840,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "In summer the Golden Plover has been found on Jan Mayen and in Greenland; while it is a regular visitor to Iceland, the Fjeroes and Northern Europe, and breeding as far south as the moors of Brabant, Luxembourg, Germany, and sparingly in Switzerland.",
+     "text": "In summer the Golden Plover has been found on Jan Mayen and in Greenland; while it is a regular visitor to Iceland, the Færoes and Northern Europe, and breeding as far south as the moors of Brabant, Luxembourg, Germany, and sparingly in Switzerland.",
+     "differences": [
+      {
+       "text_layer": "Fjeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     7
+    ],
+    [
+     840,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "Over the rest of the Continent it occurs on migration, passing the cold season in the basin of the Mediterranean, and wandering to Madeira as well as down the coast of Africa to Cape Colony.",
+     "text": "Over the rest of the Continent it occurs on migration, passing the cold season in the basin of the Mediterranean, and wandering to Madeira as well as down the coast of Africa to Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     9
+    ],
+    [
+     840,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "It visits Novaya Zemlya, and' inhabits the tundras of Siberia as far east as the Yenesei, but there the smaller C. dominiciis (the subject of the next article) predominates, and becomes its representative in Eastern Siberia.",
+     "text": "It visits Novaya Zemlya, and inhabits the tundras of Siberia as far east as the Yenesei, but there the smaller C. dominicus (the subject of the next article) predominates, and becomes its representative in Eastern Siberia.",
+     "differences": [
+      {
+       "text_layer": "and' inhabits",
+       "scan": "and inhabits"
+      },
+      {
+       "text_layer": "dominiciis",
+       "scan": "dominicus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     13
+    ],
+    [
+     840,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "In winter our Golden Plover has been found in Turkestan, Baluchistan and Sind.",
+     "text": "In winter our Golden Plover has been found in Turkestan, Baluchistan and Sind.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     15
+    ],
+    [
+     840,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "The slight and scantily-lined depression which serves for a nest is usually in short grass or heather, though often where the ground is quite bare; the eggs, 4 in number, are large in proportion to the size of the bird, and are of a yellowish stone-colour handsomely blotched and spotted with rich brownish-black: measurements 2 by I \"4 in.",
+     "text": "The slight and scantily-lined depression which serves for a nest is usually in short grass or heather, though often where the ground is quite bare; the eggs, 4 in number, are large in proportion to the size of the bird, and are of a yellowish stone-colour handsomely blotched and spotted with rich brownish-black: measurements 2 by 1·4 in.",
+     "differences": [
+      {
+       "text_layer": "I \"4 in",
+       "scan": "1·4 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     20
+    ],
+    [
+     840,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "Incubation, in which the male takes an important part, commences towards the end of April even on the bleak moors of Northumberland, but is later in Northern Europe; the young run as soon as they are hatched, though unable to fly for a month or five weeks.",
+     "text": "Incubation, in which the male takes an important part, commences towards the end of April even on the bleak moors of Northumberland, but is later in Northern Europe; the young run as soon as they are hatched, though unable to fly for a month or five weeks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     24
+    ],
+    [
+     840,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "The food consists of insects and their larvae, worms, slugs, small molluscs, the fry of the common mussel, and a little vegetable matter.",
+     "text": "The food consists of insects and their larvæ, worms, slugs, small molluscs, the fry of the common mussel, and a little vegetable matter.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     26
+    ],
+    [
+     840,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "The note is a clear whistling tliii^ often heard by night over large towns at the times of passage; the spring-call being described by Mr. Abel Chapman as tirr-pce-you.",
+     "text": "The note is a clear whistling tlüi, often heard by night over large towns at the times of passage; the spring-call being described by Mr. Abel Chapman as tirr-pēē-yŏu.",
+     "differences": [
+      {
+       "text_layer": "tliii^ often",
+       "scan": "tlüi, often"
+      },
+      {
+       "text_layer": "tirr-pce-you",
+       "scan": "tirr-pēē-yŏu"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     29
+    ],
+    [
+     840,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "In spring the adult male has the forehead white; crown, nape and mantle blackish, profusely spotted with gamboge-yellow, the markings on the inner secondaries being of an oak-leaf pattern; tail barred with brown; above the eye a white line which continues down each side to the neck and even to the flanks; under parts black; axillaries white; bill, legs and feet black; no hind-toe.",
+     "text": "In spring the adult male has the forehead white; crown, nape and mantle blackish, profusely spotted with gamboge-yellow, the markings on the inner secondaries being of an oak-leaf pattern; tail barred with brown; above the eye a white line which continues down each side to the neck and even to the flanks; under parts black; axillaries white; bill, legs and feet black; no hind-toe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     35
+    ],
+    [
+     840,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "Length 11 in.; wing 7-5 in.",
+     "text": "Length 11 in.; wing 7·5 in.",
+     "differences": [
+      {
+       "text_layer": "7-5 in.",
+       "scan": "7·5 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     35
+    ],
+    [
+     840,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "Length 11 in.",
+     "text": "Length 11 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 840,
+   "page": "548",
+   "lines": [
+    [
+     840,
+     35
+    ],
+    [
+     840,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 840,
+     "page": "548",
+     "text_layer": "wing 7-5 in.",
+     "text": "wing 7·5 in.",
+     "differences": [
+      {
+       "text_layer": "7-5",
+       "scan": "7·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n839/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "7·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest3",
+     "range2",
+     "range3",
+     "range4",
+     "nest4",
+     "range5",
+     "food2",
+     "voice1",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 839,
+   "parts": [
+    [
+     "Early in August",
+     "have moulted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 839,
+   "parts": [
+    [
+     "A return northward",
+     "home-keeping individuals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 839,
+   "parts": [
+    [
+     "These nest sparingly",
+     "to Sutherland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 839,
+   "parts": [
+    [
+     "In the Orkneys,",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 839,
+   "parts": [
+    [
+     "In Ireland it",
+     "or U U 2"
+    ],
+    {
+     "leaf": 840,
+     "p": [
+      "\" Stands \" visit",
+      "by night."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 840,
+   "parts": [
+    [
+     "The young resemble",
+     "are white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest3",
+  "range2",
+  "range3",
+  "range4",
+  "nest4",
+  "range5",
+  "food2",
+  "voice1",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

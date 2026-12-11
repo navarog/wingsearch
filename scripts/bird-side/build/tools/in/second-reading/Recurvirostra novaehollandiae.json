@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals, comma after RUBRICOLLIS, 'Temm.' in italic with a full stop; second line 'Red-necked Avocet.' agrees.",
+   "words": "RECURVIROSTRA RUBRICOLLIS, Temm. Red-necked Avocet."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THE); taken as type style, not counted.",
+   "words": "The western and southern portions of Australia appear to be inhabited by this beautiful Avocet in far greater numbers than any other."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections from those parts."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is one of the few birds, the range of which extends on both sides of the equator, and which find an equally congenial habitat in the northern hemisphere as in the southern."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Red-necked' and 'knee-deep' with hyphens within the line; agrees.",
+   "words": "Like its European representative, the Red-necked Avocet frequents the shallow parts of lakes, inlets of the sea, and the muddy banks of rivers, often wading knee-deep in the water, and readily swimming when necessity requires it so to do."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Colon after 'purpose', semicolon after 'feet', 'organized' with z; agrees.",
+   "words": "Its food consists of minute marine mollusca and insects, which it gathers from the surface of the mud with its delicately organized bill, the structure of which is admirably adapted for the purpose: not less appropriate is the structure of its feet; which being partially webbed, enable the bird to pass over the soft surface of the ground with far greater ease than could be effected by any of the Sandpipers, whose toes are divided to their base."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'Himantopus leucocephalus' in italic; agrees.",
+   "words": "In Western Australia the favourite localities of this bird are the lakes in the neighbourhood of Perth and on Rottnest Island, where it is seen in small flocks in company with the Himantopus leucocephalus."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "In South Australia, the River Murray and the shores of Lake Alexandrina afford situations equally adapted for its existence."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Its flight is easy and capable of being long sustained."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Five semicolons (after 'neck', 'white', 'red', 'black', 'blue') agree.",
+   "words": "Head and upper half of the neck chestnut, extending downwards on the front of the neck; middle of the wings, primaries and part of the scapularies black, the rest of the plumage white; irides bright red; bill black; legs greyish blue; tarsi and feet tinged with olive."
+  },
+  "india1-1": {
+   "same": true,
+   "words": "I have seen numerous specimens from the provinces of India, which so closely accorded with the Australian bird, that I could not discover the slightest difference between them."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes are alike in plumage and differ but little in size."
+  }
+ }
+}

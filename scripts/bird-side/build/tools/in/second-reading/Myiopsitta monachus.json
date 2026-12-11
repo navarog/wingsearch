@@ -1,0 +1,119 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two printed lines: '280. BOLBORHYNCHUS MONACHUS (Bodd.).' and '(GREEN PARRAKEET.)'; capitals, brackets and full stops agree.",
+   "words": "280. BOLBORHYNCHUS MONACHUS (Bodd.). (GREEN PARRAKEET.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "UNCERTAIN MARK: in the second line the print shows a small dot at mid height directly after 'slight' and before 'bluish' ('slight·bluish'), about as dark as the decimal points; the words have nothing there. It stands where no mark of punctuation belongs and looks like a speck on the paper, but I cannot tell for certain that it is not ink. All letters, the other marks and the three raised decimal points (11·0, 5·5, 5·3) agree. 'Female similar.' after the last word given was not compared.",
+   "words": "Description.—Green; front grey, with paler margins to the feathers; wings blackish, with slight bluish edgings: beneath grey, with lighter margins to the breast-feathers; under wing-coverts, flanks, and crissum pale green; bill whitish: whole length 11·0 inches, wing 5·5, tail 5·3."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 11·0 in the print, as in the words.",
+   "words": "length 11·0 inches"
+  },
+  "voice1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "in the vernacular, is a",
+     "picture_has": "in the ver- / acular, is a",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The word is divided at the line end as 'ver-' and the second line of the cut-out begins at its very left edge with 'acular,'; the letter 'n' is not in the picture. It looks as if the left edge of the cut-out cuts off the first letter of that line (the cut-out is narrower on the left than the others of this page), but from the picture alone I cannot tell whether the 'n' is cut off or not printed. Everything else agrees; 'Cotorra' and 'Catita' are in italics and carry no accents.",
+   "words": "The Common Green Parrakeet, called Cotorra or Catita in the vernacular, is a well-known resident species in the Argentine Republic.",
+   "then": "kept: the cut-out given to the second reading missed the first letter of the line at its left edge (the text layer places the line’s beginning too far right); cut wider and enlarged to 300 %, the line begins “nacular, is a well-known”; the first reading stands"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'intelli-' / 'gence' is divided at a line end; read as one word.",
+   "words": "It is a lively restless bird, shrill-voiced, and exceedingly vociferous, living and breeding in large communities, and though it cannot learn to speak so distinctly as some of the larger Parrots, it is impossible to observe its habits without being convinced that it shares in the intelligence of the highly-favoured order to which it belongs."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "In Buenos Ayres it was formerly very much more numerous than it is now; but it is exceedingly tenacious of its breeding-places, and there are some few favoured localities where it still exists in large colonies, in spite of the cruel persecution all birds easily killed are subjected to in a country where laws relating to such matters are little regarded, and where the agricultural population is chiefly Italian."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The apostrophe in 'Gibson’s' is a curly one in the print, as in the words. 'Celtis tala' is in italics. A small speck stands in the blank after 'district.' and belongs to no word.",
+   "words": "At Mr. Gibson’s residence near Cape San Antonio, on the Atlantic coast, there is still a large colony of these birds inhabiting the Tala woods (Celtis tala), and I take the following facts from one of his papers on the ornithology of the district."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'bright-' stands at a line end and 'coloured' begins the next line, so the print cannot show whether the hyphen belongs to the compound; the words give 'bright-coloured'.",
+   "words": "He describes the woods as being full of their nests, with their bright-coloured talkative denizens and their noisy chatter all day long drowning every other sound."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "A very small faint speck stands high after 'wood' (first line); it is far smaller than any printed mark and I take it for a speck on the paper. The hairline of the n in 'then' is faint (looks a little like 'u'); read 'then'.",
+   "words": "When a person enters the wood their subdued chatter suddenly ceases, and during the ominous silence a hundred pairs of black beady eyes survey the intruder from the nests and branches; and then follows a whirring of wings and an outburst of screams that spreads the alarm throughout the woods."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In summer and autumn they feed principally on the thistle; first the flower is cut up and pulled to pieces for the sake of the green kernel, and later they eat the fallen seed on the ground."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Their flight is rapid, with quick flutters of the wings, which seem never to be raised to the level of the body."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "The hairline of the h in 'the' ('of the branches') is faint, so the letter looks a little like 'li'; read 'the'.",
+   "words": "The nests are suspended from the extremities of the branches, to which they are firmly woven."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "New nests consist of only two chambers, the porch and the nest proper, and are inhabited by a single pair of birds."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Successive nests are added, until some of them come to weigh a quarter of a ton, and contain material enough to fill a large cart."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "Thorny twigs, firmly interwoven, form the only material, and there is no lining in the breeding-chamber, even in the breeding-season."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "The hairline of the last h in 'underneath' is faint (looks a little like 'li'); read 'underneath'.",
+   "words": "Some old forest trees have seven or eight of these huge structures suspended from the branches, while the ground underneath is covered with twigs and remains of fallen nests."
+  },
+  "nest11-1": {
+   "same": true,
+   "words": "The number of pairs does not exceed a dozen, even with the largest nests."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Worn places: in 'Opossums' one s of the double s is thin and broken; in 'other chambers' there is a blot on the m; both are still readable as given. A small faint dot stands at mid height after 'their' ('their· abode'), smaller and fainter than the print's full stops; I take it for a speck on the paper, the words have nothing there.",
+   "words": "Opossums are frequently found in one of the higher chambers, when the entrance has been made too high, but though they take up their abode there they cannot reach the other chambers, and the Parrakeets refuse to go away."
+  },
+  "nest13-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "also sometimes occupies and",
+     "picture_has": "also sometimes; occupies and",
+     "class": "punctuation"
+    }
+   ],
+   "note": "UNCERTAIN MARK: directly after 'sometimes' the print shows a small dark two-part mark, a dot above and a comma-like stroke below, which has the form of a semicolon (or a raised comma over a dot). It stands close against the s without the space this book sets before its semicolons, sits a little high, and a semicolon makes no sense in the sentence, so it may well be a blemish or stray ink; I cannot read it for certain and do not decide it in favour of the words. Everything else agrees; 'Querquedula brasiliensis' is in italics.",
+   "words": "A species of Teal (probably Querquedula brasiliensis) also sometimes occupies and breeds in their chambers, and in one case Mr. Gibson found an opossum domiciled in an upper chamber, Parrakeets occupying all the others except one, in which a Teal was sitting on eggs.",
+   "then": "kept: enlarged to 600 %, two small marks stand tight against the s of “sometimes”, one above the height of the small letters and one under the foot of the line; a semicolon of this fount has its point at the height of the small letters and its comma on the line, after a thin space; these are specks, the sentence has no stop there, and the first reading stands"
+  },
+  "nest14-1": {
+   "same": true,
+   "note": "Worn places: in 'November' the first arch of the m is faint (the letter looks a little like 'in'); in 'elongated' the second letter is a short broken stroke that looks like 'i' rather than a full 'l' ('eiongated'); I cannot read that letter for certain, though no other word fits. The figure after 'November' reads '1'.",
+   "words": "The breeding-season begins about November 1, and as many as seven or eight eggs are laid; these are dull white, very thin-shelled, elongated, and have the greatest diameter exactly equidistant from the two ends."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The line begins with 'Hab.' before the first word given; not compared.",
+   "words": "Paraguay, Uruguay, and Argentina."
+  }
+ }
+}

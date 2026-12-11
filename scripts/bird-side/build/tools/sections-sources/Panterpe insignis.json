@@ -1,0 +1,26 @@
+{
+ "bird": "Panterpe insignis",
+ "files": {
+  "sections/wikipedia/Fiery-throated_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Fiery-throated_hummingbird",
+   "fetched": "2026-12-08T00:09:17Z",
+   "bytes": 195455,
+   "sha256": "d4882eed131ae83eb3572b49caa409ae41bd30b96725c9ede2f532ebf5637e5a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q963376.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q963376.json",
+   "fetched": "2026-12-05T05:38:48Z",
+   "bytes": 114363,
+   "sha256": "366f2171be0a9cb548a3e1960c9667d90fc901a4d8df91dc8425acd44f23a5f7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q963376.html": {
+   "url": "https://www.wikidata.org/wiki/Q963376",
+   "fetched": "2026-12-08T00:09:27Z",
+   "bytes": 410882,
+   "sha256": "62f966c68a7ff17c413252f5d426086737c7dbac20258d29017eb94ed30ac409",
+   "licence": "CC0 1.0"
+  }
+ }
+}

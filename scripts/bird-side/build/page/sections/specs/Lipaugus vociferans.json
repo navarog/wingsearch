@@ -1,0 +1,723 @@
+{
+ "bird": "Lipaugus vociferans",
+ "slug": "screaming-piha",
+ "name": "Screaming Piha",
+ "sources": {
+  "wikipedia": "Screaming_piha",
+  "wikidata": "Q1067401"
+ },
+ "why": [
+  "The article calls the bird famous for its call, tells how far the call carries and how loud the song is, and has only one bird thought louder. So the lead is the call, with its reach told in a line; the softer notes, the other sounds and the way a male sings stand under Behaviour.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and weight, and the card’s nest. The map is filled only for the five lands that a sentence names one by one, each with its clause; the same sentences give the heights, which stand on one ruler under Habitat. No source gives a clutch, so Nesting has no figure and the sources say what was looked for."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The famous call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is famous for its call.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "far1",
+      "say": "In the rainforest, the call can be heard as far as 400 m away.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "One metre from the bird, the song is louder than 110 decibels.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "To a human ear, that loudness lies between uncomfortable and painful.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People think that only the white bellbird, of all birds, is louder.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "24–26",
+        "unit": "cm",
+        "as": "24 to 26 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "68–87",
+        "unit": "g",
+        "as": "68 to 87 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has, for an adult:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Males and females wear the same colours. A grown bird is medium grey on top and a paler grey underneath, palest of all on the throat.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its tail is browner or duskier, and so are the flight feathers of its wings.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds look like grown ones, except that their wing coverts and the tips of their tail feathers are cinnamon rufous.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is evergreen forest in the lowlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Mostly that is the kind of forest called terra firme. In places it also lives in flooded forest, of the kinds called igapó and várzea.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest in Venezuela",
+        "stat": {
+         "id": "high-ven",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "reaches 1,400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Highest in Peru",
+        "stat": {
+         "id": "high-per",
+         "fig": "1,150",
+         "unit": "m",
+         "as": "1,150 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Highest in Colombia",
+        "stat": {
+         "id": "high-col",
+         "fig": "600",
+         "unit": "m",
+         "as": "reaches 600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Highest in Ecuador",
+        "stat": {
+         "id": "high-ecu",
+         "fig": "500",
+         "unit": "m",
+         "as": "500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Highest in Brazil",
+        "stat": {
+         "id": "high-bra",
+         "fig": "500",
+         "unit": "m",
+         "as": "500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "How high up the bird lives, land by land. In Brazil it is found from sea level up; in Venezuela most records are from below 900 m."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats fruit and insects. How much of each is thought to change with the seasons.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Little is known about what it eats, even though the bird is plentiful and found over a very large area.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for fruit, and a beetle for insects."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "People have watched it feed on the figs of many kinds of fig tree, on plants of several other families, on caterpillars and on other insects.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It brings the large seeds of fruit back up.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually looks for food alone, in the middle layer of the forest, and flies out from a perch to take fruit.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Now and then it joins flocks of several kinds of birds that feed together.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a messy bundle of thin twigs, vine or tendrils.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is usually found some 7 or 8 m off the ground.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "At what time of year it breeds has not been worked out.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lek1",
+      "say": "To attract females, the males gather at what are called leks.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lek1b",
+      "say": "Typically a lek has about 10 males at most, though leks of 30 have been seen.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lek2",
+      "say": "It seems they woo females with their voices alone: nobody has seen them put on any show with their bodies.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "All year long it calls, and it usually does so from a perch low down or halfway up in the forest.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Between bouts of calling it often moves to a new perch.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "As he sings, a male tilts forward and back with great energy.",
+      "on": [
+       "wp:Vocalization/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Two or three softer notes come before the famous call.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "It has other sounds too: loud mewing notes, often several in a row, and piercing moans, whistles and squeaks.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the five lands is filled whole, though its sentence places the bird only up to a certain height there: 500 m in Brazil and in Ecuador, 600 m in Colombia, 1,150 m in Peru and 1,400 m in Venezuela.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s2",
+     "wp:Distribution_and_habitat/p2/s3",
+     "wp:Distribution_and_habitat/p2/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s, and only for the five lands that a sentence names one by one. The first line below says more: the whole mainland of South America but four countries. No other land of that mainland is filled. The two forests in the second line have no fill of their own; neither have Bahia and Pernambuco, whose coastal forests hold the part of the range that is cut off from the rest.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all over the mainland of South America, except in Uruguay, Paraguay, Chile and Argentina.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range is in two pieces that do not touch. It is widespread all through the Amazon rainforest, and it also lives in the Atlantic Forest, in the coastal forests of Bahia and Pernambuco.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It stays in its range the whole year.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many there are, but their number is believed to be shrinking.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threat to it has been pointed out.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Yet it is thought to suffer badly when people disturb it, and the Atlantic Forest birds may be in more danger than the ones in Amazonia.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once, a bird of this kind was seen eating a small lizard.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The genus Lipaugus was set up for this bird in 1828. At first its name was spelled Lipangus, because the Greek root of the name had been misread.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its legs and feet vary a great deal in colour: dark shades of black, grey, brown and green are among them.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It belongs to the cotingas, the family Cotingidae, and is a passerine bird.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was first described under the name Ampelis cinerea. But the pompadour cotinga already had that name.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The oldest name that could be used for it was Muscicapa vociferans. With that name it was wrongly put in the family of the Old World flycatchers.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The call written out in three syllables, and the name the article gives the softer notes before it.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "in the article the call stands inside quotation marks, as the words of another work; a marked block would show them as Wikipedia’s own, so the page tells what the call does and does not write it out"
+  },
+  {
+   "say": "Its eye is brown, greyish brown or grey; the upper half of the bill is black, the lower dusky, and pinkish dusky at its base.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "small details of colour; the page tells the plumage and, as a fun fact, the legs"
+  },
+  {
+   "say": "It is monotypic.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "a word a child does not know, and the sentence does not say in plainer words what it means"
+  },
+  {
+   "say": "Grasshoppers and their kin are among the insects it has been seen to eat.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the sentence gives only the scientific name of that order of insects; the page says “other insects”"
+  },
+  {
+   "say": "The larger covering feathers of the wing are browner or duskier too.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for plainness; the line names the tail and the flight feathers"
+  },
+  {
+   "say": "Boie was the man who moved it to Lipaugus.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "a name without a story for a child; the fun fact tells the year and the misspelling"
+  },
+  {
+   "say": "The pompadour cotinga is now named Xipholena punicea.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "another bird’s name"
+  },
+  {
+   "say": "The story of its scientific names is a tangled one.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "cut for length when the page passed 60 statements; the two lines on its names and a fun fact tell the tangle"
+  },
+  {
+   "say": "The area it lives in is extremely large.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "cut for length when the page passed 60 statements; a line of Food already says the bird is found over a very large area"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Screaming piha”, the revision of 15 November 2026: no sentence, list, table or caption speaks of eggs. Wikidata, item Q1067401, as it stood on 21 August 2026: no statement on a clutch."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Screaming piha”, the revision of 15 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1067401, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The map rests on sentences alone. Filled, each whole and as “lives”, by the clause “named”: Brazil, Venezuela, Colombia, Ecuador and Peru. Their three sentences give how high the bird goes in each land, and so name each land as a place of the bird; the line under the legend says that the sentences tell only of heights.",
+  "Not filled: the continent. The opening sentence has the bird all over the mainland of South America and takes four countries out. The set has the continent as an area, but on a page without a book the generator refuses a land marked “not here” (there is no fill of a book’s to take it out of), so the continent could only be filled with Uruguay, Paraguay, Chile and Argentina painted, against the sentence. A part of a continent named by the continent is also the kind of word that the rules fill only by a ruling, and the list of ruled words has none for it. So Bolivia, Guyana, Suriname and French Guiana, which no sentence names, are left plain; the line under the map says the map shows less than the first range line.",
+  "Brazil: one sentence names the land alone (how high the bird goes there), another places the bird in the Amazon rainforest and in the Atlantic Forest, in coastal forests named after Pernambuco and Bahia. Those two are states the set has. They are not filled by themselves, because the sentence itself calls the range split in two and they are named for the smaller, cut-off part; the generator’s own list counts that word among those of a cut-off population. Brazil is then filled whole for the sentence that names it alone. The other reading (fill the two states and leave Brazil unfilled, as a land of which parts are named) would show the bird in Brazil only where it is cut off and leave the Amazon plain. Put to the builder as a decision.",
+  "Ecuador is filled as the whole land, which in the set holds its far islands too; the set also has the main part alone. The guide takes the whole land unless the source names the far parts by themselves, and the ruling on main parts speaks of European lands. The opening sentence does say “mainland”. Put to the builder as a decision.",
+  "The Amazon rainforest, the Atlantic Forest and Amazonia are forests and no areas of the set; the state Amazonas is another thing. The article’s box names Manaus, Amazonas, Brazil under its picture: a caption, not a sentence about the range, and not used.",
+  "The opening sentence and the part on distribution do not say the same: the first has the whole mainland but four countries, the second the Amazon rainforest and two coastal forests. Both stand as lines of Range, each with its sentence.",
+  "Several sentences of the article are in part quotations of other works (how far the call carries, what the loudness is for a human ear, what the nest is made of, the other sounds, how the bird takes disturbance). The page says these facts in its own words and shows none of the quoted words; how far the call carries is told in a line, with its number.",
+  "The loudness: the article gives it in decibels, which is no unit a figure of the page may carry; it stands in a line, and a request is written. That only one bird is louder is told with the article’s hedge.",
+  "The weight: the article has 68 to 87 g, Wikidata 81 gram marked as an adult weight, from a paper on fruit-eaters at a fig tree in Peru. The second lies inside the first; both are shown.",
+  "The heights: in the sentence on Colombia, Ecuador and Peru one verb serves all three figures. The figure for Colombia carries it as a hedge, as the generator asks; those for Ecuador and Peru stand without, and every row is named “Highest in …”.",
+  "The man who gave the oldest usable name is spelled one way in the sentence and another way in the article’s box; the page does not name him.",
+  "The game card prints a wingspan of 42 cm and a line on the call (over 100 decibels, 400 metres). Neither is shown: of the card the page shows the nest alone. The article’s loudness is higher than the card’s and is given at one metre.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status and no year. One more sentence uses the word “vulnerable” of how the bird takes human disturbance: that is no category of the Red List there, and the sentence is named in status_read.",
+  "The food pictures: a beetle stands for insects (a pair already read as a stand-in), a caterpillar is read as fitting, and the cherry under “fruit” is a new pair that a reader of pictures has yet to hold against its word. The build has no picture of a fig."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "no Red List status: the sentence tells how human disturbance is thought to affect the bird and which populations may be more in danger; it names no category of the Red List and no year"
+  }
+ ]
+}

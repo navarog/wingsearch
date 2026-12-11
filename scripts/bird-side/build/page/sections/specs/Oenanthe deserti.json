@@ -1,0 +1,770 @@
+{
+ "bird": "Oenanthe deserti",
+ "slug": "desert-wheatear",
+ "name": "Desert Wheatear",
+ "sources": {
+  "wikipedia": "Desert_wheatear",
+  "wikidata": "Q769934"
+ },
+ "why": [
+  "The lead is the bird’s home: the 1899 book says that, as its name implies, it is found in dry, sandy regions, and the article lists the bare, open ground it keeps to. The same book is a manual of British birds and has it only as a wanderer got three times in Great Britain; the lead says that too, so that home and wandering are kept apart.",
+  "The page has no picture. Where the sources give numbers they are shown: the length of today against the 1899 book’s on one ruler, the weight, and how high the bird lives. The map takes the home lands and the winter lands from the book and four places from Wikipedia; Great Britain, a straggler’s land, is left plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "At home in the desert",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Desert Wheatear is named for its home. An 1899 book says that, as the name implies, it is to be found in dry, sandy regions.",
+      "on": [
+       "size1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its ground is bare and open: deserts and steppes, half-dry plains and salt pans, river beds that have dried up, and waste land of sand, stone or rock.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 manual of British birds counts it in, though its home is a southern one: it had undoubtedly been obtained on three occasions in Great Britain.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "In western Europe it is a rare vagrant: a bird that strays there. That is true of its western form and of its eastern form alike.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14.5–15",
+        "unit": "cm",
+        "as": "14.5 to 15 cm",
+        "on": [
+         "wp:lead/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "15–34",
+        "unit": "g",
+        "as": "between 15 and 34 grams",
+        "on": [
+         "wp:Description/p1/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "The length an 1899 book gives",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The old book’s length, turned from inches, lies a little under Wikipedia’s span."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In summer the male’s upper side is buff. Below he is white, tinged with buff on the breast. The black of his face and throat runs back as far as the shoulders. Above the eye he has a clear whitish streak.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3",
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A female has no black throat. Her upper side is greyer than the male’s, her under side more buff.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "One mark tells this bird at any age, male or female: its whole tail is black, up as far as the upper tail-coverts.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look3q",
+      "quote": "look1",
+      "from": "tail black, almost to the base",
+      "to": "tail black, almost to the base"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How high it lives",
+       "stat": {
+        "id": "alt",
+        "fig": "3,500",
+        "unit": "m",
+        "as": "up to 3,500 metres",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "An 1899 book, of the plains of Turkestan:",
+        "stat": {
+         "id": "alt-book",
+         "word": "size1",
+         "from": "up to an elevation of over 12,000 feet",
+         "to": "up to an elevation of over 12,000 feet"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In winter it may also come to farmed land, where the fields lie among bare stretches of country.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "ants",
+        "to": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "“Ants” is an 1899 book’s word; “caterpillars” and “flies” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects make up most of its food. It takes them from the ground.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its usual food is flies, caterpillars, ants and beetles, and also insect larvae of various kinds, ant-lions among them. Seeds have turned up in its stomach too.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book says its food appears to be ants and other insects; one bird, shot at Alloa, had small flies in its stomach.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour/p2/s4",
+        "from": "four (occasionally five)"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a neat cup built of stems, mosses and grasses, with a lining of hairs and fine roots, and small feathers at times. Often it is hidden behind a gorse bush or other bushy plants.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book places the nest in crevices of rocks, in the walls of wells, in burrows or under bushes.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are a pale bluish colour, finely speckled with rust; the speckles usually make a clear zone round the wider end. An egg measures about 20.1 mm by 15 mm.",
+      "on": [
+       "wp:Behaviour/p2/s5",
+       "wp:Behaviour/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book calls the eggs greenish-blue, with liver-coloured spots round the larger end.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Mostly it is the female that sits on the eggs. Both parents help to look after the young.",
+      "on": [
+       "wp:Behaviour/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It tends to sit up on a bush, a tussock, grass or some other high point, then dart to the ground below and pounce on an insect or another small animal without a backbone. It can also snap insects up in mid-air.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1899 book finds it restless in its movements, even more so than another wheatear, and reports that its song is said to be short and pleasing.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "size1",
+       "from": "North Africa, Egypt, Nubia",
+       "to": "North Africa, Egypt, Nubia"
+      }
+     },
+     {
+      "area": [
+       "IRN",
+       "AFG"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size1",
+       "from": "Persia, Afghanistan",
+       "to": "Persia, Afghanistan"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "In winter the bird occurs in North-western India",
+       "to": "In winter the bird occurs in North-western India"
+      }
+     },
+     {
+      "area": [
+       "SOL",
+       "ETH"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "Somali-land and Abyssinia",
+       "to": "Somali-land and Abyssinia"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "range3",
+       "from": "In winter the bird occurs",
+       "to": "In winter the bird occurs"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "obtained on three occasions in Great Britain",
+       "to": "obtained on three occasions in Great Britain"
+      },
+      "why": "the book has the bird there only as a wanderer, got three times: a straggler’s land is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size1",
+       "from": "Arabia",
+       "to": "Arabia"
+      },
+      "why": "the old name is a whole peninsula’s, and no one area of the map’s set is that peninsula"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "size1",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the Palestine of a book of 1899 is a region of that time; the page does not match it to a land of today, and draws nothing for it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "size1",
+       "from": "the plains of Turkestan",
+       "to": "the north of Kashmir"
+      },
+      "why": "no area of the map’s set has the name Turkestan, and the rest is ranges of mountains, placed by a direction from Kashmir"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Northern Africa is filled as one region for the book’s “North Africa, Egypt, Nubia”. India is filled whole, though the book names only its north-west. Iran is filled for “Persia” and Ethiopia for “Abyssinia”, older names of those lands; Iran is listed once, under “Lives”, though the book also names southern Persia for the winter. The book’s “Scind” and “Baluchistan”, named for the winter too, are not drawn. “About this map” lists the other places the book names that are not drawn.",
+    "on": [
+     "size1",
+     "range3",
+     "habits1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SAU",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Saudi Arabia"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Central Asia"
+     }
+    },
+    {
+     "area": [
+      "IRQ",
+      "PAK"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iraq and Pakistan"
+     }
+    },
+    {
+     "area": "MNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Taxonomy_and_etymology/p2/s1",
+      "from": "Mongolia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Central Asia is filled for a sentence of Wikipedia’s that no line below repeats. The Middle East, the Arabian peninsula and north-eastern Africa, named in the lines below, are not filled under those names: of the lands in them, the map fills those that a source names by themselves, such as Saudi Arabia, Iraq, Somaliland and Ethiopia. Mongolia is filled whole, though the line names its north-west. Great Britain, where the bird is only a rare wanderer, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The western form breeds in the Sahara, across North Africa: from Morocco as far as Egypt, on the west side of the Nile. Most of these birds stay put all year. In Morocco, though, the birds of the south and east migrate, while those of the south-west tend to stay.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The eastern form breeds across a broad belt of Asia. It stretches from Saudi Arabia and the Middle East through Iran and Afghanistan, and takes in the north-west of Mongolia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "For the winter these birds move south: to Pakistan, Iraq, the Arabian peninsula and north-eastern Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its breeding range is very large: by one estimate nearly 10 million square kilometres. The number of birds appears to be steady.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Faced with a big insect that it cannot manage, the bird sometimes puts on a display in front of it, fluttering its wings.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The United Kingdom gets one now and then, as a vagrant. In October 2012 a female, blown off course on her autumn migration, turned up in an Essex sandpit.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It moults only once a year, in late summer. By the next spring the feathers are rather worn and their white tips tend to have rubbed off, which leaves the bird rather richer in colour.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In winter those white tips partly hide the black of the male’s throat.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Wheatear” has nothing to do with wheat or with ears. The name arose in the 16th century as a twisting of “white” and a word for the rump: many kinds of wheatear show a bold white rump.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second word of its scientific name, deserti, means “desert” in Latin. The first, Oenanthe, comes from Ancient Greek words for “wine” and “flower”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s3",
+       "wp:Taxonomy_and_etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Desert-Wheatear” and gives the bird another scientific name, written there as Saxícola desérti.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its bill is black, and so are its legs and feet; an 1899 book adds that the feet are small for the size of the bird.",
+   "on": [
+    "wp:Description/p2/s4",
+    "size2"
+   ],
+   "why": "Size and look has its four tiles; the tail, the mark that tells the bird, was kept"
+  },
+  {
+   "say": "An 1899 book gives the wing, to the tip of the third and longest quill, as 3·6 in.",
+   "on": [
+    "size3"
+   ],
+   "why": "a measure of the folded wing in inches, for which the packet gives no metric number; not a wingspan"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as ·75 by ·5 in.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s measure in millimetres stands in the line on the eggs; the book’s is in inches and the packet gives it no metric number"
+  },
+  {
+   "say": "Nesting places: hillsides with rocks, steppes, plains of sand, a crack in a wall, a hollow below a rock.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "Nesting is full; the 1899 book’s places for the nest stand under the line on the nest"
+  },
+  {
+   "say": "In most parts of the range, breeding falls in late April or in May.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "the page ran long; Nesting keeps the nest, the eggs and who cares for the young"
+  },
+  {
+   "say": "For a short while it can hover in the air.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "the page ran long; the same sentence gives the fun fact of the display before a big insect"
+  },
+  {
+   "say": "Four subspecies are counted, each with lands of its own.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; the map shows the lands the sentence names"
+  },
+  {
+   "say": "The name Oenanthe was given for the northern wheatear, which comes back to Greece in spring when the vines flower.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ],
+   "why": "a fact about another bird"
+  },
+  {
+   "say": "A female’s rump is more sandy brown and her throat pale buff; a young bird is like her, but looks more speckled.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "fine points of plumage; the look has its lines"
+  },
+  {
+   "say": "A second sentence of the article gives the length as about 15 centimetres.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the span of the article’s opening stands as the figure; the two agree"
+  },
+  {
+   "say": "An 1899 book says that the notices it lists appear to be the only ones of the bird in Europe.",
+   "on": [
+    "range2"
+   ],
+   "why": "the notices themselves are not among the passages in hand, so the page cannot say how many they are; the lead keeps to the three birds of Great Britain"
+  },
+  {
+   "say": "The article’s opening has the western form breeding in the north of the Arabian Peninsula as well as in the Sahara.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the fuller sentence on the western form ends its range at the Nile; the line of Range takes the Sahara from the opening and no more (see the doubts)"
+  },
+  {
+   "say": "An 1899 book describes the male in spring feather by feather: crown sandy-grey, back buff, wing quills blackish with light margins, under parts white washed with buff.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s plainer words carry the look; the book’s words for the tail and the streak by the eye are used"
+  },
+  {
+   "say": "It was once classed with the thrushes, in the family Turdidae; today it is more generally counted among the Old World flycatchers, the Muscicapidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long, and the two family names say little to a child of ten"
+  },
+  {
+   "say": "A flying beetle could stand for “beetles”, which the article names in the usual food.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; that picture is only a stand-in, and the line on the usual food names beetles"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Desert wheatear”, the revision of 23 November 2026: no sentence gives one, nor any list, table or caption. Wikidata, item Q769934, as it stood on 24 November 2026: no wingspan. Saunders, 1899, pp. 25–26: only the length of the wing to the tip of its longest quill."
+  }
+ ],
+ "doubts": [
+  "The picture: none. The cut on the account’s page is signed by an engraver for whom no year of death is in hand, so the page opens with its lead and no figure was opened.",
+  "The length: the article’s opening gives 14.5 to 15 cm, a later sentence about 15 centimetres; the 1899 book gives 5·6 inches, which is 14.2 cm and lies a little under the article’s span. The article’s span stands as the figure; the book’s stands beside it on the ruler.",
+  "The tail: the article’s opening has the whole tail black up to the upper tail-coverts; its Description has the tail feathers white in their lowest third; the 1899 book has the tail black almost to the base. The page shows the opening’s sentence, which calls this the mark of the bird, with the book’s words under it; the three need not be at odds if the white lies under the coverts, but no source in hand says so.",
+  "The streak by the eye: white in the article’s opening, pale buff in its Description, whitish in the 1899 book. The page says whitish and cites the opening and the book.",
+  "The eggs: the article has them pale bluish with fine rust-coloured speckles, the 1899 book greenish-blue with liver-coloured spots; both are shown. The article’s clutch stands in its own words; the article’s opening says usually four. Wikidata’s “litter size” of 4.5 has a fraction and is not shown.",
+  "Not used from Wikidata: the 13 days on the eggs (its source is a work this site links and never copies) and the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "How high: the article has up to 3,500 metres; the 1899 book has the plains of Turkestan up to over 12,000 feet. The book’s height is shown in its own words and is not converted, since the packet gives it no number.",
+  "The western form: the article’s opening has it breeding in the Sahara and in the north of the Arabian Peninsula; the sentence of the Distribution part has it in North Africa as far as Egypt west of the Nile. The line of Range follows the fuller sentence and takes only the Sahara from the opening.",
+  "The map, Northern Africa: filled as “Lives” for the book’s “North Africa, Egypt, Nubia”. The set’s Northern Africa holds Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan and Tunisia; Nubia lies in Egypt and Sudan, and the article names Western Sahara for the bird. Egypt has no fill of its own inside the region.",
+  "The map, Arabia: the book’s “Arabia” is the whole peninsula, for which the set has no area; it is listed as not drawn. Saudi Arabia is filled as “Breeds” for the article’s sentence that begins the eastern form’s breeding belt there (clause “end”; it joins Iraq and lies across narrow seas from Egypt and Iran). The other lands of the peninsula, which the article names only as “the Arabian peninsula”, are not filled.",
+  "The map, older names: “Persia” fills Iran and “Abyssinia” fills Ethiopia, each an older name of the same land; “Somali-land” fills the set’s Somaliland, the smallest area with that name. “Palestine” is not drawn (the ruling of 7 Dec 2026). “Turkestan” is not drawn: no area has the name; Central Asia is filled as “Lives” for the article’s own words (clause “part”: it names the semi-deserts there).",
+  "The map, the winter lands (ruling 2 of 7 Dec 2026): India, Somaliland and Ethiopia rest on the 1899 book alone. India is the neighbour of Pakistan, which the article names for the winter; Somaliland and Ethiopia lie in north-eastern Africa, which the article names for the winter. They are filled as the guide says. India is filled whole for “North-western India”; in 1899 that name took in land that is Pakistan today, and the book’s “Scind” and “Baluchistan” have no area of the set. Pakistan and Iraq are filled as “Winters” for the article’s words. “Scind, Baluchistan” stood among the places not drawn with its reason (no area of the set has either name); the reader of that reason doubted it in rounds 601 to 604, each time because the map’s set is not among the grounds, and after three rewordings the entry was dropped. The line under the legend now says that the two are not drawn.",
+  "The map, the east: Mongolia is filled as “Lives” for the sentence on the subspecies, which names the land outright; the Distribution sentence names only its north-west, as the far end of the breeding belt. Kashmir and Tibet, which the same sentence on the subspecies names, are not filled: a place for them (the set’s areas Jammu and Kashmir, and Xizang) was doubted by the reader of round 601, who would not take the two names for exactly those two areas, and it was taken out. No line of the page names either. Of China, whose west the sentence names, nothing is filled. The Levant, Transcaucasia, the south Caucasus, the Middle East and north-eastern Africa are names no area of the set has.",
+  "The map, Europe: Great Britain is not filled. The 1899 book has the bird there as a wanderer got three times, and the article calls it a vagrant in the United Kingdom and in western Europe.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The word behind “wheatear”: the article gives the second old word outright; the page, written for children, says “a word for the rump” and the “i” leads to the sentence.",
+  "The 1899 book compares the bird with the Common Wheatear and with the Black-throated Wheatear. No source in hand says which birds of today those are, so the page says “another wheatear” or leaves the name out.",
+  "The book’s line on Europe speaks of “the above” notices; the passages in hand give only the three birds of Great Britain, so the page does not say how many notices from Europe the book knew.",
+  "The food pictures: ants (the 1899 book’s word), caterpillars and flies (the article’s words); each pair of picture and word was already held by a reader. Beetles and seeds are said in the line on the usual food and have no picture.",
+  "Length: 56 statements and about 1200 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 330 of them (14 of the statements are the map’s own). The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

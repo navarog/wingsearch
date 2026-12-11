@@ -1,0 +1,26 @@
+{
+ "bird": "Ithaginis cruentus",
+ "files": {
+  "sections/wikipedia/Blood_pheasant.html": {
+   "url": "https://en.wikipedia.org/wiki/Blood_pheasant",
+   "fetched": "2026-12-07T15:15:52Z",
+   "bytes": 280362,
+   "sha256": "ff200a17cf14c5960cc89ef2cc2825b2473b1790e1750f37a18a82c47896c9b4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q839539.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839539.json",
+   "fetched": "2026-12-05T05:42:40Z",
+   "bytes": 130073,
+   "sha256": "96c2301aff61e4239a11f56f9616de1ed04f69d611acefb6fe006920bf9194e2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q839539.html": {
+   "url": "https://www.wikidata.org/wiki/Q839539",
+   "fetched": "2026-12-07T15:16:02Z",
+   "bytes": 463499,
+   "sha256": "17d5e81b3abad0afcacb2815e5f50cf5be67f3dd17a7da39373a160483ac2f6f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Aegolius acadicus",
+ "files": {
+  "sections/wikipedia/Northern_saw-whet_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_saw-whet_owl",
+   "fetched": "2026-12-07T12:51:03Z",
+   "bytes": 293171,
+   "sha256": "66a3702e1931484b13db043266bd096e6cca0caf6df7a1506d86a50b7d7a256c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q638019.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q638019.json",
+   "fetched": "2026-12-05T05:49:33Z",
+   "bytes": 138917,
+   "sha256": "c64b93e75e1f7a3417837437a12c5fad56d51bf715c4e02daf0997b190837bfe",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q638019.html": {
+   "url": "https://www.wikidata.org/wiki/Q638019",
+   "fetched": "2026-12-07T12:51:40Z",
+   "bytes": 503476,
+   "sha256": "5446bac3d99f0b5cb8429b57d19ad64245b41c99fdc12c230ca96f6856951f39",
+   "licence": "CC0 1.0"
+  }
+ }
+}

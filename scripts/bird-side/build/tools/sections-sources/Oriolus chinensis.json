@@ -1,0 +1,26 @@
+{
+ "bird": "Oriolus chinensis",
+ "files": {
+  "sections/wikipedia/Black-naped_oriole.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-naped_oriole",
+   "fetched": "2026-12-07T20:02:57Z",
+   "bytes": 204197,
+   "sha256": "89e1297ee2ffb4133ba46d9d608614c196ded5ecbca377181402df85d5534326",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q74092.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q74092.json",
+   "fetched": "2026-12-05T05:22:35Z",
+   "bytes": 142159,
+   "sha256": "381910f666c5a47e37bb2395fc77180c3a4e2d80d637a685d5c2e764d431f387",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q74092.html": {
+   "url": "https://www.wikidata.org/wiki/Q74092",
+   "fetched": "2026-12-07T20:03:03Z",
+   "bytes": 499494,
+   "sha256": "135ac7ae497c577c65c7fcc2db38c9e9cb1e24cdf96a97668b388ee6f2ab2af4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

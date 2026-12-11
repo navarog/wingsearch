@@ -1,0 +1,812 @@
+{
+ "bird": "Botaurus lentiginosus",
+ "slug": "american-bittern",
+ "name": "American Bittern",
+ "sources": {
+  "wikipedia": "American_bittern",
+  "wikidata": "Q743017"
+ },
+ "why": [
+  "The lead is the male’s call: the article says the bird is noticed in the breeding season chiefly by it and lists folk names made for it, and the 1899 book explains the name “Stake-driver” by the same sound.",
+  "The book is a manual of British birds: it knows this American bird as a wanderer to Britain and tells of its home in a few lines of limits. So the map’s breeding lands rest on a sentence of Wikipedia’s, its winter lands and Bermuda on the book, and the book’s guess at how the wanderers crossed the ocean stands among the fun facts. Numbers are drawn where the sources give them: the length against the spread wings, and the weeks of a young bird’s life."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf623",
+  "alt": "An old black-and-white engraving of a long-necked bird walking to the right over open ground with tufts of grass. Its long, pointed bill is raised, a dark stripe runs down the side of its streaked neck, and its toes are long.",
+  "credit": "From Saunders, 1899, p. 385, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The booming call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird usually keeps well hidden and is hard to watch. It is heard more often than seen: in the breeding season what gives it away is mostly the male’s call, loud and booming, a sound like a clogged pump.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s5",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book calls the male’s note early in the breeding season a deep choking croak, like the noise of a stake being driven into boggy soil. That, it says, is why the bird is commonly named “Stake-driver” or “Post-driver”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "While calling, the bird jerks its head up and then forward. It repeats the sound as many as seven times.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "58–85",
+        "unit": "cm",
+        "as": "58–85 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "92–115",
+        "unit": "cm",
+        "as": "92–115 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "370–1,072",
+        "unit": "g",
+        "as": "370–1,072 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A big, chunky brown bird. It looks very much like the Eurasian bittern but is slightly smaller, and its feathers are speckled, not barred.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book compares it with the Old World bird too: alike in general plumage, but this one is smaller, and its bill, legs and feet are more slender.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On the neck’s side sits a long patch of bluish black. The female’s is smaller than the male’s.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives by water: in marshes and bogs, and where thick plants line the edges of shallow lakes and ponds. The water can be fresh, brackish or salty.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Sometimes it looks for food in open places too: wet pastures and meadows.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p3/s1",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p3/s1",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians”, a snake for “reptiles” and a rat for “small mammals”. “Small mammals” is an 1899 book’s word; the other two are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are its main food. It also eats other small animals with backbones, and crustaceans and insects too.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Behavior/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says it usually feeds on frogs, lizards and small mammals, yet calls it “almost omnivorous”: a bird that eats nearly anything.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Its usual way to hunt is to walk stealthily among the plants and through shallow water, stalking prey. Sometimes it waits in ambush instead, standing still.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behavior/p4/s3",
+        "from": "Up to about six"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–7 in number",
+         "to": "4–7 in number"
+        }
+       }
+      },
+      {
+       "kicker": "How high over the water the nest usually sits",
+       "stat": {
+        "id": "nest-h",
+        "fig": "15",
+        "unit": "cm",
+        "as": "usually about 15 cm",
+        "on": [
+         "wp:Behavior/p4/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a rough platform among coarse marsh plants such as cattails and bulrushes. The female builds it from rushes and dead stalks, with a lining of coarse grass in bits; the male stands guard.",
+      "on": [
+       "wp:Behavior/p4/s1",
+       "wp:Behavior/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book says a nest on dry ground is a very slight structure of reeds and grass, while one where floods may come is sometimes raised considerably.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are olive-buff, without speckles, and bluntly oval; on average they measure 49 by 37 mm. The female sits on them for twenty-nine days.",
+      "on": [
+       "wp:Behavior/p4/s4",
+       "wp:Behavior/p4/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "On the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "4",
+         "unit": "weeks",
+         "as": "about four weeks",
+         "on": [
+          "wp:lead/p2/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Leaving the nest",
+        "stat": {
+         "id": "leave",
+         "fig": "2",
+         "unit": "weeks",
+         "as": "about two weeks",
+         "on": [
+          "wp:Behavior/p4/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Fully fledged",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "6–7",
+         "unit": "weeks",
+         "as": "six to seven weeks",
+         "on": [
+          "wp:Behavior/p4/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A bittern that senses it has been seen stays stock-still, bill pointing upward. Its camouflage colours then make it blend in with the leaves around it.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It lives alone. It is active mainly at night, and most of all at dusk.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It holds a territory, and it has a display to threaten an intruder: it slowly lifts long white plumes on its shoulders, which lay hidden before. They stand out like wings and nearly meet over its back, like a ruff.",
+      "on": [
+       "wp:Behavior/p3/s2",
+       "wp:Behavior/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "How the bittern makes its call is not fully understood. One suggestion: it puffs out its neck little by little by filling its food pipe, the esophagus, with air, and a soft clicking or hiccuping sound goes with that.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "sub-caribbean",
+       "GTM"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "In winter it visits the West Indian Islands and Guatemala",
+       "to": "In winter it visits the West Indian Islands and Guatemala"
+      }
+     },
+     {
+      "area": "BMU",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "a regular and sometimes an abundant visitor to the Bermudas",
+       "to": "a regular and sometimes an abundant visitor to the Bermudas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "South of the 58th parallel in the Fur-countries",
+       "to": "down to Texas"
+      },
+      "why": "two limits of the breeding lands: a line of latitude in “the Fur-countries”, a name that no area of the map’s set has, and “down to Texas”, the southern end"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "its range on the MacKenzie River extends to the Arctic Ocean",
+       "to": "its range on the MacKenzie River extends to the Arctic Ocean"
+      },
+      "why": "a river and a limit: how far north the range reaches, where the book thinks the bird probably rare"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "at Egedesminde in Greenland",
+       "to": "at Egedesminde in Greenland"
+      },
+      "why": "a straggler: the book tells of one exhausted bird caught there in 1869"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "name2",
+       "from": "has been obtained on some thirty occasions in our islands",
+       "to": "has been obtained on some thirty occasions in our islands"
+      },
+      "why": "stragglers: the book, a manual of British birds, calls the bird an inhabitant of America and counts some thirty occasions in the British Islands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Caribbean is filled whole for the book’s “West Indian Islands”, and Guatemala and Bermuda are filled whole. For the lands where the bird breeds the book gives only limits, the 58th parallel and “down to Texas”, and these are not drawn. Greenland and the British Islands (the book’s “our islands”) are not drawn either: the book knows only stray birds there. “About this map” lists these places.",
+    "on": [
+     "range2",
+     "nest1",
+     "habitat2",
+     "name2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "the United States"
+     }
+    },
+    {
+     "area": "US-FL",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "all of Florida"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and Canada are marked “Breeds”, and Florida and Mexico “Winters”, for sentences of Wikipedia’s; the Caribbean, Guatemala and Bermuda are filled from a book of 1899. Each area is filled whole, which is more than the first line below says: for breeding it names only the north and middle of the United States. That land is drawn as its main part, without Alaska and Hawaii, which the lines below do not name. Of the Gulf Coast states only Florida is marked “Winters”. On the mainland south of the United States only Mexico and Guatemala are filled. Europe, with Great Britain and Ireland, is not filled: the bird is only a very rare stray there.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Winter finds it in some of Central America, on the Caribbean islands, all over Florida and in the states of the United States that lie on the Gulf Coast. Its breeding lands are Canada and the north and middle of the United States.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book calls its autumn migration extended and bold. On that journey, the book says, it is a regular and sometimes an abundant visitor to the Bermudas; on the way back north in March it turns up there less often.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "This bird migrates over long distances, and a very few stray as far as Europe, Great Britain and Ireland included.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1899 book of British birds says the bird has been obtained on some thirty occasions in “our islands”.",
+      "on": [
+       "name2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across its wide range the bird is fairly common, and its total population is large. All the same, its numbers are believed to be falling.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In many parts of the range numbers are going down, since habitat is being lost. This shows most in the south of the range: human development and chemical contamination there leave less and less suitable habitat.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "How did American bitterns reach Britain? An 1899 book has little doubt that many, probably most, were helped across by resting on the yards of ships: above all steamers, whose square sails were seldom set. Even a cargo boat, it reckons, would carry a bird some 300 miles further in each twenty-four hours.",
+      "on": [
+       "habits1",
+       "name2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The book adds that a hungry bird, or one driven off its ship, could land with its long slender feet on floating seaweed along the Gulf Stream and find small fish and crustaceans there.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The species was first described from a bird that had strayed to England: in 1813 Thomas Rackett, an English clergyman, described it from a vagrant he examined in Dorset.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 book says Montagu first told the bird apart as a new species, from one killed in Dorsetshire in 1804.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Chicks are fed one at a time. Each in turn pulls the female’s beak down, and she passes food she has brought up straight into the chick’s beak.",
+      "on": [
+       "wp:Behavior/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its call has earned it many folk names. Among them are “stake driver”, “thunder pumper”, “bog bumper”, “water belcher” and “mire drum”.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Lentiginosus, the second half of its scientific name, means “freckled” in Latin, a nod to its speckled feathers.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Underneath it looks striped: the buff and rust feathers on its front each have a fine black outline.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "the page ran long; the look keeps the neck patch"
+  },
+  {
+   "say": "Yellowish-green bill, legs and feet; a pale yellow iris, with yellowish skin round the eye.",
+   "on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ],
+   "why": "a list of colours; the look has two lines already"
+  },
+  {
+   "say": "A picture of a beetle under Wikipedia’s word “insects”.",
+   "on": [
+    "wp:Behavior/p3/s1"
+   ],
+   "why": "the page ran long; the first line of Food names insects"
+  },
+  {
+   "say": "Wikidata gives a mass of 36 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the page ran long, and a page cannot say from its sources what “birth” means for a bird"
+  },
+  {
+   "say": "An 1899 book calls the eggs equally obtuse at either end and of a uniform drab colour, and measures them at 1·9 by 1·45 in.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line gives shape, colour and size already; the book’s count of the eggs is shown"
+  },
+  {
+   "say": "An 1899 book gives the wing as 11 in.",
+   "on": [
+    "size3"
+   ],
+   "why": "the packet gives it as no number with its unit, and the book’s length is shown behind the “i”"
+  },
+  {
+   "say": "A law of 1918 protects it in the United States, and one of 1917 in Canada.",
+   "on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ],
+   "why": "the page ran long; two names of laws say little to a child"
+  },
+  {
+   "say": "Botaurus goes back to a Medieval Latin word for a bittern; Pliny made it up from ox and bull, after the bull-like call.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the page ran long; Its names keeps the folk names and the meaning of the species name"
+  },
+  {
+   "say": "The pinnated bittern of South and Central America is its nearest relative alive today.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a fact about another bird; the page ran long"
+  },
+  {
+   "say": "Fossils from a river in Florida were later seen to belong to a prehistoric form of this bird, smaller than today’s.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “subspecies” and “Late Pleistocene” explained; not for a child of ten"
+  },
+  {
+   "say": "An 1899 book tells of one exhausted bird that dogs caught at Egedesminde in Greenland in 1869, and says the range reaches the Arctic Ocean on the MacKenzie River, though the bird is probably rare so far north.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "Range has four tiles; both places stand in “About this map” as not drawn"
+  },
+  {
+   "say": "In the account of the call, flaps beside the tongue keep the air in; when the food pipe is full the gulping sound is made, and then the air is let out.",
+   "on": [
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s5"
+   ],
+   "why": "the page ran long, and the sentence names an organ, the syrinx, that no source in hand explains"
+  },
+  {
+   "say": "After raising its plumes it holds still in a pose of threat, or creeps after the intruder, crouching.",
+   "on": [
+    "wp:Behavior/p3/s3"
+   ],
+   "why": "the page ran long; the line on the plumes tells the display"
+  },
+  {
+   "say": "Costa Rica and Panama have older winter records of the bird.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "records of the past, not places of the bird today; not on the map either"
+  },
+  {
+   "say": "Young birds look like adults, with less olive on the sides of the neck.",
+   "on": [
+    "wp:Description/p2/s10"
+   ],
+   "why": "a small detail of colour; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia’s 58–85 cm stands on the face; the 1899 book’s “about 24 in.” (61.0 cm) lies inside that span and stands behind the “i”. The book’s wing of 11 in. is not shown.",
+  "The clutch: Wikipedia writes “Up to about six”, the 1899 book “4–7 in number”. Both are shown, each in its own words.",
+  "The time on the eggs: the article’s opening says about four weeks, its section on behaviour twenty-nine days. The first is drawn on the ruler, the second stands in the line on the eggs; they agree closely.",
+  "Who first described the bird: the article names Thomas Rackett, in 1813, from a vagrant examined in Dorset; the 1899 book names Montagu, from a specimen killed in Dorsetshire in 1804, and sets “(Montagu)” after the name in its heading. Both are shown in one fun fact, each as its source’s.",
+  "The food: the article has fish as the main food; the 1899 book says it usually feeds on frogs, lizards and small mammals and is almost omnivorous. Both are shown. The build has no picture for fish, so the main food is said in a line.",
+  "How far south it breeds: the 1899 book has it breed down to Texas; the article names the northern and central United States in its opening and, in its section on the range, much of that land and possibly the middle of Mexico. The page gives the opening’s words; the hedged Mexican breeding is neither in a line nor on the map.",
+  "The nest: the article has it usually about 15 cm over the water; the 1899 book knows nests on dry ground too, and raised ones where floods may come. Both are shown.",
+  "The map, the home in North America: the book’s only words for it are limits (south of the 58th parallel in “the Fur-countries”, down to Texas, on the MacKenzie River to the Arctic Ocean). They were not taken as words of the kind of “Temperate N. Am.”, which a ruling of 7 Dec 2026 fills as the United States and Canada: they name no part of the continent, only ends. They are drawn as the guide says (not drawn, listed in “About this map”), and the United States (main part) and Canada are filled as “Breeds” for the opening sentence of the article: Canada by the clause “named”, the United States by the clause “part” (its north and middle). The map shows the same two lands either way.",
+  "The map, the United States: drawn as its main part (su-USB) by the ruling of 7 Dec 2026; no source names Alaska or Hawaii for the bird. Florida is marked “Winters” for the article’s “all of Florida”; the other Gulf Coast states, which the sentence names only as a group, keep the “Breeds” of the whole land, and the line under the map says that only Florida is marked.",
+  "The map, Mexico: filled whole as “Winters” for the sentence that has the bird overwinter there (clause “named”). The opening speaks only of parts of Central America.",
+  "The map, the book’s winter lands: “the West Indian Islands” is read as an older name of the map’s Caribbean, as an earlier page reads “the West Indies”; Guatemala rests on the book alone but lies inside Central America, which the article names for the winter, and beside Mexico, so it is filled (ruling 2 of 7 Dec 2026).",
+  "The map, Bermuda: filled as “Lives” for the book’s regular and sometimes abundant visitor on migration; no sentence of the article names it. It lies between the two cases of ruling 2: an island far out in the ocean, but inside the map’s North America, which the article names as the range. Drawn as the guide says; a migrant’s stop under “Lives” follows an earlier page (Malta).",
+  "The map, lands left out: Greenland (one exhausted bird in 1869) and the British Islands (some thirty occasions) are stragglers’ lands in the book; Europe with Great Britain and Ireland is a very rare vagrant’s land in the article; Panama and Costa Rica have only past records; Texas is an end in the book. None is filled.",
+  "Wikidata: the wingspan of 115 has a source this site links and never copies, and is not shown (Wikipedia’s span ends at the same figure; the card prints 107). The mass of 36 gram is marked as a birth weight and is among the candidates. The range map image is a file of someone else’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; two sentences of the article say the same and name no year.",
+  "The call: the sentence on how the sound is finished names the syrinx; the page leaves that part out, and puts “food pipe” beside the article’s “esophagus”.",
+  "The picture: the writer opened the figure’s file. The description names only what is seen; the dark stripe on the neck is not said to be the patch of the line under “Size and look”.",
+  "Length: 58 statements; the map with its legend and its two lines takes a large share of the words on the face."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

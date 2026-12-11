@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The point after 270 is printed heavy; it reads as a full stop.",
+   "words": "270. PIAYA CAYANA (Linn.). (CHESTNUT CUCKOO.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The 'l' of the first 'blackish' is thickened by ink but reads as 'l'. The three decimal points (16·0, 5·5, 10·5) are raised points. The print goes on with 'Female similar.' after the last word given.",
+   "words": "Description.—Above deep chestnut-red: beneath pale grey, passing into blackish on the crissum; throat and neck pale chestnut-brown; tail-feathers beneath brown, more or less blackish, and, except the middle pair which are like the back, broadly tipped with white: whole length 16·0 inches, wing 5·5, tail 10·5."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 16·0, as in the words.",
+   "words": "length 16·0 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before the words.",
+   "words": "Central and South America."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "This is a widely-spread form of Cuckoo in Central and South America, and reaches the northern territories of the Argentine Republic, having been obtained by Durnford near Tucuman, and by White in Misiones."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The whole bird is about 18 inches long, and the tail very"
+  },
+  "size2-2": {
+   "same": true,
+   "words": "long in proportion, about 11 inches."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print has '(Squirrel-' at a line end and 'bird)' on the next line; the words give 'Squirrel-bird' with the hyphen. The hyphen is in the print, but because it stands at a line end the print cannot settle whether it belongs to the word or only divides it.",
+   "words": "In Colombia this Cuckoo is said to be called Pajaro ardilla (Squirrel-bird), from its chestnut tint."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print has 'ill-at-' at a line end and 'ease.' on the next line; the words give 'ill-at-ease'. The second hyphen stands at a line end, so the print cannot settle whether it belongs to the word or only divides it.",
+   "words": "It seems to feed chiefly, if not altogether, on the ground, and when perched always appears awkward and ill-at-ease."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its language is a loud screaming cry, on account of which the Brazilians call it Alma do gato, implying that it possesses the soul of a cat."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It is a very shy retiring bird, and in this respect is more like a Coccyzus than a Guira."
+  }
+ }
+}

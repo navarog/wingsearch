@@ -1,0 +1,94 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: the name line with both ligatures Æ and a full stop, then the English name in brackets with both hyphens and the full stop inside the bracket.",
+   "words": "THINORNIS NOVÆ ZEALANDIÆ. (NEW-ZEALAND SHORE-PLOVER.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All seven decimal points are raised points in the print (7·5, 4·75, 2·75, ·9, ·5, ·9, ·75); the 1 after 'ridge' has no decimal.",
+   "words": "Length 7·5 inches; wing, from flexure, 4·75; tail 2·75; bill, along the ridge 1, along the edge of lower mandible ·9; bare tibia ·5; tarsus ·9; middle toe and claw ·75."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The sentence follows 'Obs.' in the print; 'colours' with u.",
+   "words": "The sexes are alike, except that the female is slightly smaller than the male, has all the colours of the plumage duller, and less orange in the bill and feet."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The print divides 'Tutu-ruatu' at a line end; taken as one word. Both apostrophes are curly in the print.",
+   "words": "Forster’s original specimen was obtained at Queen Charlotte’s Sound, where, as he states, it was called Tuturuatu by the natives."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Owing, however, to the increased activity of ornithological research in the colony, it has been discovered to be comparatively plentiful on various parts of our coast, both north and south."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print divides 'sand-spits' at a line end with a hyphen; by the rule this is one word, as the words give it. The cut-out cannot show whether the book would set a hyphen in mid-line.",
+   "words": "The mouth of the Piako river, in the Hauraki Gulf, the broad flats of Manukau harbour, and the sandspits off Tauranga are some of the localities where flocks have been met with in the spring and autumn."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the South Island, some of the favourite resorts are Queen Charlotte’s Sound and the various inlets on the eastern and south-eastern coasts."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "In the print an asterisk (footnote mark) and a full stop follow 'breeding'; they stand after the last word given and are not compared.",
+   "words": "It is also recorded from the Chatham Islands, where it has been found breeding"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It hunts about for its food among the sand and dry ooze in a very diligent manner, and associates freely with the flocks of Godwit, both on their common feeding-ground and when the latter crowd upon the high banks, during the alternation of the tides, in the manner so familiar to those who have studied their habits."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "Single curly quotation marks around 'click-click' in the print, as in the words.",
+   "words": "This bird has the same peculiar alarm-cry of ‘click-click’ which denotes the presence on the sands of the Banded Dottrel."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "This cry is also uttered on the wing, being repeated several times in rapid succession."
+  },
+  "name4-1": {
+   "same": true,
+   "note": "'Native names.' in italics, followed by a long dash with no space.",
+   "words": "Native names.—Kohutapu and Tuturuatu."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Italic 'Adult.' with full stop at the head of the line.",
+   "words": "Adult."
+  },
+  "size4-2": {
+   "same": true,
+   "words": "Irides black, with red eyelid; bill orange for rather more than half its length, then black to the tip; tarsi and toes orange; claws black."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The first word is set as a capital T with small capitals ILL (opening of the paragraph); taken as type style, the words give 'Till'.",
+   "words": "Till of late years this handsome Wader appears to have been of very rare occurrence."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Individually its movements are very graceful and it is undoubtedly the most beautiful of our Plovers."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Small footnote type, but every letter and mark is legible; an opening double quotation mark stands before 'It' and is not part of the words given.",
+   "words": "It is content with collecting a few leaves of grass, which are bent and twisted into a circular form just about large enough to contain the eggs, which are protected by this flimsy structure as it keeps them together."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Small footnote type, legible; 'wave-beat', 'nesting-place' and 'Shore-Plover' all hyphened in the print; figure 150.",
+   "words": "One of these wave-beat islets, rising to some 150 feet above the sea, having an area of about five acres only, affords a nesting-place to the Shore-Plover."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Small footnote type, legible; a semicolon follows 'pyriform' in the print, after the last word given.",
+   "words": "The eggs, three in number, are ovoido-conical, ovoid, with the smaller end blunt or somewhat pyriform"
+  }
+ }
+}

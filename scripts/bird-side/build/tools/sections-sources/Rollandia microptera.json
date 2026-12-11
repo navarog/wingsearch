@@ -1,0 +1,26 @@
+{
+ "bird": "Rollandia microptera",
+ "files": {
+  "sections/wikipedia/Titicaca_grebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Titicaca_grebe",
+   "fetched": "2026-12-07T16:29:46Z",
+   "bytes": 131479,
+   "sha256": "da1082a735d34cc2b0856df4fe6405447e2ce75a772633921d2f50cfaa785b73",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q933705.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q933705.json",
+   "fetched": "2026-12-05T05:36:39Z",
+   "bytes": 116582,
+   "sha256": "cd9ca10cecaf92ae38185cd1541b5b975630bc450a42b0383f8b34d11df64f28",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q933705.html": {
+   "url": "https://www.wikidata.org/wiki/Q933705",
+   "fetched": "2026-12-07T16:29:51Z",
+   "bytes": 411871,
+   "sha256": "ce70462eed9a9a46d53950c9682358fd2c15f218bbc2559b23b569b49deeba45",
+   "licence": "CC0 1.0"
+  }
+ }
+}

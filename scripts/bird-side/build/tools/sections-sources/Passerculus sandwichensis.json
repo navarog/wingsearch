@@ -1,0 +1,26 @@
+{
+ "bird": "Passerculus sandwichensis",
+ "files": {
+  "sections/wikipedia/Savannah_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Savannah_sparrow",
+   "fetched": "2026-12-08T00:09:53Z",
+   "bytes": 248738,
+   "sha256": "b90c359baad9c6f94d884f66836174b5dff1d2b424c2833966956a1e656d96f5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q287893.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q287893.json",
+   "fetched": "2026-12-05T02:46:38Z",
+   "bytes": 148769,
+   "sha256": "43dcd4dfb35a1d21e320d250a68e4ba78e709a8a92780891a14471da8edb86f4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q287893.html": {
+   "url": "https://www.wikidata.org/wiki/Q287893",
+   "fetched": "2026-12-08T00:10:03Z",
+   "bytes": 543455,
+   "sha256": "ea436166a0467fbcebb50ac2abf2201da4e976834194ebbfb07e5ae152558494",
+   "licence": "CC0 1.0"
+  }
+ }
+}

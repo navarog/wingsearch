@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as given; the English name is set in capitals and small capitals (type style). A hand-drawn pencil tick stands between CRACTICUS and TORQUATUS; it is not print.",
+   "words": "Sp. 99. CRACTICUS TORQUATUS. Collared Crow-Shrike."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Butcher-Bird of the Colonists of Swan River."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A thin pencil stroke runs down after the word the before brushy (second line) into the third line; it is a hand mark, not a printed comma.",
+   "words": "This bird is a permanent resident in New South Wales and South Australia, where it inhabits the margins of the brushy lands near the coast, the sides of hills, and the belts of trees"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "which occur in the more open parts of the country; in fact I scarcely know of any Australian bird so generally dispersed."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Its presence is at all times betrayed by its extraordinary note, a jumble of discordant sounds impossible to be described."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Phasmiæ is in italics; the final ligature reads as æ, but in this italic type æ and œ look much alike and I cannot tell them apart for certain at this size.",
+   "words": "It is nearly always on the trees, where it sits motionless on some dead or exposed branch whence it can survey all around, and particularly the surface of the ground beneath, to which it makes perpendicular descents to secure any large insect or lizard that may attract its sharp and penetrating eye; it usually returns to the same branch to devour what it has captured, but at times will resort to other trees and impale its victim after the manner of the true Shrikes: mice, small birds, and large Phasmiæ come within the list of its ordinary diet."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print divides cup- / shaped at a line end, so the picture cannot show whether the hyphen of cup-shaped belongs to the word or only to the line break.",
+   "words": "The nest, which is large and cup-shaped, is neatly formed of sticks, and in some instances beautifully lined with the shoots of the Casuarina and fibrous roots."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A small speck sits under the word darker in the third line; it is a blemish, not a mark of punctuation.",
+   "words": "Considerable difference is found to exist in the colour of the eggs, the ground colouring of some being dark yellowish brown, with obscure blotches and marks of a darker hue, and here and there a few black marks not unlike small blots of ink; while in others the ground colour is much lighter and the darker markings are more inclined to red, and to form a zone round the larger end; the eggs are generally three in number, one inch and three lines long by eleven lines broad."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Eöpsaltria is in italics with two dots over the o, as given. Small specks touch the c of placed and the e of the before Crow-Shrike; they are blemishes, not accents.",
+   "words": "Under ordinary circumstances this species is very shy and retiring, but at times is altogether as bold; as an evidence of which I may mention, that having caught a young Eöpsaltria and placed it in my pocket, the cries of the little captive attracted the attention of one of these birds, and it continued to follow me through the woods for more than an hour, when the little tenant, disliking its close quarters, effected its escape and flitted away before me: I immediately gave chase; but the Crow-Shrike, which had followed me, pounced down within two yards of my face and bore off the poor bird to a"
+  },
+  "voice2-2": {
+   "same": true,
+   "words": "neighbouring tree, and although I ran to the rescue, it was of no avail, the prize being borne away from tree to tree until the tyrant paid the forfeit of his life by being shot for his temerity."
+  }
+ }
+}

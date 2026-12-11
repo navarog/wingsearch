@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with 'Wagl.' in italic, second line 'Leadbeater's Cockatoo.' with the curly apostrophe.",
+   "words": "CACATUA LEADBEATERI, Wagl. Leadbeater’s Cockatoo."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'Pink Cockatoo' in italic. The cut-out is small but every letter is readable.",
+   "words": "Pink Cockatoo, Colonists of Swan River."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "The opening word is set 'THIS' with small capitals, taken as type style. 'conti-nent' is divided at the line end; read as one word.",
+   "words": "This beautiful species of Cockatoo enjoys a wide range over the southern portions of the Australian continent; it never approaches very near the sea, but evinces a decided preference for the belts of lofty gums and scrubs clothing the sides of the rivers of the interior of the country; it annually visits the Toodyay district of Western Australia; and, as I ascertained, it annually breeds at Gawler in South Australia."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "Colon after 'inhabited by it' and semicolons after 'Murray' and 'northward', as in the words.",
+   "words": "On reading the works of Sturt and Mitchell, I find that both those travellers met with it in the course of their explorations, particularly on the banks of the rivers Darling and Murray; in fact, most of the interior districts between New South Wales and Adelaide are inhabited by it: future research alone will determine the extent of its range to the northward; as yet no specimen has been received either from the north or north-west coasts."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'C. galerita' in italic; 'pecu-liar' is divided at the line end.",
+   "words": "Its note is more plaintive than that of C. galerita, and does not partake of the harsh grating sound peculiar to that species."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "General plumage white; forehead, front and sides of the neck, centre of the under surface of the wing, middle of the abdomen, and the basal portion of the inner webs of the tail-feathers tinged with rose-colour, becoming of a rich salmon-colour under the wing; feathers of the occipital crest crimson at the base, with a yellow spot in the centre and white at the tip; bill light horn-colour; feet dark brown."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'dis-covered' is divided at the line end; read as one word.",
+   "words": "It must be admitted that this species is at once the most beautiful and elegant of the genus yet discovered, and it will consequently ever be most highly prized for the cage and the aviary; two examples, now in the possession of the Earl of Derby, appear to bear confinement equally as well as any of their congeners; in their disposition they are not so sprightly and animated, but at the same time they are much less noisy, a circumstance which tends to enhance rather than decrease our partiality for them."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The sexes are nearly equal in size; but the female has the yellow spots in the centre of the crest more conspicuous and better defined than her mate, whose crest, although larger, is not so diversified in colour as that of his mate; on the other hand, the salmon tint of the under surface is much more intense in the male than in the female."
+  }
+ }
+}

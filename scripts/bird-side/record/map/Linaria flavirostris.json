@@ -1,0 +1,79 @@
+{
+ "bird": "Linaria flavirostris",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "in the Grampians of Scotland the Twite may always be found",
+   "fact": "map1"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "Mr. Thompson informs us that in the heath-clad mountains of the more northern parts of Ireland the Twite breeds annually",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Norway",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "western China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Mongolia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Siberia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the lowlands of the British Islands",
+   "why": "a name for a group of islands, not the name of one land",
+   "fact": "nd1"
+  },
+  {
+   "words": "from Scandinavia to Prussia",
+   "why": "the two ends of a stretch (“from … to …”) across the northern parts of Europe",
+   "fact": "nd2"
+  },
+  {
+   "words": "In the Peak district of Derbyshire, in the Cheviots of Northumberland",
+   "why": "a district of Derbyshire and the Cheviots of Northumberland; neither is the name of a whole land",
+   "fact": "nd3"
+  },
+  {
+   "words": "northward of these localities, even to the Orkneys and the Outer Hebrides",
+   "why": "a direction and a limit (“northward of … even to …”): the book says how far north the bird is found",
+   "fact": "nd4"
+  },
+  {
+   "words": "Jardine Hall in Dumfriesshire",
+   "why": "the place near which one pair was shot, driven there by a winter storm",
+   "fact": "nd5"
+  }
+ ]
+}

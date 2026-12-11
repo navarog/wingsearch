@@ -1,0 +1,781 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ixobrychus minutus",
+ "common": "Common Little Bittern",
+ "card": {
+  "id": 85,
+  "common": "Common Little Bittern",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 49,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "At just 38 cm tall, this is one of the smallest herons.",
+  "power": "Gain 1 face-up [card] that can live in [grassland].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-4",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     0
+    ],
+    [
+     123,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "ARDETTA MINUTA. Little Bittern.",
+     "text": "ARDETTA MINUTA. Little Bittern.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ardetta minuta, “Little Bittern”: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     9
+    ],
+    [
+     123,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "Tue Little Bittern, being a very shy and recluse bird, it is probable that many more examples may have come to England than have been detected; however this may be, it has been killed in sufficient numbers, both in this country and in Ireland, to show that it is not one of the rarest of our British birds.",
+     "text": "The Little Bittern, being a very shy and recluse bird, it is probable that many more examples may have come to England than have been detected; however this may be, it has been killed in sufficient numbers, both in this country and in Ireland, to show that it is not one of the rarest of our British birds.",
+     "differences": [
+      {
+       "text_layer": "Tue Little",
+       "scan": "The Little"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     11
+    ],
+    [
+     123,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "Most of these have been obtained in the spring, just prior to the breeding-season, a period of the year when birds become restless and are prompted to wander, and probably have been individuals which, during their passage from south to north, have been driven out of their course in a westerly direction, when, as a natural consequence, they would strike the British shores, and gladly seek rest by alighting thereon.",
+     "text": "Most of these have been obtained in the spring, just prior to the breeding-season, a period of the year when birds become restless and are prompted to wander, and probably have been individuals which, during their passage from south to north, have been driven out of their course in a westerly direction, when, as a natural consequence, they would strike the British shores, and gladly seek rest by alighting thereon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     16
+    ],
+    [
+     123,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "there is no reason why they should not breed and spend the summer among our marshes and fluviatile districts, as the Great Bittern used to do; as yet, however, I believe neither eggs nor very young birds have been procured.",
+     "text": "there is no reason why they should not breed and spend the summer among our marshes and fluviatile districts, as the Great Bittern used to do; as yet, however, I believe neither eggs nor very young birds have been procured.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     41
+    ],
+    [
+     123,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "Apart from the British Islands the Little Bittern ranges in summer over all the central and southern parts of Europe, and in winter is probably as extensively spread over Africa. Its occurrence in India is very doubtful; for although Dr. Leith Adams includes it in his list of the birds of that country, Mr. Jerdon thinks it likely that he has mistaken the Ardetta sinensis for our species.",
+     "text": "Apart from the British Islands the Little Bittern ranges in summer over all the central and southern parts of Europe, and in winter is probably as extensively spread over Africa. Its occurrence in India is very doubtful; for although Dr. Leith Adams includes it in his list of the birds of that country, Mr. Jerdon thinks it likely that he has mistaken the Ardetta sinensis for our species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     52
+    ],
+    [
+     124,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "During the spring it frequently perches on trees; and Selby says that its usual",
+     "text": "During the spring it frequently perches on trees; and Selby says that its usual",
+     "differences": []
+    },
+    {
+     "leaf": 124,
+     "page": "unnumbered page",
+     "text_layer": "position, when at rest, is that of sitting upon the whole length of the tarsi, with the neck bent, the head thrown back, and the bill pointing almost perpendicularly upwards.",
+     "text": "position, when at rest, is that of sitting upon the whole length of the tarsi, with the neck bent, the head thrown back, and the bill pointing almost perpendicularly upwards.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n122/mode/1up",
+    "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 124,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     124,
+     30
+    ],
+    [
+     124,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "unnumbered page",
+     "text_layer": "The food of the Little Bittern naturally consists of the objects which are so abundant in the swampy places it frequents—namely, small fishes, young frogs, newts, aquatic insects, worms, and mollusca of various kinds.",
+     "text": "The food of the Little Bittern naturally consists of the objects which are so abundant in the swampy places it frequents—namely, small fishes, young frogs, newts, aquatic insects, worms, and mollusca of various kinds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 124,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     124,
+     32
+    ],
+    [
+     124,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "unnumbered page",
+     "text_layer": "It breeds among the rushes, the nest being placed on hummocks in the marshes, a little above the usual rise of the water, and in some instances on the overhanging boughs of a tree; it is said that a few have also been found in bushes about three feet from the ground; it is a large and shapeless structure, composed of broken reeds, grass, and other similar materials.",
+     "text": "It breeds among the rushes, the nest being placed on hummocks in the marshes, a little above the usual rise of the water, and in some instances on the overhanging boughs of a tree; it is said that a few have also been found in bushes about three feet from the ground; it is a large and shapeless structure, composed of broken reeds, grass, and other similar materials.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 124,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     124,
+     35
+    ],
+    [
+     124,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are five or six in number, white, tinged with very pale blue, an inch and five twelfths in length by an inch and a twelfth in breadth. Their incubation occupies sixteen or seventeen days.",
+     "text": "The eggs are five or six in number, white, tinged with very pale blue, an inch and five twelfths in length by an inch and a twelfth in breadth. Their incubation occupies sixteen or seventeen days.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 124,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     124,
+     38
+    ],
+    [
+     124,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "unnumbered page",
+     "text_layer": "The male is stated by Vieillot to emit, when alarmed, a loud barking cry, much resembling the barking of a dog when heard at a distance",
+     "text": "The male is stated by Vieillot to emit, when alarmed, a loud barking cry, much resembling the barking of a dog when heard at a distance",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 124,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     124,
+     52
+    ],
+    [
+     124,
+     54
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "unnumbered page",
+     "text_layer": "Owing to the length and looseness of the plumage, one would have supposed that the male at least would weigh nearly double the weight which Mr. Rodd has stated (three ounces ).",
+     "text": "Owing to the length and looseness of the plumage, one would have supposed that the male at least would weigh nearly double the weight which Mr. Rodd has stated (three ounces).",
+     "differences": [
+      {
+       "text_layer": "ounces )",
+       "scan": "ounces)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "nest1",
+     "nest2",
+     "range3",
+     "habits3",
+     "food2",
+     "size4",
+     "size5",
+     "voice5",
+     "size6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 123,
+   "parts": [
+    "Nat., tom. i. p. 240. danubialis, Gmel. edit."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 123,
+   "parts": [
+    "Class. of Birds, vol. il. p. 354."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 123,
+   "parts": [
+    [
+     "That at least",
+     "a stream."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 123,
+   "parts": [
+    [
+     "In another note",
+     "April, 1869."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 123,
+   "parts": [
+    [
+     "It was seen by",
+     "our coast.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 123,
+   "parts": [
+    [
+     "Besides the above,",
+     "14, 1866."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 123,
+   "parts": [
+    [
+     "It was killed",
+     "12, 1867."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 123,
+   "parts": [
+    [
+     "It was killed not",
+     "three ounces.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 123,
+   "parts": [
+    [
+     "Mr. T. White,",
+     "rushes &c."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 123,
+   "parts": [
+    [
+     "Speaking of the",
+     "near Lowestoft."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 123,
+   "parts": [
+    [
+     "Its skulking habits,",
+     "extremely improbable.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 124,
+   "parts": [
+    [
+     "“Jt is a matter",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 124,
+   "parts": [
+    [
+     "The necessity of",
+     "of wading."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 124,
+   "parts": [
+    [
+     "This remarkable habit",
+     "Warren, Cobham."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 124,
+   "parts": [
+    [
+     "They ever wade,",
+     "it passes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 124,
+   "parts": [
+    [
+     "“The Little Bittern,”",
+     "and perseverance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 124,
+   "parts": [
+    [
+     "The best time",
+     "frequented by it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 124,
+   "parts": [
+    [
+     "“The flight of",
+     "the wings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 124,
+   "parts": [
+    [
+     "In the act of",
+     "the wings.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 124,
+   "parts": [
+    [
+     "H. T. Frere it",
+     "his rammer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 124,
+   "parts": [
+    [
+     "Though all the",
+     "novelty to us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 124,
+   "parts": [
+    [
+     "A marshman, however,",
+     "years before.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 124,
+   "parts": [
+    [
+     "Gurney and Fisher",
+     "the sexes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "nest1",
+  "nest2",
+  "range3",
+  "habits3",
+  "food2",
+  "size4",
+  "size5",
+  "voice5",
+  "size6"
+ ]
+}

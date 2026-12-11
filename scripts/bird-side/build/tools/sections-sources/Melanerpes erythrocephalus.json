@@ -1,0 +1,26 @@
+{
+ "bird": "Melanerpes erythrocephalus",
+ "files": {
+  "sections/wikipedia/Red-headed_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-headed_woodpecker",
+   "fetched": "2026-12-07T15:12:14Z",
+   "bytes": 227227,
+   "sha256": "1bc015e530b0bc00b9911f5d9f00c6901917c8a5173a10909367565f2a11539b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q578174.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q578174.json",
+   "fetched": "2026-12-05T02:45:46Z",
+   "bytes": 141807,
+   "sha256": "068c479b7dd3448ec97247ead98b5c21fc4f0e82799cf0a4bd643952cf7dba2e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q578174.html": {
+   "url": "https://www.wikidata.org/wiki/Q578174",
+   "fetched": "2026-12-07T15:12:24Z",
+   "bytes": 514180,
+   "sha256": "bf07813dd0a031dc16422644644878037ee6625d624243d0937e85bb33ece6fd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

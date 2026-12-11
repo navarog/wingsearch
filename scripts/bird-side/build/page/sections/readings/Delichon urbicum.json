@@ -1,0 +1,1171 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Delichon urbicum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This martin sticks a closed cup of mud under the eaves of a building, or in a place like that, and usually nests in colonies. Its everyday name and its scientific name both have to do with this use of what people build.",
+   "key_sha256": "d9fa407e487c869c01b3df3911e336f1f5dd7edab4a1d3c64e89076d1d2ba97a",
+   "note": "Matches 'closed cup nest […]'. The line also keeps 'Both the scientific […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first it was a bird of cliffs and caves. Some colonies still nest on cliffs, under a rock that hangs over.",
+   "key_sha256": "1bbe1d7d2fb2e5895dab1576a1fd8b698ea6e634a635db2ed434b6654f1e9075",
+   "note": "Matches 'originally a cliff […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1873 assumes as much: before there were houses, it must have sought the sides of rocks and cliffs. It adds that martins were still building in the rocks of the vale of Neath.",
+   "key_sha256": "a532880d38f4f5babaf5368869618cde4660c6f6baf0fb09179d1d2a221efa5f",
+   "note": "Gould 1873 'may reasonably assume ... no houses ... the sides of rocks and shelving cliffs were the places sought'. The book also reports 'its still building in the rocks of Port Neath, Vaughan, in the vale of Neath' (on Dr. Percy's and Mr. Young's word, which the line leaves out but does not contradict).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it mostly uses things people have built, such as houses and bridges. Unlike the barn swallow, which goes inside barns and stables, it builds on the outside of buildings where people live.",
+   "key_sha256": "2321d41332b276f98ac1d8944e6f974a37ab28599f65022bde0aec06a2cd63db",
+   "note": "'largely uses human […]' is fairly rendered as 'mostly'. 'uses the outside […]' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1873 says the Martin “apparently loves to be among us, and seems to court our intimacy and friendship”.",
+   "key_sha256": "5eaca403405ee0fc0d6d4aeaf5667640a908d4f0686c14412a66b22583eb7fd6",
+   "note": "The quote cuts off 'more than the others', which follows 'seems to court our intimacy and friendship'. That turns a comparison with other swallows into a plain claim; the source frames it as 'by far the most familiar of them'.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13 cm",
+   "key_sha256": "ecafceea00a376a50589fbd4c82ac6be0a90243aac719ce739ac5c3b003a363a",
+   "note": "'The adult western […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 26–29 cm",
+   "key_sha256": "a2596138944b41464ffdceb2bb074589ff143111a607bac4a48adc5f87c68141",
+   "note": "'with a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 18.3 g",
+   "key_sha256": "7a88ce251208bf5bcbb8d2e953bbd89e6f34cd59ec4c622fd9a5bd2b3ee2d69b",
+   "note": "'a weight averaging […]'; the hedge 'on average' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is steel-blue with a white rump. Below it is white, the undersides of the wings too, and even its short legs are covered in white down.",
+   "key_sha256": "22331c204073e5b2b8ae068e33a4c55e998bcee83d21697543dcb66ce0219bcb",
+   "note": "'steel-blue above […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much the same. The young are sooty black; white tips and edges mark some feathers of their wings.",
+   "key_sha256": "7140b5dc24209c6558f64c238e11c71bb360ec5935033b0cc381699aeb434925",
+   "note": "'The sexes are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it likes best is open land where the plants are low, for example farmland, meadows and pasture, and preferably close to water.",
+   "key_sha256": "48876ebfa143520e2e54ed30b21fbc6eb1badcfca906ef9250bb07b95271957c",
+   "note": "The source says \"preferred habitat … open country with […]\", and the line matches it, hedge included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high in mountains, at least: up to 2,200 m",
+   "key_sha256": "7b69ed9b0be73cf8b60fb57e0744ab8892d4149d6d1968cef0dac81bbe8dca2e",
+   "note": "The source says \"found in mountains […]\". The name keeps \"at least\", and the figure and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is far more a bird of towns than the barn swallow. It will even nest in a city centre, provided the air there is clean enough; clean-air laws have let it breed in the middle of big cities such as London.",
+   "key_sha256": "660d1eae814bdbd36e37937df12d6ad358b544f3f4207b48c4c1d9205e77f41c",
+   "note": "The sources say \"much more urban […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches insects in the air, as the other swallows and martins do, and as the swifts do, which are not their relatives. Where it breeds, much of what it eats is aphids and flies.",
+   "key_sha256": "6b782ddbdd75b8b7b293fa7e1b800c635cbd53b82f54b03f0efce73f6230cead",
+   "note": "The sources say \"similar in habits […]\" and \"In the breeding […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "hunt-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season, on average: 21 m",
+   "key_sha256": "cd943135217c36971b4e090ad7b8d0acc714d7ba9460373ef68c11c510ab9fef",
+   "note": "The source says \"hunts at an […] … during the breeding season\". Leaving out the lower height in wet weather adds nothing.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "hunt-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its winter lands: over 50 m",
+   "key_sha256": "1b25ce7082092090a1c9937b013af92f0d4996038cc0ccb73fac4a0b007dce33",
+   "note": "The source says \"On the wintering […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "cf39f500d019eab5ad155ed33ef5eb6f2090a242b9fd0b485fc4740c9d426fb8",
+   "note": "The source says \"Four or five […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are normally sat on: 14–16 days",
+   "key_sha256": "a59d8af5bae5d7a36a03a0ecbac63e4993b4965a698b57cf0544dd5b5b98cd2d",
+   "note": "The source says \"incubation, which normally […]\", and \"normally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nestl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days more until the chicks leave: 22–32 days",
+   "key_sha256": "0c790dd2dc77148e41b0f02fa15a508f008918c143a6144f987212ccd6202895",
+   "note": "The source says \"after a further […]\". The span matches, and leaving out the weather adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a closed cup, neatly made and fixed under a ledge; its narrow opening is at the top. Male and female both build it from pellets of mud that they carry in their beaks, and line it with hair, grass or other soft stuff.",
+   "key_sha256": "e0b5cc17e7141cc1adb123d0cb0cc92865382e26c023efe6e7370d2666ae710e",
+   "note": "The sources say \"neat closed convex […]\" and \"constructed by both […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, and it is mostly the female who sits on them.",
+   "key_sha256": "b26107167bcf40bd7d7fc13d43d5f61b239ac447cd3fdd5bf2d6f7ea258adbcf",
+   "note": "\"Four or five […]\" and \"The female does […]\" carry the line. The line only leaves out the count and the period.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "broods",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair normally raises two broods a year. The same nest serves for the second, and is mended and used again in later years.",
+   "key_sha256": "4c8a5ae9b46ae3ad529a903c540ccc3eed275b62082d14a7ac6367655111233e",
+   "note": "The line keeps the hedge of \"normally two broods […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to breed in colonies, and one nest may touch the next. A typical colony has fewer than 10 nests, but colonies of thousands of nests are on record.",
+   "key_sha256": "19caaf99ab745069d77f3ef2ef23cb92fe63f85b472b2d9235e3b7d3af33f131",
+   "note": "\"tends to breed […]\" and \"less than 10 […]\" match the line, hedges kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House sparrows often try to take over a nest while it is being built; if they manage it, the martins build again somewhere else. Once a nest is finished, its entrance is too small for a sparrow to take it.",
+   "key_sha256": "9ca41dfe7e9f55304e8b9dd9da5214cfc411dde6b1f37ffb879a13f901543d3d",
+   "note": "\"frequently attempt to […]\" and \"so small once […]\" carry it. \"Often\" is a fair plainer word for \"frequently\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1873: if its mud nest is destroyed, it at once begins another near the same place, or on the other side of the house.",
+   "key_sha256": "346dc9f6a67054019acbe7adadf0a25b1ab5a80cb8da8fbf9352666e9f2d2174",
+   "note": "Gould's 1873 book says \"immediately commences another near the same site, or on the other side of the house\". The source kind and year match, and the line only leaves out the window corner.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy bird, above all at its breeding colonies. The male sings the whole year: a soft twitter of tuneful chirps. The alarm call is a shrill “tseep”.",
+   "key_sha256": "8f8e140889c05e02dcd6e11479b9125ea74afeffec4897805099344a66bf606e",
+   "note": "\"a noisy species […]\" carry each clause.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole for the 1873 book’s “every part of Europe”, and Britain is drawn as the United Kingdom. The Faroe Islands and Iceland, which the book names as the northern end of the range, have no mark of their own. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "f6febf36a208f22e8a92d3ff85099dda490207717eae7a01ef0412c76818b18e",
+   "note": "The legend shows \"every part of Europe\" filled as Europe and \"all parts of Britain\" drawn as United Kingdom. The book's \"ranges as far north as the Ferroe Islands and Iceland\" appears under \"Named in the book, not drawn\", so the line's account of the page matches its grounds.",
+   "rests_on": [
+    "habitat2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Europe, in west-central Asia and in north Africa. Eastward it breeds as far as the Yenisei River and central Mongolia; in Africa it nests in northern Algeria, Tunisia and Morocco. For the winter it flies to Africa south of the Sahara and to south-western Asia.",
+   "key_sha256": "b8fcd66458e343ccc159971c89643f3873bc7e2ea766549546ce9ba99e378a3a",
+   "note": "\"breeds in Europe […]\" and \"east to central […]\" carry every place named.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that breed in Europe come back from April to May. Nest building starts at different times: in North Africa in late March, in Lapland not until mid-June.",
+   "key_sha256": "8af8ad74825a1a065c3c2c7876209eb700b3ce7b646402e4634b14988df32ae4",
+   "note": "\"Breeding birds return […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stray birds have turned up as far east as Alaska and as far west as the Azores, Bermuda and Newfoundland, and one was recorded in Colombia. In South Africa and Namibia, some migrants are on record as having stayed and bred rather than fly back north.",
+   "key_sha256": "57de7bce4acdcfb6f2b39541339877a43fdd63eee5bc6c4112b36adf87667745",
+   "note": "\"vagrant eastwards to […]\" and \"records of migrant […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s3",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain, leading conservation groups have moved its status to amber, a sign of medium concern there; numbers in Europe and Britain point to a decline.",
+   "key_sha256": "1fbb810a8b7d38cb4418bda0b4f97ac2a972fb0a8a387809a0cb0573215cc2c6",
+   "note": "The line matches \"leading conservation groups […]\" and \"population numbers indicate […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large, and Europe alone is estimated to hold 22 to 47 million of the birds. How its numbers change across the world has not been measured, though there are signs that they go up and down.",
+   "key_sha256": "7efa425e4cb954ffabbcd9c80ae6404b769dc0a34aa4f4b943f78b42d99166eb",
+   "note": "The line keeps \"large range\", \"European population is […]\" and \"Global population trends […]\"; \"go up and down\" is a plainer word for fluctuations.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have helped it greatly in the past: cleared forests made the open country it prefers, and houses gave it plenty of safe places to nest.",
+   "key_sha256": "63c116a6cd2d717f21e31bfadb29bf68859c3136b7586a18600c5965b3816a4f",
+   "note": "The line matches \"greatly benefited historically […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Competition from house sparrows, too little mud for building, farm pesticides that poison it, and poor weather can each bring numbers down. Since 1970, wide declines have been reported from northern and central Europe.",
+   "key_sha256": "0dbefd2852a5f60626841be5f99e3586842764894e578b972356082f637f6619",
+   "note": "The line keeps \"poor weather, poisoning […]\" with its \"can\", and \"Widespread declines ... reported from central […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5",
+    "wp:Conservation_status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1873 tells of a pair that fed its four young no fewer than 307 times on one bright sunny day, from 4.25 in the morning until 8.10 in the evening. On a later, dull and rainy day they fed them only 212 times.",
+   "key_sha256": "a71c986128ad9fa7781c786900b97ab2d9dd011be6712503cc78e9415a32c888",
+   "note": "Gould's The Birds of Great Britain, 1873, has the four young, \"twenty-five minutes after four\" to \"ten minutes after eight in the evening\", \"no less than 307 times\" on a bright sunny day and \"only fed them 212 times\" on a later dull rainy one. The book gives this as a correspondent's report, and the line's \"tells of\" fits that.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then, young birds from the year’s first brood help to feed the chicks of the second.",
+   "key_sha256": "31c4594d71e8edbd22c76beb78c805632643c5fc0056a576fdf88fd67327daf2",
+   "note": "\"Occasionally, first-year […]\": the line keeps the hedge as \"Now and then\".",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average it beats its wings 5.3 times a second. A barn swallow’s wings beat 4.4 times a second.",
+   "key_sha256": "6d86e66ce8f8fb7124032f7c756ac3f19259b136a1d91d7e117f355125b3605e",
+   "note": "\"a wing beat […]\" and \"4.4 beats per […]\": both figures and the \"average\" hedge are kept.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it goes by other names: northern house martin, or common house martin. In Europe especially, people say just house martin.",
+   "key_sha256": "4f95464a855d342c00c94e5cca17f218afda1581ccde26ce3c5771b0e28021eb",
+   "note": "\"sometimes called the […]\": the hedge is kept as \"Now and then\" and \"In Europe especially\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 as Hirundo urbica. In 1854 Frederic Moore and Thomas Horsfield placed it in the genus it has now, Delichon.",
+   "key_sha256": "1e4e549b3bac4c38cc6777c97c567791105ac01559eded27a97f5ee6df3fa9b6",
+   "note": "\"first described by […] ... 1758 ... Systema Naturae as […]\". Only the order of the two authors differs, which changes nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Delichon is made by shuffling the letters of chelīdōn, the ancient Greek word for a swallow. Urbicum is Latin and means “of the town”; until 2004 it was written urbica, through a mistake about Latin grammar.",
+   "key_sha256": "1f51af1bd501015875b1397321d46913b38a92094e71d3795538ac676c3fbee2",
+   "note": "\"Delichon is an […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House martins that breed east of the Yenisei were once counted as this bird. Now they are a species of their own, the Siberian house martin, split off for differences in form and in voice.",
+   "key_sha256": "290cb259887e57e928c075e6404db99859d6e566349bd914d2cb863b8f1674ab",
+   "note": "Grounds: 'formerly considered to […]' and 'split based on […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1873, which calls the bird Chelidon urbica, doubted that it lives in “Amoorland, Kamtschatka, and even China”, and thought the martins there were probably another species.",
+   "key_sha256": "faa2269da6f338a787054a1389a9dc4f38613a9145412b89560c090e293c711a",
+   "note": "The 1873 Gould book headed 'CHELIDON URBICA' says 'I much question whether the assertion of its being a native of Amoorland, Kamtschatka, and even China be correct'. It also says 'the species mistaken for it is probably the one I have called Chelidon Cashmiriensis'. 'Doubted' is weaker than 'feel assured', which is no fault.",
+   "rests_on": [
+    "H:s",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1873 book’s word. “Flies” and “ants” are Wikipedia’s words; the ants are flying ants, an important food in the winter lands.",
+   "key_sha256": "68bcb084baba8bc4657216f7d2ee06161200dcaaadfd9edb03ae99e0e5139c4b",
+   "note": "The 1873 book speaks of 'insects', and the beetle picture is judged a stand-in. Wikipedia names 'flies', and says 'hymenopterans, especially flying […]'.",
+   "rests_on": [
+    "food3",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it hunts. In the breeding season it hunts lower when conditions are wet.",
+   "key_sha256": "7da0117a8c11633b06b7188a5ff4c1a223524dc5f1dab6688af410c27f9a2c05",
+   "note": "Ground: 'hunts at an […]'.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “as far north as the Ferroe Islands and Iceland”, and the map does not draw it: the northern end of the range (“as far north as”), not places of their own; the two have no mark of their own on the map.",
+   "key_sha256": "8401e7213dc778a42ab425e056034eb5f09dcee4076dfcbc14689db574661a81",
+   "note": "'ranges as far north as' reads as a limit, so not drawing it fits. But the book does say the bird reaches the Ferroe Islands and Iceland, and the grounds do not show that 'the two have no mark of their own on the map'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the shores of the Mediterranean to Uleabourg”, and the map does not draw it: a span from a sea to a town (“from … to …”); neither is an area of the map’s set.",
+   "key_sha256": "a7dac4ac7afea55b2531dc4868842b3736ac4c2ce39f03159052432a9aaa2dfa",
+   "note": "'from the shores of the Mediterranean to Uleabourg' is a span from a sea to a town, so it is a limit, not an area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “it certainly goes to Spain; and, in my opinion, it proceeds still further south to Morocco”, and the map does not draw it: Spain is where the book has the bird go on its way south, and has no mark of its own inside the filled Europe; Morocco is only the writer’s opinion (“in my opinion”), and the map marks it for a sentence of Wikipedia’s, not for these words.",
+   "key_sha256": "bd914f65ee49d74beaf87b191d4634c9fdee9e2172cd5fbf38b5066e608736e6",
+   "note": "The book says 'it certainly goes to Spain' and 'in my opinion' it goes on to Morocco, which supports the line's reading of the hedge. The grounds do not show that Spain lies 'inside the filled Europe' or that Morocco is marked for a Wikipedia sentence. 'On its way south' is also the line's own reading.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Amoorland, Kamtschatka, and even China”, and the map does not draw it: the book questions the reports from these lands and feels assured that the bird is not found there.",
+   "key_sha256": "3c5aeedff0d0fcc40fd749be1f3d07e9c1a9e69b6f925f61f62209e3a995b8c2",
+   "note": "Ground: 'I much question whether … be correct; indeed I feel assured that the bird is not found therein'.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout Persia, to the confines of India”, and the map does not draw it: the book says only that the bird may reach so far, and that it has no direct evidence.",
+   "key_sha256": "784dd5711dc93d8871a024855c84681c9046efb5d1ad69abb53a3074a32404c1",
+   "note": "Ground: 'It may, however, extend its range throughout Persia, to the confines of India; but we have no direct evidence of the fact'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the vale of Neath”, and the map does not draw it: a valley; no area of the map’s set has that name.",
+   "key_sha256": "9b090123e4bedc2b2998557a32a55e317ba73ec6604564389c599ed7eb40c9a8",
+   "note": "'in the vale of Neath' names a valley, given only as the place of the rock-nesting at Port Neath, Vaughan. It is not a land of the map's kind.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and the United Kingdom are filled from a book of 1873; Morocco, Tunisia, Algeria and Eastern Africa for sentences of Wikipedia’s. Algeria is filled whole for its north, and of north Africa only these three lands are filled. Of the winter lands only Eastern Africa is marked, whole, for the one sentence that names a part of them: Africa south of the Sahara as a whole, south-western Asia and west-central Asia are no areas of the map. The eastern end of the breeding range, at the Yenisei and in central Mongolia, lies far from every fill and is not drawn; nor are the lands of stray birds and of the few that stayed to breed, named in the last line below.",
+   "key_sha256": "23b404159488f37b9390b90d8715874eb146b95c71047351ccec0dc019b78f7d",
+   "note": "The note matches the grounds and the map line. Europe and the UK come from Gould 1873; Morocco, Tunisia and […]' come from the breeding sentence; Eastern Africa comes from 'like East Africa'. The note correctly leaves out the Yenisei and central Mongolia, and the vagrant and Namibia/South Africa breeding records.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s3",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “every part of Europe”. The legend’s word rests on: “as with us, it is everywhere a summer sprite”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fde5f210b436c287aa3e6fdd22ae5b0b5a3fa9c951c672524b0c24fe36ade16e",
+   "note": "The book says the bird 'is also found in every part of Europe' and is 'everywhere a summer sprite'. That says it is present in summer, not that it nests there, so it does not carry the legend's 'Breeds'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “all parts of Britain”. The legend’s word rests on: “it rears one or two broods a year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a33bfbbd35dfab4410620e61fc6d36d939c5d189bf12f2d79d562697b254c82c",
+   "note": "'it rears one or two broods a year' does carry breeding, but 'In all these situations' refers to nest sites rather than to Britain itself. Also, 'all parts of Britain' may mean Great Britain, while the area 'United Kingdom' holds Northern Ireland as well.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco” and “Tunisia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Morocco, Tunisia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "49c6dafb675f7ea27d411d2424b595605e342f169c135a0382090e754c3afd52",
+   "note": "'breeds … in Morocco, Tunisia' names both lands as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Algeria”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a976eab2d71eb70820212ce54eff9358cfc94bfe96486c8233af0ad2a06d953b",
+   "note": "'breeds … in … northern Algeria' names a part of Algeria as a breeding place, and the rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “East Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "01017436ef3402003ebb90d86975a86414e7fa23fc5150a441c816a6358de838",
+   "note": "'In the tropical […]' places East Africa within the wintering range. The hedge 'appears to be […]' only limits where within it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "838578f69f2e00b78e63adec26ad8d2fb8bf318b10231d548284542904b8b9be",
+   "note": "The sentence states only 'least concern on […] gives no year. 'no special status under … CITES' is not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mud nest on the house",
+   "key_sha256": "0f8cb2277f6b2349f51919ea8eb37c87b95c6b532c020001fbee3db45f736a2f",
+   "note": "The part rests on 'builds a closed […]' and on its use of 'bridges and houses'. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:Breeding/p1/s1",
+    "nest2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8765c6f6bbb4a56e3f782f166039e4ea8579cfc0544747cd0a56ee2e232fc6d8",
+   "note": "'is 13 cm […]' matches the row name and the figure 13 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c8efc102a3ddcd70e980ca7c7c151fbebebc73665b8c73a3be3b4f3315aeca46",
+   "note": "'with a wingspan […]' is the spread of the wings, which matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "257b0f6df8430c53fe5eb81c64ef4a1b87a3483776240010c7ab7298a1b4f5c1",
+   "note": "The title stands over the body length (13 cm), wingspan (26–29 cm), weight (averaging 18.3 g), plumage and sex/juvenile differences, all of which are size and look. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The words introduce what the game card prints, \"nest: cavity\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b260036d95c0a83e8d423e4d053252ab5e30d3f3f61b5b1f955ec715a7c719ed",
+   "note": "The title stands over colonial breeding, the sparrows taking nests, the 1873 book on rebuilding a destroyed nest, and the noisiness, song and alarm call. All of these are behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6",
+    "nest1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1873 finds the Martin by far the most familiar of the species it compares: it “apparently loves to be among us, and seems to court our intimacy and friendship more than the others”.",
+   "key_sha256": "ca8b6df06f9a7b9993cb7363fdb3e478ea66652e19e9f80acebb9fec127f6910",
+   "note": "Gould 1873: \"the Martin is by far the most familiar of them; for it apparently loves to be among us...\". The quote and the comparison match.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole for the 1873 book’s “every part of Europe”; Britain is drawn as the United Kingdom, and Spain as its main part. The Faroe Islands and Iceland, which the book names as the northern end of the range, have no mark of their own. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "970565b2962a91c7a62b36a1c30256feae4e7076887492a61ccfc35054469de1",
+   "note": "The legend shows Europe for \"every part of Europe\", United Kingdom for \"all parts of Britain\" and Spain (main part) for \"goes to Spain\". The Ferroe Islands and Iceland are listed as named but not drawn, and get no fill of their own beyond Europe's.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1873 calls it a summer visitor only, arriving generally about the middle of April: later than the Sand-Martin and the Swallow, earlier than the Swift.",
+   "key_sha256": "5909a21dda5292a19c7e7ffc1e1c74254fc07f16c8d7cf7029ca26f74c0e7d7c",
+   "note": "The book says: \"a summer visitant only... generally about the middle of April; thus it is later in its arrival than the Sand-Martin and Swallow, and earlier than the Swift\".",
+   "rests_on": [
+    "arrive1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “as far north as the Ferroe Islands and Iceland”, and the map does not draw it: the northern end of the range (“as far north as”); an end of a range is not filled as a place of its own.",
+   "key_sha256": "da12f7a505c8b397488056260096f356711063e033a347700d93d2fa9b0ac63c",
+   "note": "The book says the bird \"ranges as far north as the Ferroe Islands and Iceland\", which reads as more than a bare limit. Both lands lie inside the Europe area that is filled whole, so \"the map does not draw it\" is true only of a fill of their own.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in my opinion, it proceeds still further south to Morocco”, and the map does not draw it: only the writer’s opinion (“in my opinion”) of where the bird goes on to; an opinion is not filled.",
+   "key_sha256": "ce879409e66ab8be17bfbef66a33cd34f35964bc64a0ab5be0961e8e2a2e50a4",
+   "note": "The book has \"in my opinion, it proceeds still further south to Morocco\". It is the writer's opinion, and the book's words are not used for a fill; Morocco is filled from Wikipedia.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe, the United Kingdom and Spain are filled from a book of 1873, as “Lives”: the book has the bird all over Europe in summer and does not say there that it nests; the first line below says it breeds in Europe. Sentences of Wikipedia’s fill Morocco, Tunisia and Algeria (whole, for its north), the only lands of north Africa that are filled, and Eastern Africa (whole, the one part of the winter lands that a sentence names). Africa south of the Sahara as a whole, south-western Asia and west-central Asia are no areas of the map. The eastern end of the breeding range, at the Yenisei and in central Mongolia, lies far from every fill and is not drawn; nor are the lands of stray birds and of the few that stayed to breed, named in the last line below.",
+   "key_sha256": "f5fc258fe4d9758b90e59bcf357fc49d7acf342531c4d0a54e909a9a18869edc",
+   "note": "The book says \"every part of Europe\" and \"summer sprite\" but names no nesting. Wikipedia names \"Morocco, Tunisia and […]\", \"like East Africa\", the Yenisei and central Mongolia, the vagrants, and \"staying to breed […]\", all as the note says.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s3",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “every part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "234a3298af6ebfc10012971d9a54bc95b68fa11a8433c47908a1a85e91e30025",
+   "note": "\"it is also […] every part of Europe\" names the area and says the bird is found there, which carries Lives for the whole of Europe.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all parts of Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c477f3fbad70214fd9b249a21b9b5275d084ca4cff72e6243959db1c8135f90d",
+   "note": "\"found in all parts of Britain\" says the bird is found there. But the area United Kingdom also holds Northern Ireland, which \"Britain\" may not cover, so it is unclear the words carry the whole area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “goes to Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4c5d1fa0b0d9bd9e3e15e60aa7353b8bf73957b25a0cc9d08a28a7737e7434c9",
+   "note": "\"it certainly goes to Spain\" names Spain and says the bird is found there, on passage, which carries Lives.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The mud nest on the house",
+   "key_sha256": "bff8bc07f9639af874813065fec05db6042a7d20ce1fcc68f558b1c0921fea38",
+   "note": "The section is headed by \"builds a closed […]\" and \"uses the outside […]\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:Breeding/p1/s1",
+    "nest2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It usually hunts within 450 m of its nest. It will also follow a plough, or large animals, for the insects they disturb.",
+   "key_sha256": "d2fa9ce307abb4c10b504ddb1320f38c2c1c292ca55253f6a56fef20f92a4471",
+   "note": "\"Typically within 450 […]\" is fairly rendered as \"usually\", and \"will also follow […]\" matches. The left-out preference for open […] is an allowed omission.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Europe is filled whole for the 1873 book’s “every part of Europe”; Britain is drawn as England, Scotland and Wales, and Spain as its main part. The Faroe Islands and Iceland, which the book names as the northern end of the range, have no mark of their own. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "d18056a1733b12cd079f3eb9d704929b3166adf075a05d7198084be9686c9003",
+   "note": "The fills match the legend, and the book does name \"as far north as the Ferroe Islands and Iceland\" as the northern limit. But the map's list \"Named in the book, not drawn\" does not include the Faroes or Iceland, so the line's claim that \"About this map\" lists the places the book names but does not draw is not fully borne out.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Europe, Britain (England, Scotland and Wales) and Spain are filled from a book of 1873, as “Lives”: the book has the bird all over Europe in summer and does not say there that it nests; the first line below says it breeds in Europe. Sentences of Wikipedia’s fill Morocco, Tunisia and Algeria (whole, for its north), the only lands of north Africa that are filled, and Eastern Africa (whole, the one part of the winter lands that a sentence names). Africa south of the Sahara as a whole, south-western Asia and west-central Asia are no areas of the map. The eastern end of the breeding range, at the Yenisei and in central Mongolia, lies far from every fill and is not drawn; nor are the lands of stray birds and of the few that stayed to breed, named in the last line below.",
+   "key_sha256": "ebf1020ce7ac23d82cecdde2e5a9483682464b40a3cfbe2c6f08130f9bcc7350",
+   "note": "Most of it matches the grounds: \"everywhere a summer sprite\" with no nesting stated, \"breeds in Europe\", \"Morocco, Tunisia and […]\", East Africa as part of the \"wintering range\", the Yenisei and central Mongolia, and the vagrant and Namibia/South Africa records. But the claim that sub-Saharan Africa, south-western Asia and west-central Asia are \"no areas of the map\" cannot be checked, because the grounds do not give the map's set of areas.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s3",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all parts of Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e8ba60ff4ebfb9036d71764fa8d584ff1e3d7339564f91525e5a27da9cd76a6",
+   "note": "The book says the bird \"is found in all parts of Britain\". Britain is a name of the land that holds England, so \"Lives\" is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all parts of Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "805abf2b179f8bbfbb56055f23a58d083c636d101789313c13dd4e434d6c043b",
+   "note": "The book says the bird \"is found in all parts of Britain\". Britain holds Scotland, so \"Lives\" is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all parts of Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "857b386be863f7122fc6ec6af39187b804e13f698cbfe7ed67514dd70b96e4fc",
+   "note": "The book says the bird \"is found in all parts of Britain\". Britain holds Wales, so \"Lives\" is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Europe is filled whole for the 1873 book’s “every part of Europe”; Britain is drawn as England, Scotland and Wales, and Spain as its main part. The Faroe Islands and Iceland, which the book names as the northern end of the range, have no place of their own in the legend. The other places the book names and the map does not draw are listed under “About this map”.",
+   "key_sha256": "ab699b2abfae44f7f89c04aaaaaa01f9af17ddeecab852c727384a560be446d1",
+   "note": "The book says the bird is \"found in every part of Europe\", \"in all parts of Britain\" and \"certainly goes to Spain\", and that it \"ranges as far north as the Ferroe Islands and Iceland\". The legend shows Europe, England, Scotland, Wales and Spain (main part) and gives the Faroes and Iceland no entry; the grounds call the list \"Named in the book, not drawn\" and do not show the heading \"About this map\".",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Europe, Britain (England, Scotland and Wales) and Spain are filled from a book of 1873, as “Lives”: the book has the bird all over Europe in summer and does not say there that it nests; the first line below says it breeds in Europe. Sentences of Wikipedia’s fill Morocco, Tunisia and Algeria (whole, for its north), the only lands of north Africa that are filled, and Eastern Africa (whole, the one part of the winter lands that a sentence names). Africa south of the Sahara as a whole, south-western Asia and west-central Asia are not drawn: the sentences name them only as wide parts of a continent. The eastern end of the breeding range, at the Yenisei and in central Mongolia, lies far from every fill and is not drawn; nor are the lands of stray birds and of the few that stayed to breed, named in the last line below.",
+   "key_sha256": "1e364b5c5c62e9fb13234fe173dc7e965b14d38f3ad61a2f6479e5fff88fffdf",
+   "note": "Most of it holds: the book calls the bird \"a summer sprite\" and never says it nests, and Morocco, Tunisia and […]\" match the sentence. But \"the few that stayed to breed\" adds a number that \"There are records […]\" does not give, and \"the one part of the winter lands that a sentence names\" overstates, since East Africa is given only as an example (\"like East Africa\") beside the named \"sub-Saharan Africa […]\".",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s3",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Delichon urbicum",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Europe, Britain (England, Scotland and Wales) and Spain are filled from a book of 1873, as “Lives”: the book has the bird all over Europe in summer and does not say there that it nests; the first line below says it breeds in Europe. Sentences of Wikipedia’s fill Morocco, Tunisia and Algeria (whole, for its north), the only lands of north Africa that are filled, and Eastern Africa (whole): a sentence gives East Africa as an example of the tropical parts of the winter range. Africa south of the Sahara as a whole, south-western Asia and west-central Asia are not drawn: the sentences name them only as wide parts of a continent. The eastern end of the breeding range, at the Yenisei and in central Mongolia, lies far from every fill and is not drawn; nor are the lands named in the last line below, for stray birds and for records of migrants that stayed to breed.",
+   "key_sha256": "7d8523f4f2b9b2f2b7abe15d4a6481f65488776f0275dfc51c249c5d617600ca",
+   "note": "The note matches the map line: Lives covers Europe, England, Scotland, Wales and Spain from Gould 1873 ('found in every part of Europe … everywhere a summer sprite', 'all parts of Britain', 'goes to Spain'), with no word of nesting there. Breeds covers Morocco, Tunisia and Algeria for 'northern Algeria', and Winters covers Eastern Africa for 'like East Africa'; the unfilled Yenisei, Mongolia, vagrant and Namibia/South Africa lands agree with the grounds.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "voice2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s3",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  }
+ ]
+}

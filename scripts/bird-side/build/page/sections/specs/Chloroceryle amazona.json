@@ -1,0 +1,682 @@
+{
+ "bird": "Chloroceryle amazona",
+ "slug": "amazon-kingfisher",
+ "name": "Amazon Kingfisher",
+ "sources": {
+  "wikipedia": "Amazon_kingfisher",
+  "wikidata": "Q456421"
+ },
+ "why": [
+  "The lead is the hunt: the article has the bird diving for prey from a perch as its usual way, and the 1888–89 book tells which waters it seemed to like best as hunting-grounds. The book’s other story, a kingfisher heard singing, is told as its writer’s surprise among the fun facts.",
+  "Where the sources give numbers they are drawn: male against female on a ruler of weights, and the days on the eggs against the days to fledging. The article is short, so its own words are few on the page: the burrow’s length and the heights the bird lives at stand in lines, not as figures. Habitat and Food were thin and stand as one part, “Home and food”. The map is the book’s South America, with Central America added and Chile left plain for a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Diving from a perch",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This kingfisher usually starts its hunt on a perch. From there it dives into the water after its prey.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Now and then it hovers before the dive.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 tells of canals made to water farmland, swift and full of small fishes. The bird seemed to prefer them as hunting-grounds to the rocky river-bed.",
+      "on": [
+       "food1",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its shape is a typical kingfisher’s, with a long, heavy bill and a shaggy crest.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The bill is black; a part of it, the mandible, has some pale yellow at its base. The legs are dark grey, and so are the feet.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30",
+        "unit": "cm",
+        "as": "about 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "98–121",
+         "unit": "g",
+         "as": "98 to 121 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "125–140",
+         "unit": "g",
+         "as": "125 to 140 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "By these figures a female is heavier than a male."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is dark bronzy green above, with a white collar. Chin and throat are white, the breast rich rufous with dark green at its sides, the belly white with dark green streaks along the side.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown female has no rufous breast: the green of her sides reaches across it, almost to the middle.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "A book of 1888–89 has it dark green above with a white neck-band, and white beneath with a broad chestnut band on the breast. In the female, it says, dark green takes that band’s place, but not completely. Its measures:",
+      "on": [
+       "size1",
+       "look2"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 11·0 inches",
+      "to": "tail 3·4."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Home and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on large rivers, slow ones and fast ones alike, and on wooded shores of freshwater lagoons and of lakes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Now and then it is also found in brackish lagoons, among mangroves and in estuaries where the tide comes in.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers open country to dense forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Mostly it is found at heights below 1,200 metres. In Venezuela it occurs as far up as 2,500 metres.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly fish, and crustaceans as well.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Among the fish, those of the family Characidae are taken above all.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "22",
+         "unit": "days",
+         "as": "about 22 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days from hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "29–30",
+         "unit": "days",
+         "as": "29 to 30 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest, both birds of a pair dig a burrow into a river bank or something like one.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The burrow slopes slightly. At its far end is the chamber for the nest.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "By night it is mostly the female that sits on the eggs, and by day mostly the male.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In Central America the breeding season generally falls in the year’s first half.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The writer of a book of 1888–89 always saw them singly or in pairs at “Buenos Ayres”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cry1",
+      "say": "The 1888–89 book calls its usual cry exceedingly loud, hard and abrupt, and repeated so fast that it sounds like a policeman’s rattle.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "cry1b",
+      "say": "One of its calls is described as loud, harsh and repeated; another, short and clipped, may be drawn out into a rattle.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call2",
+      "say": "Another call is a string of clear notes that gets faster and faster. It is believed to be an alarm call or a greeting.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "voice1",
+       "from": "C. amazona is also found",
+       "to": "as far south as Buenos Ayres"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "as far south as Buenos Ayres",
+       "to": "as far south as Buenos Ayres"
+      },
+      "why": "a limit (“as far south as”): the book says how far south the bird is found"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "found by White at Cosquin",
+       "to": "found by White at Cosquin"
+      },
+      "why": "a place where a collector found the bird, not a land; the map marks no single place of that kind"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled for the book’s line of range, “South America”, but for Chile, which a sentence of Wikipedia’s leaves plain. “Buenos Ayres” and “Cosquin”, which the book names too, are not drawn by themselves; “About this map” lists both.",
+    "on": [
+     "range1",
+     "voice1",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "CHL",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Chile"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America is filled from a book of 1888–89; sentences of Wikipedia’s add Mexico and Central America and leave Chile plain. The map shows more than the first line below says: Mexico is filled whole, though the range starts in its states of Tamaulipas and Sinaloa, and South America is filled on both sides of the Andes and south of central Argentina. Texas, Trinidad, Curaçao and Aruba are not filled: the bird is recorded there as a vagrant, a stray. The book’s “Buenos Ayres” and “Cosquin” are not drawn by themselves.",
+    "of": [
+     "map1",
+     "mapw3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2b",
+     "nd1",
+     "nd2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the north the range starts in two states of Mexico, Tamaulipas and Sinaloa. It runs on through Central America into Venezuela and Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Separately, the bird lives on the eastern side of the Andes: in all the countries of South America but Chile, south as far as central Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home is in lowlands, in the tropics of the Americas.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It is generally believed to stay put, but strays have been recorded in Texas and on Trinidad, Curaçao and Aruba.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are estimated to be at least half a million grown birds. Their number, however, is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its range is extremely large, and nothing has been identified that threatens it right now.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One day the writer of a book of 1888–89 was greatly surprised to hear one of these kingfishers warbling long, clear notes, somewhat like a flute, as it flew from tree to tree beside a stream.",
+      "on": [
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The writer found a melodious kingfisher very strange, and believed that birds of this group can sing but very rarely do.",
+      "on": [
+       "voice4",
+       "voice5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A pair’s burrow typically runs up to 1.6 metres long. The bird itself is about 30 cm long.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Some of its calls are like a frog’s.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, was the first to describe it formally, in 1790. He named it Alcedo amazona.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Johann Jakob Kaup set up Chloroceryle, the genus it is placed in today, in 1848.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1888–89 calls it the “Amazonian Kingfisher” and gives it the scientific name “Ceryle amazona”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It belongs to a group called the water kingfishers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young male’s breast is buffy rufous; in the young, male and female alike, the upper wing is spotted with buff and the bill has a big patch of yellow.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "Size and look has its four tiles; the grown male and female come first"
+  },
+  {
+   "say": "It is a monotypic species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "a word the page could not explain from its sources; not for a child of ten"
+  },
+  {
+   "say": "The article’s opening has the range run between southern Mexico and northern Argentina.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the fuller sentence on the range names the two Mexican states and central Argentina; the opening is used for the lowlands and the tropics only (see the doubts)"
+  },
+  {
+   "say": "The 1888–89 book: the flanks are striped with green, the wings are white underneath, and the tail is slaty below with white bars.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s line on the look is long already; the article’s description of male and female stands on the face"
+  },
+  {
+   "say": "The 1888–89 book says another kingfisher, which it calls “Ceryle americana”, has a hard, rattling cry like this bird’s but less powerful, and that a Mr. Barrows heard that bird sing.",
+   "on": [
+    "voice4",
+    "voice5"
+   ],
+   "why": "about another bird, under an old name that no ground of the page explains"
+  },
+  {
+   "say": "The 1888–89 book calls the canals tolerably deep.",
+   "on": [
+    "food1"
+   ],
+   "why": "a small detail; the lead keeps the current and the fishes"
+  },
+  {
+   "say": "At “Cosquin”, the 1888–89 book says, it was usually met with along the irrigation canals.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the lead tells of these canals already; the place’s name is one the page cannot explain"
+  },
+  {
+   "say": "The time of breeding differs from region to region and has been worked out in detail only for Central America.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting keeps what is known, the season in Central America"
+  },
+  {
+   "say": "The water kingfishers are the subfamily Cerylinae; the family is the Alcedinidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two Latin names that tell a child of ten little; the plain name of the group is shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Amazon kingfisher”, the revision of 26 August 2026: no sentence gives one, and neither do its lists, its captions or its box. Wikidata, item Q456421: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 27: the length of one wing only (“wing 5·3”); no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives about 30 cm, the 1888–89 book a whole length of 11·0 inches, which is 27.9 cm. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s measures stand in the book’s own words under its description, since the data holds them as a quotation and not as a number.",
+  "The southern end of the range: the article’s opening ends it in northern Argentina, its section on distribution in central Argentina, and the 1888–89 book has the bird as far south as “Buenos Ayres”. The page says central Argentina with the fuller sentence, gives the book’s words beside it, and cites the opening only for the lowlands and the tropics.",
+  "The clutch: Wikipedia has three or four eggs. Wikidata’s “litter size” is 3.5, by its look a mean; a count with a fraction is not shown.",
+  "The male’s breast: the article calls it rufous, the book chestnut, and red where it speaks of the female. The page gives each source’s own word and explains none.",
+  "The voice: the book’s rattle and the article’s rattle agree. The song the book’s writer once heard is told as that writer’s surprise and belief; the article knows a quickening run of clear notes, which may or may not be the same thing, and the page does not say that it is.",
+  "The bill: the article puts the bit of yellow where the mandible begins. A first wording spoke of the bill’s base alone, to spare a child the word “mandible”; a second reader doubted it. The page now keeps the article’s word and calls the mandible a part of the bill, which is all the sentence shows of it.",
+  "The book’s names: the heading has “Ceryle amazona” and “Amazonian Kingfisher”. The data file notes that this is the card’s bird under an older genus, but no ground shown to a reader says so; the page gives the names as the book’s and explains nothing. “Buenos Ayres” and “Cosquin” stand in quotation marks as the book writes them; the page does not say what or where they are.",
+  "The map, South America: the book’s line of range is the continent’s name, and the continent is filled whole for it (the rule of names: a continent is filled where the book names it). Ruling 2 of 7 Dec 2026 does not hold the fill back: the article itself names lands of South America for the bird. The fill’s ground in brackets is the book’s sentence that the bird is found as far south as “Buenos Ayres”.",
+  "The map, Chile: left plain (“not here”) for the article’s sentence, which has the bird in every country of South America but that one. The area taken is Chile whole, not its main part: the sentence names the land and none of its far parts.",
+  "The map, Central America: filled as “Lives” for the article’s sentence, which has the range run through it (clause “named”: a place of the bird, not an end). The area of that name in the map’s set also holds Mexico; the reader of a place is not shown that, nor is the reader of the line under the map.",
+  "The map, Mexico: filled whole and listed under “Lives” for the article’s opening, which has the range begin in the south of Mexico (clause “part”: a part the set has no area for). The fuller sentence names two states that the set does have, Sinaloa and Tamaulipas, but as the northern ends of the range, one on each side, and not as the only parts of Mexico where the bird lives. Filled alone they would stand apart from the other fills, so by the rule of names they are not filled; nor would they show the south of Mexico, which both sentences mean. The guide’s rule on parts that the set has could be read the other way (the two states alone, and Mexico not whole): a doubt for the owner. On the picture the choice changes nothing, since the set’s Central America paints Mexico in any case; the place stands in the legend so that the legend and the line under the map can say plainly that Mexico is filled whole, and where the range really starts.",
+  "The map, the strays: Texas, Trinidad, Curaçao and Aruba are named with a hedge (a vagrant) and are not filled; they lie outside the filled areas.",
+  "The map, what it shows too much: the filled South America takes in the west side of the Andes, the far south of Argentina and the Falkland Islands, where no source places the bird. No sentence names those islands, so nothing can take them out, and the line under the map cannot name them (its reader is not shown what the set’s continent holds).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Food pictures: none. The build has no picture of a fish, the main food, and a picture of the lesser food alone would mislead; both foods are said in a line.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s). Not used from the card: its wingspan and its food; a page shows only the card’s nest.",
+  "Wikipedia’s own words: 27 of the 29 the page may show (six figures as written, and three names in the map’s legend).",
+  "Length: 54 statements and about 1,050 words on the face, a little above the guide’s count for a page with a map. The legend, the two lines of the map and the fixed lines of two rulers take a good share; three lines were cut or shortened for length and stand among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

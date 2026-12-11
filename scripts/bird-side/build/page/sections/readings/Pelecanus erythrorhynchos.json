@@ -1,0 +1,1125 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brown pelican dives after its food. This pelican does not: it takes its prey as it swims.",
+   "key_sha256": "0afd2d6f801fab75ce9a40907ef01e42f844f327ac3c91913d56d18cb91dac46",
+   "note": "The source says 'Unlike the brown pelican… does not […].' The line implies that the brown pelican dives, which the 'Unlike' carries.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These pelicans like to feed in groups of twelve or more, so that they can work together and herd fish for each other.",
+   "key_sha256": "04ef3c77823440b63eda4b2b6b54a34f393dbe947daac5f7515b2724324a4f04",
+   "note": "The source says 'like to gather […].' The line keeps this faithfully.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where that is not easy, they prefer to feed alone. Deep water is one such place: there the fish can dive out of their reach.",
+   "key_sha256": "adb2f6db3647b8e69e22b85c132cc86612af6f7dad17843c5c740418ff983e93",
+   "note": "The source says 'When this is […].' The line keeps 'prefer' and gives deep water as an example.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1840–44 tells how the pelicans drive the little fishes toward the shallow shore and then,",
+   "key_sha256": "852507f7d1b00bd059739f08afaf69cc0625b68eb8f8e2c27beb28e456cad155",
+   "note": "Audubon's Birds of America, vol. 7, 1840–44, does say they 'drive the little fishes toward the shallow shore, and then…'. But the line breaks off at 'and then,' with nothing after it, so the page shows a broken sentence.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, about: 130–180 cm",
+   "key_sha256": "358e47d5508f57036d819422ea11c02531a955c5e12d05f679b76df72b5a7b02",
+   "note": "The source says 'an overall length […])'. The figure, the unit and the hedge 'about' all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, about: 240–300 cm",
+   "key_sha256": "ea17264a616c99dc8bba31db73765b5a7d6eed7e1c9e451a647c5d71760c60c9",
+   "note": "The source says 'a wingspan of […])'. The figure and the hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "mass",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, typically: 5.0–9.1 kg",
+   "key_sha256": "ff542d0354cb56e428071f4d1d02b3128df59104164d446dee2d4cf14a6b7b5f",
+   "note": "The source says 'typically these birds […])'. The span is right and 'typically' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "bill-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s bill: 290–390 mm",
+   "key_sha256": "d5d5233daf95b87347ff1cb541c95b4da408f55e0443c6c561ab17409f7d82ac",
+   "note": "The source says 'beak which measures… (290–390 mm […]'. The name and the figure match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "bill-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "A male’s bill A female’s:: 260–360 mm",
+   "key_sha256": "91665dfdcccc9b3293b207fea744b6beb815a97309f0d7b7d8254d6dfb6bed2b",
+   "note": "The figure '(260–360 mm […]' is right. But the name is garbled as 'A male’s bill A female’s::', so the page labels the female's figure with the male's name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But for their size, male and female look exactly alike: bright white nearly all over, with black flight feathers that hardly show unless the bird is flying.",
+   "key_sha256": "7b857a3f65aa4e8a9bb062a683a01741c908433f13424274dcb36aabb132660e",
+   "note": "The source says 'Apart from the […]' and 'almost entirely bright […].' 'Flight feathers' is a plainer word for remiges.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the bill, the feet and the bare skin round the eye are vivid orange; outside it these parts are duller.",
+   "key_sha256": "129bb85b1f2b0d674974d3258bc9dbe24dcbcca5ea2d3ad7a901728882c2f179",
+   "note": "The first ground says the bill, the bare skin round the eye and […] are 'vivid orange' 'in the breeding season'. The second says that outside it 'the bare parts […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it chooses islands in remote lakes, of fresh or brackish water, inland in North America.",
+   "key_sha256": "b6fbd9654b90df07064018f0fe3c0eed28b5ad9ad31136baadcb3051534d7244",
+   "note": "The ground says they 'nest... on islands in […]'; leaving out the colony size is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it prefers bays, lakes and estuaries, and is rarely seen on the open shore of the sea.",
+   "key_sha256": "642ff86cac192fd29f8aaf5e6863432bbc911fd778b021d65ebd964aa88e76eb",
+   "note": "The ground says that in winter quarters […]'.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "daily",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food one bird eats in a day: more than: 1.8 kg",
+   "key_sha256": "fd8bd39f475fb79fcf668dc298bcb180016b8e3db7747fe469ff44930c32ab24",
+   "note": "The ground says 'more than four […]'. The hedge 'more than', the number and the unit all match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fish it eats may be as small as a minnow or as big as a pickerel of 3.5 pounds; typical prey are carp, chub, perch, trout and catfish. Crayfish and amphibians are eaten too.",
+   "key_sha256": "ebfe4355294b1f5da53e16af6de4dd7015dcad8c09a84f7db41ee8c86468e7dc",
+   "note": "The grounds say fish 'can range from […]' and name common carp, tui chub, perch, rainbow trout and catfish. The perch, trout and catfish sentence has no verb of its own and reads as the rest of the 'Typical fish prey include' list. They also say 'crayfish, amphibians' are eaten.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of one young bird killed in East Florida: its stomach held several hundred fishes of the size of minnows.",
+   "key_sha256": "2cf39f1956df4ea3612ead1bf6fca7036ed54ab84a15b3c925b5bcc0d90dfe0e",
+   "note": "Audubon's Birds of America, vol. 7, is dated 1840–44, so the line names the right kind of source and the right years. He says the bird was 'not a mature bird' and was 'brought dead to the ground' in East Florida, with 'several hundreds of fishes, of the size of... minnows' in its stomach.",
+   "rests_on": [
+    "food7"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "8564fbb087fdee739f8fe632087905af717f413730d128f348d184d18320f9a1",
+   "note": "The ground says 'a clutch of […]'. The hedge 'usually' and the span 2–3 are both kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs at one breeding site: up to 10,000 pairs",
+   "key_sha256": "33a082cbadaaeaabb0646e74a8d9c01cc5272d31ad4bb0192fd48d5b2f9cf88f",
+   "note": "The ground says 'up to 10,000 […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest the birds scrape a shallow hollow in the ground and gather some sticks, twigs, reeds or other such bits into it.",
+   "key_sha256": "56f9f0b40cf8232442b90cb4150a9cb23982d1d126a77a39b15ef507ed5edfd6",
+   "note": "The ground says 'a shallow depression […]'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays her eggs after about a week of courting and nest-building: sometimes only one, sometimes as many as six. Both parents sit on them, for about a month.",
+   "key_sha256": "b95c0249af519dbd2bfcf7fa82f5ff8778e5fdc0e5b5ac330ecf66fb7279d87b",
+   "note": "The grounds say 'After about one […]', and 'Both parents incubate […]'. The line keeps both hedges, 'about' and 'sometimes'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three to four weeks after hatching the young go from the nest; by then, usually, just one chick of a nest is still alive.",
+   "key_sha256": "8e686c10564988f510af4101e3cc2b1609dbb8cc7ddffb588d3041d143ecb7e9",
+   "note": "The grounds say \"leave the nest […]\" and \"usually only one […]\". The line keeps the span and the hedge \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 found these pelicans almost idle for most of the day: they fished only soon after sunrise and again about an hour before sunset. At times the whole flock would rise high into the air and circle widely.",
+   "key_sha256": "695261604f7cfa5780b63339fbe4330bd426272c23e8a32b7cbd6a6ca5bcdd50",
+   "note": "The line follows Audubon's \"almost inactive during the greater part of the day, fishing only soon after sunrise, and again about an hour before sunset\" and \"the whole flock will mount high in the air, and perform extended gyrations\". The source, a book of 1840–44, is named rightly.",
+   "rests_on": [
+    "habitat8"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among North America’s birds only the California condor has a larger wingspan on average. Such wings let the pelican soar with ease on migration.",
+   "key_sha256": "d09c9857b85c608f18f309468fbcb5fa1c4efa5769bd9ff75738bc7f38e73228",
+   "note": "\"Second-largest average […]\" carries the first sentence. \"Allows the bird […]\" carries the second.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44, in its account of this pelican, writes of a",
+   "key_sha256": "a8843813f17230b751dee45e00669161590eccfb58b9080ffd2aafb5755ce92b",
+   "note": "The line only introduces Audubon's quoted words, \"hollow guttural sound…\", from the 1840–44 volume, p. 25. It claims nothing beyond them.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kentucky is filled whole for birds seen on one river there, the Ohio; Florida for “East Florida”, where the book tells of one bird. The winter range it tells by two ends (“from Texas to South Carolina”) fills nothing.",
+   "key_sha256": "2c0a70548d09bab9f3bd1a5efb37a2c10c5e05319ff28aa3eca398f45f9d04c0",
+   "note": "The legend fills Kentucky for \"Kentucky, Pelicans of this species were frequently seen\" (on the Ohio) and Florida for \"East Florida, one of them chanced to pass\". The map's text lists \"from Texas to South Carolina\" under \"Named in the book, not drawn\", so the line describes the map as it is.",
+   "rests_on": [
+    "habitat1",
+    "food7",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds lie inland in North America.",
+   "key_sha256": "490e0989efaf5e2e42e04e8c38a07f6a8fe5e02afc3b082df1b7646b5d09227c",
+   "note": "\"It breeds in […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each spring about 180,000 of these pelicans fly to Canada to breed: 40% of all there are in the world. Manitoba has half of them.",
+   "key_sha256": "0b3d0f9bf5cdfc5035ae6685cb1846074b37d58eefe6b0eff3767bd4b802634b",
+   "note": "\"Approximately 180,000\" is kept as \"about 180,000\", along with \"40% of the […]\" and \"Manitoba holds half\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the winter on two coasts and along a river. On the Pacific and on the Gulf of Mexico its winter range begins at central California and at Florida and runs down to Costa Rica; the river is the Mississippi.",
+   "key_sha256": "8d9f1dbd68513ff3036c7129bbcb878c8b859747ada5d08fa9fd79f978b9f5f1",
+   "note": "\"Winter on the […]\" carries the line. Leaving out \"at least as […]\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it common in winter from Texas to South Carolina, and has it breeding from California northward to latitude 61°.",
+   "key_sha256": "7e0f0ae573986e6a09653fad159ee6753fd6b33ca4f1c00bbe1a951860e0e485",
+   "note": "Audubon's 1840–44 book says \"Common during winter from Texas to South Carolina\" and \"Breeds from California northward to lat. 61°\".",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the middle of the 1900s its numbers dropped sharply; too much spraying of DDT and poisons like it on farms, and the draining and fouling of wetlands, are blamed.",
+   "key_sha256": "217289988cc62f10e2a91c77a70d15f70f46c1312b51a21cc6ff361720ae15a3",
+   "note": "The grounds say \"pronounced decline… in the mid […]\". The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After stricter laws to protect the environment came into force, the populations recovered well. Today they hold steady or grow a little.",
+   "key_sha256": "8cb5609acaa38514ee0418a129d34c2b27abcf3c035f77a11b1eefef59fdbbd4",
+   "note": "Matches \"populations have recovered […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As far as is known, nests fail most often because habitat is lost; floods and droughts keep coming back.",
+   "key_sha256": "ae573f04ede59861cc7da9aa6cef169ebb7c4f064323cdc8cb1afa96808480bb",
+   "note": "\"Largest known cause […]\" carries \"as far as is known … most often\", and \"recurrent problems\" carries \"keep coming back\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild bird may live: over 16 years",
+   "key_sha256": "20a277f468f073d4f61d6d0649923551c059bdc7bd130d961d49b61313e1e9ca",
+   "note": "\"may live for […]\" matches the hedge and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "life-kept",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The record in captivity: over 34 years",
+   "key_sha256": "1624614205c1b54a21acfdf2f9a43b9ab8d613e93bb0f6c6b0c309cc6038b792",
+   "note": "\"the record lifespan […]\" in captivity matches.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a flattened “horn” grows on the upper bill of both sexes; no other of the eight pelican species has one. It drops off after the birds have mated and laid their eggs.",
+   "key_sha256": "c50eec99265fd0c2622f302c5b30aea7e2624ff04cf8517169ab5c5fc3261996",
+   "note": "\"both sexes grow […]\" and \"shed after the […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If one pelican happens to gape, says a book of 1840–44, all the others open their long, broad bills one after another, as if out of sympathy,",
+   "key_sha256": "f02a5cbcf13ee9be7d7f6501038252360f9c35898341e81daf1f860c46c1cb43",
+   "note": "\"Should one chance to gape, all, as if by sympathy, in succession open their long and broad mandibles\" is from Audubon, The Birds of America, vol. 7, 1840–44, a book of those years. The line leaves out the yawning but adds nothing.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then these pelicans steal food from other birds. In one case a white pelican robbed a great blue heron of a fish as the two big birds flew.",
+   "key_sha256": "048f4ce1c6d5d77883e5743fb1374123a415ddf419e41129cd022f1a013c9d12",
+   "note": "\"steal food on […]\" carry the line. The fish is named in \"steal fish from\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3",
+    "wp:Food_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name says “red-billed pelican”: Pelecanus is Latin for a pelican, and erythrorhynchos is built from Ancient Greek words for “red” and “bill”.",
+   "key_sha256": "7c1bb25b79f59907657bd0476a5f044ef7f9a0d6d1bf27ed5a73753d878f247c",
+   "note": "Matches \"means 'red-billed […] the Ancient Greek \"erythros 'red' + rhynchos 'bill'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789 and coined the name Pelecanus erythrorhynchos.",
+   "key_sha256": "ca667305fda21f98810629fe662e2caf6994507e29db747d2151c60021f8cd83",
+   "note": "\"formally described in […]\" and \"He coined the […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives it the scientific name Pelecanus Americanus. Its writer says the bird had till then been taken for the white pelican of Europe; he found it quite different and named it for his own country.",
+   "key_sha256": "38dae9c55dce06b89424711adae8f3cc754fb76954c5a63e6d244df387ef386e",
+   "note": "Audubon, 1840–44, gives \"Pelecanus Americanus, Aud.\" and writes \"hitherto been considered the same as that found in Europe, is quite different… honoured it with the name of my beloved country\".",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Texas to South Carolina”, and the map does not draw it: a limit (“from … to”): the book tells its winter range by the two ends and does not name the lands between them.",
+   "key_sha256": "d7353b5ad68f98f46976b4abd230bddc220c3b4d1d13e1d6694553066d0c0502",
+   "note": "The book says \"Common during winter from Texas to South Carolina\". That gives the winter range by its two ends and names no land between them, so the line is right.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Missouri, Mississippi, and Ohio”, and the map does not draw it: rivers: the book speaks of the lakes and rivers that adjoin them, not of the states of those names.",
+   "key_sha256": "e28c33a56afb07a6ed59ac97763666426242ec3cbb600a4becdef4b15c74153a",
+   "note": "The book speaks of \"the lakes and rivers adjoining the Missouri, Mississippi, and Ohio\". These are rivers, not the states of those names, so the line is right.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from California northward to lat. 61°”, and the map does not draw it: a limit and a direction (“from … northward to”), and the far end is a line of latitude.",
+   "key_sha256": "830a82003fc05e62405c65cd6bdc284b784b975a9333c1c786b8f17702cf6ffd",
+   "note": "\"Breeds from California northward to lat. 61°\" is a limit and a direction, and its far end is a line of latitude, as the line says.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Accidental in the Middle Atlantic Districts”, and the map does not draw it: the book calls the bird accidental there, which is a straggler.",
+   "key_sha256": "a80c6b4023da16c0296b0e1a9d9519dce115edf3503a37f2e71998871890ea78",
+   "note": "\"Accidental in the Middle Atlantic Districts\" calls the bird a straggler there, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills Kentucky and Florida; sentences of Wikipedia’s fill the rest: Canada and the United States, each whole, for “interior North America”, and five provinces and states that they name. Costa Rica, the end of the winter range, would stand apart and is left plain.",
+   "key_sha256": "b0d68edd1e40e92787680eaf6ddbe2f05b91962723aa9f269bba3528ed1269dc",
+   "note": "The map lists Lives: Kentucky, Florida; Breeds: Canada, United States, Manitoba, Ontario, Nevada; Winters: California, Minnesota. That is five provinces and states besides the two countries, and the picture stops at 20° N, so Costa Rica (\"as far as […]\") lies outside it. The line describes the map rightly, though some of the fills it reports are themselves faulty (see map-2 and map-3).",
+   "rests_on": [
+    "habitat1",
+    "food7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s3",
+    "wp:Distribution_and_ecology/p1/s5",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p3/s1",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kentucky” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Pelicans of this species were frequently seen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7d36c81ce3658b2adb27263601b7247b37328532cd609f38b89819abc5282e78",
+   "note": "\"I first removed to Kentucky, Pelicans of this species were frequently seen by me on the sand-bars of the Ohio\" near Louisville says the bird is found in Kentucky. The book means only a part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “East Florida, one of them chanced to pass”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4e37bfae66ead703dcbeba5e198cba1911120f70419a98da01043c07ceb30f1f",
+   "note": "\"In East Florida, one of them chanced to pass close over the house\" speaks of a single bird, told in passing in an anecdote about its stomach full of fish. It is unclear that this says the bird is found in Florida rather than that one was once seen there.",
+   "rests_on": [
+    "food7"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Canada” and “United States of America” are filled and listed under “Breeds”, for these words of Wikipedia’s: “interior North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "56ce799d6b90504da69923b9eb2898a29cfa5f2179d4d13192a8d2d6bf4f8dee",
+   "note": "\"It breeds in […]\" names a continent, not Canada or the United States. The sentence does not say the bird breeds in either land, and the clause \"a part fills the land whole\" does not fit, since neither country is named.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Manitoba” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Manitoba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a9dc52ad11859be3cc8ed9f8898958e0235e762894e1c91698699e6fdd157a32",
+   "note": "\"Nesting colonies concentrate […]\" says the bird breeds in Manitoba.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ontario” and “Nevada” are filled and listed under “Breeds”, for these words of Wikipedia’s: “southeastern Ontario and western Nevada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5b2fa370c36e6dd8f266d543b5fdade817d3d51a071901e8bec8747f2e49aac6",
+   "note": "\"The southernmost colonies […]\" says the bird breeds in both, and the sentence names parts of those lands.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Winters”, for these words of Wikipedia’s: “central California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cb2e2c1dfe47bc67c75859972f9e4497eb120bdbd584ebff976d7e6f6f40809b",
+   "note": "The sentence says \"They winter on […] ... coasts from central California ... south to Costa Rica\", so it states they winter in a part of California. Under the page's rule that part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Minnesota” is filled and listed under “Winters”, for these words of Wikipedia’s: “St. Paul, Minnesota”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "747d37b4377bbe565ed9ff0d90414a105e09e88b69b9ce4cd136522cd054a916",
+   "note": "The sentence says they winter \"along the Mississippi […]\". The winter range therefore takes in St. Paul, which is a part of Minnesota named as the end of the range.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9b92e7a5f2202c08a22c85530866bbdec69fa0e3472ec530689092b84e7db177",
+   "note": "The sentence gives only a California Department of […]\". That is a state listing, not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "90ee3f2babb3812c3b2d2cb70975a5609893e639dc2e1448de8bad3c50502fce",
+   "note": "The sentence says the bird qualifies \"as a Species […]\". This matches Wikidata's status and gives no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fishing together",
+   "key_sha256": "ccc3d1fa8745a5cabcfeb03bb57398f75c82b8066dcfaf7b727a58c010f06ae8",
+   "note": "The part says they \"gather in groups […]\" and \"cooperate and corral fish\", and Audubon describes the group drive. The deep-water case of foraging alone is told as the exception, so the title holds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old male in a book of 1840–44:",
+   "key_sha256": "2c92e11f3088e02d086ab124465fa653c8ef0c1b419a8724d23d6a575d586556",
+   "note": "Audubon's book of 1840–44 gives \"Dimensions of an old male. … Weight 17½ lbs.\"",
+   "rests_on": [
+    "number4"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "fbcdced88fc12c1f8c569a459393da3a28c2d4f134d78476f19c63ce9937e470",
+   "note": "The figure is the \"overall length of […])\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2cf4ce3b789b50865f3bbaecb6feccd72e2284eee164a53ed010ca16651ae61d",
+   "note": "The figure is the \"wingspan of about […])\", which is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3762fd185251be445162c91276681ebe447eed4797aaea54e1edc3ac4b37614f",
+   "note": "The part gives length, wingspan, weight and bill sizes, and the plumage and colour of the bare parts, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "number4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s10",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c2e7b459498c5bec7d8feb153bdee9eed281cd701a193e38b043718c6fd75e53",
+   "note": "The title stands over the daily round of idling, fishing and circling ('appear almost inactive… fishing only soon after sunrise'), soaring flight on migration, and Audubon's 'hollow guttural sound'. These are behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "habitat8",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "voice6",
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "db445ce2b4021f2363ec8685d9263c7a1238063eb521d027928e837b5c86ec7b",
+   "note": "The title stands over the Red List status 'least concern', the mid-20 […] decline and recovery, the causes of nesting failure, and the life spans ('more than 16 years' wild, 'over 34 years' captive). 'Conservation and life span' covers just these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Distribution_and_ecology/p4/s1",
+    "wp:Distribution_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells how the pelicans drive the little fishes toward the shallow shore, and what they do there:",
+   "key_sha256": "593f3de0b18037d9647735bb6b19c74b7840261937d3a718441a305b2a08fda7",
+   "note": "The 1840–44 book says the pelicans \"drive the little fishes toward the shallow shore, and then, with their enormous pouches… scoop them out\". The line's source and year match the ground.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "bill-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A female’s bill: 260–360 mm",
+   "key_sha256": "b20c8f59d48aa473f6758ba422855fe1fbbfe578d6301aa1c8e3963bc3a5410c",
+   "note": "\"10.3–14.2 in […]\" is a beak measurement. The number, unit, span and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Kentucky is filled whole for birds seen on one river there, the Ohio. The winter range that the book tells by two ends (“from Texas to South Carolina”) fills nothing, and neither does East Florida, where it tells of a single bird.",
+   "key_sha256": "3f8d25f00ba481f4ed5569d3ebc002b3e4a10d618ce050355921bf4c4cd25d6c",
+   "note": "The book says pelicans \"were frequently seen by me on the sand-bars of the Ohio\" after moving to Kentucky; it means only part of the area, which the rule allows. \"From Texas to South Carolina\" gives only ends, and East Florida tells of one bird that \"chanced to pass\". The map grounds show neither is drawn.",
+   "rests_on": [
+    "habitat1",
+    "food7",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “East Florida, one of them chanced to pass”, and the map does not draw it: the book tells there of a single bird that chanced to pass, in a story about its food; it does not say that the bird is found in that land.",
+   "key_sha256": "f6d252c868a746e6840a6d4e04f0ddc278f65e4f8347a10a65fd984f9a28dfb8",
+   "note": "The East Florida passage is about one bird that \"chanced to pass\" and the fishes in its stomach. It does not say the species is found there, and the map does not draw it.",
+   "rests_on": [
+    "food7"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A book of 1840–44 fills Kentucky; sentences of Wikipedia’s fill Manitoba, Ontario and Nevada for their colonies, California and Minnesota for the winter. The words “interior North America” are not drawn: of Canada and the United States only these parts are filled. Florida and Costa Rica, ends of the winter range that would stand apart, are left plain; so are Texas and South Carolina, the two ends the book gives.",
+   "key_sha256": "cb080af45c03a17e7c334cacdcbb9066211078a72ed5f55a6a69a17f0685e38f",
+   "note": "The filled areas and sources match the grounds (Kentucky from the book; Manitoba, Ontario and Nevada from \"colonies\"; California and Minnesota from \"They winter…\"). But calling Florida and Costa Rica \"ends of the winter range that would stand apart\" gives a reason the grounds do not carry, and central California is equally an end yet is filled.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_ecology/p2/s3",
+    "wp:Distribution_and_ecology/p1/s5",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2",
+    "wp:Distribution_and_ecology/p3/s1",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Fishing together",
+   "key_sha256": "59b51899286891408e6d1ec9bf2f26924a1853b71b406c873abebaf8aca931c0",
+   "note": "The part is chiefly about how the bird fishes, with groups that \"cooperate and corral […]\" and the book's pelicans driving fishes together. The title claims no more than this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "A book of 1840–44 fills Kentucky; sentences of Wikipedia’s fill Manitoba, Ontario and Nevada for their colonies, California and Minnesota for the winter. The words “interior North America” are not drawn: of Canada and the United States only these parts are filled. On this map the end of a range is filled only where it touches a filled land, as California and Minnesota do; Florida and Costa Rica, ends of the winter range too, are left plain, and so are Texas and South Carolina, the two ends the book gives.",
+   "key_sha256": "9090618eac531dbfa7b227cffeda10c9b169ea1206125e552fdbc6481db1e06e",
+   "note": "The fills match the grounds and the map line: Kentucky from Audubon's \"Pelicans of this species were frequently seen\", Manitoba, Ontario and Nevada for their colonies, and California and Minnesota from \"They winter … from central California […] … St. Paul, Minnesota\". But the rule the note gives, that an end of a range is filled \"only where it touches a filled land\", is stated nowhere in the grounds, which name Florida beside California in the same words, so the reason it gives for leaving Florida, Costa Rica, Texas and South Carolina plain is not carried.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_ecology/p2/s3",
+    "wp:Distribution_and_ecology/p1/s5",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2",
+    "wp:Distribution_and_ecology/p3/s1",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills Kentucky; sentences of Wikipedia’s fill Manitoba, Ontario and Nevada for their colonies, California and Minnesota for the winter. The words “interior North America” are not drawn: of Canada and the United States only these parts are filled. Florida and Costa Rica, named below with the winter range, are left plain; so are Texas and South Carolina, the two ends the book gives.",
+   "key_sha256": "18f89192535c9eddce6c53f6066423d7993f9c4225f0cc4765413a9fa83a86bb",
+   "note": "The note matches the map as its rule gives it: Lives: Kentucky (book: \"Pelicans of this species were frequently seen\"); Breeds: Manitoba, Ontario, Nevada (\"nesting colonies concentrate […]\"); Winters: California, Minnesota (\"winter... from central California... as far north […]\"). Florida, Costa Rica, Texas and South Carolina are indeed not among the filled areas, and \"interior North America\" is not drawn.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_ecology/p2/s3",
+    "wp:Distribution_and_ecology/p1/s5",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2",
+    "wp:Distribution_and_ecology/p3/s1",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Fishing together",
+   "key_sha256": "fa77f3951f2b57cba423a055208a0232c341dcc900c470a6d87c3f143d7d56d8",
+   "note": "The grounds say they 'gather in groups […]', and the 1840–44 book tells of pelicans driving fish together. The title claims no more than that.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p2/s1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "12061514ec539aedaabb2be16c1b6483a4ad5bbb76c56799cbaea3fc752d263b",
+   "note": "The part holds the Red List status ('least concern'), the mid-20 […] decline and recovery, and the lifespans ('may live for […]', 'over 34 years' in captivity), so the title fits what stands under it. The 'over 16 years' line drops the source's 'may', but that line is not the item judged here.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2",
+    "wp:Distribution_and_ecology/p4/s1",
+    "wp:Distribution_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Kentucky is filled whole for birds seen on one river there, the Ohio. The winter range that the book tells by two ends (“from Texas to South Carolina”) fills nothing, and neither does East Florida, where it tells of a single bird.",
+   "key_sha256": "1372472af0a72a268616694c1f5fe10b185d12cb1f2a16fcbfcbefbdbc74e81b",
+   "note": "The book says pelicans 'were frequently seen by me on the sand-bars of the Ohio' after he 'removed to Kentucky', and the legend fills Kentucky under Lives. The map's words list 'from Texas to South Carolina' and 'East Florida, one of them chanced to pass' as named but not drawn, and the book tells of a single bird in East Florida.",
+   "rests_on": [
+    "habitat1",
+    "food7",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The book names “that found in Europe”, and the map does not draw it: the book speaks there of another bird: it says the white pelican of Europe is not this one.",
+   "key_sha256": "ba0573a6f986c9bf8b7f02b373c4742585151486b7fbc4f53941fbf6da01ffc8",
+   "note": "The book says 'our White Pelican, which has hitherto been considered the same as that found in Europe, is quite different', so the words speak of another bird. The map does not draw them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills Kentucky; sentences of Wikipedia’s fill Manitoba, Ontario and Nevada for their colonies, California and Minnesota for the winter. The words “interior North America” are not drawn: of Canada and the United States only these parts are filled. Florida and Costa Rica, named below with the winter range, are left plain; so are Texas and South Carolina, the two ends the book gives.",
+   "key_sha256": "2eee8b7cd0456921e7b325d622f95dc1cdd1b61c6c59531d59ed58bd38569422",
+   "note": "The map fills Kentucky (book), Manitoba, Ontario and Nevada (Breeds) and California and Minnesota (Winters), as the sentences on colonies and 'They winter … from central California … as far north […]' carry. Florida, Costa Rica, Texas and South Carolina are not among the filled areas, and 'interior North America' is not drawn.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_ecology/p2/s3",
+    "wp:Distribution_and_ecology/p1/s5",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2",
+    "wp:Distribution_and_ecology/p3/s1",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "The fish it eats may be as small as a minnow or as big as a pickerel of 3.5 pounds; typical prey are carp, chub, perch, trout and catfish.",
+   "key_sha256": "05ff98a52512829a1f144cda278922f44c22a1635b08a26992977763d3e332b8",
+   "note": "The grounds say \"can range from […]\". The list of typical fish prey names common carp, tui chub, Sacramento and yellow perch, rainbow trout and catfish, so the line keeps the hedge and only picks from that list.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Among North America’s birds only the California condor has a larger wingspan on average.",
+   "key_sha256": "e7a831a9771d58a3b798717c9c49ec2e5f44a2492d519d1fdb72f9a8d5b2b092",
+   "note": "The ground says \"the second-largest […]\", which the line restates exactly.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus erythrorhynchos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "630",
+   "verdict": "doubt",
+   "line": "Behaviour and voice",
+   "key_sha256": "13abc1e09252bb03c54c6e1278f6ebc3b66e53c7fdfc265427a7b62d5d25b699",
+   "note": "The quoted words \"hollow guttural sound somewhat resembling ... the bung-hole of a cask\" do not show in the grounds that the sound is the pelican's voice, so \"voice\" may claim more than they carry. The wingspan line beneath is not behaviour either.",
+   "rests_on": [
+    "habitat8",
+    "wp:Description/p1/s4",
+    "voice6",
+    "voice6"
+   ]
+  }
+ ]
+}

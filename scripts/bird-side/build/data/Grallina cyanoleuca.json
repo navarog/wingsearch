@@ -1,0 +1,760 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Grallina cyanoleuca",
+ "common": "Magpie-Lark",
+ "card": {
+  "id": 308,
+  "common": "Magpie-Lark",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 57,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Expanding agriculture has helped the magpie-lark even as it has harmed forest-dwelling animals.",
+  "power": "Discard 2 [egg] from your [forest]. If you do, play 1 bird in your [grassland] at its normal food cost (ignore its egg cost). If it has a “when played” or “game end” power, you may use it.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     0
+    ],
+    [
+     225,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "GRALLINA AUSTRALIS, GR. Gray. Pied Grallina.",
+     "text": "GRALLINA AUSTRALIS, G. R. Gray. Pied Grallina.",
+     "differences": [
+      {
+       "text_layer": "GR. Gray.",
+       "scan": "G. R. Gray."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Grallina australis, “Pied Grallina”: the card's bird under an older name, the colonists' “Magpie Lark”",
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     12
+    ],
+    [
+     225,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Magpie Lark, Colonists of New South Wales.",
+     "text": "Magpie Lark, Colonists of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     13
+    ],
+    [
+     225,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Little Magpie, Colonists of Swan River.",
+     "text": "Little Magpie, Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     16
+    ],
+    [
+     225,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Furvure research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia; I have specimens in my collection from New South Wales, Swan River, and Port Essington, all of which are so closely alike that no character of sufficient importance to establish a second species can be detected.",
+     "text": "Future research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia; I have specimens in my collection from New South Wales, Swan River, and Port Essington, all of which are so closely alike that no character of sufficient importance to establish a second species can be detected.",
+     "differences": [
+      {
+       "text_layer": "Furvure research",
+       "scan": "Future research"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     19
+    ],
+    [
+     225,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Those that came under my observation in New South Wales were never seen very near the coast, but frequented the rich alluvial flats and sides of the creeks and rivulets of the interior.",
+     "text": "Those that came under my observation in New South Wales were never seen very near the coast, but frequented the rich alluvial flats and sides of the creeks and rivulets of the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     22
+    ],
+    [
+     225,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Few of the Australian birds are more attractive than the present, or more elegant and graceful in its actions, and these, combined with its tame and familiar disposition, must ever obtain for it the friendship and protection of the settlers, whose verandahs and house-tops it constantly visits, rumning along the latter. like the Pied Wagtail of our own island; in fact, the two birds, except in size, are very similar.",
+     "text": "Few of the Australian birds are more attractive than the present, or more elegant and graceful in its actions, and these, combined with its tame and familiar disposition, must ever obtain for it the friendship and protection of the settlers, whose verandahs and house-tops it constantly visits, running along the latter like the Pied Wagtail of our own island; in fact, the two birds, except in size, are very similar.",
+     "differences": [
+      {
+       "text_layer": "rumning",
+       "scan": "running"
+      },
+      {
+       "text_layer": "latter. like",
+       "scan": "latter like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     33
+    ],
+    [
+     225,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "I believe it feeds solely upon insects of various kinds, particularly aquatic grubs, grasshoppers, and coleoptera generally.",
+     "text": "I believe it feeds solely upon insects of various kinds, particularly aquatic grubs, grasshoppers, and coleoptera generally.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     35
+    ],
+    [
+     225,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "The flight of the Gradina is very peculiar, and unlike that of any other Australian bird that has come under my notice; it much resembles that of the Common Pewit of Europe, and is performed with the same heavy flapping motion of the wings; still the flight of the two birds differs materially durmg their passage through the air, the Grallina passing noiselessly and generally in a straight line, while the Pewit makes sudden turns and dips,—a peculiarity in its mode of flight which must have been noticed by all who have seen the bird on the wing.",
+     "text": "The flight of the Grallina is very peculiar, and unlike that of any other Australian bird that has come under my notice; it much resembles that of the Common Pewit of Europe, and is performed with the same heavy flapping motion of the wings; still the flight of the two birds differs materially during their passage through the air, the Grallina passing noiselessly and generally in a straight line, while the Pewit makes sudden turns and dips,—a peculiarity in its mode of flight which must have been noticed by all who have seen the bird on the wing.",
+     "differences": [
+      {
+       "text_layer": "Gradina",
+       "scan": "Grallina"
+      },
+      {
+       "text_layer": "durmg",
+       "scan": "during"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     41
+    ],
+    [
+     225,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Its natural note is a peculiarly shrill whining whistle often repeated.",
+     "text": "Its natural note is a peculiarly shrill whining whistle often repeated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     42
+    ],
+    [
+     225,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "The nest may be regarded as one of the anomalies of Australia, so unlike is it to anything usually met with; it is from five to six inches in breadth and three in depth, and is formed of soft mud, which soon becoming hard and solid upon exposure to the atmosphere has precisely the appearance of a massive clay-coloured earthenware vessel; as if to attract notice, this singular structure is generally placed on some bare horizontal branch, often on the one most exposed to view, sometimes overhanging water and at others in the open forest.",
+     "text": "The nest may be regarded as one of the anomalies of Australia, so unlike is it to anything usually met with; it is from five to six inches in breadth and three in depth, and is formed of soft mud, which soon becoming hard and solid upon exposure to the atmosphere has precisely the appearance of a massive clay-coloured earthenware vessel; as if to attract notice, this singular structure is generally placed on some bare horizontal branch, often on the one most exposed to view, sometimes overhanging water and at others in the open forest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 226,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     226,
+     5
+    ],
+    [
+     226,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are generally four, but sometimes are only two in number; their medium length is one inch and three lines, and their breadth nine lines.",
+     "text": "The eggs are generally four, but sometimes are only two in number; their medium length is one inch and three lines, and their breadth nine lines.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 226,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     226,
+     6
+    ],
+    [
+     226,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "unnumbered page",
+     "text_layer": "It breeds in October and November.",
+     "text": "It breeds in October and November.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 226,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     226,
+     10
+    ],
+    [
+     226,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "unnumbered page",
+     "text_layer": "The male has a line over the eye, a patch on each side of the neck, a longitudinal stripe on the wing, tips of the secondaries, rump, upper tail-coverts, the basal two-thirds and the tips of the tail, under surface of the shoulder, breast, flanks, abdomen and under tail-coverts white, the remainder of the plumage black with a deep bluish tinge on the head, throat, chest and back, and a green tinge on the primaries and tail; bill yellowish white; irides straw-yellow; feet black.",
+     "text": "The male has a line over the eye, a patch on each side of the neck, a longitudinal stripe on the wing, tips of the secondaries, rump, upper tail-coverts, the basal two-thirds and the tips of the tail, under surface of the shoulder, breast, flanks, abdomen and under tail-coverts white, the remainder of the plumage black with a deep bluish tinge on the head, throat, chest and back, and a green tinge on the primaries and tail; bill yellowish white; irides straw-yellow; feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 226,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     226,
+     7
+    ],
+    [
+     226,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "unnumbered page",
+     "text_layer": "Although the sexes are very similar in size, the female may at all times be distinguished from the male by her white forehead and throat, a fact I determined many times by actual dissection, thus showing the fallacy of the opinion entertained by some naturalists of their being two distinct species.",
+     "text": "Although the sexes are very similar in size, the female may at all times be distinguished from the male by her white forehead and throat, a fact I determined many times by actual dissection, thus showing the fallacy of the opinion entertained by some naturalists of their being two distinct species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n225/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "habitat3",
+     "range2",
+     "habits1",
+     "food2",
+     "habits2",
+     "voice1",
+     "size1",
+     "size2",
+     "range3",
+     "size3",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 225,
+   "parts": [
+    "Supp., vol. ii. p. 130.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 225,
+   "parts": [
+    "Nat., tom. xii. p. 41. pl."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 225,
+   "parts": [
+    [
+     "Grallina Australis, G.",
+     "Edit. p. 33."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 225,
+   "parts": [
+    [
+     "BY-yoo-gool-yee-de, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 225,
+   "parts": [
+    [
+     "Mr. Gilbert states",
+     "peculiar food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 225,
+   "parts": [
+    [
+     "The colour of",
+     "few feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 225,
+   "parts": [
+    [
+     "The eggs differ",
+     "some being"
+    ],
+    {
+     "leaf": 226,
+     "p": [
+      "extremely lengthened, while",
+      "the shell."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 226,
+   "parts": [
+    [
+     "The young on",
+     "in colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "habitat3",
+  "range2",
+  "habits1",
+  "food2",
+  "habits2",
+  "voice1",
+  "size1",
+  "size2",
+  "range3",
+  "size3",
+  "size21"
+ ]
+}

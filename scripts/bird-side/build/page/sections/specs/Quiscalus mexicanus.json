@@ -1,0 +1,833 @@
+{
+ "bird": "Quiscalus mexicanus",
+ "slug": "great-tailed-grackle",
+ "name": "Great-Tailed Grackle",
+ "sources": {
+  "wikipedia": "Great-tailed_grackle",
+  "wikidata": "Q1234856"
+ },
+ "why": [
+  "The article describes the long tail that folds like a keel, and says that males which hold a territory have longer tails, which goes with more young; the 1903 book measures the tail at about half the bird. So the lead is the tail, with the bird’s size and its spread wings on one ruler, and the book’s older names beside its measure; the page has no picture, because the packet names no figure of the book.",
+  "The book of 1903 knew the bird from Texas southwards, the article has it far to the north today: the Range sets the two side by side, with the figure for the growth, and the map shows the book’s two lands and three states from one sentence of the article. The book’s measures name no unit and stand in its own words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Male and female both have long tails. The tail is shaped like a boat’s keel, most of all in grown males, and the bird can fold it upright by lining up its two halves.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its size",
+        "stat": {
+         "id": "len",
+         "fig": "38–46",
+         "unit": "cm",
+         "as": "38–46 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "48–58",
+         "unit": "cm",
+         "as": "48–58 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Among the males, those that hold a territory have longer tails than the rest, and are heavier. Both things go with fathering more young.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book has older names for this bird: Q. macrurus, and in English the Fan-tailed Crow Blackbird or the Texas Grackle.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The book’s measures name no unit: a tail of “about 9.00”, in a length “averaging about 18.50”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "203–265",
+         "unit": "g",
+         "as": "203–265 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "115–142",
+         "unit": "g",
+         "as": "115–142 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is a medium-sized bird: bigger than a starling, smaller than a crow.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is a shimmering black; his head and upper body shine purple-blue. The female is brown; her wings and tail are darker.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Grown birds, male or female, have bright yellow eyes. Young ones have brown eyes and are brown like a female, but with a streaked breast.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It looks for its food on the ground, in open places: mangroves, wetlands and pastures among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Austin, a city in Texas, it commonly gathers near the many food trucks and the parking lots of grocery stores.",
+      "on": [
+       "wp:In_culture/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book found it “very abundant, swarming in towns, where conspicuous by its curious antics as well as great size and numbers”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "grains"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is noted for the many ways it finds food. It pulls insects and larvae out of grassy places, searches fresh-ploughed fields and picks parasites off cattle.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It eats lizards, eggs and nestlings (young birds still in the nest), fruit such as berries and bananas, and grain such as maize.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It turns things over and looks underneath for food, such as worms and insects. Wading in shallow water, it hunts fish and tadpoles.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It does not swim, yet it catches fish: flying low over the water, it dives in a few inches to fetch one out.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, usually",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "usually lay around 4 to 7 eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "usually 3, often 4, rarely 5",
+         "to": "usually 3, often 4, rarely 5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs, usually",
+        "stat": {
+         "id": "incub",
+         "fig": "13–14",
+         "unit": "days",
+         "as": "usually around 13 to 14 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days in the nest after hatching",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "12–17",
+         "unit": "days",
+         "as": "usually leave the nest 12 to 17 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is typically high, close to the top of a big or middle-sized tree, and made of things such as twigs, woven grass and some man-made stuff.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: nests are “built of any trash, usually with mud”; sometimes many are in one tree, some of them 30 or 40 feet up.",
+      "on": [
+       "nest1",
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs range in colour between bright blue and a pale bluish grey, with swirls and blotches on them of dark brown to black.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book has the eggs in April, May and June. It goes on: “greenish- or purplish-white”, “irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints”.",
+      "on": [
+       "nest2",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At night they sleep together in groups, in trees or among the reeds of wetlands.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book says it breeds in colonies: in reedy marshes, with the nest in the rushes over water, or in trees about settlements.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the breeding season the males live in one of three ways. Some defend a territory, where many females nest and raise young. Some live in the colony with no territory and no mates. Some stay a few days, then leave, likely for another colony.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It has an unusually large stock of sounds and uses them all year. They run from sweet, tinkling ones to a sound like the rusty hinge of a gate.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Lower Rio Grande of Texas",
+       "to": "Lower Rio Grande of Texas"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "through Mexico",
+       "to": "through Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "to Nicaragua",
+       "to": "to Nicaragua"
+      },
+      "why": "a limit (“to”): the book says how far south the range reaches, not that the bird lives all through Nicaragua"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole, though the book names only the lower Rio Grande there. Nicaragua, where the book ends the range, is not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-OR",
+      "US-ID",
+      "US-CA"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Oregon",
+      "to": "California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Texas and Mexico are filled from a book of 1903; California, Oregon and Idaho for a sentence of Wikipedia’s, as the western end of today’s range. The other ends it names would stand apart from the filled lands and are left plain: Minnesota, Florida and, in the south, the north-west of Venezuela and the west of Colombia and Ecuador. Plain too are Nicaragua, where the book’s range ends, and Canada, which only strays reach. Of North America, only these lands are filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Growth of its breeding range, 1880 to 2000",
+       "stat": {
+        "id": "grow",
+        "fig": "5,500",
+        "unit": "%",
+        "as": "over 5,500%",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Today its range reaches Minnesota in the north and Florida in the east. In the west it reaches California, Oregon and Idaho; in the south, the north-west of Venezuela and the west of Colombia and Ecuador.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Strays turn up farther north still, as far as the south of Canada.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book gives its range as the lower Rio Grande of Texas, and from there south through Mexico to Nicaragua.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "From 1880 to 2000 it pushed northward into North America, along belts of towns and farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range has grown along with farmland and towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Because its calls are so loud, some people count it as a pest.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It can work out the crow-and-pitcher puzzle: food floats out of reach in a tube with some water in it, and dropping things in raises the water until the food can be reached.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Parked cars feed it too: it is known for picking the dead insects from their number plates.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Between 1486 and 1502 the Aztec emperor Ahuitzotl had the bird brought into the Valley of Mexico. In the Western Hemisphere, no earlier case is on record of people moving a kind of bird into a new home.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The Aztecs took it from the Gulf Coast of Mexico to their capital, Tenochtitlan, most likely to decorate things with its shimmering feathers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the Mexican grackle. In Mexico people call it chanate or zanate, and in Colombia maria mulata.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:In_culture/p2/s1",
+       "wp:In_culture/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Cartagena, in Colombia, has made it its official bird.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A legend in Mexico gives the bird seven songs: at the creation it had no voice, so it stole them from the wise sea turtle.",
+      "on": [
+       "wp:In_culture/p2/s1",
+       "wp:In_culture/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Today, the story says, you can hear in its voice the seven passions of life: anger, sadness, joy, courage, fear, hate and love.",
+      "on": [
+       "wp:In_culture/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788. He put it among the crows and called it Corvus mexicanus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The 1903 book’s first set of measures has a length of “17.00–20.00” and an “extent” of “23.00–24.00”; its second set is smaller, with a length of “11.50–13.50” and an “extent” of “18.00–19.00”.",
+   "on": [
+    "size1",
+    "size2"
+   ],
+   "why": "the passages name no unit and do not say whose measures each set is; the tail and the average length of the first set stand in the lead, and more figures without a unit would only puzzle a child"
+  },
+  {
+   "say": "After the count of the eggs the 1903 book’s words go on “averaging 1.25 × 0.85”.",
+   "on": [
+    "nest3"
+   ],
+   "why": "no unit is named, and the passage as held does not say what is averaged; the book’s count, months and colours of the eggs are shown"
+  },
+  {
+   "say": "Mating usually starts in the first half of April.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "left out for length; the book’s months for the eggs stand in the line on the eggs"
+  },
+  {
+   "say": "For several weeks after the young are out of the nest, the parents go on feeding them.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "It is also known to kill barn swallows in flight.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "grim for a children’s page; the number plates of cars are the fact a child would repeat"
+  },
+  {
+   "say": "Under the things it turns over it also finds crustaceans; and it opens the husks of maize cobs to get at the grain.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "left out for length; “crustaceans” would need a gloss the sentence does not give"
+  },
+  {
+   "say": "Chaparral is one more kind of open ground where it looks for food.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a word a child of ten does not know, and the sentence does not explain it"
+  },
+  {
+   "say": "Males without a territory father only a few young, with females that nest on a territory.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "left out for length, and hard to say plainly for a child of ten"
+  },
+  {
+   "say": "It changes what it prefers quickly when a task set to it is changed.",
+   "on": [
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "the sentence gives no example; the puzzle of the tube shows its cleverness better"
+  },
+  {
+   "say": "Males use more kinds of sound than females, which mostly chatter; one female has been reported giving the song that marks a territory.",
+   "on": [
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikidata has a grown male at 221.5 g and a grown female at 115.9 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the ruler"
+  },
+  {
+   "say": "Wikidata has a weight of 7.8 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives nothing to set beside it"
+  },
+  {
+   "say": "The article counts eight subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a count without a story; their names and lands stand in a list, which the page does not cite"
+  },
+  {
+   "say": "Its near kin are the boat-tailed grackle, with which it was once counted as one species, and a grackle that has died out.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length; the article also gives two counts of species (ten living grackles; six in the genus) that the page does not try to square"
+  },
+  {
+   "say": "In the south and south-west of the United States people sometimes just say “blackbird”, or wrongly “crow”.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "left out for length; the line would also name a land of which the map fills four states only"
+  },
+  {
+   "say": "Here and there in Mexico it is sometimes called cuervo, a Spanish word for a raven or a crow, though it is neither of the crows’ genus nor of their family.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Gmelin worked from an older account by a Spanish naturalist, printed in 1651, which gave the bird under a name from a language of Mexico, Hocitzanatl.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "a further line on old names; left out for length"
+  },
+  {
+   "say": "Craftsmen in Mexico shape the legend in clay, sometimes as a whistle: the turtle carries the bird on its back.",
+   "on": [
+    "wp:In_culture/p2/s4"
+   ],
+   "why": "left out for length; the legend itself stands under Its names"
+  },
+  {
+   "say": "A painter from Cartagena was fond of the bird, and many monuments and works of art in Colombia honour it.",
+   "on": [
+    "wp:In_culture/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In Austin the bird has become a kind of emblem; a radio station there gives its supporters socks with grackles on them.",
+   "on": [
+    "wp:In_culture/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The Aztecs’ moving of the bird is told in the Florentine Codex.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "By the article the species comes, to begin with, from low and hot country in Central America and South America.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the line would name two regions that the map leaves plain; the page tells the range of today and of 1903, and the Aztec story from the same sentence"
+  },
+  {
+   "say": "Of all birds, Brewer’s blackbird is among those that look most like it.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the sentence speaks of grackles in general, and of a likeness only on the surface"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. (The book’s heading points to a figure of its own; the packet sets none.)",
+  "The book’s older names stand in the lead, once, resting on the heading: Q. macrurus (the print sets a stress mark in the word, “macru'rus”, which the page leaves out), Fan-tailed Crow Blackbird, Texas Grackle. The heading as held no longer carries the book’s explanation of the name, so the page does not say what the name means. The book’s tail measure stands right under the names.",
+  "The book’s measures name no unit in the proved words (the Key measures in inches, which no passage held here says), and the signs that tell the first set as the male’s and the second as the female’s are not in the proved words either. The page quotes the tail and the average length of the first set and says that no unit is named; it does not say “inches”, “male” or “female” of them.",
+  "“Its size”: the article gives 38–46 cm in brackets after its words for a bird of middle size and does not call it a length. The row of the ruler is named for what the sentence says.",
+  "The wingspan: the article’s 48–58 cm stands on the ruler. The game card prints 53 cm (not shown). The book’s “extent” (23.00–24.00 in its first set, 18.00–19.00 in its second) names no unit and is not shown.",
+  "Weights: the article’s spans for male and female stand on a ruler. Wikidata’s 221.5 g (male) and 115.9 g (female) lie inside them and are not shown; its 7.8 g is marked as a birth weight and is not shown.",
+  "The clutch: the article has usually around four to seven, the 1903 book usually 3, often 4, rarely 5. They do not agree; the article’s span is the figure and the book’s words stand right under it. Wikidata’s “litter size” of 3.5 is no whole number (a mean, by its look) and may not be shown.",
+  "Two hedges on one figure: for the clutch and for the days on the eggs the article writes “usually” and “around” together, and a figure carries one hedge only. A first reader doubted the figures that kept “usually” and dropped “around”. Now the figure carries “about” and its name carries “usually” (“Eggs in a clutch, usually”; “Days on the eggs, usually”), as two earlier pages of this build do.",
+  "The eggs’ colour: the article has them bright blue to a pale bluish grey with dark swirls, the 1903 book greenish- or purplish-white with dark spots, veins and scratches. Both are shown, each as its source’s. The book’s months and count rest on one passage (nest2), its colours and marks on the passage that follows (nest3), which begins in the middle of the book’s sentence and does not itself name the eggs; the line gives the months as the eggs’ and then says that the book “goes on”. The measures of the eggs that stood between the two passages are not quoted in the data any more and are neither shown nor told.",
+  "The nest: the article has it high in a tree, close to its top, of woven grass, twigs and man-made things; the 1903 book of any trash, usually with mud, in rushes over water or in trees about settlements. Both are shown, each as its source’s.",
+  "The voice: the article’s sentence on the range of its sounds sets two phrases in quotation marks and does not say whose words they are. They may be words of a site that this project only links and never copies. The page therefore shows none of them as a quotation and has no block of Wikipedia’s words; it tells the fact in its own words (sweet and tinkling at one end, a sound like a gate’s rusty hinge at the other).",
+  "Then and now: the 1903 book has the range from the lower Rio Grande of Texas south through Mexico to Nicaragua; the article has today’s range from Minnesota, Oregon, Idaho, California and Florida down to Ecuador, Colombia and Venezuela, and says the breeding range grew by more than 5,500% from 1880 to 2000. This is no disagreement but the page’s second story; the Range shows both.",
+  "The map, the book’s fills: Texas for the book’s lower Rio Grande of Texas (the state is filled whole, a part being named), Mexico for “through Mexico”. Nicaragua is not drawn: the book gives it after “to”, as the end of the range (the guide’s rule of names).",
+  "The map, the sentence’s fills: the one sentence on today’s range gives eight lands, each as an end of the range. Oregon, Idaho and California are filled (clause “end”): California touches the filled Mexico, Oregon touches California, Idaho touches Oregon. Minnesota and Florida touch no filled land and are left plain. Ecuador, Colombia and Venezuela touch one another but not the filled lands (nothing in Central America is filled), and are left plain too. For Venezuela and Colombia the sentence names a part as well (north-west, west); two clauses meet there (“part” would fill, “end” does not), and the narrower one was followed. A question for the builder.",
+  "The map, the continents: the opening has the bird at home on both continents of the Americas, and another sentence has it come from the low country of Central America and of South America. The continents are not filled whole: the sentence on today’s range names parts that the map’s set has (states and countries), so by the ruling of 6 Dec 2026 a land is filled in its named parts only. For South America and Central America no part is filled (ends that stand apart; nothing named in Central America). Whether the origin sentence should fill Central America (seven countries, by the clause “part”) was weighed and left: it tells where the species came from, and a reader of the place could not hold “lives” by it. A question for the builder.",
+  "The map, Canada: the sentence has only strays reaching the south of Canada (a hedge); not filled, and the line under the map says so. The United States is named whole by no sentence as a place of the bird (only its south and south-west, in a sentence about a name, which the page does not use).",
+  "S3: no sentence of the article speaks of a status; the article’s box gives the same status as Wikidata’s, without a year, and the box is not cited. Nothing stands in status_read.",
+  "Counts of species: the opening speaks of ten living species of grackle, the Taxonomy of six species in the genus. The page gives neither.",
+  "The Aztec story rests on two sentences: the years and the “earliest case on record” on one, the place it was brought from, the capital and the likely reason (the feathers, hedged “most likely”) on the other.",
+  "The puzzle: the second sentence on it is in the passive (things dropped into the water); the page keeps the passive and says only in the first words that the bird can solve the puzzle.",
+  "Food pictures: the three pairs (insects under a flying beetle, berries under a blackcurrant, grains under an ear of grain) were all read before; the beetle is a stand-in and is named under the pictures.",
+  "Length: 56 statements and about 1,210 words on the face, above the 900 to 1,000 that the guide names for a page with a map and rulers. The map’s line has to name seven lands that the lines speak of and the map leaves plain, and the sources’ fixed lines take over 220 words more. Twenty-three further facts stand under candidates; a reader may rule that more should go."
+ ]
+}

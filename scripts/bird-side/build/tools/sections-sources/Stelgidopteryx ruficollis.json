@@ -1,0 +1,26 @@
+{
+ "bird": "Stelgidopteryx ruficollis",
+ "files": {
+  "sections/wikipedia/Southern_rough-winged_swallow.html": {
+   "url": "https://en.wikipedia.org/wiki/Southern_rough-winged_swallow",
+   "fetched": "2026-12-07T15:08:39Z",
+   "bytes": 208348,
+   "sha256": "403a9cd70f26b6a2dca505ea663335784c9537c5700ba9a0a0c9878f1836abf8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2718656.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2718656.json",
+   "fetched": "2026-12-05T05:35:48Z",
+   "bytes": 128620,
+   "sha256": "e5a05a2213730242201d661750047c68515c1f3b805c9187859c208e4171ffcc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2718656.html": {
+   "url": "https://www.wikidata.org/wiki/Q2718656",
+   "fetched": "2026-12-07T15:08:44Z",
+   "bytes": 455362,
+   "sha256": "534e4a0510b9c8e222b2769dbe6cdef34668052d5e65add679b78b6837fb127e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

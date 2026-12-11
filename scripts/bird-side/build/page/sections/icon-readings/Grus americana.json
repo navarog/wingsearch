@@ -1,0 +1,23 @@
+{
+ "bird": "Grus americana",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "blue crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a domed shell on top, two round eyes under it, and two big pincers curving in front; no walking legs drawn (could also be: a lobster or crayfish seen head-on (only shell, eyes and claws are drawn); crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a crab (shell, eyes, two pincers), and a black shape cannot show more of the kind than that.",
+   "round": "9a-1"
+  },
+  {
+   "icon": "lorc/wheat",
+   "word": "wheat",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three stalks of grain standing side by side, seen from the side: each stalk ends in an ear made of paired, pointed grains (could also be: three leafy sprigs or young shoots with paired leaves; ears of grain are likelier)",
+   "verdict": "fits",
+   "note": "The picture shows three ears of grain on stalks, which I read as wheat before seeing the word.",
+   "round": "9a-1"
+  }
+ ]
+}

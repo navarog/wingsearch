@@ -1,0 +1,1105 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large woodpecker is famous for what it carves into trees: big holes that are almost rectangular. It makes them to pull out prey from inside a tree, or as a nest.",
+   "key_sha256": "f56d499356457908e3507a7da451b576b0d9dcb64a84c23fcb1ddbcc167fdaea",
+   "note": "Matches \"famous for making […]\" and \"a large, crow […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 40–49 cm",
+   "key_sha256": "803ba831b990b6faebc258f344c83a78ab2bdbdbb182dac543fe5e76c56099b8",
+   "note": "\"Adults are 40 […] ... long\": same span and unit, and it is said of length.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 66–75 cm",
+   "key_sha256": "98c21a9bd926d682f78cf4e02220ade23cb0bac7f08b0a420b3374fade45dcb4",
+   "note": "\"span 66 to […] ... across the wings\": this is the wingspan, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it chips such holes out while searching for insects, ant colonies above all. Its long tongue also reaches into cracks to lap up ants.",
+   "key_sha256": "0ba0df590bef31526ed6e5c9609a7d9d1c3002bd185e2dd7d49bad8f9d080ab8",
+   "note": "\"often chip out […]\" keeps the hedge \"often\", and \"lap up ants […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Foraging/p1/s1",
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s watched it strike the bark of hemlock and spruce sideways, in close lines, until the trunk looked as if a carpenter had grooved it with a gouge.",
+   "key_sha256": "21bcd30180859ddd12aaaa83deb5af54a6b7ecf9448068d66e10cdabc986dcff",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, says \"used the bill sideways, hitting the bark in an oblique direction ... close parallel lines ... appeared as if closely grooved by a carpenter using a gouge\" of hemlock and spruce. The line leaves out that a piece of bark broke off first, which is an omission, not a fault.",
+   "rests_on": [
+    "food11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight: 225–400 g",
+   "key_sha256": "5c3c19ef00d0e26bdd45e01e47f2e0673e475e7b8778f0082f44c24c3db1b6ee",
+   "note": "\"Adults ... weigh 225 to […]\": same span, unit and subject.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "wm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, on average: about 300 g",
+   "key_sha256": "a5386b031d6124bb7436c5e311fd56253374f613992decb54c6dd7b32e1db7dc",
+   "note": "\"males weighing about […] ... in mean body mass\": the hedge \"about\" and the average are kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "wf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, on average: about 256 g",
+   "key_sha256": "3ada1a5f8d436ded2cab7b1ebb4d64896b8915a34cf612f21dd8fbed086be356",
+   "note": "\"females weighing about […] ... in mean body mass\": the hedge \"about\" and the average are kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No woodpecker of North America that is confirmed to be still living is larger. In the whole world just two living kinds are bigger: the black woodpecker and the great slaty woodpecker.",
+   "key_sha256": "0f2b418dd80c6ce9fbaaf0ddbf513eae2cde1c4c7f7693d074203a5308b6d32b",
+   "note": "\"the largest confirmed […]\" in North America and \"third-largest extant […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about as big as a crow. Most of it is black; the crest is red and stands out, and a white line runs down each side of the throat.",
+   "key_sha256": "337a5edbd865729adb133fa77b7a23ea33af3dfa623064c3d1a06bd64ea47d8c",
+   "note": "\"crow-sized\", \"mainly black with […]\", \"prominent red crest\" and \"a white line […]\" carry each part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male wears a red stripe between bill and throat; on a grown female that stripe is black. White wing feathers show when the bird flies.",
+   "key_sha256": "8e25cf6e0672dc34dd3d072cef075e04beb7da234bf96b0d4392be26e156279c",
+   "note": "Grounds: \"Adult males have […]\" and \"white wing feathers […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It favours mature forests and parks that are heavily wooded. It prefers places with large, old hardwood trees, and is often found in big stretches of forest.",
+   "key_sha256": "5bab1d0ba4cdbcd1c5212b9f55021cb4d5741b92dc07aa7b836fbda1665fb3b8",
+   "note": "Grounds: \"favors mature forests […]\" and \"prefer mesic habitats […].\" The hedge \"often\" is kept, and leaving out \"mesic\" is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A smaller patch of woods will do as well, so long as tall trees are scattered through it. It is able to survive in suburbs with trees or parks too.",
+   "key_sha256": "71efa14fde24ee160b733f0ada6194e018fa23e9ef1e9d9f540336eb23582efd",
+   "note": "Grounds: \"also inhabit smaller […]\" and \"ability to survive in ... suburban areas with […].\" The line adds nothing to these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s found it everywhere in the wild woods, but scarce and shy where people had settled.",
+   "key_sha256": "96d5245ee79c5d32433f8027deb544e9ba779dcf3f2a95d7014eee9d1b6217b3",
+   "note": "The ground is Audubon's Birds of America, vol. 4, 1840–44, so \"a book of the 1840s\" is right. It says \"every where to be found in the wild woods, although scarce and shy in the peopled districts\", which the line follows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food. It eats carpenter ants above all, and the larvae of beetles that bore into wood.",
+   "key_sha256": "f057c4ae0253ae6ffc2d918d912cc7f3209ab4e35891bcb82818903ae0e7ba58",
+   "note": "Ground: \"mainly eat insects […].\" \"Main food\" and \"above all\" match \"mainly\" and \"especially\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to eat nuts, berries and fruits too, even those that grow on poison ivy, and the seeds of poison oak.",
+   "key_sha256": "1bcca6d7e826c0f1594617c6a9576d24f3dd935d172ff056bc26273559c1d108",
+   "note": "Grounds: \"known to eat […]\" and \"known to eat […].\" The line keeps \"known to\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Foraging/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the upright sides of a large tree it is sure of itself. Among small branches and vines, eating berries and fruits, it can seem awkward.",
+   "key_sha256": "49f95ac0312d89e46995e47edaf8588ea6bbe80c6245d2026a9cfdf384bf6484",
+   "note": "Ground: \"self-assured on […].\" The line keeps the hedge \"can seem\".",
+   "rests_on": [
+    "wp:Foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s calls it fond of Indian corn, chestnuts, acorns and fruits of every kind, wild grapes in particular.",
+   "key_sha256": "74f435d3de6450eb0f9e30b064f00b7ebb0c6007482714264656818faa192ba2",
+   "note": "The ground is Audubon, 1840–44: \"fond of Indian corn, chestnuts, acorns, fruits of every kind, particularly wild grapes.\" The line names the right kind of source and decade and leaves out only the insects.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "5bb827969acd73ce4998570a5d36c9514d7c9fb286c98441a268e167f59a7ded",
+   "note": "Ground: \"the female lays […].\" The figure is 3–5 eggs, with the same number and span.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–16 days",
+   "key_sha256": "7e541e65f3d477705e7268a476e9dfe32d904c4f8fa51608f023bd3023a767b4",
+   "note": "Ground: \"both parents incubate […].\" The figure is 12–16 days, and \"sat on\" means incubated.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it digs its large nest in a dead tree. The male makes most of the hole, with the female assisting. Inside there is no lining, only wood chips.",
+   "key_sha256": "d522280a4ce27e73843195525780d77281b86c3b73498d49afa328ead37c6be8",
+   "note": "The grounds say 'usually ... excavate their large […]', and 'unlined except for […]'.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s3",
+    "wp:Breeding_behavior/p1/s5",
+    "wp:Breeding_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s gives the hole a usual depth of twelve to eighteen inches. Its writer generally found it on the southern side of the tree.",
+   "key_sha256": "a22a62b91219c8edd78876ada4d27c2cf59f4b581e34de8033710c3b3a350710",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, says 'Its usual depth is from twelve to eighteen inches' and 'the southern side of the tree, on which I have generally found its hole'.",
+   "rests_on": [
+    "size3",
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid in late spring, once the nest is ready: four to a nest on average. Both parents sit on them. The young may need a month to fledge.",
+   "key_sha256": "a0e461608e86405240173b3ed99316839d42758f121692654b84faf8e6bd3e27",
+   "note": "The grounds say 'Once the nest […]', and 'The young may […]'.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s11",
+    "wp:Breeding_behavior/p1/s12",
+    "wp:Breeding_behavior/p1/s13"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "after1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the young are raised the birds leave the hole, and they do not nest in it the next year. Old nest holes may still be used for roosting.",
+   "key_sha256": "0288198f1a6c82b86140dc0b54438a4dd335cee98a11a434ab43bb669afa8451",
+   "note": "The grounds say 'abandon the hole […]' and 'Old nesting sites […]'.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s14",
+    "wp:Breeding_behavior/p1/s15"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "after1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For their own nests, owls and ducks that nest in trees may depend largely on holes this woodpecker made. Even mammals, raccoons for example, may use such holes.",
+   "key_sha256": "c678e118a088314820588974a6eb35d2c1c72dad3486e7173c247b95a196db75",
+   "note": "The grounds say 'Owls and tree […]' and 'Even mammals such […]'.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s17",
+    "wp:Breeding_behavior/p1/s18"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two birds that have found each other typically remain a pair for life. Together they defend their territory in every season.",
+   "key_sha256": "ebad3f30e9ae8a0da0e6087fb8c853c0da58afeb693319cf848f9da3b9af930a",
+   "note": "The grounds say 'they typically stay […]'. Leaving out the tolerance of floaters is only an omission.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s2",
+    "wp:Territorial_behavior/p1/s1",
+    "wp:Territorial_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To announce a territory the birds drum, often on a hollow tree, so that the sound rings as much as it can. The roll is typically deep and fairly slow, and about 3 seconds long.",
+   "key_sha256": "4a9499a482ae277978d0f4ddb80be0c250848e2d268e503f7068c60ba902927a",
+   "note": "The grounds say 'Drumming is used […] ... often ... on hollow trees […]' and 'typically a fairly […]'. The hedges 'often', 'typically' and 'about' are kept.",
+   "rests_on": [
+    "wp:Territorial_behavior/p1/s5",
+    "wp:Territorial_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s calls its notes loud and clear and like laughter, and says the rolling sound of its hammering may be heard a quarter of a mile away.",
+   "key_sha256": "ee1ca8a3a97b81c5d9835b7967d6355c22773d6b2d59c719981847824ba13dc5",
+   "note": "Audubon, 1840–44, says 'Its notes are loud and clear' and 'cackling out its laughter-like notes', and that 'the rolling sound produced by its hammerings, may be heard at the distance of a quarter of a mile'.",
+   "rests_on": [
+    "voice6",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it shy at all times. Followed, it always lands on the tallest branches or trunks, slips round to the far side and peeps out every moment.",
+   "key_sha256": "31f93ab0a60aef96471cd95b5084fced61aa3f004db2d557fd5e740039342d05",
+   "note": "Audubon says 'It is at all times a shy bird' and 'When followed it always alights on the tallest branches or trunks of trees, removes to the side farthest off, from which it every moment peeps'.",
+   "rests_on": [
+    "habits1",
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, the book says, it is often seen with its head out of its hole, as if looking at the weather.",
+   "key_sha256": "d9840989cc54014c92a4093a581c8835402fcb56bfb6adaf6557c192d0a5a69f",
+   "note": "Audubon says 'during winter it is often seen with its head out, as if looking to the weather'.",
+   "rests_on": [
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louisiana, Pennsylvania and Oregon are each filled whole, though in Pennsylvania the book names one forest, and its “Oregon territory” is drawn as the state of Oregon. Canada is filled whole for a sentence of Wikipedia’s that names its boreal forests.",
+   "key_sha256": "896e6ded6a449d5bf16a58b6f85f7430d302dea917f46bac75db38b64baa350a",
+   "note": "The line describes the map accurately. Louisiana, Pennsylvania ('the Great Pine Forest of Pennsylvania', a part of the state, which the rule allows), Oregon ('inhabits the Oregon territory', drawn as the state) and Canada ('the boreal forests […]') are filled under Lives, as the legend shows.",
+   "rests_on": [
+    "voice4",
+    "food11",
+    "habitat13",
+    "habitat16",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is its home. It lives in Canada’s boreal forests, around the Great Lakes, in deciduous forests of the east and, in parts, on the Pacific Coast.",
+   "key_sha256": "da59b07e971dd44d05541e4c895a21f711e62f5a9d351f234c810a4bb7ec19af",
+   "note": "'native to North America' and 'inhabits deciduous forests […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. A pair remains on its territory the whole year through.",
+   "key_sha256": "b455c96f2b766e5436343fd860d485f81723edc610b1756592a73e82f0891041",
+   "note": "'A pileated woodpecker […].'",
+   "rests_on": [
+    "wp:Territorial_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s calls it a permanent resident wherever it occurs: from Texas to the Columbia river, along the Atlantic coast and in the interior, up to the Fur Countries.",
+   "key_sha256": "8d9b4b8bd8d5f1fc3d252c80ddc2441bdf03d82feb2074c725a9f994239bc650",
+   "note": "The 1840–44 book says 'Wherever it occurs it is a permanent resident' and gives the range 'From Texas to the Columbia river, and along the Atlantic coast, as well as in the interior, to the Fur Countries.'",
+   "rests_on": [
+    "habitat3",
+    "habitat16"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the 1700s and the 1800s its numbers fell drastically as habitat was lost; it has recovered nicely since. Today an estimated 2.6 million live in North America, and that number is growing.",
+   "key_sha256": "801f1bc9ac94c2ae6451cd41acbcab5088f1d16b2ee192ac25bdb9a228c61069",
+   "note": "'shrank drastically in […]' and '2.6 million estimated […]'. The hedge 'estimated' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps many insects in check, tree beetles above all. Even so, some people may see it as harmful on their land, for it can do considerable damage to trees and homes.",
+   "key_sha256": "342ee6e596ab9705fe1c4188df864a8f3c32a9437e6038598e8e4c1123139904",
+   "note": "'control many insect […]' and 'some people may […] ... to trees and homes'. The hedges 'may' and 'can' are kept.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cartoon bird Woody Woodpecker is believed to have his looks from the pileated woodpecker.",
+   "key_sha256": "f98c806517cdc12b3713f4d51cbcd54ff3e92021fbcd08cd5117f5f170cd6b71",
+   "note": "'Walter Lantz is […]'. The hedge 'believed' is kept.",
+   "rests_on": [
+    "wp:Cultural_references/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For the call, Walter Lantz, the cartoonist who made him, went by another bird: the acorn woodpecker.",
+   "key_sha256": "fd4112a7121d030734e44395eaea37ec7f54b6ccda6420ab86759d1036a4880d",
+   "note": "In the source, 'is believed to […]', the hedge 'believed' can be read to cover the call too. The line states the call as plain fact.",
+   "rests_on": [
+    "wp:Cultural_references/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s tells how its writer crept up to one on a low stump and suddenly struck the stump with his cap. The bird fell to the ground as if dead, but soon recovered and flew off faster than usual.",
+   "key_sha256": "e964e056b66394b54ebda3a2538f8a7a420d79955c3d7bd0d0d3d0ee797b8c7f",
+   "note": "The line follows 'crept up to one ... on the rotten parts of a low stump', 'taken my cap and suddenly struck the stump', 'fell to the ground as if dead' and 'it soon recovers, and flies off with more than its usual speed'. The book is from 1840–44.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. All the same, the law that protects it in the United States is the Migratory Bird Act.",
+   "key_sha256": "27d61e609993f9af2dc11e30a05949e5e92eb05c8cab66e01366ad7ccc990c46",
+   "note": "'Despite being nonmigratory […].'",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Latin word pileatus, in its scientific name, means “capped”.",
+   "key_sha256": "cd89ff12246ffcc36448c1e0b1b39615f385bfc635a3cafa9bd8e8aa3ee6b35a",
+   "note": "The grounds say \"The specific epithet […]'\", and the line gives the same meaning.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mark Catesby, a naturalist from England, described the bird and pictured it in a book that came out between 1729 and 1732. Carl Linnaeus, a naturalist from Sweden, cited that book in 1758 and coined a scientific name for the bird: Picus pileatus.",
+   "key_sha256": "b05bdfe96d5aff463ca1ba9c28c948e04372a103732e937628fe919f909ff885",
+   "note": "The grounds carry it all: \"English naturalist Mark […]\", and \"in 1758 the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s uses that name too, under the heading “The Pileated Woodpecker”. Country people, it says, commonly called the bird the “Woodcock” or the “Logcock”.",
+   "key_sha256": "ed0e072238edcc26d1bccb803513671641a2d75e67c921d54b0457da1dfc1e37",
+   "note": "Audubon's book (1840–44) has the heading \"THE PILEATED WOODPECKER. Picus pileatus, Linn.\" It also says \"the 'Woodcock,' or 'Logcock' as it is commonly named by our country people\".",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both of the 1840s book’s figures lie inside the spans Wikipedia gives.",
+   "key_sha256": "d46126db89f3e69f04e3ffe42d3d6f3f2eddd4d867df72191b89a3cfe477a1d2",
+   "note": "The book's \"Length 18 inches\" (45.7 cm) lies within Wikipedia's \"40 to 49 cm\". Its \"extent of wings 28\" (71.1 cm) lies within \"66 to 75 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "ac2505c28dd00bcdad7b8fa6798861b4357b965dcd28f2c061c0986b907d5cfb",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\". The words insects, ants and berries all appear in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Foraging/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Texas to the Columbia river, and along the Atlantic coast, as well as in the interior, to the Fur Countries”, and the map does not draw it: the two ends of a stretch (“from … to …”), the second of them a river; a coast and an inland without a name; and a limit (“to”) that no area of the map’s set is named for.",
+   "key_sha256": "e8026b61f55d76f1e0b6edf5a1b5edce76f90ac1309791884d63efe210769aed",
+   "note": "The book says \"From Texas to the Columbia river … along the Atlantic coast … in the interior, to the Fur Countries\". The note rightly describes these as the ends of a stretch (one a river), an unnamed coast and inland, and a limit; the map's line confirms the words are not drawn.",
+   "rests_on": [
+    "habitat16"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the interior of the Fur Countries, up to the 62nd or 63d parallel, rarely appearing near Hudson’s Bay, but frequenting the most gloomy recesses of the forests that skirt the Rocky Mountains”, and the map does not draw it: no area of the map’s set is named the Fur Countries; the parallel is a limit, Hudson’s Bay is a bay near which the book says the bird rarely appears, and the Rocky Mountains are a range of mountains.",
+   "key_sha256": "c775a09ab4a4d773728d1f69530398e42523a30055419e3823ff1eb3b0e38374",
+   "note": "The book says \"up to the 62nd or 63d parallel, rarely appearing near Hudson's Bay … forests that skirt the Rocky Mountains\". The note reads each part correctly.",
+   "rests_on": [
+    "habitat13"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Three states are filled from a book of the 1840s, Canada for a sentence of Wikipedia’s. The rest of the United States is left plain, though the first line below has the bird around the Great Lakes, in the east of the continent and on the Pacific Coast.",
+   "key_sha256": "6e58e2ec36365970b943031c8b214a0f0027c50ac9ba7ba177700bfada937fc8",
+   "note": "The map fills Louisiana, Pennsylvania and Oregon from the book and Canada from Wikipedia, as the note says. But Wikipedia says \"parts of the […]\", and the note's plain \"on the Pacific Coast\" loses that hedge.",
+   "rests_on": [
+    "voice4",
+    "food11",
+    "habitat13",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “While in Louisiana, I have several times crept up to one”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "331c61660f5f320459f9c708ba68f28d03e0a1287dec4c135bc36585f2a72f4b",
+   "note": "The book says \"While in Louisiana, I have several times crept up to one\", which names the state and has the bird found there.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pennsylvania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Great Pine Forest of Pennsylvania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fcad597f29becba08270a0fc98b5602360d2cae3a175a4567329da92208aff84",
+   "note": "The book says \"While in the Great Pine Forest of Pennsylvania … this bird worked on the bark\", so the bird is found in Pennsylvania. The book means only a part of the state, which the rule allows.",
+   "rests_on": [
+    "food11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Oregon” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the Oregon territory”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5cb885afe5f3f40e0db59c4529d497b299dba71dde2cf7b404d3e6445e93aef0",
+   "note": "The book says \"inhabits the Oregon territory about the Columbia river\". The Oregon territory of the 1840s is a larger historical land than the state, so it is unclear that the name means the same land as the map's area \"Oregon\", though the Columbia region does take in the state's north.",
+   "rests_on": [
+    "habitat13"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “the boreal forests […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0009f6d00c2fa48ebd5c4f1ea61276fa4e23286eeb26e8c05a5fad7fa6ec5b59",
+   "note": "\"It inhabits ... the boreal forests […]\" says the bird lives in a part of Canada, and the page's rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0e2a8f056de95e42453c281205b991d2b51a6d8dc06560fce773b5fdcc01b2dc",
+   "note": "The sentence states only \"least concern\" by […] and gives no year, so it names no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1840s book",
+   "key_sha256": "d1fd09b5ea450b90a346b5a032ab539819d625031f48577cfceabdceb661d0c9",
+   "note": "\"Length 18 inches\" comes from Audubon's book of 1840–44, so the row name \"Length in an 1840s book\" fits.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, spread, in the 1840s book",
+   "key_sha256": "bc1c9b96e609e48b9049b86f0ead9b0af398fa5387213fc0819105a1a63ba16f",
+   "note": "\"extent of wings 28\" in the book of 1840–44 is the spread of the wings, as the row name says.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The big woodpecker with the rectangular holes",
+   "key_sha256": "6634477656d953649abef3997f77db3904272261f7d68309ca0dc6f0df18a49f",
+   "note": "The grounds say \"nearly rectangular\" and \"roughly rectangular\", and the page's own text says \"almost rectangular\". The title's plain \"rectangular holes\" drops that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Foraging/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "number1",
+    "number2",
+    "wp:Foraging/p1/s1",
+    "wp:Foraging/p1/s2",
+    "food11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth, by Wikidata",
+   "key_sha256": "cb6e4f5021e0e7ab0e8135cfa12df014d31a77fedb5c653c9c16130cd41cb3cb",
+   "note": "Wikidata gives \"mass: 11 gram\" with the role \"birth weight\", as the row name says.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bc4060e9a9e623286358926975cb71099b8b488d3b0e98b4785140f7ae1f4180",
+   "note": "Everything under the title is size (weights, lengths, rank by size) or look (crest, colours, stripes), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wd:P2067",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which matches the words before it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5ccb0fe33b9e1f1f3de0e5ecfc1d268ca12e34f314ce927937a4fe28d1cc5b96",
+   "note": "Under the title stand pairing, territory, drumming, notes and shyness, which are all behaviour or voice.",
+   "rests_on": [
+    "wp:Breeding_behavior/p1/s2",
+    "wp:Territorial_behavior/p1/s1",
+    "wp:Territorial_behavior/p1/s2",
+    "wp:Territorial_behavior/p1/s5",
+    "wp:Territorial_behavior/p1/s6",
+    "voice6",
+    "habits1",
+    "habits1",
+    "habits6",
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "83b8029b05fc0594080729769584fa2e5b4c283d366cd13e49702736b58da2dd",
+   "note": "The title stands over the Red List status 'least concern', the population history and estimate ('2.6 million estimated'), and how people see the bird ('some people may […]… damage… to trees and homes'). 'Conservation and people' claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Louisiana and Pennsylvania are each filled whole, though in Pennsylvania the book names one forest. Canada is filled whole for a sentence of Wikipedia’s that names its boreal forests. The book’s “Oregon territory” is not drawn.",
+   "key_sha256": "8c4e85bbbfae7b4cc685f2ed5463a5ddccdff2212a44d667ade59ef540736742",
+   "note": "The legend and map grounds show Louisiana, Pennsylvania and Canada as 'Lives'. The book names 'the Great Pine Forest of Pennsylvania', Wikipedia names 'the boreal forests […] 'inhabits the Oregon territory about the Columbia river' is listed as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "voice4",
+    "food11",
+    "habitat13",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the call, it is believed, his maker Walter Lantz went by another bird: the acorn woodpecker.",
+   "key_sha256": "93c7b0bd5eaf48c06f5f09a6e5aa80f9a5e0b7fba4a82703634651824a9d20ed",
+   "note": "The source says Lantz 'is believed […]'. The line keeps the hedge 'it is believed' and adds nothing.",
+   "rests_on": [
+    "wp:Cultural_references/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “inhabits the Oregon territory about the Columbia river”, and the map does not draw it: the map’s set has the state of Oregon, not the territory of the book’s day, which is told here by a river.",
+   "key_sha256": "a2e3efe6016fe24af479311aeb7bb9b71e2e6f3bb28608d03e8e8ec347147562",
+   "note": "That the Oregon territory is not drawn and is told by 'about the Columbia river' is in the grounds. The claim that 'the map's set has the state of Oregon' is not: the grounds do not list the map's set of names.",
+   "rests_on": [
+    "habitat13"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Two states are filled from a book of the 1840s, Canada for a sentence of Wikipedia’s. The rest of the United States is left plain, though the first line below has the bird around the Great Lakes, in the east of the continent and, in parts, on the Pacific Coast. The book’s “Oregon territory” fills nothing.",
+   "key_sha256": "02a9b8c83b34f7be5f45da2cc7b87a5a26a57d1153d3ce9c511b8547242f9e3f",
+   "note": "The map grounds show only Louisiana and Pennsylvania (from the book of 1840–44) and Canada (from Wikipedia) filled, with the Oregon territory 'not drawn'. The page's line has 'around the Great Lakes, in deciduous forests of the east and, in parts, on the Pacific Coast', as the article's sentence does.",
+   "rests_on": [
+    "voice4",
+    "food11",
+    "wp:lead/p1/s3",
+    "habitat13",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The big woodpecker that carves almost rectangular holes",
+   "key_sha256": "ad9ab2ea0cd10ef854fb00c242cb6d5b6929f69eae8b4446b1b3b81014b9e9e4",
+   "note": "The article says the bird is 'famous for […]' and calls it a 'large… woodpecker'. 'Big' and 'almost rectangular holes' carry that and claim no more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Foraging/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "number1",
+    "number2",
+    "wp:Foraging/p1/s1",
+    "wp:Foraging/p1/s2",
+    "food11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “inhabits the Oregon territory about the Columbia river”, and the map does not draw it: no area of the map’s set is named the Oregon territory, and the Columbia is a river.",
+   "key_sha256": "fa65e5abf633fc4cea4caa34749c738032ba265370ef0fba48fefc86027c63a7",
+   "note": "The quote “inhabits the Oregon territory about the Columbia river” matches Audubon's 1840–44 text, and the Columbia is named there as a river. But the grounds do not give the map's set of names, so I cannot check that no area of it is the Oregon territory, or a land that old name covers.",
+   "rests_on": [
+    "habitat13"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “inhabits the Oregon territory about the Columbia river”, and the map does not draw it: a territory, which the book places by a river (“about the Columbia river”).",
+   "key_sha256": "9092cb60ef7f714b9900bb54c3448b180ab6b7037a10aeee66d03f6145160310",
+   "note": "The book's words are quoted exactly (\"inhabits the Oregon territory about the Columbia river\"), and the note fairly describes them as a territory placed by a river. The grounds do not show the map itself, so the claim that it leaves this place undrawn rests only on the note's own account of the page.",
+   "rests_on": [
+    "habitat13"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Louisiana and Pennsylvania are each filled whole, though in Pennsylvania the book names one forest. Canada and the United States are filled whole for a sentence of Wikipedia’s; of the United States it names the east. The book’s “Oregon territory” is not drawn.",
+   "key_sha256": "1939629dd8d9964b52a53711e2da93e34297aac713e39d035ddd2232c649d696",
+   "note": "The legend gives Louisiana for the book's \"While in Louisiana, I have several times crept up to one\" and Pennsylvania for \"the Great Pine Forest of Pennsylvania\". It gives Canada and the United States under Breeds for Wikipedia's \"Canada\" and \"the eastern United […] lists \"inhabits the Oregon territory about the Columbia river\" as named in the book but not drawn, all as the line says.",
+   "rests_on": [
+    "voice4",
+    "food11",
+    "habitat13",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Louisiana and Pennsylvania are filled from a book of the 1840s. Canada and the United States are marked as breeding lands for a sentence of Wikipedia’s. The United States is filled whole, Alaska and Hawaii with it, though that sentence names its east; the west is filled too, where the first line below has the bird only on parts of the coast. The book’s “Oregon territory” fills nothing.",
+   "key_sha256": "6bda089138f478e360e27e0640b15a3c81cd9f1fb23cbebdb006272b0d74c3d6",
+   "note": "The book is dated 1840–44, and the map lists Canada and the United States of America under Breeds for \"Canada\" and \"the eastern United States\". The line beside the map has the bird \"in parts, on the Pacific Coast\", and the Oregon territory is listed as not drawn. Alaska and Hawaii are not named in the grounds, but they belong to the whole area \"United States of America\" that is filled.",
+   "rests_on": [
+    "voice4",
+    "food11",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat13",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6fca22c74d092b53bb646591c7730057320b3d5bcc75ddc01b66568e7b7d598b",
+   "note": "The sentence says the breeding habitat is […]\", without a hedge, which carries the Breeds fill for Canada.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the eastern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "15e04d02c50d410a2a9dc2a8fa4b86f38b3feeee608599a21b35b5b5930bf5ff",
+   "note": "The sentence says the breeding habitat takes in \"the eastern United […]\", so the bird breeds in the land. It names only part of the country, which the page's rule fills whole and the line says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "This large woodpecker is famous for what it carves into trees: big holes that are almost rectangular. It makes them to pull out prey from inside a tree, or as a nest.",
+   "key_sha256": "20feac439e90ef28a2da1d1675eb412b0bb43104c1cc405da64806a399412e8b",
+   "note": "Matches 'famous for making […]'. 'Large' rests on 'the largest confirmed […]' in North America.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Most of it is black; the crest is red, and a white line runs down each side of the throat.",
+   "key_sha256": "59e48bbf5a7cffdbc635e62af4e6f8502e18d704d43e2b4ac2a83c43e5c8ad9f",
+   "note": "Matches 'mainly black with […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "The big woodpecker that carves almost rectangular holes",
+   "key_sha256": "fd8cd82a2e12cfddf283e93128c67eaeccc72f445726c1ad059992b16fe40333",
+   "note": "'Big' rests on 'largest confirmed extant […]' in North America. 'Carves almost rectangular holes' rests on 'large, nearly rectangular carvings' and 'roughly rectangular holes'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Foraging/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "number1",
+    "number2",
+    "wp:Foraging/p1/s1",
+    "wp:Foraging/p1/s2",
+    "food11"
+   ]
+  },
+  {
+   "bird": "Dryocopus pileatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e5377197144fd98dc33774e8a293df7272409200a37dc052f87f7f8ad891b213",
+   "note": "The part holds weights, ranking by size and plumage: 'Adults ... weigh 225 to […]'. 'Size and look' claims nothing more. The 11 g figure is a birth weight, which is still a size.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wd:P2067",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  }
+ ]
+}

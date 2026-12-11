@@ -1,0 +1,926 @@
+{
+ "bird": "Podilymbus podiceps",
+ "slug": "pied-billed-grebe",
+ "name": "Pied-Billed Grebe",
+ "sources": {
+  "wikipedia": "Pied-billed_grebe",
+  "wikidata": "Q579718"
+ },
+ "why": [
+  "The lead is the dive. The article has the bird go under often and slowly when danger is near and then show its head alone; the book of 1840–44 tells of the same sinking and of bills left to see. A child can picture that at once. The nickname that the diving earned stands under Its names.",
+  "Length, wingspan and weight stand in one sentence of the article, so Size and look has three figures and one ruler; the depth of a dive, the clutch, the days on the eggs and the life span are figures too. The book’s account is used wherever a passage fits: the sinking, the food, one nest with its eggs, the ponds, the resting place. The map keeps the book’s fills and adds four areas for one sentence of the article, the one on breeding."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The slow dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This grebe dives often and slowly, most of all when danger is near. A dive lasts about 30 seconds. Then the bird may show only its head and watch until the danger is gone.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A dive goes about this deep, or less",
+       "stat": {
+        "id": "depth",
+        "fig": "6.1",
+        "unit": "m",
+        "as": "(6.1 m) or less",
+        "on": [
+         "wp:Behaviour/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1840–44 tells of a “curious habit”: at the sight of an enemy these birds sink gradually backward in the water.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The book’s writer, Audubon, sees some sneak off with only their bills left to see, and says they are called “Water-witches”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The bird can trap air among its feathers, and with that air it controls how well it floats.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31–38",
+        "unit": "cm",
+        "as": "31–38 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "45–62",
+        "unit": "cm",
+        "as": "45–62 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "253–568",
+        "unit": "g",
+        "as": "253–568 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small, stocky, short-necked bird. It is mostly brown, darker on the back and on top of the head.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its short, blunt bill is light grey. In summer a broad black band runs round it, and that gave the bird its name.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "feet1",
+      "say": "Its feet are not webbed. Lobes stick out from the sides of every toe instead and make paddling easy.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "feet1b",
+      "say": "The feet sit far back on the body, so the bird cannot walk on land.",
+      "on": [
+       "wp:Description/p1/s12",
+       "wp:Description/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in freshwater wetlands where plants such as cattails stand up out of the water. Now and then it is found in salt water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may live near a river, yet it likes still water better. A book of 1840–44 says it seems to dislike swift-running streams.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4",
+       "habitat6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The book of 1840–44 says a pair or a family can always be seen on certain ponds or small lakes until ice closes them.",
+      "on": [
+       "habitat5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food4",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a frog for “amphibians”. “Insects” is the word of a book of 1840–44, “amphibians” Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It dives for its food: mostly water animals without a backbone, and also small fish, frogs and tadpoles.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "With its bill it can crush crustaceans such as crawfish. It may eat plants as well.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A book of 1840–44 lists “small fry”, plants, seeds, water insects and snails as its food, with gravel swallowed along with them.",
+      "on": [
+       "food4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–10",
+        "unit": "eggs",
+        "as": "three and ten bluish white smooth elliptical eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "23",
+        "unit": "days",
+        "as": "around 23 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest rests on the water itself, and the eggs lie among plants that grow in the water.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A nest in a book of 1840–44 was built of decayed weeds, rushes and earth, several inches above a pond’s muddy shore.",
+      "on": [
+       "nest3",
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are smooth, elliptical and bluish white. Both parents sit on them; the female begins, and takes over near the end.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In the book of 1840–44, five eggs were smooth, rather rounded and “of a light greenish-white colour”.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It seldom flies, and it seldom spends time in a flock.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A book of 1840–44 has it rest on floating beds of rushes, sitting upright and dressing its feathers in the sunshine.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call is loud, and it resembles the yellow-billed cuckoo’s.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s1",
+      "from": "whooping",
+      "to": "cowp-cowp"
+     },
+     "lead_in": "The call, as Wikipedia writes it"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range8",
+       "from": "almost every part of the United States",
+       "to": "almost every part of the United States"
+      }
+     },
+     {
+      "area": [
+       "CA-NB",
+       "CA-NS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "found in New Brunswick and Nova Scotia",
+       "to": "found in New Brunswick and Nova Scotia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "I did not meet with it in Labrador or Newfoundland",
+       "to": "I did not meet with it in Labrador or Newfoundland"
+      },
+      "why": "the book does not say that the bird is found there, only that its writer did not meet with it, which is not to say that it is missing; nothing is filled for these words"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range9",
+       "from": "in the east and north-west in spring and summer",
+       "to": "in the east and north-west in spring and summer"
+      },
+      "why": "two directions with their seasons, not the name of a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "near the banks of the Wabash river, above Vincennes",
+       "to": "near the banks of the Wabash river, above Vincennes"
+      },
+      "why": "a river and a town, near which the writer found one nest; the map marks no river and no town"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, though the book says “almost every part”. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range8",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "south-central Canada"
+     }
+    },
+    {
+     "area": [
+      "sub-central-america",
+      "sub-caribbean"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "Central America",
+      "to": "the Caribbean"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "temperate South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States, New Brunswick and Nova Scotia are filled from a book of 1840–44, the rest for a sentence of Wikipedia’s on breeding. Of Canada that sentence names only the south-central part, of South America only the temperate part; both lands are filled whole, and with Canada Labrador and Newfoundland, where the book’s writer did not meet with the bird. The United States keeps the book’s “Lives”. The first line below is not drawn: no land is marked “All year”, and of North America only the lands in the legend are filled.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is most often found, the whole year round, all through South America, the Caribbean, Central America and North America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It breeds in the temperate part of South America, in the Caribbean and Central America, all through the United States and in south-central Canada.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Where winter turns the water to ice, the birds migrate. They travel by night.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long it lives",
+       "stat": {
+        "id": "life",
+        "fig": "10–12",
+        "unit": "years",
+        "as": "approximately 10–12 years",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its biggest threat is losing its habitat. Where wetlands are drained, filled in or destroyed, it loses places to breed.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Still, it is common in most places where it lives, and as of 2021 its numbers worldwide are believed to be growing.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is extremely sensitive to being disturbed, above all by people. Waves from boats can wreck its nests, and their noise easily frightens the birds.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This grebe has been shown to eat its own feathers, and it feeds feathers to its young too.",
+      "on": [
+       "wp:Diet/p1/s5",
+       "wp:Diet/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Other grebes do so too: it helps digestion, as the feathers keep small bones from hurting the bird.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Chicks are carried on a parent’s back and sleep there too. Sometimes the parent dives for food under water with the chicks still aboard.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s8",
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its many other names include water witch, thick-billed grebe, hell-diver, dive-dapper, devil-diver and Carolina grebe.",
+      "on": [
+       "wp:Taxonomy_and_name/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It dives so often that it earned the nickname “hell-diver”.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1840–44 calls it the “Pied-billed Dobchick”.",
+      "on": [
+       "H:s",
+       "food4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Podilymbus, in its scientific name, joins a Latin word meaning “feet at the buttocks” to a Greek word for “diver”.",
+      "on": [
+       "wp:Taxonomy_and_name/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Now and then one turns up in Hawaii or in Europe.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "lands the bird only visits: the map leaves them plain, and the line under the map would have to grow to say so; Range keeps two lines"
+  },
+  {
+   "say": "In the summer breeding season it is most common in the centre, the north and the north-east of Canada.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "a second reader took its wording for a hedge when the map was filled for it; Range tells the sentence on breeding, which the map follows"
+  },
+  {
+   "say": "By 2019 it had been sighted 45 times in the United Kingdom, mostly between October and January.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "a count of sightings in a land the bird only visits"
+  },
+  {
+   "say": "In England a single bird once raised hybrid young with a little grebe.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "one bird’s story, in a land the map leaves plain; the fun facts keep to what the species does"
+  },
+  {
+   "say": "No other grebe is on record as a visitor to the Galapagos Islands.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s10"
+   ],
+   "why": "a record of visits; the map’s South America is filled whole, with those islands in it, and the page could not say so from its grounds (told in the doubts)"
+  },
+  {
+   "say": "Wikidata gives a grown male 522 grams and a grown female 358 grams.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside the article’s span of weights, and the article finds no difference between the sexes; one figure for the weight is enough"
+  },
+  {
+   "say": "Linnaeus described it in 1758 under the name Colymbus podiceps.",
+   "on": [
+    "wp:Taxonomy_and_name/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps the names people gave it and what the scientific name means"
+  },
+  {
+   "say": "Since the Atitlán grebe died out it is the only living bird of its genus.",
+   "on": [
+    "wp:Taxonomy_and_name/p3/s1"
+   ],
+   "why": "needs “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "Its thick, soft feathers once trimmed hats and earmuffs, and in the 1800s it was hunted in the east of the United States.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "the page ran long; the two fun facts are things the bird itself does"
+  },
+  {
+   "say": "In New England it is declining and nobody knows why; several states there have it on lists of their own.",
+   "on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ],
+   "why": "lists of single states, which are not the Red List; Conservation keeps to the threats and to how the bird fares as a whole"
+  },
+  {
+   "say": "A law of 1918 on migratory birds protects it.",
+   "on": [
+    "wp:Status/p1/s7"
+   ],
+   "why": "the page ran long, and the sentence does not say whose law it is"
+  },
+  {
+   "say": "A young bird is striped black and white.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long; Size and look keeps to the grown bird"
+  },
+  {
+   "say": "It is white under the tail, and the throat is black in summer.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; the band on the bill, which named the bird, is shown"
+  },
+  {
+   "say": "The article finds no difference between male and female.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "Wikidata’s weights for male and female differ, so the page does not say it flatly (told in the doubts)"
+  },
+  {
+   "say": "The birds that migrate meet those that stay in September and October, and most set off again in March or in April.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "months without places; Range keeps the fact that it migrates, and when in the day"
+  },
+  {
+   "say": "A pair may lay eggs twice in a year, and it covers the nest with nest stuff when it must be away for long.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the nest and the eggs"
+  },
+  {
+   "say": "A chick may be out of the nest in its first day; at first it swims poorly and keeps out of the water, and inside four weeks it swims.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; the chicks stand among the fun facts"
+  },
+  {
+   "say": "A breeding adult that is scared may leave its nest and eggs unguarded.",
+   "on": [
+    "wp:Threats/p1/s2"
+   ],
+   "why": "the page ran long; the line on boats says what disturbs it"
+  },
+  {
+   "say": "Courtship has calling in it, and sometimes duets.",
+   "on": [
+    "wp:Behaviour/p1/s7"
+   ],
+   "why": "the page ran long; the call and the meeting of two males are shown"
+  },
+  {
+   "say": "The book of 1840–44 gives the eggs’ measure as “an inch and a quarter, by seven and a half-eighths”.",
+   "on": [
+    "size3"
+   ],
+   "why": "hard to read for a child of ten, and the book’s words give no figure to convert; the book’s count and colour of the eggs are shown"
+  },
+  {
+   "say": "The book of 1840–44 found its nest on a 28th of June, near the Wabash river.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a day and a river that tell a child little; the river stands under “About this map”"
+  },
+  {
+   "say": "When ice covers the fresh waters, the book of 1840–44 has the bird search bays and estuaries for shrimps and fry.",
+   "on": [
+    "range9"
+   ],
+   "why": "the bays stand in Habitat; the food is said in the book’s own list"
+  },
+  {
+   "say": "The book of 1840–44 says that on a swift stream the birds keep to the eddies along the shores.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "the page ran long; the dislike of swift streams is shown"
+  },
+  {
+   "say": "The book of 1840–44 opens with the little birds going among tall rushes and water grasses at the edge of a marsh.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a scene more than a fact; the article’s line on wetlands says where it lives"
+  },
+  {
+   "say": "The nearest living relatives of the grebes are flamingos.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "true of the whole family, not of this species"
+  },
+  {
+   "say": "It also breeds in wetlands that people made or restored, and may be found higher up while it migrates.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "When it breeds it keeps to plants standing in water close to open water; in winter mostly to open water.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat has the wetland and the still water"
+  },
+  {
+   "say": "It can be mistaken for the least grebe, a much smaller bird with a thinner bill, and by a beginner for a duck.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ],
+   "why": "about telling birds apart; it needs other birds explained"
+  },
+  {
+   "say": "Its brown colour hides it in the marshes.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "People describe it as shy, for all its diving.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "the page ran long; the nickname from the same sentence is shown"
+  },
+  {
+   "say": "Two males at the edge of a territory face each other with bills and heads turned up, turn away and call, then turn round again to look at each other.",
+   "on": [
+    "wp:Behaviour/p1/s8",
+    "wp:Behaviour/p1/s9",
+    "wp:Behaviour/p1/s10",
+    "wp:Behaviour/p1/s11"
+   ],
+   "why": "the page ran long; a row of moves that is hard to picture without seeing it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the slow dive is taken as what the bird is known for. The article ties one nickname to the diving, and that stands under Its names. The book’s “Water-witches” is told as the book’s word and without a reason, for the book gives none.",
+  "The depth of a dive: the article’s sentence gives a figure in feet with its metric figure in brackets, hedged before and after. The page shows the metric figure; “about” and “or less” stand in the name over it, because the two numbers and both hedges do not fit into a figure’s own words.",
+  "The wingspan: Wikipedia’s 45–62 cm stands alone. Wikidata’s 54 cm (its source is an address of New York State’s conservation department) lies inside it and is not shown. The card prints 41, which lies below the article’s span; a page shows only the card’s nest.",
+  "The weight: Wikipedia’s 253–568 g stands alone. Wikidata has 522 g for a grown male and 358 g for a grown female, from a paper on birds’ body sizes; both lie inside the article’s span and are not shown. The article finds no difference between the sexes; the page does not repeat that, since Wikidata’s two weights differ. Wikidata’s third mass, 20.5 g, is marked as a weight at birth and is not shown.",
+  "The clutch: Wikipedia has three to ten eggs; the one nest of the book of 1840–44 held five, which lies inside. Wikidata’s “litter size” is 5.3, a number with a fraction and by its look a mean: not shown.",
+  "The sentence with the clutch begins with the word for the whole family, not with this bird’s name. It stands in the article’s part on this bird’s breeding and is taken as said of this bird.",
+  "The nest: the article has it resting on the water, the card calls it a platform, and the one nest of the book of 1840–44 stood on the muddy shore of a pond, a few feet from the water. Each is shown as what it is.",
+  "The eggs’ colour: bluish white in the article, a light greenish-white in the book. Both are shown.",
+  "The call: the article calls it unique and, in its next sentence, like the yellow-billed cuckoo’s. The page says loud and like the cuckoo’s, and shows the call in the article’s own letters.",
+  "The map, the United States: the book’s words are “almost every part of the United States, at one season or other”. By the ruling of 7 Dec 2026 for an old book’s United States, the main part is filled, whole, without Alaska and Hawaii; the legend’s word is “Lives”, since the book names no one season. The article has the bird breed all through the United States. A sentence’s fill of the main part would paint over the whole of the book’s fill, which the generator refuses. A fill of the set’s whole United States would add nothing but Alaska and Hawaii, which the sentence does not name by themselves and of which the article names Hawaii only for visits now and then: not made. The land keeps the book’s “Lives” (ruling B), and the line under the map says so.",
+  "The map, the whole year: one sentence of the article names four regions as lands where the bird is most often found the whole year: South America, the Caribbean, Central America and North America. A first form of the map filled the first three as “All year” for it (the set’s North America holds the book’s fills, and the generator refuses a sentence’s fill that paints over them). The second reader took the words on how common the bird is for a hedge and would not have the fill; a land named with a hedge is not filled. So no land is marked “All year”. The line stays on the page, and the line under the map says that the map does not mark it. Of the set’s North America, Alaska, Greenland, Bermuda and Saint Pierre and Miquelon stay plain: no sentence names them for the bird, and the line under the map says that only the lands in the legend are filled.",
+  "The map, Canada: the sentence on breeding names the south-central part of Canada, a part the map’s set does not have. By the rule a part fills the land whole (clause “part”), so Canada is filled as “Breeds”. The writer weighed leaving it plain as a part that is small beside the land, and filled it: the whole land is the rule’s first answer, and another sentence of the article has the bird, in the summer breeding season, most common in the centre, the north and the north-east of Canada. The generator does not refuse the fill: New Brunswick and Nova Scotia keep the book’s “Lives” on top of it. A first form of the map filled the set’s region “Northern Canada” for that other sentence; the second reader took its wording for a hedge about numbers, and the fill was dropped; the sentence is not used on the page. The writer is not sure of the whole land: the fill paints the far north and Newfoundland and Labrador. The line under the map names the part that the sentence names.",
+  "The map, Labrador and Newfoundland: the book’s writer did not meet with the bird there. That does not say the bird is missing: nothing is filled for the book’s words and nothing is taken out. The set has the two as one province, which is painted with Canada for the article’s sentence; the line under the map says so.",
+  "The map, lands the bird only visits: Europe and Hawaii (appearances now and then), the United Kingdom (a count of sightings), England (one bird) and the Galapagos Islands (a visit on record). None is filled for itself: each is named with a hedge or for single birds; had a land of Europe been filled, it would have been its main part (map question 1). The sentences are not used on the page. The set’s South America holds the Galapagos Islands and the Falkland Islands; they are painted with it, and no “not here” can take them out, since no book fills them.",
+  "The map, South America, Central America, the Caribbean: filled as “Breeds” for the sentence on breeding. It names Central America and the Caribbean outright (clause “named”; the set’s Central America holds Mexico) and the temperate part of South America (clause “part”: the continent is filled whole). No ruled row speaks of a part of South America named by the continent, so the guide’s rule is followed; the temperate part is not small beside the continent, and the sentence on the whole year names the continent without a part. The line under the map says which part the sentence names.",
+  "The map, the Wabash: the book’s one nest was found near that river, above Vincennes: a river and a town, not drawn. The place lies inside the filled United States. The book’s “in the east and north-west in spring and summer” are directions and are not drawn either.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; its four sentences on the lists of single states are named in status_read. One line of Conservation says, with the article, that the numbers worldwide are believed to be growing as of 2021.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number; the article has the bird migrate at night.",
+  "The names: the book’s “Pied-billed Dobchick” is told as the book’s, without a reason. The line on Podilymbus gives two of the meanings that the article’s sentence strings together; what the sentence says of the second word of the name is left out.",
+  "The readings: the first form of the map showed a row of seven words of the article in its legend, for the place that the second reader then doubted. The record of that first reading keeps its line, and the checker names it as a row of the article’s words that the page no longer shows. The spec cannot mend that without showing those words again; it is said in the hand-back.",
+  "Length: 55 statements and about 1,040 words on the face, a little above the guides’ aim; the map with its legend and its lines takes about 240 of them, the fixed lines of the status about 45. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the lists of two states of the United States, not the Red List; no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the lists of two states of the United States, not the Red List; no year"
+  },
+  {
+   "on": "wp:Status/p1/s5",
+   "why": "the list of one state of the United States, not the Red List; no year"
+  },
+  {
+   "on": "wp:Status/p1/s6",
+   "why": "says that the bird is gone from one state of the United States; not a Red List status, and no year"
+  }
+ ]
+}

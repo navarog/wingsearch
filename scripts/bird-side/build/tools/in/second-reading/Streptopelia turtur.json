@@ -1,0 +1,102 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals with the hyphen (THE TURTLE-DOVE.); second line in capitals and small capitals as type style (TÚRTUR COMMÚNIS, large T only), acute accents over both U present, comma, then Selby. in ordinary type.",
+   "words": "THE TURTLE-DOVE. Túrtur commúnis, Selby."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Turtle-Dove is only a summer-visitor to the British Islands, arriving in the southern districts about the end of April or early in May, according to the nature of the season."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "A faint speck shows over the u of 'distributed'; read as a speck on the paper and not an accent, but named here.",
+   "words": "The Turtle-Dove has been obtained at Quickiock in Lapland, but it is rare to the north of the Baltic, though generally distributed throughout the rest of Europe, and especially abundant in the south at the periods of migration."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "At that time it is also plentiful in Asia Minor, Palestine and Persia, and has been obtained as far east as Yarkand."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "T. isabellinus is in italics (type style); a small speck sits on top of the d of 'bird', not a letter or accent.",
+   "words": "Our bird occurs in Madeira and its islets, the Canaries, and Northern Africa; even breeding in Egypt, though there the more abundant species is T. isabellinus."
+  },
+  "range7-1": {
+   "same": true,
+   "note": "Degree sign after 12 and full stops after lat and N present.",
+   "words": "Its migrations extend to about lat. 12° N. in the Red Sea, and to the highlands of Abyssinia."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Colon after 'bush', brackets and both initials with full stops present.",
+   "words": "The nest, very slightly constructed of slender twigs, is usually at no great height from the ground, on the branches of a tree or a thick bush: sometimes an old nest of a Rook is utilized (H. S. Davenport)."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'measurements' is divided at the line end; raised decimal points in 1·2 and ·9 (no figure before the second), in print and in the words.",
+   "words": "The 2 eggs, laid late in May or early in June, are of a somewhat creamy-white and rather pointed at one end: measurements 1·2 by ·9 in."
+  },
+  "nest5-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "are sometimes reared in",
+     "picture_has": "are sometimes. reared in (a small dot low after 'sometimes' at the line end)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. At the very end of the second line, close after 'sometimes', the picture shows a small dot at the foot of the line, like a full stop. A like dot stands at three other line ends of the same printed page (see look1-1 and food1-1), always at the right-hand edge of the type, so it is most likely a mark of the press (a risen space) and not a point of the text, and a full stop makes no sense there; but it cannot be read for certain, so it is reported and not passed. 'incubation' is divided at the line end. All letters and the other points agree.",
+   "words": "The parents take turns in the task of incubation, which lasts about a fortnight, and two broods are sometimes reared in the season.",
+   "then": "kept: enlarged to 300 %, the mark after “sometimes” is a faint grey dot at the right-hand edge of the type, lighter than the ink of the letters; a like dot stands at other line ends of this page (after “members”, “rump”, “feathers”); it is a mark of the press or of the scan and no point of the text, and the first reading stands"
+  },
+  "food1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "like other members of the family",
+     "picture_has": "like other members. of the family (a small dot low after 'members' at the line end)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. At the very end of the second line, close after 'members', the picture shows a small dot at the foot of the line, like a full stop. A like dot stands at three other line ends of the same printed page (see look1-1 and nest5-1), always at the right-hand edge of the type, so it is most likely a mark of the press (a risen space) and not a point of the text, and a full stop makes no sense there; but it cannot be read for certain, so it is reported and not passed. All letters and the other points agree.",
+   "words": "The Turtle-Dove is partial to grain, pulse, and seeds, including those of numerous weeds; like other members of the family, it drinks regularly.",
+   "then": "kept: enlarged to 300 %, the mark after “members” is a faint grey dot at the right-hand edge of the type, lighter than the ink of the letters; a like dot stands at other line ends of this page (after “sometimes”, “rump”, “feathers”); it is a mark of the press or of the scan and no point of the text, and the first reading stands"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "coo is in italics (type style); the comma after it stands at the line end.",
+   "words": "Its flight is rapid, and, when amongst trees, remarkably tortuous; the note is a low plaintive coo, uttered more especially by the cock bird."
+  },
+  "look1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "wing-coverts, rump and flanks",
+     "picture_has": "wing-coverts, rump. and flanks (a small dot after 'rump' at the line end)",
+     "class": "punctuation"
+    },
+    {
+     "words_have": "black feathers tipped with white",
+     "picture_has": "black feathers. tipped with white (a small dot low after 'feathers' at the line end)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. At the very end of the first line, close after 'rump', and at the very end of the second line, close after 'feathers', the picture shows a small dot like a full stop. Like dots stand at two other line ends of the same printed page (see food1-1 and nest5-1), always at the right-hand edge of the type, so they are most likely marks of the press (risen spaces) and not points of the text, and a full stop makes no sense in either place; but they cannot be read for certain, so they are reported and not passed. All letters and the other points agree.",
+   "words": "The adult male has the head, nape, outer wing-coverts, rump and flanks bluish-ash; a conspicuous patch of black feathers tipped with white on each side of the neck; feathers of the mantle chiefly cinnamon-brown with dark centres; tail-feathers broadly tipped with white; throat and breast pale vinaceous; belly and under tail-coverts white.",
+   "then": "kept: enlarged to 300 %, the marks after “rump” and after “feathers” are faint grey dots at the right-hand edge of the type, lighter than the ink of the letters; like dots stand at other line ends of this page (after “sometimes”, “members”); they are marks of the press or of the scan and no points of the text, and the first reading stands"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised decimal points in 11·25 and 6·8 in print and in the words; no 'in.' after 11·25 in print or in the words.",
+   "words": "Length 11·25; wing 6·8 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised decimal points in 11·25 and 6·8 in print and in the words; no 'in.' after 11·25 in print or in the words.",
+   "words": "Length 11·25; wing 6·8 in."
+  }
+ }
+}

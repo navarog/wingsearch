@@ -1,0 +1,92 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals on two lines: ANAS GIBBERIFRONS. / (WOOD-TEAL.) with the full stops and the hyphen as given.",
+   "words": "ANAS GIBBERIFRONS. (WOOD-TEAL.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Adult male."
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Irides dark brown; bill pale brown, yellowish white towards the base of lower mandible; feet pale brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Adult male."
+  },
+  "size2-2": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (25·5, 1·5, 1·75, 1·25, 1·25). The figure 4 in 'tail 4;' has a cross-stroke that runs out to the right and at this size looks a little like a point after the figure; I read it as part of the figure, not as a mark.",
+   "words": "Length 17 inches; extent of wings 25·5; wing, from flexure, 8; tail 4; bill, along the ridge 1·5, along the edge of lower mandible 1·75; tarsus 1·25; middle toe and claw 1·25."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Adult male."
+  },
+  "number1-2": {
+   "same": true,
+   "words": "Length 17 inches"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Set in italics at the head of the paragraph, with its full stop.",
+   "words": "Female."
+  },
+  "number2-2": {
+   "same": true,
+   "note": "Raised point in 15·5.",
+   "words": "Length 15·5 inches"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "I observed that on being disturbed from the marsh where they were apparently feeding they rose high in the air, and came down suddenly into the creek with a rapid, oblique, and rather awkward flight."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is comparatively plentiful in some of the sulphur-springs at Ohinemutu, and was so formerly at Rotomahana, where, as Captain Mair informs me, he once killed as many as eleven at a single shot on the water."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It sometimes swims in pairs, but usually associates in small flocks of a dozen or more."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The stomach of one I dissected contained numerous particles of gravel and comminuted vegetable matter."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Although of rare occurrence in most parts of New Zealand, the species has a wide geographical distribution, examples having been recorded from Timor, Flores, Celebes, Northern Australia, South Australia, and New Caledonia."
+  },
+  "fem1-1": {
+   "same": true,
+   "note": "Raised points in 15·5, 23·5, 7·5 and 3·5; 'Female.' in italics.",
+   "words": "Female. Somewhat smaller than the male, and with the tints of the plumage paler. In other respects the sexes are precisely alike. Length 15·5 inches; extent of wings 23·5; wing, from flexure, 7·5; tail 3·5."
+  },
+  "mark1-1": {
+   "same": true,
+   "words": "It is easily distinguished from all the other species by the conspicuous white bar on the wings."
+  },
+  "form1-1": {
+   "same": true,
+   "note": "The word 'contour' is in italics in the print (type style only).",
+   "words": "Its form is remarkably slender and graceful, the contour of the body being almost as elongate as that of a Gannet."
+  },
+  "first1-1": {
+   "same": true,
+   "note": "The print opens the chapter 'I OBTAINED' with OBTAINED in small capitals as type style; the words have 'I obtained'. Not counted as a difference.",
+   "words": "I obtained my first specimens of this somewhat rare Duck (in 1866) on the Oroua stream, near its junction with the Manawatu, in the Province of Wellington."
+  },
+  "native1-1": {
+   "same": true,
+   "note": "'Native names.' in italics, followed by a long dash.",
+   "words": "Native names.—Tete, Tete-moroiti, and Pohoriki."
+  }
+ }
+}

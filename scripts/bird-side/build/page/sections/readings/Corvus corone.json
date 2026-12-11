@@ -1,0 +1,888 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus corone",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are black, with a sheen of green or purple. Black, too, are its bill, its legs and its feet.",
+   "key_sha256": "94446c016b3f8f3ddf7f777327090e066c0741704f9b3c2dfee32c221beb1981",
+   "note": "The line matches 'black with a […]' and 'The bill, legs […]'. It only leaves out the comparison with the rook.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book finds the saying “Black as a Crow” very descriptive of it.",
+   "key_sha256": "ad9099efec713dcad2702f47f58e4599cd642df7d1963a91b882a16b088d45c5",
+   "note": "Gould's The Birds of Great Britain, 1873, a book as the line says, has '“Black as a Crow” is very descriptive of this well-known British bird'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: about 48–52 cm",
+   "key_sha256": "4e6f6877fd5d4a3db4ade0474171a7791a20062b13743ba476c36698f1114de6",
+   "note": "'around 48–52 […]': the line keeps the hedge as 'about', with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 84–100 cm",
+   "key_sha256": "4b6691a985d7b1264917aa54d76335b290c225e644f8c924423cf9b6244d805c",
+   "note": "'has a wingspan […]': 'wings, spread' fairly names the wingspan, and the figure is the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hooded crow, once counted as a subspecies, stands today as a separate species. The carrion crow’s black plumage tells the two apart.",
+   "key_sha256": "67edf1af6ad56cdd8cd6b11020b25334f0768d0ec44c7b4ea0bb754b09172f97",
+   "note": "'formerly regarded as […]' carry both sentences.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 400–600 g",
+   "key_sha256": "10a4463731a2accf65e6f9c7b5119f98c089fcf117a51c34e03bcdc2bf99cfcb",
+   "note": "'weighs 400–600 g': the line gives the same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives the total length as 17½ inches.",
+   "key_sha256": "2fb946c1fd68cf77357508b56f94d6b8e8a57af896efddc593436f736dea2154",
+   "note": "Gould's 1873 book has 'Total length 17½ inches'.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young crow can be told by its blue eyes and brownish feathers. Both darken with age, to brown and to black.",
+   "key_sha256": "b65179e8d9b74af15fa25c2e084207f90a473bea0ee903372dbd5111095bdfda",
+   "note": "'brownish plumage and […]': the line keeps the source's pairing in respective order, eyes to brown and feathers to black.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats carrion of every kind, and much besides: earthworms, insects, seeds, nuts, fruit, grain, fish, amphibians, small mammals, scraps of people’s food, and eggs that it steals.",
+   "key_sha256": "0f7409665e870752610b84cb8196c8142660a1d0e422f79ccd38829acaaf88d5",
+   "note": "The list matches 'carrion of all kinds... insects, earthworms... grain, fruits, seeds […]'. Leaving out 'other invertebrates' is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crows hunt as well. Now and then several work together to make a kill, and at times they are seen catching ducklings.",
+   "key_sha256": "2fa2e3dc6c44b1f32f027ebb210ef38a627a9375390042ac6877b4eaf3dd73b8",
+   "note": "'actively hunt and […]': the hedges 'occasionally' and 'sometimes' are kept as 'now and then' and 'at times'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it will readily attack a stranded sheep, or peck a leveret or a Grouse to death.",
+   "key_sha256": "abfaeec1729bd76c94b7d2826a1bdbddf650b4c92ffac85e19392507afcf703b",
+   "note": "The ground is Gould's The Birds of Great Britain, 1873, and it says the Crow \"will readily attack a stranded sheep or peck to death a leveret or a Grouse\". Source kind, year and wording all match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18–20 days",
+   "key_sha256": "79f17d46eaf8a6af91880bd12d309e8e8707601f89f6e2532929ef13a371343c",
+   "note": "The ground says the eggs \"are incubated […]\". The figure, unit, span and name all match.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bulky pile of sticks. Usually it is set in a tall tree; a cliff ledge, an old building or a pylon may serve too.",
+   "key_sha256": "19653fb83aa99685729ec3392661acec8b18d644fc410a1d08884e4243e67a5e",
+   "note": "The ground says \"bulky stick nest […]\". The line keeps both \"usually\" and \"may\".",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are blue or greenish, speckled with brown. Only the female sits on them, and the male feeds her.",
+   "key_sha256": "4122b348a38d0d839fdf10f64301826355e6d427bd6b70cb3bedffe6e5514392",
+   "note": "The ground says \"brown-speckled blue […]\". The line only leaves out the clutch size and the days.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "help1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not uncommonly a young crow of the year before stays on, finds food and helps its parents to feed the new chicks.",
+   "key_sha256": "ddf447bd69df4cfebe7a303bc894c4b6acc09f784d643d7664e6565108d9f22d",
+   "note": "The ground says \"Not uncommonly, offspring […]\" and that it \"looks for […]\". The hedge is kept and nothing is added.",
+   "rests_on": [
+    "wp:Nesting/p2/s1",
+    "wp:Nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy bird. From a vantage point, a building or a treetop for instance, it calls three or four times quickly, then pauses a little.",
+   "key_sha256": "7e7afcc062fc6504dbf78762e33561d6a12f10e088ea1d17ebd401bb4465061a",
+   "note": "The ground says the bird \"is noisy, perching […]\". The line matches this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its voice sets it apart from the rook best. The crow croaks a guttural kraa, deeper and slightly vibrant; the rook’s kaaa is high-pitched.",
+   "key_sha256": "85235d1d5765d6916c6333fe73ec56b9aa8cbe7cc2026afd51f7c96fc554a982",
+   "note": "The ground says only \"The most distinctive […]\" and does not say it is what best sets the crow apart from the rook. The comparison of kraa with kaaa itself is faithful.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book has the bird very general only in its southern parts. Ireland and Denmark are filled, though it has the bird much less frequently seen in Ireland and, after Temminck, rare in Denmark.",
+   "key_sha256": "464464546d3200aeb35faa7224613113d3d1b1e195cb3e592b3eda31cc273003",
+   "note": "The legend fills England, Scotland, Ireland, Northern Ireland and Denmark (main part). The book has the bird \"very general in ... the southern parts of Scotland\", \"much less frequently seen\" in Ireland and, \"according to Temminck ... rare in Denmark\", so the line reports the map and the book correctly.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a native of the eastern Palearctic and of western Europe.",
+   "key_sha256": "1275f227b29b406d5e4680b54014ef6ef066d1000004be49653fa6109d040437",
+   "note": "The ground says the bird is \"native to western […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in Japan as well, in mountains, forests and cities.",
+   "key_sha256": "052c00b8462b0f05c3d5b034182ce1217004186c45f9085506f133ddfc9162cf",
+   "note": "The ground says the bird \"is also found […]\".",
+   "rests_on": [
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can often be found close to people: in cities, on farmland and moors, in woodland and on sea cliffs.",
+   "key_sha256": "6fbb421dc8a74f0e99aecc723eeb52a60e881780c36843adc224e43ed89fd711",
+   "note": "The grounds say 'can often be […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has few natural predators. Yet powerful birds of prey readily hunt it, the golden eagle and the peregrine falcon among them.",
+   "key_sha256": "78f2bdc586b90ce792664d89e2aebaef3fc370056a8364ae9fb5ee363643a1a9",
+   "note": "The grounds say 'have few natural […]'. The line names two of these birds as examples.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A carrion crow can tell numbers apart up to 30, switch flexibly from one rule to another, and recognise faces, both people’s and crows’.",
+   "key_sha256": "f3e6ec702287bb2340bf0fe34b9cc92c97c5ee0a5457edf378c3b480bf348baa",
+   "note": "The grounds say 'discriminate between numbers […]'. The line matches.",
+   "rests_on": [
+    "wp:Intelligence/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lord Hill told the writer of an 1873 book that at Hawkstone the crows often took mussels from the lake-side, flew up with them and dropped them on the hard road, never on the grass.",
+   "key_sha256": "592b3ea08c57e39897b07e893d288f82a07819ed511a677dcf81ed63b92aa1b4",
+   "note": "Gould's 1873 book says Lord Hill 'tells me that, at Hawkstone, the Crows frequently take the mussels from the lake-side, mount with them into the air, and drop them on the hard road, never on the grass'. 'Often' fairly renders 'frequently'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Carrion and hooded crows were found to be genetically identical, but for less than 0.28% of the genome. The hooded crow does not express that small portion, and so its torso has the lighter plumage.",
+   "key_sha256": "a37c707fb739641955c82824b9ec786b886e84c513a2c13d69df4378aff28fc2",
+   "note": "The grounds say the two were identical 'both in […]%)'. 'Genetically identical, but for less than 0.28% of the genome' can be read as a difference in the DNA itself, when the source places the difference only in expression.",
+   "rests_on": [
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name, Corvus corone, is the original one: Carl Linnaeus described the species in 1758, in the tenth edition of his Systema Naturae.",
+   "key_sha256": "378c70ed05115c267cfaeaa1b8448065b753934da17d1798ca20db0685f5a4b0",
+   "note": "The grounds say 'originally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Corvus is Latin for “raven”. Corone comes from a Greek word for “crow”.",
+   "key_sha256": "dff8663a91d4d23c695d744baabc7efd482fa981a092a9bef1779e88ef04a523",
+   "note": "The grounds say 'derived from the […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a rat for “small mammals”.",
+   "key_sha256": "303cb9027f1b173692fdd22d098e03f0284eadeb6ad07045dca7c0a6157d8427",
+   "note": "The beetle picture and the rat picture are both judged 'stand-in' for 'insects' and 'small mammals'. The line says only that they stand for these words, which claims no more than that.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “entirely absent from the Orkneys and Shetlands”, and the map does not draw it: the book says the bird appears to be entirely absent from these islands.",
+   "key_sha256": "e03e6f83889a962a555658aa7b81b8efd67f6ba3e97112f836587863df475f34",
+   "note": "The book says 'it appears to be entirely absent from the Orkneys and Shetlands'. The line keeps the hedge 'appears'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “found in all the middle, southern, and western countries”, and the map does not draw it: a wide stretch of the continent of Europe, told by three directions; the words name no single country.",
+   "key_sha256": "8e0bc7ee99b5612c2129a7c9623807827ea856c4ec8668c4431b9ffe766685ea",
+   "note": "The book says 'On the continent of Europe the Crow is found in all the middle, southern, and western countries'. These words are three directions and name no single country.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “entirely absent from Sweden and Norway”, and the map does not draw it: according to Temminck, whom the book cites, the bird is entirely absent from both lands.",
+   "key_sha256": "09c025b422542a5d513f60cffbf4d30289d744a4aa7d525864dba77040d0f365",
+   "note": "The book reads \"according to Temminck it is entirely absent from Sweden and Norway\". The line reports this and its attribution faithfully.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “It occurs in Algeria”, and the map does not draw it: a land of Africa, which the book gives in these few words; the map keeps the words and fills nothing for them.",
+   "key_sha256": "53cc38b62e806f2bcb64bde1b39b17f6e87bf94e6b24bb89dc84e4c6a7dbdb96",
+   "note": "The book plainly says \"It occurs in Algeria\", which is a place where the bird is said to be. Calling it \"a land of Africa\" given \"in these few words\" hints the words cannot carry a fill, which the grounds do not support. The rest of the line is accurate.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “I am not aware of its having been found in South Africa”, and the map does not draw it: the book’s writer says he is not aware of the bird having been found there.",
+   "key_sha256": "634c0c2461ab864ef12b973a1e861885807049d80cda6c0926eb244f2efdcc7e",
+   "note": "The book reads \"I am not aware of its having been found in South Africa\". The line restates the writer's own hedge correctly.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it does not occur in Palestine”, and the map does not draw it: Mr. Tristram, as the book reports, states that the bird does not occur there.",
+   "key_sha256": "71eaab0294d447ca6da2e99506fa51d79e007fed94382d19b5934ae483af8898",
+   "note": "The book reads \"Mr. Tristram states that it does not occur in Palestine\". The line keeps the attribution to Tristram.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “included it in the birds of India on the authority of Dr. Adams”, and the map does not draw it: a listing that the book passes on: Mr. Jerdon included the bird on the authority of another man, Dr. Adams.",
+   "key_sha256": "b5bb35d903161babe59dc5286c26d201064dbfe868e80b402c56c70828649c8d",
+   "note": "The book reads \"Mr. Jerdon has included it in the birds of India on the authority of Dr. Adams\". The line says exactly this.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “secured one of two examples seen by him on Naochow, a small island lying off the right of the peninsula of Luichow, in China”, and the map does not draw it: a record of two birds on one small island: Mr. Swinhoe saw two examples on Naochow, off a peninsula of China, and secured one.",
+   "key_sha256": "d3572123ac4844c7f3fbba0525763dd1dcc104346bfe5741f10dfbe6248a6c03",
+   "note": "The book reads \"Mr. Swinhoe secured one of two examples seen by him on Naochow, a small island lying off ... the peninsula of Luichow, in China\". The line matches.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills England, Scotland, Ireland with Northern Ireland, Denmark (its main part) and, for the book’s “Cashmere”, Jammu and Kashmir; from sentences of Wikipedia’s, Western Europe and Japan. Not drawn for the book are its “all the middle, southern, and western countries” of the continent of Europe, words that name no single country; nor the Orkneys and Shetlands by themselves, from which it says the bird appears to be entirely absent; nor Sweden, Norway and Palestine, where it cites others that the bird is absent; nor South Africa, where its writer was not aware of its having been found; nor India, for which it gives a listing that one man made on another’s authority; nor China, of which it names one small island, where two examples were seen. Algeria, where the book says the bird occurs, is not filled: it is a land of Africa, and the lines below give the bird no land of Africa. The eastern Palearctic, named in the first of them, is not drawn: the words name no single land.",
+   "key_sha256": "e37cb2b146d98a1ff58ff7c6c308dec4e2ba80250f147f7d3e4ddaa74d73188f",
+   "note": "The filled and unfilled areas match the map's words and the reasons match the book. The book's Ireland, Denmark (\"is rare in\"), Cashmere, Orkneys and Shetlands (\"appears to be entirely absent\"), Sweden, Norway, Palestine, South Africa, India and China are all reported faithfully. Algeria is correctly said to be unfilled, and the Wikipedia lines indeed name no land of Africa.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "habitat1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very general in England and the southern parts of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "64c43bf952ed96b5920b9713b6689d2a13a7a0bdd488e81a5b8d0af354b5075f",
+   "note": "The book's \"very general in England\" says the bird is found there, so the area is filled under Lives.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very general in England and the southern parts of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bfc1942969f06dfd86c9f6553b48f5571f4dc6105c6b86d57e75c5941ad89056",
+   "note": "The book's \"very general in ... the southern parts of Scotland\" says the bird is found there. The book means only part of Scotland (the middle and north are \"very uncommon\"), which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Ireland it is much less frequently seen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "77401b25b462879dd8391f330b8916415fd955c26bce04ec78604f00e5c69cf6",
+   "note": "The book's \"in Ireland it is much less frequently seen than with us\" still says the bird is found there. The book's Ireland is the island, of which the country is part.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Ireland it is much less frequently seen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5f37e8ba68d4747df9105b70a4ef9299107ad644d43e3347ba4cfdf7b82c9167",
+   "note": "The book says \"in Ireland it is much less frequently seen than with us\". It does say the bird is found there, but in 1873 \"Ireland\" meant the whole island, not the area \"Northern Ireland\", and the words do not show that the bird is found in that part in particular.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “is rare in Denmark”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aa80ff7765f8f831483911d45af096d6ab5733070f8b189bfb0929f237656970",
+   "note": "\"according to Temminck it ... is rare in Denmark\": the book says the bird is found in Denmark, if rarely, and does not call it a straggler or missing there. That fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Jammu and Kashmir” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is common in Cashmere”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d13f46cc915a1ad648d84e13fd9e733fc477b5e5649c5d9dbc8cefdc52719641",
+   "note": "\"Dr. Adams, who also states that it is common in Cashmere\": Cashmere is an older spelling of Kashmir, and the book says the bird is found there. But the area \"Jammu and Kashmir\" also holds Jammu, which the book's words neither cover nor set apart, so it is unclear whether they carry the whole area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "37d467f64a8b8a61d74fc869aa94e5405a5c8bee5dfa85f5b85a9653454c5e4b",
+   "note": "\"native to western […]\" names western Europe as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "61ed4622b3d6a19cff6de946e64200843a6dea99e31b5f894a05c7fb280cf54b",
+   "note": "\"The carrion crow […]\" names Japan as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black as a crow",
+   "key_sha256": "4775cd60941723599b1608cf06f5ea4705460a49935047f6f650e9ef42e8a967",
+   "note": "The title rests on the 1873 book's \"'Black as a Crow' is very descriptive of this well-known British bird\" and on the article's \"The plumage of […]\". It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ddf5b1f7634c894b94ae7656173113ecc597ea5f2e188c6306f5f54f794cc655",
+   "note": "Under the title stand the weight (400–600 g), the length of 17½ inches and the brownish plumage and […] of the young. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "number1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c4d2a13d6fae00a4d2581e9cf44d0c9bed54e310f78bd705d141ea8c562f440f",
+   "note": "\"The three or […]\": the figure is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "fb89ea5a8255132d6128c36e25091eb95fb32ab176d695bed807773152fd4515",
+   "note": "The quotation \"usually four or five in number\" comes from John Gould, The Birds of Great Britain, 1873, which is a book of that year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9ec30fa740a365fea9c0a6bf42a2ef60b7069b259a4f1ae6347f8edd496f0f31",
+   "note": "What stands under the title is behaviour (\"noisy, perching on […]\") and voice (\"The most distinctive […]\", the kraa against the rook's kaaa). The title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "7e5ada6cd9880d36f4ed4bc9be9c25fa717b9f27af90986f67adc6e3f7e66cea",
+   "note": "Everything under the title is about range and habitat. That covers Gould's 1873 distribution, with its rarities and absences, Wikipedia's \"native to western […]\", \"found in… Japan\", and \"cities, moors, woodland […]\"; a plain title of this kind claims no more than these.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "habitat1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and predators",
+   "key_sha256": "f7a44a62ed51015a0ff9a72f71c6f47bde7833da1695d452c45412efb1d6f845",
+   "note": "Under the title stand the Red List status \"least concern\" with Wikidata's reference and the predator sentence (\"few natural predators […]… readily hunt them\"). It fits both parts.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "What marks it most is its voice. The crow croaks a guttural kraa, deeper and slightly vibrant; the rook’s kaaa is high-pitched.",
+   "key_sha256": "e7a8e40a8067eb7bcc1ac88c0a665819aa976d2ba5d39df52612d073f807e552",
+   "note": "The grounds say \"The most distinctive […]\" and set the crow's \"guttural […]\" against the rook's \"high-pitched kaaa\". The line keeps both.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book has the bird very general only in its southern parts. Ireland and Denmark are filled, though it has the bird much less frequently seen in Ireland and, after Temminck, rare in Denmark.",
+   "key_sha256": "a055e4710d0faa1bb2a056610782fe875e5b1248634001709ca7feafede46acc",
+   "note": "The legend fills Scotland whole from \"very general in England and the southern parts of Scotland\". It fills Ireland from \"much less frequently seen\" and Denmark from \"according to Temminck … is rare in Denmark\"; the line reports all three rightly.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Carrion and hooded crows were found to be genetically identical, except that the hooded crow does not express a small portion of the genome, less than 0.28%. That gives its torso the lighter plumage.",
+   "key_sha256": "ff3768638ac2ba0370c6525fbf8686b2ea08696e926bb05b817c477445959fe7",
+   "note": "The sentence says the two were \"genetically identical\" except for \"the […]\". The line keeps the figure and the hedge \"<\".",
+   "rests_on": [
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “It occurs in Algeria”, and the map does not draw it: the book does say that the bird occurs there; the map leaves this land of Africa unfilled all the same, and keeps the book’s words here.",
+   "key_sha256": "3d2bd4d3e1f6a43cfdc8cf155e5b43f57b99ecbfaea77b455451d3aeeaf3d929",
+   "note": "The book says \"It occurs in Algeria\", and the map lists it among the things \"Named in the book, not drawn\". The note says just that.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it is common in Cashmere”, and the map does not draw it: the book does give Dr. Adams’s statement that the bird is common there; the map fills no area for the name Cashmere all the same, and keeps the book’s words here.",
+   "key_sha256": "f0d11369d6849afdb186bc87c7d7338f0b82bc90934cc969f42b8494665058de",
+   "note": "The book names Dr. Adams, \"who also states that it is common in Cashmere\", and the map lists Cashmere as not drawn. The note matches.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills England, Scotland, Ireland and Denmark (its main part); from sentences of Wikipedia’s, Western Europe and Japan. Not drawn for the book are its “all the middle, southern, and western countries” of the continent of Europe, words that name no single country; nor the Orkneys and Shetlands by themselves, from which it says the bird appears to be entirely absent; nor Sweden, Norway and Palestine, where it cites others that the bird is absent; nor South Africa, where its writer was not aware of its having been found; nor India, for which it gives a listing that one man made on another’s authority; nor Cashmere, where that authority states the bird to be common; nor China, of which it names one small island, where two examples were seen. Algeria, where the book says the bird occurs, is not filled: it is a land of Africa, and the lines below give the bird no land of Africa. The eastern Palearctic, named in the first of them, is not drawn: the words name no single land.",
+   "key_sha256": "8c2e3bf020d3df246b977e5de85df5ae807b8284208200e031b7230df1f21cfb",
+   "note": "The filled areas and the not-drawn names match the map's words. Temminck for Sweden and Norway, Tristram for Palestine, \"one of two examples\" on Naochow and \"on the authority of Dr. Adams\" for India are all rendered correctly. The Wikipedia lines name no land of Africa, and the eastern Palearctic stands in the first of them.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "habitat1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "666efa90a3d96bcfcd24e8fb85e8b267d8c8084acc4c0cdd4030536c037f30bd",
+   "note": "Under the title stand the crow's noisy calling from a vantage point (\"three or four […]\") and its distinctive voice. Both are behaviour and voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corone",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3e387923e1fd003b86dbb48479e1144b357e7cded8519038586d8695833a80cc",
+   "note": "Under the title stand the book's distribution words, the map, and Wikipedia's \"native to western […]\", Japan and habitats. All of these are where it lives.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "habitat1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  }
+ ]
+}

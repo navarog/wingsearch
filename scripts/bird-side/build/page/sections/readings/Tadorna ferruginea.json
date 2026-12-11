@@ -1,0 +1,1218 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of this duck is orange-brown, and its head is paler. Black are its tail and its wings’ flight feathers.",
+   "key_sha256": "60b1c224049ba93f7f532483f4bbb59b4eff8bf9d166c196bca6244dbbb72014",
+   "note": "The ground says \"orange-brown body […]\". The line leaves out the white coverts, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buddhists hold the bird sacred, because its feathers have the colour of a lama’s robes.",
+   "key_sha256": "7cfc08a21698847b40b1fcc232f20248fce2edfeaa2510061705ae04a8eb4dde",
+   "note": "The ground says \"Buddhists regard the […] the line keeps that reason.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the centre and east of Asia that belief shields it somewhat.",
+   "key_sha256": "0111e94eb07be02ae4103bb140e924e9133dc204b07d5449bbecc3776180c8cc",
+   "note": "The ground says \"this gives the […]\". The line's \"somewhat\" keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male wears a narrow black collar. A female has none, and her head and neck are whitish.",
+   "key_sha256": "3e6d130e66c4f369b7f9c7efaa0738e258ad14fc623cb62d027116b40b0a7e71",
+   "note": "The grounds say the male has a head and neck […]\", and the female \"has a rather […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 58–70 cm",
+   "key_sha256": "86652d6441e2a5bb9e7bdab275c9ab12e5eb6620cee48d49c9f44f49c441b76e",
+   "note": "The ground says \"grows to a […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 110–135 cm",
+   "key_sha256": "aa1db4a34b5d554d41ef70e238fab7d9eb6c6e44872a383b8040853a78d1cf8a",
+   "note": "The ground says \"has a 110 […]\". The figure is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps mostly to open places on waters inland: lakes, reservoirs, rivers.",
+   "key_sha256": "8a8c0fc5750ddf9040be0eee512764e30b07205c962126621d207b1348b5a3f4",
+   "note": "The ground says \"mostly frequents open […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "High lakes of central Asia: 5,000 m",
+   "key_sha256": "3f0aeb1b68240913f062ed29fe478ef8f3feb50e636952f7a06673d635bad54e",
+   "note": "The ground says \"in central Asia […]\". The name and figure match the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals: water plants, grain, grasses and young shoots, and creatures without a backbone, from land and water.",
+   "key_sha256": "defeef32bdb673fd541863f79ad081cd21d2b57ae967b45cd90a0031cd754cfc",
+   "note": "The ground says \"omnivorous and feeds […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It never dives. It grazes on land, dabbles where the water is shallow, and tips itself up to reach deeper.",
+   "key_sha256": "3adb7bfe7735d568ebf1286cf63a5f6a9a92517dce7ffbf80150bfa0ca3761fd",
+   "note": "The ground says \"On land it grazes... in the water […]\". The line's \"never dives\" matches \"does not dive\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it walks like a goose and feeds like one, grazing in fields of young corn.",
+   "key_sha256": "6228357031bff130310b4fedefa05711a91a1e1701cc0bfc1fe6375321ee4b0f",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899: 'In its style of walking it resembles a Goose; and it feeds in a similar manner, grazing in fields of young corn.' The kind of source and the year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 8 eggs",
+   "key_sha256": "1304dc0f74321056d4f712be2c4b458d3f26bd04792f4a09e44f89f4bc836590",
+   "note": "'A clutch of […]': the number and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: about 4 weeks",
+   "key_sha256": "a4245ccc43e1805732f6151dc6dc8398648252f20d0220ca8b420b1a82a51f12",
+   "note": "'incubated solely by […]': the figure and the hedge match.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching to first flight: about 8 weeks",
+   "key_sha256": "8830ae603650b44e04a11ec85b07473c699a7ffe85fba92344d063e2f1cbc1bf",
+   "note": "'fledge about eight […]': the figure, the hedge and what is measured match.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is in a hole or a crack: in a tree, a cliff, a ruined building, an animal’s burrow or among sand dunes, often far from water.",
+   "key_sha256": "232d532c899530438ed095892269cf78912bccbff1b9ae766dbb7a9a169ced70",
+   "note": "'often far away […]': all sites are named and 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s8"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are creamy-white with a dull shine.",
+   "key_sha256": "d9fee8dcef40ed43253dd8d5b99e6ac46eadf49e18d84aba88c903b6966dd963",
+   "note": "'These have a […]'.",
+   "rests_on": [
+    "wp:Behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where they breed, these birds are very quarrelsome: they go for their own kind and for other species.",
+   "key_sha256": "3382b6ee8aa74e2470b87b5c670f4f4ec588d9a207397a8fe8360a2ce23943f9",
+   "note": "'In their breeding […]': 'very quarrelsome' is plainer wording of the same claim.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female above all walks up to an intruder, head down and neck stretched out, calling angrily. If it stays, she runs round her mate to stir him up. He may attack, or not.",
+   "key_sha256": "00cea87416012af68af0e07b2658d8cea14557c13c8a61ba2b36da145c325436",
+   "note": "'The female in […].' The line keeps 'in particular' as 'above all' and keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p3/s4",
+    "wp:Behaviour/p3/s5",
+    "wp:Behaviour/p3/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are thought to stay together for life.",
+   "key_sha256": "a19cd8c892e6fb17e3968e330e8de31674ff9ff100d20e1a2ae00948aa556179",
+   "note": "'it is thought […]': the hedge 'thought' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly lives in twos or small groups, but moulting and wintering birds can gather in very large numbers on some lakes and slow rivers.",
+   "key_sha256": "84484adee4b43b5a8ab2577123247f5780c04234626bdb1cfb02c8800fe75286",
+   "note": "'usually found in […]': the line keeps 'mostly' and 'can'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a string of loud honking notes that sound through the nose. An 1899 book spells the usual one:",
+   "key_sha256": "fd1d54930efcea3d81e7d30b03bddac930bc73cd584ea3581bf727d52a5305ce",
+   "note": "\"a series of […]\" matches the line. The 1899 Saunders book says \"the usual note is kark or kape\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spain’s main part, Russia in Europe and Northern Africa are filled whole, though the book says less. North Macedonia stands for its Macedonia, Xizang for its Tibet. “About this map” lists what is left out.",
+   "key_sha256": "ff06113d963d10571c92294d790b5e47907e06c179e22d52c64188bd8feed1d1",
+   "note": "The book names \"the extreme south of Spain\", \"Southern Russia\" and \"suitable localities throughout Northern Africa\". The line rightly says these areas are filled whole though the book says less. The legend maps Macedonia to North Macedonia and Tibet to Xizang, and the \"Named in the book, not drawn\" list holds what is left out.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main breeding grounds run from south-east Europe through central Asia to Mongolia and western China.",
+   "key_sha256": "97df701d12e7c4e8e12a9e0b72326051dcb3e20cfbd79555b6b247d585631b62",
+   "note": "\"main breeding area ... from southeast Europe […]\". The line leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eastern birds mostly migrate, and winter in the Indian subcontinent. They reach India by October and leave by April.",
+   "key_sha256": "2238d4b2850402ce1ef810e1796c5fcfaa9b23a3f3d5ba68a2b5f9d3f61c676c",
+   "note": "\"Eastern populations are […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very small groups stay all year in the north-west of Africa and in Ethiopia.",
+   "key_sha256": "948d77c5591a034e64a153d45be1fbc77669201162dc2b3dd1c75ae46d8553ca",
+   "note": "\"very small resident […]\". Resident means the birds stay all year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in the world, by one estimate: 170,000–225,000 birds",
+   "key_sha256": "0af3725bf5eb7c810dadd874b669e8407ec45d8c7a39e66b3f4193b075eb4306",
+   "note": "\"an estimated total […]\". The hedge is kept as \"by one estimate\".",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe its numbers are mostly going down, because people drain wetlands and hunt the birds.",
+   "key_sha256": "d5fe53f5060303a8733b922383807ec2c79d2a68e4dd19dc386dec5a386261e8",
+   "note": "\"populations are generally […]\". \"Mostly\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia’s centre and east they are thought to hold steady or even grow.",
+   "key_sha256": "9c997cc2367e63d78275c062a92bc98d16ca73af6ca1ca93748349b8b184c648",
+   "note": "\"in central and […]\". The hedge \"thought\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Switzerland it counts as an invader that may push out native birds. Its numbers there grew from 211 in 2006 to 1,250 in 2016.",
+   "key_sha256": "6a3213d41d1459b33355e968abce7cbf538d0486862a5ab7b3c4d801b7f627f9",
+   "note": "\"considered an invasive […]\" and \"increased from 211 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moscow has ruddy shelducks of its own on its park ponds: the offspring of birds that got out of the Moscow Zoo.",
+   "key_sha256": "b94e7b84050c94a6011e16bcc41ad057947dcb594cc15c1eb3a3f8716c12bb40",
+   "note": "\"A stable population […]\" and \"feral descendants of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That most likely began after 1948, when the birds’ wings were no longer clipped. They do not migrate: they winter on city waters that stay unfrozen.",
+   "key_sha256": "075d64da6e721e055a1107f294f85188812f7ec6d677b75190daaab266952d30",
+   "note": "The grounds say 'most likely forming […]' and the birds are 'non-migratory […]'. The line keeps the hedge and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After breeding, grown birds change their feathers and cannot fly for about a month. They first move to big waters, where animals that hunt them are easier to avoid.",
+   "key_sha256": "970b07d5bc9fa5b5a9d3e56ff6b4050ad349e5c726816917e26f60834f2c4452",
+   "note": "The grounds say adults moult after breeding, 'losing the power […]', and before moulting 'move to large […]'. The line matches, keeping 'about'.",
+   "rests_on": [
+    "wp:Behaviour/p4/s5",
+    "wp:Behaviour/p4/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists nest holes: a marmot’s burrow, a hollow tree, an old home of birds of prey, even the fireplaces of abandoned Mongol villages.",
+   "key_sha256": "0a900d93c3f372afe1ee3f936f080d00bdbb024c0ef769efb63e90a05eee8724",
+   "note": "Saunders 1899 lists 'a marmot's burrow', 'the deserted abodes of birds of prey, hollow trees, the fireplaces of abandoned Mongol villages'. The line is a fair selection from that list.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, ferruginea, means “rusty” in Latin: the colour of its feathers.",
+   "key_sha256": "61f3ffeb60b6e6afd1c62409348efc79d660f3606762caa11bfe5bbecbf62fdd",
+   "note": "'The specific name […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tadorna comes from tadorne, a French name for the common shelduck, perhaps from a Celtic word for “pied waterfowl”. The English “sheld duck”, from about 1700, means the same.",
+   "key_sha256": "2a9364dce447ae957097665cff11a81d42132b7fddb600a3b08d9b01b0a05d6a",
+   "note": "'may originally derive […]\"' becomes 'perhaps', and 'dates from around […]' becomes 'from about 1700'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Ruddy Sheld-Duck”; in India, it says, the bird is known as the “Brahminy Duck”.",
+   "key_sha256": "060c733b2851fa85e51d835648d7eac1e7f2ec5e25cda213552e11a9abc607b5",
+   "note": "The book's heading is 'THE RUDDY SHELD-DUCK', and it says 'In India, where it is known as the \"Brahminy Duck\"'. It is the 1899 Saunders manual.",
+   "rests_on": [
+    "H:s",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, an 1899 book’s word; “grain” is Wikipedia’s.",
+   "key_sha256": "e88eb265582333b159dee821699b8f5591ff91a5c78a7c09c30ad37399ac72ca",
+   "note": "'crustaceans' is from Saunders 1899 ('molluscs and crustaceans'), and 'grain' is from the Wikipedia sentence. The note attributes each word correctly.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits. Both parents look after the young.",
+   "key_sha256": "4f1a7aaec399f23f1821287f09cee4cf4d8db9d93a0685eac1f2140473a0cb21",
+   "note": "'incubated solely by […]' and 'cared for by […]'.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “This emigration in 1892 did not stop at the British Islands, for some wanderers actually found their way to Iceland and even to Greenland; while solitary examples have been recorded from Norway, Sweden, Bornholm in the Baltic, and Lake Ladoga”, and the map does not draw it: wanderers of one year’s flight and single birds: stragglers, not birds that live in those lands.",
+   "key_sha256": "5715ea6a6c12a93631a444a36d24adb45c36b563bd79fb12cf47d8b5975f610c",
+   "note": "The book says 'some wanderers' reached Iceland and Greenland in the 1892 emigration and 'solitary examples have been recorded' elsewhere. So they are stragglers, as the note says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Individuals have been obtained near Toulouse in France”, and the map does not draw it: single birds got near one town: stragglers.",
+   "key_sha256": "16fb8daf460bce040d8279b114eb25c81fbba9cea0a91a2f0bdfa06d6fee38cb",
+   "note": "The book says 'Individuals have been obtained near Toulouse in France', which is single birds near one town. The book claims no residence there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Danubian and Black Sea districts”, and the map does not draw it: districts told by a river and a sea; no area of the map’s set has that name.",
+   "key_sha256": "37d8b7ce33ad8d1b8fb4095916a84fdcb8fda7cf2155668a1667987d10e08aa3",
+   "note": "The book's words are \"the Danubian and Black Sea districts\". These are districts named by a river and a sea, and the map's set has no area by that name, so leaving them undrawn agrees with the page's rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “other elevated districts of Asia up to 16,000 ft.”, and the map does not draw it: high districts of a continent, with no names of their own; the book does not name the continent as the bird’s place.",
+   "key_sha256": "88830064a230d7a5433c021199738b4c3fa8e8f7b292595aa52d81449c46673c",
+   "note": "The book says \"other elevated districts of Asia up to 16,000 ft.\". These are unnamed high districts within a continent, not Asia as a whole named as the bird's place, so not drawing them fits the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as Japan and China”, and the map does not draw it: a limit (“as far as”): the two lands are the eastern ends of the range, not places of their own.",
+   "key_sha256": "458f93efb2bd2fcde910ce8c090367ec5d84b30c212dc17494dd99889ec128ad",
+   "note": "\"as far as Japan and China\" is a limit of the range. The page's rule says a limit (\"as far as …\") is not filled.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; two sentences of Wikipedia’s add central Asia and Jammu and Kashmir. Spain is filled for its extreme south, Russia in Europe for “Southern Russia”, and all Northern Africa, where Wikipedia now knows just very small groups in the north-west. Mongolia, China outside Tibet, Ethiopia and Switzerland, named on this page, are not filled.",
+   "key_sha256": "4d921268014825a36839e2eb040e75568e254329100c048e3a147f5361da468a",
+   "note": "The grounds support each part of the note. The map's fills match the book's words (\"extreme south of Spain\", \"Southern Russia\", \"throughout Northern Africa\") and the Wikipedia sentences on central Asia and Jammu and Kashmir. Wikipedia's \"very small resident populations ... in Northwest Africa\" is fairly put. Mongolia, western China, Ethiopia and Switzerland are not among the map's fills.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "name2",
+    "wp:Behaviour/p3/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a few breed in the extreme south of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d82a2e6258a4ff342509595eaf872d7020272da3617e77c7ec88bff050956796",
+   "note": "\"a few breed in the extreme south of Spain\" names Spain and says the bird nests there, so Breeds is right. The book means only the far south, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Macedonia” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "663dedc4181f13da9c39711938e48d2f0654022d2b6e03763739ca6e56b9a958",
+   "note": "\"nesting in Macedonia\" says the bird breeds there. In 1899 \"Macedonia\" was a wider region that holds what is now North Macedonia, so the filled area lies within the book's words. The book's region is larger than the area, not another land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f031549fa7ce3575d8babc4aefb7e2da2ed712d55fedfbdcca42e8944e731715",
+   "note": "\"nesting in ... Southern Russia\" names Russia and says the bird nests there. The book means only the south of European Russia, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bb0446fe52ddb9cb4c5845aad34080227e7a2510087b46db727fccd186da5dc9",
+   "note": "\"nesting in ... Tibet\" names the same land as Xizang (Tibet), and nesting supports Breeds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In India, where it is known as the “Brahminy Duck,” it is very common during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "03c444871d8148359d1b8b22f4312593e44ec58595b0d2cd2fe7186dee2187bb",
+   "note": "\"In India ... it is very common during the cold season\" names India and says the bird spends the winter there, which matches Winters.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “All year”, for these words of the book: “resident in suitable localities throughout Northern Africa from Egypt to Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "762eb3d9875f610b1d7f2a65565bce74a9cb094a28d4088ea52c8fbf4dfeb7d7",
+   "note": "The book says \"resident in suitable localities throughout Northern Africa from Egypt to Morocco\", a span running from Egypt to Morocco. The filled area also holds Sudan, and arguably Western Sahara, which lie outside that span and are not covered by the book's words.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c1c3c77433de4df2e9dd393a0167d055cecd800010572f9326cef04bbaba63c6",
+   "note": "The sentence says the birds arrive […]\", which names central Asia as a place where the bird breeds. There is no hedge or cut-off population.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jammu and Kashmir” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Jammu and Kashmir”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "073554f558ac2ef4ca1ca8eaea92422fa1ceb2b5c8b26e29bb838264cb8dab09",
+   "note": "\"It breeds in […]\" names the land as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "476b8afdd0e9e10d707d208cc96a769b6e2c004fcf869ac92eac87853fecf999",
+   "note": "The sentence states only \"least concern\" from the International Union […], with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6a6c433ebe210afa7cd473165e34d52fc6603bde6e473c384b365d32cf7dc478",
+   "note": "The sentence says the IUCN \"assesses that its […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rust-coloured duck",
+   "key_sha256": "99996d3dd35af5e66fa12f88ca6743004c128761ba6704cc4c3951c34aea4d65",
+   "note": "The grounds say \"orange-brown body […] most of the duck being that colour supports \"rust-coloured\" as a plainer rendering. The title claims nothing beyond the colour described.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "41d5cbc44ade7b35c15bd85cedeea70989a1bb3a9e965384a25f8aefc39c95b1",
+   "note": "The sentence says \"grows to a […]\", which matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "81644b3752091491064e9d61d78fd49a43da27fc3380df940773dd344797114d",
+   "note": "The sentence gives \"a 110–135 […]\". \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male weighs",
+   "key_sha256": "8b9e2f4323fff8e6f71ed14101d5b1dfb3c382886d1a520f3b1f001307cce598",
+   "note": "Wikidata gives \"mass: 1.36 kilogram\" with \"sex or gender: male organism\" and \"role: adult weight\", which matches \"A grown male weighs\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "7be6a70fbebe41830206165594dd80449335f04b9c22b53e41bd32fc2a1d4009",
+   "note": "The 1.36 kg figure comes from Wikidata's item Q170723, as the line says.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "ba92381e70ccd221f7f44726c55f1fef2419716dbe04bf58b40e7e33fc432bd9",
+   "note": "Wikidata gives \"mass: 1.1 kilogram\" with \"sex or gender: female organism\" and \"role: adult weight\", which matches the name.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "364f6c7b8ae1ccf138fa9a2df030e1e9c8e83a06a08379fa93a75bfc9a2fac07",
+   "note": "The 1.1 kg figure for a grown female comes from Wikidata's item Q170723 (mass 1.1 kilogram, female, adult weight), so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "2ea120dbf739d1acd310f8ef0d714c0f1ff1ffd09f45d0e881227ca5bd6ec6f2",
+   "note": "Everything under the title is a measure: length 58–70 cm, wingspan 110–135 cm, and weights of 1.36 kg and 1.1 kg. Nothing here describes the bird's appearance, so \"and look\" may claim more than stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few waterbirds live so high; the bar-headed goose is another.",
+   "key_sha256": "6393e07659e1bc2452b1947e7ec9114f2676437d4555b1b7d0ad3ef9fb103221",
+   "note": "The sentence says that in central Asia it is \"one […]\". The figure's name carries \"central Asia\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "3d823ece52fb3f921b936b52887db9cb9273ec7ecd439c59a7fb2a15d7b9393b",
+   "note": "The quoted words come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 422, so \"An 1899 book\" is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "630f121dbf7f1e6b092acf5b39f52bfeefaeb6deffd24eb68a955684f80e9410",
+   "note": "Under the title stand behaviour (aggression in breeding quarters, pairing for life, pairs or small […] voice (\"a series of […]\" and Saunders' \"kark or kape\"). The title fits what stands under it.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3",
+    "wp:Behaviour/p3/s4",
+    "wp:Behaviour/p3/s5",
+    "wp:Behaviour/p3/s6",
+    "wp:Behaviour/p3/s2",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Description/p2/s1",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spain’s main part and Russia in Europe are filled whole; of Northern Africa, the five lands from Egypt to Morocco. North Macedonia stands for the book’s Macedonia, Xizang for its Tibet. “About this map” lists what is left out.",
+   "key_sha256": "b0d528397a9ceae3b8e1add3a5f3a016fe62da5a50ead174bade77c364deb447",
+   "note": "The legend and map grounds show Spain (main part) for \"extreme south of Spain\", Russia (in Europe) for \"Southern Russia\", North Macedonia for \"Macedonia\", Xizang for \"Tibet\", and Egypt, Libya, Tunisia, Algeria and Morocco for \"Northern Africa from Egypt to Morocco\". A \"Named in the book, not drawn\" list stands for what is left out.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, which names only the extreme south of Spain, “Southern Russia” and Northern Africa from Egypt to Morocco, where Wikipedia now knows just very small groups in the north-west. Two sentences of Wikipedia’s add central Asia and Jammu and Kashmir. Mongolia, China outside Tibet, Ethiopia and Switzerland, named on this page, are not filled.",
+   "key_sha256": "fb166bea0900fca27275d6a51adc47bd733852cf937c2ee74b01dac8d470c879",
+   "note": "\"names only the extreme south of Spain, 'Southern Russia' and Northern Africa\" can be read as saying these are the book's only places, yet the book also names Macedonia, Tibet and India, and those are filled. The rest holds: \"very small resident populations ... in Northwest Africa […]\", central Asia, Jammu and Kashmir, and Mongolia, western China, Ethiopia and Switzerland not on the map.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "name2",
+    "wp:Behaviour/p3/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in suitable localities throughout Northern Africa from Egypt to Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2b128ad5d5bec3ec4c03cba29c3e46090430597767a3408488ab37a68e4413dc",
+   "note": "The book names Egypt in \"resident in suitable localities throughout Northern Africa from Egypt to Morocco\". \"Resident\" carries All year; \"suitable localities\" means only part of the land, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Libya” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in suitable localities throughout Northern Africa from Egypt to Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f0ef1ebf779a764b996d79338fb21581686d3ebf26449363b7687553ffc5e4a",
+   "note": "Libya is not named in \"throughout Northern Africa from Egypt to Morocco\". It is only inferred from the span between two limits, and the rule requires the book's words to name the area.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in suitable localities throughout Northern Africa from Egypt to Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "60434ef0c8f1dc88afb1cb2c6cc0d52a51cc8385e24dffdbd00fb3e16d7f07b3",
+   "note": "Tunisia is not named in \"throughout Northern Africa from Egypt to Morocco\". The fill rests only on a span between Egypt and Morocco, not on the book naming the land.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in suitable localities throughout Northern Africa from Egypt to Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "46b35daee4e16c54edde70fed597f1eddf3cb49b597d3bd03ab518b5e790bb81",
+   "note": "Algeria is not named in \"throughout Northern Africa from Egypt to Morocco\". It is covered only by inference from the span, not by name.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in suitable localities throughout Northern Africa from Egypt to Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6f0c7b2886bd6ccfad9112e4bc3a63784f3bba76c0ff420bdb1cd510e30031a2",
+   "note": "The book names Morocco in \"resident in suitable localities throughout Northern Africa from Egypt to Morocco\". \"Resident\" carries All year; \"suitable localities\" means only part of the land, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Spain’s main part and Russia in Europe are filled whole; of Northern Africa, only Egypt and Morocco, the two lands the book names. North Macedonia stands for the book’s Macedonia, Xizang for its Tibet. “About this map” lists what is left out.",
+   "key_sha256": "998cce1e0eacd5625da77963bd90ae0545d1a39a59326af2049caeee9d0e57c1",
+   "note": "The map rule does fill \"Spain (main part)\" and \"Russia (in Europe)\", fills only Egypt and Morocco for \"Northern Africa from Egypt to Morocco\", and uses North Macedonia and Xizang for Macedonia and Tibet. But the grounds show no section called \"About this map\"; they show only a \"Named in the book, not drawn\" list, which does not cover everything left out (for example the rest of Northern Africa).",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; two sentences of Wikipedia’s add central Asia and Jammu and Kashmir. Of Spain the book names only the extreme south, of Russia the south. Of its Northern Africa only Egypt and Morocco are filled; Wikipedia now knows just very small groups in the north-west. Mongolia, China outside Tibet, Ethiopia and Switzerland, named on this page, are not filled.",
+   "key_sha256": "3ecf5676007471558c387c32c3ecd8256c4d4a4591f9b1a6f87b2fd9a863624b",
+   "note": "The note matches its grounds: the 1899 book's \"extreme south of Spain\" and \"Southern Russia\", Wikipedia's \"central Asia\" and \"Jammu and Kashmir\", and \"very small resident […]\". Mongolia, western China, Ethiopia and Switzerland are named on the page and are absent from the map's filled list.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "name2",
+    "wp:Behaviour/p3/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Spain’s main part and Russia in Europe are filled whole; of Northern Africa, only Egypt and Morocco, the two lands the book names. North Macedonia stands for the book’s Macedonia, Xizang for its Tibet. “About this map” lists places the book names that are not drawn.",
+   "key_sha256": "4cac4a79b71f00898e4eded6f44f2a58f59de8d8e6eae79aee8afb484aaa261e",
+   "note": "The legend fills 'Spain (main part)' and 'Russia (in Europe)' for the book's 'extreme south of Spain' and 'Southern Russia', and fills Egypt and Morocco for 'throughout Northern Africa from Egypt to Morocco', the only North African lands the book names. North Macedonia and Xizang stand for the book's 'Macedonia' and 'Tibet', and the 'Named in the book, not drawn' list holds places the book names; the line does not claim that list is complete.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Spain’s main part and Russia in Europe are filled whole; of Northern Africa, only Egypt and Morocco, the two lands the book names. North Macedonia stands for the book’s Macedonia, Xizang for its Tibet. “About this map” lists places the book names that are not drawn.",
+   "key_sha256": "ea0cf18cff5749c96b776419b6933928b98fc70d126766685f73a7e555b5c05d",
+   "note": "The legend and map grounds show Spain (main part), Russia (in Europe), North Macedonia, Xizang, and in Northern Africa only Egypt and Morocco filled. The book's \"extreme south of Spain\", \"Southern Russia\", \"Macedonia\", \"Tibet\" and \"from Egypt to Morocco\" match this account, and the not-drawn places are listed under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The book names “as far as Japan and China”, and the map does not draw it: a limit (“as far as”): the two lands are the eastern ends of the range, not places of their own. China is filled all the same, for a sentence of Wikipedia’s that the legend names.",
+   "key_sha256": "a72f4630f2f668e22f4ce8bacfe62f4f3ae54637a06501b6e7b4406566ead680",
+   "note": "The book's words are \"nesting in ... and as far as Japan and China\", which can be read to carry nesting into Japan and China. Calling them only \"eastern ends ... not places of their own\" claims more than the sentence settles. That China is filled from Wikipedia's \"western China\" is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "false",
+   "line": "The fills are from a book of 1899 and, where the legend says so, from Wikipedia. Spain is filled for its extreme south, Russia in Europe for “Southern Russia”, China for its west. Of south-east Europe, the Indian subcontinent and Northern Africa only the lands the book names are filled; Ethiopia and Switzerland are not filled. In Africa’s north-west Wikipedia now knows just very small groups.",
+   "key_sha256": "3f40d4cb28931937cc55c27e7f38fe70c043a651836d244ad4fb002f16276d33",
+   "note": "The note says that of the Indian subcontinent only the lands the book names are filled. But the map also fills Jammu and Kashmir, from Wikipedia's \"It breeds in […]\", which the book does not name. The other claims hold: the 1899 book, \"extreme south of Spain\", \"Southern Russia\", \"western China\", Ethiopia and Switzerland unfilled, and \"very small resident populations ... in Northwest Africa\".",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "name2",
+    "wp:Behaviour/p3/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “China” is filled and listed under “Breeds”, for these words of Wikipedia’s: “western China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8c202693968d23834362ad0a3a9e96f118b9be8538c8468b41800e539e493fb2",
+   "note": "\"the main breeding […]\" names western China as part of the main breeding area. Under the page's part-fills-whole clause, China is filled under Breeds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "On the map the area “Mongolia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "856fba93e9f22e6fd59931e71ba33852cec94672ab05ee0fea7fe74262ba05c1",
+   "note": "\"the main breeding area ... is from southeast […]\" names Mongolia after \"to\", as a limit of the range. It is unclear whether this says the bird breeds within Mongolia or only that the range reaches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Spain’s main part and Russia in Europe are filled whole; of Northern Africa, only Egypt and Morocco, the two lands the book names. North Macedonia stands for the book’s Macedonia, Xizang for its Tibet. “About this map” lists places the book names that are not drawn.",
+   "key_sha256": "8e370b21412325b1d8c488e8ef46768a3b3a2c06d90608b33ad64576a2f74c12",
+   "note": "The legend fills Spain (main part) for “a few breed in the extreme south of Spain”, Russia (in Europe) for “Southern Russia”, North Macedonia for “Macedonia” and Xizang for “Tibet”. For Northern Africa it fills only Egypt and Morocco, the two lands of “from Egypt to Morocco”, and the map lists the places named in the book but not drawn.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “as far as Japan and China”, and the map does not draw it: the book’s “as far as” says how far east the nesting lands reach, and by the page’s rule such a limit is not filled. China is filled all the same, for a sentence of Wikipedia’s that the legend names.",
+   "key_sha256": "7631a1c9d3f1235e2749324a0c2576697e83a49fdd2a610853a8ae9244e1c1fb",
+   "note": "The book's “and as far as Japan and China” marks how far east the nesting reaches, and the map lists it as not drawn. China stands in the legend as Breeds for Wikipedia's “western China”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 and, where the legend says so, from Wikipedia. Spain is filled for its extreme south, Russia in Europe for “Southern Russia”, China for its west. Of south-east Europe and Northern Africa only the lands the book names are filled, and of the Indian subcontinent only India and Jammu and Kashmir. Ethiopia and Switzerland are not filled. In Africa’s north-west Wikipedia now knows just very small groups.",
+   "key_sha256": "57651d0d02859cdafc4291905b4a7e3d63fd4a7303e8a8e2335163e48b5f1d97",
+   "note": "Each claim matches the legend: Spain for “extreme south of Spain”, Russia in Europe for “Southern Russia”, China for “western China”, India and Jammu and Kashmir, and Egypt and Morocco only. Ethiopia and Switzerland are not filled. Wikipedia says “very small resident […]”.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "name2",
+    "name2",
+    "wp:Behaviour/p3/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna ferruginea",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "36ae7132fe67fc7ae47272e5166f5b3176d4c524acd65eb6dda698903e31aa96",
+   "note": "“the main breeding […]” puts Mongolia within the breeding range, not merely in passing. That carries the weaker legend word “Lives”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

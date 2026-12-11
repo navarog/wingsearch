@@ -1,0 +1,66 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'GRALLINA AUSTRALIS,' followed by italic 'G. R. Gray.'; 'Pied Grallina.' on the next line. Faint grey lines behind are show-through from the other side of the leaf, not compared.",
+   "words": "GRALLINA AUSTRALIS, G. R. Gray. Pied Grallina."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Magpie Lark, Colonists of New South Wales."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Little Magpie, Colonists of Swan River."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "First word printed 'FUTURE' with a large F and small capitals (type style of a paragraph opening, not counted).",
+   "words": "Future research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia; I have specimens in my collection from New South Wales, Swan River, and Port Essington, all of which are so closely alike that no character of sufficient importance to establish a second species can be detected."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Those that came under my observation in New South Wales were never seen very near the coast, but frequented the rich alluvial flats and sides of the creeks and rivulets of the interior."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Not certain at one place: after 'latter' at the end of the third line a small dot stands at the foot of the line, set off from the word by a gap and lying beyond the right edge of the other lines ('along the latter .' / 'like the Pied Wagtail'). It looks like a speck on the paper or in the scan and not a full stop (a small letter follows), but I cannot rule a printed point out from the picture alone. All else agrees.",
+   "words": "Few of the Australian birds are more attractive than the present, or more elegant and graceful in its actions, and these, combined with its tame and familiar disposition, must ever obtain for it the friendship and protection of the settlers, whose verandahs and house-tops it constantly visits, running along the latter like the Pied Wagtail of our own island; in fact, the two birds, except in size, are very similar."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "I believe it feeds solely upon insects of various kinds, particularly aquatic grubs, grasshoppers, and coleoptera generally."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'Grallina' twice in italics; 'dips,—a' as in the words. A speck below the line between 'noticed' and 'by' is a blemish, not a mark.",
+   "words": "The flight of the Grallina is very peculiar, and unlike that of any other Australian bird that has come under my notice; it much resembles that of the Common Pewit of Europe, and is performed with the same heavy flapping motion of the wings; still the flight of the two birds differs materially during their passage through the air, the Grallina passing noiselessly and generally in a straight line, while the Pewit makes sudden turns and dips,—a peculiarity in its mode of flight which must have been noticed by all who have seen the bird on the wing."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Its natural note is a peculiarly shrill whining whistle often repeated."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The nest may be regarded as one of the anomalies of Australia, so unlike is it to anything usually met with; it is from five to six inches in breadth and three in depth, and is formed of soft mud, which soon becoming hard and solid upon exposure to the atmosphere has precisely the appearance of a massive clay-coloured earthenware vessel; as if to attract notice, this singular structure is generally placed on some bare horizontal branch, often on the one most exposed to view, sometimes overhanging water and at others in the open forest."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The eggs are generally four, but sometimes are only two in number; their medium length is one inch and three lines, and their breadth nine lines."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small speck sits at the foot of the O of 'October'; the letter reads O.",
+   "words": "It breeds in October and November."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The male has a line over the eye, a patch on each side of the neck, a longitudinal stripe on the wing, tips of the secondaries, rump, upper tail-coverts, the basal two-thirds and the tips of the tail, under surface of the shoulder, breast, flanks, abdomen and under tail-coverts white, the remainder of the plumage black with a deep bluish tinge on the head, throat, chest and back, and a green tinge on the primaries and tail; bill yellowish white; irides straw-yellow; feet black."
+  },
+  "size21-1": {
+   "same": true,
+   "words": "Although the sexes are very similar in size, the female may at all times be distinguished from the male by her white forehead and throat, a fact I determined many times by actual dissection, thus showing the fallacy of the opinion entertained by some naturalists of their being two distinct species."
+  }
+ }
+}

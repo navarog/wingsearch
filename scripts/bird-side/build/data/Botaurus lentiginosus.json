@@ -1,0 +1,706 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Botaurus lentiginosus",
+ "common": "American Bittern",
+ "card": {
+  "id": 4,
+  "common": "American Bittern",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 107,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Bitterns hide in reeds and cattails, where they are well camouflaged.",
+  "power": "Player(s) with the fewest birds in their [wetland] draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 623,
+   "page": "385",
+   "lines": [
+    [
+     623,
+     3
+    ],
+    [
+     623,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 623,
+     "page": "385",
+     "text_layer": "THE AMERICAN BITTERN. BoTAURUS LENTiGiNosus (Montagu).",
+     "text": "THE AMERICAN BITTERN. Botaurus lentiginósus (Montagu).",
+     "differences": [
+      {
+       "text_layer": "BoTAURUS LENTiGiNosus (Montagu)",
+       "scan": "Botaurus lentiginósus (Montagu)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The American Bittern”, Botaurus lentiginosus (Montagu)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n622/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 623,
+   "page": "385",
+   "lines": [
+    [
+     623,
+     5
+    ],
+    [
+     623,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 623,
+     "page": "385",
+     "text_layer": "It is difficult to refuse a place in the British list to a bird which, although an inhabitant of America, has been obtained on some thirty occasions in our islands, and which was first distinguished as a new species by Montagu, from a specimen killed in Dorsetshire in 1804.",
+     "text": "It is difficult to refuse a place in the British list to a bird which, although an inhabitant of America, has been obtained on some thirty occasions in our islands, and which was first distinguished as a new species by Montagu, from a specimen killed in Dorsetshire in 1804.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n622/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n622/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     1
+    ],
+    [
+     624,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "There can be little doubt that many, and probably most of our visitors, have been aided on their passage by being able to rest on the yards of vessels; especially on those of steamers, the square-sails of which are seldom set, so that a bird might easily remain, unobserved and undisturbed, by day as well as by night, while each twenty-four hours would find it, even on cargo-boats, some 300 miles further on its way across.",
+     "text": "There can be little doubt that many, and probably most of our visitors, have been aided on their passage by being able to rest on the yards of vessels; especially on those of steamers, the square-sails of which are seldom set, so that a bird might easily remain, unobserved and undisturbed, by day as well as by night, while each twenty-four hours would find it, even on cargo-boats, some 300 miles further on its way across.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     7
+    ],
+    [
+     624,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "It could probably exist without food for far longer than is necessary for such a transit; moreover, if hungry, or dislodged from its ship, its long slender feet would enable it to alight on patches of sargasso and other masses of floating sea-weeds found on the line of the Gulf Stream, and among these it would find small fish, crustaceans, and other sustenance, until another vessel passed by.",
+     "text": "It could probably exist without food for far longer than is necessary for such a transit; moreover, if hungry, or dislodged from its ship, its long slender feet would enable it to alight on patches of sargasso and other masses of floating sea-weeds found on the line of the Gulf Stream, and among these it would find small fish, crustaceans, and other sustenance, until another vessel passed by.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     14
+    ],
+    [
+     624,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "An exhausted example of this species was captured by dogs at Egedesminde in Greenland, in 1S69; and in America its range on the MacKenzie River extends to the Arctic Ocean, though the bird is probably rare so far north.",
+     "text": "An exhausted example of this species was captured by dogs at Egedesminde in Greenland, in 1869; and in America its range on the MacKenzie River extends to the Arctic Ocean, though the bird is probably rare so far north.",
+     "differences": [
+      {
+       "text_layer": "1S69",
+       "scan": "1869"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     17
+    ],
+    [
+     624,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "South of the 58th parallel in the Fur-countries, it is found, as a breeding-species, down to Texas; while on its extended and bold autumnal migration it is a regular and sometimes an abundant visitor to the Bermudas, where it also occurs, though with less frequency, on its passage northward in March.",
+     "text": "South of the 58th parallel in the Fur-countries, it is found, as a breeding-species, down to Texas; while on its extended and bold autumnal migration it is a regular and sometimes an abundant visitor to the Bermudas, where it also occurs, though with less frequency, on its passage northward in March.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     22
+    ],
+    [
+     624,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "In winter it visits the West Indian Islands and Guatemala.",
+     "text": "In winter it visits the West Indian Islands and Guatemala.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     23
+    ],
+    [
+     624,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "When situated on dry ground, the nest is a very slight structure of reeds and grass; but in places liable to inundations it is sometimes considerably elevated.",
+     "text": "When situated on dry ground, the nest is a very slight structure of reeds and grass; but in places liable to inundations it is sometimes considerably elevated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     25
+    ],
+    [
+     624,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "The eggs, 4-7 in number, are equally obtuse at either end, and are of a uniforni drab colour: measurements I \"9 by I \"45 in.",
+     "text": "The eggs, 4–7 in number, are equally obtuse at either end, and are of a uniform drab colour: measurements 1·9 by 1·45 in.",
+     "differences": [
+      {
+       "text_layer": "uniforni",
+       "scan": "uniform"
+      },
+      {
+       "text_layer": "I \"9 by I \"45 in",
+       "scan": "1·9 by 1·45 in"
+      },
+      {
+       "text_layer": "4-7",
+       "scan": "4–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     27
+    ],
+    [
+     624,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "This Bittern usually feeds on frogs, lizards, and small mammals, but it is almost omnivorous.",
+     "text": "This Bittern usually feeds on frogs, lizards, and small mammals, but it is almost omnivorous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     28
+    ],
+    [
+     624,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "The note of the male in the early part of the breeding-season is a deep choking croak, resembling the noise made by driving a stake in boggy soil, whence its common name of \" Stake-\" or \" Post-driver.\"",
+     "text": "The note of the male in the early part of the breeding-season is a deep choking croak, resembling the noise made by driving a stake in boggy soil, whence its common name of “Stake-” or “Post-driver.”",
+     "differences": [
+      {
+       "text_layer": "\" Stake-\" or \" Post-driver.\"",
+       "scan": "“Stake-” or “Post-driver.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     32
+    ],
+    [
+     624,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "This species resembles our Old A\\'orld bird in general plumage, but is smaller in size; its bill, legs and feet are more slender; the feathers of the upper parts are more finely vermiculated; and the primaries are uniform leaden-hrozvn.",
+     "text": "This species resembles our Old World bird in general plumage, but is smaller in size; its bill, legs and feet are more slender; the feathers of the upper parts are more finely vermiculated; and the primaries are uniform leaden-brown.",
+     "differences": [
+      {
+       "text_layer": "A\\'orld",
+       "scan": "World"
+      },
+      {
+       "text_layer": "leaden-hrozvn",
+       "scan": "leaden-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     35
+    ],
+    [
+     624,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "Length about 24 in.; wing 1 1 in.",
+     "text": "Length about 24 in.; wing 11 in.",
+     "differences": [
+      {
+       "text_layer": "1 1 in.",
+       "scan": "11 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 624,
+   "page": "386",
+   "lines": [
+    [
+     624,
+     35
+    ],
+    [
+     624,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 624,
+     "page": "386",
+     "text_layer": "Length about 24 in.",
+     "text": "Length about 24 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n623/mode/1up"
+   ],
+   "label": "Length",
+   "value": "24",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name2",
+     "habits1",
+     "size1",
+     "habitat2",
+     "nest1",
+     "range2",
+     "nest2",
+     "nest3",
+     "food1",
+     "nest4",
+     "size2",
+     "size3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 623,
+   "parts": [
+    [
+     "Although an example",
+     "land eastward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 624,
+   "parts": [
+    "Doubtless numbers perish for one that reaches our shores."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 624,
+   "parts": [
+    "Zool. 1890, p. 105 and p. 181)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name2",
+  "habits1",
+  "size1",
+  "habitat2",
+  "nest1",
+  "range2",
+  "nest2",
+  "nest3",
+  "food1",
+  "nest4",
+  "size2",
+  "size3",
+  "number1"
+ ]
+}

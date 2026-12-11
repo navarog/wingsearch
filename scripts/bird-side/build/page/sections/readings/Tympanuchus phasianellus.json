@@ -1,0 +1,835 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring the males meet on open ground and display there together. Such a place is a lek, or dancing ground.",
+   "key_sha256": "db32c4b97f26b60b8e19449a57c055b310eca5caea9e80ea698b8ef520ae2c60",
+   "note": "Grounds say males display \"in open […]\", attend them \"During the spring\", and call it \"The lek, or […]\". The line adds nothing beyond this.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Lekking_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "lead-count",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One lek may hold a single male or upwards of 20; on average 8 to 12.",
+   "key_sha256": "fe17ae8a56349583ac2daa4d1936b393cb141b658dd75f057745a1e13525d0bb",
+   "note": "Matches \"anywhere from a […])\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dancing male stamps his feet about 20 times a second. His tail feathers rattle as he spins in circles or dances forward.",
+   "key_sha256": "b05fb41748cb8fa05acad712fb1023adfb258760cd7a656082ba07d0c75d04c9",
+   "note": "Matches \"stamping their feet […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Purple sacs on his neck fill with air and empty again as he displays.",
+   "key_sha256": "e3f6720642b0e8726d165b999369ffd31b57423f7602bbff1c76c9cccf6231d4",
+   "note": "Matches \"Purple neck sacs […]\". The ground's context is the male's display on the lek.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 notes “a large bare space” on each side of the neck; its writer had “no doubt” that it is inflated in “the love season”.",
+   "key_sha256": "57da2edff8ae27ed312fa42dd2d0df53c7330c5ac568f77ccffc7f2b9f89e1b3",
+   "note": "The quotes \"a large bare space\", \"no doubt\" and \"the love season\" stand in Audubon's Birds of America, vol. 5, 1840–44. The line keeps that the space is on each side of the neck.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females pick the one or two most dominant males, in the middle of the lek, and mate with them.",
+   "key_sha256": "c70c5efc0a1c12a1f4e9f6db92ee60a98058bea66081e43d96ff44df9d7779fd",
+   "note": "Matches \"The females select […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 measures it: “Length to end of tail 17½ inches, to end of wings 14, to end of claws 17, extent of wings 23”.",
+   "key_sha256": "d2f406cfd82cff010eb46bdb2f4189b6df7b121cd630aa9f9f5fe2cd4111cbf6",
+   "note": "The quote matches Audubon's measurement words exactly. The source is a book of 1840–44.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are mottled dark and light brown on white, with faint V-shaped marks all over the white belly.",
+   "key_sha256": "d210ed4c3f8212623b4ae56558f5d4f4250a6c5a66b4c25d13f32129dd2589a1",
+   "note": "Matches \"mottled dark and […]\" and \"white belly uniformly […]\". \"All over\" is a plain rendering of \"uniformly covered\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a yellow comb above each eye, and on his neck a violet patch for display. A female is smaller, and her combs tend to show less.",
+   "key_sha256": "2c117cad04594c814ccc579a86a3ba7e53397f7d71bfb1a17bc9c19aa5414339",
+   "note": "Matches \"Adult males have […]\". The hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1840–44 the membrane over the eye is vermilion: “superciliary membrane vermilion”.",
+   "key_sha256": "4bdbda11fb195f8c4b126ff7489c5bef2696feb886ac1df1e85a1c08588ab73e",
+   "note": "Matches \"superciliary membrane vermilion\" in Audubon's 1840–44 book. The other passage confirms this is the membrane over the eye.",
+   "rests_on": [
+    "size22",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A prairie bird, it mostly uses savannah-like prairie: chiefly grass, with shrub patches throughout and hardly any patches of trees.",
+   "key_sha256": "0ea954a079590bd4516efa730f7c47be36748046f3fa12ce3728fef908c6940a",
+   "note": "Grounds: 'found throughout different […]' and 'major habitats used... savannah style prairie […]'. 'Mostly uses' renders 'major habitats' fairly. The line drops 'recorded in the literature', but that only names where the record comes from.",
+   "rests_on": [
+    "wp:Habitat_selection/p1/s1",
+    "wp:Habitat_selection/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it seems to shift to thicker cover, for warmth. As the snow deepens, it leaves cropland and prairie for shelterbelts and woody plants.",
+   "key_sha256": "1e6b1536a265153ea5db53729dd373480fda1a6d8d3b6eaf71d7930d379d8f35",
+   "note": "The line keeps the hedge 'seems to shift […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Winter_habitat/p1/s1",
+    "wp:Winter_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats leaves, buds, seeds, berries and forbs. Summer brings insects too, grasshoppers above all.",
+   "key_sha256": "ef5388d2dd0953b0c31ffcb39db69c4c15dba5394bf82b89afd225e616f6468a",
+   "note": "Grounds: 'seeds, buds, berries […]'. Every item is matched.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it feeds on the ground; in winter, up in trees.",
+   "key_sha256": "869948d27ac717cfc0707b3b8c2c47bb31570c603e72235df76ceabf004d4862",
+   "note": "Grounds: 'forage on the […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 9–12 eggs",
+   "key_sha256": "8e0bd15bce94e6cfb12d475f551259e927f97ada5c359b551032200bea3c9e3c",
+   "note": "Grounds: 'The clutch is […]'. The figure and the name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–23 days",
+   "key_sha256": "ca67393d59b26787007c25143245fd2988f0b433ec07ffc69bacd4f901c62911",
+   "note": "Grounds: 'Incubation takes 21 […]'. 'Days the eggs are sat on' is a plain rendering of incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hollow that takes in the plants growing beside it.",
+   "key_sha256": "219864d6b6010cd5cc1b8decaa3419c1e8bc79485a274e648cb02ac621596960",
+   "note": "Grounds: 'The nest is […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch from the eggs with open eyes and look after themselves; their mother need not feed them.",
+   "key_sha256": "ca3b32ef115ca97f5169b0191778b1969df57ad5f89947df4e672cfb665f005c",
+   "note": "Grounds: 'hatch with their […]'.",
+   "rests_on": [
+    "wp:Brood_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soon after the hatch, mother and chicks go off from the nest site to look for cover and food.",
+   "key_sha256": "8835609e82b265360b4f767fab439fa7ac45751522031f2b4d722876644a4a08",
+   "note": "Grounds: 'Shortly after hatching […]'.",
+   "rests_on": [
+    "wp:Brood_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From March to July the males come to the leks, most in late April and early May.",
+   "key_sha256": "4e415a22d22ecd7d851a15ae34812c6dc05517da30ee7ac286c0817380b1bfad",
+   "note": "Grounds: 'attend these leks […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males also coo, to attract the females and compete for them.",
+   "key_sha256": "26e5274f3bb599cdbddddf5cf176208db6e457cd302c5828bdc39c08ededb6d0",
+   "note": "The grounds say \"The males use […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "beh-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1840–44 says he is “entirely unacquainted” with this bird’s habits.",
+   "key_sha256": "3f20b3d85e535038cc18cb11606fee61d644ac0c708a486281a54b19d4338e13",
+   "note": "Audubon's Birds of America, vol. 5, 1840–44, says \"with the habits of which I am entirely unacquainted\". The source kind, the years and the quotation all match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saskatchewan is filled whole, though the book speaks only of “the Saskatchewan Plains”. Its limits, its mountains, a river’s branch and Illinois are not drawn.",
+   "key_sha256": "ba43e96bf8786e25f91091df1217b6417393f13ce9b6f47f4e64b648d0482420",
+   "note": "The legend fills Saskatchewan for \"Abundant on the Saskatchewan Plains\". The not-drawn list holds the lat. 41°–61° limits, the Rocky Mountains, the north branch of the Platte and Illinois. The line names these rightly; it leaves out the \"other large species\" entry, which is no fault.",
+   "rests_on": [
+    "range21",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all over Alaska, in much of Canada’s north and west, and in parts of the West and Midwest of the United States.",
+   "key_sha256": "e546d76c7712b995eeb131a2943455a3b421eb44f2d1283ac4916ecab3972af5",
+   "note": "The grounds say \"found throughout Alaska […]\", which the line follows closely.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since Europeans settled, it has disappeared from six states: Iowa, Illinois, Kansas, Nevada, California and New Mexico.",
+   "key_sha256": "799cc58371b28742d0c1920c82696a0382db4126ab0b538ab9fc394be05debc9",
+   "note": "The grounds say \"Following European settlement ... extirpated from California […]\". The line has the same six states and the count is right.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mr. Townsend told the writer of a book of 1840–44 that he found it breeding while crossing “the north branch of the Platte”.",
+   "key_sha256": "a6060a7a7f91a94c8567e886e5c2ea0c73ea434a702074a607abdc316795d8e1",
+   "note": "The book says \"Mr. Townsend informs me that while crossing the north branch of the Platte (Lorimie's Fork), he found this species breeding\". The book's kind and its 1840–44 date are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going up.",
+   "key_sha256": "5a88be7150f2f6f72085ec674732e143e39338af7522912e2048a7ab1afb1893",
+   "note": "The grounds say \"These birds are […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet broken-up habitat has been one cause of decline for all its subspecies, across the whole range.",
+   "key_sha256": "c2a3b3f23e408451254086583cabe9318bdc4650e5a9e5852e27fec231817886",
+   "note": "The grounds say \"one of factors […] ... across its entire range\". The line keeps the \"one\" hedge.",
+   "rests_on": [
+    "wp:Habitat_fragmentation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farming has broken up the most habitat; fire control, tree planting, limits on logging and more invasive woody plants have added to it.",
+   "key_sha256": "25341f1a0df249c4e5d054e25dcf1d964be34eb47967398a3ec1957134e301f0",
+   "note": "The grounds say \"The largest contributor […]\", and list fire suppression, tree […]. The line follows both.",
+   "rests_on": [
+    "wp:Habitat_fragmentation/p1/s4",
+    "wp:Habitat_fragmentation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Researchers reported in 1951 that it would pick large snow banks and burrow in, to keep warm on cold nights.",
+   "key_sha256": "d1dbeff64f1fcc87ee6e8191d3173d1d753c39543c43203a58062965c9d9b3a9",
+   "note": "The grounds say \"Hamerstrom and Hamerstrom (1951)\" saw that grouse \"would select […]\". The line gives the same year and the same act.",
+   "rests_on": [
+    "wp:Winter_habitat/p1/s12"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Once in a while a male of low rank may behave like a female: he walks up to the dominant male, then fights him.",
+   "key_sha256": "52f1400cb65a6930be7aed2711a36d72866eaeac83d0119966ad8dbe0810f35f",
+   "note": "The source says a low-ranking […]', as three acts in a row. The line's colon can be read to say that approaching and fighting are how he acts like a female, which the source does not say.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saskatchewan, a province of Canada, has it as its provincial bird.",
+   "key_sha256": "bef5c5eb2984913c6a4319d825a79f2444d7b7177687b322387e34381a0ef06e",
+   "note": "'The sharp-tailed […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the sharptail or the fire grouse.",
+   "key_sha256": "b7306ad4127e54ebbafb0cf679ed476ddece33345821847a173d94106e727d31",
+   "note": "'also known as […]'",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Tetrao phasianellus in 1758.",
+   "key_sha256": "0e5ee3eecb356dea3a0b27197b623b3cc9816a4e25a44eed26e9a20783237ad1",
+   "note": "'When in 1758 ... Carl Linnaeus ... coined the binomial […]'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nam-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “Sharp-tailed Grouse” and “Tetrao Phasianellus, Linn.”",
+   "key_sha256": "3aac1f07a72175e206ebe207943b7810ab210a555ba5dce25555ed023a87e401",
+   "note": "Audubon, The Birds of America, vol. 5, 1840–44, p. 110: 'SHARP-TAILED GROUSE. Tetrao Phasianellus, Linn.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named for its tail: fairly short, with two square-tipped middle feathers a little longer than the paler outer ones.",
+   "key_sha256": "c20d93b32c3d3fa92b9c0d17c05b0d2a7ef2041720c319d50ed39b4d3a8679fa",
+   "note": "'relatively short tail […]'. The line only uses plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tympanuchus, its genus today, joins Ancient Greek words for “kettle-drum” and “to sound”. Phasianellus is a small form of the Latin for “pheasant”.",
+   "key_sha256": "a4ff5d70c8460af381a31a8733b8d687fa4f8714e4eb4d45d3cd85ba198b151d",
+   "note": "'now placed in […]\"'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the wingspan Wikipedia gives. It stands there only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Sharp-tailed grouse”, the revision of 23 November 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 5, p. 113: an “extent of wings” in inches, which the page gives in the book’s words. Wikidata, item Q19068, as it stood on 14 November 2026: none.",
+   "key_sha256": "7f0eb89dd848f525838c7be1702f3d71a46df71784f988fe0e4a041b8108527b",
+   "note": "The wingspan stands only in the list under Description after 'Measurements:' ('Wingspan: 24.4–25.6 in (62–65 cm)') and in no sentence. Audubon p. 113 gives 'extent of wings 23', and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight Wikipedia gives. It stands there only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Sharp-tailed grouse”, the revision of 23 November 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 5, pp. 110–113: none. Wikidata, item Q19068, as it stood on 14 November 2026: two masses, 953 gram for a male and 817 gram for a female, each marked as an adult weight; the page shows both.",
+   "key_sha256": "059f81db4ebed1f893599b5f14ae6eeb317721486dcd61434b6a1dc9f8c9e7fa",
+   "note": "The weight stands only in the Measurements list ('Weight: 21.0–31.0 oz (596–880 g)'). Wikidata has P2067 953 gram for a male and 817 gram for a female, both as adult weight, and the Audubon passages give no weight."
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "fc6bba7873fde2a00a4ce1d2daacff75a25fd5e3ef2d16325609388a7b68a131",
+   "note": "The picture under 'insects' is a scarab beetle, judged a 'stand-in', and the article names 'insects, especially grasshoppers'. So the note rightly says the beetle only stands for insects.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Missouri, lat. 41°, to Slave Lake, lat. 61°”, and the map does not draw it: the two ends of a stretch (“… to …”), each given with its latitude: limits, not places of their own.",
+   "key_sha256": "f52058aea2667e7aff75c836447236ac9c16bd5b9fd2d5e6874a4e2201d98280",
+   "note": "“Missouri, lat. 41°, to Slave Lake, lat. 61°” is a stretch given by its two ends with latitudes, so these are limits rather than places where the book says the bird lives.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Rocky Mountains”, and the map does not draw it: a range of mountains.",
+   "key_sha256": "82db165f7e177407713e3e577d551c82118f5a8c3ccae328773570bcaa85c50e",
+   "note": "“Rocky Mountains” is a range of mountains, which the map's rule does not fill.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Accidental in the northern parts of Illinois”, and the map does not draw it: the book calls the bird “accidental” there: a straggler.",
+   "key_sha256": "92c7cfbe4990b2a364955f540c12be2f073f0edfaa34330f16edf0fa8795b4df",
+   "note": "The book's “Accidental in the northern parts of Illinois” marks the bird as a straggler there, so not filling Illinois agrees with the rule.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the north branch of the Platte (Lorimie’s Fork)”, and the map does not draw it: a branch of a river.",
+   "key_sha256": "770434b150e048d0a41347ff5457e59c1cb61f31d3b1b1e9c4ed992670ef3dd8",
+   "note": "“the north branch of the Platte (Lorimie’s Fork)” is a branch of a river, which is not filled.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “any of the other large species that occur in the United States”, and the map does not draw it: the words set the bird, as food, against the other large species of that land; they do not give the land as this bird’s range.",
+   "key_sha256": "e97d7bb81660eb4477e626a111e6119130bf2d2813e0e7e394efa711cf8d34da",
+   "note": "“considerably superior to any of the other large species that occur in the United States” compares the bird as food with other species; it does not give the United States as this bird's range.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saskatchewan is filled from a book of 1840–44, for “the Saskatchewan Plains”; Alaska, Alberta and five more states for sentences of Wikipedia’s (Nebraska whole, for its Sandhills). Canada and the United States are not filled beyond these: the first line below gives the bird only parts of them. Iowa, Illinois, Kansas, Nevada, California and New Mexico are not filled: the bird is gone from them. Not drawn: the book’s limits “Missouri, lat. 41°, to Slave Lake, lat. 61°”, its “Rocky Mountains”, and the river Platte.",
+   "key_sha256": "cce55a63461669e09d88dcfb81687b4bb702af736b36360e1a4b6a017c0b267a",
+   "note": "The map list matches the note: Saskatchewan from the 1840–44 book, then Alaska, Alberta and five more (North Dakota, Michigan, Wisconsin, Washington, Nebraska), with Nebraska filled for “Nebraska Sandhills”. The six states left unfilled match “extirpated from California […]”, and the limits, the Rocky Mountains and the Platte are correctly listed as not drawn.",
+   "rests_on": [
+    "range21",
+    "range21",
+    "range21",
+    "range21",
+    "food2",
+    "food2",
+    "wp:lead/p1/s2",
+    "wp:Nesting_habitat/p1/s8",
+    "wp:Breeding/p1/s6",
+    "wp:Winter_habitat/p1/s2",
+    "wp:Winter_habitat/p1/s7",
+    "wp:Management/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Saskatchewan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Abundant on the Saskatchewan Plains”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "083affff63521af1f41f347eaf48e11d6a44fb80b809515086abfd95beb1a619",
+   "note": "“Abundant on the Saskatchewan Plains” names Saskatchewan and says the bird is there, which carries “Lives”. The book means only the plains, a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2ff3607329d51cdb9eaf92c0968ee52d10319f00940fe39143281c627fc16448",
+   "note": "“found throughout Alaska” names the land as the bird's place without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alberta” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alberta”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9b9f8bf4afed4a07d841ab6bb80ba7942038f867afb1301f174d6bd93ce0c581",
+   "note": "“sharp-tailed grouse […]” names Alberta as a place where the bird lives and nests.",
+   "rests_on": [
+    "wp:Nesting_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Dakota”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "05f2857d11693aca2ed5755440a8022700aa444d225a9013d9a4c6123a895260",
+   "note": "“lekking … by sharp-tailed […]” places the bird in North Dakota without a hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Michigan” and “Wisconsin” are filled and listed under “Lives”, for these words of Wikipedia’s: “Michigan and Wisconsin”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c4f1b412193d3b0d4008fc3652531f6afc8a5d2314f2db9d9dddccbab769f23e",
+   "note": "The sentence says grouse use edge habitat \"during the winter […]\". That places the bird in both states, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Winter_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” is filled and listed under “Lives”, for these words of Wikipedia’s: “Washington”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "82b85618b0c460993fa2d8effdac1202ee8420aedcc011afb8de51516f6e9bc1",
+   "note": "\"sharp-tailed grouse […] ... were observed\" names Washington as a place where the bird was found. That carries \"Lives\" for Washington; California is not at issue here.",
+   "rests_on": [
+    "wp:Winter_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nebraska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nebraska Sandhills”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a07839ce10b3ac65a546f30ae727b6a11dd70e82605b81f1a1f3022f096a5074",
+   "note": "\"nesting sharp-tailed grouse […] Nebraska Sandhills\" places the bird in a part of Nebraska. Under the stated rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Management/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "832699a8533c8d1980d91af2e2aa6a7b72743c95c7b624bef6cbbbe202fd2dae",
+   "note": "\"listed as least concern\" states the same status as Wikidata's and gives no year, so no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f8a25f81f3706e2783fb10cf77f121bbb66d8e87bd10a51458e06c8c146d8ebc",
+   "note": "The sentence speaks only of extirpation from several states. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dancing ground",
+   "key_sha256": "ef200595c93af6fbc203077bf3e55d8bae33e8e63e0cb00344a8067d3f145288",
+   "note": "\"The lek, or […]\" and the lines on leks, display and mating stand under the title. The title claims nothing more than they say.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Lekking_habitat/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8",
+    "size21",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "b1779804c0c9a69b4dd2f58d3c8bbb5a864f1063bcb6e2b220f03b30222dcbcc",
+   "note": "Wikidata gives \"mass: 953 gram\" marked \"male organism\" and \"adult weight\", which matches \"A grown male, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "8b6e7009c72e5f036c95148278c98fda8a8d7db3a87ca1025dd34bb7e2c888a3",
+   "note": "Wikidata gives \"mass: 817 gram\" marked \"female organism\" and \"adult weight\", which matches \"A grown female, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a7c93301aa58f7a3f8255323c756dd124fefe4f4e4d92bfe4c034f5cf31612ca",
+   "note": "Under the title stand weights, the 1840–44 book's measurements and descriptions of plumage, combs and eye membrane. That is size and look, and nothing more is claimed.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "size4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size22",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tympanuchus phasianellus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Once in a while a male of low rank may behave like a female, walk up to the dominant male, and then fight him.",
+   "key_sha256": "c2363bb4d01ba5ea443e876c9f587f689391fbc0875098146bf07dee5e11723c",
+   "note": "The line matches \"Occasionally a low […]\": \"once in a while\" keeps \"occasionally\", \"may\" is kept, and \"then\" adds only the order the source's sequence already gives.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  }
+ ]
+}
