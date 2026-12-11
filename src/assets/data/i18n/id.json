@@ -24,15 +24,14 @@
       "Common name": null,
       "Power text": "Saat pemain lain mengambil aksi \u201cletakkan telur\u201d, letakkan 1 [egg] pada burung lain dengan sarang [ground].",
       "Flavor text": "Avocet Amerika membangun sarangnya sendiri, tetapi mereka juga menjadi parasit pada sarang burung lain.",
-      "Note": "Burung-burung ini semuanya adalah parasit sarang di alam liar: mereka bertelur di sarang burung lain. Burung cowbird bahkan tidak membangun sarangnya sendiri.<br>Ketika pemain lain menggunakan aksi [grassland] untuk meletakkan telur, kamu boleh meletakkan 1 telur. Kamu hanya boleh melakukan ini sekali di antara giliranmu, berapa pun banyaknya pemain lain yang meletakkan telur. Cowbird dapat meletakkan telur pada sarang bintang.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -388,7 +387,7 @@
       "Common name": "Burung hantu bergaris",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 75cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Panggilan burung hantu bergaris yang menghantui terdengar seperti \u201cSiapa yang memasakkan untukmu?\u201d",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -398,8 +397,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -407,15 +405,14 @@
       "Common name": null,
       "Power text": "Saat pemain lain mengambil aksi \u201cletakkan telur\u201d, letakkan 1 [egg] pada burung lain dengan sarang [cavity].",
       "Flavor text": "Bebek-bebek ini meletakkan telurnya di sarang bebek penghuni sarang rongga mana pun.",
-      "Note": "Burung-burung ini semuanya adalah parasit sarang di alam liar: mereka bertelur di sarang burung lain. Burung cowbird bahkan tidak membangun sarangnya sendiri.<br>Ketika pemain lain menggunakan aksi [grassland] untuk meletakkan telur, kamu boleh meletakkan 1 telur. Kamu hanya boleh melakukan ini sekali di antara giliranmu, berapa pun banyaknya pemain lain yang meletakkan telur. Cowbird dapat meletakkan telur pada sarang bintang.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -458,15 +455,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Burung-burung wren ini sebagian besar telah menghilang dari bagian timur wilayah sebarannya akibat pemangsaan sarang.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -706,7 +702,7 @@
       "Common name": "Rio-rio biru",
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Burung grosbeak sangat menyukai sulur-sulur kusut dan area semak di tepi hutan.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -716,8 +712,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -857,14 +852,15 @@
       "Common name": null,
       "Power text": "Lempar semua dadu yang tidak ada di tempat pakan. Jika ada yang berupa [rodent], timbun 1 [rodent] dari persediaan pada burung ini.",
       "Flavor text": "Burung elang ini lebih sering terlihat saat bermigrasi dibandingkan ketika berada di bagian dalam hutan.",
-      "Note": null,
+      "Note": "Burung yang memakan hewan pengerat atau ikan melempar semua dadu yang tidak berada di tempat pakan. (Perhatikan bahwa kamu tidak akan pernah melempar lebih dari 4 dadu, karena ketika semua 5 dadu berada di luar tempat pakan, tempat pakan harus langsung diatur ulang.) Lempar dadu di atas meja; dadu tidak kembali ke tempat pakan. Jika satu atau lebih dadu menunjukkan jenis yang ditentukan, ambil paling banyak 1 token dari jenis tersebut dari persediaan dan timbun di kartumu (lihat \u201cMenimbun makanan\u201d). Setiap token pada kartu burung bernilai 1 poin pada akhir permainan.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -872,15 +868,14 @@
       "Common name": null,
       "Power text": "Saat pemain lain mengambil aksi \u201cletakkan telur\u201d, letakkan 1 [egg] pada burung dengan sarang [bowl].",
       "Flavor text": "Cowbird meletakkan telur di sarang burung lain dan sering memecahkan atau mendorong keluar telur burung inang.",
-      "Note": "Burung-burung ini semuanya adalah parasit sarang di alam liar: mereka bertelur di sarang burung lain. Burung cowbird bahkan tidak membangun sarangnya sendiri.<br>Ketika pemain lain menggunakan aksi [grassland] untuk meletakkan telur, kamu boleh meletakkan 1 telur. Kamu hanya boleh melakukan ini sekali di antara giliranmu, berapa pun banyaknya pemain lain yang meletakkan telur. Cowbird dapat meletakkan telur pada sarang bintang.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -906,7 +901,7 @@
       "Common name": "Burung sapi kepala cokelat",
       "Power text": "Saat pemain lain mengambil aksi \u201cletakkan telur\u201d, letakkan 1 [egg] pada burung dengan sarang [bowl].",
       "Flavor text": "Cowbird tidak membuat sarang; mereka meletakkan telur-telurnya di sarang burung lain.",
-      "Note": "Burung-burung ini semuanya adalah parasit sarang di alam liar: mereka bertelur di sarang burung lain. Burung cowbird bahkan tidak membangun sarangnya sendiri.<br>Ketika pemain lain menggunakan aksi [grassland] untuk meletakkan telur, kamu boleh meletakkan 1 telur. Kamu hanya boleh melakukan ini sekali di antara giliranmu, berapa pun banyaknya pemain lain yang meletakkan telur. Cowbird dapat meletakkan telur pada sarang bintang.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -916,8 +911,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1035,7 +1029,7 @@
       "Common name": "Kambangan besar",
       "Power text": "Semua pemain menarik 1 [card] dari dek.",
       "Flavor text": "Kambangan besar tercepat yang pernah tercatat terbang dengan kecepatan 116 kilometer per jam.",
-      "Note": null,
+      "Note": "Tarik searah jarum jam, dimulai dari pemain aktif.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1045,7 +1039,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1217,15 +1212,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Burung-burung ini telah beradaptasi untuk bersarang di cerobong asap, bukan di pohon berongga.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1283,15 +1277,14 @@
       "Common name": null,
       "Power text": "Dapatkan 1 [seed] dari persediaan dan timbun pada kartu ini. Kapan pun, kamu boleh membelanjakan [seed] yang tertimbun pada kartu ini.",
       "Flavor text": "Coal tit menyimpan biji spruce (dan terkadang invertebrata) untuk musim dingin.",
-      "Note": "[seed] yang ditimbun pada burung-burung ini tidak dihitung sebagai bagian dari persediaanmu untuk keperluan tujuan akhir ronde, meskipun dapat digunakan untuk memainkan lebih banyak burung.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1442,7 +1435,7 @@
       "Common name": "Bambangan kecil",
       "Power text": "Dapatkan 1 [card] dalam keadaan terbuka yang dapat hidup di [grassland].",
       "Flavor text": "Hanya setinggi 38 cm, ini adalah salah satu cangak terkecil.",
-      "Note": "Jika tidak ada [card] dengan habitat tersebut yang tersedia, jangan mendapatkan apa pun.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1452,8 +1445,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1515,15 +1507,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Nighthawk bersifat krepuskular, memburu serangga terbang saat fajar dan senja.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1620,7 +1611,7 @@
       "Common name": "Elang cooper",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 75cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Elang cooper memburu burung hutan dan mamalia dengan sangat senyap.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1630,8 +1621,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1858,15 +1848,14 @@
       "Common name": null,
       "Power text": "Saat pemain lain mengambil aksi \u201cdapatkan makanan\u201d, dapatkan 1 [invertebrate] atau [fruit] dari tempat pakan pada akhir giliran mereka.",
       "Flavor text": "Burung ini membangun sarang berbentuk cangkir yang digantung di bawah dahan tinggi di pohon.",
-      "Note": "Jika semua dadu di tempat pakan menunjukkan sisi yang sama, kamu boleh mengatur ulang tempat pakan sebelum mendapatkan jenis makanan tertentu. Jika tempat pakan tidak berisi jenis makanan tertentu, kamu tidak mendapatkan apa pun.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2006,7 +1995,7 @@
       "Common name": "Burung-gereja erasia",
       "Power text": "Saat pemain lain mengambil aksi \u201cdapatkan makanan\u201d, dapatkan 1 [seed] dari tempat pakan pada akhir giliran mereka.",
       "Flavor text": "Sebuah tarian tradisional Jepang terinspirasi dari kepakan sayap burung gereja pohon.",
-      "Note": "Jika semua dadu di tempat pakan menunjukkan sisi yang sama, kamu boleh mengatur ulang tempat pakan sebelum mendapatkan jenis makanan tertentu. Jika tempat pakan tidak berisi jenis makanan tertentu, kamu tidak mendapatkan apa pun.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2016,8 +2005,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2224,7 +2212,7 @@
       "Common name": "Elang emas",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 100cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Elang emas sebagian besar memangsa hewan seukuran kelinci, tetapi dapat juga menyerang ternak dan burung.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2234,8 +2222,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2258,15 +2245,14 @@
       "Common name": null,
       "Power text": "Ulangi kekuatan cokelat pada burung lain di habitat ini.",
       "Flavor text": "Catbird meniru burung lain, dan mereka juga memiliki suara yang terdengar seperti kucing mengeong.",
-      "Note": "Beberapa burung memiliki kekuatan untuk mengulangi kekuatan cokelat burung lain. Burung yang diulangi harus berada di habitat yang sama.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2343,7 +2329,7 @@
       "Common name": "Beluk besar",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 100cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Burung-burung hantu yang kuat ini dapat membunuh mangsa besar, termasuk sigung, kucing, dan anjing.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2353,8 +2339,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2418,7 +2403,7 @@
       "Common name": "Kangkok pelari besar",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 50cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Roadrunner jarang terbang, tetapi akan melompat ke atas untuk menyambar mangsa dari udara.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2428,8 +2413,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2779,15 +2763,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Thomas Lincoln mengumpulkan burung pipit ini di Kanada bersama John James Audubon.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3095,15 +3078,14 @@
       "Common name": null,
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 75cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Harrier utara terbang rendah di atas rawa dan padang rumput untuk mencari mangsa.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3111,7 +3093,7 @@
       "Common name": "Ajuk-Ajuk utara",
       "Power text": "Ulangi kekuatan cokelat pada burung lain di habitat ini.",
       "Flavor text": "Seekor mockingbird jantan dapat mempelajari sekitar 200 lagu sepanjang hidupnya.",
-      "Note": "Beberapa burung memiliki kekuatan untuk mengulangi kekuatan cokelat burung lain. Burung yang diulangi harus berada di habitat yang sama.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3121,8 +3103,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3214,7 +3195,7 @@
       "Common name": "Alap-alap kawah",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 100cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Saat menukik untuk menyerang, alap-alap kawah dapat mencapai kecepatan hingga 320 kilometer per jam.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3224,8 +3205,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3443,7 +3423,7 @@
       "Common name": "Merganser dada merah",
       "Power text": "Tarik 2 [card]. Jika kamu melakukannya, buang 1 [card] dari tanganmu pada akhir giliranmu.",
       "Flavor text": "Seekor merganser dada merah tercatat terbang dengan kecepatan 160 kilometer per jam, yang tercepat di antara semua jenis bebek.",
-      "Note": null,
+      "Note": "Kekuatan ini menambahkan kartu ke aksi tarik kartu lahan basah, tetapi ada biayanya. Pemain berikutnya boleh memulai gilirannya saat kamu memutuskan kartu mana yang akan dibuang.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3453,7 +3433,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3546,15 +3527,14 @@
       "Common name": null,
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 75cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Elang ini berburu dari tempat bertengger, lalu menukik ke bawah saat mangsa berada di dekatnya.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3562,7 +3542,7 @@
       "Common name": "Elang ekor-merah",
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 75cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Film hampir selalu menggunakan suara elang ekor merah untuk raptor apa pun.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3572,8 +3552,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -3888,15 +3867,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Saat sumber daya melimpah, burung pipit lagu dapat membesarkan empat kelompok telur dalam setahun.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -3970,7 +3948,7 @@
       "Common name": "Blekok mandar",
       "Power text": "Dapatkan 1 [card] dalam keadaan terbuka yang dapat hidup di [wetland].",
       "Flavor text": "Dalam tampilan kawin, blekok mandar jantan menegakkan bulu hias panjangnya yang mencolok.",
-      "Note": "Jika tidak ada [card] dengan habitat tersebut yang tersedia, jangan mendapatkan apa pun.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3980,8 +3958,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4008,15 +3985,14 @@
       "Common name": null,
       "Power text": "Lihat 1 [card] dari dek. Jika kurang dari 75cm, selipkan di belakang burung ini. Jika tidak, buang.",
       "Flavor text": "Elang ini memberi makan anaknya mamalia kecil dan burung, tetapi yang dewasa sebagian besar memakan serangga.",
-      "Note": "Burung-burung ini memakan burung lain. Lihat rentang sayap dari kartu teratas di dek dan bandingkan dengan kekuatan berburu mereka.<br>Jika rentang sayap kartu teratas di dek kurang dari kekuatan berburu burung tersebut, selipkan kartu itu untuk menandakan bahwa predatormu berhasil berburu. Setiap kartu terselip bernilai 1 poin pada akhir permainan.<br>Jika rentang sayap kartu teratas sama dengan atau lebih besar dari kekuatan predatormu, buang kartu tersebut sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4244,15 +4220,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Burung-burung gereja ini menyukai area semak di banyak habitat, mulai dari tundra hingga gurun.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4452,15 +4427,14 @@
       "Common name": null,
       "Power text": "Saat pemain lain mengambil aksi \u201cletakkan telur\u201d, letakkan 1 [egg] pada burung dengan sarang [bowl].",
       "Flavor text": "Burung kukuk paruh kuning meletakkan telurnya di sarang burung-burung lain saat makanan melimpah.",
-      "Note": "Burung-burung ini semuanya adalah parasit sarang di alam liar: mereka bertelur di sarang burung lain. Burung cowbird bahkan tidak membangun sarangnya sendiri.<br>Ketika pemain lain menggunakan aksi [grassland] untuk meletakkan telur, kamu boleh meletakkan 1 telur. Kamu hanya boleh melakukan ini sekali di antara giliranmu, berapa pun banyaknya pemain lain yang meletakkan telur. Cowbird dapat meletakkan telur pada sarang bintang.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4468,15 +4442,14 @@
       "Common name": null,
       "Power text": "Jika burung ini berada di sebelah kanan semua burung lain di habitatnya, pindahkan ke habitat lain.",
       "Flavor text": "Karena burung-burung ini menyukai semak lebat, mereka lebih sering terdengar daripada terlihat.",
-      "Note": "Burung-burung ini semuanya dapat hidup di berbagai habitat, dan kekuatan mereka adalah berpindah dari habitat ke habitat\u2014tetapi hanya jika mereka adalah burung terakhir di baris tersebut. (Mereka boleh berada di kolom mana pun.) Ini bisa sangat kuat untuk meningkatkan kemampuanmu di banyak habitat, dan untuk meraih skor pada tujuan akhir ronde. Berhati-hatilah agar tidak memainkan burung lain di sebelah kanan salah satu kartu ini, atau kamu tidak akan dapat menggunakan kekuatannya!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -4943,7 +4916,7 @@
       "Common name": "Emu",
       "Power text": "Dapatkan semua [seed] yang ada di tempat pakan. Simpan setengahnya (dibulatkan ke atas), lalu pilih cara membagi sisanya di antara pemain lain.",
       "Flavor text": "Sebagian budaya adat melihat emu di awan Bima Sakti\u2014ia muncul pada musim bersarang.",
-      "Note": "Jangan membuang token biji apa pun; token-token tersebut harus dibagikan kepada pemain lain.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4953,8 +4926,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5175,7 +5147,7 @@
       "Common name": "Kea",
       "Power text": "Tarik 1 kartu bonus. Kamu boleh membuang sejumlah [wild] apa pun untuk menarik sejumlah kartu bonus tambahan yang sama. Simpan 1 dari kartu yang kamu tarik dan buang sisanya.",
       "Flavor text": "Nuri yang terancam punah ini pernah teramati membuat dan menggunakan alat.",
-      "Note": "Pertama-tama, kamu menarik 1 kartu bonus, lalu memutuskan berapa banyak kartu tambahan yang ingin kamu tarik dan membuang makanan sesuai jumlah tersebut. Keputusan ini hanya boleh dibuat sekali.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5185,8 +5157,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5421,7 +5392,7 @@
       "Common name": "Trulek topeng",
       "Power text": "Atur ulang tempat pakan, lalu, untuk setiap jenis makanan di tempat pakan, dapatkan 1 dari jenis makanan tersebut.",
       "Flavor text": "Burung-burung ini mempertahankan sarangnya dengan kicauan keras dan serangan menukik menggunakan taji di sayapnya.",
-      "Note": "Untuk dadu yang menunjukkan dua jenis makanan, kamu boleh mendapatkan kedua jenis tersebut. Namun, kekuatan burung ini memungkinkanmu mendapatkan paling banyak 1 token dari setiap jenis makanan. Keluarkan setiap dadu dari tempat pakan saat kamu mendapatkan makanan.<br><br>Saat menyelesaikan kekuatan ini, lempar dadu hanya sekali di awal. Jika, sebagai hasil dari mendapatkan makanan dengan kekuatan burung ini, semua dadu yang tersisa di tempat pakan menunjukkan sisi yang sama, kamu tidak boleh melemparnya ulang sebagai bagian dari aksi Trulek topeng.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5431,8 +5402,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -5932,7 +5902,7 @@
       "Common name": "Kasuari gelambir-ganda",
       "Power text": "Buang burung dari [forest] milikmu dan letakkan burung ini di tempatnya (jangan bayar biaya telur). Jika kamu melakukannya, letakkan 4 [egg] pada burung ini dan dapatkan 2 [fruit] dari persediaan.",
       "Flavor text": "Burung agresif ini penting untuk menyebarkan biji buah-buahan besar di hutan hujan.",
-      "Note": "Kamu harus membayar biaya makanan cassowary, tetapi tidak biaya telurnya. Kamu boleh memainkan cassowary di ruang kosong, tetapi kemudian kamu harus membayar biaya telurnya dan kamu tidak meletakkan telur atau mendapatkan buah.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -5942,8 +5912,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7355,7 +7324,7 @@
       "Common name": "Burung auket badak",
       "Power text": "Lempar 2 [die] apa pun. Jika kamu melempar setidaknya 1 [fish], timbun 1 [fish] dari persediaan pada burung ini. Semua pemain boleh membuang 1 [card] dari tangan mereka untuk mendapatkan 1 [fish] dari persediaan.",
       "Flavor text": "Untuk musim berbiak, burung pemburu berkelompok ini menumbuhkan struktur seperti tanduk di atas paruhnya.",
-      "Note": "Saat melempar 2 dadu, kamu hanya menimbun 1 [fish] meskipun kedua dadu menunjukkan [fish].<br>Bagian kedua dari kekuatan ini tidak bergantung pada bagian pertama: Semua pemain boleh membuang a untuk mendapatkan makanan, terlepas dari apakah lemparan dadu berhasil atau tidak. Kamu selalu termasuk dalam \u201csemua pemain.\u201d",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7365,8 +7334,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7607,15 +7575,14 @@
       "Common name": null,
       "Power text": "Lempar 1 [die] apa pun. Jika kamu melempar [invertebrate], timbun 1 [invertebrate] dari persediaan pada burung ini. Semua pemain boleh membuang 1 [card] dari tangan mereka untuk mendapatkan 1 [invertebrate] dari persediaan.",
       "Flavor text": "Seperti burung hantu, frogmouth berburu di malam hari \u2013 tetapi mereka menangkap mangsa dengan paruhnya, bukan dengan kakinya.",
-      "Note": "Melempar sisi ([invertebrate]/[seed]) dihitung sebagai melempar [invertebrate].<br>Bagian kedua dari kekuatan ini tidak bergantung pada bagian pertama: Semua pemain boleh membuang a untuk mendapatkan makanan, terlepas dari apakah lemparan dadu berhasil atau tidak. Kamu selalu termasuk dalam \u201csemua pemain.\u201d",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -7674,7 +7641,7 @@
       "Common name": "Sikatan hijau-laut",
       "Power text": "Jika kamu telah mendapatkan [invertebrate] dari tempat pakan pada giliran ini, dapatkan 1 [fruit] dari persediaan.",
       "Flavor text": "Warna verditer adalah biru pekat yang dibuat dengan menambahkan kapur atau putih kapur ke dalam larutan tembaga nitrat.",
-      "Note": "Kamu boleh menerapkan kekuatan ini pada [invertebrate] yang didapatkan sebelum atau sesudah mengaktifkan Sikatan hijau-laut. Namun, kamu hanya boleh menggunakan kekuatan ini sekali per giliran\u2014kamu hanya mendapatkan 1 [fruit] tidak peduli berapa banyak yang kamu dapatkan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7684,8 +7651,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7820,7 +7786,7 @@
       "Common name": "Perkutut jawa",
       "Power text": "Semua pemain boleh membuang 1 [seed] dari persediaan mereka untuk meletakkan 1 [egg].",
       "Flavor text": "Burung ini tersamarkan dengan baik untuk mencari makan di tanah terbuka.",
-      "Note": "Jika kamu membuang [seed], kamu boleh meletakkan [egg] pada burung apa pun, tidak harus pada Perkutut jawa itu sendiri.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7830,8 +7796,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

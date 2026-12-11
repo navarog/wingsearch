@@ -20,14 +20,13 @@
       "Common name": "Avoceta americana",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [ground].",
       "Flavor text": "Las avocetas americanas construyen sus propios nidos, pero tambi\u00e9n parasitan los nidos de otras aves.",
-      "Note": "Todas estas aves son par\u00e1sitos de nido en la naturaleza: ponen sus huevos en los nidos de otras aves. Los tordos ni siquiera construyen sus propios nidos.<br>Cuando otro jugador usa la acci\u00f3n [grassland] para poner huevos, puedes poner 1 huevo. Solo puedes hacerlo una vez entre turnos, sin importar cu\u00e1ntos otros jugadores pongan huevos. El tordo puede poner huevos en nidos estrella.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -329,14 +328,13 @@
       "Common name": "C\u00e1rabo norteamericano",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "El inquietante canto del c\u00e1rabo norteamericano suena como \u00ab\u00bfQui\u00e9n cocina para ti?\u00bb.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -344,14 +342,13 @@
       "Common name": "Porr\u00f3n isl\u00e1ndico",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [cavity].",
       "Flavor text": "Estos patos ponen sus huevos en el nido de cualquier pato que anide en cavidad.",
-      "Note": "Todas estas aves son par\u00e1sitos de nido en la naturaleza: ponen sus huevos en los nidos de otras aves. Los tordos ni siquiera construyen sus propios nidos.<br>Cuando otro jugador usa la acci\u00f3n [grassland] para poner huevos, puedes poner 1 huevo. Solo puedes hacerlo una vez entre turnos, sin importar cu\u00e1ntos otros jugadores pongan huevos. El tordo puede poner huevos en nidos estrella.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -389,14 +386,13 @@
       "Common name": "Cucarachero colinegro",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Estos chochines han desaparecido en gran parte de la zona oriental de su \u00e1rea de distribuci\u00f3n debido a la depredaci\u00f3n de nidos.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -603,14 +599,13 @@
       "Common name": "Azulillo grande",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Los picogordos prefieren especialmente las enredaderas enmara\u00f1adas y las zonas arbustivas en los bordes del bosque.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -736,13 +731,14 @@
       "Common name": "Busardo aliancho",
       "Power text": "Tira todos los datos que no est\u00e9n en el comedero. Si en alguno sale [rodent], obt\u00e9n 1 [rodent] y almac\u00e9nalo en esta carta.",
       "Flavor text": "Este gavil\u00e1n se ve m\u00e1s durante la migraci\u00f3n que cuando est\u00e1 en el interior del bosque.",
-      "Note": null,
+      "Note": "Las aves que comen roedores o pescados tiran todos los dados que no est\u00e9n en el comedero. (Ten en cuenta que nunca tirar\u00e1s m\u00e1s de 4 dados, porque cuando los 5 dados est\u00e1n fuera del comedero, este debe reiniciarse de inmediato.) Tira los dados sobre la mesa; no vuelven al comedero. Si uno o m\u00e1s dados muestran el tipo indicado, toma como mucho hasta 1 ficha de ese tipo del suministro y almac\u00e9nala en tu carta (v\u00e9ase \u201cAlmacenar alimento\u201d). Cada ficha en un ave vale 1 punto al final de la partida.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -750,14 +746,13 @@
       "Common name": "Tordo ojirrojo",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [bowl].",
       "Flavor text": "Los vaqueros ponen huevos en los nidos de otras aves y a menudo rompen o expulsan los huevos del ave anfitriona.",
-      "Note": "Todas estas aves son par\u00e1sitos de nido en la naturaleza: ponen sus huevos en los nidos de otras aves. Los tordos ni siquiera construyen sus propios nidos.<br>Cuando otro jugador usa la acci\u00f3n [grassland] para poner huevos, puedes poner 1 huevo. Solo puedes hacerlo una vez entre turnos, sin importar cu\u00e1ntos otros jugadores pongan huevos. El tordo puede poner huevos en nidos estrella.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -779,14 +774,13 @@
       "Common name": "Tordo cabecipardo",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [bowl].",
       "Flavor text": "Los vaqueros no construyen nidos; ponen sus huevos en los nidos de otras aves.",
-      "Note": "Todas estas aves son par\u00e1sitos de nido en la naturaleza: ponen sus huevos en los nidos de otras aves. Los tordos ni siquiera construyen sus propios nidos.<br>Cuando otro jugador usa la acci\u00f3n [grassland] para poner huevos, puedes poner 1 huevo. Solo puedes hacerlo una vez entre turnos, sin importar cu\u00e1ntos otros jugadores pongan huevos. El tordo puede poner huevos en nidos estrella.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -884,13 +878,14 @@
       "Common name": "Porr\u00f3n coacoxtle",
       "Power text": "Todos los jugadores roban 1 [card] del mazo.",
       "Flavor text": "El porr\u00f3n coacoxtle m\u00e1s r\u00e1pido registrado volaba a 116 kil\u00f3metros por hora.",
-      "Note": null,
+      "Note": "Roba en el sentido de las agujas del reloj, empezando por el jugador activo.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1050,14 +1045,13 @@
       "Common name": "Vencejo de chimenea",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Estas aves se han adaptado para anidar en chimeneas en lugar de en \u00e1rboles huecos.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1109,15 +1103,14 @@
       "Common name": "Carbonero garrapinos",
       "Power text": "Obt\u00e9n 1 [seed] del suministro y almac\u00e9nalo en esta carta. En cualquier momento, puedes gastar el [seed] almacenado en esta carta.",
       "Flavor text": "Los carboneros garrapinos almacenan semillas de picea (y a veces invertebrados) para el invierno.",
-      "Note": "[seed] almacenadas en estas aves no cuentan como si estuvieran en tu suministro a efectos de los objetivos de fin de ronda, aunque puedan usarse para jugar m\u00e1s aves.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1252,15 +1245,14 @@
       "Common name": "Avetorillo com\u00fan",
       "Power text": "Obt\u00e9n 1 [card] bocarriba que pueda vivir en [grassland].",
       "Flavor text": "Con solo 38 cm de altura, es una de las garzas m\u00e1s peque\u00f1as.",
-      "Note": "Si no hay ninguna [card] con ese h\u00e1bitat disponible, no obtienes nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1314,14 +1306,13 @@
       "Common name": "A\u00f1apero yanqui",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Los a\u00f1aperos son crepusculares y cazan insectos voladores al amanecer y al anochecer.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1404,14 +1395,13 @@
       "Common name": "Gavil\u00e1n de Cooper",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Los gavilanes de Cooper cazan aves y mam\u00edferos del bosque con gran sigilo.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1615,15 +1605,14 @@
       "Common name": "Orop\u00e9ndola europea",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de obtener alimento, obt\u00e9n 1 [invertebrate] o 1 [fruit] del comedero al final de su turno.",
       "Flavor text": "Esta ave construye un nido en forma de copa, suspendido de una rama alta de un \u00e1rbol.",
-      "Note": "Si todos los dados del comedero muestran la misma cara, puedes reiniciarlo antes de obtener el tipo de alimento espec\u00edfico. Si el comedero no contiene ning\u00fan tipo de alimento espec\u00edfico, no obtienes nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -1742,15 +1731,14 @@
       "Common name": "Gorri\u00f3n molinero",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de obtener alimento, obt\u00e9n 1 [seed] del comedero al final de su turno.",
       "Flavor text": "Una danza tradicional japonesa se inspir\u00f3 en el revoloteo del gorri\u00f3n molinero.",
-      "Note": "Si todos los dados del comedero muestran la misma cara, puedes reiniciarlo antes de obtener el tipo de alimento espec\u00edfico. Si el comedero no contiene ning\u00fan tipo de alimento espec\u00edfico, no obtienes nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -1929,14 +1917,13 @@
       "Common name": "\u00c1guila real",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 100 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Las \u00e1guilas reales comen sobre todo presas del tama\u00f1o de un conejo, pero pueden atacar al ganado y a otras aves.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -1958,14 +1945,13 @@
       "Common name": "P\u00e1jaro-gato gris",
       "Power text": "Repite un poder marr\u00f3n de otra ave de este h\u00e1bitat.",
       "Flavor text": "Los p\u00e1jaros gato imitan a otras aves, y tambi\u00e9n tienen un canto que suena como el maullido de un gato.",
-      "Note": "Algunas aves tienen el poder de repetir el poder marr\u00f3n de otra ave. El ave repetida debe estar en el mismo h\u00e1bitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2033,14 +2019,13 @@
       "Common name": "B\u00faho americano",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 100 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Estos b\u00fahos fuertes pueden matar presas grandes, como mofetas, gatos y perros.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2094,14 +2079,13 @@
       "Common name": "Correcaminos grande",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 50 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Los correcaminos rara vez vuelan, pero pueden saltar para arrebatar presas del aire.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2408,14 +2392,13 @@
       "Common name": "Chingolo de Lincoln",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Thomas Lincoln recolect\u00f3 este gorri\u00f3n en Canad\u00e1 junto con John James Audubon.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -2680,14 +2663,13 @@
       "Common name": "Aguilucho p\u00e1lido",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Los aguiluchos p\u00e1lidos vuelan bajo sobre marismas y pastizales en busca de presas.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -2695,14 +2677,13 @@
       "Common name": "Sinsonte norte\u00f1o",
       "Power text": "Repite un poder marr\u00f3n de otra ave de este h\u00e1bitat.",
       "Flavor text": "Un sinsonte macho puede aprender unas 200 canciones a lo largo de su vida.",
-      "Note": "Algunas aves tienen el poder de repetir el poder marr\u00f3n de otra ave. El ave repetida debe estar en el mismo h\u00e1bitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -2784,14 +2765,13 @@
       "Common name": "Halc\u00f3n peregrino",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 100 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Al lanzarse en picado para atacar, un halc\u00f3n peregrino puede alcanzar velocidades de hasta 320 kil\u00f3metros por hora.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -2980,13 +2960,14 @@
       "Common name": "Serreta mediana",
       "Power text": "Roba 2 [card]. Si lo haces, descarta 1 [card] de tu mano al final de tu turno.",
       "Flavor text": "Se registr\u00f3 que una serreta mediana volaba a 160 kil\u00f3metros por hora, la mayor velocidad de cualquier pato.",
-      "Note": null,
+      "Note": "Este poder a\u00f1ade cartas a la acci\u00f3n de robar carta(s) del humedal, pero tiene un coste. El siguiente jugador puede empezar su turno mientras decides qu\u00e9 carta(s) descartar.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3069,14 +3050,13 @@
       "Common name": "Busardo hombrorrojo",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Estos gavilanes cazan desde una percha, lanz\u00e1ndose en picado cuando hay presas cerca.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3084,14 +3064,13 @@
       "Common name": "Busardo colirrojo",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Las pel\u00edculas casi siempre usan el reclamo del busardo colirrojo para cualquier rapaz.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -3369,14 +3348,13 @@
       "Common name": "Chingolo cantor",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Cuando los recursos abundan, los chingolos cantores pueden criar cuatro puestas de huevos al a\u00f1o.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -3443,15 +3421,14 @@
       "Common name": "Garcilla cangrejera",
       "Power text": "Obt\u00e9n 1 [card] bocarriba que pueda vivir en [wetland].",
       "Flavor text": "En las exhibiciones de apareamiento, los machos de garcilla cangrejera erizan sus largas y vistosas plumas ornamentales.",
-      "Note": "Si no hay ninguna [card] con ese h\u00e1bitat disponible, no obtienes nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -3474,14 +3451,13 @@
       "Common name": "Busardo chapulinero",
       "Power text": "Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, sol\u00e1pala bajo esta carta. De lo contrario, desc\u00e1rtala.",
       "Flavor text": "Estos gavilanes alimentan a sus polluelos con peque\u00f1os mam\u00edferos y aves, pero los adultos comen principalmente insectos.",
-      "Note": "Estas aves se comen a otras aves. Mira la envergadura de la carta superior del mazo y comp\u00e1rala con su poder de caza.<br>Si la envergadura de la carta superior del mazo es inferior al poder de caza del ave, solapa esa carta para indicar que tu depredador caz\u00f3 con \u00e9xito. Cada carta solapada vale 1 punto al final de la partida.<br>Si la envergadura de la carta superior es igual o mayor que el poder de tu depredador, descarta la carta en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -3684,14 +3660,13 @@
       "Common name": "Chingolo coroniblanco",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Estos gorriones prefieren las zonas arbustivas de muchos h\u00e1bitats, desde la tundra hasta el desierto.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -3862,14 +3837,13 @@
       "Common name": "Cuclillo piquigualdo",
       "Power text": "Cuando otro jugador realice la acci\u00f3n de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [bowl].",
       "Flavor text": "Los cuclillos piquigualdos ponen sus huevos en los nidos de otras aves cuando hay abundancia de alimento.",
-      "Note": "Todas estas aves son par\u00e1sitos de nido en la naturaleza: ponen sus huevos en los nidos de otras aves. Los tordos ni siquiera construyen sus propios nidos.<br>Cuando otro jugador usa la acci\u00f3n [grassland] para poner huevos, puedes poner 1 huevo. Solo puedes hacerlo una vez entre turnos, sin importar cu\u00e1ntos otros jugadores pongan huevos. El tordo puede poner huevos en nidos estrella.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -3877,14 +3851,13 @@
       "Common name": "Reinita grande",
       "Power text": "Si esta ave est\u00e1 a la derecha del resto de aves de su h\u00e1bitat, mu\u00e9vela a otro h\u00e1bitat.",
       "Flavor text": "Como estas aves prefieren los matorrales densos, se oyen con m\u00e1s frecuencia de lo que se ven.",
-      "Note": "Todas estas aves pueden vivir en varios h\u00e1bitats, y su poder consiste en moverse de h\u00e1bitat a h\u00e1bitat, pero solo si son la \u00faltima ave de esa fila. (Pueden estar en cualquier columna). Esto puede ser muy \u00fatil para aumentar tus capacidades en varios h\u00e1bitats y para puntuar en los objetivos de fin de la ronda. \u00a1Ten cuidado de no jugar otra ave a la derecha de una de estas cartas, o no podr\u00e1s usar su poder!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -4360,7 +4333,7 @@
       "Common name": "Em\u00fa",
       "Power text": "Obt\u00e9n todos los [seed] que haya en el comedero. Qu\u00e9date con la mitad (redondeando hacia arriba) y luego decide c\u00f3mo repartir el resto entre el/los otro(s) jugador(es).",
       "Flavor text": "Algunas culturas ind\u00edgenas ven un em\u00fa en las nubes de la V\u00eda L\u00e1ctea \u2013 aparece en la \u00e9poca de anidaci\u00f3n.",
-      "Note": "No descartes ninguna ficha de semilla; deben repartirse entre los dem\u00e1s jugadores.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4370,8 +4343,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -4598,7 +4570,7 @@
       "Common name": "Kea",
       "Power text": "Roba 1 carta de bonificaci\u00f3n. Puedes descartar cualquier n\u00famero de [wild] para robar esa cantidad de cartas de bonificaci\u00f3n adicionales. Qu\u00e9date con 1 de las cartas que robaste y descarta el resto.",
       "Flavor text": "Estos loros en peligro de extinci\u00f3n han sido observados fabricando y usando herramientas.",
-      "Note": "Primero robas 1 carta de bonificaci\u00f3n, luego decides cu\u00e1ntas cartas adicionales quieres robar y descartas la cantidad correspondiente de alimento. Esta es una decisi\u00f3n \u00fanica.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4608,8 +4580,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -4856,7 +4827,7 @@
       "Common name": "Avefr\u00eda militar norte\u00f1a",
       "Power text": "Reinicia el comedero y luego, por cada tipo de alimento que haya en el comedero, obt\u00e9n 1 de ese tipo.",
       "Flavor text": "Estas aves defienden sus nidos con llamadas fuertes y ataques en picado usando los espolones de sus alas.",
-      "Note": "Para los dados que muestran dos tipos de alimento, puedes obtener ambos tipos. Sin embargo, el poder de esta ave te permite obtener hasta 1 ficha de cada tipo de alimento. Retira cada dado del comedero al obtener alimento.<br><br>Al resolver este poder, tira los dados solo una vez, al principio. Si, como resultado de obtener alimento con el poder de esta ave, los dados restantes del comedero muestran una sola cara, no puedes volver a tirarlos como parte de la acci\u00f3n de la Avefr\u00eda militar norte\u00f1a.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4866,8 +4837,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -5385,7 +5355,7 @@
       "Common name": "Casuario com\u00fan",
       "Power text": "Descarta un ave de tu [forest] y coloca esta ave en su lugar (no pagues el coste en huevos). Si lo haces, pon 4 [egg] en esta ave y obt\u00e9n 2 [fruit] del suministro.",
       "Flavor text": "Estas aves agresivas son importantes para dispersar las semillas de los frutos grandes en la selva tropical.",
-      "Note": "Debes pagar el coste en alimento del casuario, pero no el coste en huevos. Puedes jugar el casuario en un espacio vac\u00edo, pero entonces debes pagar su coste en huevos y no pones huevos ni obtienes fruto.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -5395,8 +5365,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -6862,7 +6831,7 @@
       "Common name": "Alca unic\u00f3rnea",
       "Power text": "Tira cualquier 2 [die]. Si sacas 1 [fish] o m\u00e1s, almacena 1 [fish] del suministro en esta ave. Todos los jugadores pueden descartar 1 [card] de su mano para obtener 1 [fish] del suministro.",
       "Flavor text": "Durante la temporada de cr\u00eda, estas aves que cazan en bandada desarrollan una estructura en forma de cuerno sobre sus picos.",
-      "Note": "Al tirar 2 dados, almacenas solo 1 [fish] aunque ambos dados muestren [fish].<br>La segunda mitad de estos poderes es independiente de la primera: Todos los jugadores pueden descartar una para obtener un alimento, tanto si la tirada tuvo \u00e9xito como si no. T\u00fa siempre est\u00e1s incluido en \u00abtodos los jugadores\u00bb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6872,8 +6841,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7123,7 +7091,7 @@
       "Common name": "Podargo de Ceil\u00e1n",
       "Power text": "Tira cualquier 1 [die]. Si sacas un [invertebrate], almacena 1 [invertebrate] del suministro en esta ave. Todos los jugadores pueden descartar 1 [card] de su mano para obtener 1 [invertebrate] del suministro.",
       "Flavor text": "Como los b\u00fahos, los podargos cazan de noche, pero capturan a sus presas con el pico, no con las patas.",
-      "Note": "Sacar la cara ([invertebrate]/[seed]) cuenta como sacar un [invertebrate].<br>La segunda mitad de estos poderes es independiente de la primera: Todos los jugadores pueden descartar una para obtener un alimento, tanto si la tirada tuvo \u00e9xito como si no. T\u00fa siempre est\u00e1s incluido en \u00abtodos los jugadores\u00bb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -7133,8 +7101,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -7199,7 +7166,7 @@
       "Common name": "Papamoscas verd\u00edn",
       "Power text": "Si has obtenido un [invertebrate] del comedero en este turno, obt\u00e9n 1 [fruit] del suministro.",
       "Flavor text": "El color verditer es un azul intenso que se obtiene a\u00f1adiendo tiza o blanco de Espa\u00f1a a una disoluci\u00f3n de nitrato de cobre.",
-      "Note": "Puedes aplicar este poder al [invertebrate] obtenido antes o despu\u00e9s de activar el Papamoscas verd\u00edn. Sin embargo, solo puedes usar el poder una vez por turno: obtienes solo 1 [fruit], sin importar cu\u00e1ntos hayas obtenido.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7209,8 +7176,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7351,7 +7317,7 @@
       "Common name": "Tortolita estriada",
       "Power text": "Todos los jugadores pueden descartar 1 [seed] de su suministro para poner 1 [egg].",
       "Flavor text": "Esta ave est\u00e1 bien camuflada para alimentarse en suelo abierto.",
-      "Note": "Si descartas una [seed] puedes poner el [egg] en cualquier ave, no necesariamente en la propia Tortolita estriada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7361,8 +7327,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

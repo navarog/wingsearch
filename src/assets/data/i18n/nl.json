@@ -20,14 +20,13 @@
       "Common name": "Amerikaanse kluut",
       "Power text": "als een andere speler de actie \"Eieren leggen\" uitvoert, legt deze vogel 1 [egg] op een andere vogel met een [ground]-nest.",
       "Flavor text": "Amerikaanse kluten bouwen hun eigen nesten, maar ze parasiteren ook op de nesten van andere vogels.",
-      "Note": "Deze vogels zijn in het wild allemaal nestparasieten: ze leggen eieren in de nesten van andere vogels. Koevogels bouwen zelfs hun eigen nest niet.<br>Wanneer een andere speler de actie [grassland] gebruikt om eieren te leggen, mag je 1 ei leggen. Je mag dit slechts eenmaal tussen je beurten doen, ongeacht hoeveel andere spelers eieren leggen. De koevogel kan eieren leggen op nestjokers.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -328,14 +327,13 @@
       "Common name": "Gestreepte bosuil",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 75 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "De spookachtige roep van de gestreepte bosuil klinkt als \u201eWie kookt er voor jou?\u201d",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -343,14 +341,13 @@
       "Common name": "IJslandse brilduiker",
       "Power text": "als een andere speler de actie \"Eieren leggen\" uitvoert, legt deze vogel 1 [egg] op een andere vogel met een [cavity]-nest.",
       "Flavor text": "Deze eenden leggen hun eieren in het nest van elke eend die in een holtenest broedt.",
-      "Note": "Deze vogels zijn in het wild allemaal nestparasieten: ze leggen eieren in de nesten van andere vogels. Koevogels bouwen zelfs hun eigen nest niet.<br>Wanneer een andere speler de actie [grassland] gebruikt om eieren te leggen, mag je 1 ei leggen. Je mag dit slechts eenmaal tussen je beurten doen, ongeacht hoeveel andere spelers eieren leggen. De koevogel kan eieren leggen op nestjokers.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -388,14 +385,13 @@
       "Common name": "Bewicks winterkoning",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Deze winterkoningen zijn in het oostelijke deel van hun leefgebied grotendeels verdwenen door predatie van nesten.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -595,14 +591,13 @@
       "Common name": "Blauwe bisschop",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Dikbekken houden vooral van verstrengelde klimplanten en struikachtige gebieden aan de randen van bossen.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -726,13 +721,14 @@
       "Common name": "Breedvleugelbuizerd",
       "Power text": "werp alle dobbelstenen die niet in het vogelhuisje liggen. Gooi je ten minste 1 [rodent], pak dan 1 [rodent] en bewaar die op deze kaart.",
       "Flavor text": "Deze havik wordt meer gezien tijdens de trek dan wanneer hij in het binnenste van het bos verblijft.",
-      "Note": null,
+      "Note": "Vogels die knaagdieren of vissen eten, werpen alle dobbelstenen die niet in het vogelhuisje zitten. (Let op: je werpt nooit meer dan 4 dobbelstenen, want als alle 5 dobbelstenen uit het vogelhuisje zijn, moet het direct opnieuw worden samengesteld.) Werp de dobbelstenen op tafel; ze gaan niet terug in het vogelhuisje. Als een of meer dobbelstenen de opgegeven voedselsoort tonen, neem je ten hoogste 1 fiche van die soort uit de voorraad en bewaar je het op je kaart (zie \u201cVoedsel bewaren\u201d). Elk fiche op een vogelkaart is aan het einde van het spel 1 punt waard.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -740,14 +736,13 @@
       "Common name": "Roodoogkoevogel",
       "Power text": "als een andere speler de actie \"Eieren leggen\" uitvoert, legt deze vogel 1 [egg] op een andere vogel met een [bowl]-nest.",
       "Flavor text": "Koevinken leggen eieren in de nesten van andere vogels en breken of duwen vaak de eieren van de gastheervogel eruit.",
-      "Note": "Deze vogels zijn in het wild allemaal nestparasieten: ze leggen eieren in de nesten van andere vogels. Koevogels bouwen zelfs hun eigen nest niet.<br>Wanneer een andere speler de actie [grassland] gebruikt om eieren te leggen, mag je 1 ei leggen. Je mag dit slechts eenmaal tussen je beurten doen, ongeacht hoeveel andere spelers eieren leggen. De koevogel kan eieren leggen op nestjokers.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -769,14 +764,13 @@
       "Common name": "Bruinkopkoevogel",
       "Power text": "als een andere speler de actie \"Eieren leggen\" uitvoert, legt deze vogel 1 [egg] op een andere vogel met een [bowl]-nest.",
       "Flavor text": "Koevinken bouwen geen nesten; ze leggen hun eieren in de nesten van andere vogels.",
-      "Note": "Deze vogels zijn in het wild allemaal nestparasieten: ze leggen eieren in de nesten van andere vogels. Koevogels bouwen zelfs hun eigen nest niet.<br>Wanneer een andere speler de actie [grassland] gebruikt om eieren te leggen, mag je 1 ei leggen. Je mag dit slechts eenmaal tussen je beurten doen, ongeacht hoeveel andere spelers eieren leggen. De koevogel kan eieren leggen op nestjokers.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -873,13 +867,14 @@
       "Common name": "Grote tafeleend",
       "Power text": "alle spelers trekken 1 [card] van de gedekte stapel.",
       "Flavor text": "De snelste geregistreerde grote tafeleend vloog 116 kilometer per uur.",
-      "Note": null,
+      "Note": "Trek met de klok mee, te beginnen bij de actieve speler.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1035,14 +1030,13 @@
       "Common name": "Schoorsteengierzwaluw",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Deze vogels hebben zich aangepast om in schoorstenen te nestelen in plaats van in holle bomen.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1094,14 +1088,13 @@
       "Common name": "Zwarte mees",
       "Power text": "pak 1 [seed] uit de voorraad en bewaar het op deze kaart. Je mag [seed] dat op deze kaart ligt op elk moment gebruiken.",
       "Flavor text": "Zwarte mezen slaan sparrenzaden op (en soms ongewervelden) voor de winter.",
-      "Note": "[seed] die op deze vogels zijn bewaard, tellen niet mee als in je voorraad voor de doelen aan het einde van de ronde, ook al kunnen ze worden gebruikt om meer vogels te spelen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1229,14 +1222,13 @@
       "Common name": "Woudaap",
       "Power text": "pak 1 open [card] die in [grassland] kan leven.",
       "Flavor text": "Met slechts 38 cm hoogte is dit een van de kleinste reigers.",
-      "Note": "Als er geen [card] met die leefomgeving beschikbaar is, pak je niets.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1289,14 +1281,13 @@
       "Common name": "Amerikaanse nachtzwaluw",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Amerikaanse nachtzwaluwen zijn schemeractief en jagen bij zonsopgang en zonsondergang op vliegende insecten.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1376,14 +1367,13 @@
       "Common name": "Coopers sperwer",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 75 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Cooper's sperwers jagen met grote geruisloosheid op bosvogels en zoogdieren.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1582,14 +1572,13 @@
       "Common name": "Wielewaal",
       "Power text": "als een andere speler de \"pak voedsel\"-actie uitvoert, pak dan aan het einde van zijn beurt 1 [invertebrate] of [fruit] uit het vogelhuisje.",
       "Flavor text": "Deze vogel bouwt een kopvormig nest dat hoog in een boom onder een tak hangt.",
-      "Note": "Als alle dobbelstenen in het vogelhuisje dezelfde zijde tonen, mag je het opnieuw samenstellen voordat je de specifieke voedselsoort pakt. Als het vogelhuisje de specifieke voedselsoort niet bevat, pak je niets.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -1701,14 +1690,13 @@
       "Common name": "Ringmus",
       "Power text": "als een andere speler de \"pak voedsel\"-actie uitvoert, pak dan aan het einde van zijn beurt 1 [seed] uit het vogelhuisje.",
       "Flavor text": "Een traditionele Japanse dans werd ge\u00efnspireerd door het fladderen van de ringmus.",
-      "Note": "Als alle dobbelstenen in het vogelhuisje dezelfde zijde tonen, mag je het opnieuw samenstellen voordat je de specifieke voedselsoort pakt. Als het vogelhuisje de specifieke voedselsoort niet bevat, pak je niets.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -1880,14 +1868,13 @@
       "Common name": "Steenarend",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 100 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Steenarenden eten meestal prooidieren ter grootte van een konijn, maar kunnen ook op vee en vogels jagen.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -1909,14 +1896,13 @@
       "Common name": "Katvogel",
       "Power text": "herhaal een bruine eigenschap van een andere vogel in deze leefomgeving.",
       "Flavor text": "Katvogels imiteren andere vogels, en ze hebben ook een roep die klinkt als een miauwende kat.",
-      "Note": "Enkele vogels hebben de eigenschap om de bruine eigenschap van een andere vogel te herhalen. De herhaalde vogel moet in dezelfde leefomgeving staan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -1983,14 +1969,13 @@
       "Common name": "Amerikaanse oehoe",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 100 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Deze sterke uilen kunnen grote prooi doden, waaronder stinkdieren, katten en honden.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2042,14 +2027,13 @@
       "Common name": "Grote renkoekoek",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 50 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Loopkoekoeken vliegen zelden, maar springen omhoog om prooi uit de lucht te grijpen.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2350,14 +2334,13 @@
       "Common name": "Lincolns gors",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Thomas Lincoln verzamelde deze mus samen met John James Audubon in Canada.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -2615,14 +2598,13 @@
       "Common name": "Blauwe kiekendief",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 75 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Amerikaanse blauwe kiekendieven vliegen laag over moerassen en graslanden op zoek naar prooi.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -2630,14 +2612,13 @@
       "Common name": "Spotlijster",
       "Power text": "herhaal een bruine eigenschap van een andere vogel in deze leefomgeving.",
       "Flavor text": "Een mannelijke spotlijster kan gedurende zijn leven ongeveer 200 liedjes leren.",
-      "Note": "Enkele vogels hebben de eigenschap om de bruine eigenschap van een andere vogel te herhalen. De herhaalde vogel moet in dezelfde leefomgeving staan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -2718,14 +2699,13 @@
       "Common name": "Slechtvalk",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 100 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Bij een duikaanval kan een slechtvalk snelheden tot 320 kilometer per uur bereiken.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -2911,13 +2891,14 @@
       "Common name": "Middelste zaagbek",
       "Power text": "trek 2 [card]. Doe je dat, leg dan aan het einde van je beurt 1 [card] af.",
       "Flavor text": "Een middelste zaagbek werd geregistreerd terwijl hij 160 kilometer per uur vloog, de snelste van alle eenden.",
-      "Note": null,
+      "Note": "Deze eigenschap voegt kaarten toe aan de actie kaart(en) trekken van het moeras, maar heeft een prijs. De volgende speler mag zijn beurt beginnen terwijl je bepaalt welke kaart(en) je wilt afleggen.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -2999,14 +2980,13 @@
       "Common name": "Roodschouderbuizerd",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 75 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Deze havikken jagen vanaf een zitplaats en duiken omlaag wanneer er prooi in de buurt is.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3014,14 +2994,13 @@
       "Common name": "Roodstaartbuizerd",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 75 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "In films wordt bijna altijd de roep van de roodstaartbuizerd gebruikt voor elke roofvogel.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -3294,14 +3273,13 @@
       "Common name": "Zanggors",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Wanneer er hulpbronnen in overvloed zijn, kunnen zanggorzen in \u00e9\u00e9n jaar vier legsels eieren grootbrengen.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -3368,14 +3346,13 @@
       "Common name": "Ralreiger",
       "Power text": "pak 1 open [card] die in [wetland] kan leven.",
       "Flavor text": "Bij paarvertoningen zetten mannelijke ralreigers hun lange, opvallende sierveren overeind.",
-      "Note": "Als er geen [card] met die leefomgeving beschikbaar is, pak je niets.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -3398,14 +3375,13 @@
       "Common name": "Prairiebuizerd",
       "Power text": "bekijk een [card] van de gedekte stapel. Is die < 75 cm, stop hem dan weg onder deze kaart. Zo niet, leg hem dan af.",
       "Flavor text": "Deze havikken voeren hun jongen kleine zoogdieren en vogels, maar volwassen dieren eten vooral insecten.",
-      "Note": "Deze vogels eten andere vogels. Kijk naar de vleugelwijdte van de bovenste kaart van de gedekte stapel en vergelijk die met hun jachtkracht.<br>Als de vleugelwijdte van de bovenste kaart in de gedekte stapel kleiner is dan de jachtkracht van de vogel, stop je die kaart weg om aan te geven dat de jacht van je roofvogel is gelukt. Elke weggestopte kaart is aan het einde van het spel 1 punt waard.<br>Als de vleugelwijdte van de bovenste kaart gelijk is aan of groter dan het vermogen van je roofvogel, leg je de kaart in plaats daarvan af.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -3603,14 +3579,13 @@
       "Common name": "Witkruingors",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Deze mussen houden van struikachtige gebieden in veel leefomgevingen, van toendra tot woestijn.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -3779,14 +3754,13 @@
       "Common name": "Geelsnavelkoekoek",
       "Power text": "als een andere speler de actie \"Eieren leggen\" uitvoert, legt deze vogel 1 [egg] op een andere vogel met een [bowl]-nest.",
       "Flavor text": "Geelsnavelkoekoeken leggen hun eieren in de nesten van andere vogels wanneer voedsel overvloedig is.",
-      "Note": "Deze vogels zijn in het wild allemaal nestparasieten: ze leggen eieren in de nesten van andere vogels. Koevogels bouwen zelfs hun eigen nest niet.<br>Wanneer een andere speler de actie [grassland] gebruikt om eieren te leggen, mag je 1 ei leggen. Je mag dit slechts eenmaal tussen je beurten doen, ongeacht hoeveel andere spelers eieren leggen. De koevogel kan eieren leggen op nestjokers.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -3794,14 +3768,13 @@
       "Common name": "Geelborstzanger",
       "Power text": "als deze vogel zich rechts van alle andere vogels in zijn leefomgeving bevindt, verplaats deze dan naar een andere leefomgeving.",
       "Flavor text": "Omdat deze vogels dichte struiken verkiezen, worden ze vaker gehoord dan gezien.",
-      "Note": "Deze vogels kunnen allemaal in verschillende leefomgevingen leven, en hun eigenschap is om zich van leefomgeving naar leefomgeving te verplaatsen, maar alleen als ze de laatste vogel in die rij zijn. (Ze kunnen in elke kolom staan.) Dit kan krachtig zijn om je mogelijkheden in meerdere leefomgevingen te vergroten en om te scoren op doelen einde ronde. Pas op dat je geen andere vogel rechts van een van deze kaarten speelt, anders kun je de eigenschap niet gebruiken!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -4185,14 +4158,13 @@
       "Common name": "Emoe",
       "Power text": "pak alle [seed] die zich in het vogelhuisje bevinden. Hou de helft (naar boven afgerond) en kies dan hoe je de rest onder de andere spelers verdeelt.",
       "Flavor text": "Sommige inheemse culturen zien een emoe in de wolken van de Melkweg; die verschijnt in de broedtijd.",
-      "Note": "Leg geen zaadfiches af; ze moeten aan andere spelers worden gegeven.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -4371,14 +4343,13 @@
       "Common name": "Kea",
       "Power text": "trek 1 bonuskaart. Je mag zoveel [wild] afleggen als je wilt om hetzelfde aantal extra bonuskaarten te trekken. Hou 1 van de getrokken kaarten en leg de rest af.",
       "Flavor text": "Van deze bedreigde papegaaien is waargenomen dat ze gereedschap maken en gebruiken.",
-      "Note": "Je trekt eerst 1 bonuskaart en beslist daarna hoeveel extra kaarten je wilt trekken, en legt het bijbehorende aantal voedsel af. Dit is een eenmalige beslissing.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -4573,14 +4544,13 @@
       "Common name": "Maskerkievit",
       "Power text": "werp alle dobbelstenen in het vogelhuisje. Doe je dat, pak dan 1 [invertebrate], [fish] of [rodent], indien aanwezig.",
       "Flavor text": "Deze vogels verdedigen hun nesten met luide roep en duikaanvallen waarbij ze de sporen op hun vleugels gebruiken.",
-      "Note": "Bij dobbelstenen die twee voedselsoorten tonen, mag je beide soorten pakken. Met de eigenschap van deze vogel mag je echter ten hoogste 1 fiche van elke voedselsoort pakken. Verwijder elke dobbelsteen uit het vogelhuisje terwijl je het voedsel pakt.<br><br>Werp de dobbelstenen bij het uitvoeren van deze eigenschap maar \u00e9\u00e9n keer, aan het begin. Als de overige dobbelstenen in het vogelhuisje na het pakken van voedsel met deze eigenschap slechts \u00e9\u00e9n zijde tonen, mag je ze niet opnieuw dobbelen als onderdeel van de actie van de Maskerkievit.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -4989,14 +4959,13 @@
       "Common name": "Helmkasuaris",
       "Power text": "leg een vogel uit je [forest] af en eg deze vogel ervoor in de plaats (betaal geen eikosten). Doe je dat, leg dan 4 [egg] op deze vogel en pak 2 [fruit] uit de voorraad.",
       "Flavor text": "Deze agressieve vogels zijn belangrijk voor het verspreiden van de zaden van grote vruchten in het regenwoud.",
-      "Note": "Je moet de voedselkosten van de cassowary betalen, maar niet de eikosten. Je mag de cassowary op een lege plek spelen, maar dan moet je de eikosten betalen en leg je geen eieren en pak je geen fruit.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -6150,14 +6119,13 @@
       "Common name": "Neushoornalk",
       "Power text": "werp 2 [die] naar keuze. Werp je ten minste 1 [fish], bewaar dan 1 [fish] uit de voorraad op deze vogel. Alle spelers mogen 1 [card] uit hun hand afleggen om 1 [fish] uit de voorraad te pakken.",
       "Flavor text": "Voor het broedseizoen groeit bij deze in groepen jagende vogels een hoornachtige structuur boven de snavel.",
-      "Note": "Wanneer je met 2 dobbelstenen werpt, bewaar je slechts 1 [fish], ook als beide dobbelstenen [fish] tonen.<br>De tweede helft van deze eigenschappen staat los van de eerste: Alle spelers mogen een afleggen om een voedsel te pakken, ongeacht of de worp is gelukt. Jij bent altijd inbegrepen bij \u201calle spelers.\u201d",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -6355,14 +6323,13 @@
       "Common name": "Ceylonkikkerbek",
       "Power text": "werp 1 [die] naar keuze. Werp je een [invertebrate], bewaar dan 1 [invertebrate] uit de voorraad op deze vogel. Alle spelers mogen 1 [card] uit hun hand afleggen om 1 [invertebrate] uit de voorraad te pakken.",
       "Flavor text": "Net als uilen jagen kikkerbekken 's nachts, maar ze vangen prooi met hun snavel, niet met hun poten.",
-      "Note": "Het werpen van de ([invertebrate]/[seed])-zijde telt als het werpen van een [invertebrate].<br>De tweede helft van deze eigenschappen staat los van de eerste: Alle spelers mogen een afleggen om een voedsel te pakken, ongeacht of de worp is gelukt. Jij bent altijd inbegrepen bij \u201calle spelers.\u201d",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -6415,14 +6382,13 @@
       "Common name": "Azuurvliegenvanger",
       "Power text": "heb je deze ronde een [invertebrate] uit het vogelhuisje gepakt, pak dan 1 [fruit] uit de voorraad.",
       "Flavor text": "De kleur verditer is een intens blauw, gemaakt door krijt of Spaans wit toe te voegen aan een kopernitraatoplossing.",
-      "Note": "Je mag deze eigenschap toepassen op [invertebrate] die je hebt gepakt voor of na het activeren van de Azuurvliegenvanger. Je mag de eigenschap echter slechts \u00e9\u00e9n keer per beurt gebruiken: je pakt maar 1 [fruit], ongeacht hoeveel je er hebt gepakt.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -6535,14 +6501,13 @@
       "Common name": "Zebraduif",
       "Power text": "alle spelers mogen 1 [seed] uit hun voorraad afleggen om 1 [egg] te leggen.",
       "Flavor text": "Deze vogel is goed gecamoufleerd wanneer hij op open grond foerageert.",
-      "Note": "Als je een [seed] aflegt, mag je het [egg] op een vogel naar keuze leggen, niet noodzakelijk op de Zebraduif zelf.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "607": {

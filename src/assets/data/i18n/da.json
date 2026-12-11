@@ -695,7 +695,7 @@
       "Common name": "Bredvinget V\u00e5ge",
       "Power text": "Sl\u00e5 med alle terningerne, der ikke ligger p\u00e5 foderbr\u00e6ttet. Hvis du sl\u00e5r nogen [rodent], m\u00e5 du tage 1 [rodent] og gemme det p\u00e5 dette kort.",
       "Flavor text": "Denne h\u00f8g ses oftere under tr\u00e6kket end n\u00e5r den er i skovens indre.",
-      "Note": null,
+      "Note": "Fugle, der spiser gnavere eller fisk, kaster alle terninger, der ikke ligger p\u00e5 foderbr\u00e6ttet (bem\u00e6rk, at man derfor aldrig kan kaste flere end 4 terninger, fordi, n\u00e5r alle 5 terninger er v\u00e6k fra foderbr\u00e6ttet, skal de kastes igen med det samme). Kast terningerne p\u00e5 bordet; de skal ikke tilbage i i fuglehuset endnu. Hvis \u00e9n eller flere terninger viser den specifikke f\u00f8detype, m\u00e5 spilleren tage 1 (og kun 1) f\u00f8debrik af den type fra forr\u00e5det og gemme den p\u00e5 sit kort (Se \u201dGemme f\u00f8de\u201d). Hver f\u00f8debrik p\u00e5 et fuglekort er 1 point v\u00e6rd i slutningen af spillet.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -835,7 +835,7 @@
       "Common name": "Stor Taffeland",
       "Power text": "Alle spillere tr\u00e6kker 1 [card] fra stakken.",
       "Flavor text": "Den hurtigste registrerede store taffeland fl\u00f8j med 116 kilometer i timen.",
-      "Note": null,
+      "Note": "Den aktive spiller tr\u00e6kker kort f\u00f8rst, og de resterende spillere tr\u00e6kker nu efter tur med urets retning.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2284,9 +2284,6 @@
       "Photographer": null,
       "m": [
         "Flavor text"
-      ],
-      "o": [
-        "Note"
       ]
     },
     "165": {
@@ -2771,7 +2768,7 @@
       "Common name": "Toppet Skallesluger",
       "Power text": "Tr\u00e6k 2 [card]. Hvis du g\u00f8r det, skal du smide 1 [card] fra din h\u00e5nd i slutningen af din tur.",
       "Flavor text": "En toppet skallesluger blev registreret med en flyvehastighed p\u00e5 160 kilometer i timen, den hurtigste af alle \u00e6nder.",
-      "Note": null,
+      "Note": "Den effekt f\u00f8jer til v\u00e5domr\u00e5dets \u201dTr\u00e6k kort\u201d-handling, men den har en pris. N\u00e6ste spiller m\u00e5 gerne begynde sin tur, mens spilleren v\u00e6lger, hvilke kort der skal smides.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6184,7 +6181,7 @@
       "Common name": "N\u00e6sehornsalk",
       "Power text": "Sl\u00e5 2 valgfri [die]. Hvis du sl\u00e5r mindst 1 [fish], gem 1 [fish] fra forr\u00e5det p\u00e5 denne fugl. Alle spillere m\u00e5 smide 1 [card] fra deres h\u00e5nd for at tage 1 [fish] fra forr\u00e5det.",
       "Flavor text": "I yngletiden f\u00e5r disse flokjagende fugle en hornlignende struktur over n\u00e6bbet.",
-      "Note": "N\u00e5r du sl\u00e5r 2 terninger, gemmer du kun 1 [fish], selvom begge terninger viser [fish].<br>Den anden halvdel af disse effekter er uafh\u00e6ngig af den f\u00f8rste: Alle spillere m\u00e5 smide a for at f\u00e5 en f\u00f8de, uanset om terningeslaget lykkedes. Du er altid inkluderet i \u201dalle spillere\u201d.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6194,8 +6191,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -6445,7 +6441,7 @@
       "Common name": "Gr\u00e5rygget Bladfr\u00f8mund",
       "Power text": "Sl\u00e5 1 valgfri [die]. Hvis du sl\u00e5r en [invertebrate], gem 1 [invertebrate] fra forr\u00e5det p\u00e5 denne fugl. Alle spillere m\u00e5 smide 1 [card] fra deres h\u00e5nd for at tage 1 [invertebrate] fra forr\u00e5det.",
       "Flavor text": "Ligesom ugler jager fr\u00f8munde om natten \u2013 men de fanger byttet med n\u00e6bbet, ikke med f\u00f8dderne.",
-      "Note": "Slag p\u00e5 ([invertebrate]/[seed])-siden t\u00e6ller som et slag med en [invertebrate].<br>Den anden halvdel af disse effekter er uafh\u00e6ngig af den f\u00f8rste: Alle spillere m\u00e5 smide a for at f\u00e5 en f\u00f8de, uanset om terningeslaget lykkedes. Du er altid inkluderet i \u201dalle spillere\u201d.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -6455,8 +6451,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -6521,7 +6516,7 @@
       "Common name": "Irfluesnapper",
       "Power text": "Hvis du har taget en [invertebrate] fra foderbr\u00e6ttet i denne tur, tag 1 [fruit] fra forr\u00e5det.",
       "Flavor text": "Farven verditer er en intens bl\u00e5, som fremstilles ved at tils\u00e6tte kridt eller hvidtekridt til en opl\u00f8sning af kobbernitrat.",
-      "Note": "Du m\u00e5 anvende denne effekt p\u00e5 [invertebrate], der er taget f\u00f8r eller efter aktiveringen af Irfluesnapper. Du m\u00e5 dog kun bruge effekten \u00e9n gang per tur \u2013 du f\u00e5r kun 1 [fruit], uanset hvor mange du fik.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6531,8 +6526,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -6673,7 +6667,7 @@
       "Common name": "Zebradue",
       "Power text": "Alle spillere m\u00e5 smide 1 [seed] fra deres forr\u00e5d for at l\u00e6gge 1 [egg].",
       "Flavor text": "Denne fugl er godt camoufleret, n\u00e5r den fouragerer p\u00e5 \u00e5ben jord.",
-      "Note": "Hvis du smider et [seed], m\u00e5 du l\u00e6gge [egg] p\u00e5 en valgfri fugl, ikke n\u00f8dvendigvis p\u00e5 selve Zebradue.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6683,8 +6677,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

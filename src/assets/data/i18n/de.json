@@ -19,14 +19,11 @@
       "Common name": "Braunhals-S\u00e4belschn\u00e4bler",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eEier legen\u201c, dann legt dieser Vogel 1 [egg] auf einen anderen Vogel mit [ground] Nest.",
       "Flavor text": "Braunhals-S\u00e4belschn\u00e4bler bauen eigene Nester, besetzen aber auch die Nester anderer V\u00f6gel.",
-      "Note": "Diese V\u00f6gel sind in freier Natur allesamt Nestparasiten: Sie legen ihre Eier in die Nester anderer V\u00f6gel. Kuhst\u00e4rlinge bauen nicht einmal ihre eigenen Nester.<br>Wenn ein Mitspieler die Aktion [grassland] nutzt, um Eier zu legen, kannst du 1 Ei legen. Dies kannst du nur 1x zwischen deinen Z\u00fcgen tun, unabh\u00e4ngig davon, wie viele andere Spieler Eier legen. Der Kuhst\u00e4rling kann Eier auf Sternnester legen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "4": {
       "English name": "American Bittern",
@@ -295,28 +292,22 @@
       "Common name": "Streifenkauz",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 75 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Der Ruf des Streifenkauz klingt wie \u201eWho cooks for you?\" (dt.: \u201eWer kocht f\u00fcr dich?\").",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "25": {
       "English name": "Barrow's Goldeneye",
       "Common name": "Spatelente",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eEier legen\u201c, dann legt dieser Vogel 1 [egg] auf einen anderen Vogel mit [cavity] Nest.",
       "Flavor text": "Diese Enten legen ihre Eier in das Nest jeder beliebigen Ente, die in H\u00f6hlen nistet.",
-      "Note": "Diese V\u00f6gel sind in freier Natur allesamt Nestparasiten: Sie legen ihre Eier in die Nester anderer V\u00f6gel. Kuhst\u00e4rlinge bauen nicht einmal ihre eigenen Nester.<br>Wenn ein Mitspieler die Aktion [grassland] nutzt, um Eier zu legen, kannst du 1 Ei legen. Dies kannst du nur 1x zwischen deinen Z\u00fcgen tun, unabh\u00e4ngig davon, wie viele andere Spieler Eier legen. Der Kuhst\u00e4rling kann Eier auf Sternnester legen.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "26": {
       "English name": "Bell's Vireo",
@@ -351,14 +342,11 @@
       "Common name": "Buschzaunk\u00f6nig",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Diese V\u00f6gel sind aufgrund von Nestr\u00e4ubern aus ihrem \u00f6stlichen Verbreitungsgebiet fast verschwunden.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "29": {
       "English name": "Black Redstart",
@@ -541,14 +529,11 @@
       "Common name": "Azurfink",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Azurfinken m\u00f6gen verworrene Ranken und strauchreiche Gebiete an Waldr\u00e4ndern besonders gern.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "43": {
       "English name": "Blue Jay",
@@ -658,13 +643,14 @@
       "Common name": "Breitfl\u00fcgelbussard",
       "Power text": "Wirf alle W\u00fcrfel, die nicht im Vogelh\u00e4uschen sing. Zeigt min. 1 [rodent], erhalte 1 [rodent] und lagere ihn auf dieser Karte.",
       "Flavor text": "Dieser Greifvogel wird w\u00e4hrend des Zuges h\u00e4ufiger gesehen als im Inneren des Waldes.",
-      "Note": null,
+      "Note": "V\u00f6gel, die Nager oder Fisch fressen, werfen alle W\u00fcrfel, die nicht im Vogelh\u00e4uschen sind. (Beachte, dass du nie mehr als 4 W\u00fcrfel werfen wirst, denn wenn alle 5 W\u00fcrfel aus dem Vogelh\u00e4uschen sind, m\u00fcssen sie sofort erneut geworfen werden.) Wirf die W\u00fcrfel auf den Tisch; sie kommen nicht zur\u00fcck ins Vogelh\u00e4uschen. Zeigt ein oder mehrere W\u00fcrfel den angegebenen Futtertyp, nimm maximal 1 Futter dieses Typs aus dem Vorrat und lagere es auf deiner Karte (siehe \u201eFutter lagern\u201c). Jedes Futter auf einem Vogel ist am Spielende 1 Siegpunkt wert.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -672,14 +658,11 @@
       "Common name": "Rotaugen-Kuhst\u00e4rling",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eEier legen\u201c, dann legt dieser Vogel 1 [egg] auf einen anderen Vogel mit [bowl] Nest.",
       "Flavor text": "Kuhst\u00e4rlinge legen ihre Eier in fremde Nester und zerbrechen die fremden Eier oder werfen sie hinaus.",
-      "Note": "Diese V\u00f6gel sind in freier Natur allesamt Nestparasiten: Sie legen ihre Eier in die Nester anderer V\u00f6gel. Kuhst\u00e4rlinge bauen nicht einmal ihre eigenen Nester.<br>Wenn ein Mitspieler die Aktion [grassland] nutzt, um Eier zu legen, kannst du 1 Ei legen. Dies kannst du nur 1x zwischen deinen Z\u00fcgen tun, unabh\u00e4ngig davon, wie viele andere Spieler Eier legen. Der Kuhst\u00e4rling kann Eier auf Sternnester legen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "53": {
       "English name": "Brown Pelican",
@@ -697,14 +680,11 @@
       "Common name": "Braunkopf-Kuhst\u00e4rling",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eEier legen\u201c, dann legt dieser Vogel 1 [egg] auf einen anderen Vogel mit [bowl] Nest.",
       "Flavor text": "Kuhst\u00e4rlinge bauen keine eigenen Nester. Sie legen ihre Eier in die Nester anderer V\u00f6gel.",
-      "Note": "Diese V\u00f6gel sind in freier Natur allesamt Nestparasiten: Sie legen ihre Eier in die Nester anderer V\u00f6gel. Kuhst\u00e4rlinge bauen nicht einmal ihre eigenen Nester.<br>Wenn ein Mitspieler die Aktion [grassland] nutzt, um Eier zu legen, kannst du 1 Ei legen. Dies kannst du nur 1x zwischen deinen Z\u00fcgen tun, unabh\u00e4ngig davon, wie viele andere Spieler Eier legen. Der Kuhst\u00e4rling kann Eier auf Sternnester legen.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "55": {
       "English name": "Bullfinch",
@@ -792,13 +772,14 @@
       "Common name": "Riesentafelente",
       "Power text": "Alle Spieler ziehen 1 [card] vom Nachziehstapel.",
       "Flavor text": "Die schnellste gemessene Riesentafelente flog 116 Kilometer pro Stunde.",
-      "Note": null,
+      "Note": "Ziehe im Uhrzeigersinn, beginnend mit dem aktuellen Spieler.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -940,14 +921,11 @@
       "Common name": "Schornsteinsegler",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Diese V\u00f6gel haben sich so weit angepasst, dass sie in Schornsteinen statt in hohlen B\u00e4umen nisten.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "73": {
       "English name": "Chipping Sparrow",
@@ -993,14 +971,11 @@
       "Common name": "Tannenmeise",
       "Power text": "Erhalte 1 [seed] aus dem Vorrat und lagere ihn auf dieser Karte. Du darfst auf dieser Karte gelagerte [seed] jederzeit ausgeben.",
       "Flavor text": "Tannenmeisen lagern Fichtensamen (und manchmal Wirbellose) f\u00fcr den Winter ein.",
-      "Note": "[seed], die auf diesen V\u00f6geln gelagert sind, z\u00e4hlen f\u00fcr die Zwecke der Rundenziele nicht als Teil deines Vorrats, auch wenn sie benutzt werden k\u00f6nnen, um weitere V\u00f6gel zu spielen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "77": {
       "English name": "Common Blackbird",
@@ -1119,14 +1094,11 @@
       "Common name": "Zwergdommel",
       "Power text": "Ziehe 1 offen liegende [card] mit einem Vogel, der im [grassland] leben kann.",
       "Flavor text": "Mit einer Gr\u00f6\u00dfe von nur 38 cm ist die Zwergdommel der kleinste Reiher.",
-      "Note": "Wenn kein [card] mit diesem Lebensraum verf\u00fcgbar ist, erh\u00e4ltst du nichts.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "86": {
       "English name": "Common Loon",
@@ -1175,14 +1147,11 @@
       "Common name": "Falkennachtschwalbe",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Diese V\u00f6gel sind d\u00e4mmerungsaktiv und jagen Fluginsekten in der Morgen- und Abendd\u00e4mmerung.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "90": {
       "English name": "Common Nightingale",
@@ -1250,14 +1219,11 @@
       "Common name": "Rundschwanzsperber",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 75 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "besonders geschickt und gut getarnt jagen Rundschwanzsperber Waldv\u00f6gel und S\u00e4ugetiere.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "96": {
       "English name": "Corsican Nuthatch",
@@ -1434,14 +1400,11 @@
       "Common name": "Pirol",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eFutter erhalten\u201c, erhalte am Ende seines Zuges 1 [invertebrate] oder 1 [fruit] aus dem Vogelh\u00e4uschen.",
       "Flavor text": "Dieser Vogel baut hoch oben im Baum ein napfartiges Nest, das zwischen zwei \u00c4sten h\u00e4ngt.",
-      "Note": "Wenn alle W\u00fcrfel im Vogelh\u00e4uschen dieselbe Seite offen zeigen, kannst du es erneut werfen, bevor du den bestimmten Futtertyp erh\u00e4ltst. Enth\u00e4lt das Vogelh\u00e4uschen kein Futter des bestimmten Futtertyps, erh\u00e4ltst du nichts.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "110": {
       "English name": "Eurasian Green Woodpecker",
@@ -1543,14 +1506,11 @@
       "Common name": "Feldsperling",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eFutter erhalten\u201c, erhalte am Ende seines Zuges 1 [seed] aus dem Vogelh\u00e4uschen.",
       "Flavor text": "Ein traditioneller japanischer Tanz wurde vom Flattern des Feldsperlings inspiriert.",
-      "Note": "Wenn alle W\u00fcrfel im Vogelh\u00e4uschen dieselbe Seite offen zeigen, kannst du es erneut werfen, bevor du den bestimmten Futtertyp erh\u00e4ltst. Enth\u00e4lt das Vogelh\u00e4uschen kein Futter des bestimmten Futtertyps, erh\u00e4ltst du nichts.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "118": {
       "English name": "European Bee-Eater",
@@ -1708,14 +1668,11 @@
       "Common name": "Steinadler",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 100 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Steinadler fressen meist Beute in der Gr\u00f6\u00dfe eines Kaninchens, greifen aber auch Vieh oder V\u00f6gel an.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "130": {
       "English name": "Grasshopper Sparrow",
@@ -1733,14 +1690,11 @@
       "Common name": "Katzenvogel",
       "Power text": "Kopiere die braune F\u00e4higkeit eines anderen Vogels in diesem Lebensraum.",
       "Flavor text": "Katzenv\u00f6gel imitieren andere V\u00f6gel, haben aber auch einen Ruf, der dem Miauen einer Katze \u00e4hnelt.",
-      "Note": "Einige V\u00f6gel haben die F\u00e4higkeit, die braune F\u00e4higkeit eines anderen Vogels zu kopieren. Der kopierte Vogel muss im selben Lebensraum sein.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "132": {
       "English name": "Great Blue Heron",
@@ -1800,14 +1754,11 @@
       "Common name": "Virginiauhu",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 100 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Diese starken Uhus k\u00f6nnen gro\u00dfe Beute wie Stinktiere, Katzen oder Hunde erledigen.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "137": {
       "English name": "Great Tit",
@@ -1853,14 +1804,11 @@
       "Common name": "Wegekuckuck",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 50 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Diese V\u00f6gel fliegen selten und springen stattdessen hoch, um Beute in der Luft zu fangen.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "141": {
       "English name": "Green Heron",
@@ -2126,14 +2074,11 @@
       "Common name": "Lincolnammer",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Thomas Lincoln erfasste diese Ammer zusammen mit John James Audubon in Kanada.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "162": {
       "English name": "Little Bustard",
@@ -2363,28 +2308,22 @@
       "Common name": "Kornweihe",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 75 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Kornweihen fliegen bei der Suche nach Beute tief \u00fcber Moore und Graslandschaften.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "180": {
       "English name": "Northern Mockingbird",
       "Common name": "Spottdrossel",
       "Power text": "Kopiere die braune F\u00e4higkeit eines anderen Vogels in diesem Lebensraum.",
       "Flavor text": "Eine m\u00e4nnliche Spottdrossel lernt in ihrem Leben bis zu 200 Lieder.",
-      "Note": "Einige V\u00f6gel haben die F\u00e4higkeit, die braune F\u00e4higkeit eines anderen Vogels zu kopieren. Der kopierte Vogel muss im selben Lebensraum sein.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "181": {
       "English name": "Northern Shoveler",
@@ -2458,14 +2397,11 @@
       "Common name": "Wanderfalke",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 100 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Im Sturzflug auf die Beute erreicht ein Wanderfalke Geschwindigkeiten von bis zu 320 km/h.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "187": {
       "English name": "Pied-Billed Grebe",
@@ -2637,13 +2573,14 @@
       "Common name": "Mittels\u00e4ger",
       "Power text": "Ziehe 2 [card]. Tust du das, wirf am Ende deines Zuges 1 [card] aus deiner Hand ab.",
       "Flavor text": "Ein Mittels\u00e4ger wurde mit 160 Kilometern pro Stunde fliegend gemessen und ist damit die schnellste aller Enten.",
-      "Note": null,
+      "Note": "Diese F\u00e4higkeit f\u00fcgt der Aktion des Lebensraums Wasser, bei der Karten gezogen werden, zus\u00e4tzliche Karten hinzu, hat aber ihren Preis. Der n\u00e4chste Spieler kann seinen Zug beginnen, w\u00e4hrend du entscheidest, welche Karte(n) du abwirfst.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -2718,28 +2655,22 @@
       "Common name": "Rotschulterbussard",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 75 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Diese Bussarde jagen von einem Sitzplatz aus und sto\u00dfen herab, wenn die Beute nah ist.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "206": {
       "English name": "Red-Tailed Hawk",
       "Common name": "Rotschwanzbussard",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 75 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "In Filmen wird meist der Schrei des Rotschwanzbussards f\u00fcr jeden beliebigen Raubvogel genutzt.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "207": {
       "English name": "Red-Winged Blackbird",
@@ -2986,14 +2917,11 @@
       "Common name": "Singammer",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Bei reichlichem Futterangebot k\u00f6nnen Singammern 4 Gelege ausbr\u00fcten und gro\u00dfziehen.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "226": {
       "English name": "Spotted Owl",
@@ -3053,14 +2981,11 @@
       "Common name": "Rallenreiher",
       "Power text": "Ziehe 1 offen liegende [card] mit einem Vogel, der im [wetland] leben kann.",
       "Flavor text": "W\u00e4hrend der Balz richten m\u00e4nnliche Rallenreiher ihr langes und pr\u00e4chtiges Kopfgefieder auf.",
-      "Note": "Wenn kein [card] mit diesem Lebensraum verf\u00fcgbar ist, erh\u00e4ltst du nichts.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "231": {
       "English name": "Steller's Jay",
@@ -3081,14 +3006,11 @@
       "Common name": "Pr\u00e4riebussard",
       "Power text": "Ziehe 1 [card] vom Nachziehstapel. Ist sie < 75 cm, schiebe sie unter diese Karte. Andernfalls wirf sie ab.",
       "Flavor text": "Diese Bussarde f\u00fcttern ihren K\u00fcken kleine S\u00e4ugetiere und V\u00f6gel, fressen selbst aber meist Insekten.",
-      "Note": "Diese V\u00f6gel fressen andere V\u00f6gel. Sieh dir die Spannweite der obersten Karte des Nachziehstapels an und vergleiche sie mit der Jagdf\u00e4higkeit des Vogels.<br>Ist die Spannweite der obersten Karte im Nachziehstapel weniger als die Jagdf\u00e4higkeit des Vogels, schiebe diese Karte unter deinen Greifvogel, um anzuzeigen, dass er erfolgreich gejagt hat. Jede Karte unter dieser Karte ist am Spielende 1 Siegpunkt wert.<br>Ist die Spannweite der obersten Karte gleich gro\u00df oder gr\u00f6\u00dfer als die Jagdf\u00e4higkeit deines Greifvogels, wirf stattdessen die Karte ab.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "233": {
       "English name": "Thekla's Lark",
@@ -3265,14 +3187,11 @@
       "Common name": "Dachsammer",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Diese Ammern m\u00f6gen Str\u00e4ucher in vielen Lebensr\u00e4umen, von der Tundra bis zur W\u00fcste.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "247": {
       "English name": "White-Faced Ibis",
@@ -3424,28 +3343,22 @@
       "Common name": "Gelbschnabelkuckuck",
       "Power text": "Nutzt ein Mitspieler die Aktion \u201eEier legen\u201c, dann legt dieser Vogel 1 [egg] auf einen anderen Vogel mit [bowl] Nest.",
       "Flavor text": "Gelbschnabelkuckucke legen bei einem reichlichen Futterangebot ihre Eier in die Nester anderer V\u00f6gel.",
-      "Note": "Diese V\u00f6gel sind in freier Natur allesamt Nestparasiten: Sie legen ihre Eier in die Nester anderer V\u00f6gel. Kuhst\u00e4rlinge bauen nicht einmal ihre eigenen Nester.<br>Wenn ein Mitspieler die Aktion [grassland] nutzt, um Eier zu legen, kannst du 1 Ei legen. Dies kannst du nur 1x zwischen deinen Z\u00fcgen tun, unabh\u00e4ngig davon, wie viele andere Spieler Eier legen. Der Kuhst\u00e4rling kann Eier auf Sternnester legen.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "259": {
       "English name": "Yellow-Breasted Chat",
       "Common name": "Gelbbrust-Walds\u00e4nger",
       "Power text": "Liegt dieser Vogel weiter rechts als alle anderen seines Lebensraums, darfst du ihn in einen anderen Lebensraum bewegen.",
       "Flavor text": "Da diese V\u00f6gel dichtes Geb\u00fcsch sehr gern m\u00f6gen, kann man sie h\u00e4ufiger h\u00f6ren als sehen.",
-      "Note": "Diese V\u00f6gel k\u00f6nnen alle in verschiedenen Lebensr\u00e4umen leben, und ihre F\u00e4higkeit besteht darin, sich von Lebensraum zu Lebensraum zu bewegen \u2013 aber nur, wenn sie der letzte Vogel in dieser Reihe sind. (Sie k\u00f6nnen in jeder Spalte sein.) Das kann sehr n\u00fctzlich sein, um deine F\u00e4higkeiten in mehreren Lebensr\u00e4umen zu verbessern und bei Rundenzielen zu punkten. Achte darauf, keinen anderen Vogel rechts von einer dieser Karten zu spielen, sonst kannst du ihre F\u00e4higkeit nicht nutzen!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "260": {
       "English name": "Yellow-Headed Blackbird",
@@ -3774,14 +3687,11 @@
       "Common name": "Emu",
       "Power text": "Erhalte alle [seed] aus dem Vogelh\u00e4uschen. Behalte die H\u00e4lfte (aufgerundet) und verteile den Rest beliebig an Mitspieler.",
       "Flavor text": "Einige indigene Kulturen erkennen in den Nebeln der Milchstra\u00dfe einen Emu.",
-      "Note": "Wirf keine Samen-Marker ab; sie m\u00fcssen an andere Spieler verteilt werden.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "287": {
       "English name": "Galah",
@@ -3929,14 +3839,11 @@
       "Common name": "Kea",
       "Power text": "Ziehe 1 Bonuskarte. Du darfst X [wild] abwerfen, um X weitere Bonuskarten zu ziehen. Behalte 1 der gezogenen Bonuskarten und wirf den Rest ab.",
       "Flavor text": "Diese bedrohten Papageien k\u00f6nnen Werkzeuge herstellen und benutzen.",
-      "Note": "Du ziehst zuerst 1 Bonuskarte, dann entscheidest du, wie viele zus\u00e4tzliche Karten du ziehen m\u00f6chtest, und wirfst die entsprechende Menge Futter ab. Dies ist eine einmalige Entscheidung.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "299": {
       "English name": "Kelp Gull",
@@ -4101,14 +4008,11 @@
       "Common name": "Maskenkiebitz",
       "Power text": "Wirf alle Futterw\u00fcrfel erneut ins Vogelh\u00e4uschen. Nimm dir f\u00fcr jede Futterart im Vogelh\u00e4uschen 1 Futter dieser Art aus dem Vorrat.",
       "Flavor text": "Diese V\u00f6gel setzen den Sporn an ihren Fl\u00fcgeln in Luftangriffen zur Verteidigung ihrer Nester ein.",
-      "Note": "Bei W\u00fcrfeln, die zwei Futtertypen zeigen, kannst du beide Typen erhalten. Die F\u00e4higkeit dieses Vogels erlaubt dir jedoch, maximal 1 Futter jedes Futtertyps zu erhalten. Entferne jeden W\u00fcrfel aus dem Vogelh\u00e4uschen, sobald du Futter erh\u00e4ltst.<br><br>Wirf die W\u00fcrfel bei der Abhandlung dieser F\u00e4higkeit nur einmal zu Beginn. Wenn die verbleibenden W\u00fcrfel im Vogelh\u00e4uschen infolge des Futtererhalts durch diese F\u00e4higkeit nur noch eine Seite offen zeigen, darfst du sie nicht als Teil der Aktion des Maskenkiebitzes neu werfen.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "314": {
       "English name": "Mistletoebird",
@@ -4450,14 +4354,11 @@
       "Common name": "Helmkasuar",
       "Power text": "Wirf einen Vogel aus deinem [forest] ab und spiele diese Karte an seine Stelle. Zahle die Futter-, aber keine Ei-Kosten. Lege dann 4 [egg] auf diesen Vogel und erhalte 2 [fruit] aus dem Vorrat.",
       "Flavor text": "Diese aggressiven V\u00f6gel sind wichtig f\u00fcr die Verbreitung der Samen gro\u00dfer Fr\u00fcchte im Regenwald.",
-      "Note": "Du musst die Futterkosten des Kasuars bezahlen, aber nicht die Ei-Kosten. Du kannst den Kasuar auf einen leeren Platz spielen, doch dann musst du seine Ei-Kosten bezahlen, und du legst keine Eier und erh\u00e4ltst keine Fr\u00fcchte.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "343": {
       "English name": "Spangled Drongo",
@@ -5484,14 +5385,11 @@
       "Common name": "Nashornalk",
       "Power text": "Wirf 2 [die]. Wenn du mindestens 1 [fish] w\u00fcrfelst, lagere 1 [fish] aus dem Vorrat auf diesen Vogel. Alle Spieler k\u00f6nnen 1 [card] aus ihrer Hand abwerfen, um 1 [fish] aus dem Vorrat zu erhalten.",
       "Flavor text": "Zur Brutzeit w\u00e4chst diesen schwarmjagenden V\u00f6geln eine hornartige Struktur \u00fcber dem Schnabel.",
-      "Note": "Wenn du mit 2 W\u00fcrfeln wirfst, lagerst du nur 1 [fish], auch wenn beide W\u00fcrfel [fish] zeigen.<br>Der zweite Teil dieser F\u00e4higkeiten ist unabh\u00e4ngig vom ersten: Alle Spieler k\u00f6nnen ein abwerfen, um ein Futter zu erhalten, unabh\u00e4ngig davon, ob der W\u00fcrfelwurf erfolgreich war. Du bist bei \u201ealle Spieler\u201c immer eingeschlossen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "422": {
       "English name": "Rock Pigeon",
@@ -5665,14 +5563,11 @@
       "Common name": "Ceylonschwalm",
       "Power text": "Wirf 1 [die]. Wenn du [invertebrate] w\u00fcrfelst, lagere 1 [invertebrate] aus dem Vorrat auf diesem Vogel. Alle Spieler k\u00f6nnen 1 [card] aus ihrer Hand abwerfen, um 1 [invertebrate] aus dem Vorrat zu erhalten.",
       "Flavor text": "Wie Eulen jagen auch diese Schwalme nachts, aber sie fangen ihre Beute mit dem Schnabel und nicht mit den F\u00fc\u00dfen.",
-      "Note": "Das Werfen der Seite ([invertebrate]/[seed]) z\u00e4hlt als Werfen eines [invertebrate].<br>Der zweite Teil dieser F\u00e4higkeiten ist unabh\u00e4ngig vom ersten: Alle Spieler k\u00f6nnen ein abwerfen, um ein Futter zu erhalten, unabh\u00e4ngig davon, ob der Wurf erfolgreich war. Du bist bei \u201ealle Spieler\u201c immer eingeschlossen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "436": {
       "English name": "Stork-Billed Kingfisher",
@@ -5721,14 +5616,11 @@
       "Common name": "Lazulischn\u00e4pper",
       "Power text": "Wenn du in diesem Zug ein [invertebrate] aus dem Vogelh\u00e4uschen erhalten hast, erhalte 1 [fruit] aus dem Vorrat.",
       "Flavor text": "Diese V\u00f6gel suchen oberhalb des Bl\u00e4tterdachs nach Nahrung und setzen sich auch gern auf Stromleitungen.",
-      "Note": "Du kannst diese F\u00e4higkeit auf [invertebrate] anwenden, die du vor oder nach dem Aktivieren des Lazulischn\u00e4ppers erh\u00e4ltst. Du kannst die F\u00e4higkeit jedoch nur einmal pro Zug nutzen \u2013 du erh\u00e4ltst nur 1 [fruit], egal wie viele du erhalten hast.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": "X",
-      "m": [
-        "Note"
-      ]
+      "Photographer": "X"
     },
     "440": {
       "English name": "Violet Cuckoo",
@@ -5833,14 +5725,11 @@
       "Common name": "Sperbert\u00e4ubchen",
       "Power text": "Alle Spieler k\u00f6nnen 1 [seed] aus ihrem Vorrat abwerfen, um 1 [egg] zu legen.",
       "Flavor text": "Dieser Vogel ist gut getarnt, um auf offenem Gel\u00e4nde zu fressen.",
-      "Note": "Wenn du ein [seed] abwirfst, darfst du das [egg] auf einen beliebigen Vogel legen, nicht notwendigerweise auf das Sperbert\u00e4ubchen selbst.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "573": {
       "English name": "Acadian Flycatcher",

@@ -24,7 +24,7 @@
       "Common name": "Amerikai gulip\u00e1n",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201etoj\u00e1srak\u00e1s\u201d akci\u00f3t v\u00e1lasztja, rakj 1 [egg]-et egy m\u00e1sik [ground] f\u00e9szk\u0171 mad\u00e1rra.",
       "Flavor text": "Az amerikai gulip\u00e1nok maguk \u00e9p\u00edtik f\u00e9szkeiket, de m\u00e1s madarak f\u00e9szkeiben is \u00e9l\u0151sk\u00f6dnek.",
-      "Note": "Ezek a madarak mind vadon f\u00e9szekparazit\u00e1k: m\u00e1s madarak f\u00e9szk\u00e9be rakj\u00e1k a toj\u00e1saikat. A teh\u00e9nmadarak m\u00e9g saj\u00e1t f\u00e9szket sem \u00e9p\u00edtenek.<br>Amikor egy m\u00e1sik j\u00e1t\u00e9kos a [grassland] akci\u00f3val toj\u00e1st rak le, te lerakhatsz 1 toj\u00e1st. Ezt a k\u00e9pess\u00e9get csak egyszer haszn\u00e1lhatod a k\u00f6reid k\u00f6z\u00f6tt, f\u00fcggetlen\u00fcl att\u00f3l, h\u00e1ny m\u00e1sik j\u00e1t\u00e9kos rak le toj\u00e1st. A teh\u00e9nmad\u00e1r csillagf\u00e9szkekre is rakhat toj\u00e1st.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -412,7 +411,7 @@
       "Common name": "Szalagos bagoly",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 75 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "A szalagos bagoly k\u00eds\u00e9rteties h\u00edv\u00e1sa \u00fagy hangzik, mintha azt k\u00e9rdezn\u00e9: \u201eKi f\u0151z neked?\u201d",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -422,8 +421,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -431,7 +429,7 @@
       "Common name": "Izlandi kercer\u00e9ce",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201etoj\u00e1srak\u00e1s\u201d akci\u00f3t v\u00e1lasztja, rakj 1 [egg]-et egy m\u00e1sik [cavity] f\u00e9szk\u0171 mad\u00e1rra.",
       "Flavor text": "Ezek a kacs\u00e1k b\u00e1rmely od\u00faban f\u00e9szkel\u0151 kacsa f\u00e9szk\u00e9be rakj\u00e1k toj\u00e1saikat.",
-      "Note": "Ezek a madarak mind vadon f\u00e9szekparazit\u00e1k: m\u00e1s madarak f\u00e9szk\u00e9be rakj\u00e1k a toj\u00e1saikat. A teh\u00e9nmadarak m\u00e9g saj\u00e1t f\u00e9szket sem \u00e9p\u00edtenek.<br>Amikor egy m\u00e1sik j\u00e1t\u00e9kos a [grassland] akci\u00f3val toj\u00e1st rak le, te lerakhatsz 1 toj\u00e1st. Ezt a k\u00e9pess\u00e9get csak egyszer haszn\u00e1lhatod a k\u00f6reid k\u00f6z\u00f6tt, f\u00fcggetlen\u00fcl att\u00f3l, h\u00e1ny m\u00e1sik j\u00e1t\u00e9kos rak le toj\u00e1st. A teh\u00e9nmad\u00e1r csillagf\u00e9szkekre is rakhat toj\u00e1st.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -441,8 +439,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -488,7 +485,7 @@
       "Common name": "Feh\u00e9rhas\u00fa \u00f6k\u00f6rszem",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "Ezek az \u00f6k\u00f6rszemek nagyr\u00e9szt elt\u0171ntek elterjed\u00e9si ter\u00fclet\u00fck keleti r\u00e9sz\u00e9r\u0151l a f\u00e9szekrabl\u00e1s miatt.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -498,8 +495,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -751,7 +747,7 @@
       "Common name": "K\u00e9k magt\u00f6r\u0151",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "A magcs\u0151r\u0171ek k\u00fcl\u00f6n\u00f6sen kedvelik az erd\u0151sz\u00e9lek kusz\u00e1lt ind\u00e1it \u00e9s cserj\u00e9s ter\u00fcleteit.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -761,8 +757,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -917,7 +912,7 @@
       "Common name": "Sz\u00e9lessz\u00e1rny\u00fa \u00f6lyv",
       "Power text": "Dobd ki a mad\u00e1retet\u0151n k\u00edv\u00fcl l\u00e9v\u0151 \u00f6sszes kock\u00e1t. Ha k\u00f6z\u00fcl\u00fck b\u00e1rmelyik [rodent], rakt\u00e1rozz el 1 [rodent]-t a k\u00e9szletb\u0151l erre a mad\u00e1rra.",
       "Flavor text": "Ez a h\u00e9ja vonul\u00e1s idej\u00e9n gyakrabban l\u00e1that\u00f3, mint amikor az erd\u0151 belsej\u00e9ben tart\u00f3zkodik.",
-      "Note": null,
+      "Note": "A r\u00e1gcs\u00e1l\u00f3kat vagy halakat ev\u0151 madarak az \u00f6sszes olyan kock\u00e1t dobj\u00e1k, amely nincs a mad\u00e1retet\u0151ben. (Figyelem: sosem fogsz 4-n\u00e9l t\u00f6bb kock\u00e1t dobni, mert ha mind az 5 kocka kiker\u00fcl a mad\u00e1retet\u0151b\u0151l, azt azonnal meg kell \u00faj\u00edtani.) A kock\u00e1kat az asztalon dobd; nem ker\u00fclnek vissza a mad\u00e1retet\u0151be. Ha egy vagy t\u00f6bb kock\u00e1n a megadott t\u00edpus l\u00e1tszik, legfeljebb 1 ilyen t\u00edpus\u00fa jelz\u0151t szerezz a k\u00e9szletb\u0151l, \u00e9s rakt\u00e1rozd el a k\u00e1rty\u00e1don (\u201eT\u00e1pl\u00e1l\u00e9k elrakt\u00e1roz\u00e1sa\u201d szab\u00e1ly szerint). A mad\u00e1rk\u00e1rty\u00e1n l\u00e9v\u0151 minden jelz\u0151 a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -927,7 +922,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -935,7 +931,7 @@
       "Common name": "V\u00f6r\u00f6sszem\u0171 gulyaj\u00e1r\u00f3",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201etoj\u00e1srak\u00e1s\u201d akci\u00f3t v\u00e1lasztja, rakj 1 [egg]-et egy [bowl] f\u00e9szk\u0171 mad\u00e1rra.",
       "Flavor text": "A teh\u00e9npintyek m\u00e1s madarak f\u00e9szk\u00e9be tojnak, \u00e9s gyakran \u00f6sszet\u00f6rik vagy kil\u00f6kik a gazdamad\u00e1r toj\u00e1sait.",
-      "Note": "Ezek a madarak mind vadon f\u00e9szekparazit\u00e1k: m\u00e1s madarak f\u00e9szk\u00e9be rakj\u00e1k a toj\u00e1saikat. A teh\u00e9nmadarak m\u00e9g saj\u00e1t f\u00e9szket sem \u00e9p\u00edtenek.<br>Amikor egy m\u00e1sik j\u00e1t\u00e9kos a [grassland] akci\u00f3val toj\u00e1st rak le, te lerakhatsz 1 toj\u00e1st. Ezt a k\u00e9pess\u00e9get csak egyszer haszn\u00e1lhatod a k\u00f6reid k\u00f6z\u00f6tt, f\u00fcggetlen\u00fcl att\u00f3l, h\u00e1ny m\u00e1sik j\u00e1t\u00e9kos rak le toj\u00e1st. A teh\u00e9nmad\u00e1r csillagf\u00e9szkekre is rakhat toj\u00e1st.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -945,8 +941,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -972,7 +967,7 @@
       "Common name": "Barnafej\u0171 gulyaj\u00e1r\u00f3",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201etoj\u00e1srak\u00e1s\u201d akci\u00f3t v\u00e1lasztja, rakj 1 [egg]-et egy [bowl] f\u00e9szk\u0171 mad\u00e1rra.",
       "Flavor text": "A teh\u00e9npintyek nem \u00e9p\u00edtenek f\u00e9szket; toj\u00e1saikat m\u00e1s madarak f\u00e9szk\u00e9be rakj\u00e1k.",
-      "Note": "Ezek a madarak mind vadon f\u00e9szekparazit\u00e1k: m\u00e1s madarak f\u00e9szk\u00e9be rakj\u00e1k a toj\u00e1saikat. A teh\u00e9nmadarak m\u00e9g saj\u00e1t f\u00e9szket sem \u00e9p\u00edtenek.<br>Amikor egy m\u00e1sik j\u00e1t\u00e9kos a [grassland] akci\u00f3val toj\u00e1st rak le, te lerakhatsz 1 toj\u00e1st. Ezt a k\u00e9pess\u00e9get csak egyszer haszn\u00e1lhatod a k\u00f6reid k\u00f6z\u00f6tt, f\u00fcggetlen\u00fcl att\u00f3l, h\u00e1ny m\u00e1sik j\u00e1t\u00e9kos rak le toj\u00e1st. A teh\u00e9nmad\u00e1r csillagf\u00e9szkekre is rakhat toj\u00e1st.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -982,8 +977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1104,7 +1098,7 @@
       "Common name": "R\u00f3kafej\u0171 r\u00e9ce",
       "Power text": "Minden j\u00e1t\u00e9kos h\u00faz 1 [card]-ot a paklib\u00f3l.",
       "Flavor text": "A leggyorsabban m\u00e9rt r\u00f3kafej\u0171 r\u00e9ce \u00f3r\u00e1nk\u00e9nt 116 kilom\u00e9teres sebess\u00e9ggel rep\u00fclt.",
-      "Note": null,
+      "Note": "H\u00fazz az \u00f3ramutat\u00f3 j\u00e1r\u00e1s\u00e1val megegyez\u0151 ir\u00e1nyban, a soron l\u00e9v\u0151 j\u00e1t\u00e9kossal kezdve.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1114,7 +1108,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1307,7 +1302,7 @@
       "Common name": "K\u00e9m\u00e9nysarl\u00f3sfecske",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "Ezek a madarak alkalmazkodtak ahhoz, hogy \u00fcreges f\u00e1k helyett k\u00e9m\u00e9nyekben f\u00e9szkeljenek.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1317,8 +1312,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1382,7 +1376,7 @@
       "Common name": "Fenyvescinege",
       "Power text": "Szerezz 1 [seed]-et a k\u00e9szletb\u0151l, \u00e9s rakt\u00e1rozd el ezen a k\u00e1rty\u00e1n. B\u00e1rmikor elk\u00f6lthetsz ezen a k\u00e1rty\u00e1n elrakt\u00e1rozott [seed]-et.",
       "Flavor text": "A fenyvescineg\u00e9k t\u00e9lre lucfeny\u0151magokat (\u00e9s n\u00e9ha gerinctelen \u00e1llatokat) t\u00e1rolnak el.",
-      "Note": "Az ezeken a madarakon elrakt\u00e1rozott [seed]-ek nem sz\u00e1m\u00edtanak a k\u00e9szletedben l\u00e9v\u0151nek a fordul\u00f3v\u00e9gi c\u00e9lok szempontj\u00e1b\u00f3l, b\u00e1r m\u00e1s madarak kij\u00e1tsz\u00e1s\u00e1ra felhaszn\u00e1lhat\u00f3k.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1392,8 +1386,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1553,7 +1546,7 @@
       "Common name": "T\u00f6rpeg\u00e9m",
       "Power text": "Szerezz 1 k\u00e9ppel felfel\u00e9 fekv\u0151 [card]-ot, amely \u00e9lhet a [grassland] \u00e9l\u0151helyen.",
       "Flavor text": "Mind\u00f6ssze 38 centim\u00e9ter magas, \u00edgy ez az egyik legkisebb g\u00e9m.",
-      "Note": "Ha nincs el\u00e9rhet\u0151 [card] abban az \u00e9l\u0151helyen, ne szerezz semmit.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1563,8 +1556,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1629,7 +1621,7 @@
       "Common name": "Estifecske",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "A lappanty\u00fak alkonyati \u00e1llatok: hajnalban \u00e9s sz\u00fcrk\u00fcletkor rep\u00fcl\u0151 rovarokra vad\u00e1sznak.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1639,8 +1631,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1740,7 +1731,7 @@
       "Common name": "Cooper-h\u00e9ja",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 75 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "A Cooper-h\u00e9j\u00e1k nagy lopakod\u00e1ssal vad\u00e1sznak erdei madarakra \u00e9s eml\u0151s\u00f6kre.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1750,8 +1741,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2002,7 +1992,7 @@
       "Common name": "S\u00e1rgarig\u00f3",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201et\u00e1pl\u00e1l\u00e9kszerz\u00e9s\u201d akci\u00f3t v\u00e1lasztja, a m\u00e1sik j\u00e1t\u00e9kos k\u00f6r\u00e9nek v\u00e9g\u00e9n szerezz 1 [invertebrate]-t vagy [fruit]-ot a mad\u00e1retet\u0151b\u0151l.",
       "Flavor text": "Ez a mad\u00e1r cs\u00e9sze alak\u00fa f\u00e9szket \u00e9p\u00edt, amely magasan a f\u00e1n, egy \u00e1g alatt f\u00fcgg.",
-      "Note": "Ha a mad\u00e1retet\u0151ben l\u00e9v\u0151 \u00f6sszes kocka ugyanazt az oldalt mutatja, meg\u00faj\u00edthatod a mad\u00e1retet\u0151t, miel\u0151tt megszerezn\u00e9d az adott t\u00e1pl\u00e1l\u00e9kt\u00edpust. Ha a mad\u00e1retet\u0151 nem tartalmazza az adott t\u00e1pl\u00e1l\u00e9kt\u00edpust, nem szerzel semmit.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2012,8 +2002,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2153,7 +2142,7 @@
       "Common name": "Mezei ver\u00e9b",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201et\u00e1pl\u00e1l\u00e9kszerz\u00e9s\u201d akci\u00f3t v\u00e1lasztja, a m\u00e1sik j\u00e1t\u00e9kos k\u00f6r\u00e9nek v\u00e9g\u00e9n szerezz 1 [seed]-et a mad\u00e1retet\u0151b\u0151l.",
       "Flavor text": "Egy hagyom\u00e1nyos jap\u00e1n t\u00e1ncot a mezei ver\u00e9b sz\u00e1rnycsapkod\u00e1sa ihletett.",
-      "Note": "Ha a mad\u00e1retet\u0151ben l\u00e9v\u0151 \u00f6sszes kocka ugyanazt az oldalt mutatja, meg\u00faj\u00edthatod a mad\u00e1retet\u0151t, miel\u0151tt megszerezn\u00e9d az adott t\u00e1pl\u00e1l\u00e9kt\u00edpust. Ha a mad\u00e1retet\u0151 nem tartalmazza az adott t\u00e1pl\u00e1l\u00e9kt\u00edpust, nem szerzel semmit.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2163,8 +2152,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2380,7 +2368,7 @@
       "Common name": "Szirti sas",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 100 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "A szirti sasok f\u0151k\u00e9nt ny\u00fal nagys\u00e1g\u00fa zs\u00e1km\u00e1nyt ejtenek, de haszon\u00e1llatokra \u00e9s madarakra is t\u00e1madhatnak.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2390,8 +2378,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2417,7 +2404,7 @@
       "Common name": "Macskamad\u00e1r",
       "Power text": "Ism\u00e9teld meg egy barna k\u00e9pess\u00e9get egy m\u00e1sik mad\u00e1ron ebben az \u00e9l\u0151helyben.",
       "Flavor text": "A macskamadarak m\u00e1s madarakat ut\u00e1noznak, \u00e9s van h\u00edv\u00e1suk is, amely macskany\u00e1vog\u00e1sra hasonl\u00edt.",
-      "Note": "N\u00e9h\u00e1ny mad\u00e1rnak van olyan k\u00e9pess\u00e9ge, hogy megism\u00e9tli egy m\u00e1sik mad\u00e1r barna k\u00e9pess\u00e9g\u00e9t. A megism\u00e9telt mad\u00e1rnak ugyanazon az \u00e9l\u0151helyen kell lennie.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2427,8 +2414,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2511,7 +2497,7 @@
       "Common name": "Amerikai uhu",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 100 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "Ezek az er\u0151s baglyok nagy zs\u00e1km\u00e1nyt is elejtenek, p\u00e9ld\u00e1ul b\u0171z\u00f6sborzokat, macsk\u00e1kat \u00e9s kuty\u00e1kat.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2521,8 +2507,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2586,7 +2571,7 @@
       "Common name": "Kaliforniai f\u00f6ldikakukk",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 50 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "A kakukkfut\u00f3k ritk\u00e1n rep\u00fclnek, de felugranak, hogy zs\u00e1km\u00e1nyt kapjanak el a leveg\u0151b\u0151l.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2596,8 +2581,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2977,7 +2961,7 @@
       "Common name": "Lincoln-s\u00e1rm\u00e1ny",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "Thomas Lincoln Kanad\u00e1ban gy\u0171jt\u00f6tte ezt a ver\u00e9bf\u00e9l\u00e9t John James Audubonnal egy\u00fctt.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2987,8 +2971,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3311,7 +3294,7 @@
       "Common name": "Amerikai r\u00e9tih\u00e9ja",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 75 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "Az amerikai r\u00e9tih\u00e9j\u00e1k alacsonyan rep\u00fclnek \u00e1t a mocsarak \u00e9s mez\u0151k felett, zs\u00e1km\u00e1nyt keresve.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3321,8 +3304,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3330,7 +3312,7 @@
       "Common name": "\u00c9nekes gezerig\u00f3",
       "Power text": "Ism\u00e9teld meg egy barna k\u00e9pess\u00e9get egy m\u00e1sik mad\u00e1ron ebben az \u00e9l\u0151helyben.",
       "Flavor text": "Egy h\u00edm g\u00fanymad\u00e1r \u00e9lete sor\u00e1n k\u00f6r\u00fclbel\u00fcl 200 dalt is megtanulhat.",
-      "Note": "N\u00e9h\u00e1ny mad\u00e1rnak van olyan k\u00e9pess\u00e9ge, hogy megism\u00e9tli egy m\u00e1sik mad\u00e1r barna k\u00e9pess\u00e9g\u00e9t. A megism\u00e9telt mad\u00e1rnak ugyanazon az \u00e9l\u0151helyen kell lennie.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3340,8 +3322,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3442,7 +3423,7 @@
       "Common name": "V\u00e1ndors\u00f3lyom",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 100 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "Zuhan\u00f3rep\u00fcl\u00e9ssel t\u00e1madva a v\u00e1ndors\u00f3lyom legfeljebb 320 kilom\u00e9ter/\u00f3r\u00e1s sebess\u00e9get \u00e9rhet el.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3452,8 +3433,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3686,7 +3666,7 @@
       "Common name": "\u00d6rv\u00f6s buk\u00f3",
       "Power text": "H\u00fazz 2 [card]-ot. Ha \u00edgy teszel, a k\u00f6r\u00f6d v\u00e9g\u00e9n dobj el 1 [card]-ot a kezedb\u0151l.",
       "Flavor text": "Egy \u00f6rv\u00f6s buk\u00f3r\u00f3l feljegyezt\u00e9k, hogy \u00f3r\u00e1nk\u00e9nt 160 kilom\u00e9teres sebess\u00e9ggel rep\u00fclt, ami a kacs\u00e1k k\u00f6z\u00fcl a leggyorsabb.",
-      "Note": null,
+      "Note": "Ez a k\u00e9pess\u00e9g k\u00e1rty\u00e1kat ad a vizes \u00e9l\u0151hely k\u00e1rtyah\u00faz\u00f3 akci\u00f3j\u00e1hoz, de ennek \u00e1ra van. M\u00edg te eld\u00f6nt\u00f6d, melyik k\u00e1rty\u00e1(ka)t dobod el, a k\u00f6vetkez\u0151 j\u00e1t\u00e9kos megkezdheti a k\u00f6r\u00e9t.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3696,7 +3676,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3798,7 +3779,7 @@
       "Common name": "V\u00f6r\u00f6sv\u00e1ll\u00fa \u00f6lyv",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 75 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "Ezek az \u00f6lyv\u00f6k egy \u00e1gr\u00f3l lesnek, \u00e9s lecsapnak, amikor k\u00f6zel van a zs\u00e1km\u00e1ny.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3808,8 +3789,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3817,7 +3797,7 @@
       "Common name": "R\u0151tfark\u00fa \u00f6lyv",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 75 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "A filmekben szinte mindig a r\u0151tfark\u00fa \u00f6lyv h\u00edv\u00f3hangj\u00e1t haszn\u00e1lj\u00e1k b\u00e1rmely ragadoz\u00f3mad\u00e1rhoz.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3827,8 +3807,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4173,7 +4152,7 @@
       "Common name": "\u00c9nekes ver\u00e9bs\u00e1rm\u00e1ny",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "Ha b\u0151s\u00e9gesek az er\u0151forr\u00e1sok, az \u00e9nekes ver\u00e9bs\u00e1rm\u00e1nyok egy \u00e9v alatt n\u00e9gy f\u00e9szekaljat is felnevelhetnek.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4183,8 +4162,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4267,7 +4245,7 @@
       "Common name": "\u00dcst\u00f6k\u00f6sg\u00e9m",
       "Power text": "Szerezz 1 k\u00e9ppel felfel\u00e9 fekv\u0151 [card]-ot, amely \u00e9lhet a [wetland] \u00e9l\u0151helyen.",
       "Flavor text": "P\u00e1rz\u00e1si bemutat\u00f3n a h\u00edm \u00fcst\u00f6k\u00f6sg\u00e9mek felborzolj\u00e1k hossz\u00fa, l\u00e1tv\u00e1nyos tollbokr\u00e9t\u00e1ikat.",
-      "Note": "Ha nincs el\u00e9rhet\u0151 [card] abban az \u00e9l\u0151helyen, ne szerezz semmit.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4277,8 +4255,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4305,7 +4282,7 @@
       "Common name": "Pr\u00e9ri\u00f6lyv",
       "Power text": "N\u00e9zz meg 1 [card]-ot a paklib\u00f3l. Ha sz\u00e1rnyfeszt\u00e1vja kisebb, mint 75 cm, cs\u00fasztasd be ezen mad\u00e1r m\u00f6g\u00e9. Ha nem, dobd el.",
       "Flavor text": "Ezek az \u00f6lyv\u00f6k kis eml\u0151s\u00f6kkel \u00e9s madarakkal etetik fi\u00f3k\u00e1ikat, a feln\u0151ttek azonban f\u0151leg rovarokat esznek.",
-      "Note": "Ezek a madarak m\u00e1s madarakat esznek. N\u00e9zd meg a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vj\u00e1t, \u00e9s hasonl\u00edtsd \u00f6ssze a ragadoz\u00f3 vad\u00e1szk\u00e9pess\u00e9g\u00e9vel.<br>Ha a pakli legfels\u0151 k\u00e1rty\u00e1j\u00e1nak sz\u00e1rnyfeszt\u00e1vja kisebb, mint a mad\u00e1r vad\u00e1szk\u00e9pess\u00e9ge, cs\u00fasztasd be azt a k\u00e1rty\u00e1t, jelezve, hogy a ragadoz\u00f3d vad\u00e1szata sikerrel j\u00e1rt. Minden becs\u00fasztatott k\u00e1rtya a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r.<br>Ha a legfels\u0151 k\u00e1rtya sz\u00e1rnyfeszt\u00e1vja egyenl\u0151 vagy nagyobb, mint a ragadoz\u00f3d k\u00e9pess\u00e9ge, helyette dobd el a k\u00e1rty\u00e1t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4315,8 +4292,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4565,7 +4541,7 @@
       "Common name": "Koron\u00e1s ver\u00e9bs\u00e1rm\u00e1ny",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "Ezek a verebek sok \u00e9l\u0151helyen szeretik a boz\u00f3tos ter\u00fcleteket, a tundr\u00e1t\u00f3l a sivatagig.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4575,8 +4551,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4788,7 +4763,7 @@
       "Common name": "S\u00e1rgacs\u0151r\u0171 es\u0151kakukk",
       "Power text": "Amikor egy m\u00e1sik j\u00e1t\u00e9kos a \u201etoj\u00e1srak\u00e1s\u201d akci\u00f3t v\u00e1lasztja, rakj 1 [egg]-et egy [bowl] f\u00e9szk\u0171 mad\u00e1rra.",
       "Flavor text": "A s\u00e1rgacs\u0151r\u0171 es\u0151kakukkok m\u00e1s madarak f\u00e9szkeibe rakj\u00e1k toj\u00e1saikat, ha b\u0151ven van t\u00e1pl\u00e1l\u00e9k.",
-      "Note": "Ezek a madarak mind vadon f\u00e9szekparazit\u00e1k: m\u00e1s madarak f\u00e9szk\u00e9be rakj\u00e1k a toj\u00e1saikat. A teh\u00e9nmadarak m\u00e9g saj\u00e1t f\u00e9szket sem \u00e9p\u00edtenek.<br>Amikor egy m\u00e1sik j\u00e1t\u00e9kos a [grassland] akci\u00f3val toj\u00e1st rak le, te lerakhatsz 1 toj\u00e1st. Ezt a k\u00e9pess\u00e9get csak egyszer haszn\u00e1lhatod a k\u00f6reid k\u00f6z\u00f6tt, f\u00fcggetlen\u00fcl att\u00f3l, h\u00e1ny m\u00e1sik j\u00e1t\u00e9kos rak le toj\u00e1st. A teh\u00e9nmad\u00e1r csillagf\u00e9szkekre is rakhat toj\u00e1st.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4798,8 +4773,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4807,7 +4781,7 @@
       "Common name": "P\u00e1paszemes lombj\u00e1r\u00f3",
       "Power text": "Ha ez a mad\u00e1r az \u00f6sszes t\u00f6bbi mad\u00e1rnak a jobb oldal\u00e1n van az \u00e9l\u0151hely\u00e9n, helyezd \u00e1t egy m\u00e1sik \u00e9l\u0151helyre.",
       "Flavor text": "Mivel s\u0171r\u0171 boz\u00f3tosokat kedvelnek, ezeket a madarakat gyakrabban lehet hallani, mint l\u00e1tni.",
-      "Note": "Ezek a madarak mind t\u00f6bbf\u00e9le \u00e9l\u0151helyen k\u00e9pesek \u00e9lni, k\u00e9pess\u00e9g\u00fck pedig az, hogy \u00e9l\u0151helyr\u0151l \u00e9l\u0151helyre helyezz\u00e9k \u00e1t magukat \u2013 de csak akkor, ha \u0151k az utols\u00f3 mad\u00e1r az adott sorban. (B\u00e1rmely oszlopban lehetnek.) Ez er\u0151s lehet t\u00f6bb \u00e9l\u0151helyen n\u00f6velve a k\u00e9pess\u00e9geidet, \u00e9s a fordul\u00f3v\u00e9gi c\u00e9lok pontoz\u00e1s\u00e1n\u00e1l is. \u00dcgyelj r\u00e1, hogy ne j\u00e1tssz ki m\u00e1sik madarat ezen k\u00e1rty\u00e1k egyik\u00e9nek jobb oldal\u00e1ra, k\u00fcl\u00f6nben nem tudod haszn\u00e1lni a k\u00e9pess\u00e9g\u00e9t!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4817,8 +4791,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5302,7 +5275,7 @@
       "Common name": "Emu",
       "Power text": "Szerezd meg az \u00f6sszes [seed]-et, ami a mad\u00e1retet\u0151ben van. Tartsd meg a fel\u00e9t (felfel\u00e9 kerek\u00edtve), majd v\u00e1laszd ki, hogyan oszd sz\u00e9t a marad\u00e9kot a t\u00f6bbi j\u00e1t\u00e9kos k\u00f6z\u00f6tt.",
       "Flavor text": "Egyes bennsz\u00fcl\u00f6tt kult\u00far\u00e1k emut l\u00e1tnak a Tej\u00fat felh\u0151iben \u2013 az a f\u00e9szkel\u00e9si id\u00e9nyben t\u0171nik el\u0151.",
-      "Note": "Ne dobj el egyetlen mag jelz\u0151t sem; ezeket ki kell osztani m\u00e1s j\u00e1t\u00e9kosok k\u00f6z\u00f6tt.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5312,8 +5285,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5540,7 +5512,7 @@
       "Common name": "Kea",
       "Power text": "H\u00fazz 1 b\u00f3nuszk\u00e1rty\u00e1t. B\u00e1rmennyi [wild]-ot eldobhatsz, hogy annyi tov\u00e1bbi b\u00f3nuszk\u00e1rty\u00e1t h\u00fazz. A h\u00fazott k\u00e1rty\u00e1k k\u00f6z\u00fcl tarts meg 1-et, a t\u00f6bbit dobd el.",
       "Flavor text": "Megfigyelt\u00e9k, hogy ezek a vesz\u00e9lyeztetett papag\u00e1jok eszk\u00f6z\u00f6ket k\u00e9sz\u00edtenek \u00e9s haszn\u00e1lnak.",
-      "Note": "El\u0151sz\u00f6r h\u00fazol 1 b\u00f3nuszk\u00e1rty\u00e1t, majd eld\u00f6nt\u00f6d, h\u00e1ny tov\u00e1bbi k\u00e1rty\u00e1t szeretn\u00e9l h\u00fazni, \u00e9s eldobsz ennek megfelel\u0151 mennyis\u00e9g\u0171 t\u00e1pl\u00e1l\u00e9kot. Ez egyszeri d\u00f6nt\u00e9s.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5550,8 +5522,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5798,7 +5769,7 @@
       "Common name": "\u00c1larcos b\u00edbic",
       "Power text": "\u00daj\u00edtsd meg a mad\u00e1retet\u0151t, majd minden t\u00e1pl\u00e1l\u00e9kfajt\u00e1b\u00f3l, ami a mad\u00e1retet\u0151ben van, szerezz 1-et.",
       "Flavor text": "Ezek a madarak hangos ki\u00e1lt\u00e1sokkal \u00e9s sz\u00e1rnyuk sarkanty\u00faival v\u00e9grehajtott lecsap\u00e1sos t\u00e1mad\u00e1sokkal v\u00e9dik f\u00e9szkeiket.",
-      "Note": "Ha a kock\u00e1k k\u00f6z\u00f6tt k\u00e9tf\u00e9le t\u00e1pl\u00e1l\u00e9kot mutat\u00f3 kocka van, mindk\u00e9t t\u00edpust szerezheted. Ez a mad\u00e1r k\u00e9pess\u00e9ge azonban minden t\u00e1pl\u00e1l\u00e9kt\u00edpusb\u00f3l legfeljebb 1 jelz\u0151t enged szerezni. Vedd le az egyes kock\u00e1kat a mad\u00e1retet\u0151r\u0151l, amint t\u00e1pl\u00e1l\u00e9kot szerzel.<br><br>Ennek a k\u00e9pess\u00e9gnek a v\u00e9grehajt\u00e1sa sor\u00e1n a kock\u00e1kat csak egyszer, az elej\u00e9n dobd. Ha a mad\u00e1retet\u0151ben maradt kock\u00e1k a mad\u00e1r k\u00e9pess\u00e9g\u00e9vel t\u00f6rt\u00e9n\u0151 t\u00e1pl\u00e1l\u00e9kszerz\u00e9s eredm\u00e9nyek\u00e9nt m\u00e1r csak egy oldalt mutatnak, nem dobhatod \u0151ket \u00fajra az \u00c1larcos b\u00edbic akci\u00f3ja r\u00e9szek\u00e9nt.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5808,8 +5779,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6321,7 +6291,7 @@
       "Common name": "Sisakos kazu\u00e1r",
       "Power text": "Dobj el egy madarat a [forest] sorodb\u00f3l, \u00e9s helyezd ezt a madarat annak hely\u00e9re (ne fizess toj\u00e1sk\u00f6lts\u00e9get). Ha \u00edgy teszel, rakj 4 [egg]-t erre a mad\u00e1rra, \u00e9s szerezz 2 [fruit]-ot a k\u00e9szletb\u0151l.",
       "Flavor text": "Ezek az agressz\u00edv madarak fontosak a nagy gy\u00fcm\u00f6lcs\u00f6k magjainak terjeszt\u00e9s\u00e9ben az es\u0151erd\u0151kben.",
-      "Note": "Ki kell fizetned a cassowary t\u00e1pl\u00e1l\u00e9kk\u00f6lts\u00e9g\u00e9t, de a toj\u00e1sk\u00f6lts\u00e9g\u00e9t nem. A cassowary-t \u00fcres helyre is kij\u00e1tszhatod, de akkor ki kell fizetned a toj\u00e1sk\u00f6lts\u00e9g\u00e9t, \u00e9s nem rakhatsz toj\u00e1st, \u00e9s nem szerezhetsz gy\u00fcm\u00f6lcs\u00f6t.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6331,8 +6301,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7795,7 +7764,7 @@
       "Common name": "Orrszarv\u00fa alka",
       "Power text": "Dobj b\u00e1rmely 2 [die]-vel. Ha legal\u00e1bb 1 [fish]-et dobsz, rakt\u00e1rozz el 1 [fish]-et a k\u00e9szletb\u0151l erre a mad\u00e1rra. Minden j\u00e1t\u00e9kos eldobhat 1 [card]-ot a kez\u00e9b\u0151l, hogy a k\u00e9szletb\u0151l szerezzen 1 [fish]-et.",
       "Flavor text": "A k\u00f6lt\u00e9si id\u0151szakra ezek a csapatosan vad\u00e1sz\u00f3 madarak szarvszer\u0171 k\u00e9pz\u0151dm\u00e9nyt n\u00f6vesztenek a cs\u0151r\u00fck f\u00f6l\u00f6tt.",
-      "Note": "Amikor 2 kock\u00e1val dobsz, csak 1 [fish]-t rakt\u00e1rozol el, m\u00e9g akkor is, ha mindk\u00e9t kocka [fish] oldalt mutat.<br>Ezeknek a k\u00e9pess\u00e9geknek a m\u00e1sodik fele f\u00fcggetlen az els\u0151t\u0151l: Minden j\u00e1t\u00e9kos eldobhat egy a-t, hogy szerezzen egy t\u00e1pl\u00e1l\u00e9kot, att\u00f3l f\u00fcggetlen\u00fcl, hogy sikeres volt-e a kockadob\u00e1s. Te mindig belesz\u00e1m\u00edtasz a \u201eminden j\u00e1t\u00e9kos\u201d kifejez\u00e9sbe.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7805,8 +7774,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -8053,7 +8021,7 @@
       "Common name": "Sr\u00ed Lankai b\u00e9kasz\u00e1j\u00fa",
       "Power text": "Dobj b\u00e1rmely 1 [die]-vel. Ha [invertebrate]-et dobsz, rakt\u00e1rozz el 1 [invertebrate]-et a k\u00e9szletb\u0151l erre a mad\u00e1rra. Minden j\u00e1t\u00e9kos eldobhat 1 [card]-ot a kez\u00e9b\u0151l, hogy a k\u00e9szletb\u0151l szerezzen 1 [invertebrate]-et.",
       "Flavor text": "A baglyokhoz hasonl\u00f3an a b\u00e9kasz\u00e1j\u00faak is \u00e9jszaka vad\u00e1sznak \u2013 de zs\u00e1km\u00e1nyukat cs\u0151r\u00fckkel fogj\u00e1k, nem karmaikkal.",
-      "Note": "Az ([invertebrate]/[seed]) oldal dob\u00e1sa [invertebrate] dob\u00e1snak sz\u00e1m\u00edt.<br>Ezeknek a k\u00e9pess\u00e9geknek a m\u00e1sodik fele f\u00fcggetlen az els\u0151t\u0151l: Minden j\u00e1t\u00e9kos eldobhat egy a-t, hogy szerezzen egy t\u00e1pl\u00e1l\u00e9kot, att\u00f3l f\u00fcggetlen\u00fcl, hogy sikeres volt-e a kockadob\u00e1s. Te mindig belesz\u00e1m\u00edtasz a \u201eminden j\u00e1t\u00e9kos\u201d kifejez\u00e9sbe.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -8063,8 +8031,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8129,15 +8096,14 @@
       "Common name": null,
       "Power text": "Ha ebben a k\u00f6rben szerezt\u00e9l [invertebrate]-t a mad\u00e1retet\u0151b\u0151l, szerezz 1 [fruit]-t a k\u00e9szletb\u0151l.",
       "Flavor text": "A verditer sz\u00edn intenz\u00edv k\u00e9k, amelyet kr\u00e9t\u00e1nak vagy kr\u00e9tapornak a r\u00e9z-nitr\u00e1t-oldathoz ad\u00e1s\u00e1val \u00e1ll\u00edtanak el\u0151.",
-      "Note": "Alkalmazhatod ezt a k\u00e9pess\u00e9get a Verditer flycatcher aktiv\u00e1l\u00e1sa el\u0151tt vagy ut\u00e1n szerzett [invertebrate]-ra is. A k\u00e9pess\u00e9get azonban csak egyszer haszn\u00e1lhatod k\u00f6r\u00f6nk\u00e9nt: mind\u00f6ssze 1 [fruit]-t szerzel, f\u00fcggetlen\u00fcl att\u00f3l, h\u00e1nyat szerezt\u00e9l.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8275,7 +8241,7 @@
       "Common name": "Zebragalambocska",
       "Power text": "Minden j\u00e1t\u00e9kos eldobhat 1 [seed]-et a saj\u00e1t k\u00e9szlet\u00e9b\u0151l, hogy lerakjon 1 [egg]-et.",
       "Flavor text": "Ez a mad\u00e1r j\u00f3l \u00e1lc\u00e1zott ahhoz, hogy ny\u00edlt ter\u00fcleten t\u00e1pl\u00e1lkozzon.",
-      "Note": "Ha eldobsz egy [seed]-et, a [egg]-et b\u00e1rmely mad\u00e1rra rakhatod, nem felt\u00e9tlen\u00fcl mag\u00e1ra a zebragalambocsk\u00e1ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8285,8 +8251,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

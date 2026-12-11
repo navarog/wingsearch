@@ -117,7 +117,7 @@
       "Common name": "Paruline flamboyante",
       "Power text": "Gagnez 1 [die] de la mangeoire.",
       "Flavor text": "Les rougequeues tirent leur nom du vieil anglais \u00ab steart \u00bb, qui signifie queue.",
-      "Note": "Si tous les d\u00e9s dans la mangeoire affichent la m\u00eame face, vous pouvez relancer tous les d\u00e9s avant de prendre le [wild].",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3421,14 +3421,13 @@
       "Common name": "Pic \u00e0 dos blanc",
       "Power text": "Gagnez 1 [die] de la mangeoire.",
       "Flavor text": "Cet oiseau aime les grandes for\u00eats avec beaucoup d'arbres morts, et suit les feux de for\u00eat et les infestations d'insectes.",
-      "Note": "S'il n'y a qu'un seul symbole affich\u00e9 dans la mangeoire, vous pouvez relancer les d\u00e9s de la mangeoire avant de gagner le [die].",
+      "Note": "Si tous les d\u00e9s dans la mangeoire affichent la m\u00eame face, vous pouvez relancer tous les d\u00e9s avant de prendre le [wild].",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "245": {

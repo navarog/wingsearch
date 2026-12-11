@@ -4079,7 +4079,7 @@
       "Common name": "Emu",
       "Power text": "Gaukite visus [seed], esan\u010dius lesykl\u0117l\u0117je. Pasilikite pus\u0119 (suapvalinus \u012f vir\u0161\u0173), tada nuspr\u0119skite, kaip likusius paskirstyti tarp kit\u0173 \u017eaid\u0117j\u0173.",
       "Flavor text": "Kai kurios vietin\u0117s kult\u016bros Pauk\u0161\u010di\u0173 Tako debesyse mato emu pauk\u0161t\u012f \u2013 jis pasirodo lizd\u0173 statymo metu.",
-      "Note": "Nei\u0161meskite joki\u0173 s\u0117kl\u0173 \u017eeton\u0173; juos turite atiduoti kitiems \u017eaid\u0117jams.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4089,8 +4089,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -4317,7 +4316,7 @@
       "Common name": "Pap\u016bga k\u0117ja",
       "Power text": "Paimkite 1 premijos kort\u0105. Galite i\u0161mesti bet kiek [wild], kad paimtum\u0117te tiek papildom\u0173 premijos kort\u0173. Pasilikite 1 i\u0161 paimt\u0173 kort\u0173, o likusias i\u0161meskite.",
       "Flavor text": "\u0160ios nykstan\u010dios pap\u016bgos buvo pasteb\u0117tos gaminant ir naudojant \u012frankius.",
-      "Note": "Pirmiausia paimkite 1 premijos kort\u0105, tada nuspr\u0119skite, kiek papildom\u0173 kort\u0173 norite paimti, ir i\u0161meskite atitinkam\u0105 kiek\u012f maisto. Tai yra vienkartinis sprendimas.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4327,8 +4326,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -4575,7 +4573,7 @@
       "Common name": "Kauk\u0117toji pemp\u0117",
       "Power text": "I\u0161 naujo u\u017epildykite lesykl\u0117l\u0119, tada u\u017e kiekvien\u0105 lesykl\u0117l\u0117je esan\u010di\u0105 maisto r\u016b\u0161\u012f gaukite po 1 tos r\u016b\u0161ies maisto.",
       "Flavor text": "\u0160ie pauk\u0161\u010diai gina savo lizdus garsiais klyksmais ir staigiais puolimais i\u0161 vir\u0161aus, naudodami sparn\u0173 dyglius.",
-      "Note": "Jei kauliukuose rodomos dvi maisto r\u016b\u0161ys, galite gauti abi maisto r\u016b\u0161is. Ta\u010diau \u0161io pauk\u0161\u010dio galia leid\u017eia gauti ne daugiau kaip 1 \u017eeton\u0105 kiekvienos maisto r\u016b\u0161ies. Gaudami maist\u0105, i\u0161 lesykl\u0117l\u0117s i\u0161imkite kiekvien\u0105 kauliuk\u0105.<br><br>Vykdant \u0161i\u0105 gali\u0105, kauliukus paridenkite tik vien\u0105 kart\u0105, prad\u017eioje. Jei d\u0117l maisto gavimo pagal \u0161io pauk\u0161\u010dio gali\u0105 likusiuose lesykl\u0117l\u0117s kauliukuose rodoma tik viena sienel\u0117, kauk\u0117tosios pemp\u0117s veiksmo metu j\u0173 negalite i\u0161ridenti i\u0161 naujo.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4585,8 +4583,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -5101,7 +5098,7 @@
       "Common name": "\u0160alminis kazuaras",
       "Power text": "I\u0161meskite pauk\u0161t\u012f i\u0161 savo [forest] ir \u0161\u012f pauk\u0161t\u012f pad\u0117kite jo vietoje (nemok\u0117dami kiau\u0161ini\u0173 kainos). Jei taip padar\u0117te, ant \u0161io pauk\u0161\u010dio pad\u0117kite 4 [egg] ir i\u0161 resurs\u0173 gaukite 2 [fruit].",
       "Flavor text": "\u0160ie agresyv\u016bs pauk\u0161\u010diai svarb\u016bs skleid\u017eiant dideli\u0173 vaisi\u0173 s\u0117klas atogr\u0105\u017e\u0173 mi\u0161ke.",
-      "Note": "Turite sumok\u0117ti cassowary kain\u0105 maistu, bet ne kain\u0105 kiau\u0161iniais. Cassowary galite pad\u0117ti \u012f tu\u0161\u010di\u0105 laukel\u012f, ta\u010diau tada turite sumok\u0117ti jo kain\u0105 kiau\u0161iniais, ir tada nededate kiau\u0161ini\u0173 bei negaunate vaisi\u0173.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -5111,8 +5108,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -6575,7 +6571,7 @@
       "Common name": "Ragasnapis mormonas",
       "Power text": "Paridenkite bet kuriuos 2 [die]. Jei i\u0161krito bent 1 [fish], i\u0161 resurs\u0173 kaupkite 1 [fish] ant \u0161io pauk\u0161\u010dio. Visi \u017eaid\u0117jai gali i\u0161mesti 1 [card] i\u0161 savo turim\u0173, kad i\u0161 resurs\u0173 gaut\u0173 1 [fish].",
       "Flavor text": "Per\u0117jimo sezonui \u0161ie b\u016briais med\u017eiojantys pauk\u0161\u010diai i\u0161siaugina \u012f rag\u0105 pana\u0161\u0173 darin\u012f vir\u0161 snapo.",
-      "Note": "Kai paridenate 2 kauliukus, kaupkite tik 1 [fish], net jei abu kauliukai rodo [fish].<br>Antroji \u0161i\u0173 gali\u0173 dalis nepriklauso nuo pirmosios: visi \u017eaid\u0117jai gali i\u0161mesti a, kad gaut\u0173 1 maisto, nepriklausomai nuo to, ar paridenimas buvo s\u0117kmingas. J\u016bs visada \u012ftraukiami \u012f \u201evisi \u017eaid\u0117jai\u201c.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6585,8 +6581,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -6836,7 +6831,7 @@
       "Common name": "\u0160rilankinis varlia\u017eiotis",
       "Power text": "Paridenkite bet kur\u012f 1 [die]. Jei i\u0161krito [invertebrate], i\u0161 resurs\u0173 kaupkite 1 [invertebrate] ant \u0161io pauk\u0161\u010dio. Visi \u017eaid\u0117jai gali i\u0161mesti 1 [card] i\u0161 savo turim\u0173, kad i\u0161 resurs\u0173 gaut\u0173 1 [invertebrate].",
       "Flavor text": "Kaip pel\u0117dos, varliasnapiai med\u017eioja nakt\u012f \u2013 ta\u010diau grob\u012f gaudo snapais, o ne nagais.",
-      "Note": "I\u0161ridenus ([invertebrate]/[seed]) sienel\u0119, laikoma, kad i\u0161ridentas [invertebrate].<br>Antroji \u0161i\u0173 gali\u0173 dalis nepriklauso nuo pirmosios: visi \u017eaid\u0117jai gali i\u0161mesti vien\u0105, kad gaut\u0173 maisto, nepriklausomai nuo to, ar ridenimas buvo s\u0117kmingas. J\u016bs visada \u012fskaitomi \u012f \u201evisi \u017eaid\u0117jai\u201c.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -6846,8 +6841,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -6912,7 +6906,7 @@
       "Common name": "Azijin\u0117 rytin\u0117 musinuk\u0117",
       "Power text": "Jei \u0161iame \u0117jime i\u0161 lesykl\u0117l\u0117s gavote [invertebrate], i\u0161 resurs\u0173 gaukite 1 [fruit].",
       "Flavor text": "Verditerio spalva yra intensyvi m\u0117lyna, gaunama pridedant kreidos ar kreidos milteli\u0173 \u012f vario nitrato tirpal\u0105.",
-      "Note": "Galite taikyti \u0161i\u0105 gali\u0105 [invertebrate], gautiems prie\u0161 arba po to, kai aktyvuojate azijin\u0119 rytin\u0119 musinuk\u0119. Ta\u010diau gali\u0105 galite naudoti tik kart\u0105 per \u0117jim\u0105 \u2013 gaunate tik 1 [fruit], nesvarbu, kiek j\u0173 gavote.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6922,8 +6916,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7064,7 +7057,7 @@
       "Common name": "Sumatrinis dry\u017easis purplelis",
       "Power text": "Visi \u017eaid\u0117jai gali i\u0161 savo resurs\u0173 i\u0161mesti 1 [seed], kad pad\u0117t\u0173 1 [egg].",
       "Flavor text": "\u0160is pauk\u0161tis gerai prisitaik\u0119s sl\u0117ptis, kai maitinasi atvirose vietov\u0117se.",
-      "Note": "Jei i\u0161metate [seed], galite pad\u0117ti [egg] ant bet kurio pauk\u0161\u010dio, ne b\u016btinai ant paties sumatrinio dry\u017eojo purplelio.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7074,8 +7067,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

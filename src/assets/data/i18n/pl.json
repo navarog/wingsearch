@@ -691,7 +691,7 @@
       "Common name": "Myszo\u0142\u00f3w Szerokoskrzyd\u0142y",
       "Power text": "Rzu\u0107 wszystkimi ko\u015b\u0107mi znajduj\u0105cymi si\u0119 poza karmnikiem. Je\u015bli cho\u0107 1 ko\u015b\u0107 wska\u017ce [rodent], we\u017a 1 [rodent] i przechowaj na tej karcie.",
       "Flavor text": "Ten jastrz\u0105b jest cz\u0119\u015bciej widywany podczas migracji ni\u017c w g\u0142\u0119bi lasu.",
-      "Note": null,
+      "Note": "Ptaki \u017cywi\u0105ce si\u0119 gryzoniami lub rybami: rzucasz wszystkimi ko\u015b\u0107mi znajduj\u0105cymi si\u0119 poza karmnikiem. (Maksymalnie rzucisz 4 ko\u015b\u0107mi, gdy\u017c 5 ko\u015bci poza karmnikiem oznacza jego automatyczne ponowne nape\u0142nienie). Ko\u015bci nie wracaj\u0105 do karmnika, rzucasz nimi na stole.<br>Je\u015bli 1 lub wi\u0119cej ko\u015bci wskazuj\u0105 okre\u015blony rodzaj po\u017cywienia, we\u017a 1 \u017ceton tego rodzaju z zasob\u00f3w i przechowaj na tej karcie (zob. Przechowywanie w instrukcji). Na koniec gry ka\u017cdy \u017ceton po\u017cywienia na karcie ptaka jest wart 1 punkt.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -828,7 +828,7 @@
       "Common name": "G\u0142owienka D\u0142ugodzioba",
       "Power text": "Wszyscy gracze dobieraj\u0105 1 [card] ze stosu.",
       "Flavor text": "Najszybsza zarejestrowana g\u0142owienka d\u0142ugodzioba lecia\u0142a z pr\u0119dko\u015bci\u0105 116 kilometr\u00f3w na godzin\u0119.",
-      "Note": null,
+      "Note": "Obowi\u0105zuje kolejno\u015b\u0107 zgodna z kierunkiem ruchu wskaz\u00f3wek zegara, pocz\u0105wszy od gracza aktywnego.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -2761,7 +2761,7 @@
       "Common name": "Szlachar",
       "Power text": "Dobierz 2 [card]. Je\u015bli to zrobisz, na koniec tury odrzu\u0107 1 [card] z r\u0119ki.",
       "Flavor text": "Zarejestrowano, \u017ce szlachar lecia\u0142 z pr\u0119dko\u015bci\u0105 160 kilometr\u00f3w na godzin\u0119, co czyni go najszybsz\u0105 ze wszystkich kaczek.",
-      "Note": null,
+      "Note": "Ta zdolno\u015b\u0107 pozwala dobra\u0107 dodatkowe karty ptak\u00f3w podczas wykonywania akcji \u201eDobierz karty ptak\u00f3w\u201d, ale ma sw\u00f3j koszt (odrzucenie karty). Gdy zastanawiasz si\u0119, kt\u00f3r\u0105 kart\u0119 odrzuci\u0107, kolejny gracz mo\u017ce zacz\u0105\u0107 swoj\u0105 tur\u0119.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -5876,14 +5876,13 @@
       "Common name": "Nurek",
       "Power text": "Rzu\u0107 dowolnymi 2 [die]. Je\u015bli cho\u0107 1 ko\u015b\u0107 wska\u017ce [fish], we\u017a 1 [fish] z zasob\u00f3w i przechowaj na tej karcie. Wszyscy gracze mog\u0105 odrzuci\u0107 po 1 [card] ze swojej r\u0119ki, aby otrzyma\u0107 1 [fish] z zasob\u00f3w.",
       "Flavor text": "W okresie l\u0119gowym u tych ptak\u00f3w, poluj\u0105cych w stadach, wyrasta nad dziobem struktura przypominaj\u0105ca r\u00f3g.",
-      "Note": "Podczas rzucania 2 ko\u015b\u0107mi przechowujesz tylko 1 [fish], nawet je\u015bli obie ko\u015bci wskazuj\u0105 [fish].<br>Druga cz\u0119\u015b\u0107 tych zdolno\u015bci jest niezale\u017cna od pierwszej: Wszyscy gracze mog\u0105 odrzuci\u0107 1, aby wzi\u0105\u0107 1 \u017ceton po\u017cywienia, niezale\u017cnie od tego, czy rzut ko\u015b\u0107mi by\u0142 udany. Zawsze nale\u017cysz do \u201ewszystkich graczy\u201d.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {

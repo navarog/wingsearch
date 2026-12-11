@@ -24,7 +24,7 @@
       "Common name": "Preeria-naaskelnokk",
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201cmune mune\u201d, mune 1 [egg] teisele linnule, millel on [ground] pesa.",
       "Flavor text": "Preeria-naaskelnokid ehitavad oma pesad ise, kuid nad parasiteerivad ka teiste lindude pesi.",
-      "Note": "Need linnud on looduses k\u00f5ik pesaparasiidid: nad munevad teiste lindude pesadesse. Lehmalinnud ei ehita isegi oma pesi.<br>Kui teine m\u00e4ngija kasutab [grassland] tegevust munemiseks, v\u00f5id sina muneda 1 muna. Seda v\u00f5id teha ainult \u00fcks kord kahe oma k\u00e4igu vahel, olenemata sellest, mitu teist m\u00e4ngijat munevad. Lehmalind v\u00f5ib muneda t\u00e4htpesadele.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -409,7 +408,7 @@
       "Common name": "Ameerika metskakk",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 75 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Ameerika metskaku k\u00f5hedust tekitav h\u00fc\u00fce k\u00f5lab nagu \u201eKes sulle s\u00fc\u00fca teeb?\u201d",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -419,8 +418,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -428,7 +426,7 @@
       "Common name": "L\u00e4\u00e4nes\u00f5tkas",
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201cmune mune\u201d, mune 1 [egg] teisele linnule, millel on [cavity] pesa.",
       "Flavor text": "Need pardid munevad oma munad \u00fcksk\u00f5ik millise \u00f5\u00f5nespesas pesitseva pardi pessa.",
-      "Note": "Need linnud on looduses k\u00f5ik pesaparasiidid: nad munevad teiste lindude pesadesse. Lehmalinnud ei ehita isegi oma pesi.<br>Kui teine m\u00e4ngija kasutab [grassland] tegevust munemiseks, v\u00f5id sina muneda 1 muna. Seda v\u00f5id teha ainult \u00fcks kord kahe oma k\u00e4igu vahel, olenemata sellest, mitu teist m\u00e4ngijat munevad. Lehmalind v\u00f5ib muneda t\u00e4htpesadele.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -438,8 +436,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -482,15 +479,14 @@
       "Common name": null,
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Need k\u00e4blikud on oma levila idaosas suures osas kadunud pesar\u00fc\u00fcste t\u00f5ttu.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -739,7 +735,7 @@
       "Common name": "Suur-indigolind",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Grosbeak'id eelistavad eriti sassis ronitaimi ja p\u00f5\u00f5sastikke metsaservades.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -749,8 +745,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -899,7 +894,7 @@
       "Common name": "Laitiib-viu",
       "Power text": "Veereta k\u00f5ik t\u00e4ringud, mis ei ole s\u00f6\u00f6gimajas. Kui m\u00f5ni neist on [rodent], talleta sellele linnule varust 1 [rodent].",
       "Flavor text": "Seda kulli n\u00e4hakse r\u00e4nde ajal sagedamini kui siis, kui ta viibib metsa sisemuses.",
-      "Note": null,
+      "Note": "Linnud, kes s\u00f6\u00f6vad n\u00e4rilisi v\u00f5i kala, veeretavad k\u00f5ik t\u00e4ringud, mis ei ole s\u00f6\u00f6gimajas. (Pane t\u00e4hele, et sa ei veereta kunagi rohkem kui 4 t\u00e4ringut, sest kui k\u00f5ik 5 t\u00e4ringut on s\u00f6\u00f6gimajast v\u00e4ljas, tuleb see kohe l\u00e4htestada.) Veereta t\u00e4ringud lauale; need ei l\u00e4he tagasi s\u00f6\u00f6gimajja. Kui \u00fcks v\u00f5i mitu t\u00e4ringut n\u00e4itavad m\u00e4\u00e4ratud t\u00fc\u00fcpi, v\u00f5ta k\u00f5ige rohkem 1 seda t\u00fc\u00fcpi \u017eetoon varust ja talleta see oma kaardile (vt \u201eToidu talletamine\u201c). Iga linnukaardi \u017eetoon on m\u00e4ngu l\u00f5pus v\u00e4\u00e4rt 1 punkti.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -909,7 +904,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -917,15 +913,14 @@
       "Common name": null,
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201cmune mune\u201d, mune 1 [egg] linnule, millel on [bowl] pesa.",
       "Flavor text": "Karjalinnud munevad teiste lindude pesadesse ning sageli murravad v\u00f5i l\u00fckkavad peremeeslindude munad v\u00e4lja.",
-      "Note": "Need linnud on looduses k\u00f5ik pesaparasiidid: nad munevad teiste lindude pesadesse. Lehmalinnud ei ehita isegi oma pesi.<br>Kui teine m\u00e4ngija kasutab [grassland] tegevust munemiseks, v\u00f5id sina muneda 1 muna. Seda v\u00f5id teha ainult \u00fcks kord kahe oma k\u00e4igu vahel, olenemata sellest, mitu teist m\u00e4ngijat munevad. Lehmalind v\u00f5ib muneda t\u00e4htpesadele.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -951,7 +946,7 @@
       "Common name": "Piisoniturpial",
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201cmune mune\u201d, mune 1 [egg] linnule, millel on [bowl] pesa.",
       "Flavor text": "Karjalinnud ei tee pesi; nad munevad oma munad teiste lindude pesadesse.",
-      "Note": "Need linnud on looduses k\u00f5ik pesaparasiidid: nad munevad teiste lindude pesadesse. Lehmalinnud ei ehita isegi oma pesi.<br>Kui teine m\u00e4ngija kasutab [grassland] tegevust munemiseks, v\u00f5id sina muneda 1 muna. Seda v\u00f5id teha ainult \u00fcks kord kahe oma k\u00e4igu vahel, olenemata sellest, mitu teist m\u00e4ngijat munevad. Lehmalind v\u00f5ib muneda t\u00e4htpesadele.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -961,8 +956,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1083,7 +1077,7 @@
       "Common name": "Suurvart",
       "Power text": "K\u00f5ik m\u00e4ngijad t\u00f5mbavad pakist 1 [card].",
       "Flavor text": "Kiireim registreeritud suurvart lendas kiirusega 116 kilomeetrit tunnis.",
-      "Note": null,
+      "Note": "T\u00f5mba p\u00e4rip\u00e4eva, alustades aktiivsest m\u00e4ngijast.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1093,7 +1087,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1286,7 +1281,7 @@
       "Common name": "Korstna-kammsaba",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Need linnud on kohanenud pesitsema korstnates \u00f5\u00f5nsate puude asemel.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1296,8 +1291,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1361,7 +1355,7 @@
       "Common name": "Musttihane",
       "Power text": "Saa varust 1 [seed] ja talleta see sellele kaardile. Igal ajal v\u00f5id kulutada sellele kaardile talletatud [seed].",
       "Flavor text": "Musttihased talletavad talveks kuuseseemneid (ja m\u00f5nikord selgrootuid).",
-      "Note": "Nendele lindudele talletatud [seed] ei loeta sinu varuks vooru eesm\u00e4rkide t\u00e4itmise jaoks, kuigi neid saab kasutada rohkemate lindude m\u00e4ngimiseks.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1371,8 +1365,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1529,7 +1522,7 @@
       "Common name": "V\u00e4ikeh\u00fc\u00fcp",
       "Power text": "Saa 1 pildiga \u00fcles [card], mis v\u00f5ib elada [grassland]-is.",
       "Flavor text": "Vaid 38 cm k\u00f5rgune, on see \u00fcks v\u00e4iksemaid haigureid.",
-      "Note": "Kui selle elupaigaga [card] pole saadaval, \u00e4ra saa midagi.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1539,8 +1532,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1605,7 +1597,7 @@
       "Common name": "Videvikusorr",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "\u00d6\u00f6haugud on h\u00e4maraaktiivsed ja p\u00fc\u00fcavad lennuputukaid koidikul ja videvikus.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1615,8 +1607,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1716,7 +1707,7 @@
       "Common name": "P\u00f5hja-tanukull",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 75 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "P\u00f5hja-tanukullid jahivad metsalinde ja imetajaid suure varjatusega.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1726,8 +1717,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -1978,7 +1968,7 @@
       "Common name": "Peoleo",
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201etoidu saamine\u201c, saa nende k\u00e4igu l\u00f5pus s\u00f6\u00f6gimajast 1 [invertebrate] v\u00f5i [fruit].",
       "Flavor text": "See lind ehitab kausikujulise pesa, mis rippub puu k\u00f5rgel oksa all.",
-      "Note": "Kui k\u00f5ik s\u00f6\u00f6gimaja t\u00e4ringud n\u00e4itavad sama tahku, v\u00f5id selle enne konkreetse toiduliigi saamist l\u00e4htestada. Kui s\u00f6\u00f6gimajas pole \u00fchtegi konkreetset toiduliiki, \u00e4ra saa midagi.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1988,8 +1978,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2129,7 +2118,7 @@
       "Common name": "P\u00f5ldvarblane",
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201etoidu saamine\u201c, saa nende k\u00e4igu l\u00f5pus s\u00f6\u00f6gimajast 1 [seed].",
       "Flavor text": "Traditsiooniline Jaapani tants sai inspiratsiooni p\u00f5ldvarblase tiival\u00f6\u00f6kidest.",
-      "Note": "Kui k\u00f5ik s\u00f6\u00f6gimaja t\u00e4ringud n\u00e4itavad sama tahku, v\u00f5id selle enne konkreetse toiduliigi saamist l\u00e4htestada. Kui s\u00f6\u00f6gimajas pole \u00fchtegi konkreetset toiduliiki, \u00e4ra saa midagi.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2139,8 +2128,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2356,7 +2344,7 @@
       "Common name": "Kaljukotkas",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 100 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Kaljukotkad s\u00f6\u00f6vad enamasti k\u00fc\u00fclikusuurust saaki, kuid v\u00f5ivad r\u00fcndata ka karjaloomi ja linde.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2366,8 +2354,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2393,7 +2380,7 @@
       "Common name": "Kass-pilalind",
       "Power text": "Korda selle linnu elupaigas \u00fche teise linnu pruuni v\u00f5imet.",
       "Flavor text": "Kassilinnud matkivad teisi linde ning neil on ka h\u00fc\u00fcd, mis k\u00f5lab nagu n\u00e4uguv kass.",
-      "Note": "M\u00f5ned linnud v\u00f5ivad korrata teise linnu pruuni v\u00f5imet. Korratav lind peab asuma samas elupaigas.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2403,8 +2390,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2484,7 +2470,7 @@
       "Common name": "Ameerika kassikakk",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 100 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Need tugevad \u00f6\u00f6kullid suudavad tappa suurt saaki, sealhulgas skunkse, kasse ja koeri.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2494,8 +2480,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2559,7 +2544,7 @@
       "Common name": "Suur-jooksurk\u00e4gu",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 50 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Teekukked lendavad harva, kuid h\u00fcppavad \u00f5hku, et saaki \u00f5hust haarata.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2569,8 +2554,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2947,7 +2931,7 @@
       "Common name": "Rabasidrik",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Thomas Lincoln kogus koos John James Auduboniga selle varblase Kanadas.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2957,8 +2941,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3284,7 +3267,7 @@
       "Common name": "Ameerika loorkull",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 75 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Ameerika loorkullid lendavad madalalt \u00fcle soode ja rohumaade, otsides saaki.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3294,8 +3277,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3303,7 +3285,7 @@
       "Common name": "Taidur-pilalind",
       "Power text": "Korda selle linnu elupaigas \u00fche teise linnu pruuni v\u00f5imet.",
       "Flavor text": "Isane pilklind v\u00f5ib elu jooksul \u00f5ppida umbes 200 laulu.",
-      "Note": "M\u00f5ned linnud v\u00f5ivad korrata teise linnu pruuni v\u00f5imet. Korratav lind peab asuma samas elupaigas.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3313,8 +3295,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3415,7 +3396,7 @@
       "Common name": "Rabapistrik",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 100 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "R\u00fcnnakuks sukeldudes v\u00f5ib rabapistrik saavutada kiiruse kuni 320 kilomeetrit tunnis.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3425,8 +3406,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3659,7 +3639,7 @@
       "Common name": "Rohukoskel",
       "Power text": "T\u00f5mba 2 [card]. Kui sa seda teed, viska oma k\u00e4igu l\u00f5pus k\u00e4est \u00e4ra 1 [card].",
       "Flavor text": "Rohukoskel lendas registreeritud andmetel kiirusega 160 kilomeetrit tunnis, mis on k\u00f5igist partidest kiireim.",
-      "Note": null,
+      "Note": "See v\u00f5ime lisab kaarte m\u00e4rgala kaartide t\u00f5mbamise tegevusele, kuid sellel on hind. J\u00e4rgmine m\u00e4ngija v\u00f5ib alustada oma k\u00e4iku samal ajal, kui sa otsustad, millised kaart(id) \u00e4ra visata.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3669,7 +3649,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3771,7 +3752,7 @@
       "Common name": "Kirjuviu",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 75 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Need kullid jahivad oksalt, s\u00f6\u00f6stes alla, kui saak on l\u00e4hedal.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3781,8 +3762,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3790,7 +3770,7 @@
       "Common name": "Punasaba-viu",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 75 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Filmides kasutatakse peaaegu alati punasaba-viu h\u00e4\u00e4lt \u00fcksk\u00f5ik millise r\u00f6\u00f6vlinnu puhul.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3800,8 +3780,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4140,7 +4119,7 @@
       "Common name": "Laulusidrik",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Kui ressursse on rohkesti, v\u00f5ivad laulusidrikud kasvatada aastas neli pesakonda.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4150,8 +4129,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4234,7 +4212,7 @@
       "Common name": "Koldhaigur",
       "Power text": "Saa 1 pildiga \u00fcles [card], mis v\u00f5ib elada [wetland]-is.",
       "Flavor text": "Paaritumisrituaalis ajavad isased koldhaigrud p\u00fcsti oma pikad uhked ehtesuled.",
-      "Note": "Kui selle elupaigaga [card] pole saadaval, \u00e4ra saa midagi.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4244,8 +4222,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4272,7 +4249,7 @@
       "Common name": "Preeriaviu",
       "Power text": "Vaata pakist l\u00e4bi \u00fcks [card]. Kui tiibade siruulatus on v\u00e4iksem kui 75 cm, pista see sellele linnule alla. Kui ei, viska \u00e4ra.",
       "Flavor text": "Need kullid toidavad poegi v\u00e4ikeste imetajate ja lindudega, kuid t\u00e4iskasvanud s\u00f6\u00f6vad peamiselt putukaid.",
-      "Note": "Need linnud s\u00f6\u00f6vad teisi linde. Vaata paki peal oleva kaardi tiibade siruulatust ja v\u00f5rdle seda nende jahiv\u00f5imega.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00e4iksem kui linnu jahiv\u00f5ime, pista see kaart alla, et n\u00e4idata, et su kiskja jaht \u00f5nnestus. Iga allapistetud kaart on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt.<br>Kui paki peal oleva kaardi tiibade siruulatus on v\u00f5rdne v\u00f5i suurem kui su kiskja jahiv\u00f5ime, viska kaart selle asemel \u00e4ra.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4282,8 +4259,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4529,7 +4505,7 @@
       "Common name": "Valgekiird-sidrik",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Need varblased armastavad p\u00f5\u00f5sastunud alasid paljudes elupaikades tundrast k\u00f5rbeni.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4539,8 +4515,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4752,7 +4727,7 @@
       "Common name": "Vihmak\u00e4gu",
       "Power text": "Kui teine m\u00e4ngija v\u00f5tab tegevuse \u201cmune mune\u201d, mune 1 [egg] linnule, millel on [bowl] pesa.",
       "Flavor text": "Vihmak\u00e4od munevad oma munad teiste lindude pesadesse, kui toitu on rohkesti.",
-      "Note": "Need linnud on looduses k\u00f5ik pesaparasiidid: nad munevad teiste lindude pesadesse. Lehmalinnud ei ehita isegi oma pesi.<br>Kui teine m\u00e4ngija kasutab [grassland] tegevust munemiseks, v\u00f5id sina muneda 1 muna. Seda v\u00f5id teha ainult \u00fcks kord kahe oma k\u00e4igu vahel, olenemata sellest, mitu teist m\u00e4ngijat munevad. Lehmalind v\u00f5ib muneda t\u00e4htpesadele.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4762,8 +4737,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4771,7 +4745,7 @@
       "Common name": "Suurs\u00e4\u00e4lik",
       "Power text": "Kui see lind on oma elupaigas k\u00f5igist teistest lindudest paremal, liiguta ta teise elupaika.",
       "Flavor text": "Kuna need linnud eelistavad tihedaid tihnikuid, kuuldakse neid sagedamini kui n\u00e4hakse.",
-      "Note": "K\u00f5ik need linnud suudavad elada mitmes elupaigas ning nende v\u00f5ime on liikuda elupaigast elupaika \u2013 kuid ainult siis, kui see on selle rea viimane lind. (Nad v\u00f5ivad olla \u00fcksk\u00f5ik millises veerus.) See v\u00f5ib olla v\u00e4ga tugev, et suurendada oma v\u00f5imeid mitmes elupaigas ja punktide saamist vooru eesm\u00e4rkide eest. Hoolitse, et ei m\u00e4ngiks teist lindu \u00fchegi nende kaartide paremale, muidu ei saa sa nende v\u00f5imet kasutada!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4781,8 +4755,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5264,7 +5237,7 @@
       "Common name": "Emu",
       "Power text": "Saa k\u00f5ik s\u00f6\u00f6gimajas olevad [seed]. J\u00e4ta pool neist alles (\u00fcmardades \u00fcles), seej\u00e4rel vali, kuidas jagada \u00fclej\u00e4\u00e4nud teiste m\u00e4ngijate vahel.",
       "Flavor text": "M\u00f5ned p\u00f5liskultuurid n\u00e4evad Linnutee pilvedes emut \u2013 ta ilmub v\u00e4lja pesitsusajal.",
-      "Note": "\u00c4ra viska \u00fchtegi seemne \u017eetooni \u00e4ra; need tuleb anda teistele m\u00e4ngijatele.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5274,8 +5247,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5493,7 +5465,7 @@
       "Common name": "Kea",
       "Power text": "T\u00f5mba 1 boonuskaart. V\u00f5id \u00e4ra visata \u00fcksk\u00f5ik millise arvu [wild], et t\u00f5mmata sama palju t\u00e4iendavaid boonuskaarte. J\u00e4ta alles 1 t\u00f5mmatud kaartidest ja viska \u00fclej\u00e4\u00e4nud \u00e4ra.",
       "Flavor text": "Neid ohustatud papagoisid on t\u00e4heldatud t\u00f6\u00f6riistu valmistamas ja kasutamas.",
-      "Note": "Esmalt t\u00f5mbad 1 boonuskaardi, seej\u00e4rel otsustad, mitu t\u00e4iendavat kaarti soovid t\u00f5mmata, ja viskad \u00e4ra vastava arvu toitu. See on \u00fchekordne otsus.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5503,8 +5475,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5742,7 +5713,7 @@
       "Common name": "Lokutkiivitaja",
       "Power text": "L\u00e4htesta s\u00f6\u00f6gimaja, seej\u00e4rel saa iga s\u00f6\u00f6gimajas oleva toiduliigi kohta 1 seda liiki toitu.",
       "Flavor text": "Need linnud kaitsevad oma pesi valjude h\u00e4\u00e4litsuste ja tiibade kannustega tehtavate s\u00f6\u00f6stvate r\u00fcnnakutega.",
-      "Note": "T\u00e4ringutel, mis n\u00e4itavad kahte toiduliiki, v\u00f5id saada m\u00f5lemad liigid. Selle linnu v\u00f5ime aga lubab saada k\u00f5ige rohkem 1 \u017eetooni igast toiduliigist. Eemalda iga t\u00e4ring s\u00f6\u00f6gimajast toidu saamisel.<br><br>Selle v\u00f5ime kasutamisel veereta t\u00e4ringud ainult \u00fcks kord alguses. Kui selle linnu v\u00f5ime abil toidu saamise tulemusena n\u00e4itavad s\u00f6\u00f6gimaja \u00fclej\u00e4\u00e4nud t\u00e4ringud ainult \u00fchte tahku, ei tohi neid lokutkiivitaja tegevuse k\u00e4igus uuesti veeretada.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5752,8 +5723,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6250,7 +6220,7 @@
       "Common name": "Kiiverkaasuar",
       "Power text": "Viska \u00e4ra 1 lind oma [forest] alalt ja pane see lind selle asemele (\u00e4ra maksa munahinda). Kui sa seda teed, mune sellele linnule 4 [egg] ja saa \u00fcldvarust 2 [fruit].",
       "Flavor text": "Need agressiivsed linnud on olulised suurte puuviljade seemnete levitamiseks vihmametsas.",
-      "Note": "Pead maksma kasuaari toiduhinna, kuid mitte munahinda. V\u00f5id m\u00e4ngida kasuaari t\u00fchja kohta, kuid siis pead maksma selle munahinna ning sa ei mune ega saa vilja.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6260,8 +6230,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7706,7 +7675,7 @@
       "Common name": "Sarv\u00f6rd",
       "Power text": "Veereta \u00fcksk\u00f5ik millised 2 [die]. Kui sa veeretad v\u00e4hemalt 1 [fish], talleta sellele linnule varust 1 [fish]. K\u00f5ik m\u00e4ngijad v\u00f5ivad oma k\u00e4est \u00e4ra visata 1 [card], et saada varust 1 [fish].",
       "Flavor text": "Pesitsusajal kasvatavad need parvedes jahtivad linnud oma nokkade kohal sarvetaolise moodustise.",
-      "Note": "Kui veeretad 2 t\u00e4ringut, talletad ainult 1 [fish], isegi kui m\u00f5lemad t\u00e4ringud n\u00e4itavad [fish].<br>Nende v\u00f5imete teine pool on esimesest s\u00f5ltumatu: k\u00f5ik m\u00e4ngijad v\u00f5ivad \u00e4ra visata \u00fche, et saada toidu, s\u00f5ltumata sellest, kas t\u00e4ringuvise \u00f5nnestus v\u00f5i mitte. Sind arvatakse alati \u201ek\u00f5ik m\u00e4ngijad\u201c hulka.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7716,8 +7685,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7961,7 +7929,7 @@
       "Common name": "Tseiloni konnsuu",
       "Power text": "Veereta \u00fcksk\u00f5ik milline 1 [die]. Kui sa veeretad [invertebrate], talleta sellele linnule varust 1 [invertebrate]. K\u00f5ik m\u00e4ngijad v\u00f5ivad oma k\u00e4est \u00e4ra visata 1 [card], et saada varust 1 [invertebrate].",
       "Flavor text": "Nagu \u00f6\u00f6kullid, jahivad konnasuud \u00f6\u00f6sel \u2013 kuid nad p\u00fc\u00fcavad saaki nokaga, mitte jalgadega.",
-      "Note": "Tahu ([invertebrate]/[seed]) veeretamine loetakse [invertebrate] veeretamiseks.<br>Nende v\u00f5imete teine pool on esimesest s\u00f5ltumatu: k\u00f5ik m\u00e4ngijad v\u00f5ivad \u00e4ra visata \u00fche, et saada toidu, s\u00f5ltumata sellest, kas t\u00e4ringuvise \u00f5nnestus v\u00f5i mitte. Sind arvatakse alati \u201ek\u00f5ik m\u00e4ngijad\u201c hulka.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -7971,8 +7939,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8037,15 +8004,14 @@
       "Common name": null,
       "Power text": "Kui sa said sel k\u00e4igul s\u00f6\u00f6gimajast [invertebrate], saa varust 1 [fruit].",
       "Flavor text": "V\u00e4rv verditer on intensiivne sinine, mis valmistatakse kriidi v\u00f5i lubjatolmu lisamisega vasknitraadi lahusele.",
-      "Note": "V\u00f5id selle v\u00f5ime rakendada [invertebrate] suhtes, mis on saadud enne v\u00f5i p\u00e4rast Verditer flycatcher\u2019i aktiveerimist. V\u00f5imet v\u00f5id aga kasutada ainult \u00fcks kord k\u00e4igus \u2013 saad vaid 1 [fruit], s\u00f5ltumata sellest, mitu sa said.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8180,7 +8146,7 @@
       "Common name": "Viirtuvi",
       "Power text": "K\u00f5ik m\u00e4ngijad v\u00f5ivad oma varust \u00e4ra visata 1 [seed], et muneda 1 [egg].",
       "Flavor text": "See lind on lahtisel maapinnal toitumiseks h\u00e4sti maskeerunud.",
-      "Note": "Kui \u00e4ra viskad [seed], v\u00f5id muneda [egg] mis tahes linnule, mitte tingimata viirtuvile endale.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8190,8 +8156,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

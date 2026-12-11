@@ -24,7 +24,7 @@
       "Common name": "Tenkozobec americk\u00fd",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201esn\u00e9st vejce\u201c, snes 1 [egg] na jin\u00e9ho pt\u00e1ka s hn\u00edzdem [ground].",
       "Flavor text": "Tenkozobci ameri\u010dt\u00ed si stav\u00ed vlastn\u00ed hn\u00edzda, ale tak\u00e9 parazituj\u00ed na hn\u00edzdech jin\u00fdch pt\u00e1k\u016f.",
-      "Note": "Tito pt\u00e1ci jsou ve voln\u00e9 p\u0159\u00edrod\u011b v\u0161ichni hn\u00edzdn\u00ed parazit\u00e9: kladou vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f. Vlhovci si ani nestav\u00ed vlastn\u00ed hn\u00edzda.<br>Kdy\u017e jin\u00fd hr\u00e1\u010d pou\u017eije akci [grassland] ke snesen\u00ed vajec, m\u016f\u017ee\u0161 sn\u00e9st 1 vejce. M\u016f\u017ee\u0161 tak u\u010dinit pouze jednou mezi sv\u00fdmi tahy, bez ohledu na to, kolik jin\u00fdch hr\u00e1\u010d\u016f snese vejce. Vlhovec m\u016f\u017ee sn\u00e1\u0161et vejce do hv\u011bzdicov\u00fdch hn\u00edzd.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -415,7 +414,7 @@
       "Common name": "Pu\u0161t\u00edk prou\u017ekovan\u00fd",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 75 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Stra\u0161ideln\u00e9 vol\u00e1n\u00ed pu\u0161t\u00edka prou\u017ekovan\u00e9ho zn\u00ed jako \u201eKdo ti va\u0159\u00ed?\u201c",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -425,8 +424,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -434,7 +432,7 @@
       "Common name": "Hohol islandsk\u00fd",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201esn\u00e9st vejce\u201c, snes 1 [egg] na jin\u00e9ho pt\u00e1ka s hn\u00edzdem [cavity].",
       "Flavor text": "Tyto kachny sn\u00e1\u0161ej\u00ed vejce do hn\u00edzd jak\u00e9koli kachny hn\u00edzd\u00edc\u00ed v dutin\u00e1ch.",
-      "Note": "Tito pt\u00e1ci jsou ve voln\u00e9 p\u0159\u00edrod\u011b v\u0161ichni hn\u00edzdn\u00ed parazit\u00e9: kladou vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f. Vlhovci si ani nestav\u00ed vlastn\u00ed hn\u00edzda.<br>Kdy\u017e jin\u00fd hr\u00e1\u010d pou\u017eije akci [grassland] ke snesen\u00ed vajec, m\u016f\u017ee\u0161 sn\u00e9st 1 vejce. M\u016f\u017ee\u0161 tak u\u010dinit pouze jednou mezi sv\u00fdmi tahy, bez ohledu na to, kolik jin\u00fdch hr\u00e1\u010d\u016f snese vejce. Vlhovec m\u016f\u017ee sn\u00e1\u0161et vejce do hv\u011bzdicov\u00fdch hn\u00edzd.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -444,8 +442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -491,7 +488,7 @@
       "Common name": "St\u0159\u00edzl\u00edk pok\u0159ovn\u00ed",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Tito st\u0159\u00edzl\u00edci ve v\u00fdchodn\u00ed \u010d\u00e1sti sv\u00e9ho are\u00e1lu z velk\u00e9 \u010d\u00e1sti vymizeli kv\u016fli predaci hn\u00edzd.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -501,8 +498,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -751,7 +747,7 @@
       "Common name": "Dlaskovec modr\u00fd",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Dlaskov\u00e9 maj\u00ed obzvl\u00e1\u0161\u0165 r\u00e1di spletit\u00e9 li\u00e1ny a k\u0159ovinat\u00e9 plochy na okraj\u00edch les\u016f.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -761,8 +757,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -917,7 +912,7 @@
       "Common name": "K\u00e1n\u011b \u0161irokok\u0159\u00eddl\u00e1",
       "Power text": "Ho\u010f v\u0161emi kostkami, kter\u00e9 nejsou v krm\u00edtku. Pokud je n\u011bkter\u00e1 z nich [rodent], ulo\u017e 1 [rodent] ze z\u00e1soby na tohoto pt\u00e1ka.",
       "Flavor text": "Tento jest\u0159\u00e1b je b\u011bhem tahu vid\u011bt \u010dast\u011bji ne\u017e tehdy, kdy\u017e je hluboko v lese.",
-      "Note": null,
+      "Note": "Pt\u00e1ci, kte\u0159\u00ed jed\u00ed hlodavce nebo ryby, hod\u00ed v\u0161emi kostkami, kter\u00e9 nejsou v krm\u00edtku. (V\u0161imni si, \u017ee nikdy nehod\u00ed\u0161 v\u00edce ne\u017e 4 kostkami, proto\u017ee kdy\u017e je v\u0161ech 5 kostek mimo krm\u00edtko, mus\u00ed se okam\u017eit\u011b obnovit.) Kostkami ho\u010f na st\u016fl; nevracej\u00ed se do krm\u00edtka. Pokud jedna nebo v\u00edce kostek ukazuje ur\u010den\u00fd druh, vezmi nejv\u00fd\u0161e 1 \u017eeton tohoto druhu ze z\u00e1soby a ulo\u017e ho na svou kartu (viz \u201eUkl\u00e1d\u00e1n\u00ed potravy\u201c). Ka\u017ed\u00fd \u017eeton na kart\u011b pt\u00e1ka m\u00e1 na konci hry hodnotu 1 bodu.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -927,7 +922,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -935,7 +931,7 @@
       "Common name": "Vlhovec bronzov\u00fd",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201esn\u00e9st vejce\u201c, snes 1 [egg] na pt\u00e1ka s hn\u00edzdem [bowl].",
       "Flavor text": "Vlhovci snesou vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f a \u010dasto rozbij\u00ed nebo vyhod\u00ed vejce hostitelsk\u00e9ho pt\u00e1ka.",
-      "Note": "Tito pt\u00e1ci jsou ve voln\u00e9 p\u0159\u00edrod\u011b v\u0161ichni hn\u00edzdn\u00ed parazit\u00e9: kladou vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f. Vlhovci si ani nestav\u00ed vlastn\u00ed hn\u00edzda.<br>Kdy\u017e jin\u00fd hr\u00e1\u010d pou\u017eije akci [grassland] ke snesen\u00ed vajec, m\u016f\u017ee\u0161 sn\u00e9st 1 vejce. M\u016f\u017ee\u0161 tak u\u010dinit pouze jednou mezi sv\u00fdmi tahy, bez ohledu na to, kolik jin\u00fdch hr\u00e1\u010d\u016f snese vejce. Vlhovec m\u016f\u017ee sn\u00e1\u0161et vejce do hv\u011bzdicov\u00fdch hn\u00edzd.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -945,8 +941,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -972,7 +967,7 @@
       "Common name": "Vlhovec hn\u011bdohlav\u00fd",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201esn\u00e9st vejce\u201c, snes 1 [egg] na pt\u00e1ka s hn\u00edzdem [bowl].",
       "Flavor text": "Vlhovci nestav\u00ed hn\u00edzda; sv\u00e1 vejce snesou do hn\u00edzd jin\u00fdch pt\u00e1k\u016f.",
-      "Note": "Tito pt\u00e1ci jsou ve voln\u00e9 p\u0159\u00edrod\u011b v\u0161ichni hn\u00edzdn\u00ed parazit\u00e9: kladou vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f. Vlhovci si ani nestav\u00ed vlastn\u00ed hn\u00edzda.<br>Kdy\u017e jin\u00fd hr\u00e1\u010d pou\u017eije akci [grassland] ke snesen\u00ed vajec, m\u016f\u017ee\u0161 sn\u00e9st 1 vejce. M\u016f\u017ee\u0161 tak u\u010dinit pouze jednou mezi sv\u00fdmi tahy, bez ohledu na to, kolik jin\u00fdch hr\u00e1\u010d\u016f snese vejce. Vlhovec m\u016f\u017ee sn\u00e1\u0161et vejce do hv\u011bzdicov\u00fdch hn\u00edzd.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -982,8 +977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1104,7 +1098,7 @@
       "Common name": "Pol\u00e1k dlouhozob\u00fd",
       "Power text": "V\u0161ichni hr\u00e1\u010di l\u00edznou 1 [card] z bal\u00ed\u010dku.",
       "Flavor text": "Nejrychlej\u0161\u00ed zaznamenan\u00fd pol\u00e1k dlouhozob\u00fd let\u011bl rychlost\u00ed 116 kilometr\u016f za hodinu.",
-      "Note": null,
+      "Note": "L\u00edzni po sm\u011bru hodinov\u00fdch ru\u010di\u010dek, po\u010d\u00ednaje aktu\u00e1ln\u00edm hr\u00e1\u010dem.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1114,7 +1108,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1310,7 +1305,7 @@
       "Common name": "Ror\u00fds ostnit\u00fd",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Tito pt\u00e1ci se p\u0159izp\u016fsobili hn\u00edzd\u011bn\u00ed v kom\u00ednech m\u00edsto v dut\u00fdch stromech.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1320,8 +1315,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1385,7 +1379,7 @@
       "Common name": "S\u00fdkora uheln\u00ed\u010dek",
       "Power text": "Z\u00edskej 1 [seed] ze z\u00e1soby a ulo\u017e ji na tuto kartu. Kdykoli m\u016f\u017ee\u0161 utratit [seed] ulo\u017een\u00e9 na t\u00e9to kart\u011b.",
       "Flavor text": "S\u00fdkory uheln\u00ed\u010dky ukl\u00e1daj\u00ed na zimu semena smrku (a n\u011bkdy i bezobratl\u00e9).",
-      "Note": "[seed] ulo\u017een\u00e9 na t\u011bchto pt\u00e1c\u00edch se nepo\u010d\u00edtaj\u00ed jako sou\u010d\u00e1st tv\u00e9 z\u00e1soby pro \u00fa\u010dely c\u00edl\u016f kola, i kdy\u017e je lze pou\u017e\u00edt k zahr\u00e1n\u00ed dal\u0161\u00edch pt\u00e1k\u016f.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1395,8 +1389,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1556,7 +1549,7 @@
       "Common name": "Buk\u00e1\u010dek mal\u00fd",
       "Power text": "Z\u00edskej 1 [card] l\u00edcem nahoru, kter\u00e1 m\u016f\u017ee \u017e\u00edt v [grassland].",
       "Flavor text": "Tato volavka, vysok\u00e1 pouh\u00fdch 38 cm, pat\u0159\u00ed k nejmen\u0161\u00edm volavk\u00e1m.",
-      "Note": "Pokud nen\u00ed dostupn\u00fd \u017e\u00e1dn\u00fd [card] s t\u00edmto stanovi\u0161t\u011bm, nic nez\u00edsk\u00e1\u0161.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1566,8 +1559,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1632,7 +1624,7 @@
       "Common name": "Lelek sokol\u00ed",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Lelci jsou soumra\u010dn\u011b aktivn\u00ed a lov\u00ed l\u00e9taj\u00edc\u00ed hmyz za sv\u00edt\u00e1n\u00ed a za soumraku.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1642,8 +1634,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1743,7 +1734,7 @@
       "Common name": "Jest\u0159\u00e1b Cooper\u016fv",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 75 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Jest\u0159\u00e1bi Cooperovi lov\u00ed lesn\u00ed pt\u00e1ky a savce s velkou nen\u00e1padnost\u00ed.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1753,8 +1744,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2005,7 +1995,7 @@
       "Common name": "\u017dluva hajn\u00ed",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201ez\u00edskat potravu\u201c, na konci jeho tahu z\u00edskej 1 [invertebrate] nebo [fruit] z krm\u00edtka.",
       "Flavor text": "Tento pt\u00e1k stav\u00ed hn\u00edzdo ve tvaru misky zav\u011b\u0161en\u00e9 pod v\u011btv\u00ed vysoko na strom\u011b.",
-      "Note": "Pokud v\u0161echny kostky v krm\u00edtku ukazuj\u00ed stejnou stranu, m\u016f\u017ee\u0161 krm\u00edtko obnovit p\u0159edt\u00edm, ne\u017e z\u00edsk\u00e1\u0161 konkr\u00e9tn\u00ed druh potravy. Pokud krm\u00edtko neobsahuje \u017e\u00e1dn\u00fd konkr\u00e9tn\u00ed druh potravy, nez\u00edsk\u00e1\u0161 nic.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2015,8 +2005,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2156,7 +2145,7 @@
       "Common name": "Vrabec poln\u00ed",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201ez\u00edskat potravu\u201c, na konci jeho tahu z\u00edskej 1 [seed] z krm\u00edtka.",
       "Flavor text": "Tradi\u010dn\u00ed japonsk\u00fd tanec byl inspirov\u00e1n t\u0159epot\u00e1n\u00edm vrabce poln\u00edho.",
-      "Note": "Pokud v\u0161echny kostky v krm\u00edtku ukazuj\u00ed stejnou stranu, m\u016f\u017ee\u0161 krm\u00edtko obnovit p\u0159edt\u00edm, ne\u017e z\u00edsk\u00e1\u0161 konkr\u00e9tn\u00ed druh potravy. Pokud krm\u00edtko neobsahuje \u017e\u00e1dn\u00fd konkr\u00e9tn\u00ed druh potravy, nez\u00edsk\u00e1\u0161 nic.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2166,8 +2155,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2383,7 +2371,7 @@
       "Common name": "Orel skaln\u00ed",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 100 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Orli skaln\u00ed se v\u011bt\u0161inou \u017eiv\u00ed ko\u0159ist\u00ed velikosti kr\u00e1l\u00edka, ale dok\u00e1\u017eou napadnout hospod\u00e1\u0159sk\u00e1 zv\u00ed\u0159ata i pt\u00e1ky.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2393,8 +2381,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2420,7 +2407,7 @@
       "Common name": "Drozdec \u010dernohlav\u00fd",
       "Power text": "Zopakuj hn\u011bdou schopnost jin\u00e9ho pt\u00e1ka v tomto stanovi\u0161ti.",
       "Flavor text": "Drozdci ko\u010di\u010d\u00ed napodobuj\u00ed jin\u00e9 pt\u00e1ky a maj\u00ed tak\u00e9 hlas podobn\u00fd m\u0148ouk\u00e1n\u00ed ko\u010dky.",
-      "Note": "N\u011bkolik pt\u00e1k\u016f m\u00e1 schopnost zopakovat hn\u011bdou schopnost jin\u00e9ho pt\u00e1ka. Zopakovan\u00fd pt\u00e1k mus\u00ed b\u00fdt ve stejn\u00e9m stanovi\u0161ti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2430,8 +2417,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2514,7 +2500,7 @@
       "Common name": "V\u00fdr virginsk\u00fd",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 100 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Tyto siln\u00e9 sovy dok\u00e1\u017eou ulovit velkou ko\u0159ist, v\u010detn\u011b skunk\u016f, ko\u010dek a ps\u016f.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2524,8 +2510,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2589,7 +2574,7 @@
       "Common name": "Kuka\u010dka kohout\u00ed",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 50 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Kuka\u010dky kohout\u00ed l\u00e9taj\u00ed jen z\u0159\u00eddka, ale vyskakuj\u00ed, aby ch\u0148aply ko\u0159ist ve vzduchu.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2599,8 +2584,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2980,7 +2964,7 @@
       "Common name": "Strnadec pruhohlav\u00fd",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Thomas Lincoln sb\u00edral tohoto vrabce v Kanad\u011b spolu s Johnem Jamesem Audubonem.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2990,8 +2974,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3317,7 +3300,7 @@
       "Common name": "Mot\u00e1k severoamerick\u00fd",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 75 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Mot\u00e1ci severoameri\u010dt\u00ed l\u00e9taj\u00ed n\u00edzko nad ba\u017einami a loukami a hledaj\u00ed ko\u0159ist.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3327,8 +3310,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3336,7 +3318,7 @@
       "Common name": "Drozdec mnohohlas\u00fd",
       "Power text": "Zopakuj hn\u011bdou schopnost jin\u00e9ho pt\u00e1ka v tomto stanovi\u0161ti.",
       "Flavor text": "Samec posm\u011bv\u00e1\u010dka se za sv\u016fj \u017eivot m\u016f\u017ee nau\u010dit p\u0159ibli\u017en\u011b 200 p\u00edsn\u00ed.",
-      "Note": "N\u011bkolik pt\u00e1k\u016f m\u00e1 schopnost zopakovat hn\u011bdou schopnost jin\u00e9ho pt\u00e1ka. Zopakovan\u00fd pt\u00e1k mus\u00ed b\u00fdt ve stejn\u00e9m stanovi\u0161ti.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3346,8 +3328,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3448,7 +3429,7 @@
       "Common name": "Sokol st\u011bhovav\u00fd",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 100 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "P\u0159i st\u0159emhlav\u00e9m \u00fatoku dok\u00e1\u017ee sokol st\u011bhovav\u00fd dos\u00e1hnout rychlosti a\u017e 320 kilometr\u016f za hodinu.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3458,8 +3439,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3692,7 +3672,7 @@
       "Common name": "Mor\u010d\u00e1k prost\u0159edn\u00ed",
       "Power text": "L\u00edzni 2 [card]. Pokud tak u\u010din\u00ed\u0161, na konci sv\u00e9ho tahu odho\u010f 1 [card] ze sv\u00e9 ruky.",
       "Flavor text": "Mor\u010d\u00e1k prost\u0159edn\u00ed byl zaznamen\u00e1n p\u0159i letu rychlost\u00ed 160 km/h, co\u017e je nejrychlej\u0161\u00ed ze v\u0161ech kachen.",
-      "Note": null,
+      "Note": "Tato schopnost p\u0159id\u00e1v\u00e1 karty k akci mok\u0159adu \u201el\u00edznout karty\u201c, ale m\u00e1 cenu. Dal\u0161\u00ed hr\u00e1\u010d m\u016f\u017ee za\u010d\u00edt sv\u016fj tah, zat\u00edmco ty rozhoduje\u0161, kter\u00e9 karty odhod\u00ed\u0161.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3702,7 +3682,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3804,7 +3785,7 @@
       "Common name": "K\u00e1n\u011b p\u00e1skovan\u00e1",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 75 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Tito jest\u0159\u00e1bi lov\u00ed z bid\u00fdlka, a kdy\u017e je ko\u0159ist pobl\u00ed\u017e, prudce se na ni vrhnou.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3814,8 +3795,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3823,7 +3803,7 @@
       "Common name": "K\u00e1n\u011b rudochvost\u00e1",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 75 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Filmy t\u00e9m\u011b\u0159 v\u017edy pou\u017e\u00edvaj\u00ed vol\u00e1n\u00ed k\u00e1n\u011b rudochvost\u00e9 pro jak\u00e9hokoli dravce.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3833,8 +3813,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4179,7 +4158,7 @@
       "Common name": "Strnadec zp\u011bvn\u00fd",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Kdy\u017e jsou zdroje hojn\u00e9, mohou strnadci zp\u011bvn\u00ed za rok odchovat \u010dty\u0159i sn\u016f\u0161ky vajec.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4189,8 +4168,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4273,7 +4251,7 @@
       "Common name": "Volavka vlasat\u00e1",
       "Power text": "Z\u00edskej 1 [card] l\u00edcem nahoru, kter\u00e1 m\u016f\u017ee \u017e\u00edt v [wetland].",
       "Flavor text": "P\u0159i n\u00e1mluv\u00e1ch samci volavek vlasat\u00fdch vzty\u010duj\u00ed sv\u00e1 dlouh\u00e1 n\u00e1padn\u00e1 ozdobn\u00e1 pera.",
-      "Note": "Pokud nen\u00ed dostupn\u00fd \u017e\u00e1dn\u00fd [card] s t\u00edmto stanovi\u0161t\u011bm, nic nez\u00edsk\u00e1\u0161.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4283,8 +4261,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4311,7 +4288,7 @@
       "Common name": "K\u00e1n\u011b b\u011blohrdl\u00e1",
       "Power text": "Pod\u00edvej se na 1 [card] z bal\u00ed\u010dku. Pokud je jej\u00ed rozp\u011bt\u00ed k\u0159\u00eddel men\u0161\u00ed ne\u017e 75 cm, zasu\u0148 ji pod tohoto pt\u00e1ka. Pokud ne, odho\u010f ji.",
       "Flavor text": "Tito jest\u0159\u00e1bi krm\u00ed ml\u00e1\u010fata mal\u00fdmi savci a pt\u00e1ky, dosp\u011bl\u00ed v\u0161ak jed\u00ed v\u011bt\u0161inou hmyz.",
-      "Note": "Tito pt\u00e1ci \u017eerou jin\u00e9 pt\u00e1ky. Pod\u00edvej se na rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku a porovnej ho se schopnost\u00ed lovu tohoto pt\u00e1ka.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty bal\u00ed\u010dku men\u0161\u00ed ne\u017e schopnost lovu tv\u00e9ho dravce, zasu\u0148 tuto kartu, abys ozna\u010dil, \u017ee dravec \u00fasp\u011b\u0161n\u011b lovil. Ka\u017ed\u00e1 zasunut\u00e1 karta m\u00e1 na konci hry hodnotu 1 bod.<br>Pokud je rozp\u011bt\u00ed horn\u00ed karty rovno nebo v\u011bt\u0161\u00ed ne\u017e schopnost tv\u00e9ho dravce, odho\u010f tuto kartu m\u00edsto toho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4321,8 +4298,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4571,7 +4547,7 @@
       "Common name": "Strnadec b\u011blokorunkat\u00fd",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Tito vrabci maj\u00ed r\u00e1di k\u0159ovinat\u00e9 oblasti v mnoha stanovi\u0161t\u00edch, od tundry po pou\u0161\u0165.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4581,8 +4557,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4794,7 +4769,7 @@
       "Common name": "Kuka\u010dka de\u0161\u0165ov\u00e1",
       "Power text": "Kdy\u017e jin\u00fd hr\u00e1\u010d provede akci \u201esn\u00e9st vejce\u201c, snes 1 [egg] na pt\u00e1ka s hn\u00edzdem [bowl].",
       "Flavor text": "Kuka\u010dky de\u0161\u0165ov\u00e9 sn\u00e1\u0161ej\u00ed vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f, kdy\u017e je hojnost potravy.",
-      "Note": "Tito pt\u00e1ci jsou ve voln\u00e9 p\u0159\u00edrod\u011b v\u0161ichni hn\u00edzdn\u00ed parazit\u00e9: kladou vejce do hn\u00edzd jin\u00fdch pt\u00e1k\u016f. Vlhovci si ani nestav\u00ed vlastn\u00ed hn\u00edzda.<br>Kdy\u017e jin\u00fd hr\u00e1\u010d pou\u017eije akci [grassland] ke snesen\u00ed vajec, m\u016f\u017ee\u0161 sn\u00e9st 1 vejce. M\u016f\u017ee\u0161 tak u\u010dinit pouze jednou mezi sv\u00fdmi tahy, bez ohledu na to, kolik jin\u00fdch hr\u00e1\u010d\u016f snese vejce. Vlhovec m\u016f\u017ee sn\u00e1\u0161et vejce do hv\u011bzdicov\u00fdch hn\u00edzd.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4804,8 +4779,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4813,7 +4787,7 @@
       "Common name": "Les\u0148\u00e1\u010dek \u017elutoprs\u00fd",
       "Power text": "Pokud je tento pt\u00e1k vpravo od v\u0161ech ostatn\u00edch pt\u00e1k\u016f ve sv\u00e9m stanovi\u0161ti, p\u0159esu\u0148 ho do jin\u00e9ho stanovi\u0161t\u011b.",
       "Flavor text": "Proto\u017ee tito pt\u00e1ci maj\u00ed r\u00e1di hust\u00e9 hou\u0161t\u00ed, jsou \u010dast\u011bji sly\u0161et, ne\u017e vid\u011bt.",
-      "Note": "Tito pt\u00e1ci mohou v\u0161ichni \u017e\u00edt v n\u011bkolika r\u016fzn\u00fdch stanovi\u0161t\u00edch a jejich schopnost spo\u010d\u00edv\u00e1 v p\u0159esunu z jednoho stanovi\u0161t\u011b do druh\u00e9ho, ale pouze pokud jsou posledn\u00edm pt\u00e1kem v dan\u00e9 \u0159ad\u011b. (Mohou b\u00fdt v jak\u00e9mkoli sloupci.) To m\u016f\u017ee b\u00fdt siln\u00e9 pro zv\u00fd\u0161en\u00ed tv\u00fdch schopnost\u00ed ve v\u00edce stanovi\u0161t\u00edch a pro bodov\u00e1n\u00ed c\u00edl\u016f kola. D\u00e1vej pozor, abys nezahr\u00e1l dal\u0161\u00edho pt\u00e1ka napravo od jedn\u00e9 z t\u011bchto karet, jinak nebude\u0161 moci pou\u017e\u00edt jeho schopnost!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4823,8 +4797,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5312,7 +5285,7 @@
       "Common name": "Emu hn\u011bd\u00fd",
       "Power text": "Z\u00edskej v\u0161echny [seed], kter\u00e9 jsou v krm\u00edtku. Polovinu (zaokrouhlenou nahoru) si ponech, pot\u00e9 vyber, jak rozd\u011bl\u00ed\u0161 zbytek mezi ostatn\u00ed hr\u00e1\u010de.",
       "Flavor text": "N\u011bkter\u00e9 domorod\u00e9 kultury vid\u00ed v oblac\u00edch Ml\u00e9\u010dn\u00e9 dr\u00e1hy emu hn\u011bd\u00e9ho \u2013 ten se objevuje v obdob\u00ed hn\u00edzd\u011bn\u00ed.",
-      "Note": "Neodhazuj \u017e\u00e1dn\u00e9 \u017eetony semen; mus\u00ed b\u00fdt rozd\u011bleny mezi ostatn\u00ed hr\u00e1\u010de.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5322,8 +5295,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5550,7 +5522,7 @@
       "Common name": "Nestor kea",
       "Power text": "L\u00edzni 1 bonusovou kartu. M\u016f\u017ee\u0161 odhodit libovoln\u00fd po\u010det [wild] a l\u00edznout stejn\u00fd po\u010det dal\u0161\u00edch bonusov\u00fdch karet. Ponech si 1 z t\u011bchto l\u00edznut\u00fdch karet a zbytek odho\u010f.",
       "Flavor text": "Tito ohro\u017een\u00ed papou\u0161ci byli pozorov\u00e1ni, jak vyr\u00e1b\u011bj\u00ed a pou\u017e\u00edvaj\u00ed n\u00e1stroje.",
-      "Note": "Nejprve l\u00edzni 1 bonusovou kartu, pot\u00e9 se rozhodni, kolik dal\u0161\u00edch karet chce\u0161 l\u00edznout, a odho\u010f odpov\u00eddaj\u00edc\u00ed mno\u017estv\u00ed potravy. Toto je jednor\u00e1zov\u00e9 rozhodnut\u00ed.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5560,8 +5532,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5808,7 +5779,7 @@
       "Common name": "\u010cejka australsk\u00e1",
       "Power text": "Obnov krm\u00edtko a pot\u00e9 za ka\u017ed\u00fd typ potravy v krm\u00edtku z\u00edskej 1 kus tohoto typu.",
       "Flavor text": "Tito pt\u00e1ci br\u00e1n\u00ed sv\u00e1 hn\u00edzda hlasit\u00fdm vol\u00e1n\u00edm a \u00fatoky st\u0159emhlav, p\u0159i kter\u00fdch pou\u017e\u00edvaj\u00ed ostruhy na k\u0159\u00eddlech.",
-      "Note": "U kostek ukazuj\u00edc\u00edch dva druhy potravy m\u016f\u017ee\u0161 z\u00edskat oba druhy. Schopnost tohoto pt\u00e1ka ti v\u0161ak umo\u017e\u0148uje z\u00edskat nejv\u00fd\u0161e 1 \u017eeton od ka\u017ed\u00e9ho druhu potravy. Ka\u017edou kostku z krm\u00edtka odeber, jakmile z\u00edsk\u00e1\u0161 potravu.<br><br>P\u0159i \u0159e\u0161en\u00ed t\u00e9to schopnosti ho\u010f kostkami pouze jednou na za\u010d\u00e1tku. Pokud v d\u016fsledku z\u00edsk\u00e1n\u00ed potravy touto schopnost\u00ed zb\u00fdvaj\u00edc\u00ed kostky v krm\u00edtku ukazuj\u00ed pouze jednu stranu, nesm\u00ed\u0161 je p\u0159ehazovat v r\u00e1mci akce \u010cejky australsk\u00e9.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5818,8 +5789,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6334,7 +6304,7 @@
       "Common name": "Kasu\u00e1r p\u0159\u00edlbov\u00fd",
       "Power text": "Odho\u010f pt\u00e1ka ze sv\u00e9ho [forest] a nahra\u010f ho t\u00edmto pt\u00e1kem (cenu ve vejc\u00edch nezaplat\u00ed\u0161). Pokud tak u\u010din\u00ed\u0161, snes 4 [egg] na tohoto pt\u00e1ka a z\u00edskej 2 [fruit] ze z\u00e1soby.",
       "Flavor text": "Tito agresivn\u00ed pt\u00e1ci jsou d\u016fle\u017eit\u00ed pro \u0161\u00ed\u0159en\u00ed semen velk\u00fdch plod\u016f v de\u0161tn\u00e9m pralese.",
-      "Note": "Mus\u00ed\u0161 zaplatit cenu v potrav\u011b za cassowary, ale ne cenu ve vejc\u00edch. Cassowary m\u016f\u017ee\u0161 zahr\u00e1t na pr\u00e1zdn\u00e9 m\u00edsto, ale pak mus\u00ed\u0161 zaplatit jeho cenu ve vejc\u00edch a nesnese\u0161 vejce ani nez\u00edsk\u00e1\u0161 ovoce.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6344,8 +6314,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7808,7 +7777,7 @@
       "Common name": "Papuchalk r\u016f\u017ekat\u00fd",
       "Power text": "Ho\u010f jak\u00fdmikoli 2 [die]. Pokud hod\u00ed\u0161 alespo\u0148 1 [fish], ulo\u017e 1 [fish] ze z\u00e1soby na tohoto pt\u00e1ka. V\u0161ichni hr\u00e1\u010di mohou odhodit 1 [card] ze sv\u00e9 ruky, aby z\u00edskali 1 [fish] ze z\u00e1soby.",
       "Flavor text": "Pro obdob\u00ed hn\u00edzd\u011bn\u00ed si tito pt\u00e1ci lov\u00edc\u00ed v hejnech vytv\u00e1\u0159ej\u00ed nad zob\u00e1kem rohovit\u00fd v\u00fdr\u016fstek.",
-      "Note": "P\u0159i hodu 2 kostkami ulo\u017e\u00ed\u0161 pouze 1 [fish], i kdy\u017e ob\u011b kostky ukazuj\u00ed [fish].<br>Druh\u00e1 polovina t\u011bchto schopnost\u00ed je nez\u00e1visl\u00e1 na prvn\u00ed: V\u0161ichni hr\u00e1\u010di mohou odhodit a, aby z\u00edskali jednu potravu, bez ohledu na to, zda byl hod \u00fasp\u011b\u0161n\u00fd. Ty jsi v\u017edy zahrnut do \u201ev\u0161ichni hr\u00e1\u010di\u201c.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7818,8 +7787,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -8069,7 +8037,7 @@
       "Common name": "Lelkoun sr\u00edlansk\u00fd",
       "Power text": "Ho\u010f jakoukoli 1 [die]. Pokud hod\u00ed\u0161 [invertebrate], ulo\u017e 1 [invertebrate] ze z\u00e1soby na tohoto pt\u00e1ka. V\u0161ichni hr\u00e1\u010di mohou odhodit 1 [card] ze sv\u00e9 ruky, aby z\u00edskali 1 [invertebrate] ze z\u00e1soby.",
       "Flavor text": "Stejn\u011b jako sovy lov\u00ed lelkouni v noci, ko\u0159ist v\u0161ak chytaj\u00ed zob\u00e1kem, ne nohama.",
-      "Note": "Hozen\u00ed strany ([invertebrate]/[seed]) se po\u010d\u00edt\u00e1 jako hozen\u00ed [invertebrate].<br>Druh\u00e1 polovina t\u011bchto schopnost\u00ed je nez\u00e1visl\u00e1 na prvn\u00ed: V\u0161ichni hr\u00e1\u010di mohou odhodit a, aby z\u00edskali jednu potravu, bez ohledu na to, zda byl hod \u00fasp\u011b\u0161n\u00fd. Ty jsi v\u017edy zahrnut do \u201ev\u0161ichni hr\u00e1\u010di\u201c.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -8079,8 +8047,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8145,7 +8112,7 @@
       "Common name": "Lejsek bled\u011bmodr\u00fd",
       "Power text": "Pokud jsi v tomto tahu z\u00edskal [invertebrate] z krm\u00edtka, z\u00edskej 1 [fruit] ze z\u00e1soby.",
       "Flavor text": "Verditer je intenzivn\u00ed modr\u00e1 barva, vyroben\u00e1 p\u0159id\u00e1n\u00edm k\u0159\u00eddy nebo plaven\u00e9 k\u0159\u00eddy do roztoku dusi\u010dnanu m\u011b\u010fnat\u00e9ho.",
-      "Note": "Tuto schopnost m\u016f\u017ee\u0161 pou\u017e\u00edt na [invertebrate] z\u00edskan\u00e9 p\u0159ed nebo po aktivaci Lejska bled\u011bmodr\u00e9ho. Schopnost v\u0161ak m\u016f\u017ee\u0161 pou\u017e\u00edt pouze jednou za tah \u2013 z\u00edsk\u00e1\u0161 tak pouze 1 [fruit] bez ohledu na to, kolik jsi jich z\u00edskal.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8155,8 +8122,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8297,7 +8263,7 @@
       "Common name": "Holoubek vlnkovan\u00fd",
       "Power text": "V\u0161ichni hr\u00e1\u010di mohou odhodit 1 [seed] ze sv\u00e9 z\u00e1soby, aby snesli 1 [egg].",
       "Flavor text": "Tento pt\u00e1k je dob\u0159e maskovan\u00fd p\u0159i hled\u00e1n\u00ed potravy na otev\u0159en\u00e9 zemi.",
-      "Note": "Pokud odhod\u00ed\u0161 [seed], m\u016f\u017ee\u0161 sn\u00e9st [egg] na jak\u00e9hokoli pt\u00e1ka, ne nutn\u011b na samotn\u00e9ho holoubka vlnkovan\u00e9ho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8307,8 +8273,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

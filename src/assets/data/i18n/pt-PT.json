@@ -24,7 +24,7 @@
       "Common name": "Alfaiate-de-pesco\u00e7o-pardo",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cp\u00f4r ovos\u201d, p\u00f5e 1 [egg] noutra ave com um ninho [ground].",
       "Flavor text": "Os alfaiates-de-pesco\u00e7o-pardo constroem os seus pr\u00f3prios ninhos, mas tamb\u00e9m parasitam os ninhos de outras aves.",
-      "Note": "Estas aves s\u00e3o todas parasitas de ninho na natureza: p\u00f5em ovos nos ninhos de outras aves. Os tordos-vaqueiros nem sequer constroem os seus pr\u00f3prios ninhos.<br>Quando outro jogador usa a a\u00e7\u00e3o de [grassland] para p\u00f4r ovos, podes p\u00f4r 1 ovo. S\u00f3 podes fazer isto uma vez entre os teus turnos, independentemente de quantos outros jogadores puserem ovos. O tordo-vaqueiro pode p\u00f4r ovos em ninhos estrela.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -415,7 +414,7 @@
       "Common name": "Coruja-barrada",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 75cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "O canto assombroso da coruja-barrada soa como \u201cQuem cozinha para ti?\u201d",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -425,8 +424,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -434,7 +432,7 @@
       "Common name": "Olho-dourado-da-isl\u00e2ndia",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cp\u00f4r ovos\u201d, p\u00f5e 1 [egg] noutra ave com um ninho [cavity].",
       "Flavor text": "Estes patos p\u00f5em os seus ovos no ninho de qualquer pato que nidifique em cavidade.",
-      "Note": "Estas aves s\u00e3o todas parasitas de ninho na natureza: p\u00f5em ovos nos ninhos de outras aves. Os tordos-vaqueiros nem sequer constroem os seus pr\u00f3prios ninhos.<br>Quando outro jogador usa a a\u00e7\u00e3o de [grassland] para p\u00f4r ovos, podes p\u00f4r 1 ovo. S\u00f3 podes fazer isto uma vez entre os teus turnos, independentemente de quantos outros jogadores puserem ovos. O tordo-vaqueiro pode p\u00f4r ovos em ninhos estrela.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -444,8 +442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -491,7 +488,7 @@
       "Common name": "Corru\u00edra-de-bewick",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Estas carri\u00e7as desapareceram em grande parte da parte oriental da sua \u00e1rea de distribui\u00e7\u00e3o devido \u00e0 preda\u00e7\u00e3o de ninhos.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -501,8 +498,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -754,7 +750,7 @@
       "Common name": "Azulejo-real",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Os bicos-grossos gostam especialmente de trepadeiras emaranhadas e zonas arbustivas nas margens das florestas.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -764,8 +760,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -920,7 +915,7 @@
       "Common name": "Gavi\u00e3o-de-asa-larga",
       "Power text": "Lan\u00e7a todos os dados que n\u00e3o est\u00e3o no comedouro. Se algum for [rodent], armazena 1 [rodent] da reserva nesta ave.",
       "Flavor text": "Este gavi\u00e3o \u00e9 avistado com mais frequ\u00eancia durante a migra\u00e7\u00e3o do que quando est\u00e1 no interior da floresta.",
-      "Note": null,
+      "Note": "As aves que comem roedores ou peixes lan\u00e7am todos os dados que n\u00e3o est\u00e3o no comedouro. (Nota que nunca lan\u00e7as mais de 4 dados, porque quando todos os 5 dados est\u00e3o fora do comedouro, este tem de ser renovado imediatamente.) Lan\u00e7a os dados na mesa; estes n\u00e3o voltam ao comedouro. Se um ou mais dados mostrarem o tipo especificado, tira no m\u00e1ximo 1 ficha desse tipo da reserva e armazena-a na tua carta (ver \u201cArmazenar alimento\u201d). Cada ficha numa carta de ave vale 1 ponto no fim do jogo.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -930,7 +925,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -938,7 +934,7 @@
       "Common name": "Vaqueiro-d'olho-vermelho",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cp\u00f4r ovos\u201d, p\u00f5e 1 [egg] numa ave com um ninho [bowl].",
       "Flavor text": "As vacarias p\u00f5em os seus ovos nos ninhos de outras aves e muitas vezes partem ou empurram para fora os ovos da ave hospedeira.",
-      "Note": "Estas aves s\u00e3o todas parasitas de ninho na natureza: p\u00f5em ovos nos ninhos de outras aves. Os tordos-vaqueiros nem sequer constroem os seus pr\u00f3prios ninhos.<br>Quando outro jogador usa a a\u00e7\u00e3o de [grassland] para p\u00f4r ovos, podes p\u00f4r 1 ovo. S\u00f3 podes fazer isto uma vez entre os teus turnos, independentemente de quantos outros jogadores puserem ovos. O tordo-vaqueiro pode p\u00f4r ovos em ninhos estrela.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -948,8 +944,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -975,7 +970,7 @@
       "Common name": "Chopim-mulato",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cp\u00f4r ovos\u201d, p\u00f5e 1 [egg] numa ave com um ninho [bowl].",
       "Flavor text": "As vacarias n\u00e3o fazem ninhos; p\u00f5em os seus ovos nos ninhos de outras aves.",
-      "Note": "Estas aves s\u00e3o todas parasitas de ninho na natureza: p\u00f5em ovos nos ninhos de outras aves. Os tordos-vaqueiros nem sequer constroem os seus pr\u00f3prios ninhos.<br>Quando outro jogador usa a a\u00e7\u00e3o de [grassland] para p\u00f4r ovos, podes p\u00f4r 1 ovo. S\u00f3 podes fazer isto uma vez entre os teus turnos, independentemente de quantos outros jogadores puserem ovos. O tordo-vaqueiro pode p\u00f4r ovos em ninhos estrela.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -985,8 +980,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1107,7 +1101,7 @@
       "Common name": "Zarro-grande",
       "Power text": "Todos os jogadores tiram 1 [card] do baralho.",
       "Flavor text": "O zarro-grande mais r\u00e1pido registado voava a 116 quil\u00f3metros por hora.",
-      "Note": null,
+      "Note": "Tira no sentido dos ponteiros do rel\u00f3gio, come\u00e7ando pelo jogador ativo.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1117,7 +1111,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1313,7 +1308,7 @@
       "Common name": "Andorinh\u00e3o-pel\u00e1gico",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Estas aves adaptaram-se a fazer ninho em chamin\u00e9s em vez de em \u00e1rvores ocas.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1323,8 +1318,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1388,7 +1382,7 @@
       "Common name": "Chapim-carvoeiro",
       "Power text": "Ganha 1 [seed] da reserva e armazena-o nesta carta. A qualquer momento, podes gastar [seed] armazenado nesta carta.",
       "Flavor text": "Os chapins-carvoeiros armazenam sementes de abeto (e por vezes invertebrados) para o inverno.",
-      "Note": "[seed] armazenadas nestas aves n\u00e3o contam como estando na tua reserva para efeitos dos objetivos de fim de ronda, mesmo que possam ser usadas para jogar mais aves.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1398,8 +1392,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1559,7 +1552,7 @@
       "Common name": "Gar\u00e7a-pequena",
       "Power text": "Ganha 1 [card] virada para cima que possa viver em [grassland].",
       "Flavor text": "Com apenas 38 cm de altura, esta \u00e9 uma das gar\u00e7as mais pequenas.",
-      "Note": "Se n\u00e3o houver nenhuma [card] com esse habitat dispon\u00edvel, n\u00e3o ganhas nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1569,8 +1562,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1635,7 +1627,7 @@
       "Common name": "Bacurau-norte-americano",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Os noitib\u00f3s-americanos s\u00e3o crepusculares, ca\u00e7ando insetos voadores ao amanhecer e ao entardecer.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1645,8 +1637,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1746,7 +1737,7 @@
       "Common name": "Gavi\u00e3o-galinha",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 75cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Os gavi\u00f5es-galinha ca\u00e7am aves e mam\u00edferos da floresta com grande furtividade.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1756,8 +1747,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2008,7 +1998,7 @@
       "Common name": "Papa-figos",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cganhar alimento\u201d, ganha 1 [invertebrate] ou [fruit] do comedouro no fim do turno dele.",
       "Flavor text": "Esta ave constr\u00f3i um ninho em forma de ta\u00e7a, suspenso de um ramo alto numa \u00e1rvore.",
-      "Note": "Se todos os dados do comedouro mostrarem a mesma face, podes renov\u00e1-lo antes de ganhar o tipo de alimento espec\u00edfico. Se o comedouro n\u00e3o contiver nenhum alimento do tipo espec\u00edfico, n\u00e3o ganhas nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2018,8 +2008,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2159,7 +2148,7 @@
       "Common name": "Pardal-mont\u00eas",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cganhar alimento\u201d, ganha 1 [seed] do comedouro no fim do turno dele.",
       "Flavor text": "Uma dan\u00e7a tradicional japonesa foi inspirada no esvoa\u00e7ar do pardal-arb\u00f3reo.",
-      "Note": "Se todos os dados do comedouro mostrarem a mesma face, podes renov\u00e1-lo antes de ganhar o tipo de alimento espec\u00edfico. Se o comedouro n\u00e3o contiver nenhum alimento do tipo espec\u00edfico, n\u00e3o ganhas nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2169,8 +2158,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2386,7 +2374,7 @@
       "Common name": "\u00c1guia-real",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 100cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "As \u00e1guias-reais alimentam-se sobretudo de presas do tamanho de coelhos, mas podem atacar gado e aves.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2396,8 +2384,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2423,7 +2410,7 @@
       "Common name": "P\u00e1ssaro-gato",
       "Power text": "Repete um poder castanho de outra ave neste habitat.",
       "Flavor text": "Os p\u00e1ssaros-gato imitam outras aves e tamb\u00e9m t\u00eam um chamamento que soa a um gato a miar.",
-      "Note": "Algumas aves t\u00eam o poder de repetir o poder castanho de outra ave. A ave repetida tem de estar no mesmo habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2433,8 +2420,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2517,7 +2503,7 @@
       "Common name": "Coruj\u00e3o-orelhudo",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 100cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Estas corujas fortes conseguem matar presas grandes, incluindo doninhas-fedorentas, gatos e c\u00e3es.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2527,8 +2513,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2592,7 +2577,7 @@
       "Common name": "Papa-l\u00e9guas-grande",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 50cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Os correcaminhos raramente voam, mas saltam para apanhar presas no ar.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2602,8 +2587,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2983,7 +2967,7 @@
       "Common name": "Tico-tico-de-lincoln",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Thomas Lincoln recolheu este pardal no Canad\u00e1 com John James Audubon.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2993,8 +2977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3320,7 +3303,7 @@
       "Common name": "Tartaranh\u00e3o-americano",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 75cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Os tartaranh\u00f5es-americanos voam baixo sobre p\u00e2ntanos e pradarias \u00e0 procura de presas.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3330,8 +3313,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3339,7 +3321,7 @@
       "Common name": "Tordo-imitador",
       "Power text": "Repete um poder castanho de outra ave neste habitat.",
       "Flavor text": "Um macho de mimo pode aprender cerca de 200 cantos ao longo da vida.",
-      "Note": "Algumas aves t\u00eam o poder de repetir o poder castanho de outra ave. A ave repetida tem de estar no mesmo habitat.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3349,8 +3331,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3451,7 +3432,7 @@
       "Common name": "Falc\u00e3o-peregrino",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 100cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Ao mergulhar para atacar, um falc\u00e3o-peregrino pode atingir velocidades de at\u00e9 320 quil\u00f3metros por hora.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3461,8 +3442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3695,7 +3675,7 @@
       "Common name": "Merganso-de-poupa",
       "Power text": "Tira 2 [card]. Se o fizeres, descarta 1 [card] da tua m\u00e3o no fim do teu turno.",
       "Flavor text": "Um merganso-de-poupa foi registado a voar a 160 quil\u00f3metros por hora, a velocidade mais alta de qualquer pato.",
-      "Note": null,
+      "Note": "Este poder acrescenta cartas \u00e0 a\u00e7\u00e3o de tirar cartas da zona h\u00famida, mas tem um custo. O jogador seguinte pode come\u00e7ar o seu turno enquanto decides quais as cartas a descartar.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3705,7 +3685,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3807,7 +3788,7 @@
       "Common name": "B\u00fatio-ruivo",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 75cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Estes gavi\u00f5es ca\u00e7am a partir de um poleiro, lan\u00e7ando-se em voo picado quando h\u00e1 presas por perto.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3817,8 +3798,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3826,7 +3806,7 @@
       "Common name": "Gavi\u00e3o-de-rabo-vermelho",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 75cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Os filmes quase sempre usam o grito do gavi\u00e3o-de-rabo-vermelho para qualquer ave de rapina.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3836,8 +3816,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4179,7 +4158,7 @@
       "Common name": "Tico-tico-musical",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Quando os recursos s\u00e3o abundantes, os tico-ticos-musicais podem criar quatro ninhadas de ovos por ano.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4189,8 +4168,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4273,7 +4251,7 @@
       "Common name": "Gar\u00e7a-caranguejeira",
       "Power text": "Ganha 1 [card] virada para cima que possa viver em [wetland].",
       "Flavor text": "Nas exibi\u00e7\u00f5es de acasalamento, os machos de gar\u00e7a-caranguejeira erguem as suas longas penas ornamentais vistosas.",
-      "Note": "Se n\u00e3o houver nenhuma [card] com esse habitat dispon\u00edvel, n\u00e3o ganhas nada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4283,8 +4261,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4311,7 +4288,7 @@
       "Common name": "Gavi\u00e3o-papa-gafanhoto",
       "Power text": "V\u00ea uma [card] do baralho. Se a envergadura for inferior a 75cm, enfia-a atr\u00e1s desta ave. Se n\u00e3o, descarta-a.",
       "Flavor text": "Estes gavi\u00f5es alimentam as crias com pequenos mam\u00edferos e aves, mas os adultos comem sobretudo insetos.",
-      "Note": "Estas aves comem outras aves. Olha para a envergadura da carta do topo do baralho e compara-a com o poder de ca\u00e7a delas.<br>Se a envergadura da carta do topo do baralho for inferior ao poder de ca\u00e7a da ave, enfia essa carta para indicar que o teu predador ca\u00e7ou com sucesso. Cada carta enfiada vale 1 ponto no fim do jogo.<br>Se a envergadura da carta do topo for igual ou superior ao poder do teu predador, descarta a carta em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4321,8 +4298,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4571,7 +4547,7 @@
       "Common name": "Tico-tico-coroado",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Estes pardais preferem zonas arbustivas em muitos habitats, desde a tundra ao deserto.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4581,8 +4557,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4794,7 +4769,7 @@
       "Common name": "Papa-lagarta-de-asa-vermelha",
       "Power text": "Quando outro jogador toma a a\u00e7\u00e3o \u201cp\u00f4r ovos\u201d, p\u00f5e 1 [egg] numa ave com um ninho [bowl].",
       "Flavor text": "Os papa-lagartas-de-asa-vermelha p\u00f5em os seus ovos nos ninhos de outras aves quando o alimento \u00e9 abundante.",
-      "Note": "Estas aves s\u00e3o todas parasitas de ninho na natureza: p\u00f5em ovos nos ninhos de outras aves. Os tordos-vaqueiros nem sequer constroem os seus pr\u00f3prios ninhos.<br>Quando outro jogador usa a a\u00e7\u00e3o de [grassland] para p\u00f4r ovos, podes p\u00f4r 1 ovo. S\u00f3 podes fazer isto uma vez entre os teus turnos, independentemente de quantos outros jogadores puserem ovos. O tordo-vaqueiro pode p\u00f4r ovos em ninhos estrela.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4804,8 +4779,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4813,7 +4787,7 @@
       "Common name": "Mariquit\u00e3o",
       "Power text": "Se esta ave estiver \u00e0 direita de todas as outras aves do seu habitat, move-a para outro habitat.",
       "Flavor text": "Como estas aves gostam de matagais densos, s\u00e3o mais vezes ouvidas do que vistas.",
-      "Note": "Todas estas aves podem viver numa variedade de habitats, e o seu poder \u00e9 moverem-se de habitat para habitat, mas apenas se forem a \u00faltima ave dessa fila. (Podem estar em qualquer coluna.) Isto pode ser poderoso para aumentar as tuas capacidades em v\u00e1rios habitats e para pontuar nos objetivos de fim de ronda. Cuidado para n\u00e3o jogares outra ave \u00e0 direita de uma destas cartas, ou n\u00e3o conseguir\u00e1s usar o seu poder!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4823,8 +4797,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5309,7 +5282,7 @@
       "Common name": "Emu",
       "Power text": "Ganha todos os [seed] que est\u00e3o no comedouro. Fica com metade (arredondada para cima) e, depois, escolhe como distribuir o restante pelo(s) outro(s) jogador(es).",
       "Flavor text": "Algumas culturas ind\u00edgenas veem um emu nas nuvens da Via L\u00e1ctea \u2013 este surge na \u00e9poca da nidifica\u00e7\u00e3o.",
-      "Note": "N\u00e3o descartes nenhumas fichas de semente; estas t\u00eam de ser distribu\u00eddas por outros jogadores.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5319,8 +5292,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5547,7 +5519,7 @@
       "Common name": "Papagaio-da-nova-zel\u00e2ndia",
       "Power text": "Tira 1 carta de b\u00f3nus. Podes descartar qualquer n\u00famero de [wild] para tirar tantas cartas de b\u00f3nus adicionais. Fica com 1 das cartas que tiraste e descarta as restantes.",
       "Flavor text": "Estes papagaios amea\u00e7ados de extin\u00e7\u00e3o foram observados a fabricar e a usar ferramentas.",
-      "Note": "Primeiro tiras 1 carta de b\u00f3nus, depois decides quantas cartas adicionais queres tirar e descartas a quantidade correspondente de alimento. Esta \u00e9 uma decis\u00e3o \u00fanica.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5557,8 +5529,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5805,7 +5776,7 @@
       "Common name": "Abibe-mascarado",
       "Power text": "Renova o comedouro e, depois, por cada tipo de alimento no comedouro, ganha 1 desse tipo.",
       "Flavor text": "Estas aves defendem os seus ninhos com chamamentos estridentes e ataques em picada, usando as esporas das asas.",
-      "Note": "Para dados que mostram dois tipos de alimento, podes ganhar ambos os tipos. No entanto, o poder desta ave permite-te ganhar no m\u00e1ximo 1 ficha de cada tipo de alimento. Remove cada dado do comedouro \u00e0 medida que ganhas alimento.<br><br>Ao resolver este poder, lan\u00e7a os dados apenas uma vez, no in\u00edcio. Se, em resultado de ganhar alimento com o poder desta ave, os dados restantes no comedouro mostrarem apenas uma face, n\u00e3o podes relan\u00e7\u00e1-los como parte da a\u00e7\u00e3o do abibe-mascarado.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5815,8 +5786,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6337,7 +6307,7 @@
       "Common name": "Casuar-do-sul",
       "Power text": "Descarta uma ave da tua [forest] e coloca esta ave no seu lugar (n\u00e3o pagues um custo em ovos). Se o fizeres, p\u00f5e 4 [egg] nesta ave e ganha 2 [fruit] da reserva.",
       "Flavor text": "Estas aves agressivas s\u00e3o importantes para a dispers\u00e3o das sementes de frutos grandes na floresta tropical.",
-      "Note": "Tens de pagar o custo em alimento do cassowary, mas n\u00e3o o custo em ovos. Podes jogar o cassowary num espa\u00e7o vazio, mas nesse caso tens de pagar o seu custo em ovos e n\u00e3o p\u00f5es ovos nem ganhas fruto.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6347,8 +6317,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7811,7 +7780,7 @@
       "Common name": "M\u00e9rgulo-unic\u00f3rnio",
       "Power text": "Lan\u00e7a quaisquer 2 [die]. Se lan\u00e7ares pelo menos 1 [fish], armazena 1 [fish] da reserva nesta ave. Todos os jogadores podem descartar 1 [card] da sua m\u00e3o para ganhar 1 [fish] da reserva.",
       "Flavor text": "Para a \u00e9poca de reprodu\u00e7\u00e3o, estas aves que ca\u00e7am em bando desenvolvem uma estrutura em forma de corno acima dos bicos.",
-      "Note": "Ao lan\u00e7ar 2 dados, armazenas apenas 1 [fish], mesmo que ambos os dados mostrem [fish].<br>A segunda metade destes poderes \u00e9 independente da primeira: Todos os jogadores podem descartar uma para ganhar um alimento, quer o lan\u00e7amento tenha sido bem-sucedido ou n\u00e3o. Tu est\u00e1s sempre inclu\u00eddo em \u00abtodos os jogadores\u00bb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7821,8 +7790,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -8072,7 +8040,7 @@
       "Common name": "Boca-de-sapo-do-sri-lanka",
       "Power text": "Lan\u00e7a qualquer 1 [die]. Se lan\u00e7ares um [invertebrate], armazena 1 [invertebrate] da reserva nesta ave. Todos os jogadores podem descartar 1 [card] da sua m\u00e3o para ganhar 1 [invertebrate] da reserva.",
       "Flavor text": "Tal como as corujas, os podargos ca\u00e7am \u00e0 noite \u2013 mas capturam as presas com o bico, n\u00e3o com as patas.",
-      "Note": "Lan\u00e7ar a face ([invertebrate]/[seed]) conta como lan\u00e7ar um [invertebrate].<br>A segunda metade destes poderes \u00e9 independente da primeira: Todos os jogadores podem descartar uma para ganhar um alimento, quer o lan\u00e7amento tenha sido bem-sucedido ou n\u00e3o. Tu est\u00e1s sempre inclu\u00eddo em \u00abtodos os jogadores\u00bb.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -8082,8 +8050,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8148,7 +8115,7 @@
       "Common name": "Papa-moscas-verdete",
       "Power text": "Se tiveres ganho um [invertebrate] do comedouro neste turno, ganha 1 [fruit] da reserva.",
       "Flavor text": "A cor verditer \u00e9 um azul intenso obtido pela adi\u00e7\u00e3o de giz ou branco de Espanha a uma solu\u00e7\u00e3o de nitrato de cobre.",
-      "Note": "Podes aplicar este poder a [invertebrate] ganhos antes ou depois de ativares o papa-moscas-verdete. No entanto, s\u00f3 podes usar o poder uma vez por turno \u2014 ganhas apenas 1 [fruit], independentemente de quantos tenhas ganho.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8158,8 +8125,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8300,7 +8266,7 @@
       "Common name": "Rola-zebrada",
       "Power text": "Todos os jogadores podem descartar 1 [seed] da sua reserva para p\u00f4r 1 [egg].",
       "Flavor text": "Esta ave tem boa camuflagem para se alimentar em solo aberto.",
-      "Note": "Se descartares uma [seed], podes p\u00f4r o [egg] em qualquer ave, n\u00e3o necessariamente na pr\u00f3pria Rola-zebrada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8310,8 +8276,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {
