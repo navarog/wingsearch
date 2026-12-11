@@ -674,7 +674,9 @@ test.describe('"English original"', () => {
         at: FORM_ADDRESS, template: 'translation.yml', title: `[de] Ruling ${idOf(english)}`, language: 'de',
         card: `ruling ${idOf(english)}`, field: beginning(english), current: translation,
       }])
-      // No element of the page holds the form's address.
+      // No element of the page holds the form's address. The press draws nothing that could be waited
+      // for, so the page's next pass is: it comes before the second frame, and what it could write is read after it.
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
       expect(await page.evaluate(() => document.documentElement.outerHTML.includes('translation.yml'))).toBe(false)
       await expect(ruling).toBeVisible()
 
