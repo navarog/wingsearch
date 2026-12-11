@@ -10,10 +10,21 @@ export const PLATES = 'plates'
 export const ROBBIE = 'robbie'
 
 /**
- * What a visitor who has chosen nothing sees. The choice is stored only when it differs from this,
- * so changing the value changes the site for everyone who has not picked a pack themselves.
+ * What a visitor who has chosen nothing sees: the bird's historical plate on a card that has one,
+ * and the silhouette on every other card. A choice is stored only when it differs from this, so
+ * changing the value changes the site for everyone who has not picked a display themselves, and
+ * the silhouettes are stored when they are chosen, like any other choice that is not this one.
  */
-export const DEFAULT_ASSET_PACK: string = SILHOUETTES
+export const DEFAULT_ASSET_PACK: string = PLATES
+
+/**
+ * The display a stored choice asks for: the stored one where this build has it, and otherwise what
+ * a visitor who has chosen nothing sees. So a visitor whose stored choice is a pack the site no
+ * longer has is shown the same on every page as one who never chose, on the pages that do not draw
+ * the search form too (the form is what takes such a choice away).
+ */
+export const displayFor = (stored: string | null | undefined): string =>
+    stored && (stored === SILHOUETTES || Object.hasOwn(ExtraAssets, stored)) ? stored : DEFAULT_ASSET_PACK
 
 const covers = (assetPack: string, id: number): boolean => !!ExtraAssets[assetPack]?.[id]
 
