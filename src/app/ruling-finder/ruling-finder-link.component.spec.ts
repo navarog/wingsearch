@@ -10,6 +10,7 @@ import { AnalyticsService } from '../analytics.service'
 import { CookiesService } from '../cookies.service'
 import { HOME_TITLE } from '../display/display.component'
 import { selectUrl } from '../store/router'
+import { tryRulesPage } from '../store/rules-page'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR, ViewAddressService } from '../view-address.service'
 
@@ -100,6 +101,10 @@ describe('RulingFinderLinkComponent', () => {
 
   beforeEach(() => allClosed$ = null)
   afterEach(() => title.setTitle(HOME_TITLE))
+  // These are about the site that has the page (store/rules-page.ts). What the site does without it
+  // is in rules-page.spec.ts: the dialog then never opens.
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
 
   it('links to the rules question page', () => {
     expect(start().path).toBe('/rulings')

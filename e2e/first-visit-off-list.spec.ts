@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { events, heard, leave, visitor } from './analytics-stand-in'
 import { at, birdNamed, drawn, guess, guessBox, helpSheet, rows, wrongGuesses, ZONE } from './daily'
 import { test, expect, tiles, languageButton, languageName, openFilters, pressesMissed } from './fixtures'
@@ -20,6 +21,10 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 // list of their own (made-up-languages.ts): German shipped, which has an edition behind it, and
 // Arabic shipped as a machine translation, which is offered and never shown by itself. The list's
 // own first visit is first-visit.spec.ts.
+//
+// The rules question page is one of those pages only while the site has it
+// (src/app/store/rules-page.ts). Without it its address is the list's: a first visit there is a
+// first visit to the list, and one test holds that.
 
 test.use(ZONE)
 
@@ -132,10 +137,14 @@ async function shown(page: Page, path: string): Promise<string> {
   return (await firstName(page).textContent()).trim()
 }
 
-const PAGES = ['birdle', BIRD.path, BONUS.path, 'rulings']
+// The pages off the list: the puzzle, a bird's page, a bonus card and, while the site has it, the rules question page.
+const PAGES = ['birdle', BIRD.path, BONUS.path, ...(RULES_PAGE ? ['rulings'] : [])]
 // What `shown` answers on each of them. The puzzle's list prints a bird's English name after its own.
-const IN_ENGLISH = ['Osprey', BIRD.english, BONUS.english, FIRST_IN_ENGLISH]
-const IN_GERMAN = ['Fischadler Osprey', BIRD.german, BONUS.german, FIRST_IN_GERMAN]
+const IN_ENGLISH = ['Osprey', BIRD.english, BONUS.english, FIRST_IN_ENGLISH].slice(0, PAGES.length)
+const IN_GERMAN = ['Fischadler Osprey', BIRD.german, BONUS.german, FIRST_IN_GERMAN].slice(0, PAGES.length)
+/** Those pages in words, for a test's name. */
+const OFF_THE_LIST = `the puzzle, a bird's page${RULES_PAGE ? ', a bonus card and the rules question page' : ' and a bonus card'}`
+const NO_RULES_PAGE = 'the site has no rules question page (src/app/store/rules-page.ts)'
 
 test.describe('a first visit that opens off the list, in a browser whose language the site shows by itself', () => {
   test('on the daily puzzle is English: the birds by their English names, and no language file asked for', async ({ page, context }) => {
@@ -176,6 +185,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
   }
 
   test('on the rules question page is English, and so is the list behind it', async ({ page }) => {
+    test.skip(!RULES_PAGE, NO_RULES_PAGE)
     const asked = await arrive(page, 'rulings')
 
     await expect(html(page)).toHaveAttribute('lang', 'en')
@@ -183,6 +193,19 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await expect(line(page)).toHaveCount(0)
     expect(asked).toEqual([])
     expect(address(page)).toBe('rulings')
+  })
+
+  // Without the page its address shows the list at the list's own address, so the visit opens
+  // on the list: nothing is held back, and the line and the picker are in reach.
+  test('at the address the rules question page had, while the site has no such page, is a first visit to the list: the browser\'s language with its line', async ({ page, context }) => {
+    test.skip(RULES_PAGE, 'the site has the rules question page: the test before this one runs')
+    const asked = await arrive(page, 'rulings')
+
+    await listWithItsLine(page)
+    await expect(banner(page)).toBeVisible()
+    expect(asked).toEqual(['de.json'])
+    expect(await kept(context)).toEqual({})
+    expect(address(page)).toBe('')
   })
 
   test('is shown the browser\'s language when the card is closed: the list with its line, and the language file asked for then', async ({ page, context }) => {
@@ -226,12 +249,14 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     expect(asked).toEqual(['de.json', 'de.json'])
   })
 
-  test('is shown it when a bonus card is closed with Escape, and when the rules question page is closed', async ({ page }) => {
+  test(`is shown it when a bonus card is closed with Escape${RULES_PAGE ? ', and when the rules question page is closed' : ''}`, async ({ page }) => {
     const asked = await arrive(page, BONUS.path)
     expect(await shown(page, BONUS.path)).toBe(BONUS.english)
     await page.keyboard.press('Escape')
     await listWithItsLine(page)
     expect(asked).toEqual(['de.json'])
+    // The rules question page lies over the list as a card does, while the site has it.
+    if (!RULES_PAGE) return
 
     await page.goto('rulings')
     await settled(page)
@@ -365,7 +390,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
 
 test.describe('a visitor who has said which language they want is followed on every page', () => {
   for (const [choice, names] of [['de', IN_GERMAN], ['en', IN_ENGLISH]] as const) {
-    test(`a choice that is kept, ${choice === 'de' ? 'German' : 'English'}: the puzzle, a bird's page, a bonus card and the rules question page`, async ({ page, context, baseURL }) => {
+    test(`a choice that is kept, ${choice === 'de' ? 'German' : 'English'}: ${OFF_THE_LIST}`, async ({ page, context, baseURL }) => {
       await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: choice, url: baseURL }])
       const asked = await arrive(page, PAGES[0])
 
@@ -383,7 +408,7 @@ test.describe('a visitor who has said which language they want is followed on ev
     })
   }
 
-  test('a language the address names: the puzzle, a bird\'s page, a bonus card and the rules question page', async ({ page, context }) => {
+  test(`a language the address names: ${OFF_THE_LIST}`, async ({ page, context }) => {
     const asked = await arrive(page, `${PAGES[0]}?lang=de`)
 
     for (const [index, path] of PAGES.entries()) {
