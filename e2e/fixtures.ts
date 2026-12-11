@@ -1,4 +1,5 @@
 import { test as base, expect, Page, Request } from '@playwright/test'
+import { lateContexts } from './late-page'
 import { ownServerAnswered, watchOwnServer } from './own-server'
 
 // Every site ships a Google Analytics tag with the real property id, and a local build would
@@ -49,6 +50,12 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * Google Fonts, the counter or any other server, and a page that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
+  // A run with E2E_LATE_MS set makes every page late, to find a test that reads the page once straight
+  // after a press (late-page.ts). The suite and the workflow do not set it, and nothing is done here then.
+  browser: [async ({ browser }, use) => {
+    lateContexts(browser)
+    await use(browser)
+  }, { scope: 'worker' }],
   guard: [async ({ context, page, baseURL }, use, testInfo) => {
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
