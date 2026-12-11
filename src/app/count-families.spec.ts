@@ -1,0 +1,138 @@
+import BonusCards from '../assets/data/bonus.json'
+import HummingbirdCards from '../assets/data/hummingbirds.json'
+import Sides from '../assets/data/bird-side/index.json'
+import {
+  CARD_KINDS, FAMILIES, JUMP_SECTIONS, MAP_VIEWS, PART_SECTIONS, SEARCH_KINDS, SHOWN_IN, cardNumber, cardOf, familyNames, isFamily,
+  memberName, said, sectionAt, sectionOf,
+} from './count-families'
+import { birdCards } from './store/card-data'
+import { LANGUAGES } from './store/languages'
+import { defaultQuery } from './store/view-address'
+
+/** A word no list of the site holds. */
+const WORD = 'zzyzxq'
+
+// The families of names the count without cookies can be told: each family's members are read
+// from where the site keeps them, and a name is made of a member only if the list has it.
+describe('the families of the count without cookies', () => {
+  it('are seventeen, each with the members the site\'s own data has for it, in the data\'s order', () => {
+    const query = defaultQuery()
+    const members = (family: string) => familyNames(family as never).map(name => name.slice(family.length + 1))
+
+    expect(members('filter-power')).toEqual(Object.keys(query.colors))
+    expect(members('filter-food')).toEqual(['invertebrate', 'seed', 'fruit', 'fish', 'rodent', 'nectar', 'no-food', 'wild-food'])
+    expect(members('filter-food').length).toBe(Object.keys(query.food).length)
+    expect(members('filter-nest')).toEqual(Object.keys(query.nest))
+    expect(members('filter-beak')).toEqual(Object.keys(query.beak))
+    expect(members('filter-expansions')).toEqual(Object.keys(query.expansion))
+    expect(members('filter-packs')).toEqual(['promo-asia', 'promo-ca', 'promo-europe', 'promo-nz', 'promo-uk', 'promo-us'])
+    expect(members('filter-packs').length).toBe(Object.keys(query.promoPack).length)
+    expect(members('filter-card-kinds')).toEqual([...CARD_KINDS])
+    expect(members('filter-habitats')).toEqual(Object.keys(query.stats.habitat))
+    expect(members('bonus-filter')).toEqual(BonusCards.map(card => String(card.id)))
+    expect(members('bird-part-jump')).toEqual(JUMP_SECTIONS)
+    expect(members('bird-part-box')).toEqual([...PART_SECTIONS])
+    expect(members('bird-map-switched')).toEqual([...MAP_VIEWS])
+    expect(members('search-typed')).toEqual([...SEARCH_KINDS])
+    expect(members('view-card-bird')).toEqual(birdCards.map(card => String(card.id)))
+    expect(members('view-card-hummingbird')).toEqual(HummingbirdCards.map(card => String(card.id)))
+    expect(members('view-card-bonus')).toEqual(BonusCards.map(card => String(card.id)))
+    expect(members(SHOWN_IN)).toEqual(LANGUAGES.map(language => language.code))
+    expect(FAMILIES.length).toBe(17)
+  })
+
+  it('have a kind of card for each chip of the stats bar that switches one, which the query has as a switch', () => {
+    const stats = defaultQuery().stats
+    for (const kind of CARD_KINDS)
+      expect(typeof stats[kind]).toBe('boolean')
+    // The rulings are a switch of the query too, with a control and a name of their own.
+    expect(Object.keys(stats).filter(key => typeof stats[key] === 'boolean').sort()).toEqual([...CARD_KINDS, 'rulings'].sort())
+  })
+
+  it('say a member in small letters, digits and hyphens, whatever the data writes it with', () => {
+    expect(said('wild (food)')).toBe('wild-food')
+    expect(said('no-food')).toBe('no-food')
+    expect(said('promoCA')).toBe('promo-ca')
+    expect(said('promoEurope')).toBe('promo-europe')
+    expect(said(1023)).toBe('1023')
+    for (const family of FAMILIES)
+      for (const name of familyNames(family))
+        expect(name).toMatch(new RegExp(`^${family}-[a-z0-9]+(-[a-z0-9]+)*$`))
+  })
+
+  it('name a member only when it is handed over as the data has it, by its own family', () => {
+    expect(memberName('filter-food', 'fish')).toBe('filter-food-fish')
+    expect(memberName('filter-food', 'wild (food)')).toBe('filter-food-wild-food')
+    expect(memberName('view-card-bonus', 1023)).toBe('view-card-bonus-1023')
+    expect(memberName(SHOWN_IN, 'ja')).toBe('language-shown-ja')
+
+    const others = ['Fish', 'fish ', 'wild-food', 'wild food', WORD, '', 'cost', 182, '182', null, undefined, {}, ['fish'], 'constructor',
+      '__proto__']
+    for (const other of others)
+      expect(memberName('filter-food', other)).withContext(JSON.stringify(other)).toBeUndefined()
+    // A number is a number: the digits as a string are a visitor's kind of thing, and name nothing.
+    expect(memberName('view-card-bonus', '1023')).toBeUndefined()
+    expect(memberName('view-card-bird', 1023)).toBeUndefined()
+    expect(memberName('view-card-bonus', 182)).toBeUndefined()
+    for (const code of ['dk', 'jp', 'EN', 'en-US', WORD])
+      expect(memberName(SHOWN_IN, code)).withContext(code).toBeUndefined()
+    for (const none of [WORD, 'filter-eggs', 'card-opened-bird', 'constructor', '', null, undefined, 182])
+      expect(memberName(none as never, 'fish')).withContext(String(none)).toBeUndefined()
+    expect(isFamily('filter-food')).toBeTrue()
+    expect(isFamily('filter-food-cost')).toBeFalse()
+    expect(isFamily('constructor')).toBeFalse()
+  })
+
+  it('know every card by its number: its kind, and whether its page ends with the part about the bird', () => {
+    const withPart = [...birdCards, ...HummingbirdCards].filter(card => Object.hasOwn(Sides.birds, card['Scientific name']))
+    expect(withPart.length).toBe(Object.keys(Sides.birds).length)
+    for (const card of birdCards)
+      expect(cardOf(card.id)).toEqual({ kind: 'bird', part: Object.hasOwn(Sides.birds, card['Scientific name']) })
+    for (const card of HummingbirdCards)
+      expect(cardOf(card.id)).toEqual({ kind: 'hummingbird', part: Object.hasOwn(Sides.birds, card['Scientific name']) })
+    for (const card of BonusCards)
+      expect(cardOf(card.id)).toEqual({ kind: 'bonus', part: false })
+    // No number stands for two cards.
+    const numbers = [...birdCards, ...HummingbirdCards, ...BonusCards].map(card => card.id)
+    expect(new Set(numbers).size).toBe(numbers.length)
+    for (const none of [0, 1, -182, 182.5, 99999, NaN, undefined, null, '182'])
+      expect(cardOf(none as number)).withContext(String(none)).toBeUndefined()
+  })
+
+  it('read a card\'s number from an address as the router writes it, and nothing else of the address', () => {
+    expect(cardNumber('/card/182')).toBe(182)
+    expect(cardNumber(`/card/182?find=${WORD}&q=${WORD}`)).toBe(182)
+    expect(cardNumber(`/card/2003#${WORD}`)).toBe(2003)
+    // What the router takes for a parameter of the segment: the app shows the card, and the number is the card's.
+    expect(cardNumber('/card/182;x=1')).toBe(182)
+    expect(cardNumber(`/card/182;${WORD}=${WORD};y?find=${WORD}`)).toBe(182)
+    for (const none of ['', '/', '/rulings', '/birdle', `/card/${WORD}`, '/card/', '/card/017', '/card/182/more', '/card/1e3', '/card/-182',
+      '/card/182.5', '/card/1234567', `/${WORD}/card/182`, 'card/182', '/?find=/card/182', '/card/182;x=1/more', '/card/;182',
+      undefined, null])
+      expect(cardNumber(none)).withContext(String(none)).toBeUndefined()
+  })
+
+  it('find the section of a bird\'s part an element stands in, and the section a place of the part is in', () => {
+    const part = document.createElement('div')
+    part.innerHTML = `
+      <nav><a id="row" href="#range">Range</a></nav>
+      <section id="lead"><p><button id="i">i</button></p></section>
+      <section id="range"><div><svg><g id="map-osprey-b"></g></svg><button id="about">About this map</button></div></section>
+      <section id="${WORD}"><button id="odd">i</button></section>
+      <button id="outside">i</button>`
+
+    expect(sectionOf(part.querySelector('#i'))).toBe('lead')
+    expect(sectionOf(part.querySelector('#about'))).toBe('range')
+    expect(sectionOf(part.querySelector('#outside'))).toBeUndefined()
+    // A section the list does not have is no section to the count, whatever its id says.
+    expect(sectionOf(part.querySelector('#odd'))).toBeUndefined()
+    expect(sectionOf(null)).toBeUndefined()
+
+    expect(sectionAt(part, 'range')).toBe('range')
+    expect(sectionAt(part, 'map-osprey-b')).toBe('range')
+    expect(sectionAt(part, 'i')).toBe('lead')
+    expect(sectionAt(part, WORD)).toBeUndefined()
+    expect(sectionAt(part, 'nowhere')).toBeUndefined()
+    expect(sectionAt(part, undefined)).toBeUndefined()
+  })
+})
