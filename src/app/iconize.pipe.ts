@@ -19,7 +19,10 @@ export class IconizePipe implements PipeTransform {
   private readonly lookup = inject(TranslatePipe)
   private last: { value: string, dark: boolean, glow: boolean, texts: unknown, result: string } | null = null
 
-  private static readonly NON_SEPARATION_SPECIAL_CHARACTERS = ['\\.', ',', ';', '\\-', '\\_', '\\)']
+  // The marks that stay on the line of the symbol before them: no line begins with one. The second
+  // row is the marks of a text in Japanese or Chinese, where a symbol stands in a sentence the same way.
+  private static readonly NON_SEPARATION_SPECIAL_CHARACTERS = ['\\.', ',', ';', '\\-', '\\_', '\\)',
+    '、', '。', '，', '：', '；', '！', '？', '）', '」', '』']
 
   static nonSeparationSpecialCharactersRegex: string = IconizePipe.NON_SEPARATION_SPECIAL_CHARACTERS.join('|')
 

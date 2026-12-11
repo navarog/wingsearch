@@ -25,6 +25,7 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
+node scripts/i18n/sheets.mjs <built site>   # a workbook of every text of each language, for readers, into <built site>/translations: the last step of build-pages and build-preview; `--check` writes nothing (see "The translation memory, and the files built from it")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
 node scripts/images/share-picture.mjs   # draws the picture a shared link shows, src/assets/ogimage.jpg, in the tests' browser; `--check` writes nothing (see "The picture a shared link shows")
 npm run preview        # build + serve an exact production replica (see below)
@@ -242,6 +243,14 @@ including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
 which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
+`src/app/iconize.pipe.spec.ts` holds the marks that a symbol in a text keeps on its own line:
+each of them,
+the marks of a Japanese or Chinese sentence among them,
+with the symbol in one piece that does not break,
+and a letter,
+a space,
+a digit and an opening bracket after a symbol,
+which are tied to nothing.
 `src/app/words.directive.spec.ts` holds the ways a template says a text of the interface to a stand-in page that is OnPush,
 as every component is:
 the text in English,
@@ -348,6 +357,18 @@ and another card in its place.
 `src/app/translation-note/translation-footer.component.spec.ts` holds the footer's sentence to a language that has a machine's text and to no other, and its mark to having a name.
 `src/app/store/english-card.spec.ts` holds a card's texts that are not printed to their English text, in place, with the printed ones left alone.
 `src/app/correction/correction.component.spec.ts` holds the button to the form for a better translation: a button and no link, the address it opens, and its words.
+`src/app/language-sheet/language-sheet.component.spec.ts` holds the button to the workbook of a language's texts (see "The translation memory, and the files built from it"):
+a button and no link,
+nothing asked for until it is pressed,
+the one file of the page's language and the name it is saved under,
+one request while a file is on its way,
+nothing on an English page,
+the line that says a file could not be had,
+after an error and after a page in the file's place,
+its words in a language that has them,
+the keyboard,
+and that a file is saved through a link that is in no document.
+The specs of the note on a card's texts, of the footer's sentence and of the language picker hold where that button stands in each, and the note's that the note takes none of its presses.
 `src/app/ruling-original/ruling-original.component.spec.ts` holds "English original" (see that section):
 closed at first,
 the English text it opens and its mark,
@@ -379,6 +400,15 @@ Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
 in every language of the site (see "The rules question page"),
 and the two specs in `src/app/ruling-finder/` render that page's template and drive its opening and closing.
+`src/app/rules-page.spec.ts` holds the flag of the rules question page (see "The rules question page") to each of its doors in the app,
+both ways,
+whatever the flag says:
+the link above the list,
+the page's dialog,
+the page's address with a question and without (a page opened at it, Back or Forward onto it and a link inside the app),
+a question in the address,
+and what the count is told and sends.
+The specs of the page set the state they are about with `tryRulesPage(true)`, and `tryRulesPage()` afterwards puts the flag's own value back, as the specs of the Fan Art Pack filter do with theirs.
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
 that a bird's file and the part's style sheet are fetched once and asked for again after a failure,
@@ -502,6 +532,27 @@ whose range is Google's less exactly the two marks U+0304 and U+0308;
 no face of Jost can draw in parts a letter that another face of Jost has whole (see "Fonts are files of the site");
 every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files);
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
+It also holds the fonts of other scripts (see "A script that the text families do not hold has a font of its own"):
+every character of every language's texts has a glyph in a font the site serves for that language,
+and every character of a language's own name in the text families or in the font of the names;
+the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
+a letter outside its family's range,
+a language whose script has no family,
+a letter that the record says is typed and the file lacks,
+a name with a character more),
+and has to name the character,
+the file its text is in and what to run;
+the Japanese family holds every kana,
+which a visitor types,
+whether a text of the site has it or not;
+`src/_fonts.scss` declares every family of `scripts/fonts/script-faces.json` as the record says and ties it to its languages;
+every list of families of a stylesheet that ends in a generic family names the script's property before it,
+which the check is held to on planted lists;
+a list of families of a stylesheet that ends in no generic family is one the test names,
+with why no text in another script is drawn by it;
+the picker's names and the line that offers a language are drawn from the font of the names and by no script's font;
+no group that the service worker fetches ahead holds a script's font;
+and the font files of the tree are under 5 MB together.
 `test/icon-font.test.mjs` holds the icon font to the list of icons beside it: every icon a template asks for is in the list, every listed icon is used, and the file holds exactly the list.
 `test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else,
 under a `unicode-range` of only those six,
@@ -681,6 +732,50 @@ the rulings files to the rulings memories,
 the four templates that draw a ruling to asking for its text in the visitor's language,
 and the English rulings to a hash,
 whose message says what a changed ruling does to its translations.
+`test/i18n-sheets.test.mjs` holds the workbooks of a language's texts that the build makes for readers (see "The translation memory, and the files built from it"):
+a workbook for every language of the list but English;
+every text of a committed language file to being a row,
+once,
+with no row more,
+by a count of the test's own;
+a row's English text to the English card;
+what a row says of who wrote its text to the file's mark and to the line of the memory that the builder takes,
+which the test finds by a reading of its own;
+the first sheet to saying what the marks mean,
+that a machine's text may be wrong and how a correction is sent,
+and to "1 text" where a writer has one;
+a text of the interface that is,
+word for word,
+the translation that a record of `scripts/` brings for it to a note that says so,
+every other row to having no such note,
+the first sheet to counting such texts,
+each such note to the words of the repository it rests on,
+and the maker's list of those records to every file of `scripts/` that holds translations;
+and the address in a row to the address the site's own button opens for that text,
+with the maker's copy of that function held to the app's.
+With a language that is made up and stands in no file of the repository it holds a text of each kind of writer to a row that says so,
+a flag,
+a goal,
+a word of the interface,
+a ruling and a heading among them,
+a text that is not built to being no row,
+what a line's `read`,
+`check` and `mcheck` and the record of aligned lines put into a row,
+and a label that a made-up record brought to its note,
+with a label that was worded anew,
+a machine's and a printed one to none.
+It holds the maker to stopping where a built file's mark and its line say two things,
+to the same bytes twice and in another process,
+to naming a changed workbook and a file that is no language's with `--check`,
+to the list as it is (a language more is a workbook more, and a language without a memory stops it),
+to a text cell for a text that begins as a formula begins,
+and to naming a text that no workbook can hold.
+It holds the importer to refusing such a workbook,
+`package.json` to making the workbooks as the build's last step,
+the app to the folder's name,
+`src` to holding no workbook,
+and `ngsw-config.json` to reaching none by any group,
+which it tries on a copy with a workbook put into a group the worker fetches by itself.
 `test/flags.test.mjs` holds the flag pictures that came in with their source on record to that record,
 `scripts/flags/flags.json` (see "Flag pictures"):
 every flag of the record has its two files,
@@ -798,6 +893,16 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+`test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
+because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
+every row that has a name,
+a native name or a note carries the name of the bird with its id,
+every bird's `Note` and `Native name` in `master.json` are what its row holds,
+and it plants faults in copies of the sheet (two rows swapped,
+five rows turned by one,
+a note moved under names that stay,
+a name written with a letter that only looks the same,
+a row no bird has) and fails on one that is not found.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -865,6 +970,15 @@ the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
 the switch's analytics event and its icon are still there.
+`test/rules-page.test.mjs` does the same for the flag of the rules question page (see "The rules question page"):
+the file that holds it reads nothing,
+only a Karma spec calls `tryRulesPage`,
+the line stands once (the page tool and the browser tests read it from that file),
+each door asks the flag,
+the link is in the shell's template under the flag's `@if` and in no other template,
+and the page's code,
+the route's name,
+the link's words in every language file and the count's word for the page are still there.
 `test/bird-display.test.mjs` holds what the display a visitor starts with has in files beside the app (see "The display a visitor starts with"):
 the footer's line about the painted birds,
 said through the lookup and ended by the button to the list of plate credits,
@@ -1304,6 +1418,19 @@ the service worker fetches the manifest and the tab's icon with every version an
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/translations.test.mjs`,
+part of `npm run test:pages` as well,
+holds the build to the workbooks of the languages' texts (see "The translation memory, and the files built from it"):
+the folder `translations` has one for every language of the list but English and nothing else;
+each is,
+byte for byte,
+what the maker makes of the repository's memories;
+its rows are the texts of the language file this build serves;
+the service worker's list names none,
+no group of it reaches one,
+and the worker would not answer a request for one with the page;
+no page and no stylesheet of the build names one,
+and no script holds the address of one.
 `tools/card-pages/share-picture.test.mjs`,
 part of `npm run test:pages` too,
 holds the build to the picture a shared link shows (see "The picture a shared link shows"):
@@ -1314,7 +1441,8 @@ the home page and `404.html` say every line of a link's preview once,
 as `src/index.html` says it;
 every card's page says each line once and of itself,
 with nothing of the home page's picture,
-and the rules question page and Birdle say the site's picture under their own title and address;
+and the rules question page and Birdle say the site's picture under their own title and address,
+where without the rules question page the file of its address says the home page's own lines (see "The rules question page");
 and the build's picture is the picture its script makes,
 which the test has the script draw anew in the browser that draws the cards' link previews:
 its mark is the script's mark and a new run gives it again,
@@ -1375,7 +1503,7 @@ which is a word like any other),
 the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
 Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
 the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
-the rules question page (a question shows its ruling with the card link and the source link,
+the rules question page while the site has it (a question shows its ruling with the card link and the source link,
 a shared link,
 the two ways of saying nothing fits,
 the page of a card the question names,
@@ -1390,7 +1518,7 @@ and so does every chip of a sentence,
 at its middle and at its cross,
 with the banner beside the row and never over it,
 that the chips,
-the banner's buttons and the two links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
+the banner's buttons and the links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
 at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
@@ -1841,6 +1969,8 @@ and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
 in a test for every five birds,
 and for every four at the phone's size;
+that the picture of a map which that measure is handed begins on the map's first row as the browser paints it,
+read from the rows of the box's border above the picture;
 that the measure of a map's pixels sees a land a shade off its colour,
 and the look at a map's lines an area that is given a stroke;
 another language of the site;
@@ -1953,6 +2083,45 @@ Back and Forward and the typed words `fan art` each narrow nothing,
 and the address is put right where it stands;
 and on a first visit the foot of the panel takes its own presses.
 Shown: the switch with its count, the address and the typed phrase.
+`e2e/rules-page.spec.ts` reads the flag of the rules question page and holds the build to the state it says (see "The rules question page").
+Without the page:
+the puzzle's link has the row above the cards alone,
+with its words,
+its symbol,
+its size and its target;
+nothing on the list,
+a search,
+the list's rulings,
+a bird's page,
+a bonus card's dialog or the puzzle leads to the page;
+its address from before,
+alone,
+with a question,
+with a question and a search and with a question and a campaign tag,
+is answered with status 200 and shows the list at the list's own address,
+with no dialog,
+the list's title and no entry added,
+and Back leads to where the visitor came from;
+Back onto an entry of the open page that holds the address shows the list too;
+Analytics is told nothing of the question in such a link;
+and on a first visit at 1280x800,
+900x800 and 390x844 the puzzle's link is clear of the cookie question and takes its own presses.
+With the page: the link before the puzzle's, and the address showing the page with its question.
+The page's own tests (`e2e/rules-question.spec.ts`) and the tests of other files that open the page run only with the page:
+the rules question page as a place of `e2e/ruling-note.spec.ts`,
+`e2e/translated-rulings.spec.ts` and `e2e/english-in-parts.spec.ts`,
+the cards opened from a question in `e2e/way-back.spec.ts`,
+the question in the address in `e2e/view-address.spec.ts`,
+the page's cross in `e2e/bonus-card-cross.spec.ts`,
+the row of links made two lines in `e2e/chips-and-links.spec.ts`,
+and the page in the walks of `e2e/count.spec.ts`.
+The tests of the row of links under the search panel hold the links the site has:
+`e2e/chips-and-links.spec.ts`,
+`e2e/chips-first-visit.spec.ts`,
+`e2e/sentence-search.spec.ts`,
+`e2e/question-leaves.spec.ts`,
+`e2e/first-visit.spec.ts`,
+`e2e/daily.spec.ts` and `e2e/count.spec.ts`.
 `e2e/default-display.spec.ts` holds a first visit to the display a visitor starts with (see "The display a visitor starts with"),
 with the cookie question unanswered,
 at 1280x800,
@@ -2086,6 +2255,10 @@ and the picker's button its own in the filters once they are open;
 and what Analytics is told,
 which is nothing before an answer and after Decline,
 and after Accept the language it was always told and no address with a language in it.
+The rules question page is one of those pages only while the site has it (see "The rules question page"):
+without it the tests go over the other pages,
+and one holds a first visit at the address the page had to being a first visit to the list,
+in German with its line.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -2154,6 +2327,10 @@ on a ruling that is shown in translation and on one that is shown in English,
 a first visit with the cookie question unanswered at three sizes,
 the keyboard on a bird's page,
 and that Analytics is told nothing in each of the three states of the question.
+The rules question page is one of the four places only while the site has it (see "The rules question page"):
+without it the tests of that place are skipped,
+the mouse's among them,
+and the three walks that listen for Analytics go through the list's rulings.
 `e2e/translation-note.spec.ts` holds the note on a card's texts with a German that says of some texts who wrote them (`e2e/translated-cards.ts`; see "The note on a card's texts that are not printed"):
 for each kind of card the one mark,
 its rows,
@@ -2185,6 +2362,33 @@ one tab that the browser opens itself,
 in a browser profile of the test's own where the form's address is answered by the test;
 and that Analytics is told nothing.
 `e2e/correction-form.ts` is what those tests share of the form: its address, and a `window.open` of the test's own that writes down what it was asked to open, so that no test goes to GitHub.
+`e2e/language-sheet.spec.ts` holds the button to the workbook of a language's texts on the build (see "The translation memory, and the files built from it"),
+with a list of languages of its own and a language that it reads from the build:
+the button at the start of the note's line,
+under the footer's sentence and at the foot of the picker's panel,
+each named,
+each a button and no link,
+each fetching one file at a press,
+which is the build's workbook byte for byte under a name that says where it is from;
+a press on the note's line closing a box that is open;
+the button inside the note's line in a bonus card's dialog,
+with nothing else of the dialog in that line,
+at the project's size and in a window 850px wide,
+where its words take two lines and the dialog's column is full;
+the keyboard in the note and in the picker;
+no button and no request on an English page;
+the line that says a file could not be fetched,
+for a language the build has no workbook for and without a connection;
+a first visit with the cookie question unanswered at three sizes,
+which asks for no workbook,
+with every button taking a press at its middle and just inside each end and no cookie written;
+with the service worker registered,
+that the worker fetches no workbook when it installs,
+passes a press on to the server,
+answers 504 without a connection and keeps nothing of a file;
+and that Analytics is told nothing of a press in each of the three states of the question,
+by a stand-in for Google's tag that also listens for clicks on links,
+which reports the link to the same file that the test then puts into the page.
 `e2e/daily-languages.spec.ts` plays the daily puzzle in German:
 every sentence of the board,
 of "How to play",
@@ -2233,6 +2437,30 @@ with that sentence,
 and a test without the guard and one whose handler asked for something that is no address to failing as before,
 without it.
 `test/own-server.test.mjs` holds the server to keeping a connection that has had nothing to do for seven seconds, and the browser tests to no `route.fetch` outside the helper.
+**After a press, a browser test waits for what the press changes: it does not read the page once.**
+A press is not drawn inside its click:
+the click's handler runs,
+and the page draws what the press changed in its next pass,
+which Angular asks for through a timer and an animation frame at once and runs at whichever comes first.
+After a real press,
+a finger's or a mouse's,
+a pressed count of the search row had its class written inside a frame's callback in each of 480 presses that were measured for it on `master` at `589229a1e` (11 Dec 2026, on one busy machine),
+0.5 to 25 ms after the handler had returned and about 2 ms in the middle press;
+after a click that a script makes it was written inside a timer's callback in 179 of 240.
+A read that lands between the handler and the frame sees the address the press wrote and the classes from before it.
+`e2e/search-row-counts.spec.ts` read a pressed count's classes once, straight after the press, and was red that way on that commit in the workflow, at the sixth count.
+On the busy machine the test was red in none of 100 runs with the trace recorded,
+which is how the tests are run,
+and in 74 of 100 without the trace,
+which brings the read forward:
+in 67 at that read,
+and in 7 at the single reads that followed the presses which put a count back.
+No read came before the click itself, in 1,920 presses.
+So after `touchscreen.tap`,
+`mouse.click` or a locator's `click()`,
+wait with `expect.poll` or with an assertion on a locator,
+and read once only what is changed inside the click:
+by the browser (a `<details>` that opens) or by a listener that writes to the page itself.
 `e2e/count.spec.ts` shows the build under the published name,
 with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
 and holds the count:
@@ -2305,6 +2533,28 @@ in Polish and Ukrainian too),
 `e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has),
 that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn),
 and that no other language downloads the two files that see to it,
+`e2e/script-fonts.spec.ts` checks the fonts of other scripts (an English visit asks for the font files it asked for before there was one,
+on the list and on a card's page;
+the open picker,
+and a line that offers Japanese on an English page,
+add the font of the languages' names and no script's font;
+the picker's button that names Japanese on a page that is still English,
+its language's file held back,
+is drawn by the font of the names and asks for no script's font;
+a page in Japanese asks for its script's file once,
+and a visitor who has read the site in Japanese has the font when they come back without a connection;
+in Japanese no character of a tile,
+of a card's page with its folds open,
+or of the open filter panel with the cookie question under it is left to a font of the device,
+which the look is held to on a tile whose lists of families leave Japanese to the device,
+and no text reaches sideways out of its box;
+a word typed in kana that no Japanese text of the site has is drawn by the script's family alone,
+in the search field,
+where the page says the search back and,
+while the site has the rules question page,
+in the rules question box;
+a Japanese name in a title face is drawn at weight 700 and a text in italics upright;
+and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
 in each style and weight the site asks for,
@@ -2633,12 +2883,22 @@ After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card
   Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`),
   so existing links keep their URL and no redirect is involved.
   Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
-- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`.
+- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"),
+  while the site has that page:
+  the shell with its own title,
+  description and canonical URL,
+  and two sentences inside `<app-root>`.
   One file serves every question, because the question is read from the address (`?ask=`) by the app.
   `RulingFinderLinkComponent` puts `HOME_TITLE` back when the person leaves the page, as `DisplayComponent` does for a card.
   It keeps the site's picture: there is nothing card-shaped to draw.
+  **While the site has no rules question page the file is the list's page under that name**:
+  the shell with the list's own title and description and one line more,
+  the list's address as its canonical URL.
+  It is still written so that Pages answers a link from before with status 200, as it answers a card's address, and the app then shows the list at the list's own address.
+  Without the file Pages would answer such a link from `404.html` with status 404 (not built that way, and not tried).
+  The generator reads the flag from its line of `src/app/store/rules-page.ts`, and throws where it cannot read it.
 - **`birdle.html`** — the same for the daily puzzle's route (see "The daily puzzle"), with no card in it and the site's general preview picture.
-- **`sitemap.xml`** — the home page, the rules question page, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
+- **`sitemap.xml`** — the home page, the rules question page while the site has it, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
 - **`robots.txt`** — allows everything and names the sitemap.
   Crawlers only read `robots.txt` at the root of a host,
   and `navarog.github.io/robots.txt` is not this repo's to write,
@@ -2742,13 +3002,21 @@ Things that hold this together:
 a page for every card id and no other,
 each naming its card and its own preview picture,
 every bird's page saying its power in words once with the words of its kind (nothing is folded in that file: it is what a crawler and a reader without JavaScript get),
-`rulings.html` named after the route in `router.ts`,
+`rulings.html` named after the route in `router.ts` (while the site has the rules question page),
 unique titles and descriptions,
 the sitemap listing exactly those URLs,
 no relative link to a missing file,
 the same bundles as `index.html`,
 `404.html` still the shell.
 It fails rather than skips when there is no build.
+[tools/card-pages/rules-page.test.mjs](tools/card-pages/rules-page.test.mjs) holds the generator to the flag of the rules question page (see "The rules question page"):
+it reads the flag's one line and throws at a line it cannot read;
+on a stand-in build it writes the page's own file and its line of the sitemap with the page,
+and the list's page and no such line without it,
+with every other file the same either way;
+and the build is in the state the line says,
+with no page,
+manifest or list of the build leading to the page while the site has none.
 [tools/card-pages/fan-art.test.mjs](tools/card-pages/fan-art.test.mjs) holds the "Fan art" part of those pages (see "The Fan art part of a bird's page"):
 what the generator writes for a bird with Robbie's drawing,
 with a player's picture,
@@ -3121,7 +3389,10 @@ From 850px up the room the panel used to keep below it as a margin (`--room-belo
 so the first row of cards does not move when chips appear,
 and chips that need more than the room push the cards down.
 They were positioned absolutely into the margin before, and the third row covered the cards.
-**The foot of that room is the two links'**: the link to the rules question page and the link to the daily puzzle, in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
+**The foot of that room is the links'**:
+the link to the daily puzzle,
+and before it the link to the rules question page while the site has that page,
+in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
 For a visitor who has answered the cookie question `app.component.scss` pulls that row up into the room by 52px, a link's 36px and the 16px under it, while the form's row shows nothing.
 **While the row shows anything the links are not pulled up: they follow the form, and so the chips, in the flow**, 12px under it.
 Nothing is kept free for the links then, so chips and links cannot lie on each other however many lines either takes.
@@ -3141,7 +3412,7 @@ by 16px.
 Before the puzzle's link came the one link was pulled up whatever the row showed, into a foot the row kept free under its chips; that rested on the foot being as tall as what was pulled into it.
 Below 850px the row is in the flow and pushes the links and the cards down.
 `e2e/chips-and-links.spec.ts` holds the chips,
-the question's two buttons and the two links to places of their own at twelve widths from 320 to 1440px,
+the question's two buttons and the links to places of their own at twelve widths from 320 to 1440px,
 on a first visit and after the question was declined,
 with nothing typed,
 one chip,
@@ -3153,7 +3424,9 @@ at the middle of each edge and at the corners of its shape,
 nothing lies over the corners of its box,
 and the list starts below all of them;
 from 850px the links and the first card are where they were before the chips appeared,
-also with the links made to stand one under the other.
+also,
+while the row has two links,
+with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
 The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, and its place in the grid of a first visit.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
@@ -3228,7 +3501,7 @@ and asks what a click at the middle and at the cross of every chip,
 at the middle of every note and of the question's two buttons would hit;
 it also holds the question whole inside the window,
 the question,
-the rules link and the first card where they were before the chips appeared,
+the first link under the form and the first card where they were before the chips appeared,
 and the link under the row and under the question,
 taking its own presses,
 with sixteen chips too.
@@ -3358,6 +3631,66 @@ Headings go through `IconizePipe` like the body, because some of them are writte
 Those numbers move whenever `rulings.tsv` or a general predicate changes, exactly like `rulings.spec.ts`'s per-ruling counts — update both in the same commit and say why.
 
 ### The rules question page
+
+**The site has no rules question page today: `RULES_PAGE` in [src/app/store/rules-page.ts](src/app/store/rules-page.ts) is `false`.**
+The rules search is taken off the front page until it is better.
+**Set that line to `true` and the page is back as this section describes it; nothing else of the site or of its tests has to change.**
+One sentence is then to be put right by hand, because it says what the line says today: the first line of this section.
+The flag stands in front of the page's four doors.
+Three ask it through `rulesPage()`, and the page tool reads the line:
+
+- **The link above the list** (`hasRulesPage` in `AppComponent`, an `@if` around `<app-ruling-finder-link>` in `app.component.html`).
+  Without the page no element is drawn and no room is kept: the puzzle's link has the row `.list-links` alone, and the row's rules are what they were.
+  From 589px the puzzle's link stands in the middle of the page (at 1280 and at 900px wide 162.6px further left than beside the other link), and the cards start where they started.
+  On a phone the row is one row of 48px where it was two, and the cards start 48px higher.
+  Those were measured at 1280×800, 900×800 and 390×844, on a first visit and after the answer, on a build of the commit before the flag and on one with it.
+  The link's component is also the one thing that opens the page, so without the link nothing does.
+- **What the app takes for the page's address** (`isRulingsUrl()` in `store/router.ts`, which says no of every address while the site has no page).
+  The dialog,
+  the question kept in the address (`ViewAddressService`),
+  the count's word for the page and the scroll position kept behind the page each go by that answer,
+  so none of them has a line about the flag.
+- **The route** (`app-routing.module.ts`): the page's route has `canMatch: [rulesPage]`, and the route after it turns the same path to the list.
+  So `/rulings`, with a question or without, shows the list.
+  The router writes the list's address over the entry that held the old one, on a load and on Back or Forward alike, so no entry holds the old address and Back leads to where the visitor came from.
+  A question in the address goes with it,
+  because a question is written on the page's own entries only,
+  and anything else the address holds stays,
+  as on any address of the list:
+  `/rulings?ask=…&find=heron` becomes `/?find=heron`.
+  The address is turned in the table of routes and not where the dialog was opened: there the address would already have been read, counted and written for a page the site does not have.
+- **The page's file and its line of the sitemap** (`tools/card-pages/card-pages.mjs`; see "A real page for every card").
+  The generator reads the flag's line from the app's file, so the line stands once, and stops the build where it cannot read it.
+  Without the page `rulings.html` is the list's page under that name and the sitemap does not list the address.
+
+**Nothing of the page is taken away for it**:
+its code and the search behind it,
+the route's name,
+the rows of the translators' sheets and the word a view of the page is counted under are all still there.
+Nothing on the site leads to the page meanwhile: no link of any page, no shortcut of the installed app and no line of the sitemap.
+It is not a setting: no address, cookie, stored value or typed word changes it, and `test/rules-page.test.mjs` holds the file to reading nothing.
+**Tests follow the flag in two ways**, as they follow the flag of the Fan Art Pack filter (see "The Fan Art Pack").
+A Karma spec sets the state it is about with `tryRulesPage()`, which nothing but a spec calls, and `src/app/rules-page.spec.ts` holds every door both ways.
+A browser test imports the constant and runs the tests of the state the build has.
+`e2e/rules-page.spec.ts` holds the site without the page;
+the page's own tests,
+and the tests of other files that open the page,
+are skipped while the flag is off,
+so CI,
+whose one build is the site as the line has it,
+runs them only once the flag is set.
+As after any deploy, a visitor whose service worker has the site gets the page of the version before until the worker has the new one, which here still has the link and the page.
+That was tried on a local server,
+with a build from before the flag and then a build with it at the same address:
+the next two loads,
+seconds apart,
+were the old page,
+where the old address opened the page with its question,
+and the third load was the new one.
+Through the new worker the old address with a question and a search shows the list at the list's own address with the search kept,
+one entry added and Back leading where the visitor came from,
+and without a connection it shows the list too.
+**The rest of this section describes the page as it is with the flag set.**
 
 `/rulings`: a question typed in plain words, and under it the rulings the site holds that come closest to it, best first.
 Not the rulings view above.
@@ -4413,6 +4746,95 @@ No language has one yet, so the folder is not there, and every ruling is shown i
 - **What is not there yet**: the rules question page searches the English texts whatever language a result is shown in, and the page written at build time for a card is English.
   A rulings file is a file of the service worker's lazy group, like a language file: one line of `ngsw.json`, fetched for nobody ahead of time, and kept once a visit has asked for it.
 
+**A language's texts are also a workbook for readers, which the build makes.**
+`node scripts/i18n/sheets.mjs <built site>` writes `<built site>/translations/<code>.xlsx` for every language of `i18n/languages.json` but English:
+every text the site shows in the language,
+a row a text,
+beside its English text and with who wrote it.
+A reader who knows the language can go through all of its texts at once, and send a better wording through the form.
+It is the last step of `build-pages` and of `build-preview`, plain Node with no package, and it makes no request.
+
+- **The workbooks are made by the build and are in no commit.**
+  A text that changes changes its line of the memory and its language file, and no binary file.
+  The maker reads the memories, the translators' workbooks (for the order of the rows), the English card data and the list of languages.
+  So `npm start` has no workbook: the dev server answers a workbook's address with the page, the button does not take that for a workbook, and the line under it says that the file could not be fetched.
+  `npm run preview` has them.
+- **A workbook's rows are the texts of the built language file, each once and no other.**
+  The first sheet, "About this file", says in English what the file is, how many of its texts each kind of writer has, that a machine's text may be wrong, and how a correction is sent.
+  Then come the sheets of the translators' workbook by their names (Birds, Bonuses, Goals, Other), and Rulings where the language's rulings memory builds any.
+  A bird's mark for one of the four bonus cards that go by a bird's name is a row of Birds, a goal's texts are rows though the site reads no goal, and the parameters are settings and no rows.
+  The columns are `Id`, `Card`, `Text`, `English`, `Translation`, `Written by`, `Credit`, `Source`, `Read by a person`, `Note`, `Kind` and `Correction`.
+- **`Written by` is the line of the memory that the builder took.**
+  The maker has the builder say which line it took for each text (`lineTaken` in `build.mjs`, which nothing else sets), and stops where a built file's mark and that line say two things.
+  A row says one of four things,
+  in fixed words (`WRITTEN` in `sheets.mjs`):
+  "typed in by a player from the printed edition" for a printed text from a translators' workbook,
+  "from the printed edition or the publisher's rules" for a printed text from elsewhere,
+  "written by people",
+  which the memory says of the labels of the site's own pages,
+  and "machine-made".
+  Today every row says the first or the third: no memory has a line by a machine, or a printed line that is not from a workbook.
+  `Credit` and `Source` are the line's `by` (with its `licence`) and its `source`, and `Read by a person` is its `read`.
+  `Note` says of a line that it is still to be confirmed (`check`),
+  that a machine read it a second time (`mcheck`),
+  and that a script set its numbers to the English card's (`i18n/aligned-with-english.json`).
+- **A text that came with the site's code says so in its `Note`.**
+  Two records hold translations that a script writes into the empty cells of the translators' workbooks when a text of the interface is new:
+  `scripts/count/strings.json` and `scripts/plates/strings.json` (`BROUGHT` in `sheets.mjs`).
+  The importer reads such a cell as it reads every cell of the `Other` sheet that no card prints,
+  as a text of the workbook's translators,
+  so the memory and the built file know no more of it,
+  and its row says "written by people" with the credit "the translators of the workbook".
+  That alone would say more than is known: the first record says of its translations that they were made by machine, and no native speaker has read those of either.
+  So a row of `Other` whose text is, word for word, the translation a record holds for it says so in its `Note`, with what the repository says of that record's translations.
+  The first sheet says how many of the texts "written by people" are such and how many of those a machine made by their record,
+  that they are not among the machine-made texts it counts,
+  and that such a text may be wrong.
+  A text that a translator has worded anew in the workbook is no longer the record's, and its row has no such note.
+  **The memory, the language file and the site say nothing of it**: such a text has no mark in the built file, so no card's note and no sentence of the footer speaks of it.
+  Whether those lines become a machine's in the memory, which would show on the site, is for the site's owner to rule.
+  **A new record of that kind is added to `BROUGHT`** with what its own words say of its translations:
+  the data test finds every file of `scripts/` with a `translations` block and fails on one that is not listed.
+- **`Correction` is a link to the form for a better translation, filled in for the row** with what the note on a card's texts hands the form for that text.
+  `sheets.mjs` has a copy of the app's function (`correctionAddress`), and the data test holds the copy to the app's.
+  With the links the workbooks are about three fifths larger than without.
+  A workbook holds no address of another host than the form's and the site's own.
+- **A cell that holds a text is a text cell.**
+  No cell is a formula, whatever its text begins with (`=`, `+`, `-`, `@`), so a spreadsheet program is handed nothing of a translation to work out.
+  The same input gives the same bytes: nothing in a file says when it was made.
+- **Nothing reads such a workbook back.**
+  A correction goes through the form, and a printed text is typed into the translators' workbook.
+  `import.mjs` refuses a workbook whose first sheet is "About this file", and says why, so that one that is put into `i18n/` in a translators' workbook's place is never read as one.
+- **The site fetches a workbook when its button is pressed, and never before** (`app-language-sheet`, [src/app/language-sheet/](src/app/language-sheet/)).
+  "All texts in this language as a spreadsheet" stands in three places,
+  for the language the page is shown in:
+  at the start of the line of the note on a card's texts (see "The note on a card's texts that are not printed"),
+  on a line of its own under the footer's sentence about such texts,
+  and at the foot of the language picker's panel.
+  An English page has no such button: English has no workbook.
+  **It is a button, and never a link.**
+  The tag of a property that counts file downloads reports a click on a link to an `.xlsx` file with the file's address, which names the language.
+  That was measured offline,
+  with a copy of a tag of another property that has that measurement on,
+  run against a local build:
+  it sent `file_download` with the address for a link that was put into the page,
+  and nothing for a press on the button.
+  So no element of the page holds the address:
+  a press fetches `translations/<code>.xlsx`,
+  and the bytes are handed to the browser to save as `wingsearch-<code>.xlsx` through a link that is in no document (`SAVE_FILE`),
+  whose click no listener of the page hears.
+  **A spec replaces `SAVE_FILE` with a spy**, or the test browser saves a file.
+  What is no workbook is not saved: the answer has to begin as a zip begins (`isWorkbook`), because a server can answer an address it has no file for with a page.
+  A file that cannot be had is said in a `role="status"` line under the button, "The spreadsheet could not be fetched.", and the next press asks again.
+  The two texts are rows of the `Other` sheet (`sheet` in `src/app/language-words.ts`) that no language has translated, so they are English and say so.
+  The button sends no event, and Analytics hears nothing of a press.
+- **No list of the service worker names a workbook.**
+  The maker runs after the build has written `ngsw.json`, so the worker fetches none by itself, and no group of `ngsw-config.json` reaches one.
+  The worker passes a press on to the server and keeps nothing of the answer; without a connection it answers 504, and the line says that the file could not be fetched.
+  `test/i18n-sheets.test.mjs` holds the configuration, `tools/card-pages/translations.test.mjs` the build's list, and `e2e/language-sheet.spec.ts` the worker itself.
+- **Nothing names a language or a number of languages.**
+  The maker goes by the list, so a language that joins the list with a memory has a workbook with the next build, and a language of the list without a memory stops the maker.
+
 ### The language picker
 
 The language is chosen among the filters: a button in the open filter panel, where the language select stood, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
@@ -4471,6 +4893,10 @@ A visitor who does not read English finds the button in the open filters, as the
   **Every row begins with the language's flag**, in both lists (the point about the flags, below, says which file).
   A language that is only partly there (`state: "listed"`, next section) is tagged "partly translated".
   At the panel's foot is the way to the dialog about helping with a language, which the `help_outline` mark beside the select used to open: the same dialog and the same analytics event.
+  Before it,
+  on a page that is not English,
+  stands the button to the workbook of the language in use,
+  "All texts in this language as a spreadsheet" (see "The translation memory, and the files built from it").
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
   The panel's search field is in the page while the panel is closed too, among the filters.
   So the page holds two search fields,
@@ -4588,6 +5014,10 @@ the browser's languages and the choice;
 - **A page view that opens off the list is English until the list is seen.**
   The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  The rules question page is such a page only while the site has it (see "The rules question page"):
+  the kind of page is `pageKind()`,
+  which takes that page's address for the list's while the site has no such page,
+  so a page view that opens there opens on the list.
   Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
   So where no choice is kept and the address names no language,
   a page view that opens on a card's address,
@@ -4758,6 +5188,19 @@ No language file of the site has such a text today, so no card of today's eleven
   described by the box's sentences whether the box is drawn or not,
   and each row's button to the form is described by its row.
   The mark is 28px for a mouse and takes a finger's press on 44px.
+- **The mark's line begins with the button to the language's workbook** (see "The translation memory, and the files built from it").
+  The mark ends the line as it always did.
+  The button is written after the note's box and drawn at the line's start, so Tab goes from the mark through the open box to the button.
+  It is no part of the note: a press on it opens no box, and the keyboard on it shows none (`apart` of `NoteBox`, a control inside the note's element that is not the note's).
+  A press on it is a press elsewhere on the page: it closes a box that is open, and the file is saved all the same.
+  The keyboard that goes on to it from the box has left the note, and a box that the keyboard showed closes.
+  It is not in the box: the box is about the card's texts, and `e2e/translation-note.spec.ts` holds it to a button for each row and one more.
+  On a bird's page the button is one line from 320px of window.
+  In a bonus card's dialog it takes two lines wherever the dialog's card is narrow, and the note's line is 39px tall there where it was 28px.
+  That is a window up to 390px wide and one of 600 to 900px; at 414 to 599px and from 999px it is one line (measured at fourteen widths from 320 to 1280px).
+  From 850px the line is an item of a column that is full there, and such an item is squeezed down to a least height that it names for itself.
+  So the line does not shrink (`flex-shrink: 0`): squeezed to its mark's 28px, it let the button's two lines reach 5px out of it above and below at 850 and 900px.
+  The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
   "Card names and texts come from the printed edition where one exists.
@@ -4766,6 +5209,7 @@ No language file of the site has such a text today, so no card of today's eleven
   It is one row with the place `{mark}`, which is drawn as the icon of the note's mark and named as the mark is.
   Material hides an icon from a screen reader unless it is told otherwise, so this one says `aria-hidden="false"`: without it the sentence was read with a hole in it.
   Beside the sentence is the button to the form with the language alone filled in.
+  Under the sentence, on a line of its own, is the button to the language's workbook: the sentence keeps its one button.
   In English and in today's eleven languages the footer is as it was.
 - **Analytics hears nothing of the note**, of "Show the English text" or of a button to the form.
 
@@ -6343,7 +6787,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which is what keeps the guess box above a phone's keyboard;
   a visitor who opens a shared link does not load and draw the list behind it;
   and the cookie question can be answered on it (the shell hands its `<app-consent>` to the page as a template, and the page puts it beside the board).
-  The link to it is `DailyLinkComponent`, between the search panel and the cards, in one row with the link to the rules question page (`.list-links` in `app.component.html`, the rules link first).
+  The link to it is `DailyLinkComponent`, between the search panel and the cards, in the row `.list-links` of `app.component.html`.
+  It has that row alone while the site has no rules question page (see "The rules question page"):
+  in the middle of the page at every width,
+  and on a phone one row of 48px,
+  so that the cards start 48px lower than without it.
+  With that page its link stands in the same row, before the puzzle's.
   The two stand side by side in a window from 589px wide and one under the other in a narrower one, so on a phone they are two rows of 48px and the cards start 96px lower than without them.
   From 850px the row sits in the empty room under the closed panel,
   so the cards start where they did:
@@ -6357,9 +6806,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and do not move at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
-  with the question unanswered the two links,
+  with the question unanswered the links of that row,
   the question's two buttons and every control of the puzzle's page take a tap at their middle.
-  It also holds the row: one row at 1280 and 850px, before the answer and after it, which takes no room from the cards once the question is answered, and two rows at 390px.
+  It also holds the row:
+  one row at 1280 and 850px,
+  before the answer and after it,
+  which takes no room from the cards once the question is answered,
+  and at 390px a row of 48px for each link the row has.
   It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
 - **Not in the first load.**
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
@@ -7206,15 +7659,16 @@ The things worth knowing before touching it:
   The picture's two files are still in `src/assets` and are drawn by nothing.
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
   From 850px the room under the closed panel is as tall with the question in it as without (see "Reading a search as a sentence"), so the list does not move.
-  On a phone the question stands in the flow between the panel and the two links,
+  On a phone the question stands in the flow between the panel and the row of links,
   and the links and the list go up by it in one step:
   by 105px at 390×844,
-  where the first card of a first visit starts 305px down the page and that of a visitor who has answered 200px (495px while the question was the tall box).
+  where the first card of a first visit starts 257px down the page and that of a visitor who has answered 152px,
+  with the puzzle's link alone in the row (305px and 200px with both links, and 495px while the question was the tall box).
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
   `e2e/consent-one-line.spec.ts` holds the box to its sizes and to holding its line, its two buttons and nothing else, in every language of the site.
   **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
-  The row of the two links is the one thing under the panel that is not in there:
+  The row of links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - The lookup that `TranslatePipe` reads is kept in signals.
@@ -7324,6 +7778,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 - **A page view is a route, never a keystroke.**
   The page a load opens is a view, sent with the visit.
   After that a card that is opened is one, another card again, and the list, the rules question page and Birdle are one each time they take the screen from another of the three.
+  While the site has no rules question page (see "The rules question page") its address is the list's to the count,
+  as it is to the router:
+  a visit that begins there is a visit and,
+  with a views address,
+  a view of the list,
+  and no name with `rulings` in it is sent.
   A card that closes over the page it was opened from is none: that page never left.
   Nothing typed, no filter and no step through the history of one page is a view, because none of them moves the router to another kind of page.
   A card opened over Birdle is none either (it adds a history entry and no route), and an address `/card/<id>` that names no card is still counted as `card`.
@@ -7660,7 +8120,9 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   the icons of the installed app (next section) and the picture that a shared link shows,
   `src/assets/ogimage.jpg` (the section after that).
   The head of every page names the first two, because every page of the build is a copy of the shell.
-  The third is named by the head of the home page and of the two pages that have no picture of their own, the rules question page and Birdle; a card's page names the card's own picture.
+  The third is named by the head of the home page and of the two pages that have no picture of their own,
+  the rules question page (the list's page under that name while the site has no such page) and Birdle;
+  a card's page names the card's own picture.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
   The picture that a shared link shows is the one file with the logo in it that another script writes: `share-picture.mjs` draws the mark with this script's functions and sets type under it.
   The script reads the drawing's shapes and draws them itself,
@@ -7879,7 +8341,7 @@ What is here follows the documents, and they leave open which colour a given lau
 A link to the site that is pasted into a chat or a post is shown with a picture, `src/assets/ogimage.jpg`, 1200 by 630 pixels, which the page's head names as its `og:image` and its `twitter:image`.
 It holds four things on one ground and nothing else: the logo's mark, the site's name, the line "Search every Wingspan card" and, small, "An unofficial fan site".
 Until December 2026 it was a screenshot of the list under a plain magnifying glass, beside the site's name and a painted great tit.
-The home page, the rules question page and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
+The home page, the rules question page while the site has it and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
 
 - **`node scripts/images/share-picture.mjs` makes the file, and it is made in no other way.**
   **Run it by hand after a change of the drawing, of a face it sets or of its own tables, and commit the file**; `--check` writes nothing and says what is wrong with the file that is there.
@@ -8241,9 +8703,10 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 - **The licence texts are served with the fonts.**
   The Open Font License and the Apache License both ask that a copy of the licence goes wherever the font goes,
   and a visitor's browser is such a place,
-  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (50 kB, eight texts).
-  Ten families and eight texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
-  Three of the ten are the files of signs that come with the part about the bird (`bird-side-signs-a`, `-b` and `-c`), made from two fonts, each with its own text.
+  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (59 kB, ten texts).
+  Twelve families and ten texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
+  Three of the twelve are the files of signs that come with the part about the bird (`bird-side-signs-a`, `-b` and `-c`), made from two fonts, each with its own text.
+  The font of the languages' names has a text of its own, which names every family a glyph of it came from (next section).
   Nothing on the page links to them; that would be a design decision.
   [tools/card-pages/font-licences.test.mjs](tools/card-pages/font-licences.test.mjs),
   part of `npm run test:pages`,
@@ -8253,6 +8716,172 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   Every `.txt` in that folder is served, which is why the icon list beside the icon font is `material-icons.list`.
 - **Adding or updating a font**: put the file in `src/assets/fonts` with its licence text, add its README row (with its SHA-256, which the test compares with the file), and declare it in `_fonts.scss`.
   Never point a stylesheet at another host, and never let a script fetch font files from one; take them from a package.
+
+### A script that the text families do not hold has a font of its own
+
+Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek letters.
+Text in any other script was left to whatever font the visitor's device has: another font on every device, and on some none.
+A language in such a script has a family of its own, taken from an npm package like the other fonts, **and a page asks for the family's file only when the page is in that language**.
+Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.3.2, under the Open Font License.
+[src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
+
+- **The record is `scripts/fonts/script-faces.json`**,
+  one entry a family:
+  its name,
+  the codes of its languages,
+  its file,
+  its package,
+  whether it is cut,
+  its `unicode-range`,
+  and for a family that is cut the letters that are typed.
+  The two scripts that make the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
+- **A family of Japanese, Chinese or Korean is cut to its language's own texts.**
+  Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the characters of the site's file touch 45, 1,029,984 bytes.
+  `scripts/fonts/script-subset.py` makes one file of them:
+  every character above U+007F of the language's file,
+  of its species links' file and of its name that lies in the family's range,
+  each glyph taken from the part that has it.
+  **Beside the texts' characters the file holds the letters a visitor types,
+  whole** (`typed` in the record):
+  for Japanese every hiragana,
+  every katakana and the mark of a long vowel,
+  whether a text of the site has them or not.
+  A text box of a page in Japanese is set in the family, by Material's list, and so is what the page says back of a search ("No card matches …", "Not used: …").
+  A Japanese word is typed in kana before it is turned into anything else.
+  With the texts' characters alone the file had 52 of the 86 hiragana and 76 of the 90 katakana,
+  and one typed word was drawn by two fonts:
+  the family's for the letters the texts have and the device's for the others.
+  **A typed kanji that no text of the site has is still the device's**, beside letters of the family: nobody can list the kanji a visitor will type.
+  On 11 December 2026 the file was 458 characters, 410 of the texts and 48 more that are typed, in 106,336 bytes.
+  No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
+  The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
+  Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
+  as the part with the most characters has them (for Japanese the part with nearly all the kana),
+  and nothing for text that is set downwards.
+  A part of the package has the kerning of its own characters only, so the pairs between the characters of two parts are in no file of the package either.
+  Run again, the script gives the same file byte for byte, and `--check` says whether the file of the repository is the one it makes.
+  It needs the package, unpacked by hand, and makes no request; no test and no build runs it.
+- **The gate is in `test/fonts.test.mjs`**: every character of every language's texts has to have a glyph in a font the site serves for that language.
+  A Japanese text with a character that the file lacks fails there, with the character, the file its text is in and the command to run.
+  So does a letter that the record says is typed.
+  **The file is made again only then.**
+  A text that loses a character leaves it in the file until the file is next made,
+  which the test says in a remark and does not fail on,
+  so "no more than the texts' characters and the typed letters" is held by `script-subset.py --check` alone,
+  where the package is.
+  A language in a script that no family of the record is for fails on every letter, with where the recipe is.
+- **One file, two family names.**
+  `Noto Sans JP` is the file at the weight its text asks for.
+  `Noto Sans JP Bold` is the same file at weight 700 whatever its text asks for:
+  a card's name and a heading stand in a title face,
+  Cardenio Modern or Amatic SC,
+  which is bold in the letters it has and is set at weight 400.
+  Each has an italic rule that names the same file, so that a Japanese text inside italics (a flavour text, a note) is drawn upright; without it a browser slants the upright letters itself.
+  The four rules ask for the file once (measured in Chromium, with the browser's cache and without).
+  The rules name the family on the visitor's device first, `local('Noto Sans JP')`, so that a device that has it downloads nothing.
+  That was tried with a stand-in and on no real device: two static files of the family, one of each of the two names, under a fontconfig file of the test run's own (`FONTCONFIG_FILE`).
+  Chromium finds them, a page in Japanese then asks for no file of the script's, and `e2e/script-fonts.spec.ts` passes both ways.
+  **A device's copy has the weights it has**:
+  with a copy of one weight,
+  a Japanese text at weight 500 to 700 inside running text is drawn no heavier than at 400,
+  where the site's file has those weights;
+  a name is drawn by the device's bold face.
+- **`:lang()` ties the family to its language, through two custom properties.**
+  `:lang(ja)` sets `--script-face` and `--script-name-face` to the two names.
+  **Every list of families of a stylesheet that ends in a generic family names one of the two before it**:
+  `Jost, var(--script-face, sans-serif), sans-serif`,
+  and `CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif` where the list names a title face.
+  Where no rule sets the property the list ends in the generic family twice, which is the list it was.
+  Material's own list (`$wingsearch-typography` in `styles.scss`) has the property too, so a Japanese word of a dialog or a label is the family's.
+  A letter is drawn by the first family of a list that has it, and the script's family stands after the site's own with a `unicode-range` of its script alone, so a Latin letter never reaches it.
+  `test/fonts.test.mjs` fails on a list without the property, with the line and what to write.
+  Left as they are:
+  a list of generic families alone,
+  which asks for a font of the device on purpose (`system-ui, sans-serif`, for the cross of a card's page and the sign of a page that waits),
+  and the part about the bird,
+  which is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
+  The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
+  the icon font's class,
+  the three lists of a scientific name,
+  and the chip of a chosen bonus card,
+  whose label Material's list sets),
+  and fails on a new one.
+  It does not see such a list in a template or in code, or one that is written as the value of a variable or of a custom property.
+- **Angular writes the property's name in a component's stylesheet with a place for a namespace** (`--%NS%script-face`), and fills the place in when the page runs.
+  The namespace is empty unless the app provides `provideCssVarNamespacing()` of `@angular/platform-browser`, which it does not (read in the two packages, Angular 22).
+  **With it every component's list would name another property than the one `:lang()` sets in `src/_fonts.scss`**,
+  which is no component's stylesheet,
+  and a page in Japanese would be the device's font again in every component;
+  the drawing tests of `e2e/script-fonts.spec.ts` fail then.
+- **The property is read where a list is declared, not where a text stands.**
+  A custom property is inherited, and so is a list of families, but the list is inherited as it was worked out where it was declared.
+  So an element marked `lang="ja"` inside an English page is not set in the script's family unless a rule of its own names the property.
+  That is on purpose: such an element is a language's name, and a name must not fetch a script's font.
+- **The languages' names have a font of their own**, `site-language-names.woff2`, made by `scripts/fonts/language-names.py`.
+  The picker lists every language by its own name, and a first visit can be offered a language in a sentence of that language, both on a page in another language.
+  The font holds the characters of every `name` and every `offer` of `i18n/languages.json` that lie in the range of the language's family,
+  each glyph that family's at weight 400:
+  today the three characters of 日本語,
+  in 1,128 bytes.
+  Its rule has a `unicode-range` of exactly those characters,
+  so no page asks for it but one that shows such a name:
+  the open picker,
+  the picker's button of a page in Japanese,
+  which stands among the filters and is laid out while they are closed,
+  and the line that offers such a language.
+  The picker's rows, its button and that line name the font in lists of their own and never the two properties; the data test holds them to it.
+  Its weight is 400; a row of the picker that is set heavier is made bold by the browser.
+  Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
+- **Loading.**
+  An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
+  A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
+  **The file is in no list that the service worker fetches ahead**,
+  or every visitor's worker would download it:
+  it is a file of the lazy group,
+  handed to the worker by the page that loaded it (see "What the service worker keeps for a visit without a connection").
+  So a visitor who has read the site in Japanese with a connection has the font without one,
+  and a visitor whose worker has never seen a Japanese page with a connection gets the device's font,
+  as before.
+  The font of the names is left to the visit in the same way.
+- **What a Japanese page looks like with it** was looked at in the tests' browser alone:
+  a name and a heading are bold where the device's font drew them at its one weight,
+  and the texts are Noto Sans JP's letters.
+  The cards fit their texts as before (`FitTextDirective`), now to the widths of the site's own font and no longer to the device's.
+  **The Latin letters of the words set in Material's list of families are still the device's**:
+  no file of the site serves Roboto,
+  as before (see "Putting the Material 9 look back on the MDC components").
+- **A symbol in a Japanese sentence keeps its mark.**
+  `IconizePipe` ties a symbol to the mark that follows it, so that no line begins with a full stop.
+  Its list has the marks of a Japanese or Chinese sentence as well: `、 。 ， ： ； ！ ？ ） 」 』`.
+- **A new script's first language** adds,
+  in this order:
+  one `npm pack` of the family's package,
+  unpacked by hand;
+  an entry in `scripts/fonts/script-faces.json`;
+  a row for the file and a row for the package in the fonts' README;
+  the package's licence text in `src/assets/fonts`;
+  one run of `scripts/fonts/script-subset.py`,
+  which writes the file and its SHA-256;
+  the family's face,
+  four rules,
+  and one `:lang()` rule in the second part of `src/_fonts.scss`;
+  and one run of `scripts/fonts/language-names.py`,
+  which makes the font of the names again and prints the `unicode-range` for its rule.
+  A second language of a script that has a family adds its code to the entry and to the `:lang()` rule, and for a family that is cut one run of the script.
+  `npm run test:data` says what is missing at each step:
+  a character without a glyph,
+  a family that is not declared as the record says or is tied to no language,
+  a list of families without the property,
+  a file without its row or its licence text,
+  a script's font in a list the worker fetches ahead,
+  and more than 5 MB of font files in the tree.
+  **A family of a script that joins or stacks its letters is not cut** (`"cut": false`): it is the package's one file for the script, with its layout tables.
+  **Thai and Devanagari need their line heights measured in the change that brings them**:
+  they stack marks over and under their letters,
+  a line of them is taller than a line of Latin letters of the same size,
+  and the cards' texts are fitted to boxes of a fixed height.
+  Nothing here has measured them.
 
 ### What the service worker keeps for a visit without a connection
 
@@ -10199,6 +10828,9 @@ and write nothing in the tree:
 `i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
 which need Node and nothing else,
 with `--check` and on copies in a temp folder,
+`i18n-sheets.test.mjs` runs `i18n/sheets.mjs`,
+which needs Node and nothing else,
+in memory and into a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
 which needs Node and nothing else,
 in memory,
@@ -10222,9 +10854,10 @@ in the browser that draws the cards' link previews,
 and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
 with four additions:
-the two scripts in `fonts/` make three font files,
+the four scripts in `fonts/` make five font files,
 which are committed too:
-the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
+the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site"),
+and the font of the Japanese texts and the font of the languages' names (see "A script that the text families do not hold has a font of its own");
 `images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
 which are committed as well (see "The site's logo");
 `images/share-picture.mjs` makes the picture that a shared link shows,
@@ -10249,6 +10882,12 @@ the browser tests run `made_up_site.py` for the made-up maps they answer a page 
 only the request's writer (`sightings_request.py`),
 the tool on a download (`sightings.py`),
 the proposal from GBIF's list of names (`sightings_names.py`) and the way in (`sightings_take_in.py`) are run by hand.
+
+`scripts/i18n/sheets.mjs` is of a third kind: it is a step of the build.
+`build-pages` and `build-preview` end with it.
+It writes the workbooks of the languages' texts into the built site and nothing into the tree,
+needs Node and nothing else,
+and makes no request (see "The translation memory, and the files built from it").
 
 Source spreadsheets in [scripts/transform/](scripts/transform/),
 transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
@@ -10279,6 +10918,19 @@ when `additionalRulings` became row references).
 If you change it, re-verify that way before committing regenerated data: `git show HEAD:src/assets/data/<f>.json` into a temp dir, run the notebook, `cmp` each file.
 Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites.
 Use `df.loc[mask, 'col'] = x`.
+
+**The notes sheet is taken by position**:
+the notebook gives the bird with id N the `Native name` and the `Note` of row N of `wingspan-note-list.xlsx`,
+sheet `Birds`,
+and nothing sorts that sheet,
+so its rows have to stand in the order of the sorted birds (by set, then by name),
+each named as the card list names it,
+and a bird that is added to the card list needs its row put in at its place.
+The notebook stops at a row that does not carry its bird's name,
+and `test/note-sheet.test.mjs` holds the committed sheet and `master.json` to each other,
+because such a row gives its note to another bird with nothing looking wrong anywhere:
+five rows stood in an older order until December 2026,
+and Kea's appendix entry was shown on Kelp Gull's page.
 
 Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`.
 Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.

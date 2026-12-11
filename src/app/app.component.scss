@@ -48,7 +48,7 @@ app-display ~ * {
     .text {
         text-align: center;
         font-size: 16px;
-        font-family: Jost, sans-serif;
+        font-family: Jost, var(--script-face, sans-serif), sans-serif;
         line-height: 24px;
 
         a {
@@ -178,7 +178,7 @@ app-consent.floating {
     min-height: 60vh;
     padding: 24px 16px;
     text-align: center;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 16px;
     color: #333;
 

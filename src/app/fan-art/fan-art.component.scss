@@ -17,7 +17,7 @@ $picture: 220px;
 }
 
 .art {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 17px;
     font-weight: 300;
     line-height: 1.58;
@@ -28,7 +28,7 @@ $picture: 220px;
 // The page's own heading of a part.
 h2 {
     margin: 0 0 4px;
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 27px;
     font-weight: normal;
     line-height: 1.15;

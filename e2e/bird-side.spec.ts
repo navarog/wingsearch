@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
+import { PNG } from 'pngjs'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
 import { fromOwnServer } from './own-server'
@@ -1062,8 +1063,23 @@ test('a map whose lands come late shows its places meanwhile, and nothing moves 
 // skipped); scripts/bird-side/site-maps.py hands it the pictures taken here.
 
 /**
- * A picture of the map where it stands in the page: what lies inside the map's border, from the whole device
- * pixel nearest to where the box begins, as the build's own tool cuts it (build/tools/page_maps.mjs).
+ * A picture of the map where it stands in the page: what lies inside the map's border, from the map's first
+ * pixel as the browser paints it.
+ *
+ * The browser lays the page out in parts of a CSS pixel and paints a box from a whole one, the one nearest to
+ * where the box is laid out. On the tests' phone a CSS pixel is three of the device's, so a box is painted from
+ * a device row that is a multiple of three, and that is not always the device row nearest to where the box is
+ * laid out: a box laid out a third of a CSS pixel under a whole one is painted from the whole one, a device row
+ * above the nearest, and a box laid out two thirds under it from the next whole one, a row below the nearest.
+ * This picture was cut from the nearest device row until 11 Dec 2026. At two of three places a map can stand it
+ * then began a row after the map's first or a row before it, and the measure, which reckons every edge from the
+ * picture's first row, had the coast a row from where the picture has it. The measure passes over what lies
+ * within 2.55 device pixels of the coast, and one pixel of Kea's map, on the border of Otago, lies 2.58 from it:
+ * the coast's line reached that pixel in every picture that began a row late, which Kea's did once its page had
+ * an appendix entry above the part. (Read on pictures of the whole window, with the map moved through a CSS
+ * pixel by sixty-fourths.) So the picture is cut from the whole CSS pixel, and the rows above it are held to
+ * being the box's border: a browser that paints a box elsewhere is then seen here, and not as a wrong pixel on
+ * some map.
  */
 async function mapPicture(page: Page, folder: string, name: string) {
   const scale = await page.evaluate(() => devicePixelRatio)
@@ -1072,7 +1088,9 @@ async function mapPicture(page: Page, folder: string, name: string) {
     const box = svg.getBoundingClientRect()
     const style = getComputedStyle(svg) as unknown as Record<string, string>
     const [left, top] = [parseFloat(style.borderLeftWidth) || 0, parseFloat(style.borderTopWidth) || 0]
-    const inner = { x: box.x + left, y: box.y + top, width: box.width - 2 * left, height: box.height - 2 * top }
+    // Where the box is painted from: the whole CSS pixel nearest to where it is laid out.
+    const painted = { x: Math.floor(box.x + 0.5), y: Math.floor(box.y + 0.5) }
+    const inner = { x: painted.x + left, y: painted.y + top, width: box.width - 2 * left, height: box.height - 2 * top }
     const bar = document.querySelector('.card-page .page-bar').getBoundingClientRect().bottom
     return {
       width: inner.width,
@@ -1081,11 +1099,24 @@ async function mapPicture(page: Page, folder: string, name: string) {
         x: Math.floor(inner.x * scale + 0.5) / scale, y: Math.floor(inner.y * scale + 0.5) / scale,
         width: Math.floor(inner.width * scale + 0.5) / scale, height: Math.floor(inner.height * scale) / scale,
       },
+      // The box's upper border at the box's middle: one CSS pixel wide, from a CSS pixel above the border to the border's end.
+      border: {
+        colour: style.borderTopColor, rows: Math.round(top * scale),
+        above: { x: Math.floor(box.x + box.width / 2), y: painted.y - 1, width: 1, height: top + 1 },
+      },
       whole: box.top >= bar && box.bottom <= innerHeight && box.left >= 0 && box.right <= innerWidth,
     }
   }, scale)
   expect(map.whole, `${name}: the map is whole in the window`).toBe(true)
   await twoFrames(page)
+  // The picture begins where the map does: the device rows above it are the border's, as many as the border has, and
+  // the row above those is not the border's.
+  const strip = PNG.sync.read(await page.screenshot({ clip: map.border.above, scale: 'device' }))
+  const colourOf = (row: number) => `rgb(${[0, 1, 2].map(k => strip.data[row * strip.width * 4 + k]).join(', ')})`
+  const above = Array.from({ length: strip.height }, (_, row) => colourOf(row))
+  expect({ border: above.slice(-map.border.rows), before: above.at(-map.border.rows - 1) === map.border.colour },
+    `${name}: the rows above the picture are the border of the map's box, and the row above them is not`)
+    .toEqual({ border: Array.from({ length: map.border.rows }, () => map.border.colour), before: false })
   // In the device's own pixels: three to a CSS pixel on the phone these tests have.
   const shot = await page.screenshot({ clip: map.cut, scale: 'device' })
   expect(shot.readUInt32BE(16), `${name}: the picture is as wide as the map, in the device’s pixels`).toBe(Math.round(map.cut.width * scale))

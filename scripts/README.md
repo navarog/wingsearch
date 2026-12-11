@@ -2,7 +2,8 @@
 
 Everything here is a maintainer tool. None of it runs during `npm start`, `npm run
 build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/` and, from
-`fonts/`, three committed font files (the icon font and the two with Jost's Ukrainian letters),
+`fonts/`, five committed font files (the icon font, the two with Jost's Ukrainian letters, the
+font of the Japanese texts and the font of the languages' names),
 and those committed files are the only contract between this directory and the app. So a
 broken script here cannot break the site, and nothing here needs to be fast, hermetic, or
 free. The one exception is `images/index-extra-assets.sh`, which CI runs into a temp file to
@@ -31,7 +32,7 @@ app imports. This is the only path by which card data changes.
 | | |
 |---|---|
 | `wingspan-card-list.xlsx` | sheets `Birds`, `Hummingbirds`, `Goals` |
-| `wingspan-note-list.xlsx` | sheets `Bonus`, `Birds` (native names, notes), `Parameters` |
+| `wingspan-note-list.xlsx` | sheets `Bonus`, `Birds` (native names, notes), `Parameters`. `Birds` is taken **by position**: row N is the bird with id N, so its rows stand in the order of the sorted birds, and the notebook stops at a row that does not carry its bird's name |
 | `wingspan-bonuscard-list.xlsx` | **read by nothing.** Superseded by the `Bonus` sheet above; kept because it is the older source of record |
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json`, by running the two tools of [i18n/](i18n/) (below); it reads no workbook itself any more and needs `node` |
@@ -85,12 +86,22 @@ node scripts/i18n/build.mjs --check   # write nothing; fail where a file is not 
 | `memory.mjs` | the memory's format: the header, a line's fields and their order, the order of the lines |
 | `site.mjs` | what a language file holds, and which line of the memory each of its texts is |
 | `workbook.mjs` | reads a workbook's cells with Node alone (a workbook is a zip of XML) |
+| `sheets.mjs` | writes a workbook of every text of each language, for readers, into a built site (`<built site>/translations/<code>.xlsx`): a row a text, with its English text, who wrote it and a link to the form for a better translation. The last step of `npm run build-pages` and `npm run build-preview`; `--check` writes nothing and says which workbook of a folder is not the one made here; `--out <folder> [codes]` writes into another folder |
 
 They are plain Node with no package to install and make no request. The workbook is where a
 printed text is changed; the memory and the language file follow by `npm run i18n`, and all
 three are committed. `test/i18n-files.test.mjs` holds the three to each other in both
 directions, so a workbook changed without the tools being run, and a memory or a language file
 changed by hand, each fail `npm run test:data`.
+
+`sheets.mjs` is the one script of this directory that the site's build runs. The workbooks it
+makes are for readers and are in no commit; nothing reads one back, and `import.mjs` refuses one.
+`test/i18n-sheets.test.mjs` holds its rows to the built language files and to the lines of the
+memory the builder takes. It reads two records of other directories, `count/strings.json` and
+`plates/strings.json` (`BROUGHT`): a label that is, word for word, a translation one of them
+brings says so in its row's note, because the memory knows such a label only as the translators'
+own. A new record with a `translations` block is added to that list, and the test fails until it
+is.
 
 Every script of this directory that adds rows to the workbooks ends with
 `transform/run.py language-to-json`, which runs these two tools. **After a merge that leaves a
@@ -314,6 +325,18 @@ same pinned fontTools and brotli it gives the same two files byte for byte, and
 `test/fonts.test.mjs` compares the committed files with the SHA-256 their README rows carry.
 What each letter is made of, the licence's conditions and the two commands are in
 [src/assets/fonts/README.md](../src/assets/fonts/README.md).
+
+`script-subset.py` makes the font of a script that the site's text families do not hold, for the
+languages that `script-faces.json` names for it: today `noto-sans-jp-ja-wght.woff2`, Noto Sans JP
+with the characters of the site's Japanese texts, every kana a visitor types, and no others. `language-names.py` makes
+`site-language-names.woff2`, the few characters of the languages' own names that are in such a
+script, for the language picker. `script_faces.py` is what the two share. Both read the files of
+an npm package from a folder you give them and fetch nothing, draw nothing (each compares every
+glyph it wrote with the package's before it writes the file), and with the same pinned fontTools
+and brotli give the same file byte for byte; `--check` writes nothing. `test/fonts.test.mjs` says
+when a file has to be made again: a text has a character that its script's file lacks. The
+record's fields, the commands and what a new script's first language brings are in
+[src/assets/fonts/README.md](../src/assets/fonts/README.md), "The fonts of other scripts".
 
 ## [docs/](docs/) — the lines of the two guide files
 
