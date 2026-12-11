@@ -8,11 +8,11 @@
   <div class="fieldrow-in">
     <div class="perch" role="search" (keydown)="onKeyDown($event)">
       <span class="typed" appAnalyticsEvent="Main search">
-        <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search"
+        <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
           [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
-          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()" appCount="search-typed">
+          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()">
         @if (query.main) {
-          <button type="button" class="fieldbtn" appLabel="Clear the search" appCount="search-cleared"
+          <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
             (click)="query.main=''; onQueryChange(); mainInput.focus()">
             <mat-icon>close</mat-icon>
           </button>

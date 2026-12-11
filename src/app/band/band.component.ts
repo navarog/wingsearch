@@ -39,7 +39,7 @@ export class BandComponent {
 
   readonly name = SITE_NAME
   readonly logo = `url(${BAND_LOGO})`
-  readonly homeWords = phrase('{name}, unofficial fan site: all cards')
+  readonly homeWords = phrase('Wingsearch, unofficial fan site: all cards')
 
   /** Whether the page is the cards': every page the band is drawn on but the rules question page. */
   onCards(): boolean {
@@ -48,7 +48,7 @@ export class BandComponent {
 
   /** What a screen reader calls the link to the list: the site's name, what the site is and where the link leads. */
   homeName(): string {
-    return this.translate.transform(this.homeWords, { name: SITE_NAME })
+    return this.translate.transform(this.homeWords)
   }
 
   /** A text of the interface as a plain string, for a binding that takes one. */

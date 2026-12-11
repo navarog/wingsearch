@@ -32,8 +32,8 @@ import { enterPressesOnce } from '../held-enter'
 
 // How many cards the list holds, as the page's heading says it and as the button says it that
 // closes the filters and shows the list: a sentence for one card and one for any other number.
-const FOUND = { one: phrase('1 card'), many: phrase('{count} cards') }
-const SHOW = { one: phrase('Show 1 card'), many: phrase('Show {count} cards') }
+const FOUND = { one: phrase('1 card'), many: phrase('{n} cards') }
+const SHOW = { one: phrase('Show 1 card'), many: phrase('Show {n} cards') }
 
 // The names of the habitats' counts (stats.component.html): what a press on one is told by.
 const HABITAT_NAMES = {
@@ -213,7 +213,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
   }
 
   private manyCards(words: { one: string, many: string }, count: number): string {
-    return count === 1 ? this.words(words.one) : this.translate.transform(words.many, { count })
+    return count === 1 ? this.words(words.one) : this.translate.transform(words.many, { n: count })
   }
 
   // `display` is a text of the translators' sheet: the template hands it to the lookup.
