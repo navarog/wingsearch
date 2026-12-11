@@ -5175,7 +5175,7 @@
       "Common name": "Kea",
       "Power text": "Tarik 1 kartu bonus. Kamu boleh membuang sejumlah [wild] apa pun untuk menarik sejumlah kartu bonus tambahan yang sama. Simpan 1 dari kartu yang kamu tarik dan buang sisanya.",
       "Flavor text": "Nuri yang terancam punah ini pernah teramati membuat dan menggunakan alat.",
-      "Note": null,
+      "Note": "Pertama-tama, kamu menarik 1 kartu bonus, lalu memutuskan berapa banyak kartu tambahan yang ingin kamu tarik dan membuang makanan sesuai jumlah tersebut. Keputusan ini hanya boleh dibuat sekali.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5185,7 +5185,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "299": {
@@ -5193,15 +5194,14 @@
       "Common name": null,
       "Power text": "Buang sejumlah [wild] apa pun untuk menarik sejumlah [card] yang sama.",
       "Flavor text": "Nama Latin camar selatan ini merujuk pada para biarawan Dominikan, yang mengenakan jubah hitam dan putih.",
-      "Note": "Pertama-tama, kamu menarik 1 kartu bonus, lalu memutuskan berapa banyak kartu tambahan yang ingin kamu tarik dan membuang makanan sesuai jumlah tersebut. Keputusan ini hanya boleh dibuat sekali.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {

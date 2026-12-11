@@ -5544,24 +5544,6 @@
       "Common name": "Kea",
       "Power text": "Nosta 1 bonuskortti. Voit poistaa kuinka monta tahansa [wild] nostaaksesi yht\u00e4 monta ylim\u00e4\u00e4r\u00e4ist\u00e4 bonuskorttia. Pid\u00e4 1 nostamistasi korteista ja poista loput.",
       "Flavor text": "N\u00e4it\u00e4 uhanalaisia papukaijoja on havaittu valmistamassa ja k\u00e4ytt\u00e4m\u00e4ss\u00e4 ty\u00f6kaluja.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Etel\u00e4nselk\u00e4lokki",
-      "Power text": "Poista mik\u00e4 tahansa m\u00e4\u00e4r\u00e4 [wild] nostaaksesi yht\u00e4 monta [card].",
-      "Flavor text": "T\u00e4m\u00e4n etel\u00e4isen lokin latinankielinen nimi viittaa dominikaanimunkkeihin, jotka k\u00e4ytt\u00e4v\u00e4t mustavalkoisia kaapuja.",
       "Note": "Nostat ensin 1 bonuskortin, sitten p\u00e4\u00e4t\u00e4t, kuinka monta ylim\u00e4\u00e4r\u00e4ist\u00e4 korttia haluat nostaa, ja poistat vastaavan m\u00e4\u00e4r\u00e4n ruokaa. T\u00e4m\u00e4 on kertaluonteinen p\u00e4\u00e4t\u00f6s.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5574,6 +5556,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Etel\u00e4nselk\u00e4lokki",
+      "Power text": "Poista mik\u00e4 tahansa m\u00e4\u00e4r\u00e4 [wild] nostaaksesi yht\u00e4 monta [card].",
+      "Flavor text": "T\u00e4m\u00e4n etel\u00e4isen lokin latinankielinen nimi viittaa dominikaanimunkkeihin, jotka k\u00e4ytt\u00e4v\u00e4t mustavalkoisia kaapuja.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

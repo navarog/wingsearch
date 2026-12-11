@@ -5103,24 +5103,6 @@
       "Common name": "Kea",
       "Power text": "Trage 1 carte bonus. Po\u021bi decarta oric\u00e2te [wild] ca s\u0103 tragi at\u00e2tea c\u0103r\u021bi bonus suplimentare. P\u0103streaz\u0103 1 dintre c\u0103r\u021bile pe care le-ai tras \u0219i decarteaz\u0103 restul.",
       "Flavor text": "Ace\u0219ti papagali pe cale de dispari\u021bie au fost observa\u021bi fabric\u00e2nd \u0219i folosind unelte.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Pesc\u0103ru\u0219 sudic",
-      "Power text": "Decarteaz\u0103 oric\u00e2te [wild] pentru a trage tot at\u00e2tea [card].",
-      "Flavor text": "Numele latin al acestui pesc\u0103ru\u0219 sudic se refer\u0103 la c\u0103lug\u0103rii dominicani, care poart\u0103 robe negre \u0219i albe.",
       "Note": "Mai \u00eent\u00e2i tragi 1 carte bonus, apoi decizi c\u00e2te c\u0103r\u021bi suplimentare vrei s\u0103 tragi \u0219i decartezi cantitatea corespunz\u0103toare de hran\u0103. Aceasta este o decizie unic\u0103.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5133,6 +5115,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Pesc\u0103ru\u0219 sudic",
+      "Power text": "Decarteaz\u0103 oric\u00e2te [wild] pentru a trage tot at\u00e2tea [card].",
+      "Flavor text": "Numele latin al acestui pesc\u0103ru\u0219 sudic se refer\u0103 la c\u0103lug\u0103rii dominicani, care poart\u0103 robe negre \u0219i albe.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {

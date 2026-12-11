@@ -4795,7 +4795,7 @@
       "Common name": "Gaivota-meridional",
       "Power text": "Descarte qualquer quantidade de [wild] para comprar essa mesma quantidade de [card].",
       "Flavor text": "O nome latino desta gaivota-do-sul faz refer\u00eancia aos monges dominicanos, que usam t\u00fanicas pretas e brancas.",
-      "Note": "Primeiro voc\u00ea compra 1 carta b\u00f4nus, depois decide quantas cartas adicionais quer comprar e descarta a quantidade correspondente de comida. Esta \u00e9 uma decis\u00e3o \u00fanica.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4804,8 +4804,7 @@
         "Common name": "Wikidata"
       },
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "300": {
