@@ -1,10 +1,15 @@
 import { Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
 // with its cards and its source. It is a dialog over the list at /rulings, with the question in the
 // address. Every test also runs the guard in fixtures.ts, at 1280x800 and at 390x844.
+//
+// The page is behind one flag (src/app/store/rules-page.ts). These tests run while the site has
+// the page; without it they are skipped, and rules-page.spec.ts holds what the site does then.
+test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts): rules-page.spec.ts holds the site without it')
 
 // Bronzed Cowbird's first ruling, as its card's dialog shows it.
 const COWBIRD = {
