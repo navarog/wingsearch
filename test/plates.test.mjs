@@ -3964,6 +3964,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const front = read('README.md').match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
     assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
     assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], 'README.md')
+    // The same paragraph says on which days the files were fetched: the first and the last day of the fetch table.
+    // It said "from 4 to 9 December" while the table had rows of 10 December, because nothing held it.
+    const fetchedFrom = read('README.md').match(/were fetched from (\d+) to (\d+) December 2026,/)
+    assert.ok(fetchedFrom, 'README.md no longer says on which days the files were fetched')
+    const fetchedOn = table.map(row => row.log_time_utc.slice(0, 10)).sort()
+    assert.deepEqual(fetchedFrom.slice(1).map(day => `2026-12-${day.padStart(2, '0')}`), [fetchedOn[0], fetchedOn.at(-1)],
+        'README.md: the days on which the files were fetched are the first and the last day of scripts/plates/fetched.tsv')
 
     const megabytes = (ids.reduce((sum, id) => sum + fileOf(plates[id]).bytes, 0) / 1e6).toFixed(1)
     const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
