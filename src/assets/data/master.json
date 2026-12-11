@@ -21699,7 +21699,7 @@
     "Wildlife Gardener":"X",
     "id":626,
     "Native name":null,
-    "Note":null,
+    "Note":"While most other birds with \u201cfire\u201d in their name clearly qualify for the Photographer bonus card, the \u201cfirewood\u201d here does not count as a color.",
     "CardType":"Bird",
     "rulings":[
 
@@ -25200,7 +25200,7 @@
     "Wildlife Gardener":null,
     "id":633,
     "Native name":null,
-    "Note":"Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.",
+    "Note":"Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.<br><br>These are flightless birds, denoted by the * for their wingspan. For any bird power or bonus card with a wingspan-related condition, flightless birds function as wild cards (e.g., they always satisfy the conditions for wingspan-specific predator powers and bonuses considering ascending\/descending wingspan values).",
     "CardType":"Bird",
     "rulings":[
 
@@ -27559,7 +27559,7 @@
     "Wildlife Gardener":null,
     "id":637,
     "Native name":null,
-    "Note":null,
+    "Note":"Due to this bird actually having a horn, it qualifies for the Anatomist bonus card.",
     "CardType":"Bird",
     "rulings":[
 
@@ -51355,7 +51355,7 @@
     "Wildlife Gardener":null,
     "id":691,
     "Native name":null,
-    "Note":null,
+    "Note":"These are flightless birds, denoted by the * for their wingspan. For any bird power or bonus card with a wingspan-related condition, flightless birds function as wild cards (e.g., they always satisfy the conditions for wingspan-specific predator powers and bonuses considering ascending\/descending wingspan values).",
     "CardType":"Bird",
     "rulings":[
       {
@@ -54407,7 +54407,7 @@
     "Wildlife Gardener":null,
     "id":703,
     "Native name":null,
-    "Note":null,
+    "Note":"These are flightless birds, denoted by the * for their wingspan. For any bird power or bonus card with a wingspan-related condition, flightless birds function as wild cards (e.g., they always satisfy the conditions for wingspan-specific predator powers and bonuses considering ascending\/descending wingspan values).",
     "CardType":"Bird",
     "rulings":[
 

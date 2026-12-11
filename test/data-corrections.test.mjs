@@ -647,25 +647,29 @@ test('the French appendix entry about resetting the birdfeeder is on White-Backe
 })
 
 // The Americas expansion. Until December 2026 no bird of the box showed an appendix entry. Its
-// printed appendix (pp. 9 and 10) explains some of the box's birds, a cell for the birds it names
-// together, and each of those birds carries the words of its cell, as they were read in the print
-// in December 2026. No other printing was read. The print's two general paragraphs of p. 9, on the
-// powers at a round's end and at the game's end, stand on no card, and every other bird of the box
-// has no entry.
+// printed appendix (pp. 9 and 10) explains 18 of the box's birds in nine cells, a cell for the
+// birds it names together, and each of those birds carries the words of its cell, as they were
+// read in the print in December 2026. No other printing was read. The print's two general
+// paragraphs of p. 9, on the powers at a round's end and at the game's end, stand on no card, and
+// every other bird of the box has no entry.
 // - The birds named over one cell carry one text. A cell of at most 26 words stands here whole. A
 //   longer one is held by its count of words and of paragraphs, by its first and its last six
 //   words and by the SHA-256 of its text, not by a second copy of the passage. The paragraphs of a
 //   cell were read off the short lines of the print's text and are joined with <br>.
 // - A bird that is named over two cells carries both passages, in printed order, joined with
 //   <br><br>: Yellow-Headed Caracara the passage about a reset (p. 9) and then the passage of the
-//   birds that watch the birdfeeder (p. 10).
+//   birds that watch the birdfeeder (p. 10), and Greater Rhea the passage about adjacent birds
+//   (p. 9) and then the passage of the flightless birds (p. 10).
 // - Blue-Headed Parrot's cell has two symbols, between "both" and "and" and between "and" and "in".
 //   They are written as the seed and the fruit of the bird's own power, "If it has [seed] or [fruit]
 //   in its food cost", in the power's order: the words were taken from the power, and the symbols
 //   themselves were not looked at as pictures.
 // - The print's own spellings stand: "the bird feeder" in two words once, beside "birdfeeder", in
-//   the passage of the birds that watch the birdfeeder, and "the feeder" in the passage about a
-//   reset.
+//   the passage of the birds that watch the birdfeeder, "the feeder" in the passage about a
+//   reset, and a plain "*" in the passage of the flightless birds.
+// - Three cells explain no power, and the data agrees with each: Firewood-Gatherer does not count
+//   for the Photographer bonus card, Horned Guan counts for Anatomist, and the three flightless
+//   birds have "*" for a wingspan.
 // The cells, in printed order. `about` is this file's own word for a cell, for a test's name.
 const AMERICAS_APPENDIX = [
   { page: 9, about: 'a drawn card that costs both foods', birds: ['Blue-Headed Parrot'],
@@ -686,6 +690,22 @@ const AMERICAS_APPENDIX = [
     sha256: 'bd873c30aa62a8ae7a08d4d690ef01e12faa1a6507f694d685edaadaefafaa1c' },
   { page: 10, about: 'where the second bird is played', birds: ['Correndera Pipit', 'Red-Crested Cardinal', 'Ultramarine Grosbeak'],
     whole: 'The second bird that you play must go into a space that is a legal placement; you may not leave an empty space in the row.' },
+  { page: 10, about: 'the Photographer bonus card', birds: ['Firewood-Gatherer'],
+    whole: 'While most other birds with “fire” in their name clearly qualify for the Photographer bonus card, the “firewood” here does not count as a color.',
+    ground: () => assert.ok(!birdNamed('Firewood-Gatherer').Photographer,
+      'Firewood-Gatherer counts for the Photographer bonus card in the data, and its appendix entry says that it does not') },
+  { page: 10, about: 'the Anatomist bonus card', birds: ['Horned Guan'],
+    whole: 'Due to this bird actually having a horn, it qualifies for the Anatomist bonus card.',
+    ground: () => assert.ok(birdNamed('Horned Guan').Anatomist,
+      'Horned Guan does not count for the Anatomist bonus card in the data, and its appendix entry says that it does') },
+  { page: 10, about: 'the wingspan of flightless birds', birds: ['Greater Rhea', 'Titicaca Grebe', 'Western Rockhopper Penguin'],
+    words: 44, paragraphs: 1, begins: 'These are flightless birds, denoted by', ends: 'and bonuses considering ascending/descending wingspan values).',
+    sha256: '4c499284669e1734a02e8faf87de9361d6133594b4c808bf3289580a456c08b4',
+    ground: () => {
+      for (const name of ['Greater Rhea', 'Titicaca Grebe', 'Western Rockhopper Penguin']) {
+        assert.equal(birdNamed(name).Wingspan, '*', `${name} has a wingspan in the data, and its appendix entry says that it is flightless and has a * there`)
+      }
+    } },
 ]
 const americasBirds = [...new Set(AMERICAS_APPENDIX.flatMap(cell => cell.birds))]
 const americasCellsOf = name => AMERICAS_APPENDIX.filter(cell => cell.birds.includes(name))
@@ -735,9 +755,11 @@ for (const cell of AMERICAS_APPENDIX) {
 }
 
 test('a bird that the printed appendix of the Americas expansion names over two cells carries both passages, in printed order', () => {
-  assert.deepEqual(americasBirds.filter(name => americasCellsOf(name).length > 1).sort(), ['Yellow-Headed Caracara'])
+  assert.deepEqual(americasBirds.filter(name => americasCellsOf(name).length > 1).sort(), ['Greater Rhea', 'Yellow-Headed Caracara'])
   assert.equal(entryOf('Yellow-Headed Caracara'), `${entryOf('Ruddy Ground Dove')}<br><br>${entryOf('Plain Chachalaca')}`,
     'Yellow-Headed Caracara\'s entry is not Ruddy Ground Dove\'s (p. 9), an empty line, and then Plain Chachalaca\'s (p. 10)')
+  assert.equal(entryOf('Greater Rhea'), `${entryOf('Orinoco Goose')}<br><br>${entryOf('Titicaca Grebe')}`,
+    'Greater Rhea\'s entry is not Orinoco Goose\'s (p. 9), an empty line, and then Titicaca Grebe\'s (p. 10)')
 })
 
 test('no English card text has a raw line break (the app needs <br>)', () => {
