@@ -4935,24 +4935,6 @@
       "Common name": "Kea",
       "Power text": "1 bonus kart\u0131 \u00e7ek. \u0130stedi\u011fin say\u0131da [wild] \u0131skartaya \u00e7\u0131karabilirsin; bu say\u0131 kadar ek bonus kart\u0131 \u00e7ek. \u00c7ekti\u011fin kartlardan 1 tanesini tut, geri kalan\u0131n\u0131 \u0131skartaya \u00e7\u0131kar.",
       "Flavor text": "Nesli t\u00fckenmekte olan bu papa\u011fanlar\u0131n alet yapt\u0131\u011f\u0131 ve kulland\u0131\u011f\u0131 g\u00f6zlemlenmi\u015ftir.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Yosun mart\u0131s\u0131",
-      "Power text": "\u0130stedi\u011fin say\u0131da [wild] \u0131skartaya \u00e7\u0131kar, \u0131skartaya \u00e7\u0131kard\u0131\u011f\u0131n say\u0131 kadar [card] \u00e7ek.",
-      "Flavor text": "Bu g\u00fcney mart\u0131s\u0131n\u0131n Latince ad\u0131, siyah beyaz c\u00fcppeler giyen Dominiken ke\u015fi\u015flerine at\u0131fta bulunur.",
       "Note": "\u00d6nce 1 bonus kart\u0131 \u00e7ekersin, sonra ek olarak ka\u00e7 kart \u00e7ekmek istedi\u011fine karar verir ve buna kar\u015f\u0131l\u0131k gelen miktarda yiyece\u011fi \u0131skartaya \u00e7\u0131kar\u0131rs\u0131n. Bu, tek seferlik bir karard\u0131r.",
       "Anatomist": null,
       "Cartographer": null,
@@ -4965,6 +4947,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Yosun mart\u0131s\u0131",
+      "Power text": "\u0130stedi\u011fin say\u0131da [wild] \u0131skartaya \u00e7\u0131kar, \u0131skartaya \u00e7\u0131kard\u0131\u011f\u0131n say\u0131 kadar [card] \u00e7ek.",
+      "Flavor text": "Bu g\u00fcney mart\u0131s\u0131n\u0131n Latince ad\u0131, siyah beyaz c\u00fcppeler giyen Dominiken ke\u015fi\u015flerine at\u0131fta bulunur.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {
