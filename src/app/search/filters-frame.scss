@@ -18,6 +18,13 @@
     scroll-padding-top: calc(var(--ws-field-h) + var(--ws-s3));
 }
 
+// The same at the other end while the filters are open: their foot stays at the window's lower
+// edge in a window where they stand in the list's place, and a control that is brought into view
+// stops above it. (Beside the list the filters scroll by themselves and keep that room themselves.)
+::ng-deep html:has(app-search .lay.is-open) {
+    scroll-padding-bottom: 72px;
+}
+
 // ---- The search row ----
 
 .band-end {
@@ -93,7 +100,7 @@
     max-height: none;
     padding: 0;
     border: 0;
-    border-radius: 50%;
+    border-radius: var(--ws-r-pill);
     background: none;
     color: var(--ws-band-edge);
     cursor: pointer;
@@ -196,9 +203,9 @@
     }
 
     mat-icon {
-        width: 20px;
-        height: 20px;
-        font-size: 20px;
+        width: 1em;
+        height: 1em;
+        font-size: var(--ws-t-lead);
     }
 }
 
@@ -258,7 +265,8 @@
     margin: 0 -14px;
     padding: var(--ws-s2) 14px;
     border-top: 2px solid var(--ws-edge);
-    border-radius: 0 0 18px 18px;
+    // The frame's corner, inside the frame's edge.
+    border-radius: 0 0 calc(var(--ws-r-panel) - 2px) calc(var(--ws-r-panel) - 2px);
     background: var(--ws-surface);
 
     .btn {
@@ -338,6 +346,8 @@
         overflow-y: auto;
         overscroll-behavior: contain;
         scrollbar-width: thin;
+        // A control of the form that is brought into view stops above the foot, which stays.
+        scroll-padding-bottom: 72px;
     }
 
     // The list is beside the filters and needs no button to be shown.

@@ -1,6 +1,7 @@
 import { test as base, expect, Page, Request } from '@playwright/test'
 import { lateContexts } from './late-page'
 import { ownServerAnswered, watchOwnServer } from './own-server'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // Every site ships a Google Analytics tag with the real property id, and a local build would
 // send real hits. Every context blocks these hosts, and every test fails if a request to one
@@ -206,6 +207,14 @@ export async function openFilters(page: Page) {
   await expect(button).toHaveAttribute('aria-expanded', 'true')
   await expect(filtersFrame(page)).toBeVisible()
   await drawn(page)
+}
+
+/**
+ * Brings the list back into sight: where the open filters stand in the list's place, which is in a
+ * window narrower than 1080px, they are closed. Beside the list they stay as they are.
+ */
+export async function showList(page: Page) {
+  if ((page.viewportSize()?.width ?? 0) < FILTERS_BESIDE && await filtersOpen(page)) await closeFilters(page)
 }
 
 /** Closes the filters, the way `openFilters` opens them. */
