@@ -1,0 +1,48 @@
+{
+ "bird": "Thinocorus rumicivorus",
+ "fills": [
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Western Peru",
+   "fact": "map1"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "map2"
+  },
+  {
+   "area": "CHL",
+   "kind": "lives",
+   "words": "Chili",
+   "fact": "map3"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "map4",
+   "why": "“These birds inhabit Patagonia, migrating north to the pampas in winter”",
+   "why_fact": "map4w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Patagonia",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "migrating north to the pampas in winter",
+   "why": "a direction (“north to”) and plains; no area of the map’s set is named for the pampas",
+   "fact": "nd2"
+  },
+  {
+   "words": "In the valley of Rio Negro",
+   "why": "the valley of a river, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

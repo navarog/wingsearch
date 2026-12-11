@@ -1,0 +1,987 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small cuckoo builds no nest of its own. It lays its eggs in the nests of other birds, mainly fairy-wrens, and uses them to raise its young.",
+   "key_sha256": "e963ec42e6e6bf381f93cb222cdd71ad2efc8b6beb8d074f76b9940c5cd73848",
+   "note": "Matches \"does not build […]\" and \"parasitizes fairy-wrens […]\"; \"small cuckoo\" is also in the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Parasitism/p1/s1",
+    "wp:Diet_and_behaviour/p2/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two main hosts are the splendid fairy-wren and the superb fairy-wren. In certain places it may also use other small birds, scrub-wrens, warblers and thornbills among them.",
+   "key_sha256": "b022809def8f09afef0eed61218c58f8b90589d189b8336e27d6bab0de507b6f",
+   "note": "Matches \"the two main […]\", and the hedges \"may also parasitise […]\" and \"in certain locations\" are kept.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its egg hatches within: 12 days",
+   "key_sha256": "8168c452f01f0b3a0498eca21282d66f7e8fff52d325601e73babea63da70b8e",
+   "note": "Matches \"hatches within 12 […]\".",
+   "rests_on": [
+    "wp:Parasitism/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "ahead",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before the host’s egg: 2 days",
+   "key_sha256": "31c5cab640dcc5af856d281cb3936503e415637bc00f428e58e8c223e5842663",
+   "note": "Matches \"2 days before […]\".",
+   "rests_on": [
+    "wp:Parasitism/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "eject",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "After hatching, it throws out the other eggs within: 2 days",
+   "key_sha256": "77c32a67e07ed42c24d3f2e7a3aee813a899fcc72d59453a93ff5f5424e322a2",
+   "note": "Matches \"ejecting other eggs […]\".",
+   "rests_on": [
+    "wp:Parasitism/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With the other eggs gone, the young cuckoo is the only chick in the nest. As it grows, the host parent feeds it, and possibly the host’s group does too.",
+   "key_sha256": "e726d0438a8cb80b7451da2e5a3152ebd2b3651770ebabf39abefec4a87c37e4",
+   "note": "Matches \"leaving the cuckoo […]\" and \"fed by the […]\"; the hedge \"possibly\" is kept.",
+   "rests_on": [
+    "wp:Parasitism/p4/s1",
+    "wp:Parasitism/p4/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, on average: 22 g",
+   "key_sha256": "8f0a07efd49f4d954b7195dd4cefc963e1d4a35395d1ab45ff1733ef67a99101",
+   "note": "Matches \"Its size averages […]\"; the figure is a weight, as the unit shows.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back shines green and bronze. Brown bars run from its neck to its tail, but they are not complete.",
+   "key_sha256": "246dd6869365344164fe743c66920d04b941751a8fb4ffd05de4664bb2f3f288",
+   "note": "Matches \"green and bronze […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brown eye stripe and a white eyebrow set it apart from the other bronze cuckoos.",
+   "key_sha256": "a9a8d0d1958a1f36ae1fb6250bf1fcea529de30c63f23d85ee9c9c3794c5b038",
+   "note": "Matches \"distinguished from other […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book compares this bird with a stout-billed bronze cuckoo of about the same size. This one, it says:",
+   "key_sha256": "2665266eae87e3a9148b33615c3cff15d48a895daddef950af648c01b7c45c1c",
+   "note": "Gould's 1865 Handbook says \"The other species is about the same size, but has a narrower bill\", and it identifies the narrow-billed bird as C. basalis and the stout-billed one as C. plagosus. So the book does compare this bird with a stout-billed bronze cuckoo of about the same size, and the source and year are right.",
+   "rests_on": [
+    "size1",
+    "name5",
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "bk2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1865 book, three tail feathers on each side are rufous chestnut at the base. Its writer presumed this colour shows very plainly when the bird flies, or sits with its tail spread.",
+   "key_sha256": "4d311e0dbc796c40ce62dbef7265cd9d2fc0b46487b98f2448ec38a1130ab74d",
+   "note": "Gould 1865 says 'the basal portion of the next three feathers on each side rufous-chestnut, which colour must, I presume, show very conspicuously when the bird is flying, or when sitting on a tree with its tail spread'. Page 627 says the same: 'the three rest on each side rufous chestnut at the base'.",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite country is open woodland on the drier side, away from forests.",
+   "key_sha256": "cc7f71dc697da6da49394ee3c4d7b1cbc0f07ca21244f51c8e1f0607facc807f",
+   "note": "The ground says 'preferring the drier […]'. 'Favourite' is a plainer word for 'preferring'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata lists four kinds of country for it: savanna, shrubland, desert and salt marsh.",
+   "key_sha256": "9e61d5761526b6b076e577e0778d9398930e0fcff3201d450f361789387f2ac0",
+   "note": "Wikidata gives four habitat statements: savanna, shrubland, desert and salt marsh.",
+   "rests_on": [
+    "wd:P2974:1",
+    "wd:P2974:2",
+    "wd:P2974:3",
+    "wd:P2974:4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food. It takes small ones from leaves and branches, and catches some in the air.",
+   "key_sha256": "2782d074120cf4ec8b9b7e60b9924bd9d4655dc98c952bb2d950fe21aef68099",
+   "note": "The grounds say 'The main diet ... is insects' and 'Small insects are […]'.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1",
+    "wp:Diet_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season these cuckoos feed one another, as part of their courtship.",
+   "key_sha256": "26024c2af1ecfa94bd055d1da0724b4315513218b95b2ea9451d392c3f5b888c",
+   "note": "The ground says 'in breeding season […]'.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays just one egg in a nest. Each time, she takes out one of the host’s eggs, and hers takes its place.",
+   "key_sha256": "f913d43f635405b14d80d4079bd3d552d0ac7502ab187e8ff0867e5849314bbe",
+   "note": "The ground says 'removes one egg […]'.",
+   "rests_on": [
+    "wp:Parasitism/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a bird of its size, its egg is small.",
+   "key_sha256": "1dbbef55dc26337ddcd3b4614a3e8f03cae9d445647001f0858ab04b49aadbb4",
+   "note": "The ground says 'The egg ... is small for […]', where 'its' refers to the cuckoo. The line reads it that way.",
+   "rests_on": [
+    "wp:Parasitism/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her egg mimics a fairy-wren’s or a thornbill’s: longish and pinkish-white, with red-brown speckles.",
+   "key_sha256": "7b39e0dd057cad183a160e0fec8d2a6c67f828166beb5bcf4383076fef6ff6be",
+   "note": "The ground says 'lay one to […]'.",
+   "rests_on": [
+    "wp:Parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "eggs2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is hard to tell from the host’s eggs, but for being slightly longer and glossier.",
+   "key_sha256": "e911e30c8e975006e4548425a2707f7895912327683137b79c9109bcf770cb75",
+   "note": "The ground says 'hard to distinguish […]'.",
+   "rests_on": [
+    "wp:Parasitism/p3/s5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fairy-wrens build oval nests with a dome, and it can be dark inside. That makes it harder for a fairy-wren to tell which egg is its own.",
+   "key_sha256": "e69c60f485cc1d92740f73df604550a82cf34903f1b3d4b4825657960dac471a",
+   "note": "The ground says 'Fairy-wrens make […]'. The line keeps the hedge 'can be'.",
+   "rests_on": [
+    "wp:Parasitism/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Superb fairy-wrens generally do not throw the cuckoo’s egg out.",
+   "key_sha256": "bd2f99ca3fdd4d4fccda45aa5567dee856213486c02906bb1b51af4c3b2ae3e1",
+   "note": "\"Generally, the superb […]\": the hedge \"generally\" is kept. Not rejecting the egg covers not throwing it out.",
+   "rests_on": [
+    "wp:Parasitism/p3/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nestbk",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book left it to others to find out whether the eggs of the two little bronze cuckoos differ. He wrote:",
+   "key_sha256": "5c10a81fa152b9bb037658235c10418eabdc61df181d0bbaf95212eb5b00ca44",
+   "note": "Gould's 1865 Handbook leaves \"to the rising ornithologists of Australia\" the question \"whether there be any differences in the eggs of the two birds\". The second ground names them \"little Bronze Cuckoos\" of two species.",
+   "rests_on": [
+    "nest1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male and a female form a pair, in the same territories as their hosts. The pairs are short-lived: a female stays in the territory only a few weeks.",
+   "key_sha256": "6e26aa37b43fa297145c86f5848b8ec91f0c0b84336dc19545639c83919fb51e",
+   "note": "\"known to form […]\": the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her place is then taken by another female, who may pair up with the same male.",
+   "key_sha256": "97abbad964a7e2222ec47c3d79b9c12909308003333cff7f005e2d4df655f028",
+   "note": "\"as another female […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is thought to pick her host by imprinting: she remembers which kind of bird raised her, and in the end has that kind raise her own brood.",
+   "key_sha256": "bdb2b986c0e552d01ec9595161cabe2995a1e447da09182cec7670c5da60bebd",
+   "note": "\"it is thought […]\": the hedge is kept.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "beh5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female may choose a breeding place where hosts live close together, which gives her more chances to get an egg into a nest.",
+   "key_sha256": "a20d47bc94782c5ff7dd2ab8e8f867c273465e4cc118f9c7c04bb815f2e6b695",
+   "note": "\"may choose a […]\": the hedge \"may\" is kept and the plainer wording is faithful.",
+   "rests_on": [
+    "wp:Parasitism/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “southern portion of Australia”, where both little bronze cuckoos come in summer, the whole mainland is filled. “About this map” lists what the book names and the map does not draw for it.",
+   "key_sha256": "a03ceb60bc3595d9db2230453663340b055944284f5a05dcb2e28aa1b9786e1d",
+   "note": "The book names \"the southern portion of Australia\" where the \"little Bronze Cuckoos ... annually visit them in summer\", and the legend fills Australia (main part). That this is only part of the area is no fault under the rule. The items listed as not drawn (Moreton Bay, Tasmania, Javan) match the map text.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a native of South East Asia and of Australia, found in Indonesia, Malaysia, Papua New Guinea and the south of Thailand.",
+   "key_sha256": "0a9da8aa3e462835f84c71ef55b4f59d2babd15d18b4a276373717267a593bf3",
+   "note": "\"native to Australia […]\": the line matches.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a nomad: to breed and to find food, it moves from one region of Australia to another.",
+   "key_sha256": "f925846d2f2752d015317166cbf4569088f1fc2b26cbfc88125a4a9faeffc1f1",
+   "note": "\"they are nomadic […]\": the line matches.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand recorded its first known specimen in 2024.",
+   "key_sha256": "a9833271beb3e8d5c11f40106bef35f8cc63549d5f692dfc1727c737dde2a135",
+   "note": "\"In 2024, the […]\": the line matches.",
+   "rests_on": [
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has both little bronze cuckoos visit the south of Australia every summer. Its writer had specimens of this one from South Australia and Moreton Bay, and believed, without being certain, that it was the common bronze cuckoo of Tasmania.",
+   "key_sha256": "21d5a1e19e51bb39eb2a6b9fbbe232e393e5b096f444bdc90ff8da816a6e42ab",
+   "note": "Gould 1865: the little Bronze Cuckoos 'which annually visit them in summer' in the southern portion of Australia 'are of two distinct species'. He has specimens 'from South Australia and Moreton Bay' and believes it is 'the Common Bronze Cuckoo of Tasmania, but of this I am not certain'.",
+   "rests_on": [
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All across Australia it is a common bird.",
+   "key_sha256": "de277e64acb1468426843b3f590a1717423a21636bd199cb4de3305e45242fea",
+   "note": "'is common throughout Australia'; the line leaves out the habitat preference, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female can lay her egg in less than 6 seconds.",
+   "key_sha256": "8dff8e1545e78b2160869da8b4cd5f1bf03b10629faa6e5e1a9298eaaa000cfb",
+   "note": "'it is able […]'; the ability wording is kept as 'can', and only the female lays.",
+   "rests_on": [
+    "wp:Parasitism/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it happens in the morning, when the host has just laid an egg of its own.",
+   "key_sha256": "2216fdab6ed0a35cd7e963924b82a4aec0b97a763a35c6dfd21e9d70d1a3ce05",
+   "note": "'typically in the […]'; the hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Parasitism/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A new cuckoo chick throws out the host’s eggs, so it never gets to learn the begging call of its host. Even so, the nestlings can make their main host’s calls.",
+   "key_sha256": "1821810ff446a071ad1cfe4bb4c199850ce24c98b28a2723a438e1ab12ab2eef",
+   "note": "'As newly hatched […]'. The line keeps 'can', and 'main host' renders 'primary host'.",
+   "rests_on": [
+    "wp:Parasitism/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cuckoo and host are in an “arms race”: each one keeps adapting to the other.",
+   "key_sha256": "268b9cb848b6117baff0d1fed71cf579b2c499f4072ca3757126373ee510ebf7",
+   "note": "'Counter-adaptations have […]\"'.",
+   "rests_on": [
+    "wp:Coevolutionary_arms_race/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it the Narrow-billed Bronze Cuckoo; its scientific name in that book is Lamprococcyx basalis.",
+   "key_sha256": "93994f5c11163fdc25a5e1bc709ae43fd09f933d34d3bb39c022a1338311ad29",
+   "note": "Gould 1865 p. 626: 'LAMPROCOCCYX BASALIS. Narrow-billed Bronze Cuckoo.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a careful examination, the writer of that 1865 book concluded that this narrow-billed bird was the same as a species of Java which Horsfield had named C. basalis.",
+   "key_sha256": "5262e861b4278f92490c52fde565228c769adb79ea3fdcc57a78d806e23789e8",
+   "note": "'After a careful examination I have come to the conclusion that ... the narrow-billed one is identical with the Javan species to which Horsfield gave the appellation of C. basalis'.",
+   "rests_on": [
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Horsfield's bronze cuckoo”, the revision of 12 October 2026: no sentence, list, caption or box gives one. Wikidata, item Q28108874 (revision 2568211762): no wingspan among the statements read. Gould, 1865, vol. 1, pp. 626–627, the passages of the bird’s account: none.",
+   "key_sha256": "80e050018a003332e0862ad8a32fc9ca6ff14a1c2b685b0fda28369db4020354",
+   "note": "No wingspan stands in any sentence, list, caption or box of the article. Wikidata has no P2050 statement, and the Gould passages give no wingspan."
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how many eggs make a clutch. Wikipedia’s article has the female lay one egg in each nest, and gives no number of eggs for a clutch or a season. Read for it: Wikipedia, “Horsfield's bronze cuckoo”, the revision of 12 October 2026: its sentences under “Parasitism” speak of one egg laid in a nest and of one host egg removed; no sentence, list, caption or box gives a clutch. Wikidata, item Q28108874 (revision 2568211762): nothing on eggs among the statements read. Gould, 1865, vol. 1, pp. 626–627, the passages of the bird’s account: no number of eggs.",
+   "key_sha256": "7a999e22360a8579b39fb8e2732414e86d130fbac1852d58e97857fb42864330",
+   "note": "Parasitism/p2/s4 says 'only laying one […]', and no part of the article gives a clutch or season number. Wikidata has no P7725 or egg statement, and the Gould passages give no number of eggs."
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Horsfield's bronze cuckoo”, the revision of 12 October 2026: no sentence speaks of either; one calls the bird common, and the box gives a status and no more. Wikidata, item Q28108874 (revision 2568211762): the status and four habitats, nothing on either. Gould, 1865, vol. 1, pp. 626–627, the passages of the bird’s account: nothing on either.",
+   "key_sha256": "ee881eac73b7b9784ef39f0674d2aed9147fdb26b2c2828167c93cac18045f7d",
+   "note": "No sentence, list, caption or box row of the article names a threat or a rise or fall in numbers. It says only \"common throughout Australia\" and the box gives \"Least Concern (IUCN 3.1)\". Wikidata has one status and four habitats, and the Gould passages say nothing of either."
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "3dc895b175e0cc610d25200fdd1275baf31c18378148873d26df391f619a6c6c",
+   "note": "The picture under \"insects\" is described as \"a scarab beetle ... wings spread\" and judged a \"stand-in\". Wikipedia's words are \"The main diet ... is insects\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Moreton Bay”, and the map does not draw it: a bay, not a land; no area of the map’s set has that name.",
+   "key_sha256": "1a995411ae51fdf001196a64c823f59c1bffd3829f1de818b5773bc3d2c0a15f",
+   "note": "The book's words are \"specimens of this species from South Australia and Moreton Bay\". Moreton Bay is a bay, and a sea or bay is not a ground for filling.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is the Common Bronze Cuckoo of Tasmania, but of this I am not certain”, and the map does not draw it: a belief of the book’s writer, who says himself that he is not certain of it.",
+   "key_sha256": "96687320cba0b96300727f289d3692cc3e51dd3aaa89479479b470767c3907f7",
+   "note": "The book says \"I believe I may state that it is the Common Bronze Cuckoo of Tasmania, but of this I am not certain\". That is a hedged belief of the writer, as the line says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “identical with the Javan species”, and the map does not draw it: Java is named only for the bird that Horsfield named, in a sentence about which name belongs to which bird; and no single area of the map’s set has the island’s name.",
+   "key_sha256": "70f1bfd06cffdac96d206124b5564f80812e00cd61d8f70a874641178f98d608",
+   "note": "\"identical with the Javan species to which Horsfield gave the appellation of C. basalis\" is indeed about naming, not a place of the bird. But the claim that no area of the map's set has the island's name cannot be checked: the set is not among the grounds.",
+   "rests_on": [
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The mainland of Australia is filled from a book of 1865 that speaks of the south of the land; the whole of Australia, which adds Tasmania, and four more lands for sentences of Wikipedia’s. Thailand is filled whole, though the first line below names only its south, and South East Asia only in the lands that line lists. Not filled: New Zealand (one specimen, in 2024) and Moreton Bay, a bay. Java, named under Its names, lies inside Indonesia.",
+   "key_sha256": "7289f14d69ae8985919e07510a78c306d6130628032153e5f5feabc4121341e3",
+   "note": "Most of the line matches the map's legend: the book's \"southern portion of Australia\", Wikipedia's \"southern Thailand\", New Zealand's \"first known specimen\" in 2024, and Moreton Bay. But that Java lies inside Indonesia, that Australia adds Tasmania, and that Java is named \"under Its names\" are not shown by the grounds. The book-filled South Australia is also left unmentioned.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range3",
+    "range3",
+    "name5",
+    "wp:lead/p1/s4",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2",
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern portion of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31a5d30118789ef7fe4a9e9e381bb8ae77b76f2e19fcf843f0059c39e72bde50",
+   "note": "The book says the little Bronze Cuckoos \"annually visit\" residents \"in the southern portion of Australia\" and are of two species, one of them this bird. It names Australia as a place where the bird is found; that it means only the south is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “this species from South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "645865fecdf021ed8d2268afb4d40f246466675edbd9d567ffa5bd66e5072322",
+   "note": "The book says \"I have specimens of this species from South Australia\". It names the area and says the bird was found there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b40ee9e479d6cd8f946e9bb32427e907f010cf7c84e039091af25df4dd47ca1b",
+   "note": "The sentence reads \"is common throughout Australia\". It names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8349f13fb18d7d8ee8ee5a69596fa26082975c19a97859381b0707f7ca213648",
+   "note": "The sentence reads \"native to Australia […]\". It names Indonesia as a place of the bird.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c38449c8986d37917b210c2015ff9b8d07cd35a238c83c9e813ac8abf5483c02",
+   "note": "The sentence says the species is […] and \"found in Indonesia […]\", with no hedge. That carries \"Lives\" for Papua New Guinea.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0df000f683e92909ff14d71c773862a54a3ccdf099aecda8c910aa7a751e6f24",
+   "note": "The same sentence says it is \"found in ... Malaysia\" as a native land, with no hedge. That carries \"Lives\" for Malaysia.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3e70ee1631344d69a991a0d03f9ee65d349fb9d4f490479747b9634ae701198a",
+   "note": "The sentence says only \"southern Thailand\", but the map fills the whole of Thailand. The part-for-whole allowance is given for book words, so it is unclear that this Wikipedia sentence carries a fill of the whole land.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cuckoo raised by other birds",
+   "key_sha256": "1ea909f174d0a2326e3c6ef91441ea0d1aec75bf24f747cad2a6d59c94313fbb",
+   "note": "The grounds say it is a brood parasite that \"does not build […]\" and uses hosts \"to raise their young\". The young cuckoo \"will be fed […]\", which carries \"raised by other birds\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Parasitism/p1/s1",
+    "wp:Diet_and_behaviour/p2/s2",
+    "wp:Taxonomy/p1/s1",
+    "wp:Diet_and_behaviour/p2/s3",
+    "wp:Parasitism/p4/s1",
+    "wp:Parasitism/p4/s1",
+    "wp:Parasitism/p4/s1",
+    "wp:Parasitism/p4/s1",
+    "wp:Parasitism/p4/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "12842ad16690c358a0ca3e2f6aa640da648def1fac8485359e02e55f9027c607",
+   "note": "What stands under the title is size (\"averages 22 g\") and appearance (the green and bronze back, the barring, the eyebrow and eye stripe, the 1865 book's comparison). The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "size1",
+    "name5",
+    "range1",
+    "H:s",
+    "size1",
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "These words only introduce what the card prints, \"nest: none\". They claim nothing of their own.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in other birds’ nests",
+   "key_sha256": "c3001b607883c342f44593f263ea1a3385fc6015225eef7c0b2b287a1509390c",
+   "note": "What follows is about the cuckoo laying \"one egg […]\" in host nests, and about egg mimicry and hosts' rejection. The title matches that and claims no more.",
+   "rests_on": [
+    "wp:Parasitism/p2/s4",
+    "wp:Parasitism/p2/s1",
+    "wp:Parasitism/p1/s2",
+    "wp:Parasitism/p3/s5",
+    "wp:Parasitism/p3/s4",
+    "wp:Parasitism/p3/s3",
+    "nest1",
+    "range1",
+    "nest1",
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "bk2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1865 book has three tail feathers on each side rufous chestnut at the base, a colour its writer presumed must show very plainly when the bird flies.",
+   "key_sha256": "65672734faa8ad06ad4bcbf799283e663927cb306d85d75e9bf38c220219574b",
+   "note": "Matches \"the basal portion of the next three feathers on each side rufous-chestnut, which colour must, I presume, show very conspicuously when the bird is flying\". Leaving out the clause about the bird sitting with its tail spread is an omission, not a fault.",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “southern portion of Australia”, where both little bronze cuckoos come in summer, the whole mainland is filled. “About this map” lists what the book names and the map does not draw for it.",
+   "key_sha256": "9437e0a51bb310cd56e19529bf3d1e10d56c840c9e6868c5b5ebe12b5dffa1a9",
+   "note": "\"the little Bronze Cuckoos which annually visit them in summer ... are of two distinct species\" carries \"both come in summer\". The map fills Australia (main part), and its list of names not drawn holds Moreton Bay, Tasmania and the Javan species.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “identical with the Javan species”, and the map does not draw it: the sentence is about which name belongs to which bird: it names Java as the home of the bird that Horsfield named, not as a place where the book’s writer found this one.",
+   "key_sha256": "c12ec8f2dc7d091134d3616c9039acf57d00c3e1ef3cb76c1c6ebb0bd6a143b3",
+   "note": "\"identical with the Javan species to which Horsfield gave the appellation of C. basalis\" settles which name belongs to which bird. It does not say the book's writer found this bird in Java.",
+   "rests_on": [
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "From a book of 1865: the mainland of Australia, for its words on the south of the land, and South Australia, for its specimens; not Tasmania, of which its writer was not certain. From sentences of Wikipedia’s: the whole of Australia and three more lands. Thailand is left plain: the first line below names only its south. Also not filled: South East Asia as a whole, New Zealand (one specimen, in 2024) and Moreton Bay, a bay. Java, which the book names only for the bird Horsfield named, has no fill of its own.",
+   "key_sha256": "312cf7fce30df62040358ad61eec2e26699574c2a952b4bc4bbe357dd566e522",
+   "note": "Most parts match the grounds: \"southern Thailand\", the uncertain Tasmania, and Indonesia, Papua New Guinea and Malaysia as the three more lands. But the grounds say only \"the first known […]\" in 2024, and \"one specimen\" can be read as saying there was only one.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range3",
+    "range3",
+    "name5",
+    "wp:lead/p1/s4",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2",
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fd3050c8d1582a1a5e1e4c6540f68717d81c0690fa3dd17425eeecc5800df965",
+   "note": "The title stands over the 22 g average size and the plumage descriptions (green and bronze back, barring, eye stripe, bill, head and tail colours). It claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "size1",
+    "name5",
+    "range1",
+    "H:s",
+    "size1",
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "From a book of 1865: the mainland of Australia, for its words on the south of the land, and South Australia, for its specimens; not Tasmania, of which its writer was not certain. From sentences of Wikipedia’s: the whole of Australia and three more lands. Thailand is left plain: the first line below names only its south. Also not filled: South East Asia as a whole, New Zealand (its first known specimen, in 2024) and Moreton Bay, a bay. Java, which the book names only for the bird Horsfield named, has no fill of its own.",
+   "key_sha256": "b8f38887f02abf3c025829ac46297e859172db064bddd4cf735b7e255cb7b9b4",
+   "note": "The book's 'southern portion of Australia', its 'specimens of this species from South Australia' and Tasmania's 'but of this I am not certain' carry the first part. The Wikipedia lines 'common throughout Australia' and 'found in Indonesia […]' match the map's Australia plus three lands and the plain Thailand. New Zealand's 'first known specimen ... in 2024', Moreton Bay's name and the 'Javan species to which Horsfield gave the appellation of C. basalis' bear out the rest.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range3",
+    "range3",
+    "name5",
+    "wp:lead/p1/s4",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2",
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "For the book’s “southern portion of Australia”, where both little bronze cuckoos come in summer, the whole mainland is filled. “About this map” lists what the book names and the map does not draw for it.",
+   "key_sha256": "21519bc7ee97d62470d1f31ce6f613b8160fc074494e215a43aa9081035087b7",
+   "note": "Gould writes of \"the little Bronze Cuckoos which annually visit them in summer\" in \"the southern portion of Australia\", which are \"two distinct species\". The legend fills \"Australia (main part)\" for those words, and \"Named in the book, not drawn\" lists Moreton Bay, Tasmania and the Javan species, as the line says.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "From a book of 1865: the mainland of Australia, for its words on the south of the land, and South Australia, for its specimens; not Tasmania, of which its writer was not certain. From sentences of Wikipedia’s: the whole of Australia and three more lands. Thailand is left plain: the first line below names only its south. Also not filled: South East Asia as a whole, New Zealand (its first known specimen, in 2024) and Moreton Bay, a bay. Java, which the book names only for the bird Horsfield named, has no fill of its own.",
+   "key_sha256": "32512f394cb1c81902fff91af9c785e96a1feded479df102a81d94787c3aa814",
+   "note": "The map fills Australia (main part) and South Australia from the book, and Australia, Papua New Guinea, Indonesia and Malaysia (the whole of Australia and three more lands) from Wikipedia. It leaves Tasmania (\"but of this I am not certain\"), Moreton Bay and the Javan species undrawn. Wikipedia names only \"southern Thailand\", and \"In 2024, the […]\" matches the line.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range3",
+    "range3",
+    "name5",
+    "wp:lead/p1/s4",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2",
+    "range1",
+    "range3",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "bk2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The 1865 book says that three tail feathers on each side are rufous chestnut at the base. Its writer presumed that this colour shows very plainly when the bird flies.",
+   "key_sha256": "0c3d069df1b7c6963456a739a746f63425d863db6cb87d80842ae86dedb3e416",
+   "note": "The book says \"the basal portion of the next three feathers on each side rufous-chestnut, which colour must, I presume, show very conspicuously when the bird is flying\" and, on p. 627, \"the three rest on each side rufous chestnut at the base\". The line keeps the writer's \"presume\" and names the 1865 book correctly.",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx basalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a124d66567d0681baf822e26470ab93fca25d34158c1179da0d51d90539682eb",
+   "note": "Under the title stand the weight (\"averages 22 g\") and lines on colour, barring, eye stripe, bill, head, back and tail. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "size1",
+    "name5",
+    "range1",
+    "H:s",
+    "size1",
+    "size1",
+    "size2"
+   ]
+  }
+ ]
+}

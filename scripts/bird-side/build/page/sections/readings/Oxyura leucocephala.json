@@ -1,0 +1,949 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small duck dives, and it swims under water. It is unwilling to fly: for cover it would rather swim.",
+   "key_sha256": "e863962133590d91388d186e2454d4878e58e54bd2a05022588fe02593f46420",
+   "note": "Matches 'a small diving duck', 'These birds dive […]' and 'They are reluctant […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it thinks something is a danger, it is likelier to swim off than to fly.",
+   "key_sha256": "d8f3905b749e422e0f4ebfdf95a062f5017e5e321f753e840e3b54b2abb74e3b",
+   "note": "Matches 'It is more […].'",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book took its shape, its feathers, its tail of stiff, springy feathers and its large feet as signs that it is wholly a bird of the water.",
+   "key_sha256": "37fa4b8aed5e8ff6171bdaacdde0cb04ca29e2f01f01780cb321abf278315724",
+   "note": "Gould 1837 names 'the contour of its form, the character of its plumage', the 'graduated tail, composed of stiff elastic feathers' and 'the large feet' as indicating it to be 'exclusively aquatic in its habits'. Leaving out the hind toe is no fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 43–48 cm",
+   "key_sha256": "ba84c7bcd036b579d828cd93a03477c96792c41ee0a1d7d364ef31a73b7b50d8",
+   "note": "'Length is 43 […]' gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 580–750 g",
+   "key_sha256": "5901eb5d0c200456f7522bb58575b1b0cde676d183e56d658783507d58d12f86",
+   "note": "'weight is 580 […]' gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s bill is blue. Most of his head is white, but the cap and the neck are black; the body is reddish and grey.",
+   "key_sha256": "154bdc15cfb8cc8260023050b89ccd2c9c64ace6324c4d5a31e366ef88835417",
+   "note": "Matches 'Adult males have […].'",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book calls the beak a fine bluish lead colour, the forehead, cheeks and throat pure white, and the irises of the eyes a fine yellow.",
+   "key_sha256": "f1e80f7ca10f1eddc6a34c130d5a3f9e8a6a289d534ab3db129b81a289a7aa42",
+   "note": "Gould 1837 has 'Beak fine bluish lead colour', 'forehead, cheeks, throat, and occiput pure white' and 'irides fine yellow'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female has a grey-brown body and a white face. Bill, cap and a stripe across the cheek are darker.",
+   "key_sha256": "b61548517c9388d359ec0dde025f6a98896b6ac104aca8f8c573986f949c6c75",
+   "note": "Matches 'Adult females have […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "look-fb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says she differs from the male less by any clear contrast than by fainter markings and a general dullness of colour.",
+   "key_sha256": "6042832a724f90c4a5c4c4623d0121ac486acd36bf4c7417710bfb7e1b2a987b",
+   "note": "Gould 1837 has 'differs from the male more in the obscurity of her markings and in the general dullness of her colouring than in any decided contrast'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it uses large stretches of open water, for example lakes and ponds, some of them made by people.",
+   "key_sha256": "7bc109901cec321eb29d49b1cbef32e01d0016ce82477900b0e057fd37be8efe",
+   "note": "Matches 'large tracts of […]'. Leaving out the aquatic plants is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thick stands of water plants grow there, dense along the edge, and give it shelter.",
+   "key_sha256": "3ab1449092341ffbb2366a1c640942435b6086b2c616c084e6033b6688997b15",
+   "note": "The first ground has \"dense stands of […] the second has \"dense vegetation at […]\"; together they carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says that in its home countries it lives chiefly on large salt waters and on arms of the sea.",
+   "key_sha256": "07c13e00c593bb0af8b3a7e2daef8bdd20393dbdbcc24a27b467c42faf79b2c7",
+   "note": "Gould 1837 says \"In its native countries it chiefly inhabits large sheets of saline waters and arms of the sea\", and the line keeps \"chiefly\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals, and plants make up the larger share.",
+   "key_sha256": "66b810ed636f34c947eb6429483b8638e3296a35d9434d51c6bd35639649412a",
+   "note": "\"omnivorous, with vegetable […]\" means it eats plants and animals, with plants the larger share.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dives. It feeds on water plants, with some animal food as well.",
+   "key_sha256": "596549cf3c6c8dcba3dfd8cd7ae07245401f2e90540c013b0568b59d8b2f8b69",
+   "note": "\"dives under water […]\" is rendered faithfully, \"some\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says it is said to feed on molluscs and fishes.",
+   "key_sha256": "f4d862cc84807558fc53b9682a712939bec7f0ba2eec91cc86a7b730896fe3c9",
+   "note": "\"Its food is said to consist of molluscous animals and fishes\": the line keeps the hedge \"said\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book was told by M. Temminck that its nest is made to float on the water, and is built of reeds and other water plants.",
+   "key_sha256": "5f12e2cdcb64ef9338de14cff6c3f514e44011b134cc631e67079d58db9867f1",
+   "note": "\"we are informed by M. Temminck, that ... its nest is even so constructed as to float upon the water, being composed of reeds and other water-plants\" carries the line. \"The book was told\" stands loosely for the author being informed, but it claims nothing more.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The thick stands of water plants on its breeding waters give it places to nest.",
+   "key_sha256": "2326f818f3e9c2e1a7bac08fe8683ac36c2c64bb2bd6d5539d42e4c52fef8446",
+   "note": "\"dense stands of […]\" in the breeding habitat carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book gives an opinion, which it says the stiff, springy tail and waterproof feathers tend to support: that this duck swims like the cormorant and the darters, almost wholly under the surface.",
+   "key_sha256": "775c7818ac88d85a48c3a3540d2f96e97abd92e8195885693d34a0dde18e04f5",
+   "note": "\"Its stiff elastic tail and waterproof plumage tend to support an opinion that, like the Cormorant and Darters, it swims almost entirely submersed\": the line keeps \"tend to support\", \"opinion\" and \"almost\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds with other species of its genus too, the ruddy duck for one. The young of such pairs are fully fertile and can have young of their own with either parent species.",
+   "key_sha256": "5cc26d1c429670f2833b5be07118fb744978a8b5532563f175abfb6898ed06a8",
+   "note": "\"interbreeds with other […]\" and \"hybrids are fully […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia is filled in its European part alone, for the book speaks of the eastern countries of Europe; Poland, Hungary and Austria are filled whole. Germany, France and Holland stay plain: the book says the bird may be considered unknown there.",
+   "key_sha256": "803bd59b3e051639d6e78b3d232b4113340d22e6a820cce8d8befd89351e2547",
+   "note": "The legend and map grounds show Russia (in Europe), Poland, Hungary and Austria filled, and Germany, France and Holland named but not drawn. The book says \"eastern countries of Europe\" and \"may be considered unknown\", which matches the line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in North Africa and in Spain; the larger population, though, is in Central and Western Asia.",
+   "key_sha256": "e2a84b02c1155d047616eb4317f027df08429c959ced972f987ac195533ca800",
+   "note": "The grounds say \"breeds in Spain […]\", which the line restates.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says it keeps almost wholly to the eastern countries of Europe: very abundant in Russia, Poland, Hungary and Austria, while in Germany, France and Holland it may be counted as unknown.",
+   "key_sha256": "e062c36894b3912c0da6b5956a74ee558614ca3a90e0afa75b016e13f0bf6918",
+   "note": "The grounds credit Gould's Birds of Europe (1837): \"almost entirely restricted to the eastern countries of Europe, being very abundant in Russia, Poland, Hungary, and Austria ... may be considered unknown\". Kind of source, year and hedges all match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going down. Lost habitat, pollution and hunting are named as the causes of most of the fall.",
+   "key_sha256": "3f0f916ccd79a4e4a8f4585aca014c6d4f41287b4053fcb5e716eef652d4d464",
+   "note": "One sentence says \"mostly due to […] other says \"Most of this […]\". Together they name all three causes for most of the decline.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A more recent danger is that the birds of Spain interbreed with the ruddy duck, a species that was brought in.",
+   "key_sha256": "e934134f55d73191b1f123d2dcd9b1235a65f255a46e40a32ff1f055f9ac19f4",
+   "note": "The ground says \"interbreeding of the […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia, covers this duck.",
+   "key_sha256": "2acc1ea3937a8f90a0cf337700cff7a01d43a4a192c85d697005829e7271577c",
+   "note": "The ground says it is \"one of […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because the two interbreed, people have tried to wipe out the ruddy duck, an American species, in western Europe.",
+   "key_sha256": "184a7b58f269f581bd9161e7267e1c721882cde2c2fd1806a0289eff909df369",
+   "note": "The grounds say the interbreeding threat \"has led to […]\". \"Tried to wipe out\" keeps the hedge of \"attempted\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book admits it had no account of how this duck dives. Its short, hollow wings and broadly webbed feet made the writer sure all the same that at diving it is second to none.",
+   "key_sha256": "74ffc16950e1966b44ec459383a5949aa504f5632fb065941e966af9846ee7c1",
+   "note": "Gould (1837) says \"we have no account of its powers of diving\" and \"its short concave wings and broadly webbed feet also assure us that in the power of diving it is second to none\".",
+   "rests_on": [
+    "habits1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds are reported fairly often well to the north of where the species breeds. Some may be escapes from collections, as happens with many wildfowl, so these records stay unclear.",
+   "key_sha256": "144816cd990d62caa142a3954e0f171bb07f740a1c52bda9f57a329ef48e73c3",
+   "note": "The ground says \"fairly frequently reported […] ... as with many wildfowl ... clouded by the […]\". The line's \"may\" keeps the hedge of \"possibility\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is made of Greek words: Oxyura from the words for “sharp” and “tail”, leucocephala from those for “white” and “head”.",
+   "key_sha256": "474ab89427ce10145bc34a8102ece55e2d27f0128c525740eed1e6b6b2a28e6b",
+   "note": "The ground says \"from the Greek […]')\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English name, too, points at the white head.",
+   "key_sha256": "07c0a45e3df9d40bdc5eb138be9afaf70933198ed6d7242ab82ad6513939eba0",
+   "note": "The ground says \"The common name […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first described in 1769, by Giovani Antonio Scopoli, who named it Anas leucocephala.",
+   "key_sha256": "29b79ef2746832cbbffa4460a8637c7356970b1293432dfaf71dcf4823b9b63b",
+   "note": "The ground says \"originally described as […]\", which matches the line exactly.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book’s heading calls the bird Undina leucocephala, and sets “Linn.” after the name Anas leucocephala.",
+   "key_sha256": "8c0ab239d240617be4b23c2d0bb8c544b887ed9f1233afa8a9e5afc1f1a764aa",
+   "note": "Gould's 1837 heading reads \"Undina leucocephala, Mihi. Anas leucocephala, Linn.\", so it gives Undina leucocephala and sets \"Linn.\" after Anas leucocephala.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Oxyura. The article lists seven genus names used for it in the past, Undina among them.",
+   "key_sha256": "151f1fb651f8f4a2a1395778d99148ef3cc2ce6444b5e3dd07e3455537ce282a",
+   "note": "\"It is currently […]\" is carried. The synonym sentence names exactly seven genera (Erismatura, Cerconectes, Gymnura […], Pervicauda), including Undina.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says it comes so near the genus of the Lobated Duck of New Holland that it forms the type of a closely allied genus.",
+   "key_sha256": "ebea0ab3cb141f53c95895e815a9d25d81a1170400ecfbb36563b8913cc7648d",
+   "note": "The book says it is \"so near ... the genus Hydrobates of M. Temminck, containing the Lobated Duck of New Holland, that we have no hesitation in asserting it to form the type of a closely allied genus\". Leaving out Hydrobates and Temminck adds nothing.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Maccoa duck, of the same genus, is generally held to be its nearest relative; but how the Oxyura ducks are related to each other is unresolved.",
+   "key_sha256": "eda61b40aaf1c6bc77564566bfc1b2b3f66ebdd0d75a9ab52aca64770b1a357b",
+   "note": "\"In the genus […]\" keeps the hedge as \"generally held\". \"Species relations between […]\" carries the rest.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p4/s1",
+    "wp:Taxonomy_and_systematics/p4/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays in a clutch. Read for it: Wikipedia, “White-headed duck”, the revision of 3 December 2026: no sentence gives a number of eggs, and nothing else in the article does. Gould, 1837, vol. 5, the unnumbered page of the bird’s account: none. Wikidata, item Q241399, as it stood on 3 December 2026: no clutch; one “litter size”, 6.3, which is no whole number and by its look a mean, so this page does not show it as a count.",
+   "key_sha256": "2547c22ae8168553a530ff19855076e3967739cd43bd738efc86941d570ba221",
+   "note": "No sentence, caption or box row gives a number of eggs; the only egg mention is the caption \"Egg, collection Museum Wiesbaden\". Wikidata has only \"litter size: 6.3\", as the line says."
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan that this page may show. Read for it: Wikipedia, “White-headed duck”, the revision of 3 December 2026: no sentence gives one, and nothing else in the article does. Gould, 1837, vol. 5, the unnumbered page of the bird’s account: none. Wikidata, item Q241399, as it stood on 3 December 2026: one wingspan, whose only source is a work that this site links and never copies; so the figure is not shown.",
+   "key_sha256": "b1361df30ae7e9e0d6c67258ecb4cb76adb310ce9ba3055a420dce5e26f1e6c2",
+   "note": "No part of the article gives a wingspan. Wikidata has one wingspan (66, unit Q174728) whose only source is \"Handbook of the Birds of the World\". The site's link-not-copy policy cannot be checked from the grounds but is consistent with them."
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The top row is the span Wikipedia gives. The two rows under it are Wikidata’s weights for a grown male and a grown female.",
+   "key_sha256": "796dbd067099c1eca2d416d3c147784852c4f7f4fb837886884f3a5302fcf71e",
+   "note": "The top row \"580–750 g\" is Wikipedia's \"weight is 580 […]\". The two rows are Wikidata's 737 g (male, adult weight) and 593 g (female, adult weight).",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Germany, France, and Holland it may be considered unknown”, and the map does not draw it: the book says the bird may be considered unknown in these three lands, and a land where the bird is missing is not filled.",
+   "key_sha256": "59807d9e84e6c17e57658c4da9a61c74557ab5b57f497c298edb8a3234e8ef93",
+   "note": "The book says \"in Germany, France, and Holland it may be considered unknown\". The map lists these as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia in Europe, Poland, Hungary and Austria are filled from a book of 1837; the line below that rests on Wikipedia names none of them. Spain, as its main part, and three regions, each filled whole (Central Asia, Western Asia and Northern Africa), are marked for sentences of Wikipedia’s.",
+   "key_sha256": "5b1fb03f6035458b84bc67b24fc0a6aebb162a976271065a95cd194717535f15",
+   "note": "The map's own words fill Russia (in Europe), Poland, Hungary and Austria from Gould's \"very abundant in Russia, Poland, Hungary, and Austria\". The Wikipedia line names only North Africa, Spain, and Central and Western Asia. Spain (main part), Northern Africa, Western Asia […] are filled for the Wikipedia sentences.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the eastern countries of Europe, being very abundant in Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0dee827351105e18d0ffd9f169b0cd240bfb3f596ed3ac70769189969be59ab8",
+   "note": "The book says the bird is 'very abundant in Russia', among 'the eastern countries of Europe', so it is found there. The European part of Russia is the land meant, and that fits 'Lives'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Poland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6f6680cae4e7f1b6e0fc4f4062f0c573d0540f2cc85473f732dbdaa5310a9299",
+   "note": "'very abundant in ... Poland' says the bird is found there. The Poland of 1837 may be only part of the modern area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hungary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5fd592ce6fdd823a209f361e2634fdd57ccc47de23ce34c51d3ced8d9f93bcbc",
+   "note": "'very abundant in ... Hungary' says the bird is found there. The rule allows filling the whole area even if the book meant the older, larger kingdom or only part of the modern land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a140114bea25f846781d7c8ac0f57c2ebfc3516e744493f8b18365d256cf3962",
+   "note": "'very abundant in ... Austria' says the bird is found there. The modern area lies within what 'Austria' could mean in 1837.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Spain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5a3e7bd8faed31a1be32eab90c9455eb93a1119325d78f51f7e6d8c1b12e1450",
+   "note": "'This duck breeds […]' names the land as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "846afde1cccd5a1dc826c1cf61b77de23f4022bc9233256533c864a504b32d8b",
+   "note": "'breeds in Spain […]' names North Africa as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Western Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "603e95b04e82c4c8d894b20743df9d9e09168a393165a24ed06ac194cf7e4ec9",
+   "note": "'This duck is […] ... Western Asia' names the land as a place of the bird, which carries 'Lives'.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a901282492db8838c624e44eae03396def1de23958358d39ae7f7926e865b956",
+   "note": "'known from ... Central Asia' names the land as a place of the bird, which carries 'Lives'.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "91a5d84bbae98d881f5034678ca2d66795e98d90d15258e55a530a05154067f4",
+   "note": "The sentence says the IUCN 'has rated the […]\"'. That is the same status, and no year is given.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d2eaa5d8e155098aa2953f53662088fefa5e6c0db8b6a03cdef5603ff2fa6521",
+   "note": "'considered endangered due […]' states no status other than endangered. 'the last 10 years' is not a year of assessment.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "869bd3917b932cc5392b04264aae0acf70090902ddc2896c9efcd1fe3882e21e",
+   "note": "The sentence says only that the IUCN rated the bird \"endangered\" and gives no year. The AEWA agreement it also names is not a Red List status.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rather swim than fly",
+   "key_sha256": "1d141dabe769ab20a112e8bdc48a3bc88f8a6427dd3aa053a9d4c9050a422ece",
+   "note": "\"They are reluctant […]\" and \"more likely to […]\" carry \"Rather swim than fly\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3",
+    "wp:lead/p1/s6",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "8ffc5a286587e84dc7252c8e63b6a73d12fc37f4a0bea03be5e6af60942280fd",
+   "note": "\"weight is 580 […]\" is a weight, so \"How heavy\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male",
+   "key_sha256": "967411dd443d0d3f5c3205989a5fa0484f2708448811f6bc29d667ab5d038d6b",
+   "note": "Wikidata marks the 737 g mass \"male organism\" with the role \"adult weight\", so \"A grown male\" fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female",
+   "key_sha256": "79704b347f7574d3d29fe388e4f24692238251b936cbdfda2c43017a0aea9599",
+   "note": "Wikidata marks the 593 g mass \"female organism\" with the role \"adult weight\", so \"A grown female\" fits.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9703f9abe43f91b0281e868ad6835cdab239fe4d6e467f48ac6f84504b2f90a2",
+   "note": "The part holds length, weights and plumage descriptions of male and female, all of size or look. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "size3",
+    "wp:Description/p1/s2",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "41a8ec89cf78728c9a6dbb74ea7e6b6e1028a496bebc6133843c7141c53a8f1c",
+   "note": "The part holds the range from Wikipedia (\"known from\", \"breeds in\") and from the 1837 book (\"restricted to\", \"very abundant in\", \"unknown\"), each named with its source. The generic title \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "con3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "AEWA, an agreement on conserving migratory waterbirds, covers this duck.",
+   "key_sha256": "bb87a91fd6853afacb1bbd034c8d7e3bf55248a319b41d74dd97b1146af9002d",
+   "note": "The ground says the white-headed […]. The line only drops 'African-Eurasian', which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1837 book says it comes so near the genus of the Lobated Duck that it forms the type of a closely allied genus.",
+   "key_sha256": "341843a460d085206b00db46ac0076fac4201b213ed5692d9b8da64190d4308b",
+   "note": "Gould, The Birds of Europe, 1837: 'so near... does it approach the genus Hydrobates of M. Temminck, containing the Lobated Duck of New Holland, that we have no hesitation in asserting it to form the type of a closely allied genus.' The line's 'genus of the Lobated Duck' is a fair plainer wording, and the source kind and year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Russia in Europe, Poland, Hungary and Austria are filled from a book of 1837; the line below that rests on Wikipedia names none of them. Wikipedia’s sentences fill Spain, as its main part, and three whole regions: Central Asia, Western Asia and Northern Africa. A fun fact names western Europe for another duck; nothing is filled for that.",
+   "key_sha256": "06b91e83efc1efa963147ddf742a5f1b4c26f91a1f0344e05a7188233aa05f96",
+   "note": "The map lists Russia (in Europe), Poland, Hungary and Austria from Gould's 1837 book, and the Wikipedia-based line names only Spain, North Africa, Central Asia and Western Asia. The map fills Spain (main part), Northern Africa, Western Asia […], and nothing for the ruddy duck's 'western Europe', as the note says.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "range1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Russia is filled in its European part alone, for the book speaks of the eastern countries of Europe; Poland, Hungary and Austria are filled whole. Germany, France and Holland stay plain: the book says the bird may be considered unknown there.",
+   "key_sha256": "366d0a98071043da28d19d0b21a5cd15bbd4ad138b5f80297a27b04447db5373",
+   "note": "The book says \"restricted to the eastern countries of Europe, being very abundant in Russia, Poland, Hungary, and Austria\" and \"in Germany, France, and Holland it may be considered unknown\". The map's words match this: Russia (in Europe), the other three whole, and the three western lands \"named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Russia in Europe, Poland, Hungary and Austria are filled from a book of 1837; the line below that rests on Wikipedia names none of them. Wikipedia’s sentences fill Spain, as its main part, and three whole regions: Central Asia, Western Asia and Northern Africa. A fun fact names western Europe for another duck; nothing is filled for that.",
+   "key_sha256": "2cb62702a786186b2f7a43fcdbf5189615410f733e61d52467d09ea51b3649e2",
+   "note": "The 1837 Gould book carries the four European fills. The Wikipedia line (\"breeds in North Africa and in Spain … Central and Western Asia\") names none of them, and the map fills Spain (main part), Northern Africa, Western Asia […]. The fun fact rests on \"attempted eradication of […]\", which is about the ruddy duck.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "range1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Poland, Hungary, and Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2b304f780334a6734d4423871ec7e4b73bebd61c7250a420d6d43c6f2564aa5",
+   "note": "The book says the bird is \"very abundant in … Poland\", so it is found there and \"Lives\" fits. The book's Poland of 1837 may mean only part of the modern area, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Poland, Hungary, and Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72f0ee5368ef1d5d7432b4d7858ce48290e748b2030faac2c5d4a973862b4114",
+   "note": "The book says the bird is \"very abundant in … Hungary\", so \"Lives\" fits. The book's name may cover a different extent than the modern area, but the modern area is not shown to hold land the words do not cover.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Poland, Hungary, and Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71034dfd25b443d6a33b0fce6109aa7a835ce2875d9c7161a1755d4c096825af",
+   "note": "The book says the bird is \"very abundant in … Austria\", so \"Lives\" fits. If the book means a wider Austria, the modern area is only part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oxyura leucocephala",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f30dc2fc2603d83627ee4b9e388e94439f3f516f11baa9cdcd2af55a2749c71a",
+   "note": "The title stands over where the bird is found, breeds and is unknown, from the book and from Wikipedia (\"known from Spain […]\"). It claims nothing more than that.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s7",
+    "range1"
+   ]
+  }
+ ]
+}

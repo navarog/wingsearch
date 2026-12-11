@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Heliomaster squamosus",
+ "common": "Stripe-Breasted Starthroat",
+ "card": {
+  "id": 2006,
+  "common": "Stripe-Breasted Starthroat",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Heliomaster squamosus.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 4,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the four lines the look names. Each carries the species word under another genus and is another bird’s: “Columba squamosa” (Coues 1903, volume 2, leaf 631, and the British Museum’s Catalogue of Birds, volume 21, leaf 304), a pigeon, and “Scardafella squamosa” (the same catalogue, leaf 488; Elliot 1869, volume 2, leaf 40), a dove. No heading of the hummingbird and no account of it stand in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,1322 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Buteo jamaicensis",
+ "common": "Red-Tailed Hawk",
+ "card": {
+  "id": 206,
+  "common": "Red-Tailed Hawk",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 124,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Movies almost always use the red-tailed hawk's call for any raptor.",
+  "power": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 78,
+   "page": "48",
+   "lines": [
+    [
+     78,
+     15
+    ],
+    [
+     78,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "48",
+     "text_layer": "RED-TAILED HAWK. Buteo borealis.",
+     "text": "RED-TAILED HAWK. Buteo borealis.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Red-tailed Hawk”, Buteo borealis: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 78,
+   "page": "48",
+   "lines": [
+    [
+     78,
+     18
+    ],
+    [
+     78,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "48",
+     "text_layer": "The Red-tail, or ‘ Hen Hawk,’ as it is commonly termed, is one of the best known of all our raptorial birds.",
+     "text": "The Red-tail, or ‘Hen Hawk,’ as it is commonly termed, is one of the best known of all our raptorial birds.",
+     "differences": [
+      {
+       "text_layer": "‘ Hen Hawk,’",
+       "scan": "‘Hen Hawk,’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 78,
+   "page": "48",
+   "lines": [
+    [
+     78,
+     19
+    ],
+    [
+     78,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "48",
+     "text_layer": "Its large size, wide distribution, and habit of frequenting open ground while hunting, cause it to be noticed by the most indifferent observer.",
+     "text": "Its large size, wide distribution, and habit of frequenting open ground while hunting, cause it to be noticed by the most indifferent observer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 78,
+   "page": "48",
+   "lines": [
+    [
+     78,
+     31
+    ],
+    [
+     78,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "48",
+     "text_layer": "Abundant proof is at hand to show that this Hawk greatly prefers the smaller mammals, reptiles, and batrachians, taking little else when these are obtainable in sufficient numbers; but if hard pressed by hunger it will eat almost any form of animal life, such as poultry and other birds, insects, crawfish, and even offal or carrion.",
+     "text": "Abundant proof is at hand to show that this Hawk greatly prefers the smaller mammals, reptiles, and batrachians, taking little else when these are obtainable in sufficient numbers; but if hard pressed by hunger it will eat almost any form of animal life, such as poultry and other birds, insects, crawfish, and even offal or carrion.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 83,
+   "page": "49",
+   "lines": [
+    [
+     83,
+     4
+    ],
+    [
+     83,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "49",
+     "text_layer": "In the warmer parts of the year, the Red-tail feeds quite extensively on snakes and frogs, and individuals may be seen flying with snakes in their talons, or may be started from the marshes while watching for frogs.",
+     "text": "In the warmer parts of the year, the Red-tail feeds quite extensively on snakes and frogs, and individuals may be seen flying with snakes in their talons, or may be started from the marshes while watching for frogs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n68/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n68/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food10",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 83,
+   "page": "49",
+   "lines": [
+    [
+     83,
+     13
+    ],
+    [
+     83,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "49",
+     "text_layer": "Meadow mice seem to form the staple article of its food, although at times other species of mice, arboreal and ground squirrels, rabbits, or an occasional mole or shrew are found among the stomach contents.",
+     "text": "Meadow mice seem to form the staple article of its food, although at times other species of mice, arboreal and ground squirrels, rabbits, or an occasional mole or shrew are found among the stomach contents.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n68/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n68/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 85,
+   "page": "51",
+   "lines": [
+    [
+     85,
+     1
+    ],
+    [
+     85,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "51",
+     "text_layer": "While thus soaring, as at other times, it utters its penetrating but not unpleasant note.",
+     "text": "While thus soaring, as at other times, it utters its penetrating but not unpleasant note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food21",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 85,
+   "page": "51",
+   "lines": [
+    [
+     85,
+     6
+    ],
+    [
+     85,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "51",
+     "text_layer": "When other individuals are near, or in captivity when persons are present, it has the habit of covering its food from sight by spreading its tail and dropping the wings, and while feeding it reaches well back under the canopy thus formed, making it difficult to determine the character of the quarry.",
+     "text": "When other individuals are near, or in captivity when persons are present, it has the habit of covering its food from sight by spreading its tail and dropping the wings, and while feeding it reaches well back under the canopy thus formed, making it difficult to determine the character of the quarry.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 85,
+   "page": "51",
+   "lines": [
+    [
+     85,
+     34
+    ],
+    [
+     85,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "51",
+     "text_layer": "In winter a few hardy individuals may occasionally be found north of latitude 42°, but the great majority pass south and spread over the country even into Florida.",
+     "text": "In winter a few hardy individuals may occasionally be found north of latitude 42°, but the great majority pass south and spread over the country even into Florida.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     6
+    ],
+    [
+     86,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "The Red-tailed Hawk proper inhabits eastern North America west to the Great Plains, north at least to latitude 60°, and south to eastern Mexico, and probably breeds throughout most of this range, though more commonly north of the parallel of 40°.",
+     "text": "The Red-tailed Hawk proper inhabits eastern North America west to the Great Plains, north at least to latitude 60°, and south to eastern Mexico, and probably breeds throughout most of this range, though more commonly north of the parallel of 40°.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     9
+    ],
+    [
+     86,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "In the West it is separated into the three following geographical races, so that as a species its range covers the whole United States: The Western Red-tailed Hawk (Buteo borealis calurus) inhabits the country west of the Rocky Mountains, as well as portions of Mexico.",
+     "text": "In the West it is separated into the three following geographical races, so that as a species its range covers the whole United States: The Western Red-tailed Hawk (Buteo borealis calurus) inhabits the country west of the Rocky Mountains, as well as portions of Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     14
+    ],
+    [
+     86,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "Krider’s Red-tailed Hawk (Buteo borealis kriderii) is found in the Great Plains from Minnesota to Texas, and extends east casually to Illinois.",
+     "text": "Krider’s Red-tailed Hawk (Buteo borealis kriderii) is found in the Great Plains from Minnesota to Texas, and extends east casually to Illinois.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     17
+    ],
+    [
+     86,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "Harlan’s Red-tailed Hawk (Buteo borealis harlani), which until recently was considered a good species, dwells in the lower Mississippi Valley and Gulf States, east to Georgia, and extends casually to Iowa, Illinois, and Pennsylvania.",
+     "text": "Harlan’s Red-tailed Hawk (Buteo borealis harlani), which until recently was considered a good species, dwells in the lower Mississippi Valley and Gulf States, east to Georgia, and extends casually to Iowa, Illinois, and Pennsylvania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     21
+    ],
+    [
+     86,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "Two other races occur in North America south of the Mexican frontier, one (Buteo borealis lucasanus) on the peninsula of Lower California, and the other (Buteo borealis costaricensis) in Central America.",
+     "text": "Two other races occur in North America south of the Mexican frontier, one (Buteo borealis lucasanus) on the peninsula of Lower California, and the other (Buteo borealis costaricensis) in Central America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     40
+    ],
+    [
+     86,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "Length: 19 to 25 inches (482 to 635™™); extent, 49 to 58 inches (1245 to 1475™™); wing, 13.50 to 17.75 inches (342 to 451™™); tail, 8.50 to 10.50 inches (216 to 267™™),",
+     "text": "Length: 19 to 25 inches (482 to 635mm); extent, 49 to 58 inches (1245 to 1475mm); wing, 13.50 to 17.75 inches (342 to 451mm); tail, 8.50 to 10.50 inches (216 to 267mm).",
+     "differences": [
+      {
+       "text_layer": "635™™",
+       "scan": "635mm"
+      },
+      {
+       "text_layer": "1475™™",
+       "scan": "1475mm"
+      },
+      {
+       "text_layer": "451™™",
+       "scan": "451mm"
+      },
+      {
+       "text_layer": "267™™),",
+       "scan": "267mm)."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     40
+    ],
+    [
+     86,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "Length: 19 to 25 inches",
+     "text": "Length: 19 to 25 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "label": "Length",
+   "value": "19 to 25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3–63.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 86,
+   "page": "52",
+   "lines": [
+    [
+     86,
+     40
+    ],
+    [
+     86,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "52",
+     "text_layer": "extent, 49 to 58 inches",
+     "text": "extent, 49 to 58 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n71/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "49 to 58",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "124.5–147.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food30",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 84,
+   "page": "50",
+   "lines": [
+    [
+     84,
+     1
+    ],
+    [
+     84,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "50",
+     "text_layer": "Of 562 stomachs examined by the author, 54 contained poultry or game birds; 51, other birds; 278, mice; 131, other mammals; 37, batrachians and reptiles; 47, insects; 8, crawfish; 13, offal; and 89 were empty.",
+     "text": "Of 562 stomachs examined by the author, 54 contained poultry or game birds; 51, other birds; 278, mice; 131, other mammals; 37, batrachians and reptiles; 47, insects; 8, crawfish; 13, offal; and 89 were empty.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n69/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n69/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food31",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 84,
+   "page": "50",
+   "lines": [
+    [
+     84,
+     4
+    ],
+    [
+     84,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "50",
+     "text_layer": "It has been demonstrated by careful stomach examination that poultry and game birds do not constitute more than 10 per cent of the food of this Hawk, and that all the other beneficial animals preyed upon, including snakes, will not increase this proportion to 15 percent.",
+     "text": "It has been demonstrated by careful stomach examination that poultry and game birds do not constitute more than 10 per cent of the food of this Hawk, and that all the other beneficial animals preyed upon, including snakes, will not increase this proportion to 15 per cent.",
+     "differences": [
+      {
+       "text_layer": "15 percent.",
+       "scan": "15 per cent."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n69/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n69/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name2",
+     "habits1",
+     "food3",
+     "food8",
+     "food10",
+     "voice1",
+     "food21",
+     "range4",
+     "habitat5",
+     "habitat6",
+     "habitat7",
+     "range6",
+     "range7",
+     "size2",
+     "number4",
+     "number1",
+     "food30",
+     "food31"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 78,
+   "parts": [
+    [
+     "The careful study",
+     "economic importance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 78,
+   "parts": [
+    [
+     "A species as",
+     "animal life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 78,
+   "parts": [
+    [
+     "Mr. Vernon Bailey,",
+     "of goats."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 78,
+   "parts": [
+    [
+     "A large number",
+     "that die.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 78,
+   "parts": [
+    [
+     "It is to be remarked",
+     "poultry yards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 78,
+   "parts": [
+    [
+     "The reason for",
+     "usual prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 78,
+   "parts": [
+    [
+     "During winter a",
+     "sickly crows."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 78,
+   "parts": [
+    [
+     "On one occasion,",
+     "crow -_—"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 83,
+   "parts": [
+    [
+     "During the descent",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 83,
+   "parts": [
+    [
+     "Audubon states that",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 83,
+   "parts": [
+    [
+     "At certain times,",
+     "large proportion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 83,
+   "parts": [
+    [
+     "This Hawk and",
+     "the west."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 83,
+   "parts": [
+    [
+     "In western Texas",
+     "the young.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 83,
+   "parts": [
+    [
+     "Mr. William Brewster,",
+     "the like."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 83,
+   "parts": [
+    [
+     "Occasionally a wounded",
+     "be rare.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 83,
+   "parts": [
+    "(Forest and Stream, vol. v1, 1876, p. 3.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 83,
+   "parts": [
+    [
+     "Joseph H. Batty",
+     "as fowl.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 83,
+   "parts": [
+    "(Forest and Stream, Iv, 1875, p. 374.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 83,
+   "parts": [
+    [
+     "Mr. Calvin Rawson",
+     "entire bodies."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 83,
+   "parts": [
+    [
+     "Of 173 stomachs",
+     "or carrion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 83,
+   "parts": [
+    [
+     "He says: ‘I have",
+     "one hawk.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 83,
+   "parts": [
+    "(Birds of Pennsylvania, 1888, p, 86.) 7626—No. 3 4",
+    {
+     "leaf": 84,
+     "p": [
+      "50 THE HAWKS",
+      "were empty."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 84,
+   "parts": [
+    [
+     "It has been demonstrated",
+     "15 percent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food19",
+   "leaf": 84,
+   "parts": [
+    [
+     "The following species",
+     "Sciurus aberti."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food20",
+   "leaf": 85,
+   "parts": [
+    [
+     "On account of",
+     "Goshawk group."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 85,
+   "parts": [
+    [
+     "In parts of the",
+     "comparatively tame."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 85,
+   "parts": [
+    [
+     "Mr. H. W. Henshaw,",
+     "to perch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 85,
+   "parts": [
+    [
+     "One individual which",
+     "former stand.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food22",
+   "leaf": 85,
+   "parts": [
+    [
+     "Like other birds",
+     "interesting pet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 85,
+   "parts": [
+    [
+     "During migrations this",
+     "great elevation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 85,
+   "parts": [
+    [
+     "Immense numbers pass",
+     "its flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 85,
+   "parts": [
+    [
+     "In the Hudson",
+     "each other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 85,
+   "parts": [
+    [
+     "Mr. William Perham,",
+     "p. 310)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 85,
+   "parts": [
+    [
+     "In suitable localities,",
+     "by Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 85,
+   "parts": [
+    [
+     "Miller and Leizear",
+     "few winters."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 85,
+   "parts": [
+    [
+     "This is clearly",
+     "and sus-"
+    ],
+    {
+     "leaf": 86,
+     "p": [
+      "52 THE HAWKS",
+      "of mice."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food23",
+   "leaf": 86,
+   "parts": [
+    [
+     "At present in",
+     "natural food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 86,
+   "parts": [
+    [
+     "Prior to the",
+     "the winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 86,
+   "parts": [
+    "wing, 13.50 to 17.75 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 86,
+   "parts": [
+    "tail, 8.50 to 10.50 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name2",
+  "habits1",
+  "food3",
+  "food8",
+  "food10",
+  "voice1",
+  "food21",
+  "range4",
+  "habitat5",
+  "habitat6",
+  "habitat7",
+  "range6",
+  "range7",
+  "size2",
+  "number4",
+  "number1",
+  "food30",
+  "food31"
+ ]
+}

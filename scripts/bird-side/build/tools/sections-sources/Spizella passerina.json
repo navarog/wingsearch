@@ -1,0 +1,26 @@
+{
+ "bird": "Spizella passerina",
+ "files": {
+  "sections/wikipedia/Chipping_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Chipping_sparrow",
+   "fetched": "2026-12-06T17:08:15Z",
+   "bytes": 161572,
+   "sha256": "ec03fef58ad159a6613dcd9790eb55cc040cec2969cb2083340022532a32bdb7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q645203.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q645203.json",
+   "fetched": "2026-12-05T02:40:00Z",
+   "bytes": 135709,
+   "sha256": "12fa8f922b7eda7fbea597a42365185135292ba5e8a74ed6986612177c733e6c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q645203.html": {
+   "url": "https://www.wikidata.org/wiki/Q645203",
+   "fetched": "2026-12-06T17:08:31Z",
+   "bytes": 506176,
+   "sha256": "6c151b32a2b1449ecf26da8dcca26b5f18dc471c941487cef5ffc7ac6f4fbbd2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

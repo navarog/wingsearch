@@ -1,0 +1,269 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ninox rufa",
+ "common": "Rufous Owl",
+ "card": {
+  "id": 337,
+  "common": "Rufous Owl",
+  "set": "oceania",
+  "points": 7.0,
+  "wingspan_cm": 115,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This large owl will eat prey as large as possums, scrubfowl, and parrots.",
+  "power": "Draw 1 face-up [card] from the tray with a wingspan less than 75cm and tuck it behind this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-1",
+   "leaf": 281,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     281,
+     0
+    ],
+    [
+     281,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 281,
+     "page": "unnumbered page",
+     "text_layer": "ATHENE RUFA, Gouid. Rufous Owl.",
+     "text": "ATHENE RUFA, Gould. Rufous Owl.",
+     "differences": [
+      {
+       "text_layer": "Gouid.",
+       "scan": "Gould."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Athene rufa, Gould, “Rufous Owl”: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 281,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     281,
+     4
+    ],
+    [
+     281,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 281,
+     "page": "unnumbered page",
+     "text_layer": "A sine specimen of this fine Owl was obtained at Port Essington by Mr. Gilbert, who shot it in a thicket amidst the swamps in the neighbourhood of the settlement.",
+     "text": "A single specimen of this fine Owl was obtained at Port Essington by Mr. Gilbert, who shot it in a thicket amidst the swamps in the neighbourhood of the settlement.",
+     "differences": [
+      {
+       "text_layer": "A sine specimen",
+       "scan": "A single specimen"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 281,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     281,
+     10
+    ],
+    [
+     281,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 281,
+     "page": "unnumbered page",
+     "text_layer": "Facial disc dark brown; all the upper surface dark brown, crossed by numerous narrow bars of reddish brown; the tints becoming paler and the barrings larger and more distinct on the lower part of the body, wings and tail; all the under surface sandy red, crossed by numerous bars of reddish brown; the feathers of the throat with a line of brown down the centre; vent, legs and thighs of a paler tint, with the bars more numerous but not so decided; bill horn-colour; cere, eyelash and feet yellow, the latter slightly clothed with feathers; irides light yellow.",
+     "text": "Facial disc dark brown; all the upper surface dark brown, crossed by numerous narrow bars of reddish brown; the tints becoming paler and the barrings larger and more distinct on the lower part of the body, wings and tail; all the under surface sandy red, crossed by numerous bars of reddish brown; the feathers of the throat with a line of brown down the centre; vent, legs and thighs of a paler tint, with the bars more numerous but not so decided; bill horn-colour; cere, eyelash and feet yellow, the latter slightly clothed with feathers; irides light yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 281,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     281,
+     5
+    ],
+    [
+     281,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 281,
+     "page": "unnumbered page",
+     "text_layer": "It is a most powerful species, fully equalling in size the Athene strenua, from which however it is at once. distinguished by the more rufous tint of its plumage and by the more numerous and narrower barring of the breast.",
+     "text": "It is a most powerful species, fully equalling in size the Athene strenua, from which however it is at once distinguished by the more rufous tint of its plumage and by the more numerous and narrower barring of the breast.",
+     "differences": [
+      {
+       "text_layer": "at once. distinguished",
+       "scan": "at once distinguished"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 281,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     281,
+     7
+    ],
+    [
+     281,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 281,
+     "page": "unnumbered page",
+     "text_layer": "No other specimen was procured during Mr. Gilbert’s residence in the colony, neither have the collections transmitted from that locality since his departure furnished us with additional examples.",
+     "text": "No other specimen was procured during Mr. Gilbert’s residence in the colony, neither have the collections transmitted from that locality since his departure furnished us with additional examples.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "size1",
+     "name21",
+     "size21",
+     "range21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "habitat1",
+  "size1",
+  "size21",
+  "range21"
+ ]
+}

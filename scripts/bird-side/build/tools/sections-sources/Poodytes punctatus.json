@@ -1,0 +1,26 @@
+{
+ "bird": "Poodytes punctatus",
+ "files": {
+  "sections/wikipedia/New_Zealand_fernbird.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_fernbird",
+   "fetched": "2026-12-07T15:10:29Z",
+   "bytes": 231597,
+   "sha256": "80497e377f2b5f28c08efd03b7cb6f2788e9dd2a80098955df2f213e69b96f13",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25245251.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25245251.json",
+   "fetched": "2026-12-05T05:46:17Z",
+   "bytes": 69643,
+   "sha256": "01f9e846b2de6abe64dbb13e8e05c55ffd90402e4a57e0463b7b489d387e3e88",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25245251.html": {
+   "url": "https://www.wikidata.org/wiki/Q25245251",
+   "fetched": "2026-12-07T15:10:40Z",
+   "bytes": 277742,
+   "sha256": "3d4b9db0b401246a1d4c0cf77da759e0ae5e034ec78bcb567b6979baa1a3a4e7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

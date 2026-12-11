@@ -1,0 +1,876 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breast is a striking chestnut colour, and its body is black.",
+   "key_sha256": "3a23dcf343e82c33449b7d2479e833b136f6e0e0696f1f2f328930d1cdd2166c",
+   "note": "The ground says \"a striking chestnut […]\", and the line restates exactly that.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a shelduck: one of a group of large ducks that are like geese.",
+   "key_sha256": "1130e415af8fae6ef83e1fd3fc8489390834b9f6a3fe4f244cacd1739252869b",
+   "note": "The ground says \"a shelduck, a […]\"; \"like geese\" is a plainer wording of goose-like.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is mostly dark, with a breast of chestnut, a dark green head and a white neck collar.",
+   "key_sha256": "16f9a9b223267110e413931521fde4621488b9ec442a1f4d905edc1681ff053d",
+   "note": "The ground says \"The males are […].\" Here \"They\" follows the sentence on the males, so the line can fairly give these to the male.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks similar, but she is smaller and has white around her eyes.",
+   "key_sha256": "120b2b95ebc4f0844033f390a8821d5cf470410a68988508280bf8e91e272e47",
+   "note": "The ground says \"The females are […]\", which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book: head and upper neck shining dark green, then a ring of pure white, then pale chestnut or rusty red on the chest, the lower neck and the upper back.",
+   "key_sha256": "8eaff0fd862aa2fbef61308fe5238a76a032099695bebe3804991437aae00d3b",
+   "note": "Gould 1848 gives \"Head and upper part of the neck shining dark green; chest, lower part of the neck and upper part of the back pale chestnut or rusty red\", with \"a ring of pure white\" between the two colours. The line also names the right kind of source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its size: 56–72 cm",
+   "key_sha256": "23d71b892f8d49e77d28fbc540b4390c31f3849906283138026c12bdb3216c27",
+   "note": "The sentence says \"The size range ... is 56–72 centimetres\"; the line keeps the same span and unit and calls it size, as the sentence does.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 94–132 cm",
+   "key_sha256": "224056abe466f45ff7e3e68317548692fdb7d314f20a379cd5024a20ef6b0b54",
+   "note": "The sentence says \"have a wingspan […]\"; \"wings, spread\" means the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.3–1.6 kg",
+   "key_sha256": "5d4c890f425cad616385b70e30ebb720f838d9097a0a156ca69fa777f5cf9a78",
+   "note": "The sentence says \"weigh between 1.3 […]\", and the line gives the same figure.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight some white shows on the wings. In both sexes they are black and chestnut, with a green speculum.",
+   "key_sha256": "19deb28b29433171925633209d321d77604e911b0df7526ab7409abec565753a",
+   "note": "The ground says \"Both males and […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book tells the female by her smaller size, her less pure markings and the ring of white or mottled feathers round the base of the bill.",
+   "key_sha256": "ce5b2d3a91bd5157a25c22d13269b1702ddd0b8a596cc5661e47bcb554db4ea7",
+   "note": "Gould 1848 says the sexes \"may be distinguished by the smaller size of the female ... markings being less pure, and by the ring of white or mottled feathers which surround the base of the bill.\" The line keeps all three marks and names the right source and year.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick in its down is white. Its crown is brown, and brown stripes run from the crown to the tail.",
+   "key_sha256": "f66ade6bb79054b55004210f42451f1319889d9ba0cdad509a006ca6adc9e134",
+   "note": "Matches 'The downy young […].'",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male has no white collar and is duller than the adults.",
+   "key_sha256": "8fdcfe49e756ffbc8cf0dac9cb86de6d609bafc296807400ed6e7998c7700f65",
+   "note": "Matches 'Juvenile males are […]'. The part about females is simply left out.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lakes are its main home, in country that is fairly open.",
+   "key_sha256": "c975535980e09823a01d0c19f4ee3b69675b8eac99ec48f46f04de0ce7e22f3c",
+   "note": "'primary habitat is […]' is fairly rendered as 'main home'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Van Diemen’s Land the writer of an 1848 book saw birds freshly shot on the inland lakes, and learnt that the bird used to come to the rivers, bay heads and sea inlets near Hobart Town.",
+   "key_sha256": "73a45a899306be50ed91823518e0212904f5464d1143231301aee42c77bcd612",
+   "note": "Follows 'saw several fresh specimens that had been shot on the lakes of the interior of the island' and 'ascertained that it had formerly resorted to the rivers, heads of the bays, and inlets of the sea near Hobart Town'. The grounds show Gould, 1848.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has it breed every year on the alluvial flats at Gawler, in South Australia.",
+   "key_sha256": "7c4359bb1a6c28563448938aab25c9a3fb627daa55263bbef76869ea356040bd",
+   "note": "Matches 'In South Australia it breeds annually at Gawler, on all the alluvial flats that abound in that district'. The grounds show an 1848 book.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds in three ways: by grazing, by dabbling and by filtering.",
+   "key_sha256": "f0bd1e12bb3fe80a962cfa1a25ca618546a2792fd4e674ba19a767352823f40f",
+   "note": "'feed by grazing […]' names exactly three ways.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats tubers and other parts of plants, samphire and saltbush for example, together with a range of molluscs, insects and crustaceans.",
+   "key_sha256": "07475e757010dcffbfeef8d8b301af5290824870273f5af46a4e861550b4cb94",
+   "note": "Matches 'tubers and other […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book gives its food as small fish, crustacea, mollusks and the like, which abound in the flats and swampy places.",
+   "key_sha256": "983cf71d3c204b99ee5c6d85d7f42c7e6bfc07be19f3c587cfaa846fa9a4bffa",
+   "note": "Matches 'Its food consists of the small fish, crustacea, mollusks, &c. which abound in the flats and swampy places' (Gould, 1848).",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is often in a hole: in a tree, lined with down, or in a bank, or in some similar place.",
+   "key_sha256": "08d495aaace615a09b3cf69767bb60d26f29b8e0d689b91e64ff191cf5fe6d58",
+   "note": "Keeps the hedge 'often' and the places: 'tree holes lined […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book: it was also said to breed in the hollow spouts and trunks of tall gum-trees.",
+   "key_sha256": "8f1bc83484ba9f10832dd1a02c0db38fc1b36ced56fcfca0c1b530ea06bb76b1",
+   "note": "Matches 'it is also said to breed in the hollow spouts and boles of the lofty gum-trees': boles are trunks, lofty is tall, and the hedge 'said to' is kept. The South Australia context is only left out.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are sat on for between 30 and 33 days.",
+   "key_sha256": "02ce810e51685bab62e851667ff0c9cab08067713d2f98f441f624a69666dd82",
+   "note": "The grounds say \"incubated for between […]\", and the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Mr. Strange told an 1848 book’s writer that the eggs were similar in colour to the Teal’s.",
+   "key_sha256": "f5542c81d75ec7a45099a807c2524ba3eda2cd7ce5e9243d53801803d95dea4a",
+   "note": "Gould's 1848 book says \"Mr. Strange informed me ... their colour was similar to those of the Teal\", so both the source and the claim are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has it breed early in the spring, which in Australia falls at the opposite time of year to the northern hemisphere’s spring.",
+   "key_sha256": "470e077d4279487497c6ed21277773097251ac44b1977948d17ab8e630bba5b6",
+   "note": "This follows \"It breeds early in the spring, which in Australia is at an opposite period of the year to the spring of the northern hemisphere\" from the 1848 book.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks of as many as 1,000 birds, or more, can be seen.",
+   "key_sha256": "539c9fd4d4d0e5592dbfc95e251aa7851818932d5969311c58760dcf74621aef",
+   "note": "\"up to 1000 […]\" is rendered as \"as many as 1,000 birds, or more\", and \"can be seen\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is extremely wary of people and often calls when they are near. In towns, though, it can grow used to them.",
+   "key_sha256": "242c48e9d2c3dba7c2e2afe2ea1497deb3cf435f85f8bbd66f098bc77bc3fb17",
+   "note": "The line follows \"extremely wary of […]\", keeping both \"often\" and \"can\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On land it stands upright as it grazes; on the water it sits high.",
+   "key_sha256": "f00402563b862434bfe82ccfad294e247b8b55b59d192b6cdcb3adc857466889",
+   "note": "The line follows \"upright on land […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Zeek, zeek” calls the female, high and piercing. The male has a deep honk, like a goose’s.",
+   "key_sha256": "233eb2e15f25299ccbf784d9f849994d07015a39796b2d6c26433223159d1cec",
+   "note": "The line follows \"male ... deep honk similar […]\" and \"female's call is […]'\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania is filled for “Van Diemen’s Land”, the island’s name in the book. Each land is filled whole, though the book has the bird only in the parts that suit it and names one district, Gawler, for its breeding in South Australia.",
+   "key_sha256": "d0a14485b8c26c549586dda728c4dcbb871f5ec0e79a66464d41352065a16aaa",
+   "note": "The book uses \"Van Diemen's Land\" for the island and has the bird only in \"such parts ... as present localities suitable to its habits\". Its one named breeding district is \"In South Australia it breeds annually at Gawler ... in that district\"; the map legend fills Tasmania, Western Australia and South Australia as stated.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in the south of Australia and on Tasmania.",
+   "key_sha256": "6dc57227931fb26a5b600aee42e20275fd8b55522cba8dd56baa3ba0c64decf4",
+   "note": "The grounds say \"mainly breeds in […] the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many birds spend the winter farther north than the places where they breed.",
+   "key_sha256": "41cf33a1135f89d6398ed4413a2a822851378f3fd6674fda89f673d6f46c2fac",
+   "note": "The grounds say \"In the winter […]\", and \"many\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other shelducks it has favourite places to moult, where sizeable numbers gather; Lake George in New South Wales is one.",
+   "key_sha256": "b78a7efa347cd0d0aa4900f1656567fbc25541b6206609f4af7559d3e347df08",
+   "note": "The grounds say 'As with other […].' The line keeps this without loss.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book’s writer had never received this bird from New South Wales.",
+   "key_sha256": "25f6925b7430ddec4fb31d75eba64d2aa94dd7764b289210665dc8e54e0bd774",
+   "note": "Gould's 1848 book says 'I have never received this species from New South Wales.' The line matches the source, the year and the claim.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still a fairly common bird.",
+   "key_sha256": "e967a2c0eb55604a80b693df9e413cd67b744b572f6ffc3e0fb4271d03a3922c",
+   "note": "The grounds say the bird 'is still fairly common.' The line keeps 'still' and 'fairly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book called it nowhere very plentiful.",
+   "key_sha256": "4faf3167c1d3d86432d653dceca49799ec602f89a98b1b0293e88b721965d613",
+   "note": "Gould's 1848 book says 'although nowhere very plentiful.' The line keeps the wording.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The law protects it: an Act of 1974 on national parks and wildlife.",
+   "key_sha256": "eb4f851f9b349f4396af72a3d04579eaa091ff14d7a1da4e961b668916163e48",
+   "note": "The grounds say 'They are protected […].' The line only paraphrases the Act's name.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once out of the nest hollow, the downy young, which cannot fly, often gather in crèches of 20 to 40 birds.",
+   "key_sha256": "b20800f564bb06ca83bb6a4447eb4b6398b51a8574dfe8a0212e6e8aafb8be04",
+   "note": "The grounds say 'After leaving the […].' The line keeps the hedge 'often' and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rarely, a crèche even holds up to 100 birds.",
+   "key_sha256": "801930760bd8fd9c81b6a3308640309aa6ed4a70a00498562f0c435cfb7597cf",
+   "note": "The grounds say 'and even up […].' The line keeps both 'rarely' and 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds dive often. A grown bird dives only when it is hurt or scared, or during the moult, when it cannot fly.",
+   "key_sha256": "e515f80eb63f03071bd5ecab9803b6726d284813f362be89ae2e07d6953c2eb5",
+   "note": "The grounds say 'Young birds dive […].' The line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Mr. Strange told the writer of an 1848 book that the bird makes its nest of down plucked from its own breast.",
+   "key_sha256": "3cf5c5515fd6457fa2b649a360f84ab5e646a3d1416aee07b76067377d9e9f78",
+   "note": "Gould's 1848 book says 'Mr. Strange informed me that the nest is formed of the down plucked by the bird from its own breast.' The line is faithful to this.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are the chestnut-breasted shelduck and the mountain duck.",
+   "key_sha256": "a1fa0813e7cac592330f204e60e30cae81f4688e1b09b0d949c48eb912aadb5c",
+   "note": "The grounds say 'also known as […].' The line gives the same two names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book gives “Mountain Duck” as the name used by the colonists of Swan River.",
+   "key_sha256": "f67da21eec154910e469e9dcffa8832fbc80571264f47b6d9125f2e216848971",
+   "note": "Gould 1848 gives \"Mountain Duck, Colonists of Swan River.\"",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls it the Chestnut-coloured Shieldrake, with the scientific name Casarca tadornoïdes.",
+   "key_sha256": "d8dc285b3ddfe859ba37ce4425c19624730b0bbc189533f658b09d32426d4382",
+   "note": "Gould 1848 heads the entry \"CASARCA TADORNOÏDES, Eyton. Chestnut-coloured Shieldrake.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tadorna, its genus name, means “pied waterfowl”; the name comes from Celtic roots.",
+   "key_sha256": "9553ff657b3ced7da761360f90798ddf355a4ea63685563b5123e948f94425d9",
+   "note": "The grounds say Tadorna \"comes from […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was described in 1828, by Prideaux John Selby and William Jardine.",
+   "key_sha256": "b9dee5805f60e4d9d65a126ba4ab23e133433908f31cddde47e861a3884e911a",
+   "note": "The grounds say \"William Jardine and […]\"; the order of the names does not matter.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article does not say what its “size range” measures.",
+   "key_sha256": "68c74d9f0a3e6ae62487d003bcd40f187ff794b8de9b53d4c2fba5a7bc0bf6fd",
+   "note": "The sentence says only \"The size range […]\" and does not name the measure; the wingspan is given apart.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word. “Crustacea” is an 1848 book’s word.",
+   "key_sha256": "ae7cedafe163b6ce505c8a329f78978ac5f5f7f748534e496e4e257e282f2076",
+   "note": "Wikipedia says \"a range of insects\" and the beetle picture is held as a stand-in; \"crustacea\" is Gould 1848's word (\"small fish, crustacea, mollusks\").",
+   "rests_on": [
+    "food1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “never received this species from New South Wales”, and the map does not draw it: the writer says he never got the bird from there; these words place no bird in that land.",
+   "key_sha256": "b2fe9d1e339778a40b798bfb5b0937deb2c32c4438ca579f886eb0c139f338c0",
+   "note": "\"I have never received this species from New South Wales\" places no bird there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Gawler, on all the alluvial flats that abound in that district”, and the map does not draw it: a district of South Australia; no area of the map’s set has its name.",
+   "key_sha256": "baa052ac22c595323e49b696d6cff1f5aa671ba71828f2aec17acaeacff505d0",
+   "note": "\"In South Australia it breeds annually at Gawler ... in that district\" makes Gawler a district within South Australia, and Gawler is not an area of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the rivers, heads of the bays, and inlets of the sea near Hobart Town”, and the map does not draw it: waters near a town, to which the book says the bird came formerly; no area of the map’s set has that name.",
+   "key_sha256": "fcc1968bd93580d4c4177294cfffe8f2a212653f5758eb7b66d6698b5bf02dde",
+   "note": "\"it had formerly resorted to the rivers, heads of the bays, and inlets of the sea near Hobart Town\" names waters near a town, not an area of the set, and \"formerly\" is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1848. Of the mainland it shows only South Australia and Western Australia, which the book names: the south of Australia, of the first line below, is not drawn as a whole. Tasmania is marked “Lives” for the book’s words, though that line has the bird breed there. New South Wales, named below for one lake, is left plain.",
+   "key_sha256": "6c5dbdc048274a87d8fc6b7d9daf343f29b56a060b04aedca6d6b13ed1168ec1",
+   "note": "The map lists \"Lives: Tasmania, Western Australia. Breeds: South Australia\", from Gould's \"Van Diemen's Land, South and Western Australia\" and \"In South Australia it breeds annually\". Wikipedia's \"mainly breeds in […], named only for moulting, match the note.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Van Diemen’s Land”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2090b68b3537853b24047d371441234624841c8f00ea3ec069ff3e271774e2e0",
+   "note": "Gould says the bird \"is universally spread over all such parts of Van Diemen's Land … as present localities suitable to its habits\". Van Diemen's Land is the older name of Tasmania, and being spread over it fits \"Lives\". The book means only the suitable parts, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "17d96fc80b4725befd7ecaebb361b0c4f47bb6f3a10d0e13359a2c02f7e8f1ae",
+   "note": "The same sentence names \"Western Australia\" among the lands over whose suitable parts the bird \"is universally spread\". That carries \"Lives\"; the book means only suitable localities, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In South Australia it breeds annually at Gawler”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b2947d621ce62bac55e9280fc2691dd9d3d62d60e7e4b9a0a3439fd67f187f56",
+   "note": "\"In South Australia it breeds annually at Gawler\" names the area and says the bird nests there, which carries \"Breeds\". Gawler is only a part of South Australia, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chestnut breast",
+   "key_sha256": "ec3e61c934c39d6b0e4e6675dcfbc811d8884e6f6882d2bac88f7e5186ae9669",
+   "note": "The grounds give a \"striking chestnut […] the name \"chestnut-breasted shelduck\", and the parts below speak of the chestnut breast. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male weighs",
+   "key_sha256": "3e9194c1919d554b894325629f9098b9416ed707f80dd9cc3ac1d44d72b9c231",
+   "note": "Wikidata gives mass 1.559 kilogram, marked \"male organism\" and \"adult weight\", which matches \"An adult male weighs\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "406b18fc726258293a8fda2b9b4e4b8f13f46f554d55069f001621847b47254d",
+   "note": "The 1.559 kg figure is a statement of Wikidata's item Q761809, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female weighs",
+   "key_sha256": "2602a92664dbef6c72f89f36ddf84111985d042e22097a71482d4c251ba834c9",
+   "note": "Wikidata gives mass 1.291 kilogram, marked \"female organism\" and \"adult weight\", which matches \"An adult female weighs\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "df29067f704f0ff4fa568243f16feb2aa295330f8f02d2de5b6608a7a39c65ea",
+   "note": "The 1.291 kg figure is a statement of Wikidata's item Q761809, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8b2ab9166630b07e3819fcd9d7882e6cc8a59168c8a44da0015e142c848f27aa",
+   "note": "Under the title stand weights (size) and the plumage of wings, sexes, downy young and juveniles (look). \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s4",
+    "habits2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a22c236e8b479ad455e196a41114a6aa2770aad5fc0a7d5688b6158ff5514984",
+   "note": "\"Eight to fifteen […]\" is the number laid in one breeding, which is a clutch. The figure under the name matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book was told of:",
+   "key_sha256": "8e3e3d0779d07b4e8f06105c10ac8e09f5a4c5ba7cfff1e436e571e00f7a3f3f",
+   "note": "The grounds are John Gould, The Birds of Australia, vol. 7, 1848, which reports that \"Mr. Strange informed me\" he had taken \"thirteen eggs from a single nest\". An 1848 book that was told this is the right kind of source and year, though the wording is awkward.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "698d2b53b4e6cbf2a00b7857bf50e44035b0b620ac007a435de37032a98cb928",
+   "note": "The lines under the title cover flocks \"of up […]\", wariness of humans, upright grazing posture and the male's honk and the female's \"zeek, zeek\". All of these are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1848 book reports:",
+   "key_sha256": "88c7e48b28d2a44291ce19fd06b2522f83983cded7a15cd87608b6a1a63af108",
+   "note": "The grounds are Gould's The Birds of Australia, vol. 7, 1848, a book of that year, which reports that Mr. Strange 'has taken thirteen eggs from a single nest'. 'Reports' fits a second-hand account the book passes on, and the label claims nothing beyond that.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna tadornoides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word. “Crustacea” is an 1848 book’s word.",
+   "key_sha256": "3643bf11ed2e48a8d58884084fec38e1b221975f782a6f120bd2f7d1b675f290",
+   "note": "The Wikipedia sentence has \"a range of insects\", and the beetle picture is judged a stand-in, which matches \"stands for\". Gould's \"The Birds of Australia\", vol. 7, 1848 has \"small fish, crustacea, mollusks\", so the book and year are right.",
+   "rests_on": [
+    "food1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  }
+ ]
+}

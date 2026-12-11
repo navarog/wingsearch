@@ -1,0 +1,26 @@
+{
+ "bird": "Eudocimus ruber",
+ "files": {
+  "sections/wikipedia/Scarlet_ibis.html": {
+   "url": "https://en.wikipedia.org/wiki/Scarlet_ibis",
+   "fetched": "2026-12-08T00:06:15Z",
+   "bytes": 293326,
+   "sha256": "4c521a134ffa8f2918fc6e7afd1c06c3abf621afbf6a0ac10ea97b28ee8cdccc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q467996.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q467996.json",
+   "fetched": "2026-12-05T00:46:57Z",
+   "bytes": 144299,
+   "sha256": "183fb2b418f6658acb42785ea6b0f0f45ab41f3497c3b51ab83f3a1d8deea98b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q467996.html": {
+   "url": "https://www.wikidata.org/wiki/Q467996",
+   "fetched": "2026-12-08T00:06:26Z",
+   "bytes": 514719,
+   "sha256": "d83fba5db321a8e9c182100ce26bdd431c1c94d5b6b342ecfecda4ca5c2d2a47",
+   "licence": "CC0 1.0"
+  }
+ }
+}

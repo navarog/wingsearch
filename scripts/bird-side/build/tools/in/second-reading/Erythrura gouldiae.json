@@ -1,0 +1,33 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line 'Sp. 259. POËPHILA GOULDIÆ, Gould.' in capitals with the diaeresis on E and the ligature Æ, as the words have it. The second line is set in capitals and small capitals (GOULDIAN GRASS-FINCH.), taken as type style for 'Gouldian Grass-Finch.'. A pencil tick above the second line and a pencil stroke after 'FINCH.' are handwriting, not print.",
+   "words": "Sp. 259. POËPHILA GOULDIÆ, Gould. Gouldian Grass-Finch."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "It was with feelings of the purest affection that I ventured, in the folio edition, to dedicate this lovely bird to the memory of my late wife, who for many years laboriously assisted me with her pencil, accompanied me to Australia, and cheerfully interested herself in all my pursuits."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "A small speck under the 'y' of 'recently' is a blemish, not a printed mark.",
+   "words": "More recently the late Mr. Elsey observed it in great abundance on the Victoria River."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'lilac-purple' and 'wax-yellow' are each divided at a line end after the hyphen, so the print cannot show whether the hyphen belongs to the word or only to the division; the words give both with a hyphen.",
+   "words": "The adult has the forehead, lores, ear-coverts, and throat deep velvety black; from behind the eye, round the occiput, and down the sides of the neck a mark of verdigris-green, gradually blending into the yellowish green of the upper surface and wings; across the breast a broad band of shining lilac-purple, below which all the under surface is shining wax-yellow; tail black; bill flesh-white at the base, tipped with blood-red; feet flesh-colour."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Fractions read 3 3/4, 3/8, 2 1/2, 2 1/2, 5/8, as in the words.",
+   "words": "Total length 3¾ inches; bill ⅜; wing 2½; tail 2½; tarsi ⅝."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The young bird has the head grey; upper surface light olive; under surface pale buff; chin white; primaries and tail brown; irides dark brown."
+  }
+ }
+}

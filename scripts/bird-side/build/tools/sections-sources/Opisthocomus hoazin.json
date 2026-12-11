@@ -1,0 +1,26 @@
+{
+ "bird": "Opisthocomus hoazin",
+ "files": {
+  "sections/wikipedia/Hoatzin.html": {
+   "url": "https://en.wikipedia.org/wiki/Hoatzin",
+   "fetched": "2026-12-08T00:13:21Z",
+   "bytes": 303046,
+   "sha256": "dcf53304c35664d423c56935ff2f2f76c9c6b08989e257d8cb1a0e1f8ef647a6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q188660.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q188660.json",
+   "fetched": "2026-12-05T05:32:17Z",
+   "bytes": 150962,
+   "sha256": "591193d0b5159c8ec00d56a2eaa57090ee3b723f953c4a0f066b0345c1909252",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q188660.html": {
+   "url": "https://www.wikidata.org/wiki/Q188660",
+   "fetched": "2026-12-08T00:13:31Z",
+   "bytes": 529913,
+   "sha256": "21fa78d5eaa0fc98fe7966854c7fa3c89b7a1b9e0ec39edd483da62b248cd2e1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

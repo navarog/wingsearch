@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "A faint grey + stands just before MICROPTERA. It is thinner and lighter than the type and looks like a hand-added pencil cross, not print, so I did not count it; I cannot be fully certain it is not a printed sign. Scientific name and Male, Female, and Young are in capitals and small capitals (type style); the numeral reads CCCLII.",
+   "words": "THE AMERICAN WOODCOCK, OR BOGSUCKER. Microptera americana, Aud. PLATE CCCLII.—Male, Female, and Young."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "The former is a much gentler bird than the latter, and although both see at night, the Woodcock is more nocturnal than the Snipe."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It is that the Woodcock, although a prober of the mire, frequently alights in the interior of extensive forests, where little moisture can be seen, for the purpose of turning up the dead leaves with its bill, in search of food beneath them, in the manner of the Passenger Pigeon, various Grakles, and other birds."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The print divides Bog- / sucker at a line end; taken as one word, as given.",
+   "words": "The American Woodcock, which in New Brunswick is named the Bogsucker, is found dispersed in abundance during winter over the southern parts of the Union, and now and then, in warm and sequestered places, even in the Middle Districts."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "The nest, which is formed of dried leaves and grass, without much apparent care, is usually placed in some secluded part of the woods, at the foot of some bush, or by the side of a fallen trunk."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "The eggs, which are laid from February to the first of June, according to the latitude of the place selected, are usually four, although I have not very unfrequently found five in a nest."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "A brown stain lies over the end of pretty at the end of the third line; the word is still readable.",
+   "words": "They average one inch and five and a half eighths in length, by one inch and an eighth in breadth, are smooth, of a dull yellowish clay colour, varying in depth, and irregularly but pretty thickly marked with patches of dark brown, and others of a purple tint."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Its flight is performed by constant rather rapid beats of the wings, and while migrating it passes along with great speed."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "The apostrophe in Heron’s is curly in the print, as given.",
+   "words": "The food of the Woodcock consists principally of large earthworms, of which it swallows as many in the course of a night as would equal its own weight; but its power of digestion is as great as that of the Heron’s, and it is not very often that on opening one you find entire worms in its stomach."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "It obtains its food by perforating the damp earth or mire, and also by turning the dead leaves in the woods, and picking up the worms that lie beneath them."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Extremely abundant in the Middle and Eastern Districts, as well as in the interior, where it breeds, as far as Nova Scotia."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Equally abundant in winter in the Southern States, though many migrate southward."
+  }
+ }
+}

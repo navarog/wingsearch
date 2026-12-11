@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after vallisne is printed as a short slanting stroke (a prime); the words give it as a straight apostrophe. It is present in both, so not counted. The common names are set in capitals and small capitals with a large first letter (CANVAS-BACK. WHITE-BACK. BULL-NECK. CAN.), taken as type style; the print has a space after the opening double quotation mark before CAN, width of space only. Æ is a ligature in print and in the words.",
+   "words": "Æ. (A.) vallisne'ria. (Name of a genus of aquatic plants, the wild celery, V. spiralis, dedicated to Antonio Vallisneri, an Italian naturalist. Figs. 643, 647, 648.) Canvas-back. White-back. Bull-neck. “Can.”"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "decidedly is divided de-/cidedly at a line end; 2½ is printed as 2 with a small stacked fraction; the apostrophe in Goose’s is curly in print.",
+   "words": "Bill high at base and narrow throughout or scarcely widened toward end, sloping gradually up to top of head in line with sweep of forehead, altogether somewhat like a Goose’s in shape; decidedly longer than head, 2½ inches to nearly or quite 3 in length, measured along culmen; nostrils reaching middle of bill, their fore end half-way from upper corner to end of bill."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "North America at large; breeds from the northwestern tier of States N. to Alaska, in the Rocky Mts. farther S. and in Nebraska, Oregon, and Nevada; winters in the U. S. and southward to Guatemala, formerly abundantly along Atlantic"
+  },
+  "range1-2": {
+   "same": true,
+   "note": "The line ends Chesa- with the hyphen, as in the words; the letters way.) after it belong to a figure caption beside the text.",
+   "words": "coast S. from the middle districts, especially in the Chesa-"
+  },
+  "range1-3": {
+   "same": true,
+   "words": "peake; rare from the middle districts northward."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "I have found it breeding in North Dakota, lat. 49°."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "grayish- stands at a line end and olive begins the next line; the hyphen can be the hyphen of the compound (like greenish-drab on the same line) or only the line division, the print cannot tell which. The words have grayish-olive.",
+   "words": "Nesting quite like that of the Red-head; eggs less buffy, greenish-drab or grayish-olive, of a darker shade than usual in eggs of the Red-head."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "gastronomers is divided gas-/tronomers at a line end; Anatinæ is printed in italics with the æ ligature.",
+   "words": "When feeding on wild celery the flesh acquires a peculiarly fine flavor, which has gained for the bird great renown among gastronomers; but its flesh is of no special excellence under other circumstances, in fact inferior to that of most River Ducks (Anatinæ)."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "celebrated is divided cele-/brated at a line end; the double quotation marks are curly in print, with a space after the opening one (width of space only).",
+   "words": "The earliest reference to this bird in literature that I know of is in President Jefferson’s celebrated Notes on Virginia, where it appears as the “Sheldrach, or Canvas back,” e. g. p. 77 of edition of 1786."
+  }
+ }
+}

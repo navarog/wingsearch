@@ -1,0 +1,947 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passer italiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To look at, the Italian sparrow is something in between the Spanish sparrow and its close relative, the house sparrow.",
+   "key_sha256": "84675e8e93088cbfcad8b7ade636b22be76b41249749754c3165db8e7b196ff8",
+   "note": "The grounds say it is \"intermediate […]\", the latter \"closely related to […]\". The line keeps both points.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unofficially, it is counted as Italy’s national bird.",
+   "key_sha256": "911379209111a0ed27c4fe5e76f5461e9e0410152de516a68c9f0d3184c89edf",
+   "note": "The grounds say it \"is unofficially considered […]\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "lead-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s head has the pattern of a Spanish sparrow’s, with a chestnut crown and white cheeks. But his pale grey underparts lack that bird’s black streaks.",
+   "key_sha256": "b469482135cf28198097032607db17ca2f848c048d92a79a3fdb4e7663b546c2",
+   "note": "The grounds give \"head patterned like […] ... and white cheeks\" and \"underparts are pale […]\". The line leaves out the nape and sides of the head, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "lead-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is nearly the same as a female house sparrow. Unlike a female Spanish sparrow, she has no black streaks underneath.",
+   "key_sha256": "b932245ba67a6b0b6081a4950eb0b8f1d32f4a56b2722b39ca35fabce7eb5569",
+   "note": "The grounds say \"nearly identical to […]\" and that she differs from the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "old1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book has the bird under the names of its own day: “Alpine Sparrow” and “Pyrgita cisalpina”. It says the female is so like that of “P. domestica” that “one description will apply to both”.",
+   "key_sha256": "3563e0f7148ed92f8c7bb34cb275ce0330b26882515dcc9e0734f6313f3bd12b",
+   "note": "Gould's 1837 Birds of Europe heads the entry \"ALPINE SPARROW. Pyrgita cisalpina\" and says \"The female is so like that of P. domestica that one description will apply to both\". The source kind and year match.",
+   "rests_on": [
+    "H:s",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "old1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, the book says, the top of the male’s head and the back of his neck are “a pure bright chestnut”; after the autumn moult they are redder.",
+   "key_sha256": "b42b5377a067e8ec6e964467f9649d1cc27e3f123b897e67353ba64ffc71f877",
+   "note": "The book says \"of a pure bright chestnut in summer, becoming, after the autumn moult, of a redder tinge\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "dna1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How did such a bird begin? As a hybrid, a cross of Spanish sparrows with house sparrows: that is what a study of its DNA, published in 2011, indicates.",
+   "key_sha256": "00fab877b814c803821ebfd0c91094769d7c186be5716c1fcabca956f9bb1d30",
+   "note": "The grounds say \"A DNA analysis ... published in Molecular […]\". The line keeps the hedge \"indicates\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "dna1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where Italian and Spanish sparrows both live, the two now breed side by side without crossing.",
+   "key_sha256": "ea6bbcc7706e5dd7c709d33f25a64e4c22ff0f777b7156c09495f0855f5442f7",
+   "note": "The grounds say it \"is now […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14–16 cm",
+   "key_sha256": "9b2befbbd15656f89a0198b5f9e44d59bfc3ebf40f9d802d32dd78b6b0ecba75",
+   "note": "The grounds give \"14–16 centimetres […]\". The word \"about\" hedges only the comparison with the house sparrow, not the figure.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 5.3–6 cm",
+   "key_sha256": "c43eb08e56980c2310e4d89ababc187ece4bafb93f7bdd7eb4e63a8c4b210f8e",
+   "note": "The grounds say \"The tail is […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wing: 7.3–8.2 cm",
+   "key_sha256": "af439ff46788dcd3e3f1e816303a38a765396980274f072f94f1893a6188d973",
+   "note": "The ground says \"wing lengths for […]\". The number, unit, span and the male are all kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "w-winter",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight in winter: 30 g",
+   "key_sha256": "06d15cd0bec3327a05554ed1c35a6408d7e598e82c40f484a172deebd1b64043",
+   "note": "The ground says the weight \"varies seasonally […]\". The line gives 30 g for winter.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "w-summer",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight in summer: 26 g",
+   "key_sha256": "7deeaa1167bfe330c9d7859f96e632dff723be1524f9bbf461aa3c9a52b68938",
+   "note": "The ground says \"to 26 grams […]\". The line gives 26 g for summer.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small and chunky, it is a bird of grey and brown feathers. Male and female differ in the pattern of their plumage, and slightly in length.",
+   "key_sha256": "8375034247b2da218ebde7213863b35f85f3465f32fa3e72b96177fe686aaee2",
+   "note": "The grounds say \"a small chunky […]\" and \"The sexes differ […]\". The line restates these faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1837 book tells the female from that of “P. domestica” by a lighter ash-colour on the head and the back of the neck, and by tints that are generally paler.",
+   "key_sha256": "3259e823b182cd666c56b1f3b9dee70e827842840edbd7781bf66120f5b5c753",
+   "note": "Gould's 1837 Birds of Europe says the head and back of the neck are \"of a lighter ash-colour\" and \"its tints are generally paler\". The kind of source and the year match the grounds.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives where people live: in towns and cities, and on farmland.",
+   "key_sha256": "7aaf07481e7055e3d58169bca7a6879360095779a4bf1eeadf22b26a3628b37e",
+   "note": "The ground says \"associated with human […]\". \"Farmland\" is a plainer word for agricultural areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range it is a plentiful, well-known bird of houses.",
+   "key_sha256": "b677d47ac084e445b5d0d96a0963666869b4216a698113385e20c9b246b09adb",
+   "note": "The ground says \"In most of […]\". The hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "dens",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs on one square kilometre: 58–160 pairs",
+   "key_sha256": "6bd50bc352a858a17aef6f90b9f15709ac0e38761653cd6c45e1ee0e1fd6221a",
+   "note": "The ground says \"population density of […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most of Italy’s cities the Eurasian tree sparrow lives beside it. In Naples there are some parts where that bird has taken its place entirely.",
+   "key_sha256": "12f73809f165c42dacba39fa54d05225ca227c26f504aaefb59b09fd9a816790",
+   "note": "The ground says \"In most cities […]\". The hedges \"most\" and \"some parts\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is seeds and insects.",
+   "key_sha256": "9ef544c083d16aa24e85e218f03f50c34795c831ad94d7b73b5bf5c97dcf8b14",
+   "note": "The ground says \"feeds mostly on […]\". The line keeps the hedge as \"Most of its food\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–8 eggs",
+   "key_sha256": "f9cdda466e7bff946ad6826ab906352dc4cad6da23e8aeb31be918b7107d0e7c",
+   "note": "\"Broods may contain […]\": the span and unit match, and a range carries the \"may\". A clutch is the set of eggs the sentence calls a brood.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brood may hold as few as two eggs or as many as eight. The average is about 5.2.",
+   "key_sha256": "2aeafb2130e94e6f6b9f11bd3cd35b9593cfcfbbccd46578f0f2653fc418ba56",
+   "note": "\"may contain two […]\": the hedges \"may\" and \"about\" are both kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs seem to be no different from those a house sparrow lays.",
+   "key_sha256": "10effb2ad25a768dc454c881b36a75409234c429764bdda03e8f5efe68d0c746",
+   "note": "\"do not seem […]\": the hedge \"seem\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To tell others that a nest is his, a male calls “chreep”, much as a Spanish sparrow does.",
+   "key_sha256": "bdceb6bddcc04aeb74ed5c0c3241b2d733716549bab771f5d3276eafcf7ed402",
+   "note": "\"gives a chreep […]\": the line rephrases this plainly.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A faster form of the same call is part of his courtship display.",
+   "key_sha256": "583c5b73d7d3164eb0c064298bcc3a4d24cd4a4c71fe86dd2d547fa16f0c70e0",
+   "note": "\"a faster version […]\": the line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1837 book could learn nothing about the nesting or the eggs of the two species on its plate; this bird is one of the two.",
+   "key_sha256": "61978267ac6355acf89018e6df052f724243feaa0a7b5db3e42afbb0267e0b44",
+   "note": "Gould's 1837 Birds of Europe says \"Of the nidification and eggs of the two species here figured we have been unable to obtain any information\", and the plate shows \"a male of each species\". The book entry heading is \"Pyrgita cisalpina\"; the grounds themselves do not state that this is Passer italiae.",
+   "rests_on": [
+    "nest1",
+    "name1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This sparrow is a social bird. In many ways it behaves as the house sparrow does.",
+   "key_sha256": "f3f69eb12484cee6971fede894be8b81c46db30e5e19442f2f5388918dfd80c3",
+   "note": "\"It is a […]\" and \"behaviour is similar […]\": both claims are carried.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hybrids of this bird and the Eurasian tree sparrow have been recorded as well.",
+   "key_sha256": "c23068d3be652a4efbc4c03c30aaaf83754964d190a42288d1940cae67410641",
+   "note": "\"has been recorded […]\": the line says the same, and \"as well\" matches \"Besides intergrading\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it stays put. Outside the breeding season it does wander to some extent, mostly not far, though such wanderings may reach southern France.",
+   "key_sha256": "d280b7a16cebe871915f1ef4478f80c6e3abd24591ee868d20d34e6bde28bcfa",
+   "note": "\"mostly sedentary\", \"wanders to some […]\" and \"mostly local, but […]\": all hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls and songs are similar to both a house sparrow’s and a Spanish sparrow’s.",
+   "key_sha256": "8f0c18f89fd53d99d4df1a8649a822ab54f4067e8c58453c75adafa07b524689",
+   "note": "\"vocalisations ... are similar to […]\": \"calls and songs\" is a plain rendering of vocalisations.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In natural surroundings they carry better than a house sparrow’s.",
+   "key_sha256": "9402fc9c45d949061c34efe684a4ae553069088d57c2ebf4e7f663a140600846",
+   "note": "The grounds say \"Its vocalisations carry […] line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across southern Italy the song of the males shades slowly into the Spanish sparrow’s. Where Italian and house sparrows overlap, the two sound alike.",
+   "key_sha256": "cfec639b373a40ddbd44b07510b879d83878012f7802bc7a5d8cdf51324aafc2",
+   "note": "The line keeps \"grade slowly into […]\" and \"in the area […]\".",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Italy’s main part is filled whole, though the sentence names only the north and the middle of Italy. Corsica is filled as the sentence names it.",
+   "key_sha256": "69bd24a7de6390db09b95a68485c5a59f7bee72d72b4ab0032f561d5f24b30ca",
+   "note": "The legend and map grounds show \"northern and central Italy\" filled as \"Italy (main part)\" and \"Corsica\" filled as Corsica. The line states this, including that the sentence names only the north and centre.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in the north and the middle of Italy, on Corsica, and in small parts of Slovenia, Austria, Switzerland and France.",
+   "key_sha256": "357be1524df49394508a2018931e6fd679431311da008d03592f9f1b49226a9d",
+   "note": "The line matches \"northern and central […]\"; only the order of the countries is changed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "zone",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Width of the strip where it and the house sparrow cross: about 20–30 km",
+   "key_sha256": "b8872df7ced8f0e0c66fd4dc7c3ce8e256039ca8fbb15b5b064ca250ff53965c",
+   "note": "The ground gives \"a narrow hybrid […]\". The figure, its unit and the hedge \"about\" are kept, and the name fits a hybrid zone.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In southern Italy, from around Naples on to western Sicily, the birds grow more and more like Spanish sparrows the further south they live, in looks and in way of life. In western Sicily they resemble pure Spanish sparrows.",
+   "key_sha256": "16c2ec8a20453dcf443a760eb67b52ad178454dd0da39d3e55f027d72f758aa4",
+   "note": "The line keeps \"increasing in their […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sardinia has Spanish sparrows. The sparrows of Malta, of Crete and of the islands near them are in-between birds that resemble the Italian sparrow.",
+   "key_sha256": "77e63d62f994da71977f5a6120378f5a7fb2fb439845b1ce3c853a987faf2f11",
+   "note": "The line keeps \"Sardinia is occupied […]\" and \"Malta, Crete, and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding pairs are believed to number between 5 and 10 million. Of these, an estimated 750,000 to 900,000 pairs live in towns and cities.",
+   "key_sha256": "fe9e2dc15d2bf0579718b4ee2f8e79d7c79137bb1121ec5d09c9fc140a72301b",
+   "note": "The line keeps \"believed to comprise […]\" and \"750,000 to 900,000 […]\", with both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "fall-it",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in Italy, 2000 to 2005: 27.1%",
+   "key_sha256": "b1b2d18ca1c092dfe674d6e8e8f698e835dedb6f8a044fd8cfb67291b0b3e1ff",
+   "note": "The ground says \"Between 2000 and […]\", which matches the figure, span and name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "fall-town",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in towns, 1998 to 2008: about 50%",
+   "key_sha256": "6f1eaf9ebbec518a307d287b69c189f79a2cae47e09cb4e6b850b8f6deb0a237",
+   "note": "The ground says \"From 1998 to […]\"; the span and the hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up to the middle of the 1990s its numbers kept growing, probably because towns and cities were growing.",
+   "key_sha256": "7375c776359641d31a7197574746c8cbbf36e7eefbc7f517d3546f590ede4e5f",
+   "note": "Matches \"Up to the […]\", and the hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study lists a large number of possible causes for the bird’s decline; too little insect food, more intensive farming and fewer green areas are among them.",
+   "key_sha256": "72eba6726beab5564acdb3a7226eab6d99a03c8806f0eea888b82099fab3bf3c",
+   "note": "Matches \"listed a large […]\". \"Possible\" keeps the hedge \"potential\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Enrico Hillyer Giglioli, a zoologist from Italy, wrote in 1881 that this sparrow holds “conservative opinions”: it keeps strictly inside the political frontiers of his day.",
+   "key_sha256": "63659dce91317118f80476a5504521929d00a7428046ca4c740cf303c896108c",
+   "note": "Matches \"Italian zoologist Enrico […]\". \"Of his day\" fairly renders \"our current\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At Pompeii, pictures have been found of this sparrow or of one of its relatives.",
+   "key_sha256": "c1bdcca20b4e65fa169d5f7a83f377944b18b2e85fe479dd762fa3b7a2bf272b",
+   "note": "Matches \"Portrayals of the […].\"",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s black patch on throat and chest is called a bib, or a badge. In fresh plumage outside the breeding season it is dull; wear and preening make it brighter.",
+   "key_sha256": "b05cb3253ff983b9d21bdc5d464c7c9449e5aaf327a9a2fb42de9db576ee84d4",
+   "note": "Matches \"known as a […]\" and \"is dull in […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the cisalpine sparrow.",
+   "key_sha256": "0af89f94e7e394ed7af0bdbeb80843c1f94a49673ba3828172e64ba35ea12693",
+   "note": "Matches \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heading of the 1837 book’s account also carries the name “Le Gros-bec cisalpin”.",
+   "key_sha256": "5ed0806aa774807c1fe2ea8ef246a1abc2b78b6223852e367eb2dc904a4595f7",
+   "note": "The heading of Gould's 1837 Birds of Europe account reads \"ALPINE SPARROW. Pyrgita cisalpina, Cuv. Le Gros-bec cisalpin.\", so the kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just what this bird is has been argued over. It has been taken for a stable hybrid of two sparrows, the Spanish and the house sparrow, and for a subspecies of the one or of the other.",
+   "key_sha256": "bf21092b3510eaa88565f9181f4f3b3c06be9a83b5a28b5dd8e28939b751f6be",
+   "note": "Matches \"a matter of debate\" and \"variously regarded as […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If only for convenience, many authorities treat it as a species of its own.",
+   "key_sha256": "981d14625cc3d841961d31b04168ae252100001b499761b00a9ce1e591296c02",
+   "note": "Matches \"Many authorities ... recognise it as […]\". The line leaves out the named Handbook, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Others see just a hybrid in it and pay it no heed; many conservation groups are among them.",
+   "key_sha256": "944e6e1f08f529dc96126f4ef991adc5685929fe314ad6796d832c0842a6ea86",
+   "note": "Matches \"Others, including many […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Italian sparrow”, the revision of 14 September 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q937933, as it stood on 14 November 2026: it has no statement of a wingspan. Gould, 1837, vol. 3, the unnumbered page of the “Alpine Sparrow”: the passages held give no measure of the bird.",
+   "key_sha256": "ae8f43152bdd49a02db21d0b2da84610158ca241df30e13255894632866f4aed",
+   "note": "The article gives only \"wing lengths for […]\", which is a wing length, not a wingspan, and no list, caption or box gives one. Wikidata has no P2050 statement, and the Gould passages give no measure."
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight changes with the seasons: it is heavier in winter.",
+   "key_sha256": "e3d37f94614dd0657ccea686a94ff9c993ea769e7851889415513df78894ffe1",
+   "note": "\"weight varies seasonally […] … in the summer\" carries both the seasonal change and the heavier winter weight.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "1457bb39c37789d47bdcc16738c77932fb87aeb5052457ba60b2792772c2b3a9",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\" for the word \"insects\" from \"feeds mostly on […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s alone: Italy’s main part and Corsica. Slovenia, Austria, Switzerland and France are left plain: the sentence gives the bird only small parts of them. Sicily, Sardinia, Malta and Crete are plain too: the lines below tell of birds in western Sicily that resemble Spanish sparrows, of Spanish sparrows on Sardinia, and of in-between birds on Malta and Crete. So is southern France, which wandering birds may reach.",
+   "key_sha256": "0813f2437724988c52e6eab8779492c2c4386df0db371446c36a3cce2ca79f9c",
+   "note": "It matches the map (\"Lives: Italy (main part), Corsica\") and the grounds: \"small parts of […]\", western Sicily birds that \"resemble pure Spanish sparrows\", \"Sardinia is occupied […]\", intermediates on Malta and Crete, and wanderings that \"may extend into […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fall in Italy mirrors the falls of the house sparrow all over Europe.",
+   "key_sha256": "b4f53055c0a07a212ca96108995c165c30351c548e14f5d2b90ef77cf3d2738b",
+   "note": "The note follows \"declined by 27.1 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern and central Italy”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5ab9eaf5138fafe5b0a0cb2d3d0e454912b19116cae1483ec01c01f73b088746",
+   "note": "The sentence says only \"northern and central Italy\", but the fill covers Italy's whole main part, including the south, where the article tells of a cline towards Spanish sparrows. The part-fills-whole allowance is given for book passages, so it is unclear whether this sentence carries the full fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Corsica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Corsica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3b961f5f5771a46273bfded8e880d7eb2aae2a09c5d5e2885b1820bf9c318bee",
+   "note": "The sentence \"The Italian sparrow […] … Corsica\" names the land plainly as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between two sparrows",
+   "key_sha256": "772d9d1e87f4b265890add65dbfcb40f6f74bb2ea553490f5fd1d82e7442f7a3",
+   "note": "The title fits what stands under it: \"intermediate between the […]\", the male's Spanish-sparrow head pattern, the female being like the house […] hybrid origin.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "H:s",
+    "size2",
+    "size1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "653b6d6bfdf9e5e4dbb54491236e182715cffe2d816b209001656072aa8df730",
+   "note": "The figure is given as \"14–16 centimetres … in length\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail",
+   "key_sha256": "ea942ab28d7c5258f9e6992bd901a67a5ed6569b91cfa3249e640325580f05a3",
+   "note": "The figure is given as \"The tail is […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wing",
+   "key_sha256": "3aa1ad3bc1a2ca1e3e0e1354170b855aa887c2fce7cfa75a4f471ae8fa32a9b6",
+   "note": "The source says \"wing lengths for […]\", so the row name \"A male's wing\" is right for the figure.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "089191e64cd72a84a7ed22e1a3a6be36f2a8541eb23120d5e5e2cc1b70c10312",
+   "note": "Everything under the title (length, tail, male wing, seasonal weight, plumage, sex differences and Gould's 1837 female description) is about size and look. The title claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "41cb26466211a2176f4448d6edf8e07013296b672a0661ce86b11fd4067f7f77",
+   "note": "The lines under it cover social behaviour, hybridising, wandering (\"mostly sedentary… wanders to some extent\") and vocalisations. All of these fit \"Behaviour and voice\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "This narrow strip of hybrids lies in the southern Alps, where the bird’s range reaches furthest north.",
+   "key_sha256": "6680e6f687ce718f17cef5c16ac98074f8f5e63b933b99ebbc63beb421c724dd",
+   "note": "The source says \"At the northernmost […]\", which carries the narrow strip, the southern Alps and the furthest-north reach.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Italy is filled as its main part, whole: one sentence names the land, and another places the bird in its north and middle. Corsica is filled as its sentence names it.",
+   "key_sha256": "b3da94466a460e52ea09e592ca2ac4c8459ba293bfd43c60b05958274bfad9e1",
+   "note": "The first sentence says \"found in Italy\" and the second \"northern and central […]\". The legend fills Italy (main part) and Corsica under Lives, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "From around Naples south to western Sicily, the birds grow more and more like Spanish sparrows, in looks and in way of life. In western Sicily they resemble pure Spanish sparrows.",
+   "key_sha256": "570950e36e6e7fe5505d42fcc3eba54706f42b95b578e8e3d675a4aa502999ce",
+   "note": "The source says birds increase \"in their similarity […]\". The line keeps this without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled for two sentences of Wikipedia’s alone: Italy, drawn as its main part, and Corsica. One sentence names Italy as a land; the first line below places the bird in its north and middle. Slovenia, Austria, Switzerland and France are left plain: the sentence gives the bird only small parts of them. Sicily, Sardinia, Malta and Crete are plain too: the lines below tell of birds in western Sicily that resemble Spanish sparrows, of Spanish sparrows on Sardinia, and of in-between birds on Malta and Crete. So is southern France, which wandering birds may reach.",
+   "key_sha256": "fd75f3e9f33e9f424c51d8df7920b223b10701bac6a00aa29f509dac5b3d3f63",
+   "note": "The note matches its grounds: \"small parts of […]\", \"intermediates\" on Malta and Crete, and wanderings that \"may extend into […]\". The map shows only Italy (main part) and Corsica.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer italiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Italy”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2792358f56e8f19a3c06358476cae6273f590ac60874e455008b6effb1a1d77a",
+   "note": "The sentence says the bird is \"found in Italy\", naming the land as a place where it lives, with no hedge. That carries the Lives fill of Italy (main part).",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

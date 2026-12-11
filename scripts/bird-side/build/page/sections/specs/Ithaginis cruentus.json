@@ -1,0 +1,636 @@
+{
+ "bird": "Ithaginis cruentus",
+ "slug": "blood-pheasant",
+ "name": "Blood Pheasant",
+ "sources": {
+  "wikipedia": "Blood_pheasant",
+  "wikidata": "Q839539"
+ },
+ "why": [
+  "The bird is named for the marks on its breast: the article likens the crimson-edged feathers there to dashes of blood, and the book of 1850–83 says the male’s breast looks stained with blood. So the lead is that look, told once from each source; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (30 sentences), so the page keeps most of it: figures where it gives them (the clutch, the days between two eggs and on the eggs, the subspecies described), the book beside it for the look of male and female and for how the bird came by its names, and a map filled from the article’s sentences alone, since the book gives the bird a range of mountains and no country."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "As if stained with blood",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "On breast, belly and sides its feathers are shaped like lances. Their tips are green, edged with crimson: together they look like splashes of blood.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1850–83 says the male’s breast feathers have a blotch of deep blood-red near the centre of either margin, so that the breast looks “stained with blood”.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a rather small pheasant with a short tail, about 43 cm long: as big as a small fowl.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, its plumage is the colour of dark ash, and the feathers have white shafts. The chin feathers are deep crimson.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its black bill is short, convex and very strong, and it has a small crest of feathers of various colours.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female alike have red feet. Round the eye runs a ring of bare skin, typically crimson; in a few subspecies it is orange.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "The female is more evenly coloured: dull brown all over, often with some grey on the nape.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look4b",
+      "say": "The book of 1850–83 gives the female a rust-red face, ear-coverts and throat; the rest of her plumage is reddish brown, minutely freckled with black.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Home and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers coniferous forest or mixed forest, and scrubby ground near the snowline.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It shifts its range with the seasons: in summer it is found higher up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "When snow builds up in autumn and winter, it moves to lower ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on moss, ferns, lichens and the shoots of pines.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Looking for food, it moves with the snow line.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–14",
+        "unit": "eggs",
+        "as": "4-14 yellowish-white eggs",
+        "on": [
+         "wp:Ecology/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "From one egg to the next",
+        "stat": {
+         "id": "gap",
+         "fig": "2–3",
+         "unit": "days",
+         "as": "two or three days",
+         "on": [
+          "wp:Ecology/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Incubation of the eggs",
+        "other": true,
+        "stat": {
+         "id": "incub",
+         "fig": "27–33",
+         "unit": "days",
+         "as": "27-33 days",
+         "on": [
+          "wp:Ecology/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female’s eggs are yellowish white, speckled with brown.",
+      "on": [
+       "wp:Ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "While the eggs are incubated, it is the male’s job to keep other male pheasants out of the territory.",
+      "on": [
+       "wp:Ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Mature females start to nest in early May: in brush, small caves, holes in trees near the ground, or under heaps of paddy straw with trees around.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest is a shallow hollow shaped like a pot, which they dig and line with feathers, moss and pine needles.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is monogamous, keeping to one mate, which the common pheasant is not.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It takes one year to become sexually mature.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The breeding season starts as April ends. Males then court by displaying before the females: they bite wattles, fly at one another breast to breast, or leap high with kicks towards the other’s bill.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": []
+   },
+   "map_wikipedia": [
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "IN-SK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Sikkim"
+     }
+    },
+    {
+     "area": "CN-XZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Tibet"
+     }
+    },
+    {
+     "area": "BTN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bhutan"
+     }
+    },
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Myanmar"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Myanmar is filled whole, though its sentence names only the north. The great Himalayan range, named in the book, is not drawn.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone; Tibet stands on it as Xizang. Myanmar is filled whole, though its sentence names only northern Myanmar. India is not filled outside Sikkim, though the first line below gives the bird the north and east of India. China is not filled outside Tibet, though the lines below give the bird its south, its centre and its south-centre. The Himalayas, named in the first line below and, as “the great Himalayan range”, in a book of 1850–83, are not drawn by themselves.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the lower Himalayas it is widespread: across the north and east of India, Nepal, Bhutan, the south of China and the north of Myanmar.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A book of 1850–83 calls it a bird “peculiar to the great Himalayan range”.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It lives in the mountains of Tibet, Sikkim and Nepal, of the north of Myanmar, and of the centre and south-centre of China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Sikkim, in India, has it as its state bird.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least Concern, a status it has had since 2009; its numbers worldwide are thought to be stable.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Even so, over half of the birds are considered under threat: from loss and breaking-up of habitat, illegal hunting and disturbance by people.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It nests on the ground and sits rather long on its eggs, which leaves it especially easy to harm by trampling and by grazers wearing down its habitat.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The sexes look so unlike that Major General Hardwicke, who first made the bird known, described them as distinct species, says a book of 1850–83. He called them cruentus and Gardneri.",
+      "on": [
+       "name9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Living so high has required adaptation: to a lack of oxygen (hypoxia) and to a great deal of ultraviolet radiation.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the blood partridge.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1850–83 heads its account “Sanguine Francolin”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to the pheasant family, the Phasianidae, and is the only species of its genus, Ithaginis.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book of 1850–83 finds it plainly right that Wagler made it the type of a genus of its own.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies described",
+       "stat": {
+        "id": "subsp",
+        "fig": "12",
+        "unit": "subspecies",
+        "as": "Twelve subspecies",
+        "on": [
+         "wp:Taxonomy/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "How many subspecies are valid is disputed; the counts of various authorities run between 11 and 15.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s, and no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "it says what a large share of the birds is held to be in danger from; it states no Red List status of the bird and no year; a line of the part tells it"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its tail has 12 feathers, nearly equal, with white shafts and whitish ends. The tail’s coverts are a rich crimson red.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length; the part on its look has its four tiles"
+  },
+  {
+   "say": "A book of 1850–83 describes the male with a buff crown, a dull grey crest, a blood-red throat, and deep red legs and feet.",
+   "on": [
+    "size3"
+   ],
+   "why": "left out for length; the lead has the book’s words on the male’s breast"
+  },
+  {
+   "say": "A female’s choice of mate depends on such things as how long the tail and the ear tufts are, and whether the wattle has black points. Neither the wattle’s size or colour nor how bright the plumage is affects her choice.",
+   "on": [
+    "wp:Ecology/p1/s3"
+   ],
+   "why": "left out for length; the sentence does not say whose tail, ear tufts and wattle are meant, and the line could not say it either"
+  },
+  {
+   "say": "In south-west China, much of the range of pheasants lies where the giant panda lives too. In the protected areas concerned, grazing livestock has become the most common disturbance by people.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "left out for length; the sentence speaks of pheasants in one part of China, not of this bird alone"
+  },
+  {
+   "say": "They differ mainly in the males’ plumage, above all in how much red or black there is on forehead, throat, chest, neck and tail, and in whether the wings have rufous.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length; the line on the disputed count stands"
+  },
+  {
+   "say": "The book adds that what he could tell of the bird was “very meagre”, and regrets that little more had been learned since.",
+   "on": [
+    "name9"
+   ],
+   "why": "left out for length; the fact above it is the livelier of the two"
+  },
+  {
+   "say": "The book of 1850–83 says it differs from all the other birds of its group in that region in structure, and in how its colours are distributed.",
+   "on": [
+    "range1"
+   ],
+   "why": "left out for length; the line on Wagler’s genus keeps the book’s verdict"
+  },
+  {
+   "say": "The book of 1850–83 says its figures show the two sexes at natural size.",
+   "on": [
+    "size5"
+   ],
+   "why": "it speaks of the book’s plate, and the page has no picture of the book to set it beside"
+  },
+  {
+   "say": "The wing coverts are tinged with green, and each feather has a broad white stroke along it.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length; the part on its look has its four tiles"
+  },
+  {
+   "say": "The book of 1850–83 gives the male a grey tail that fades to greyish white at the tip, its feathers broadly margined with blood-red over the basal three-fourths.",
+   "on": [
+    "size3"
+   ],
+   "why": "left out for length; the article’s line on the tail stands"
+  },
+  {
+   "say": "Some of the subspecies described are highly distinctive and others are not; part of the variation appears to be gradual (clinal).",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length; the line on the disputed count says what follows from it"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.7.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; the rules do not let it be shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Blood pheasant”, the revision of 8 May 2026: no sentence, list or caption gives one. Wikidata, item Q839539, as it stood on 6 September 2026: no mass. Gould, 1850–83, the unnumbered page of the account: none in the passages held."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blood pheasant”, the revision of 8 May 2026: no sentence, list or caption gives one. Wikidata, item Q839539, as it stood on 6 September 2026: no wingspan. Gould, 1850–83, the unnumbered page of the account: none in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The lead has no ruler: the article gives one length and nothing to set beside it.",
+  "The names: the page’s name is the card’s, Blood Pheasant. The article gives blood partridge as a second name; the 1850–83 book heads its account Sanguine Francolin. Each is told under Its names as its source’s.",
+  "The length: the article writes it as about 17 inches, with 43 cm in brackets after it. The hedge stands apart from the metric figure, so a figure could not hold both; the length is said in a line of the lead, as about 43 cm. The book’s passages give no measure; one says only that its figures show the two sexes at natural size (under candidates).",
+  "The marks like blood: the article’s description names no sex for them; the book gives them to the male. The lead tells each as its source’s. The article’s second paragraph on its look then sets the female apart as duller.",
+  "The female: dull brown, often with some grey on the nape, in the article; rust-red on face and throat and reddish brown otherwise in the book. Both are shown, one under the other, each as its source’s.",
+  "The clutch: the article has 4 to 14 eggs. Wikidata has a “litter size” of 3.7, which is no whole number and is not shown; it lies below the article’s span, and the two are not settled here.",
+  "Days on the eggs: the article has 27 to 33 days. Wikidata’s 37 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown. The two differ; only the article’s stands.",
+  "The card: only its nest (ground) is shown, in Nesting. The card’s wingspan of 78 cm is not shown; no source in hand gives a wingspan or a weight (two notes of not found). The card’s food is invertebrates and seeds; the article names moss, ferns, lichens and pine shoots.",
+  "Food: the build has no picture read for moss, ferns, lichens or pine shoots, so the food is said in a line, and Habitat and Food stand as one part (“Home and food”).",
+  "Subspecies: the article says twelve have been described and, in another place, that authorities count between 11 and 15 as valid. Both are shown, the first as a figure, the second as a line.",
+  "The map, the book: the book’s one word on where the bird lives is “the great Himalayan range”, a range of mountains, which the rule of names does not fill. It stands under not_drawn, and no fill rests on the book.",
+  "The map, the sentences: five places rest on sentences of the article, each as “lives”: Nepal, Sikkim and Tibet (Xizang in the map’s set) for the sentence on its mountains, Bhutan and Myanmar for the opening’s sentence on its range. Nepal and northern Myanmar stand in both sentences; each has one place.",
+  "The map, the clause for Nepal, Sikkim and Tibet: their sentence has the bird in the mountains of these lands. That is taken as naming each land as a place of the bird (clause “named”), not as naming a part of it. The writer was not sure; the clause “part” would fill the same areas.",
+  "The map, India: the opening has the bird across the north and east of India, and another sentence names Sikkim, a state the set has. By the guide a land of which a sentence names a part that the set has is filled in that part and not whole; so Sikkim is filled and India is not. The set also has regions named North (India) and East (India). The rulings of 7 Dec 2026 draw words of this kind, a compass part of a land (“Western U. S.”, “Siberia”, “Southern Russia”), as the land and not as the set’s region of a like name, so the two regions are not filled for these words. The writer was not sure of this; the line under the map says what the sentence gives.",
+  "The map, China: the sentences give the bird the south of China, and its centre and south-centre; one of them names Tibet beside these, a land the set has. Tibet is filled, and China is not filled beyond it. The set has a region named South Central China (it holds Henan, Hubei, Hunan, Guangdong, Guangxi and Hainan); it is not filled for the article’s words, for the reason given for India’s regions. The ruling of 7 Dec 2026 on a land’s part lets a land stay unfilled where the part named is small beside it, and names China’s south as an example. The map shows less than the page’s words here; by the rulings that is no fault, and the line under the map says so.",
+  "The map, Myanmar: only its north is named, a part the set does not have. It is filled whole by the clause “part”, as the guide says; the ruling on a land’s part would also have let it stay unfilled. On the map it joins Tibet.",
+  "The map, the list of subspecies: the article’s list gives a region for each subspecies (Sikkim, Assam, Bhutan, parts of China, Tibet and Myanmar among them). It is a list and no sentence; no place rests on it.",
+  "The status: Wikidata has Least Concern from the Red List’s edition of 2021. The opening gives the same status with a year, 2009, and adds that the bird’s numbers are thought stable: shown beside Wikidata’s (also). The first sentence of the article’s part on conservation gives the same status without a year, and the second tells what threatens the birds; both are named in status_read, and the second is told in a line.",
+  "Length: the first build had 55 statements and 1130 words on the face, more than the article itself has. Before the first round six statements went under candidates and several lines were shortened: 49 statements and about 900 words.",
+  "Readings: round 601 read all 54 items true. The line under the map was then worded once more, with the same clauses: it first said “Beyond Sikkim, India is not filled” and “Beyond Tibet (Xizang on the map), China is not filled”, and the tool that lists the lands of such a line took Sikkim, Tibet and Xizang for lands left out. It now says “outside Sikkim” and “outside Tibet”, and was read true again in round 602."
+ ]
+}

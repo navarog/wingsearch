@@ -1,0 +1,79 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Æ is a ligature in both NOVÆ and ZEALANDIÆ; full stop after ZEALANDIÆ and inside the bracket after PIGEON, as in the words.",
+   "words": "CARPOPHAGA NOVÆ ZEALANDIÆ. (NEW-ZEALAND PIGEON.)"
+  },
+  "name4-1": {
+   "same": true,
+   "note": "Full stop followed by a long dash after 'names', as in the words.",
+   "words": "Native names.—Kuku, Kukupa, and Kereru."
+  },
+  "size2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "tail 8·5;",
+     "picture_has": "tail 8 5 ; (a gap between the 8 and the 5, no point that I can see)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not read for certain. Every other word, figure and mark agrees, and the other points (10·75, ·75, 1·4, 2·25, ·75, 1·4) are clear raised points. In 'tail 8·5' I cannot see a point: there is a gap between the two figures about as wide as a point would need, so it is likely a point that printed faintly or failed, but I cannot confirm it from the picture and do not count it as agreeing.",
+   "words": "Total length 21 inches; extent of wing 32; wing, from flexure, 10·75; tail 8·5; bill, along the ridge ·75, along the edge of lower mandible 1·4; middle toe and claw 2·25; the lateral toes equal, being ·75 shorter; hind toe 1·4.",
+   "then": "kept: enlarged to 400 % (leaf 365, line 37), a small point stands at mid height between the 8 and the 5 of “8·5”, fainter and smaller than the point of “10·75” before it but there; the first reading stands"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 21 inches"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The opening word is set 'OF' with a capital O and a small capital F, the usual style for the first word of a chapter; not counted.",
+   "words": "Of the large and well-defined group of fruit-eating Pigeons found dispersed over the sea-girt lands of the southern hemisphere, the single species inhabiting New Zealand is undoubtedly one of the finest both for size and brilliancy of plumage."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "In the spring and early summer it is generally very lean and unfit for the table; but as autumn advances and its favourite berries ripen, it rapidly improves in condition, till it becomes extremely fat."
+  },
+  "food10-1": {
+   "same": true,
+   "words": "From July to September it lives almost entirely on taraire in the north, and on hinau, koeka, ramarama, and other smaller berries in the south."
+  },
+  "food23-1": {
+   "same": true,
+   "words": "During the months of October, November, and December it is compelled to subsist in a great measure upon the green leaves of the kowhai (Sophora tetraptera), whauhi, and of several creeping plants."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "The New-Zealand Pigeon is strictly arboreal, and appears, as a rule, to prefer the densest foliage."
+  },
+  "food16-1": {
+   "same": true,
+   "words": "When not engaged in filling its capacious crop with fruit or berries, it generally reposes on a thick limb, with the tail drooping and half-spread, the wings closely folded, and the head drawn in; but on the slightest alarm it stretches up its lustrous neck, and gently sways its head to and fro, uttering a scarcely audible coo, slowly repeated."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "The apostrophe in gunner's is a curly one in print, the same form as in the words.",
+   "words": "It rises with an awkward flapping, and flies direct, with a rapid opening and closing of its wings, producing the sound so familiar to the gunner’s ear."
+  },
+  "habits6-1": {
+   "same": true,
+   "words": "I have remarked a peculiar soaring habit which this bird indulges in during the breeding-season. Mounting high in the air, in a direct upward course, it suddenly opens its wings and tail to their full extent, and glides slowly downwards in an oblique direction, and without any apparent movement of those members."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "This species retires to the high wooded lands of the interior to breed; and its nest is therefore seldom met with."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "It is a very rude, flat structure, composed of twigs loosely placed together, and containing generally only one, but sometimes two eggs."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Both decimal points are raised points in print.",
+   "words": "These are perfectly oval in form, measuring 1·9 inch in length by 1·4 in breadth; the surface is smooth without being glossy, and of the purest white."
+  }
+ }
+}

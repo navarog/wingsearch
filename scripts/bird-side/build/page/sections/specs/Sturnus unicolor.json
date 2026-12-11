@@ -1,0 +1,633 @@
+{
+ "bird": "Sturnus unicolor",
+ "slug": "spotless-starling",
+ "name": "Spotless Starling",
+ "sources": {
+  "wikipedia": "Spotless_starling",
+  "wikidata": "Q836833"
+ },
+ "why": [
+  "The bird is named for the one thing that sets it apart from its close relative: black feathers with no spots in spring and summer. So the lead is the plumage and the look-alikes; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (21 sentences), so nearly every sentence is used once. The 1837 book stands beside it where the two can be compared: the plumage, the nesting places, the numbers of the bird then and now, and a range that the book could trace only in part."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "No spots in summer",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown bird looks very much like the common starling, though it is a little bigger. But in spring and summer its black feathers have no spots at all.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In winter it does have spots, but only very small ones: its feathers then end in pale tips.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its black is darker than the common starling’s and looks oily. Bright light brings out a slight purple or green gloss.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is easy to mistake for a common starling, above all in winter. It can be taken for a common blackbird too, though that bird has a longer tail and no gloss.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1837 book says the grown male’s plumage is all “of a shining black, which is enlivened by reflections of purple and violet”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length of a grown bird",
+       "stat": {
+        "id": "len",
+        "fig": "21–23",
+        "unit": "cm",
+        "as": "21–23 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a grown bird",
+        "stat": {
+         "id": "w",
+         "fig": "70–100",
+         "unit": "g",
+         "as": "70–100 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown male, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       },
+       {
+        "label": "Birth weight, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The legs are a bright pink. The summer bill is yellow; its base is bluish on a male and pinkish on a female. The winter bill is duller, often blackish.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird wears a dull brown that is darker than a young common starling’s. Its bill is black and its legs are brown.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It uses many kinds of places and can be found wherever the land is reasonably open: on farmland, in olive groves, or where people live.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It lives most thickly in open holm oak woods where animals graze, and in built-up places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1837 book places it on “the rocky shores of the Mediterranean generally”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p1/s4",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals, as its commoner relative does: all sorts of invertebrates, berries, and scraps that come from people.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "typically lays three to five eggs",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Like most starlings it breeds in holes. Its nest may be in a tree hole, in a building or in a crack of a cliff.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1837 book has it building “in the recesses of the rocks” or, failing those, in “old towers and ruins”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "As a rule a clutch has three to five eggs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It likes company. It forms sizeable flocks, and common starlings are often among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its calls are louder than the common starling’s, which they resemble. It mimics well, and it is noisy.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1837 book speaks of the bird’s “simple whistling strain”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It walks; it does not hop. Its flight is strong and direct, and in the air it looks short in the tail, with wings like triangles.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "the warmer parts of Spain",
+       "to": "the warmer parts of Spain"
+      }
+     },
+     {
+      "area": "su-ITD",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "Sardinia",
+       "to": "Sardinia"
+      }
+     },
+     {
+      "area": [
+       "EGY",
+       "ETH"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "Egypt and Abyssinia",
+       "to": "Egypt and Abyssinia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the rocky shores of the Mediterranean generally",
+       "to": "the rocky shores of the Mediterranean generally"
+      },
+      "why": "the shores of a sea: the words name no land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "the extent of the range which this species takes in Northern Africa",
+       "to": "the extent of the range which this species takes in Northern Africa"
+      },
+      "why": "the book says that it could not trace, with any satisfaction, how far the bird ranges there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Spain’s main part is filled whole, though the book speaks only of its warmer parts. Egypt and Ethiopia are filled whole for the book’s “Egypt and Abyssinia”. The Mediterranean’s rocky shores, which the book also names, are not drawn; nor is Northern Africa as a whole.",
+    "on": [
+     "habitat1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-PRX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Iberian Peninsula"
+     }
+    },
+    {
+     "area": "su-FXX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southernmost France"
+     }
+    },
+    {
+     "area": [
+      "su-ITY",
+      "su-FXC"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Sicily, Corsica"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from an 1837 book: Spain’s main part, for “the warmer parts of Spain”; Sardinia; Egypt and Ethiopia. Egypt and Ethiopia rest on that book alone: its writer had seen the bird in no collection from Africa “with the exception of Egypt and Abyssinia”. Filled for a sentence of Wikipedia’s: Portugal’s main part, for the Iberian Peninsula; France’s main part, though only its far south is named; Sicily and Corsica. Northwest Africa is not filled: the sentence names no single land of it. The book’s Northern Africa is not drawn: the book could not trace the range there. The Mediterranean’s shores are not drawn: no land is named.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd1",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "hab3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range is much smaller than the common starling’s. It takes in only Northwest Africa, the Iberian Peninsula, the far south of France, and three islands: Sardinia, Corsica and Sicily.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the most part it does not migrate.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1837 book says it “may be observed in small numbers throughout the year” in the places it names.",
+      "on": [
+       "habits2",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In recent decades its numbers have grown and its range has pushed north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "From 1950 to 1980 it spread over all of Spain, whose north-east had lacked it. Since 1983 it has been settling in places on the south coast of mainland France.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A winter flock can hold up to 100,000 birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In 1837 a book said it was not seen “in almost countless flocks”, and put that down to “the limited number of the species”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its throat feathers are twice as long as a common starling’s. They make a shaggy “beard”, plainest when the bird sings.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Now and then a hybrid of this bird and the common starling is found where both breed: in south-western France and north-eastern Spain.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is a passerine, and belongs to the starling family, the Sturnidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus, Sturnus, was split not long ago. Only two species were kept in it: this bird and the common starling.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1837 book heads its account “Sardinian Starling”, and adds the name “L’Etourneau unicolore”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "In winter, common starlings are plentiful all over this bird’s range.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the lead says that winter is when the two are mixed up most; the reason was left out for length"
+  },
+  {
+   "say": "The two starlings are also mixed up in summer where both breed, in the far south-west of France and in north-eastern Spain.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the fun fact on hybrids already names the two lands where both breed"
+  },
+  {
+   "say": "Gibraltar is one built-up place where it is common.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "named by its sentence only as an example; the map’s set has no such area, and the line under the map would have had to name it as left out"
+  },
+  {
+   "say": "An 1837 book gives the grown male a beak “blackish brown at the base, the point yellow”, and “feet light brown”.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; it differs from the article’s pink legs, which doubts says"
+  },
+  {
+   "say": "An 1837 book finds that its “general habits and manners” bring it close to Sturnus vulgaris.",
+   "on": [
+    "habits2"
+   ],
+   "why": "left out for length; the page tells the likeness from the article"
+  },
+  {
+   "say": "An 1837 book says it “does not possess that wide range of habitat” of Sturnus vulgaris.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the first line of Range says the same from the article"
+  },
+  {
+   "say": "An 1837 book says a male “may be always distinguished” by his long throat feathers, which fine adults carry “to an extreme”.",
+   "on": [
+    "voice1"
+   ],
+   "why": "left out for length; the fun fact has the throat feathers from the article"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so: a page may not show it"
+  },
+  {
+   "say": "The flock of up to 100,000 as a large figure.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "its sentence names no unit for the number, so it is told in a line (the first fun fact) and not shown as a figure"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spotless starling”, the revision of 15 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q836833, as it stood on 25 November 2026: none. Gould, The Birds of Europe, vol. 3, 1837: none in the heading and the six passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No source gives two figures of one unit for the lead, so the page’s one ruler (weights) stands under Size and look.",
+  "The map, the book’s part (Gould, 1837). “The warmer parts of Spain” fills Spain’s main part whole (ruling 1: a land of Europe as its main part; the part named is one the set lacks). “Sardinia” fills Sardinia, an area of its own in the set. “The rocky shores of the Mediterranean generally” names no land and is not drawn.",
+  "The map, Africa. The book says it could not trace the range in Northern Africa and thinks it limited: that name is an area of the set, but it stands under the book’s hedge and is not drawn. The same passage says the bird was seen in no collection from Africa but those from Egypt and Abyssinia: read as the book saying that specimens came from those two lands, so both are filled (Abyssinia as Ethiopia, the land’s older name). The article gives the bird to none of the two; it names only the north-west of Africa, a region for which the set has no area and of which the sentence names no single land, so nothing is filled for it. The line under the map says that the two fills rest on the 1837 book alone and gives the book’s words. A reader may rule otherwise: the map then shows nothing in Africa.",
+  "The map, the article’s part. One sentence of the opening gives the whole range. Portugal’s main part is filled for the peninsula it names (Spain’s main part is the book’s fill already); France’s main part for the far south of France, by the clause “part”; Sicily and Corsica as the set has them. Sardinia is the book’s fill and is not named twice.",
+  "The range in Africa: the article and the book disagree. The article has the north-west of Africa and no other part; the book has specimens from Egypt and Abyssinia alone. Both are shown, each as its source’s.",
+  "How many there are: the 1837 book speaks of small numbers and of “the limited number of the species”; the article has winter flocks of up to 100,000 and a population that has grown. Shown as then and now in the first fun fact; the growth stands under Conservation.",
+  "Legs and bill: the article has bright pink legs and a yellow summer bill with a bluish or pinkish base; the 1837 book gives the grown male light brown feet and a beak that is blackish brown at the base with a yellow point. The article’s stand on the face; the book’s line is under candidates.",
+  "Weights: Wikipedia’s span for a grown bird is 70–100 g. Wikidata’s single weights for a grown male (95.4 g) and a grown female (85.8 g) lie inside it; Wikidata does not say whether they are means. Wikidata’s 7.7 g is marked as a birth weight, and the row is named so.",
+  "The clutch: the article’s three to five, with its “typically”, is the figure. Wikidata’s “litter size” of 3.2 is not shown (a fraction), and its 11 days on the eggs cites a work this site links and never copies.",
+  "The wingspan: no source in hand gives one (the game card prints 38 cm, and a page shows only the card’s nest). A note in the sources says so.",
+  "The status: no sentence of the article speaks of a status, so nothing stands beside Wikidata’s and status_read is empty.",
+  "Food picture: “berries” under the blackcurrant was read before as fitting. Invertebrates and scraps have no picture that plainly shows them and are said in the line.",
+  "The book’s “simple whistling strain” is told as the bird’s; the passage says “their”, in a sentence about the male’s throat feathers.",
+  "Length: 49 statements and 945 words on the face, a little above the 500 to 900 aimed at. The Range alone has some 265 of them: the legend, the line under it and the line under the map, which has to tell of the two fills that rest on the old book alone. Nine further facts were weighed and stand under candidates.",
+  "The line under the legend was doubted once (round 601): it said that Northern Africa is not drawn, while Egypt, a land of Northern Africa, is filled. It now says that Egypt and Ethiopia are filled and that Northern Africa as a whole is not drawn."
+ ]
+}

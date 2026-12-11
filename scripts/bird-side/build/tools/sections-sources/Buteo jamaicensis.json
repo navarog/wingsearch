@@ -1,0 +1,26 @@
+{
+ "bird": "Buteo jamaicensis",
+ "files": {
+  "sections/wikipedia/Red-tailed_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-tailed_hawk",
+   "fetched": "2026-12-07T15:10:45Z",
+   "bytes": 428453,
+   "sha256": "9d8c8ed37feb7bb9057d069da7efba80d7423f9a6f935b57fa73fc3ad59f2a6d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q457471.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q457471.json",
+   "fetched": "2026-12-05T02:45:57Z",
+   "bytes": 154158,
+   "sha256": "02ec6d2ffe795e0b1fe1b005d4284f8121964bd2a5970a40e602357412304f6d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q457471.html": {
+   "url": "https://www.wikidata.org/wiki/Q457471",
+   "fetched": "2026-12-07T15:10:55Z",
+   "bytes": 572306,
+   "sha256": "a626063575a94535bd7fe6ba468faf55a8db5151dcfca4c32b67cc7c02c0cd9c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

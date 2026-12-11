@@ -1,0 +1,14 @@
+{
+ "bird": "Phoenicopterus ruber",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "small crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: a pointed head with a round eye and long feelers, a ringed back, small legs under the body and a tail fan (could also be: a small crayfish or langoustine (less likely, as no big claws are shown))",
+   "verdict": "fits",
+   "note": "A shrimp seen from the side is a plain example of the group of small crustaceans.",
+   "round": "702"
+  }
+ ]
+}

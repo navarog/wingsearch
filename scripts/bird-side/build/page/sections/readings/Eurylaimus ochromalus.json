@@ -1,0 +1,1040 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is big and wide. Its colour is a bright blue; the edges are black, and the upper half ends in a green tip.",
+   "key_sha256": "2cfa9752f6a8ac2b3a880a31da718f5e07fd5f6dff35c3faf57857cc09b5e839",
+   "note": "The grounds say 'a large, wide bill' and 'the bill is […]'. The line says nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This wide bill is thought to go back to the ancestor all broadbills share, where it first arose to suit a diet of insects.",
+   "key_sha256": "d70aa46ecd5dfea9792e858bccf8ce4f83184bd12b4cd47dd78df3a00ec601b0",
+   "note": "The grounds say 'thought to have […]'. The hedge 'thought' is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 supposed from the bill’s shape that the bird feeds on berries and fruits, and doubtless on insects and their larvae too.",
+   "key_sha256": "7ebec335a33ea1dc1a574dcff91ab78cc8b6e8c1cf3d6a2200f3e37fa1e5199b",
+   "note": "Gould, The Birds of Asia, 1850–83, says 'Judging from the form of its bill, it would appear to feed upon berries and fruits, to which insects and their larvæ are doubtless added'. 'Supposed' keeps the hedge, and the source and years are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By Wikipedia’s account it is mainly an insect eater, and fruit is taken incidentally.",
+   "key_sha256": "7cb04602f259af0bdab79f50f0dc6fa5ae5025ffc91d1ae2b535acb0b6bc5e21",
+   "note": "Wikipedia says it 'mainly feeds on insects' and records 'incidental consumption of fruit'. The line keeps both.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13.5–15 cm",
+   "key_sha256": "c2fbd3074a6cce458e3ae323e73456accb73d793cd7a21bc19d6039b75e75515",
+   "note": "The sentence says '13.5–15 cm […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 31–39 g",
+   "key_sha256": "f957b574efb415d468a0211952d1db1752f005abad4a35830f402c9a2558ab05",
+   "note": "The sentence says 'weighs 31–39 […])'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small bird: black on the head and upper side, with a black breast band, a white collar and yellow streaks on back and wings. Underneath it is wine-pink, turning yellow near the belly.",
+   "key_sha256": "c0c27eb0c50a4f658961332e4c777a476086be8bc0ac99a62dfd3fdc476b597e",
+   "note": "The line matches 'black head, breastband […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says its colours must make it a most conspicuous sight in its native woods.",
+   "key_sha256": "f4161300b75ded02b8d56c14d5b866217f6cdf0e296d0094669c8b7a8d1c8668",
+   "note": "Gould, 1850–83, says the breast tint and the black and yellow above 'must render this species a most conspicuous object in its native woods'. 'Its colours' is a fair plain summary of those features.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female differ a little: the female’s black breast band has a gap in the middle.",
+   "key_sha256": "bcf6a95b4a07f443a01a12cc5f44cb2d82c710333ccc5ee2663a5477ee16c571",
+   "note": "The grounds say 'some sexual dimorphism […]'. 'Differ a little' fairly renders 'some'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "sex1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says the female lacks the black breast band and has less yellow above.",
+   "key_sha256": "3e441b746005b261e01bd4928eeb59676312a16141b8e648c86b2418b2c5b19a",
+   "note": "Gould, 1850–83, says 'In the female the black pectoral band is wanting; there is a smaller amount of yellow on the upper surface'. The source and years are right.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest: swamp forest by fresh water or on the coast, heath forest, evergreen forest and the forest’s edges.",
+   "key_sha256": "e37bd6d676c23a3e328b3c45e6b52c331223db502a0e6dd9ebc1719a870e1446",
+   "note": "The grounds list 'evergreen forest', 'fresh water […]'. The line leaves out mixed dipterocarp forest, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in secondary forest and in plantations, cocoa or rubber for example, but only where large trees remain.",
+   "key_sha256": "a99e6ffe2cd33ff27307e766dd04dac235da4073b2979936861f969716ff785d",
+   "note": "The grounds name 'secondary forest and […]'. They also say this 'depends on those […]', which the line's 'only where large trees remain' renders faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "elev-malay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest, Malay Peninsula: up to 700 m",
+   "key_sha256": "576f25757c9c8ae19011d7b9b6113bf2f1b44c94e930f4192513ebed7c909fd6",
+   "note": "The grounds say 'elevations up to […]'. The number, unit and 'up to' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "elev-sumatra",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest on Sumatra: 900 m",
+   "key_sha256": "3de484e1d11502309d49fc25c6ee9d86bc3563623812da83a53f3054d9213aa8",
+   "note": "The 'up to' of the grounds also covers '900 m (3,000 […]'. Calling it the highest elevation is what that means.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "elev-borneo",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest on Borneo: 1,220 m",
+   "key_sha256": "12a84bf904f6eaae9b3986f5c98a398f10deb18c8d71146aa177d4d1e7fbc154",
+   "note": "The 'up to' of the grounds also covers '1,220 m (4,000 […]'. Calling it the highest elevation is what that means.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly on insects. Winged termites, beetles, mantises, wasps, bees, locusts, crickets and grasshoppers are among them.",
+   "key_sha256": "2997b26b0a70bf77f5836bb3b91242c6b289b75e5a7a5defc79ff0618419cf7f",
+   "note": "The grounds say it 'mainly feeds on […]' every item the line names. The line keeps 'mainly' and offers a subset as 'among them'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Molluscs are on record as food too, and fruit is eaten incidentally.",
+   "key_sha256": "a89f593c53bd75486bd289cb5821f4d23f91ab99ed777e72d1d834919047647d",
+   "note": "The grounds say it 'has also […]'. The line matches this, hedges included.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To find food it mostly watches from a perch, then darts out on a short flight and snatches the prey off a leaf.",
+   "key_sha256": "a2b2698acf26815989c09c8699bd2804427179be8fb5fb13271bc551e4965401",
+   "note": "The grounds say 'mostly done by […]'. The line keeps 'mostly' and the manner of the catch.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it also catches flying insects in mid-air, and it has been seen clinging to tree trunks as a woodpecker does.",
+   "key_sha256": "d834265a11a3df7743421b3bdc110b89316480e4a1bebf82d4956e7ae7d3959b",
+   "note": "The grounds say 'Aerial insects are […]'. The line keeps 'sometimes' and 'seen'.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "10ee546fc5642246c69f552ac9d388444a0b7cf17e20a0c730a8f8557690831f",
+   "note": "The grounds say 'A full clutch […]'. The label 'Eggs in a clutch: 2–3' drops 'full' and the fourth egg, so it can be read as a firm upper limit the source does not set.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nestht",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high nests generally hang: 5–18 m",
+   "key_sha256": "3857aba0c88e6287ac24aacd1c5519d0e2f73e3565d1e7f5d9655f87c4eb54b1",
+   "note": "The source says the nest is […]'. The figure, unit, span and the hedge 'generally' are all kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nest-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest, its largest measure: 17 cm",
+   "key_sha256": "ae5d2a4f85520eab85b1e0ce3ed4a6392796b1ddff28885f3dc04e237900f037",
+   "note": "The source gives 'The measurements of […]'. 17 cm is the largest of these, and the line rightly says it is of one nest.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hanging nest is big, untidy and pear-shaped. It is built of moss, leaves and fungal threads (mycelia).",
+   "key_sha256": "b1c0bf2cc8926822be6b43cdc84248dcca98d0f8a57135d7f3074b24287dbc62",
+   "note": "The source says 'a large, untidy […]'. The line leaves out the lining, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes build it, typically at the edge of a clearing or above a stream.",
+   "key_sha256": "1a8f59f90b2a6963ecf525693935be75333f9ca8be13a9272fe056aa2a500c47",
+   "note": "The source says 'built by both […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs range from off-white to a fawn pink, with brown or purplish-brown flecks that are thickest in a belt round the wider end.",
+   "key_sha256": "e398ecaec02b56b8c028dccf6e87321837a2d7d516d1a1692e831f761cc9e317",
+   "note": "The source says 'off-white to […]'. The line drops 'variable' and the purple spots, which leaves nothing out of the grounds.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs; how long they take to hatch is not known.",
+   "key_sha256": "861d2400d3f4c790475453b625b56cfed5048a07b0477197ec6b15b7eb71418d",
+   "note": "The source says 'Incubation is performed […]' and 'The time period […] ... is not known.'",
+   "rests_on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a bubbling trill like a cicada’s. It opens with a few sharp notes, then rises in pitch and gradually gets faster, into a low, quivering trill that lasts 8 to 12 seconds.",
+   "key_sha256": "2403214741d816389239b11b3c8eb324d6f6348b4681a48b5095853d8472b2b8",
+   "note": "The source says 'cicada-like bubbling […]'. The line drops 'downslurred' and keeps the rest.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair gives the song together, often by turns.",
+   "key_sha256": "613d0542299674f75ef1632c2e40118995712977e93195a0472cbe8ff152368b",
+   "note": "The source says 'given by a […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been recorded lifting its wings, generally a little above the back, and slowly opening and closing the flight feathers: a wing display.",
+   "key_sha256": "c1ee603294cec8bb0c72c2e15f066e6d4a38d917ba28e23224da6e9ec1d9f748",
+   "note": "The source says 'have been recorded […]'. Both 'recorded' and 'generally' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in scattered flocks, ten to fifteen strong, in the upper and middle levels of the forest.",
+   "key_sha256": "429ddbf62898061b68d66aaef1740ceeffd92c2878452305e9baecdb12dfe6ff",
+   "note": "The source says 'forages in the […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "flock1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird feeding on an open perch in the treetops may be keeping watch for a bigger, more spread-out flock.",
+   "key_sha256": "60d88ab346af08557a939522df51cf0eb5d5144b08aea279b53167510c9ade79",
+   "note": "Matches \"Individual birds feeding […]\", and it keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Java is filled whole for the book’s one word; every other fill is for Wikipedia’s words. Beyond Java, Indonesia is filled only in the parts that Wikipedia’s sentence names. “About this map” lists the book’s places that are not drawn.",
+   "key_sha256": "57654381c0937690df9790c5af55df708bad39c47fa1db51aaf19ae8947883a6",
+   "note": "The legend fills Java (Banten to Jawa Timur) for the book's \"Java\" and every other area for Wikipedia's words. The Indonesian fills are all named in the Indonesia sentence; Lingga and Natuna fall within the Riau Islands. The map's own text lists \"Named in the book, not drawn: Tenasserim; Malacca; Borneo\", though the grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Brunei, Singapore, Malaysia, Thailand and Myanmar, and in Indonesia on Sumatra, Borneo and several other islands.",
+   "key_sha256": "44c271005e236e48fc4db49d23ff395e898770c45e0a38b9145e996699d4c6e0",
+   "note": "Matches \"found in Malaysia […]\" and \"In Indonesia… Riau Islands and […]\"; \"several other islands\" is fair.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 gives its countries as Tenasserim, Malacca, Java and Borneo.",
+   "key_sha256": "6eab96f05f96dec4945caa199d787db9ddf87f768a064a28587428bf52c11342",
+   "note": "Gould, The Birds of Asia (1850–83), says it \"inhabits all the countries… namely, Tenasserim, Malacca, Java and Borneo\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are thought to be falling fairly fast, as wildfires, logging and the conversion of land take away its habitat.",
+   "key_sha256": "bd62db0093060be16dcb1615b4c16585b0d356c9306a717a23595ec9cc7f26b4",
+   "note": "Matches \"thought to be […]\", and it keeps the hedge \"thought\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the long term its survival is likely only in forests on higher ground and in protected areas.",
+   "key_sha256": "7b3822c6197992c2348d2f9765a2b45f24264469a8ee02031019ac93cc032774",
+   "note": "Matches \"likely to survive […]\", keeping both \"likely\" and \"only\"; leaving out the clause on its tolerance of […] is allowed.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It “chews”: a large, fleshy tongue helps it move things about in the bill and mash food against the bill’s inner side.",
+   "key_sha256": "a82241ad72a4235004abd1db9ec3a19ac1b49448ae3f6ebb84bf0acaf7b5d801",
+   "note": "Matches \"large and fleshy […]\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Borneo, nests are sometimes built close to a beehive. The hive may protect the nest, or may be a source of food.",
+   "key_sha256": "b1f6c7e05b3464ce1101fec63787e396523e5c122be3deb1bf19d8cbe1030dcb",
+   "note": "Matches \"In Borneo, nests […]\", and it keeps both \"sometimes\" and \"may\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83, trusting a drawing, supposed that the bill is green in the living bird and turns reddish in a preserved skin.",
+   "key_sha256": "d6619b2d8dd3131650776f77eb04ef7116baf3ada6556f35196fdf4a885d97ac",
+   "note": "Gould: colours \"taken from a drawing at the East India House, which I believe to be correct; if so, it appears that the bill changes from green in the living bird to reddish in the preserved skin\". \"Trusting\" and \"supposed\" keep his hedge.",
+   "rests_on": [
+    "bill1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stamford Raffles, a British naturalist, described the bird in 1822 from specimens from Singapore.",
+   "key_sha256": "2808584977a82678372cfe36a7436d03afe291bc48d6a5b2b9a9fa73b55e77af",
+   "note": "Matches \"described… by the British […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eurylaimus is built from Ancient Greek words that mean “broad” and “throat”.",
+   "key_sha256": "4061b86f2c27eee74478ef87b026128627d12b2642b014d98bff33c3c7a9401b",
+   "note": "The grounds say Eurylaimus comes from Ancient Greek ευρυς (eurus […].",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ochromalus may go back to Greek words for pale yellow and for black, or to one word that means jaundiced.",
+   "key_sha256": "7721f347a7949d44d4b0e33199b1b2b959f34b08f88aa52f5c51cbb887c873b7",
+   "note": "The grounds say ochromalus \"may come […]\" ōkhros (pale yellow) and melas (black), or ōkhromelas (jaundiced). The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls it the Hooded Eurylaime.",
+   "key_sha256": "741a401eace2851162b0b9e9756c758b1a30bd84bb47840f59e0c08ff9faf954",
+   "note": "Gould's The Birds of Asia, vol. 1, 1850–83, heads the account \"EURYLAIMUS OCHROMALUS, Raff. Hooded Eurylaime.\" It is a book and the years match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Malay name is takau kasturi.",
+   "key_sha256": "1d68e8d91026e83a69fab68fbcdaca10edf3b2afd6312fd98d2ac6897fd20a4c",
+   "note": "The grounds say \"The species is […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black-and-yellow broadbill”, the revision of 4 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1060483, as it stood on 29 September 2026: no wingspan. Gould, 1850–83, the passages of the bird’s account: no measure of the bird at all.",
+   "key_sha256": "a410b9a9b741b0ac22f566f5dcbceb6a853eeb47a9762dbe73c550db47627452",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan. Wikidata has only P141, P7725, P2067 and P181, so no P2050. The Gould passages give no measure; \"The figures are of the size of life\" is not one."
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird lives mostly in the lowlands; each bar shows the highest it is found there.",
+   "key_sha256": "748e5beba46d0ef24e28291d385505e6230514731f1e585aeb86e922afc64dd3",
+   "note": "The sentence says \"mostly found in […] … Malay Peninsula, 900 m … Sumatra, and 1,220 m … Borneo\". \"Up to\" is fairly read as the highest it is found in each place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three words are Wikipedia’s: three kinds of insects that it eats.",
+   "key_sha256": "acec097951a2e4406930463704870bf4ec816fd9ccb25e303aa18e53a41d1329",
+   "note": "Ants, flies and caterpillars all stand in the list \"mainly feeds on […] … hymenopterans (ants …), flies, winged termites […].\" All three pictures were judged to fit their words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Tenasserim”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "923f98b1f9faf70f6fb12abb7e4a136ce313e7fb7891bee1491c159584c4a798",
+   "note": "The book does name \"Tenasserim\" among the bird's haunts. But the grounds do not give the map's set of areas, so \"no area of the map's set has that name\" cannot be checked from them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Malacca”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "55ba22c0c356541b5167b5aa760ae580c39d7c0a4dfc27c0658c05ef716a4151",
+   "note": "The book does name \"Malacca\" among the bird's haunts. But the grounds do not give the map's set of areas, so the claim that none has that name cannot be checked from them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "The book names “Borneo”, and the map does not draw it: an island that three lands share; no area of the map’s set has that name.",
+   "key_sha256": "46c8fe8d5cc1737345c1a70b878ab02d439ff157317f2844290c9ac49b915910",
+   "note": "The book does name \"Borneo\". But \"an island that three lands share\" is said nowhere in the grounds, which name Borneo only in Gould's list of haunts. The map's set of areas is not given either.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Java is filled from the book of 1850–83 alone: Wikipedia’s sentence on Indonesia does not name it. The book’s Tenasserim and Malacca are not drawn, for no area of the map has those names.",
+   "key_sha256": "a90d10b50225ddb1dcbdfbec8b1fcefd550fbcdf7bd4ea3bbce5745e35d6f4a3",
+   "note": "Wikipedia's Indonesia sentence names the Riau Islands, Lingga Islands, Borneo, Sumatra, Bangka […], but not Java, so Java rests on Gould's \"Tenasserim, Malacca, Java and Borneo\" alone. The map lists Tenasserim and Malacca as \"Named in the book, not drawn\", as the note says.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Banten” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Java”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f627f6ce6f5d4c8587bce615433dd1660a8e6eba30c56a7701f98310b59f8d4c",
+   "note": "Gould says the bird \"inhabits\" Java, and Banten is part of Java. The book means the whole island, so only a part of it is this area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jakarta Raya” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Java”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e65aab0292eb33a2c7a36eb8d3e5380ee22cb9890f97c1f030266ef1a10c293a",
+   "note": "Gould says the bird \"inhabits\" Java, and Jakarta Raya lies within Java. The book means more than this area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jawa Barat” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Java”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e06520cd52cbb0da183acc1f29a6cda47452cbd18c776e9b01e85dee8f14734f",
+   "note": "Gould says the bird \"inhabits\" Java, and Jawa Barat lies within Java. The book means more than this area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jawa Tengah” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Java”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "00f6f5a7c8d039dcb55de8da64a2461ca8e508debd031a1fc9b9f3bca719706e",
+   "note": "Gould says the bird \"inhabits\" Java, and Jawa Tengah lies within Java. The book means more than this area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Yogyakarta” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Java”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bd59a24f9e8dff1be1d6bdd6cb702af91603fb833100e952f065fcd64d009336",
+   "note": "Gould says the bird \"inhabits\" Java, and Yogyakarta lies within Java. The book means more than this area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jawa Timur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Java”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ac2498db10a017daa853db19bdf4e10c6c8cf2ad5476acc087a0ea6ccf8aa5e",
+   "note": "Gould says the bird \"inhabits\" Java, and Jawa Timur lies within Java. The book means more than this area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Malaysia”, “Thailand”, “Myanmar”, “Singapore” and “Brunei” are filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia, Thailand, Myanmar, Singapore, and Brunei”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2c5b25abee7342dd59d81dd8f914af72549f0dd93069da06066579cf4b22bb31",
+   "note": "\"The black-and […]\" names each of these lands plainly, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kepulauan Riau” is filled and listed under “Lives”, for these words of Wikipedia’s: “Riau Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "305471be04712429dfc25ec90e089e576746563191e2fd820b437ce322068a10",
+   "note": "\"In Indonesia, it […]\" names the land of Kepulauan Riau, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Kalimantan Barat”, “Kalimantan Tengah”, “Kalimantan Selatan” and “Kalimantan Timur” are filled and listed under “Lives”, for these words of Wikipedia’s: “Borneo”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4c63c9feafe56491084acd36ff1a28f04503983f3b5150c88ff684512461ce97",
+   "note": "\"In Indonesia, it […] Borneo\" names Indonesian Borneo, which is Kalimantan, with no hedge. Leaving any Kalimantan province unfilled is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "589b13200bff50d5e84d6413dc83c5f061f547395e30b616917879ecff77321a",
+   "note": "The sentence says plainly \"it is found on … Sumatra\", with no hedge. The eight provinces listed (Riau as the mainland province, not the Riau Islands) together make up Sumatra.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangka-Belitung” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangka Island, Belitung”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "73d4a45e816392b2ac9f517aa9bf7493f3314f0d8239b8d4d47d9bec2931b3c5",
+   "note": "The sentence says \"it is found on … Bangka Island, Belitung\", with no hedge. Those two islands make up the Bangka-Belitung area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e3567676e2a00a0cfa285f68222dfbffcf7b53fae997698601ef7f4e2457d369",
+   "note": "The sentence says only \"listed as near […]\" and gives no year. That matches Wikidata's status and claims no other or newer one.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6d9b85bfa4962d0908ce6cb613ebc11fd5342db520bd161e9905881dccb10308",
+   "note": "The sentence says \"near-threatened … on the IUCN […]\" and gives no year. That matches Wikidata's status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The broad blue bill",
+   "key_sha256": "35e49f1d7e770c8153b22c2eb6ec770a9d974650913fdb1b35af1d342089a8d8",
+   "note": "Under the title, the grounds speak of \"a large, wide bill\" and \"the bill is […]\". The diet lines below it tie the bill's form to what the bird eats, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s1",
+    "food1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b446854bff79e501ab3645b775253ead190bc5f3bd3f844581c64eb3c5ba0994",
+   "note": "Under the title stand the bird's length, its weight and its plumage, including how male and female differ. Those are size and look, as the title says.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "wp:Description/p1/s8",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "ab322aafbcf13eda4c6d08acc9a9657400e11c7613b17f0598412507468c9b3a",
+   "note": "The figure \"13.5–15 cm\" is what the sentence says the bird is \"long\", so \"length\" is the right name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b75399dc1296f0de64f0c3357970115d279f27e9396bde93a275500b939325b6",
+   "note": "Under the title stand the song and the pair's calling, which are voice, and the wing displays, foraging flocks and lookouts, which are behaviour.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Tenasserim”, and the map does not draw it: the map’s set of areas has none of this name.",
+   "key_sha256": "ec7df809e16d448f201a6573ff6d200d7e2d74ac06dfbcdd74e00f2dcfdd581a",
+   "note": "Gould does name \"Tenasserim\" among the bird's haunts. The map's set of areas is not among the grounds, so I cannot check that it has no area of this name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Malacca”, and the map does not draw it: the map’s set of areas has none of this name.",
+   "key_sha256": "1f5f1c675023727b58b00a1705ab728a4c84c82d90e56cc6a513df6665d10a40",
+   "note": "Gould does name \"Malacca\" among the bird's haunts. The grounds do not give the map's set of areas, so the claim that none has this name cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Borneo”, and the map does not draw it: the map’s set of areas has none of this name.",
+   "key_sha256": "7f7a3ff6f37af4879edc580a3945c0c31f7cbb6f8e4aa64dcd12c29012454843",
+   "note": "Gould does name \"Borneo\" among the bird's haunts. The map's set of areas is not given, so I cannot confirm that it has no area named Borneo.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1c19050aa79138a74c13a976a1e976907092f3e9bb9ace82d45344f550f79580",
+   "note": "\"A full clutch […]\" is a count of eggs in a clutch, as the label says.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ea1a9ca64f0315c7f39ca41a8473b1fbd2c01be6549ea95f03563c535b86ae32",
+   "note": "Under the title stand the song (\"cicada-like bubbling trill\", given by a pair), the wing displays and the foraging \"in scattered flocks\". All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Tenasserim”, and the map does not draw it: a name of the book’s, left in the book’s own words; the page fills no area for it.",
+   "key_sha256": "c24b2c8f47d1ff13df0ba1e79e5d4b59427ac3c1a2d63c8d57d29e8a5c8ba840",
+   "note": "Gould's text names \"Tenasserim\" among the bird's \"native haunts\", and the ground \"On the page: Tenasserim\" shows the name kept in the book's words. The note claims nothing more of the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Malacca”, and the map does not draw it: a name of the book’s, left in the book’s own words; the page fills no area for it.",
+   "key_sha256": "095f2fd135e03a66ca7740d414a07bc13cbb227bfd74a10d50e1233d80860fc7",
+   "note": "Gould's text names \"Malacca\" in \"namely, Tenasserim, Malacca, Java and Borneo\", and the page shows it as given. Nothing is added to the book's words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eurylaimus ochromalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Borneo”, and the map does not draw it: a name of the book’s, left in the book’s own words; the page fills no area for it.",
+   "key_sha256": "fba7aafd1f03b6cde9e0c1dc27e72b10a1b7ec37934adcfabb78ff6739436367",
+   "note": "Gould's text names \"Borneo\" among the countries the species \"inhabits\", and the page shows it as given. The note adds no claim beyond the book's words and the page's choice not to fill an area.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

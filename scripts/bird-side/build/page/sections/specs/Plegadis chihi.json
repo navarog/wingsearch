@@ -1,0 +1,736 @@
+{
+ "bird": "Plegadis chihi",
+ "slug": "white-faced-ibis",
+ "name": "White-Faced Ibis",
+ "sources": {
+  "wikipedia": "White-faced_ibis",
+  "wikidata": "Q746696"
+ },
+ "why": [
+  "The lead is the face that gives the bird its name: Wikipedia’s article has a breeding adult with white feathers round its bare pink face, and the book of 1888–89 opens its description with a white band at the base of the bill. The glossy ibis, which both sources set beside it, follows at once.",
+  "The article is short and gives no figure of the living bird in a sentence but a clutch, a life span and one share of deaths; so the old book carries much of the page (the flocks on migration, the feeding on the plains), and Wikidata gives the two weights that stand on a ruler. The map is the book’s South America with six places from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white-edged face",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This wading bird of the Americas belongs to the ibis family. A breeding adult has a bare pink face with a border of white feathers.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 describes the bird with “a white band round the base of the bill”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When it is not in breeding plumage it looks very much like the glossy ibis, but it tends to be a little smaller and its feathers are somewhat warmer in colour.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A grown white-faced ibis has red eyes all year round; a glossy ibis has dark eyes.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "An adult female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Wikidata gives one weight for each sex and marks both as adult weights."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A book of 1888–89 describes it: head, neck and underside purplish chestnut; wings and tail bright green “with bronzy reflexions”; the bill reddish grey, the feet brown. Its measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 22·0 inches",
+      "to": "tail 3·0"
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Young white-faced ibises and young glossy ibises look nearly the same.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "This ibis depends heavily on marshes and other wetlands: it feeds there and it nests there.",
+      "on": [
+       "wp:Threats/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 says that in summer the birds are found “beside every marsh and watercourse”. But they often leave the marshy places, it adds, and are seen scattered about the grassy plains, “feeding like land-birds”.",
+      "on": [
+       "habitat1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of living things. Many of them are animals without a backbone, such as snails, insects, earthworms, leeches and crayfish.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Animals with a backbone may be eaten too, such as frogs, newts and fish.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds by probing for prey with its bill.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "A book of 1888–89 describes them wading briskly in shallow water and “plunging their long curved beaks downwards at every step”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "usually lays three or four blue-green eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p1/s6"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds in colonies in marshes. The nest is usually in a bush or a low tree.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "For the nest it chooses a part of the marsh where plants grow thick: cattails, bulrush, shrubs or short trees, for example. It then builds the nest from reeds.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s4",
+       "wp:Breeding_and_nesting/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "Its eggs are blue-green.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flocks and journeys",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 calls their flight “singularly graceful”. On migration, it says, flock follows flock in quick succession; a flock usually holds fifty to a hundred birds, sometimes many more.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "All the while the flock keeps changing its shape, “as if at the signal of a leader”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On the pampas, the book of 1888–89 says, the bird “appears in spring in flocks”; but many stay through the winter, and the book thinks that their migrations “probably do not extend very far”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In North America, the birds that breed in the northern parts of the range fly south for the winter.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The subspecies of North America and of South America stay apart: no migration and no exchange of birds takes place between them.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habits1",
+       "from": "one of our most abundant waterfowl on the pampas",
+       "to": "one of our most abundant waterfowl on the pampas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "on the pampas",
+       "to": "on the pampas"
+      },
+      "why": "the pampas are plains, and the map marks no plains by themselves"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the well-known",
+       "to": "of Europe"
+      },
+      "why": "the book names Europe as the home of another bird, the Glossy Ibis, and does not place this bird there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole for the book’s line “Central and South America”. Central America is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range1",
+     "habits1",
+     "food1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "the United States"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "winters",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s3",
+      "from": "southern California"
+     }
+    },
+    {
+     "area": "US-LA",
+     "kind": "winters",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Louisiana"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution/p2/s4",
+      "from": "Texas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America is filled from a book of 1888–89, the other lands for sentences of Wikipedia’s. Canada and the main part of the United States are painted whole, though the breeding range in the lines below takes in only the south-west of the one and the west of the other; California is painted whole for its south. South America is painted whole, where the lines name its southern half. Not filled: the Americas as a whole, named at the top of the page; Europe, which the book names for the Glossy Ibis; and the book’s pampas, which are plains.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "nd1",
+     "nd2",
+     "lead1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The bird is found in Central America, the United States and Canada. A second subspecies lives in South America: in its southern half, on the eastern side of the Andes mountains.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds from the south-west of Canada and the west of the United States southward through Mexico. In South America it breeds from the south-east of Brazil and of Bolivia south to the middle of Argentina, and on central Chile’s coast.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its winter range begins in the south of California and in Louisiana, and runs southward over the rest of the lands where it breeds. Some birds spend the winter in Texas, among other places.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Distribution/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate of 2012 put the whole population at 1.2 million birds, and rising.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some debate goes on about whether its populations have recovered and are increasing in every region.",
+      "on": [
+       "wp:Threats/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the past this ibis faced many dangers from people. The main causes of its decline were pesticides and the destruction of its habitat.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Recorded deaths of banded birds that were due to shooting (Utah studies, 1960s)",
+       "stat": {
+        "id": "shot",
+        "fig": "82.9",
+        "unit": "%",
+        "as": "82.9%",
+        "on": [
+         "wp:Threats/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Life in the wild",
+       "stat": {
+        "id": "life",
+        "fig": "9",
+        "unit": "years",
+        "as": "usually live for nine years",
+        "on": [
+         "wp:Lifespan/p1/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "The oldest wild bird on record lived",
+        "stat": {
+         "id": "oldest",
+         "wpw": "wp:Lifespan/p1/s2",
+         "from": "fourteen years and six months"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At times, says a book of 1888–89, a travelling flock seems “suddenly seized with frenzy or panic”: every bird rushes wildly away from the others and comes down in a violent zigzag.",
+      "on": [
+       "habits4",
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A few moments later the fit is over. The birds rise, gather again in the air and go on with their journey.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On the pampas, says the book of 1888–89, they often gather round the carcass of a dead horse or cow, to feed on the larvae of the flesh-fly.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Because of the pesticide DDT, eggshells became so fragile and thin that the parents crushed the eggs they were sitting on. A ban on DDT came in 1970.",
+      "on": [
+       "wp:Threats/p1/s4",
+       "wp:Threats/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and relatives",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article gives the scientific name Plegadis chihi. A book of 1888–89 lists the bird as “Plegadis guarauna”, the “White-faced Ibis”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In the past it was sometimes counted as a subspecies of its relative the glossy ibis, which it strongly resembles.",
+      "on": [
+       "wp:Origin/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The 1888–89 book speaks of it as a form of Europe’s well-known Glossy Ibis.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Recent studies of how these birds are related add this: it appears that white-faced ibises from the United States have closer kin among glossy ibises than among the white-faced ibises of southern Brazil.",
+      "on": [
+       "wp:Origin/p1/s3",
+       "wp:Origin/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1888–89 book has them at the carcass in company with two other birds, which it calls the Milvago and the Hooded Gull.",
+   "on": [
+    "food1"
+   ],
+   "why": "older names of other birds, which no ground of the packet explains; the fun fact tells the rest of the passage"
+  },
+  {
+   "say": "Wikidata gives a clutch of 3.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s usual clutch, which stands as the figure; a second figure would add nothing"
+  },
+  {
+   "say": "The article’s examples of migrants: breeders of the north of California and the south of Oregon go to the south of California, to Mexico or to Central America for the winter; the birds that winter in Texas are some of those that breed in Yellowstone, in Wyoming.",
+   "on": [
+    "wp:Distribution/p2/s3",
+    "wp:Distribution/p2/s4"
+   ],
+   "why": "left out for length; the page keeps the rule the examples stand for (northern birds fly south) and Texas as a winter place"
+  },
+  {
+   "say": "In summer and autumn the bird is seen more and more often in Canada and the eastern United States, on the eastern side of the Mississippi River.",
+   "on": [
+    "wp:Distribution/p2/s5"
+   ],
+   "why": "sightings, not range; left out for length"
+  },
+  {
+   "say": "A breeding adult also has a grey bill, and legs that are redder and brighter in colour.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the lead keeps the face from the same sentence; the book’s description gives bill and feet"
+  },
+  {
+   "say": "Polluted water and the draining of wetlands by people did very great harm in the past; programmes were later set up to look after the wetlands where the bird nests.",
+   "on": [
+    "wp:Threats/p1/s5",
+    "wp:Threats/p1/s6"
+   ],
+   "why": "the line on why the bird declined names the loss of habitat already; cut for length"
+  },
+  {
+   "say": "Another old idea: a small group of glossy ibises spread to the Americas, became cut off there and turned into a species of its own.",
+   "on": [
+    "wp:Origin/p1/s2"
+   ],
+   "why": "a theory the article itself sets in the past; the page keeps what the recent studies say"
+  },
+  {
+   "say": "The deaths by shooting were counted before the bird came under a law that protects migratory birds.",
+   "on": [
+    "wp:Threats/p1/s2"
+   ],
+   "why": "the sentence does not say when that was, and the name of the law would need explaining"
+  },
+  {
+   "say": "For birds in captivity the article gives a life of up to fourteen years, and calls that an average.",
+   "on": [
+    "wp:Lifespan/p1/s1"
+   ],
+   "why": "the sentence joins a limit and an average, and the page cannot say which is meant"
+  },
+  {
+   "say": "The article’s word for what the recent studies suggest of the species is a term of classification that the page would have to explain without a source.",
+   "on": [
+    "wp:Origin/p1/s3"
+   ],
+   "why": "the page tells what the next sentence says in plain words instead"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives one only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “White-faced ibis”, the revision of 2 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Sclater & Hudson, 1888–89, vol. 2, pp. 109–110: the length of one wing, without a unit, and no spread of both. Wikidata, item Q746696: no wingspan.",
+   "stands": true
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "Wikipedia’s weight. The article gives one only in a list of measurements, which this page does not cite; the two weights on this page are Wikidata’s.",
+   "looked": "Wikipedia, “White-faced ibis”, the revision of 2 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so that figure is not shown. Wikidata, item Q746696: two masses, one marked for the male and one for the female, each with a source of its own; these are shown. Sclater & Hudson, 1888–89, vol. 2, pp. 109–110: no weight.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The weight: Wikidata has 679 g for the male and 546 g for the female, each marked as an adult’s weight, from a paper on body sizes. The article’s list of measurements gives a lower span. A page cites sentences alone, so Wikidata’s two figures stand on the face and a note in the sources says where the article has its own.",
+  "The length: only the book’s 22 inches is shown, in the book’s own words with its wing and tail, which carry no unit. The article has a length in its list of measurements, which a page does not cite, and no kind of note exists for a length.",
+  "The clutch: the article’s usual three or four is the figure. Wikidata’s 3 lies inside it and is not shown.",
+  "The names: the book’s scientific name differs from the article’s. No ground in hand explains the older one, so the page sets the two side by side and explains nothing.",
+  "Migration: the book, which writes of the pampas, thinks the birds do not travel far, since many stay the winter; the article has the northern birds of North America flying south. The two speak of different parts of the world and both are shown, each as its source’s.",
+  "The life span: the figure is the article’s usual life of a wild bird, with the oldest wild bird in the article’s own words under it. The sentence on captive birds is among the candidates.",
+  "The map, South America: filled whole as “Lives” for the book’s line of range (rule of names: the book names the continent); the legend’s word also rests on the account’s words that the bird is abundant on the pampas. The article names the southern half of the continent and four of its lands, so the fill does not rest on the old book alone (ruling 2 of 7 Dec 2026).",
+  "The map, Central America: not filled for the book, whose words name a region and no land. It is filled for the article’s sentence that names it outright (clause “named”). In the map’s set that area holds Mexico too, through which the article carries the breeding range; Mexico has no entry of its own in the legend, and the line under the map does not speak of it, since its reader is not shown what the area holds.",
+  "The map, Canada and the United States: both are named outright in one sentence of the article and are filled as “Lives” (clause “named”), Canada whole and the United States as its main part: no source names Alaska or Hawaii for the bird. The sentence on the breeding range names only the south-west of the one and the west of the other, parts for which the set has no area of that meaning (its region West holds Alaska and Hawaii); the line under the map says that both lands are painted whole. The ruled row on a book’s “Western U. S.” speaks of an old book’s words; it would draw the same land.",
+  "The map, the winter states: California and Louisiana are the northern ends of the winter range and join the filled United States (clause “end”); Texas is named as a place where some birds winter (clause “named”; the ruled row on a visitor of a season was held beside it). All three are marked “Winters”. California is painted whole for its south, and the line under the map says so. The article’s example of migrants also has birds breeding in the north of California; the page does not tell that example (it is among the candidates), and the map can give a state one word only.",
+  "The map, not marked by themselves: Brazil, Bolivia, Argentina and Chile, of which the article names a part each for the breeding range; they lie inside the continent the book fills, and a mark of their own would paint each whole as a breeding land for a corner of it. Oregon, Wyoming and Utah are named by the article in passing (an example of migrants, a study of deaths) and lie inside the filled United States.",
+  "The map, the Americas: the article’s first sentence calls the bird native to them. The set has an area of that name, but a sentence’s fill may not paint over the whole of a book’s fill, and it would colour Greenland and the Caribbean, which no sentence names; the map stays as it is and its line says so (ruling B).",
+  "The map, Europe and the pampas: the book names Europe for the Glossy Ibis, not for this bird; the pampas are plains. Both stand under “About this map” as not drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and names no year.",
+  "The map, the kind for the lands of the north: “Lives”, from the sentence that names them outright. The sentence on the breeding range could mark Mexico, and by the clause “part” Canada and the United States, as “Breeds”; that would say of each whole land what the article says of a part, so the weaker word stands and the lines under the map tell the breeding range.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The food pictures: the beetle under “insects” is a pair a reader has held (a stand-in); the frog under “frogs” is a new pair and waits for the reader of pictures. Fish, snails, leeches, earthworms, crayfish and newts have no picture in the build and are said in the lines.",
+  "The second readings: one round (601) read 62 items, all true; no line was reworded after it.",
+  "Length: 58 statements and about 1,150 words on the face, above the guides’ 900 to 1,000 for a page with a map. The map with its legend of seven places and its two lines takes about 290 of them and the sources about 290; a first build had 66 statements, and the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pelecanus erythrorhynchos",
+ "files": {
+  "sections/wikipedia/American_white_pelican.html": {
+   "url": "https://en.wikipedia.org/wiki/American_white_pelican",
+   "fetched": "2026-12-07T20:05:13Z",
+   "bytes": 266748,
+   "sha256": "698f621ffec7f2ccd80e151f907bae5f710cb8d112b11f083726a08b08900b63",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q735190.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q735190.json",
+   "fetched": "2026-12-05T02:35:44Z",
+   "bytes": 151845,
+   "sha256": "09e0a48cf54480e7ca58d8a0ccd3ab4d8bdc6e3e8d2f336abcab77916214fcf3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q735190.html": {
+   "url": "https://www.wikidata.org/wiki/Q735190",
+   "fetched": "2026-12-07T20:05:18Z",
+   "bytes": 553636,
+   "sha256": "1677cefef90d2940d1ba0dd533a4907b4ea87c6e0c487bec9d0202104f2276ae",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,906 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cinclus cinclus",
+ "common": "White-Throated Dipper",
+ "card": {
+  "id": 248,
+  "common": "White-Throated Dipper",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 28,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The dipper gets its name from the frequent bobbing motion it makes.",
+  "power": "Discard all remaining face-up [card] and refill the tray. If you do, draw 1 of the new face-up [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     0
+    ],
+    [
+     169,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "CINCLUS AQUATICUS. Water-Ouzel or Dipper.",
+     "text": "CINCLUS AQUATICUS. Water-Ouzel or Dipper.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Cinclus aquaticus”, “Water-Ouzel or Dipper”: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     9
+    ],
+    [
+     169,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "To say that the Water-Ouzel never leaves the rivers springing from the high tors of Dartmoor and Derbyshire, the rocky rivers of Wales, Cumberland, Westmoreland, and Yorkshire, and all similar localities throughout England, Scotland, and Ireland, would be wrong; for, although the bird mostly frequents such situations, it is sometimes found in the small streams and rivers of other and less rocky parts of England.",
+     "text": "To say that the Water-Ouzel never leaves the rivers springing from the high tors of Dartmoor and Derbyshire, the rocky rivers of Wales, Cumberland, Westmoreland, and Yorkshire, and all similar localities throughout England, Scotland, and Ireland, would be wrong; for, although the bird mostly frequents such situations, it is sometimes found in the small streams and rivers of other and less rocky parts of England.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     15
+    ],
+    [
+     169,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "On the Continent, all countries of a mountainous character, from Spain and Italy to Norway and Lapland, are mhabited by Water-Ouzels.",
+     "text": "On the Continent, all countries of a mountainous character, from Spain and Italy to Norway and Lapland, are inhabited by Water-Ouzels.",
+     "differences": [
+      {
+       "text_layer": "are mhabited",
+       "scan": "are inhabited"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     17
+    ],
+    [
+     169,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "Among fishermen it has a bad character, from their belief that it feeds upon the ova of the trout and salmon; hence in some parts of Scotland it is destroyed by every device: but the charge, in my opinion, has not been established, nor have I any reason, after taking considerable pains to investigate the subject, to believe that it is just.",
+     "text": "Among fishermen it has a bad character, from their belief that it feeds upon the ova of the trout and salmon; hence in some parts of Scotland it is destroyed by every device: but the charge, in my opinion, has not been established, nor have I any reason, after taking considerable pains to investigate the subject, to believe that it is just.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     26
+    ],
+    [
+     169,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "I suspect that insects and their larvee, with small shelled mollusks, constitute their principal food: and it may be that their labours in this way are rather beneficial than otherwise; for as many aquatic insects will attack the ova and fry, their destruction must be an advantage.",
+     "text": "I suspect that insects and their larvæ, with small shelled mollusks, constitute their principal food: and it may be that their labours in this way are rather beneficial than otherwise; for as many aquatic insects will attack the ova and fry, their destruction must be an advantage.",
+     "differences": [
+      {
+       "text_layer": "their larvee,",
+       "scan": "their larvæ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     41
+    ],
+    [
+     169,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "In the diving-habits of the Water-Ouzel we find a seeming reversal of the law of gravitation; for as the living bird is lighter than water, how is it able to descend and sustain itself at the bottom?",
+     "text": "In the diving-habits of the Water-Ouzel we find a seeming reversal of the law of gravitation; for as the living bird is lighter than water, how is it able to descend and sustain itself at the bottom?",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     46
+    ],
+    [
+     169,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "It is, indeed, very interesting to observe this pretty bird walk down a stone, quietly descend into the water, rise again perhaps at the distance of several yards down the stream, and wing its way back to the place it had just left, to perform the same manceuvre the next minute, the silence of the interval broken by its cheerful warbling song.",
+     "text": "It is, indeed, very interesting to observe this pretty bird walk down a stone, quietly descend into the water, rise again perhaps at the distance of several yards down the stream, and wing its way back to the place it had just left, to perform the same manœuvre the next minute, the silence of the interval broken by its cheerful warbling song.",
+     "differences": [
+      {
+       "text_layer": "manceuvre",
+       "scan": "manœuvre"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     49
+    ],
+    [
+     169,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "The flight of the Water-Ouzel is straight, low, and rapid—in fact, much like that of the Kingfisher, which it also resembles in its solitary habits.",
+     "text": "The flight of the Water-Ouzel is straight, low, and rapid—in fact, much like that of the Kingfisher, which it also resembles in its solitary habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     50
+    ],
+    [
+     169,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "It is, however, seldom found in the same situations, the latter being a frequenter of rivers flowing through a fertile country, while the Water-Ouzel resorts to the rapid and limpid streams which descend the mountain-sides and run through glens at their base.",
+     "text": "It is, however, seldom found in the same situations, the latter being a frequenter of rivers flowing through a fertile country, while the Water-Ouzel resorts to the rapid and limpid streams which descend the mountain-sides and run through glens at their base.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     34
+    ],
+    [
+     170,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "From these situations it retires, on the approach of spring, to its usual breeding-haunts, and commences the task of nidification in the month of April.",
+     "text": "From these situations it retires, on the approach of spring, to its usual breeding-haunts, and commences the task of nidification in the month of April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     35
+    ],
+    [
+     170,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "A nest, taken from the shelf of a rock overhanging the stream, sent to me by Colonel Watkyns in May 1858, containing four young birds, was of a domed form, with an opening in front less neatly constructed than the other part; it was outwardly formed of green moss very firmly matted or felted together, with a very distinct, thick lining or inner nest of grasses, within which again was a layer of dead oak- and other leaves.",
+     "text": "A nest, taken from the shelf of a rock overhanging the stream, sent to me by Colonel Watkyns in May 1858, containing four young birds, was of a domed form, with an opening in front less neatly constructed than the other part; it was outwardly formed of green moss very firmly matted or felted together, with a very distinct, thick lining or inner nest of grasses, within which again was a layer of dead oak- and other leaves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     40
+    ],
+    [
+     170,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are usually four or five in number, of a very delicate transparent pinky flesh-colour before being blown, after which they become of a pure white.",
+     "text": "The eggs are usually four or five in number, of a very delicate transparent pinky flesh-colour before being blown, after which they become of a pure white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     41
+    ],
+    [
+     170,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "They are of an elegant, lengthened form, somewhat pointed at the smaller end, one inch and an eighth in length, by three-quarters of an inch in breadth.",
+     "text": "They are of an elegant, lengthened form, somewhat pointed at the smaller end, one inch and an eighth in length, by three-quarters of an inch in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     49
+    ],
+    [
+     170,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "The young, when first hatched, and until leaving the nest, have the fleshy gape or sides of the mouth dilated to an extent not observable in other birds, the Starling and Hoopoe not excepted.",
+     "text": "The young, when first hatched, and until leaving the nest, have the fleshy gape or sides of the mouth dilated to an extent not observable in other birds, the Starling and Hoopoe not excepted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     44
+    ],
+    [
+     169,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "Its silky plumage is impervious to wet; and hence, when the bird returns to the surface, the pearly drops which roll off into the stream are the only evidence of its recent submersion.",
+     "text": "Its silky plumage is impervious to wet; and hence, when the bird returns to the surface, the pearly drops which roll off into the stream are the only evidence of its recent submersion.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     0
+    ],
+    [
+     170,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "Both sexes of the Water-Ouzel are so much alike that dissection must be resorted to to distinguish them with certainty; the female is, however, somewhat smaller in size.",
+     "text": "Both sexes of the Water-Ouzel are so much alike that dissection must be resorted to to distinguish them with certainty; the female is, however, somewhat smaller in size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat3",
+     "food1",
+     "food3",
+     "habits2",
+     "voice1",
+     "habits3",
+     "habitat4",
+     "nest2",
+     "nest3",
+     "nest4",
+     "size1",
+     "nest5",
+     "plumage1",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 169,
+   "parts": [
+    "Deutsch., vol. iii. p. 808. melanogaster, 'Temm.?"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 169,
+   "parts": [
+    [
+     "In studying the",
+     "thus engaged."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 169,
+   "parts": [
+    [
+     "I have known",
+     "and Norfolk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 169,
+   "parts": [
+    [
+     "During my visit,",
+     "and salmon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 169,
+   "parts": [
+    [
+     "I believe, indeed,",
+     "the birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 169,
+   "parts": [
+    [
+     "The Swallow skims",
+     "by side."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 170,
+   "parts": [
+    [
+     "In my work on",
+     "unexplained cause."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 170,
+   "parts": [
+    [
+     "Strange to say,",
+     "the abdomen.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 170,
+   "parts": [
+    [
+     "He has “also",
+     "and February."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 170,
+   "parts": [
+    [
+     "Can the black-breasted",
+     "North Sea?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 170,
+   "parts": [
+    [
+     "The site chosen",
+     "very curious."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 170,
+   "parts": [
+    [
+     "Out of Europe,",
+     "in Japan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 170,
+   "parts": [
+    [
+     "In the New World,",
+     "found elsewhere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 170,
+   "parts": [
+    [
+     "That the Water-Ouzel",
+     "trout spawn.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 170,
+   "parts": [
+    [
+     "This gape and",
+     "its sides."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat3",
+  "food1",
+  "food3",
+  "habits2",
+  "voice1",
+  "habits3",
+  "habitat4",
+  "nest2",
+  "nest3",
+  "nest4",
+  "size1",
+  "nest5",
+  "plumage1",
+  "sexes1"
+ ]
+}

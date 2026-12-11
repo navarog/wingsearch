@@ -1,0 +1,1029 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dumetella carolinensis",
+ "common": "Gray Catbird",
+ "card": {
+  "id": 131,
+  "common": "Gray Catbird",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Catbirds mimic other birds, and they also have a call that sounds like a cat meowing.",
+  "power": "Repeat a brown power on another bird in this habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-2",
+   "leaf": 481,
+   "page": "195",
+   "lines": [
+    [
+     481,
+     24
+    ],
+    [
+     481,
+     26
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 481,
+     "page": "195",
+     "text_layer": "CAT-BIRD. +ORPHEUS CAROLINENSIS, Jinn. PLATE CXL.—Mate anp Femate.",
+     "text": "CAT-BIRD. Orpheus carolinensis, Linn. PLATE CXL.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "+ORPHEUS CAROLINENSIS, Jinn.",
+       "scan": "Orpheus carolinensis, Linn."
+      },
+      {
+       "text_layer": "Mate anp Femate.",
+       "scan": "Male and Female."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Cat-bird”, Orpheus carolinensis: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 481,
+   "page": "195",
+   "lines": [
+    [
+     481,
+     27
+    ],
+    [
+     481,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 481,
+     "page": "195",
+     "text_layer": "Some individuals of this species spend the winter in the southern portions of East Florida, where I have found them during the months of December and January; but the greater number retire beyond the limits of the United States about the middle of October.",
+     "text": "Some individuals of this species spend the winter in the southern portions of East Florida, where I have found them during the months of December and January; but the greater number retire beyond the limits of the United States about the middle of October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 481,
+   "page": "195",
+   "lines": [
+    [
+     481,
+     30
+    ],
+    [
+     481,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 481,
+     "page": "195",
+     "text_layer": "They are very rarely seen in the State of Louisiana, nor have I known any to breed in that portion of the country.",
+     "text": "They are very rarely seen in the State of Louisiana, nor have I known any to breed in that portion of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 481,
+   "page": "195",
+   "lines": [
+    [
+     481,
+     32
+    ],
+    [
+     481,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 481,
+     "page": "195",
+     "text_layer": "They pass in abundance through Georgia and the Carolinas early in September, feeding then on the berries of the sweet gum, those of the poke and sumach, the seeds of grasses, &c.",
+     "text": "They pass in abundance through Georgia and the Carolinas early in September, feeding then on the berries of the sweet gum, those of the poke and sumach, the seeds of grasses, &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 482,
+   "page": "196",
+   "lines": [
+    [
+     482,
+     3
+    ],
+    [
+     482,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 482,
+     "page": "196",
+     "text_layer": "They are abundant during summer in the whole of the western country, and are plentifully dispersed from Virginia to the middle portions of Massachusetts, beyond which, proceeding eastward, I saw none.",
+     "text": "They are abundant during summer in the whole of the western country, and are plentifully dispersed from Virginia to the middle portions of Massachusetts, beyond which, proceeding eastward, I saw none.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 482,
+   "page": "196",
+   "lines": [
+    [
+     482,
+     6
+    ],
+    [
+     482,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 482,
+     "page": "196",
+     "text_layer": "They are in fact unknown in the State of Maine, as well as in the British provinces.",
+     "text": "They are in fact unknown in the State of Maine, as well as in the British provinces.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 482,
+   "page": "196",
+   "lines": [
+    [
+     482,
+     13
+    ],
+    [
+     482,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 482,
+     "page": "196",
+     "text_layer": "Pennsylvania is particularly favoured by them; and it would be difficult to walk through an orchard or garden, along a field, or the borders of a wood, without being saluted by their plaintive notes.",
+     "text": "Pennsylvania is particularly favoured by them; and it would be difficult to walk through an orchard or garden, along a field, or the borders of a wood, without being saluted by their plaintive notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 482,
+   "page": "196",
+   "lines": [
+    [
+     482,
+     24
+    ],
+    [
+     482,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 482,
+     "page": "196",
+     "text_layer": "This song is a compound of many of the gentler trills and sweeter modulations of our various woodland choristers, delivered with apparent caution, and with all the attention and softness necessary to enable the performer to please the ear of his mate.",
+     "text": "This song is a compound of many of the gentler trills and sweeter modulations of our various woodland choristers, delivered with apparent caution, and with all the attention and softness necessary to enable the performer to please the ear of his mate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n343/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 483,
+   "page": "197",
+   "lines": [
+    [
+     483,
+     10
+    ],
+    [
+     483,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 483,
+     "page": "197",
+     "text_layer": "The vulgar name which this species bears, has probably rendered it more conspicuous than it would otherwise be, and has also served to bring it into some degree of contempt with persons not the best judges of the benefits it confers on the husbandman in early spring, when, with industrious care, it cleanses his fruit-trees of thousands of larvee and insects, which, in a single day, would destroy, while yet in the bud, far more of his fruit than the Catbird would eat in a whole season.",
+     "text": "The vulgar name which this species bears, has probably rendered it more conspicuous than it would otherwise be, and has also served to bring it into some degree of contempt with persons not the best judges of the benefits it confers on the husbandman in early spring, when, with industrious care, it cleanses his fruit-trees of thousands of larvæ and insects, which, in a single day, would destroy, while yet in the bud, far more of his fruit than the Cat-bird would eat in a whole season.",
+     "differences": [
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      },
+      {
+       "text_layer": "Catbird",
+       "scan": "Cat-bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n344/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 483,
+   "page": "197",
+   "lines": [
+    [
+     483,
+     30
+    ],
+    [
+     483,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 483,
+     "page": "197",
+     "text_layer": "Like all our other Thrushes, this species is very fond of bathing and rolling itself in the dust or sand of the roads or fields.",
+     "text": "Like all our other Thrushes, this species is very fond of bathing and rolling itself in the dust or sand of the roads or fields.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n344/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 483,
+   "page": "197",
+   "lines": [
+    [
+     483,
+     40
+    ],
+    [
+     484,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 483,
+     "page": "197",
+     "text_layer": "Its food consists of fruits and berries of all descriptions, worms, wasps, and various",
+     "text": "Its food consists of fruits and berries of all descriptions, worms, wasps, and various",
+     "differences": []
+    },
+    {
+     "leaf": 484,
+     "page": "197",
+     "text_layer": "other insects.",
+     "text": "other insects.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n344/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n344/mode/1up",
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 484,
+   "page": "198",
+   "lines": [
+    [
+     484,
+     1
+    ],
+    [
+     484,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 484,
+     "page": "198",
+     "text_layer": "Its flight is low, often rapid, and somewhat protracted, generally performed by glidings, accompanied with sudden jerks of the tail.",
+     "text": "Its flight is low, often rapid, and somewhat protracted, generally performed by glidings, accompanied with sudden jerks of the tail.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 484,
+   "page": "198",
+   "lines": [
+    [
+     484,
+     5
+    ],
+    [
+     484,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 484,
+     "page": "198",
+     "text_layer": "The nest of the Cat-bird is large, composed externally of dry twigs and briars, mixed with withered leaves, weeds, and grass, and lined with black fibrous roots, neatly arranged in a circular form.",
+     "text": "The nest of the Cat-bird is large, composed externally of dry twigs and briars, mixed with withered leaves, weeds, and grass, and lined with black fibrous roots, neatly arranged in a circular form.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 484,
+   "page": "198",
+   "lines": [
+    [
+     484,
+     7
+    ],
+    [
+     484,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 484,
+     "page": "198",
+     "text_layer": "The eggs are from four to six, of a plain glossy greenish-blue, without spots.",
+     "text": "The eggs are from four to six, of a plain glossy greenish-blue, without spots.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 484,
+   "page": "198",
+   "lines": [
+    [
+     484,
+     8
+    ],
+    [
+     484,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 484,
+     "page": "198",
+     "text_layer": "Two and sometimes three broods are raised in the season.",
+     "text": "Two and sometimes three broods are raised in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-2",
+   "leaf": 484,
+   "page": "198",
+   "lines": [
+    [
+     484,
+     37
+    ],
+    [
+     484,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 484,
+     "page": "198",
+     "text_layer": "Length 9 inches",
+     "text": "Length 9 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 484,
+   "page": "198",
+   "lines": [
+    [
+     484,
+     32
+    ],
+    [
+     484,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 484,
+     "page": "198",
+     "text_layer": "The general colour of the plumage above is blackish-grey, the head and tail brownish-black, as are the inner webs of the quills. The cheeks, and under surface in general, deep bluish-grey, the abdomen paler, and the under tail-coverts brownish-red.",
+     "text": "The general colour of the plumage above is blackish-grey, the head and tail brownish-black, as are the inner webs of the quills. The cheeks, and under surface in general, deep bluish-grey, the abdomen paler, and the under tail-coverts brownish-red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "food1",
+     "range3",
+     "range4",
+     "voice1",
+     "voice3",
+     "food3",
+     "habitat2",
+     "food5",
+     "habits1",
+     "nest7",
+     "nest8",
+     "nest9",
+     "number1",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food2",
+   "leaf": 481,
+   "parts": [
+    "On their return in spring, they reach the",
+    {
+     "leaf": 482,
+     "p": [
+      "neighbourhood of Charleston",
+      "breed there."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 482,
+   "parts": [
+    [
+     "Their migration is",
+     "meet with."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 482,
+   "parts": [
+    [
+     "They seem to",
+     "summer season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 482,
+   "parts": [
+    [
+     "They breed in",
+     "the garden."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 482,
+   "parts": [
+    [
+     "No sooner has",
+     "the morning."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 482,
+   "parts": [
+    [
+     "Hach cadence passes",
+     "different species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 482,
+   "parts": [
+    [
+     "When the warmth",
+     "and Mocking-bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 482,
+   "parts": [
+    [
+     "These medleys, when",
+     "without delight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 483,
+   "parts": [
+    [
+     "In some instances,",
+     "its anger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 483,
+   "parts": [
+    [
+     "The sight of",
+     "of alarm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 483,
+   "parts": [
+    [
+     "The boys pelt",
+     "charming songster."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 483,
+   "parts": [
+    [
+     "The attachment which",
+     "is affecting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 483,
+   "parts": [
+    [
+     "It has been known",
+     "their nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 483,
+   "parts": [
+    [
+     "It will sit on",
+     "to another."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 483,
+   "parts": [
+    [
+     "Several are frequently",
+     "destroyed by it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 483,
+   "parts": [
+    [
+     "Although the Cat-bird",
+     "have failed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 484,
+   "parts": [
+    [
+     "I have placed",
+     "they feed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 484,
+   "parts": [
+    "Biog., vol. ii. p. 171; vol. v. p. 440."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 484,
+   "parts": [
+    [
+     "Feet of ordinary",
+     "arched, acute."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 484,
+   "parts": [
+    [
+     "Length 9 inches,",
+     "tarsus 154."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "food1",
+  "range3",
+  "range4",
+  "voice1",
+  "voice3",
+  "food3",
+  "habitat2",
+  "food5",
+  "habits1",
+  "nest7",
+  "nest8",
+  "nest9",
+  "number1",
+  "size21"
+ ]
+}

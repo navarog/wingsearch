@@ -1,0 +1,26 @@
+{
+ "bird": "Setophaga citrina",
+ "files": {
+  "sections/wikipedia/Hooded_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Hooded_warbler",
+   "fetched": "2026-12-07T16:30:48Z",
+   "bytes": 195124,
+   "sha256": "91051af09b7e5d24614153d66c06d35dc96b342ae0c0905c76d5b8e35207a44c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075904.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075904.json",
+   "fetched": "2026-12-05T02:42:35Z",
+   "bytes": 136266,
+   "sha256": "fc098916fd51f64766b45af850dff15b6a26a09b2bc5ed9ddee743b8ad602e2d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075904.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075904",
+   "fetched": "2026-12-07T16:30:54Z",
+   "bytes": 497285,
+   "sha256": "424f0b05947640fcab4a61e448199486e74950c2200beb97b0fb3fcd1a0c3273",
+   "licence": "CC0 1.0"
+  }
+ }
+}

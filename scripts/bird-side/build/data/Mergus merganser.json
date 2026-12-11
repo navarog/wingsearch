@@ -1,0 +1,1434 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mergus merganser",
+ "common": "Common Merganser",
+ "card": {
+  "id": 87,
+  "common": "Common Merganser",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 86,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Adult males can eat fish more than a foot long.",
+  "power": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-6",
+   "leaf": 637,
+   "page": "387",
+   "lines": [
+    [
+     637,
+     1
+    ],
+    [
+     637,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 637,
+     "page": "387",
+     "text_layer": "BUFF-BREASTED MERGANSER, OR GOOSANDER. + MerGus MERGANSER, Linn.",
+     "text": "BUFF-BREASTED MERGANSER, OR GOOSANDER. Mergus merganser, Linn.",
+     "differences": [
+      {
+       "text_layer": "+ MerGus MERGANSER",
+       "scan": "Mergus merganser"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Buff-breasted Merganser, or Goosander”, Mergus merganser: the card’s bird, under the scientific name it still has",
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name in capitals and small capitals (“MERGUS MERGANSER”, the second word in small capitals throughout); it is set here with small letters. The mark the text layer has before it is a cross in pencil on the page, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 637,
+   "page": "387",
+   "lines": [
+    [
+     637,
+     4
+    ],
+    [
+     637,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 637,
+     "page": "387",
+     "text_layer": "This species may be said to be a constant resident with us, as many individuals breed in the interior of the states of New York, Massachusetts, and Maine. When I first resided in Kentucky, some bred there also, although at the present day none pass the summer in that country. In the latter part of autumn, in winter, and in early spring, they are found in all parts of the Union; in Texas I procured some in April, 1837, and in the beginning of May saw a considerable flock in Galveston Bay.",
+     "text": "This species may be said to be a constant resident with us, as many individuals breed in the interior of the states of New York, Massachusetts, and Maine. When I first resided in Kentucky, some bred there also, although at the present day none pass the summer in that country. In the latter part of autumn, in winter, and in early spring, they are found in all parts of the Union; in Texas I procured some in April, 1837, and in the beginning of May saw a considerable flock in Galveston Bay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 637,
+   "page": "387",
+   "lines": [
+    [
+     637,
+     14
+    ],
+    [
+     637,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 637,
+     "page": "387",
+     "text_layer": "On the Mississippi, the Ohio, and their tributaries, Goosanders are found during the coldest weather; and when the larger streams are covered with ice, they betake themselves to such smaller creeks as have very rapid currents or cascades, about which they feed. But there are parts of our southern coast, where they are exceedingly rare, such as South Carolina, where my friend Dr. Bacuman has never seen one, and the Floridas, in which none occurred to me during my rambles there.",
+     "text": "On the Mississippi, the Ohio, and their tributaries, Goosanders are found during the coldest weather; and when the larger streams are covered with ice, they betake themselves to such smaller creeks as have very rapid currents or cascades, about which they feed. But there are parts of our southern coast, where they are exceedingly rare, such as South Carolina, where my friend Dr. Bachman has never seen one, and the Floridas, in which none occurred to me during my rambles there.",
+     "differences": [
+      {
+       "text_layer": "Bacuman",
+       "scan": "Bachman"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 637,
+   "page": "387",
+   "lines": [
+    [
+     637,
+     29
+    ],
+    [
+     637,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 637,
+     "page": "387",
+     "text_layer": "I have been assured by Professor MacCurtocn of Pictou that it now and then breeds in Nova Scotia. Yet I found none in Labrador or Newfoundland, where the Red-breasted species was breeding in great numbers. Dr. Ricuarpson found it in abundance in the Fur Countries.",
+     "text": "I have been assured by Professor MacCulloch of Pictou that it now and then breeds in Nova Scotia. Yet I found none in Labrador or Newfoundland, where the Red-breasted species was breeding in great numbers. Dr. Richardson found it in abundance in the Fur Countries.",
+     "differences": [
+      {
+       "text_layer": "MacCurtocn",
+       "scan": "MacCulloch"
+      },
+      {
+       "text_layer": "Ricuarpson",
+       "scan": "Richardson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 638,
+   "page": "388",
+   "lines": [
+    [
+     638,
+     3
+    ],
+    [
+     638,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 638,
+     "page": "388",
+     "text_layer": "Like the Grebes it has the power of sinking backwards, and it dives expertly, remaining occasionally several minutes beneath the surface. It usually swims and dives against the current, and close by the shores, extricating itself from floating ice by passing under it. Its voracity is great, so that it consumes an extraordinary quantity of fish. I have found fishes in its stomach seven inches in length, and of smaller kinds so many as to weigh more than half a pound. Digestion takes place with great rapidity, insomuch that some which I have fed in captivity devoured more than two dozen of fishes about four inches in length, four times daily, and yet always seemed to be desirous of more.",
+     "text": "Like the Grebes it has the power of sinking backwards, and it dives expertly, remaining occasionally several minutes beneath the surface. It usually swims and dives against the current, and close by the shores, extricating itself from floating ice by passing under it. Its voracity is great, so that it consumes an extraordinary quantity of fish. I have found fishes in its stomach seven inches in length, and of smaller kinds so many as to weigh more than half a pound. Digestion takes place with great rapidity, insomuch that some which I have fed in captivity devoured more than two dozen of fishes about four inches in length, four times daily, and yet always seemed to be desirous of more.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n517/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n517/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 638,
+   "page": "388",
+   "lines": [
+    [
+     638,
+     34
+    ],
+    [
+     638,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 638,
+     "page": "388",
+     "text_layer": "When rising from the water, whatever number may be in the flock, they all start together, paddle off with their feet and wings, stretching out their necks, and thus run as it were on the water to the distance of twenty or thirty yards with great velocity, extending in a front, or following each other in a line, according to the extent of the space before them.",
+     "text": "When rising from the water, whatever number may be in the flock, they all start together, paddle off with their feet and wings, stretching out their necks, and thus run as it were on the water to the distance of twenty or thirty yards with great velocity, extending in a front, or following each other in a line, according to the extent of the space before them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n517/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n517/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 639,
+   "page": "389",
+   "lines": [
+    [
+     639,
+     19
+    ],
+    [
+     639,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 639,
+     "page": "389",
+     "text_layer": "The food of the Goosander consists chiefly of fish, but also of bivalve shells, snails, leeches, aquatic lizards, crays, and frogs.",
+     "text": "The food of the Goosander consists chiefly of fish, but also of bivalve shells, snails, leeches, aquatic lizards, crays, and frogs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n518/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n518/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 640,
+   "page": "390",
+   "lines": [
+    [
+     640,
+     5
+    ],
+    [
+     640,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "390",
+     "text_layer": "The islands on which the Goosander is wont to breed are mostly small, as if selected for the purpose of allowing the sitting bird to get soon to the water in case of danger. The nest is very large, at times raised seven or eight inches on the top of a bed of all the dead weeds which the bird can gather in the neighbourhood. Properly speaking, the real nest, however, is not larger than that of the Dusky Duck, and is rather neatly formed externally of fibrous roots, and lined round the edges with the down of the bird.",
+     "text": "The islands on which the Goosander is wont to breed are mostly small, as if selected for the purpose of allowing the sitting bird to get soon to the water in case of danger. The nest is very large, at times raised seven or eight inches on the top of a bed of all the dead weeds which the bird can gather in the neighbourhood. Properly speaking, the real nest, however, is not larger than that of the Dusky Duck, and is rather neatly formed externally of fibrous roots, and lined round the edges with the down of the bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n519/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 640,
+   "page": "390",
+   "lines": [
+    [
+     640,
+     12
+    ],
+    [
+     640,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "390",
+     "text_layer": "The interior is about seven anda half inches in diameter, and four inches in depth. ‘There are seldom more than seven or eight eggs, which measure two inches and seven-eighths in length, by two inches in breadth, are of an elliptical form, being nearly equally rounded at both ends, smooth, and of a uniform dull cream-colour.",
+     "text": "The interior is about seven and a half inches in diameter, and four inches in depth. There are seldom more than seven or eight eggs, which measure two inches and seven-eighths in length, by two inches in breadth, are of an elliptical form, being nearly equally rounded at both ends, smooth, and of a uniform dull cream-colour.",
+     "differences": [
+      {
+       "text_layer": "seven anda half",
+       "scan": "seven and a half"
+      },
+      {
+       "text_layer": "‘There",
+       "scan": "There"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n519/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 640,
+   "page": "390",
+   "lines": [
+    [
+     640,
+     16
+    ],
+    [
+     640,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "390",
+     "text_layer": "The young are led to the water ina few hours after they are hatched, and are covered with fur-like hair, of a reddish-brown colour about the head and neck, the body lightish grey. They are excellent divers, and run on the surface with surprising velocity; but they are not able to fly for nearly two months, when, being fat, they are easily fatigued if closely pursued, and on such occasions will often betake themselves to the shore, lie down, and even allow you to lay hold of them.",
+     "text": "The young are led to the water in a few hours after they are hatched, and are covered with fur-like hair, of a reddish-brown colour about the head and neck, the body lightish grey. They are excellent divers, and run on the surface with surprising velocity; but they are not able to fly for nearly two months, when, being fat, they are easily fatigued if closely pursued, and on such occasions will often betake themselves to the shore, lie down, and even allow you to lay hold of them.",
+     "differences": [
+      {
+       "text_layer": "water ina",
+       "scan": "water in a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n519/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest16",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 641,
+   "page": "391",
+   "lines": [
+    [
+     641,
+     31
+    ],
+    [
+     641,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 641,
+     "page": "391",
+     "text_layer": "Many writers have said that this bird breeds in the hollows of trees, or on their branches; but of the various nests which I have found, not one occurred in such situations; and the Hooded Merganser is the only species of this genus which I have observed nestling in an elevated place.",
+     "text": "Many writers have said that this bird breeds in the hollows of trees, or on their branches; but of the various nests which I have found, not one occurred in such situations; and the Hooded Merganser is the only species of this genus which I have observed nestling in an elevated place.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n520/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 641,
+   "page": "391",
+   "lines": [
+    [
+     641,
+     35
+    ],
+    [
+     641,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 641,
+     "page": "391",
+     "text_layer": "The notes of the Goosander are harsh, consisting of hoarse croaks, seldom uttered unless the bird be suddenly startled, or when courting. The females are usually silent, but when with their young brood, and pursued, they emit the same guttural sounds as the males.",
+     "text": "The notes of the Goosander are harsh, consisting of hoarse croaks, seldom uttered unless the bird be suddenly startled, or when courting. The females are usually silent, but when with their young brood, and pursued, they emit the same guttural sounds as the males.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n520/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-6",
+   "leaf": 643,
+   "page": "393",
+   "lines": [
+    [
+     643,
+     16
+    ],
+    [
+     643,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 643,
+     "page": "393",
+     "text_layer": "Length to end of tail 27 inches",
+     "text": "Length to end of tail 27 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n522/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n522/mode/1up"
+   ],
+   "label": "Length to end of tail, adult male",
+   "value": "27",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "audubon1840-6",
+   "leaf": 643,
+   "page": "393",
+   "lines": [
+    [
+     643,
+     16
+    ],
+    [
+     643,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 643,
+     "page": "393",
+     "text_layer": "Length to end of tail 27 inches",
+     "text": "Length to end of tail 27 inches",
+     "differences": []
+    },
+    {
+     "leaf": 643,
+     "page": "393",
+     "text_layer": "extent of wings 36",
+     "text": "extent of wings 36",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n522/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n522/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "36",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 643,
+   "page": "393",
+   "lines": [
+    [
+     643,
+     26
+    ],
+    [
+     643,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 643,
+     "page": "393",
+     "text_layer": "Female. The female is much smaller. The bill, eyes, and feet are coloured as in the male, but the ridge of the bill is black, and the nail whitish; the longitudinal crest is much more elongated, being composed of linear feathers, some of them fully two inches anda half long. Head and upper part of neck brownish-red; throat white; all the upper parts, with the sides of the body and rump deep ash-grey, the feathers paler at the margin.",
+     "text": "Female. The female is much smaller. The bill, eyes, and feet are coloured as in the male, but the ridge of the bill is black, and the nail whitish; the longitudinal crest is much more elongated, being composed of linear feathers, some of them fully two inches and a half long. Head and upper part of neck brownish-red; throat white; all the upper parts, with the sides of the body and rump deep ash-grey, the feathers paler at the margin.",
+     "differences": [
+      {
+       "text_layer": "inches anda half",
+       "scan": "inches and a half"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n522/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food1",
+     "range4",
+     "habitat2",
+     "size4",
+     "food6",
+     "size5",
+     "size6",
+     "nest7",
+     "nest16",
+     "voice3",
+     "number1",
+     "number3",
+     "size11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 637,
+   "parts": [
+    [
+     "In the latter",
+     "Galveston Bay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 637,
+   "parts": [
+    [
+     "How much farther",
+     "seen them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 637,
+   "parts": [
+    [
+     "But there are",
+     "rambles there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 637,
+   "parts": [
+    [
+     "Indeed one is",
+     "our philosophy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 637,
+   "parts": [
+    [
+     "In the lower",
+     "fresh water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 637,
+   "parts": [
+    [
+     "Yet I found none",
+     "great numbers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 637,
+   "parts": [
+    [
+     "It swims deeply,",
+     "waters being"
+    ],
+    {
+     "leaf": 638,
+     "p": [
+      "generally preferred by",
+      "inland lakes."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 638,
+   "parts": [
+    [
+     "Its voracity is",
+     "of fish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 638,
+   "parts": [
+    [
+     "I have found",
+     "a pound."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 638,
+   "parts": [
+    [
+     "Digestion takes place",
+     "of more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 638,
+   "parts": [
+    [
+     "The alleged awkwardness",
+     "erect position."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 638,
+   "parts": [
+    [
+     "On occasions of",
+     "great animosity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 638,
+   "parts": [
+    [
+     "At other times,",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 638,
+   "parts": [
+    [
+     "At times the",
+     "many yards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 638,
+   "parts": [
+    [
+     "The flight of",
+     "Hooded Mergansers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 639,
+   "parts": [
+    [
+     "When they have",
+     "is digested."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 639,
+   "parts": [
+    [
+     "The Goosander rises",
+     "for more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 639,
+   "parts": [
+    [
+     "On emerging, it",
+     "plunges headlong."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 639,
+   "parts": [
+    [
+     "Now, good reader,",
+     "flutter around."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 639,
+   "parts": [
+    [
+     "Leap in, seat",
+     "her eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 639,
+   "parts": [
+    [
+     "I was always",
+     "his garments."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 639,
+   "parts": [
+    "Here we are just entering the rushes of this little island."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 639,
+   "parts": [
+    [
+     "Get out, and",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 639,
+   "parts": [
+    "She thinks we have not seen her, for",
+    {
+     "leaf": 640,
+     "p": "she crouches closer upon her eggs.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 640,
+   "parts": [
+    [
+     "There she croaks,",
+     "rapid wings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 640,
+   "parts": [
+    [
+     "Look at the nest!",
+     "describe them. ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 640,
+   "parts": [
+    [
+     "Properly speaking, the",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 640,
+   "parts": [
+    [
+     "My friend Tuomas",
+     "of Goosanders."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 640,
+   "parts": [
+    [
+     "“Early in the",
+     "the view."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 640,
+   "parts": [
+    [
+     "We now perceived",
+     "young ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 640,
+   "parts": [
+    [
+     "At length, stealing",
+     "complete concealment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 641,
+   "parts": [
+    [
+     "We®iow examined the",
+     "growing crest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 641,
+   "parts": [
+    [
+     "On inquiry, we",
+     "the country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 641,
+   "parts": [
+    [
+     "Several females are",
+     "they moult."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 641,
+   "parts": [
+    [
+     "For a number",
+     "that sex."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 641,
+   "parts": [
+    [
+     "The males have",
+     "and neck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 641,
+   "parts": [
+    [
+     "Until of late",
+     "was given."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 641,
+   "parts": [
+    [
+     "The females are",
+     "the males."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 641,
+   "parts": [
+    [
+     "Goosanders are easily",
+     "the Ohio."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 642,
+   "parts": [
+    [
+     "Along with the",
+     "Merganser, Wils."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 642,
+   "parts": [
+    "Orn., vol. viii. p. 68. ¥ ' Mercus Mercanser, Bonap."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 642,
+   "parts": [
+    [
+     "In winter dispersed",
+     "as Texas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 642,
+   "parts": [
+    [
+     "Breeds from Massachusetts",
+     "Great Lakes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 642,
+   "parts": [
+    [
+     "Feet placed far",
+     "sides reticulate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 642,
+   "parts": [
+    [
+     "Feet orangered in",
+     "breeding season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 643,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 643,
+   "parts": [
+    [
+     "Dimensions of two",
+     "35 Female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 643,
+   "parts": [
+    [
+     "Length to end of tail 24",
+     "its claw +."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 643,
+   "parts": [
+    "tail 24 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 643,
+   "parts": [
+    "The heart is 2 inches Wor, Vi; 54",
+    {
+     "leaf": 644,
+     "p": [
+      "long; the lobes",
+      "3 twelfths."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 644,
+   "parts": [
+    [
+     "The tongue is",
+     "the back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 644,
+   "parts": [
+    [
+     "The mouth is",
+     "9 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 644,
+   "parts": [
+    [
+     "The cesophagus is",
+     "single series."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 644,
+   "parts": [
+    [
+     "The proventriculus is",
+     "complete belt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 644,
+   "parts": [
+    [
+     "The stomach is",
+     "longitudinally rugous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 644,
+   "parts": [
+    [
+     "In the stomach",
+     "inch long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size20",
+   "leaf": 644,
+   "parts": [
+    [
+     "The intestine is",
+     "3 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size21",
+   "leaf": 644,
+   "parts": [
+    [
+     "The ceca are",
+     "4 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size22",
+   "leaf": 644,
+   "parts": [
+    [
+     "The rectum 5",
+     "a quarter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size23",
+   "leaf": 644,
+   "parts": [
+    [
+     "The trachea, 103",
+     "3 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size24",
+   "leaf": 644,
+   "parts": [
+    [
+     "At its lower",
+     "2 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size25",
+   "leaf": 644,
+   "parts": [
+    [
+     "The bronchi come",
+     "25 half-rings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food1",
+  "range4",
+  "habitat2",
+  "size4",
+  "food6",
+  "size5",
+  "size6",
+  "nest7",
+  "nest16",
+  "voice3",
+  "number1",
+  "number3",
+  "size11"
+ ]
+}

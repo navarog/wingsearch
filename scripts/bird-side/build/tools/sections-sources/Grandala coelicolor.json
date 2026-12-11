@@ -1,0 +1,26 @@
+{
+ "bird": "Grandala coelicolor",
+ "files": {
+  "sections/wikipedia/Grandala.html": {
+   "url": "https://en.wikipedia.org/wiki/Grandala",
+   "fetched": "2026-12-07T20:04:31Z",
+   "bytes": 211788,
+   "sha256": "c8037675b4803be6374b99c38669360febdc03603b3c553747420caf1f94db05",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2342558.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2342558.json",
+   "fetched": "2026-12-05T05:24:49Z",
+   "bytes": 109863,
+   "sha256": "3e3c64c773e7044dffecb61f825a69ebf5d8deebac4a9e98eef08b509150362f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2342558.html": {
+   "url": "https://www.wikidata.org/wiki/Q2342558",
+   "fetched": "2026-12-07T20:04:37Z",
+   "bytes": 400378,
+   "sha256": "1bc3f00a8560be16ba76396cf708b47e1c728583768cc196f3c7a6ad723d398c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

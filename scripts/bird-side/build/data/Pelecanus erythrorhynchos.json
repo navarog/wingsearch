@@ -1,0 +1,1642 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pelecanus erythrorhynchos",
+ "common": "American White Pelican",
+ "card": {
+  "id": 12,
+  "common": "American White Pelican",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 274,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Pelicans work together to herd fish and then scoop them up.",
+  "power": "Discard 1 [fish] to tuck 2 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-7",
+   "leaf": 32,
+   "page": "20",
+   "lines": [
+    [
+     32,
+     9
+    ],
+    [
+     32,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "20",
+     "text_layer": "AMERICAN WHITE PELICAN. + PELEcCANUS AMERICANUS, ud.",
+     "text": "AMERICAN WHITE PELICAN. Pelecanus Americanus, Aud.",
+     "differences": [
+      {
+       "text_layer": "+ PELEcCANUS AMERICANUS, ud.",
+       "scan": "Pelecanus Americanus, Aud."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“American White Pelican”, Pelecanus Americanus: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name in capitals and small capitals (“PELECANUS AMERICANUS”, with a large P and a large A); it is set here with small letters. The “+” the text layer has before it is a cross in pencil on the page, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 32,
+   "page": "20",
+   "lines": [
+    [
+     32,
+     12
+    ],
+    [
+     32,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "20",
+     "text_layer": "I feel great pleasure, good reader, in assuring you, that our White Pelican, which has hitherto been considered the same as that found in Europe, is quite different. In consequence of this discovery, I have honoured it with the name of my beloved country, over the mighty streams of which, may this splendid bird wander free and unmolested to the most distant times, as it has already done from the misty ages of unknown antiquity.",
+     "text": "I feel great pleasure, good reader, in assuring you, that our White Pelican, which has hitherto been considered the same as that found in Europe, is quite different. In consequence of this discovery, I have honoured it with the name of my beloved country, over the mighty streams of which, may this splendid bird wander free and unmolested to the most distant times, as it has already done from the misty ages of unknown antiquity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 37,
+   "page": "21",
+   "lines": [
+    [
+     37,
+     1
+    ],
+    [
+     37,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "21",
+     "text_layer": "When, somewhat more than thirty years ago, I first removed to Kentucky, | Pelicans of this species were frequently seen by me on the sand-bars of the Ohio, and on the rock-bound waters of the rapids of that majestic river, situated, as you well know, between Louisville and Shippingport.",
+     "text": "When, somewhat more than thirty years ago, I first removed to Kentucky, Pelicans of this species were frequently seen by me on the sand-bars of the Ohio, and on the rock-bound waters of the rapids of that majestic river, situated, as you well know, between Louisville and Shippingport.",
+     "differences": [
+      {
+       "text_layer": "Kentucky, | Pelicans",
+       "scan": "Kentucky, Pelicans"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 37,
+   "page": "21",
+   "lines": [
+    [
+     37,
+     20
+    ],
+    [
+     37,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "21",
+     "text_layer": "Should one chance to gape, all, as if by sympathy, in succession open their long and broad mandibles, yawning lazily and ludicrously.",
+     "text": "Should one chance to gape, all, as if by sympathy, in succession open their long and broad mandibles, yawning lazily and ludicrously.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 37,
+   "page": "21",
+   "lines": [
+    [
+     37,
+     34
+    ],
+    [
+     37,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "21",
+     "text_layer": "And now the Pelicans, aware of the faculties of their scaly prey, at once spread out their broad wings, press closely forward with powerful strokes of their feet, drive the little fishes toward the shallow shore, and then, with their enormous pouches spread like so many bag-nets, scoop them out and devour them in thousands.",
+     "text": "And now the Pelicans, aware of the faculties of their scaly prey, at once spread out their broad wings, press closely forward with powerful strokes of their feet, drive the little fishes toward the shallow shore, and then, with their enormous pouches spread like so many bag-nets, scoop them out and devour them in thousands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 41,
+   "page": "25",
+   "lines": [
+    [
+     41,
+     2
+    ],
+    [
+     41,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "25",
+     "text_layer": "hollow guttural sound somewhat resembling that produced by blowing through the bung-hole of a cask.",
+     "text": "hollow guttural sound somewhat resembling that produced by blowing through the bung-hole of a cask.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat8",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 41,
+   "page": "25",
+   "lines": [
+    [
+     41,
+     4
+    ],
+    [
+     41,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "25",
+     "text_layer": "The White Pelicans appear almost inactive during the greater part of the day, fishing only soon after sunrise, and again about an hour before sunset; though at times the whole flock will mount high in the air, and perform extended gyrations in the manner of the Hooping Crane, Wood Ibis, and Vultures.",
+     "text": "The White Pelicans appear almost inactive during the greater part of the day, fishing only soon after sunrise, and again about an hour before sunset; though at times the whole flock will mount high in the air, and perform extended gyrations in the manner of the Hooping Crane, Wood Ibis, and Vultures.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food7",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 41,
+   "page": "25",
+   "lines": [
+    [
+     41,
+     22
+    ],
+    [
+     41,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "25",
+     "text_layer": "The number of small fishes destroyed by a single bird of this species may appear to you, as it did to me, quite extraordinary. While I was at General HeERNANDEZ’s plantation in East Florida, one of them chanced to pass close over the house of my generous host, and was brought dead to the ground. It was not a mature bird, but apparently about eighteen months old. On opening it, we found in its stomach several hundreds of fishes, of the size of what are usually called minnows.",
+     "text": "The number of small fishes destroyed by a single bird of this species may appear to you, as it did to me, quite extraordinary. While I was at General Hernandez’s plantation in East Florida, one of them chanced to pass close over the house of my generous host, and was brought dead to the ground. It was not a mature bird, but apparently about eighteen months old. On opening it, we found in its stomach several hundreds of fishes, of the size of what are usually called minnows.",
+     "differences": [
+      {
+       "text_layer": "HeERNANDEZ’s",
+       "scan": "Hernandez’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 41,
+   "page": "25",
+   "lines": [
+    [
+     41,
+     33
+    ],
+    [
+     41,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "25",
+     "text_layer": "This beautiful species,—for, reader, it is truly beautiful, and you would say so were you to pick it up in all the natural cleanness of its plumage, from the surface of the water,—carries its crest broadly expanded, as if divided into two parts from the centre of the head. The brightness of its eyes seemed to me to rival that of the purest diamond; and in the loveseason, or the spring of the year, the orange-red colour of its legs and feet, as well as of the pouch and bill, is wonderfully enriched, being as represented in my plate, while during the autumnal months these parts are pale.",
+     "text": "This beautiful species,—for, reader, it is truly beautiful, and you would say so were you to pick it up in all the natural cleanness of its plumage, from the surface of the water,—carries its crest broadly expanded, as if divided into two parts from the centre of the head. The brightness of its eyes seemed to me to rival that of the purest diamond; and in the love-season, or the spring of the year, the orange-red colour of its legs and feet, as well as of the pouch and bill, is wonderfully enriched, being as represented in my plate, while during the autumnal months these parts are pale.",
+     "differences": [
+      {
+       "text_layer": "loveseason",
+       "scan": "love-season"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 42,
+   "page": "26",
+   "lines": [
+    [
+     42,
+     3
+    ],
+    [
+     42,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "26",
+     "text_layer": "I regret exceedingly that 1 cannot say any thing respecting their nests, eggs, or young, as I have not been in the countries in which they are said to breed.",
+     "text": "I regret exceedingly that I cannot say any thing respecting their nests, eggs, or young, as I have not been in the countries in which they are said to breed.",
+     "differences": [
+      {
+       "text_layer": "that 1 cannot",
+       "scan": "that I cannot"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n37/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat9",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 42,
+   "page": "26",
+   "lines": [
+    [
+     42,
+     8
+    ],
+    [
+     42,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "26",
+     "text_layer": "Common during winter from Texas to South Carolina, both along the coast and about the lakes and rivers adjoining the Missouri, Mississippi, and Ohio. Breeds from California northward to lat. 61°. Accidental in the Middle Atlantic Districts.",
+     "text": "Common during winter from Texas to South Carolina, both along the coast and about the lakes and rivers adjoining the Missouri, Mississippi, and Ohio. Breeds from California northward to lat. 61°. Accidental in the Middle Atlantic Districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n37/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 43,
+   "page": "27",
+   "lines": [
+    [
+     43,
+     26
+    ],
+    [
+     43,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "27",
+     "text_layer": "The general colour of the plumage is pure white; the crest, the elongated feathers on the fore part of the breast, and those near the edge of the cubitus, pale yellow. The alula, primary coverts, and primary quills, black, the shafts white, becoming brownish-black toward the end.",
+     "text": "The general colour of the plumage is pure white; the crest, the elongated feathers on the fore part of the breast, and those near the edge of the cubitus, pale yellow. The alula, primary coverts, and primary quills, black, the shafts white, becoming brownish-black toward the end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-7",
+   "leaf": 43,
+   "page": "27",
+   "lines": [
+    [
+     43,
+     34
+    ],
+    [
+     43,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "27",
+     "text_layer": "Dimensions of an old male. Length to end of tail 612 inches",
+     "text": "Dimensions of an old male. Length to end of tail 61¾ inches",
+     "differences": [
+      {
+       "text_layer": "612",
+       "scan": "61¾"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up"
+   ],
+   "label": "Length to end of tail, old male",
+   "value": "61¾",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "156.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "audubon1840-7",
+   "leaf": 43,
+   "page": "27",
+   "lines": [
+    [
+     43,
+     34
+    ],
+    [
+     43,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "27",
+     "text_layer": "Dimensions of an old male. Length to end of tail 612 inches",
+     "text": "Dimensions of an old male. Length to end of tail 61¾ inches",
+     "differences": [
+      {
+       "text_layer": "612",
+       "scan": "61¾"
+      }
+     ]
+    },
+    {
+     "leaf": 43,
+     "page": "27",
+     "text_layer": "extent of wings 103",
+     "text": "extent of wings 103",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up"
+   ],
+   "label": "Extent of wings, old male",
+   "value": "103",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "261.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "audubon1840-7",
+   "leaf": 43,
+   "page": "27",
+   "lines": [
+    [
+     43,
+     34
+    ],
+    [
+     43,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "27",
+     "text_layer": "Dimensions of an old male.",
+     "text": "Dimensions of an old male.",
+     "differences": []
+    },
+    {
+     "leaf": 43,
+     "page": "27",
+     "text_layer": "Weight 172 lbs.",
+     "text": "Weight 17½ lbs.",
+     "differences": [
+      {
+       "text_layer": "172",
+       "scan": "17½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n38/mode/1up"
+   ],
+   "label": "Weight, old male",
+   "value": "17½",
+   "unit": "lbs.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "habits4",
+     "size2",
+     "voice6",
+     "habitat8",
+     "food7",
+     "size4",
+     "nest6",
+     "habitat9",
+     "look1",
+     "number2",
+     "number3",
+     "number4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 32,
+   "parts": [
+    [
+     "In consequence of",
+     "unknown antiquity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 32,
+   "parts": [
+    [
+     "In Dr. Ricnuarpson’s",
+     "Fur Countries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 32,
+   "parts": [
+    [
+     "They deposit their",
+     "shy birds.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 32,
+   "parts": [
+    [
+     "My learned friend",
+     "old Continent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 37,
+   "parts": [
+    [
+     "Nay when, a few",
+     "Creek Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 37,
+   "parts": [
+    [
+     "Methinks indeed, reader,",
+     "oftensearched journals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 37,
+   "parts": [
+    [
+     "Ranged along the",
+     "heavy-bodied Pelicans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 37,
+   "parts": [
+    [
+     "But mark, the",
+     "now labour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 37,
+   "parts": [
+    [
+     "Lightly do they",
+     "them onwards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 37,
+   "parts": [
+    [
+     "How strange it",
+     "to be found"
+    ],
+    {
+     "leaf": 38,
+     "p": "on the waters of the inland bays of the Mexican Gulf!",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 38,
+   "parts": [
+    [
+     "On the 2nd of",
+     "Ist of May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 38,
+   "parts": [
+    [
+     "Nay, while on",
+     "the year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 38,
+   "parts": [
+    [
+     "The latter, we",
+     "there breed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 38,
+   "parts": [
+    [
+     "Or do some of",
+     "instinctive peculiarity?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 38,
+   "parts": [
+    [
+     "My friend Jonn",
+     "Bird Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 38,
+   "parts": [
+    [
+     "I saw a flock",
+     "the Hudson."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 38,
+   "parts": [
+    [
+     "From these facts,",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 38,
+   "parts": [
+    [
+     "Reader, I have",
+     "that purpose."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 39,
+   "parts": [
+    [
+     "The White American",
+     "well compass."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 39,
+   "parts": [
+    [
+     "They never dive",
+     "at a time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 39,
+   "parts": [
+    [
+     "When they are",
+     "the sand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 39,
+   "parts": [
+    [
+     "While thus swimming,",
+     "attached to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 39,
+   "parts": [
+    [
+     "As this species",
+     "manners there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 39,
+   "parts": [
+    [
+     "While on the",
+     "was swallowed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 39,
+   "parts": [
+    [
+     "I continued watching",
+     "altogether diurnal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 39,
+   "parts": [
+    [
+     "When gorged, they",
+     "closely together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 40,
+   "parts": [
+    [
+     "Having heard some",
+     "of them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 40,
+   "parts": [
+    [
+     "After awhile we",
+     "about us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 40,
+   "parts": [
+    [
+     "Quietly, and with",
+     "White Pelicans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 40,
+   "parts": [
+    [
+     "Some, gently sliding",
+     "mile distant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 40,
+   "parts": [
+    [
+     "The Pelicans appeared",
+     "single discharge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 40,
+   "parts": [
+    [
+     "After being shot",
+     "they utter a"
+    ],
+    {
+     "leaf": 41,
+     "p": [
+      "ow hollow guttural",
+      "of a cask."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 41,
+   "parts": [
+    [
+     "Their usual manner",
+     "Brown species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 41,
+   "parts": [
+    [
+     "It is said by",
+     "doing so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 41,
+   "parts": [
+    [
+     "On opening it,",
+     "called minnows."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 41,
+   "parts": [
+    [
+     "Among the many",
+     "its prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 41,
+   "parts": [
+    [
+     "Its flesh is",
+     "extreme necessity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 41,
+   "parts": [
+    "The idea that these birds are easily caught when Vor, Vil. 4",
+    {
+     "leaf": 42,
+     "p": [
+      "gorged with fish,",
+      "wont to do."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 42,
+   "parts": [
+    "Male, 612, 103; bill, 132."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 42,
+   "parts": [
+    "Breeds from California northward to lat. 61°."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 42,
+   "parts": [
+    "Accidental in the Middle Atlantic Districts."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 42,
+   "parts": [
+    [
+     "The ridge is",
+     "inch farther."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 42,
+   "parts": [
+    [
+     "The edges are",
+     "other mandible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 42,
+   "parts": [
+    [
+     "Lower mandible having",
+     "longitudinally grooved."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 42,
+   "parts": [
+    [
+     "To the lower",
+     "half inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 42,
+   "parts": [
+    [
+     "It is formed",
+     "highly vas-"
+    ],
+    {
+     "leaf": 43,
+     "p": [
+      "cular, and capable",
+      "half inches."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 43,
+   "parts": [
+    [
+     "Feet short and",
+     "their extent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 43,
+   "parts": [
+    [
+     "Bill bare, space",
+     "the rest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 43,
+   "parts": [
+    [
+     "Length to end",
+     "claw 34."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 43,
+   "parts": [
+    "tail 612 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 44,
+   "parts": [
+    [
+     "A male, shot",
+     "Mexico, examined."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 44,
+   "parts": [
+    [
+     "The internal cells",
+     "subcutaneous tissue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 44,
+   "parts": [
+    [
+     "The heart 7 is",
+     "inches broad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 45,
+   "parts": [
+    [
+     "Below the anterior",
+     "pulpy substance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 45,
+   "parts": [
+    [
+     "The nostrils are",
+     "the skin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 45,
+   "parts": [
+    [
+     "The tongue is",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 45,
+   "parts": [
+    "The pharynx is about 24 inches in breadth."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size20",
+   "leaf": 45,
+   "parts": [
+    [
+     "The csophagus a,",
+     "longitudinal ruge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size21",
+   "leaf": 45,
+   "parts": [
+    [
+     "On SS SSS entering",
+     "3 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size22",
+   "leaf": 45,
+   "parts": [
+    [
+     "Its length from",
+     "is 2 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size23",
+   "leaf": 45,
+   "parts": [
+    [
+     "The proventriculus, ec",
+     "8 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size24",
+   "leaf": 45,
+   "parts": [
+    [
+     "It is marked",
+     "reticulated ridges."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size25",
+   "leaf": 45,
+   "parts": [
+    [
+     "The glandules, which",
+     "elongated belt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size26",
+   "leaf": 45,
+   "parts": [
+    [
+     "The muscular coat",
+     "walls of"
+    ],
+    {
+     "leaf": 46,
+     "p": "the proventriculus is about 43 twelfths of an inch.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size27",
+   "leaf": 46,
+   "parts": [
+    [
+     "The stomach, e,",
+     "coat smooth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size28",
+   "leaf": 46,
+   "parts": [
+    [
+     "Appended to it",
+     "thickened margin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size29",
+   "leaf": 46,
+   "parts": [
+    [
+     "The duodenum g,",
+     "the pylorus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size30",
+   "leaf": 46,
+   "parts": [
+    [
+     "The gall-bladder is",
+     "twelfths broad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 46,
+   "parts": [
+    [
+     "The intestine then",
+     "and proventriculus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size31",
+   "leaf": 46,
+   "parts": [
+    "Its entire length is 10 feet 10 inches."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size32",
+   "leaf": 46,
+   "parts": [
+    [
+     "Its diameter varies",
+     "33 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size33",
+   "leaf": 46,
+   "parts": [
+    [
+     "The rectum is",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size34",
+   "leaf": 46,
+   "parts": [
+    [
+     "The coeca are",
+     "the end."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size35",
+   "leaf": 46,
+   "parts": [
+    [
+     "One of the testes",
+     "form oblong."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size36",
+   "leaf": 46,
+   "parts": [
+    [
+     "In the proventriculus",
+     "about 1000."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size37",
+   "leaf": 46,
+   "parts": [
+    [
+     "The trachea is",
+     "the lower."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size38",
+   "leaf": 46,
+   "parts": [
+    [
+     "The two superior",
+     "the mandible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size39",
+   "leaf": 46,
+   "parts": [
+    [
+     "The inferior maxillary",
+     "gular sac,"
+    ],
+    {
+     "leaf": 47,
+     "p": [
+      "parallel to the",
+      "at intervals."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size40",
+   "leaf": 47,
+   "parts": [
+    [
+     "The nasal cavity",
+     "twelfths long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "habits4",
+  "size2",
+  "voice6",
+  "habitat8",
+  "food7",
+  "size4",
+  "nest6",
+  "habitat9",
+  "look1",
+  "number2",
+  "number3",
+  "number4"
+ ]
+}

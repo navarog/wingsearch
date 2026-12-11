@@ -1,0 +1,860 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aix galericulata",
+ "common": "Mandarin Duck",
+ "card": {
+  "id": 409,
+  "common": "Mandarin Duck",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 71,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "A Chinese saying describes loving couples as “Two mandarin ducks playing in water.”",
+  "power": "Draw 5 [card] from the deck. Add 1 to your hand, tuck 1 behind this bird, give 1 to another player, and discard the rest.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     0
+    ],
+    [
+     285,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "AIX GALERICULATA. Mandarin Duck.",
+     "text": "AIX GALERICULATA. Mandarin Duck.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Mandarin Duck”, Aix galericulata: the card’s bird under the name it has today",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     24
+    ],
+    [
+     285,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "In this great group of birds two species occur pre-eminent for their beauty, viz. the ix sponsa of North America and the 4a galericulata of China and Japan; these two birds are so precisely alike in structure and so similar to each other in colour for a short period of the year, as to require the scrutinizing eye of a good ornithologist to determine which is the one and which is the other; during the remainder of the year, the males, in obedience to a law which pervades the entire group, are dressed in a style of plumage so very different and so gorgeous in colouring, that they may not only dispute for the palm of beauty with each other, but are rendered some of the most conspicuously beautiful, interesting and extraordinary objects in the whole range of ornithology; the Chinese bird here represented will, however, doubtless secure the preference.",
+     "text": "In this great group of birds two species occur pre-eminent for their beauty, viz. the Aix sponsa of North America and the Aix galericulata of China and Japan; these two birds are so precisely alike in structure and so similar to each other in colour for a short period of the year, as to require the scrutinizing eye of a good ornithologist to determine which is the one and which is the other; during the remainder of the year, the males, in obedience to a law which pervades the entire group, are dressed in a style of plumage so very different and so gorgeous in colouring, that they may not only dispute for the palm of beauty with each other, but are rendered some of the most conspicuously beautiful, interesting and extraordinary objects in the whole range of ornithology; the Chinese bird here represented will, however, doubtless secure the preference.",
+     "differences": [
+      {
+       "text_layer": "the ix sponsa",
+       "scan": "the Aix sponsa"
+      },
+      {
+       "text_layer": "the 4a galericulata",
+       "scan": "the Aix galericulata"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     32
+    ],
+    [
+     285,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "Both species are as proud as they are beautiful, at the same time they are extremely docile, and not only display their lovely hue on the ground and while swimming, but both have a habit of perching on the branches of trees, and, consequently, as pets they are esteemed in the highest degree.",
+     "text": "Both species are as proud as they are beautiful, at the same time they are extremely docile, and not only display their lovely hue on the ground and while swimming, but both have a habit of perching on the branches of trees, and, consequently, as pets they are esteemed in the highest degree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     34
+    ],
+    [
+     285,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "The Mandarin Duck, whose native habitat is China and Japan, is so highly prized there, that not only is a high price demanded for living examples, but they are held back from Europeans with a degree of obstinacy which almost amounts to prohibition of their import; notwithstanding which many examples of both sexes have lately been brought to Europe, and, contrary to the assertion of Latham and others that they will not breed in this country, have bred repeatedly in the Gardens of the Zoological Society of London, and in the Menagerie of the late Earl of Derby; and the like success has attended their introduction into Holland.",
+     "text": "The Mandarin Duck, whose native habitat is China and Japan, is so highly prized there, that not only is a high price demanded for living examples, but they are held back from Europeans with a degree of obstinacy which almost amounts to prohibition of their import; notwithstanding which many examples of both sexes have lately been brought to Europe, and, contrary to the assertion of Latham and others that they will not breed in this country, have bred repeatedly in the Gardens of the Zoological Society of London, and in the Menagerie of the late Earl of Derby; and the like success has attended their introduction into Holland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     40
+    ],
+    [
+     285,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "May we not then hope, that through the instrumentality of the Zoological Society, the lovely bird here represented may become fully naturalized? for although it can scarcely be serviceable as an article for the table, a more ornamental addition to our lakes and lawns cannot be found.",
+     "text": "May we not then hope, that through the instrumentality of the Zoological Society, the lovely bird here represented may become fully naturalized? for although it can scarcely be serviceable as an article for the table, a more ornamental addition to our lakes and lawns cannot be found.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     49
+    ],
+    [
+     285,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "The first egg was laid on the 2nd of May, 1851, the female began to sit on the 20th, and the young were hatched on the 20th of June.",
+     "text": "The first egg was laid on the 2nd of May, 1851, the female began to sit on the 20th, and the young were hatched on the 20th of June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     50
+    ],
+    [
+     285,
+     56
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "When the female commenced sitting the male began to throw off his fine plumage, and by the Ist of July had become so like the female as to be scarcely distinguishable; the primaries, however, which are only moulted once a year, were not fully perfected until the 3rd of August; these feathers were then beautiful green, with a narrow stripe of snow-white, for about an inch in length from their tips: the bill at this period was less brilliant, and the old male, the female, and their progeny were all so similar in size and colour as to render it difficult to distinguish one from the other, all having a beautiful olive mottled plumage, both chaste and elegant.",
+     "text": "When the female commenced sitting the male began to throw off his fine plumage, and by the 1st of July had become so like the female as to be scarcely distinguishable; the primaries, however, which are only moulted once a year, were not fully perfected until the 3rd of August; these feathers were then beautiful green, with a narrow stripe of snow-white, for about an inch in length from their tips: the bill at this period was less brilliant, and the old male, the female, and their progeny were all so similar in size and colour as to render it difficult to distinguish one from the other, all having a beautiful olive mottled plumage, both chaste and elegant.",
+     "differences": [
+      {
+       "text_layer": "by the Ist of July",
+       "scan": "by the 1st of July"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 285,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     285,
+     56
+    ],
+    [
+     285,
+     58
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 285,
+     "page": "unnumbered page",
+     "text_layer": "One female laid six, another seven eggs; one set of which were incubated by one of the parent birds, the other by a common domestic hen; the latter incubating the eggs entrusted to her care two days earlier than the Duck.",
+     "text": "One female laid six, another seven eggs; one set of which were incubated by one of the parent birds, the other by a common domestic hen; the latter incubating the eggs entrusted to her care two days earlier than the Duck.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     17
+    ],
+    [
+     286,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "The manners of this pretty species appear to be as gentle and loving as its dress is gay and beautiful; on which account, as Mr. Bennett informs us, it is regarded by the Chinese as an emblem of conjugal fidelity, and is usually carried about in pairs in their marriage processions.",
+     "text": "The manners of this pretty species appear to be as gentle and loving as its dress is gay and beautiful; on which account, as Mr. Bennett informs us, it is regarded by the Chinese as an emblem of conjugal fidelity, and is usually carried about in pairs in their marriage processions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     19
+    ],
+    [
+     286,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "When once mated their attachment appears to cease only with life; even those in captivity being constantly seen moving about in pairs.",
+     "text": "When once mated their attachment appears to cease only with life; even those in captivity being constantly seen moving about in pairs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     22
+    ],
+    [
+     286,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "The adult male has the forehead deep green; crown and back of the head chestnut, glossed with crimson; crest-feathers deep bluish green; feathers on the side of the head white; lores stained with pale rustred, passing into the rich deep reddish chestnut of the feathers of the sides of the neck, each of which has a lighter stripe down the centre, the stripes on the upper ones being nearly white; back of the neck, back, wing-coverts, rump and upper tail-coverts olive; lower part of the neck and sides of the breast rich reddish plum-colour, immediately behind which on each side are three irregular crescentic bands of black, between which are two bands of white; scapularies nearest the body olive, the next row olive at the base, dull velvety black on the outer web, and shining purplish blue on the inner; to this succeeds a row white on the external web, olive on the inner, and tipped with steel-blue, and lastly a row, curving upward, white broadly bordered externally with velvety black; primaries dull black, broadly margined externally with silvery white and largely tipped on the internal web with green; bases and inner webs of the secondaries olive, the apical half of their outer webs deep shining green, passing into dull black near the tips, which are white; interior web of the inner secondary developed into a fan-shape, standing upright, and, together with a portion of the tip of the outer web, rich rust-red, edged on its upper half with white and on its lower half more broadly with black; outer web rich blue; flanks pale reddish brown, becoming much paler towards the extremity of the feathers, and transversely rayed with fine irregular lines of black, the rays increasing in breadth towards the extremities of the feathers, where they terminate in a conspicuous line of white, bounded at the tip with a broader one of black; under surface pure white; on either side near the tail a spot of purplish chestnut; tail-coverts olive-green; tail brown; bill vermilion; nail orange; feet yellow; eyes full, brownish black.",
+     "text": "The adult male has the forehead deep green; crown and back of the head chestnut, glossed with crimson; crest-feathers deep bluish green; feathers on the side of the head white; lores stained with pale rust-red, passing into the rich deep reddish chestnut of the feathers of the sides of the neck, each of which has a lighter stripe down the centre, the stripes on the upper ones being nearly white; back of the neck, back, wing-coverts, rump and upper tail-coverts olive; lower part of the neck and sides of the breast rich reddish plum-colour, immediately behind which on each side are three irregular crescentic bands of black, between which are two bands of white; scapularies nearest the body olive, the next row olive at the base, dull velvety black on the outer web, and shining purplish blue on the inner; to this succeeds a row white on the external web, olive on the inner, and tipped with steel-blue, and lastly a row, curving upward, white broadly bordered externally with velvety black; primaries dull black, broadly margined externally with silvery white and largely tipped on the internal web with green; bases and inner webs of the secondaries olive, the apical half of their outer webs deep shining green, passing into dull black near the tips, which are white; interior web of the inner secondary developed into a fan-shape, standing upright, and, together with a portion of the tip of the outer web, rich rust-red, edged on its upper half with white and on its lower half more broadly with black; outer web rich blue; flanks pale reddish brown, becoming much paler towards the extremity of the feathers, and transversely rayed with fine irregular lines of black, the rays increasing in breadth towards the extremities of the feathers, where they terminate in a conspicuous line of white, bounded at the tip with a broader one of black; under surface pure white; on either side near the tail a spot of purplish chestnut; tail-coverts olive-green; tail brown; bill vermilion; nail orange; feet yellow; eyes full, brownish black.",
+     "differences": [
+      {
+       "text_layer": "pale rustred",
+       "scan": "pale rust-red"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     49
+    ],
+    [
+     286,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "The egg is of a delicate buffy stone-colour, two inches long by one inch and a half broad.",
+     "text": "The egg is of a delicate buffy stone-colour, two inches long by one inch and a half broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     41
+    ],
+    [
+     286,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "The female has the head, neck and crest dark brownish slate-grey; transverse line down the sides of the upper mandible, circle surrounding the eye and continued down the side of the head, and the chin white; upper surface, wings and tail olive-brown; secondaries tipped with white, several of them with a mark of purplish green near the tip bounded with velvety black, and with a line of white along the basal portion of the margin; breast and flanks brown, with an oval spot of very pale brown near the tip of each feather; under surface white; bill bluish grey; nail orange; tarsi and toes dull greyish yellow; webs greyish black.",
+     "text": "The female has the head, neck and crest dark brownish slate-grey; transverse line down the sides of the upper mandible, circle surrounding the eye and continued down the side of the head, and the chin white; upper surface, wings and tail olive-brown; secondaries tipped with white, several of them with a mark of purplish green near the tip bounded with velvety black, and with a line of white along the basal portion of the margin; breast and flanks brown, with an oval spot of very pale brown near the tip of each feather; under surface white; bill bluish grey; nail orange; tarsi and toes dull greyish yellow; webs greyish black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     47
+    ],
+    [
+     286,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "The nestling bird has the whole of the upper surface, wings and tail brown; under surface brownish buff; behind the eye two narrow lines of brown.",
+     "text": "The nestling bird has the whole of the upper surface, wings and tail brown; under surface brownish buff; behind the eye two narrow lines of brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 286,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     286,
+     50
+    ],
+    [
+     286,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents the two sexes of the natural size, from a spirited and beautiful sketch taken by Mr. Wolf from the living birds in the Gardens of the Zoological Society.",
+     "text": "The Plate represents the two sexes of the natural size, from a spirited and beautiful sketch taken by Mr. Wolf from the living birds in the Gardens of the Zoological Society.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "habits2",
+     "habits3",
+     "habitat1",
+     "nest1",
+     "size1",
+     "nest2",
+     "habits5",
+     "habits6",
+     "size2",
+     "size4",
+     "size5",
+     "size3",
+     "size6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 285,
+   "parts": [
+    "Nat., tom. i. p. 539.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 285,
+   "parts": [
+    "Edit., tom. i. p. 539.—Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 285,
+   "parts": [
+    "Zool., vol. xii. part i. p. 94. pl. 47.—Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 285,
+   "parts": [
+    "Hist , vol. x. p. 363.—Vieill."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 285,
+   "parts": [
+    "Gal. des Ois., tom. ii. pl. 287.—Temm. and Schleg."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 285,
+   "parts": [
+    "Orn., tom. vi. p. 450.—Id. 8vo, tom. ii. p. 478."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 285,
+   "parts": [
+    "Jap., p. 129. pl. 10. fig. 3."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 285,
+   "parts": [
+    "Hist. des Ois., tom. ix. p. 276. pl. 19.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 285,
+   "parts": [
+    "Syn., vol. vi. p. 548.—Edw."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name10",
+   "leaf": 285,
+   "parts": [
+    [
+     "Gen. of Birds,",
+     "of Brit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 285,
+   "parts": [
+    [
+     "Pernaps no group",
+     "and abundant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 285,
+   "parts": [
+    [
+     "As might be supposed,",
+     "trees, &c."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 285,
+   "parts": [
+    [
+     "George Bennett, Esq.,",
+     "Society’s Gardens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 285,
+   "parts": [
+    "By the beginning of October the young males of these broods",
+    {
+     "leaf": 286,
+     "p": [
+      "as well as the",
+      "Mandarin Ducks."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 286,
+   "parts": [
+    [
+     "At least ten",
+     "their use."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 286,
+   "parts": [
+    [
+     "Circumstances having prevented",
+     "the 20th."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "habits2",
+  "habits3",
+  "habitat1",
+  "nest1",
+  "size1",
+  "nest2",
+  "habits5",
+  "habits6",
+  "size2",
+  "size4",
+  "size5",
+  "size3",
+  "size6"
+ ]
+}

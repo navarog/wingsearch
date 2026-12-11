@@ -1,0 +1,26 @@
+{
+ "bird": "Cochlearius cochlearius",
+ "files": {
+  "sections/wikipedia/Boat-billed_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Boat-billed_heron",
+   "fetched": "2026-12-07T16:36:57Z",
+   "bytes": 223867,
+   "sha256": "5f72f8b8702800261bf564e87103d644f407641edb52364f9e454b7fc98d20d4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q210341.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q210341.json",
+   "fetched": "2026-12-05T05:30:34Z",
+   "bytes": 138761,
+   "sha256": "cc185037fd9893173aa809c00e48ac8e1a6da5557bf4453449637de9a678751f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q210341.html": {
+   "url": "https://www.wikidata.org/wiki/Q210341",
+   "fetched": "2026-12-07T16:37:02Z",
+   "bytes": 494340,
+   "sha256": "8c08ead0de18a1aaeca01e8cefc27501eac83f7e28a12b813d4cfecd4a1417a8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

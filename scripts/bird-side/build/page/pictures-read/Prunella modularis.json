@@ -1,0 +1,25 @@
+{
+ "bird": "Prunella modularis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf229",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one small bird perched on a thin twig with a few leaves, seen from the side and facing left. It has a short, thin, pointed bill, dark streaks on its head, back and wings, and a plain breast; faint bushes are sketched behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving on cream paper of a single small bird standing on a thin slanting twig that carries five leaves, shown in side view with its bill pointing left and its tail to the right. The bill is short, thin and pointed, the crown, the back and the wing feathers carry dark streaks and dark centres, the breast is evenly shaded without marks, and faint foliage is sketched behind the bird, so every statement can be seen. It leaves out the pale ring round the eye, the paler throat, the long level tail, both feet gripping the twig, and a tuft of grass at the lower right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "saunders1899-leaf229",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 93, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The number printed at the top right of the page is 93, beside the running head ACCENTORINAE, and the figure stands in the upper part of the page, above the heading THE HEDGE-SPARROW and the text. I searched all four quarters and found no name, initials, monogram or title on the figure; the only mark that resembles writing is a thin zigzag stroke at the left edge under the twig, which is hatching of the ground and not letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page text only mentions the year 1887 in passing), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

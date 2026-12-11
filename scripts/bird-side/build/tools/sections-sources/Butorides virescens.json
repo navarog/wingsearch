@@ -1,0 +1,26 @@
+{
+ "bird": "Butorides virescens",
+ "files": {
+  "sections/wikipedia/Green_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Green_heron",
+   "fetched": "2026-12-07T20:32:17Z",
+   "bytes": 236059,
+   "sha256": "c4bae86bf5951409488c477353863498084d7b3fbeb9cae77760bb4e867057ce",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q498228.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q498228.json",
+   "fetched": "2026-12-05T02:42:20Z",
+   "bytes": 139640,
+   "sha256": "174eb3401338446eea1d3dbae6dd61c1f0b422c61b888d96359dfb655289a59e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q498228.html": {
+   "url": "https://www.wikidata.org/wiki/Q498228",
+   "fetched": "2026-12-07T20:32:22Z",
+   "bytes": 510103,
+   "sha256": "f7410309f060b3c15a1a79869616aef100b041d051264833d2eaf6111b06dc41",
+   "licence": "CC0 1.0"
+  }
+ }
+}

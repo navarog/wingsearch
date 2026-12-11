@@ -1,0 +1,486 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eurylaimus ochromalus",
+ "common": "Black-and-Yellow Broadbill",
+ "card": {
+  "id": 450,
+  "common": "Black-and-Yellow Broadbill",
+  "set": "promoAsia",
+  "points": 4.0,
+  "wingspan_cm": 34,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These colorful Asian broadbills hunt in loose groups of 10–15 in forest canopies.",
+  "power": "When another player caches a [wild] for any reason, cache 1 [wild] from the supply on this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     0
+    ],
+    [
+     257,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "EURYLAIMUS OCHROMALUS, raj: Hooded. Eurylaime.",
+     "text": "EURYLAIMUS OCHROMALUS, Raff. Hooded Eurylaime.",
+     "differences": [
+      {
+       "text_layer": "raj:",
+       "scan": "Raff."
+      },
+      {
+       "text_layer": "Hooded. Eurylaime.",
+       "scan": "Hooded Eurylaime."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Hooded Eurylaime”, Eurylaimus ochromalus, Raffles: the card’s bird under the same scientific name and an older English name",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     11
+    ],
+    [
+     257,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "Turis elegant species, like the Javanicus, is a typical Eurylaime, and moreover inhabits all the countries mentioned as the native haunts of that bird, namely, Tenasserim, Malacca, Java and Borneo.",
+     "text": "This elegant species, like the Javanicus, is a typical Eurylaime, and moreover inhabits all the countries mentioned as the native haunts of that bird, namely, Tenasserim, Malacca, Java and Borneo.",
+     "differences": [
+      {
+       "text_layer": "Turis elegant",
+       "scan": "This elegant"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     13
+    ],
+    [
+     257,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "As in the . Javanicus, I find some of the adults of this species with and others without a black pectoral band; the specimens in the latter state in my own Collection are marked as females, it therefore seems pretty certain that the black chest-mark is a characteristic of the opposite sex.",
+     "text": "As in the E. Javanicus, I find some of the adults of this species with and others without a black pectoral band; the specimens in the latter state in my own Collection are marked as females, it therefore seems pretty certain that the black chest-mark is a characteristic of the opposite sex.",
+     "differences": [
+      {
+       "text_layer": "the . Javanicus",
+       "scan": "the E. Javanicus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     16
+    ],
+    [
+     257,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The delicate tint which pervades the breast and the contrasted black and yellow of the upper surface must render this species a most conspicuous object in its native woods.",
+     "text": "The delicate tint which pervades the breast and the contrasted black and yellow of the upper surface must render this species a most conspicuous object in its native woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     17
+    ],
+    [
+     257,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "Judging from the form of its bill, it would appear to feed upon berries and fruits, to which insects and their larvee are doubtless added.",
+     "text": "Judging from the form of its bill, it would appear to feed upon berries and fruits, to which insects and their larvæ are doubtless added.",
+     "differences": [
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     19
+    ],
+    [
+     257,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The male has the head and chin, shoulders, collar across the breast, sides of the back, wings and tail black; around the neck, between the black chin and the black pectoral band, a band, broad in front and narrow behind, of a very delicate pinky white, the pinky hue increasing on the lower edge; down the centre of the back a series of sulphur-yellow feathers occasionally streaked with black; upper tail-coverts mingled black and yellow; scapularies streaked with black and yellow, the latter colour predominating; secondaries margined externally with yellow; at the bases of the primaries a spot of yellowish white; all the tail-feathers with a large spot of white on the inner side near the tip; under wing-coverts yellow, with a spot of black near the insertion of the primaries; breast vinaceous lilac, becoming gradually deeper on the abdomen; flanks, vent and under tail-coverts yellow; thighs black; upper mandible very dark green, merging into blue at the base and inclining to dark brown on the edge; under mandible blue; eye very pale yellowish; legs reddish flesh-colour.",
+     "text": "The male has the head and chin, shoulders, collar across the breast, sides of the back, wings and tail black; around the neck, between the black chin and the black pectoral band, a band, broad in front and narrow behind, of a very delicate pinky white, the pinky hue increasing on the lower edge; down the centre of the back a series of sulphur-yellow feathers occasionally streaked with black; upper tail-coverts mingled black and yellow; scapularies streaked with black and yellow, the latter colour predominating; secondaries margined externally with yellow; at the bases of the primaries a spot of yellowish white; all the tail-feathers with a large spot of white on the inner side near the tip; under wing-coverts yellow, with a spot of black near the insertion of the primaries; breast vinaceous lilac, becoming gradually deeper on the abdomen; flanks, vent and under tail-coverts yellow; thighs black; upper mandible very dark green, merging into blue at the base and inclining to dark brown on the edge; under mandible blue; eye very pale yellowish; legs reddish flesh-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill1",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     30
+    ],
+    [
+     257,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The colouring of the soft parts is taken from a drawing at the East India House, which I believe to be correct; if so, it appears that the bill changes from green in the living bird to reddish in the preserved skin.",
+     "text": "The colouring of the soft parts is taken from a drawing at the East India House, which I believe to be correct; if so, it appears that the bill changes from green in the living bird to reddish in the preserved skin.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     33
+    ],
+    [
+     257,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "In the female the black pectoral band is wanting; there is a smaller amount of yellow on the upper surface; and the spots on the tail-feathers are smaller and of a yellow hue.",
+     "text": "In the female the black pectoral band is wanting; there is a smaller amount of yellow on the upper surface; and the spots on the tail-feathers are smaller and of a yellow hue.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate1",
+   "kind": "quotation",
+   "volume": "gould1883-1",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     35
+    ],
+    [
+     257,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The figures are of the size of life.",
+     "text": "The figures are of the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "habitat1",
+     "food1",
+     "look1",
+     "bill1",
+     "look2",
+     "plate1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 257,
+   "parts": [
+    "Soc., vol. xiii. p. 297.—Vig."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 257,
+   "parts": [
+    [
+     "App. to Mem.",
+     "Birds in Mus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 257,
+   "parts": [
+    "Gen. of Birds, vol. i. p. 65, Eurylaimus, sp. 2.—Bonap."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 257,
+   "parts": [
+    "Buff., tom. viii. p. 463 ———— capistratus?"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "habitat1",
+  "food1",
+  "look1",
+  "bill1",
+  "look2",
+  "plate1"
+ ]
+}

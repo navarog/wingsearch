@@ -1,0 +1,109 @@
+{
+ "bird": "Colinus virginianus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "abundantly met with in all parts of the United States",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "extremely abundant in Texas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "In the Floridas I found it",
+   "fact": "map3"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "eastern Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "Cuba",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DOM",
+   "kind": "lives",
+   "words": "Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands, the U.S. Virgin Islands (formerly)",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HTI",
+   "kind": "lives",
+   "words": "Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands, the U.S. Virgin Islands (formerly)",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BHS",
+   "kind": "lives",
+   "words": "Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands, the U.S. Virgin Islands (formerly)",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TCA",
+   "kind": "lives",
+   "words": "Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands, the U.S. Virgin Islands (formerly)",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRI",
+   "kind": "lives",
+   "words": "Puerto Rico",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "far up the Missouri",
+   "why": "a river, and a limit along it (“far up”); the book does not name the State",
+   "fact": "nd1"
+  },
+  {
+   "words": "none were seen on any of the Keys",
+   "why": "the book says the bird was missing there, and no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "introduced into various parts of Europe",
+   "why": "unnamed parts of a continent, into which people had brought the bird; the book names no land of Europe, and no area of the map’s set is “various parts” of it",
+   "fact": "nd3"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "US-PA",
+   "words": "Pennsylvania",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NH",
+   "words": "New Hampshire and Connecticut",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CT",
+   "words": "New Hampshire and Connecticut",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ]
+}

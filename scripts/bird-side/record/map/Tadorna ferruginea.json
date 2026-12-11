@@ -1,0 +1,102 @@
+{
+ "bird": "Tadorna ferruginea",
+ "fills": [
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "a few breed in the extreme south of Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "MKD",
+   "kind": "breeds",
+   "words": "nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet",
+   "fact": "map2"
+  },
+  {
+   "area": "CN-XZ",
+   "kind": "breeds",
+   "words": "nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "In India, where it is known as the “Brahminy Duck,” it is very common during the cold season",
+   "fact": "map3"
+  },
+  {
+   "area": "EGY",
+   "kind": "all-year",
+   "words": "resident in suitable localities throughout Northern Africa from Egypt to Morocco",
+   "fact": "map4"
+  },
+  {
+   "area": "MAR",
+   "kind": "all-year",
+   "words": "resident in suitable localities throughout Northern Africa from Egypt to Morocco",
+   "fact": "map4"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "breeds",
+   "words": "central Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KAS",
+   "kind": "breeds",
+   "words": "Jammu and Kashmir",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-CHI",
+   "kind": "breeds",
+   "words": "western China",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Mongolia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "This emigration in 1892 did not stop at the British Islands, for some wanderers actually found their way to Iceland and even to Greenland; while solitary examples have been recorded from Norway, Sweden, Bornholm in the Baltic, and Lake Ladoga",
+   "why": "wanderers of one year’s flight and single birds: stragglers, not birds that live in those lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "Individuals have been obtained near Toulouse in France",
+   "why": "single birds got near one town: stragglers",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Danubian and Black Sea districts",
+   "why": "districts told by a river and a sea; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "other elevated districts of Asia up to 16,000 ft.",
+   "why": "high districts of a continent, with no names of their own; the book does not name the continent as the bird’s place",
+   "fact": "nd4"
+  },
+  {
+   "words": "as far as Japan and China",
+   "why": "the book’s “as far as” says how far east the nesting lands reach, and by the page’s rule such a limit is not filled. China is filled all the same, for a sentence of Wikipedia’s that the legend names",
+   "fact": "nd5"
+  }
+ ]
+}

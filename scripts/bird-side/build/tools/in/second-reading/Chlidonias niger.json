@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words; Latin name in small capitals with the accent on the I of HYDROCHELIDON; Linnæus with the ligature.",
+   "words": "THE BLACK TERN. Hydrochelídon nigra (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Double curly quotation marks, comma inside the closing mark, as in the words.",
+   "words": "The Black Tern was a regular spring-visitor to England before drainage had done away with most of the fens and morasses to which it used to resort for breeding-purposes; but even in Norfolk the last eggs on record were taken as long ago as 1858, though early in this century the nests of the “Blue Darr,” as the bird was called, might have been found by hundreds on the alder-swamps."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The comma inside the closing quotation mark after Car-Swallow is in the print.",
+   "words": "In Lincolnshire a pair or two of the “Car-Swallow,” may occasionally be seen in summer; but otherwise this species chiefly frequents our eastern and southern coasts, rivers, and inland waters in April and early May, rarely reaching to the north of the Aire and the Humber; while in August the young begin to make their appearance, and a few birds remain in the south-west as late as November."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'Mediter-' ends a line and 'ranean' begins the next (one word).",
+   "words": "Although it occasionally wanders to the south of Norway, it is not known to breed north of about lat. 60° in the Baltic, the Gulf of Finland or Russia; but over the rest of the Continent it is abundant in suitable localities down to the Mediterranean; and it also nests in the marshes of North Africa."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In Asia, the Black Tern cannot be traced beyond Western Turkestan, and there is no authentic record from India or China."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In America, from Canada in summer to Chile in winter, its representative is H. surinamensis, the adults of which have the upper and under-parts deep black, and much white on the carpal joints, while even the young are darker than those of the Old World species."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "From about the third week in May this bird may be found in colonies on wet marshes or by shallow pools, making its nest of decayed plants on heaps of wrack which rise and fall with the water, or on the firmer hummocks of the bog."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Raised point in 1·45; the second measure is a plain '1'.",
+   "words": "The eggs, 3 in number, are ochreous or olive-green in ground-colour, boldly blotched with dark brown: measurements 1·45 by 1 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Black Tern feeds chiefly on aquatic insects, many of which—such as dragon-flies—it takes on the wing, and Mr. F. S. Mitchell has watched it swooping down upon the field-crickets (Acheta campestris) during their momentary appearance at the entrances of their burrows; it is also very partial to leeches, and will take small fish &c."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note is a shrill crick, crick."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The adult in nuptial dress (figured in the foreground) has the head and neck dark lead-grey, nearly black on the crown and nape; back, wings and tail slate-grey (the last slightly forked); throat, breast and belly dark lead-grey; under wing-coverts pale grey; vent white; bill black; legs and feet short, and reddish-brown in colour."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 9·6, 1·25 and 8·5.",
+   "words": "Length 9·6 in. (bill 1·25), wing 8·5 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The full dress is not acquired till the second spring, when breeding takes place."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 9·6 in."
+  }
+ }
+}

@@ -1,0 +1,872 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fratercula cirrhata",
+ "common": "Tufted Puffin",
+ "card": {
+  "id": 496,
+  "common": "Tufted Puffin",
+  "set": "promoCA",
+  "points": 8.0,
+  "wingspan_cm": 38,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Asia"
+  ],
+  "fact_line": "Puffins have sharp, backward-pointing spines in their mouths for holding captured fish.",
+  "power": "Roll all dice not in the birdfeeder 3 consecutive times. Each time, cache all [fish] rolled on this bird.",
+  "color": "teal",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 546,
+   "page": "1066",
+   "lines": [
+    [
+     546,
+     39
+    ],
+    [
+     546,
+     41
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "1066",
+     "text_layer": "L. cirra'ta. (Lat. cirrata, having curly locks. Figs. 719, 720, 721.) Tufted Puffin.",
+     "text": "L. cirra'ta. (Lat. cirrata, having curly locks. Figs. 719, 720, 721.) Tufted Puffin.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "L. cirrata, “Tufted Puffin”, in the book’s genus Lunda: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n545/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "crests",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 546,
+   "page": "1066",
+   "lines": [
+    [
+     546,
+     41
+    ],
+    [
+     546,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "1066",
+     "text_layer": "Adult J 9 » in summer: Crests about 4 inches long, straw-yellow, some of the posterior feathers black at base",
+     "text": "Adult ♂ ♀, in summer: Crests about 4 inches long, straw-yellow, some of the posterior feathers black at base",
+     "differences": [
+      {
+       "text_layer": "Adult J 9 » in",
+       "scan": "Adult ♂ ♀, in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n545/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n545/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     6
+    ],
+    [
+     547,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Bill, feet, and eye-ring vermilion",
+     "text": "Bill, feet, and eye-ring vermilion",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "measures",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     13
+    ],
+    [
+     547,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Length 15.00-16.00; extent 27.00; wing 7.75; tail 2.75",
+     "text": "Length 15.00–16.00; extent 27.00; wing 7.75; tail 2.75",
+     "differences": [
+      {
+       "text_layer": "15.00-16.00",
+       "scan": "15.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenn",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     13
+    ],
+    [
+     547,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Length 15.00-16.00",
+     "text": "Length 15.00–16.00",
+     "differences": [
+      {
+       "text_layer": "15.00-16.00",
+       "scan": "15.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "label": "Length",
+   "value": "15.00–16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1–40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extn",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     13
+    ],
+    [
+     547,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Length 15.00-16.00; extent 27.00",
+     "text": "Length 15.00–16.00; extent 27.00",
+     "differences": [
+      {
+       "text_layer": "15.00-16.00",
+       "scan": "15.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "27.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     22
+    ],
+    [
+     547,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Adults in winter: Plumage as in summer, but crests shed, and white of face replaced by dusky; feet pale salmon flesh-color; iris \" pale blue.\"",
+     "text": "Adults in winter: Plumage as in summer, but crests shed, and white of face replaced by dusky; feet pale salmon flesh-color; iris “pale blue.”",
+     "differences": [
+      {
+       "text_layer": "\" pale blue.\"",
+       "scan": "“pale blue.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     27
+    ],
+    [
+     547,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Young: No crests, and no white face.",
+     "text": "Young: No crests, and no white face.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestlings",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     31
+    ],
+    [
+     547,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Nestlings in down uniformly sooty, only paler Ix-lovv; but tlie first feathers of the belly come out white.",
+     "text": "Nestlings in down uniformly sooty, only paler below; but the first feathers of the belly come out white.",
+     "differences": [
+      {
+       "text_layer": "Ix-lovv",
+       "scan": "below"
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     33
+    ],
+    [
+     547,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Coasts and islands of North Pacific, S. iu winter ou the American side to Santa Barbara Islands, southern California, and on the Asiatic side to Japan; accidental on Atlantic coast to Maine.",
+     "text": "Coasts and islands of North Pacific, S. in winter on the American side to Santa Barbara Islands, southern California, and on the Asiatic side to Japan; accidental on Atlantic coast to Maine.",
+     "differences": [
+      {
+       "text_layer": "S. iu winter ou the",
+       "scan": "S. in winter on the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     35
+    ],
+    [
+     547,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "General habits and economy of other Puffins; nesting similar.",
+     "text": "General habits and economy of other Puffins; nesting similar.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egg",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     35
+    ],
+    [
+     547,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "Egg single, rough, dead-white",
+     "text": "Egg single, rough, dead-white",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 548,
+   "page": "1068",
+   "lines": [
+    [
+     548,
+     3
+    ],
+    [
+     548,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 548,
+     "page": "1068",
+     "text_layer": "There is a loomery of this species as far south as the Farallones, off San Francisco, Cal.",
+     "text": "There is a loomery of this species as far south as the Farallones, off San Francisco, Cal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "parka",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 548,
+   "page": "1068",
+   "lines": [
+    [
+     548,
+     4
+    ],
+    [
+     548,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 548,
+     "page": "1068",
+     "text_layer": "Skins both of the Tufted and of the Horned Puffin are much used by the Aleuts of Alaska for clothing, about 45 being sewn together to make a garment called the parka.",
+     "text": "Skins both of the Tufted and of the Horned Puffin are much used by the Aleuts of Alaska for clothing, about 45 being sewn together to make a garment called the parka.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap721",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 547,
+   "page": "1067",
+   "lines": [
+    [
+     547,
+     21
+    ],
+    [
+     547,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "1067",
+     "text_layer": "FiO. 721. -Tufted Puffin. (U A. Fuertes.)",
+     "text": "Fig. 721. — Tufted Puffin. (L. A. Fuertes.)",
+     "differences": [
+      {
+       "text_layer": "FiO. 721. -Tufted Puffin. (U A. Fuertes.)",
+       "scan": "Fig. 721. — Tufted Puffin. (L. A. Fuertes.)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n546/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "crests",
+     "bill",
+     "measures",
+     "lenn",
+     "extn",
+     "winter",
+     "young",
+     "nestlings",
+     "range1",
+     "nest1",
+     "egg",
+     "range2",
+     "parka",
+     "cap721"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 546,
+   "parts": [
+    [
+     "Adult J 9 » in",
+     "F. arctica."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "size2",
+   "leaf": 547,
+   "parts": [
+    [
+     "Bill, feet, and",
+     "subjacent membrane."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "size3",
+   "leaf": 547,
+   "parts": [
+    [
+     "Length 15.00-16.00; extent",
+     "-Tufted Puffin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "size4",
+   "leaf": 547,
+   "parts": [
+    [
+     "Adults in winter:",
+     "pale blue.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "name1",
+   "leaf": 547,
+   "parts": [
+    [
+     "Basal part of",
+     "deciduous pieces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "size5",
+   "leaf": 547,
+   "parts": [
+    [
+     "In birds of the",
+     "crests sprout."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "size6",
+   "leaf": 547,
+   "parts": [
+    [
+     "Bill like that",
+     "than red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "range1",
+   "leaf": 547,
+   "parts": [
+    [
+     "Coasts and islands",
+     "to Maine."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "nest1",
+   "leaf": 547,
+   "parts": [
+    [
+     "General habits and",
+     "nesting similar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "nest2",
+   "leaf": 547,
+   "parts": [
+    [
+     "Egg single, rough,",
+     "shell-markings of"
+    ],
+    {
+     "leaf": 548,
+     "p": [
+      "SYSTEMA TIC SYNOPSIS.",
+      "no longer."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "range2",
+   "leaf": 548,
+   "parts": [
+    [
+     "There is a loomery",
+     "Francisco, Cal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "voice1",
+   "leaf": 548,
+   "parts": [
+    [
+     "Skins both of",
+     "the parka."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  },
+  {
+   "item": "range3",
+   "leaf": 548,
+   "parts": [
+    "Fio. 723. —Horn-billed Auklet, adult in winter, nat. size."
+   ],
+   "why": "proposed by the chooser and not kept as proposed: cut by hand to the words on one side of a figure’s legend or of the page’s head, or left out"
+  }
+ ],
+ "uses": [
+  "crests",
+  "bill",
+  "measures",
+  "lenn",
+  "extn",
+  "winter",
+  "young",
+  "nestlings",
+  "range1",
+  "nest1",
+  "egg",
+  "range2",
+  "parka",
+  "cap721"
+ ]
+}

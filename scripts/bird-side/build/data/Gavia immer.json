@@ -1,0 +1,1854 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gavia immer",
+ "common": "Common Loon",
+ "card": {
+  "id": 86,
+  "common": "Common Loon",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 117,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe"
+  ],
+  "fact_line": "Loon chicks spend the majority of their first week of life riding on a parent's back.",
+  "power": "Player(s) with the fewest birds in their [wetland] draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-7",
+   "leaf": 508,
+   "page": "282",
+   "lines": [
+    [
+     508,
+     0
+    ],
+    [
+     508,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 508,
+     "page": "282",
+     "text_layer": "GREAT NORTHERN DIVER OR LOON. ~-CoLYMBUS GLACIALIs, Linn. PLATE CCCCLXXVI.—Apbutt Mate anp Youne Mate.",
+     "text": "GREAT NORTHERN DIVER OR LOON. Colymbus glacialis, Linn. PLATE CCCCLXXVI.—Adult Male and Young Male.",
+     "differences": [
+      {
+       "text_layer": "~-CoLYMBUS GLACIALIs, Linn.",
+       "scan": "Colymbus glacialis, Linn."
+      },
+      {
+       "text_layer": "Apbutt Mate anp Youne Mate.",
+       "scan": "Adult Male and Young Male."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Great Northern Diver or Loon”, Colymbus glacialis: the card’s Common Loon under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 508,
+   "page": "282",
+   "lines": [
+    [
+     508,
+     3
+    ],
+    [
+     508,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 508,
+     "page": "282",
+     "text_layer": "The Loon, as this interesting species of Diver is generally called in the United States, is a strong, active, and vigilant bird.",
+     "text": "The Loon, as this interesting species of Diver is generally called in the United States, is a strong, active, and vigilant bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 508,
+   "page": "282",
+   "lines": [
+    [
+     508,
+     22
+    ],
+    [
+     508,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 508,
+     "page": "282",
+     "text_layer": "I have met with the Great Diver, in winter, on all the water-courses of the United States, whence, however, it departs when the cold becomes extreme, and the surface is converted into an impenetrable sheet of ice.",
+     "text": "I have met with the Great Diver, in winter, on all the water-courses of the United States, whence, however, it departs when the cold becomes extreme, and the surface is converted into an impenetrable sheet of ice.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 508,
+   "page": "282",
+   "lines": [
+    [
+     508,
+     24
+    ],
+    [
+     508,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 508,
+     "page": "282",
+     "text_layer": "I have seen it also along the whole of our Atlantic coast, from Maine to the extremity of Florida, and from thence to the mouths of the Mississippi, and the shores of Texas, about Galveston Island, where some individuals in the plumage characteristic of the second moult, were observed in the month of April 1837.",
+     "text": "I have seen it also along the whole of our Atlantic coast, from Maine to the extremity of Florida, and from thence to the mouths of the Mississippi, and the shores of Texas, about Galveston Island, where some individuals in the plumage characteristic of the second moult, were observed in the month of April 1837.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n403/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 513,
+   "page": "283",
+   "lines": [
+    [
+     513,
+     16
+    ],
+    [
+     513,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 513,
+     "page": "283",
+     "text_layer": "Although its wings are rather small, its flight is strong and rapid, so that it is enabled to traverse a large extent of country on wing.",
+     "text": "Although its wings are rather small, its flight is strong and rapid, so that it is enabled to traverse a large extent of country on wing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n406/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 513,
+   "page": "283",
+   "lines": [
+    [
+     513,
+     25
+    ],
+    [
+     513,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 513,
+     "page": "283",
+     "text_layer": "Whenever it chances to alight on the water, in the course of its long journeys, it almost immediately dives, as if to taste the water, and judge whether it contains food suited to its appetite.",
+     "text": "Whenever it chances to alight on the water, in the course of its long journeys, it almost immediately dives, as if to taste the water, and judge whether it contains food suited to its appetite.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n406/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 513,
+   "page": "283",
+   "lines": [
+    [
+     513,
+     32
+    ],
+    [
+     513,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 513,
+     "page": "283",
+     "text_layer": "There is an absurd notion, entertained by persons unacquainted with the nature of this bird, that its plaintive cries are a sure indication of violent storms.",
+     "text": "There is an absurd notion, entertained by persons unacquainted with the nature of this bird, that its plaintive cries are a sure indication of violent storms.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n406/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 514,
+   "page": "284",
+   "lines": [
+    [
+     514,
+     16
+    ],
+    [
+     514,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "284",
+     "text_layer": "The Loon breeds in various parts of the United States, from Maryland to Maine.",
+     "text": "The Loon breeds in various parts of the United States, from Maryland to Maine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 514,
+   "page": "284",
+   "lines": [
+    [
+     514,
+     21
+    ],
+    [
+     514,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "284",
+     "text_layer": "Some of those which breed in the State of Maine, place it on the hillocks of weeds and mud prepared by the musk-rat, on the edges of the lakes, or at some distance from them among the rushes.",
+     "text": "Some of those which breed in the State of Maine, place it on the hillocks of weeds and mud prepared by the musk-rat, on the edges of the lakes, or at some distance from them among the rushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 514,
+   "page": "284",
+   "lines": [
+    [
+     514,
+     37
+    ],
+    [
+     514,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "284",
+     "text_layer": "The nest, wherever placed, is bulky, and formed of the vegetable substances found in the immediate vicinity, such as fresh or withered grasses and herbaceous plants.",
+     "text": "The nest, wherever placed, is bulky, and formed of the vegetable substances found in the immediate vicinity, such as fresh or withered grasses and herbaceous plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 514,
+   "page": "284",
+   "lines": [
+    [
+     514,
+     39
+    ],
+    [
+     514,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "284",
+     "text_layer": "The internal part, or the true nest, which is rarely less than a foot, and is sometimes fifteen inches, in diameter, is raised upon the external or inferior mass to the height of seven or eight inches.",
+     "text": "The internal part, or the true nest, which is rarely less than a foot, and is sometimes fifteen inches, in diameter, is raised upon the external or inferior mass to the height of seven or eight inches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 515,
+   "page": "285",
+   "lines": [
+    [
+     515,
+     5
+    ],
+    [
+     515,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 515,
+     "page": "285",
+     "text_layer": "Of the many nests which I have examined, I have found more containing three than two eggs, and I am confident that the former number is that which more frequently occurs, although many European, and some American writers, who probably never saw a nest of this bird, allege the contrary.",
+     "text": "Of the many nests which I have examined, I have found more containing three than two eggs, and I am confident that the former number is that which more frequently occurs, although many European, and some American writers, who probably never saw a nest of this bird, allege the contrary.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n408/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 515,
+   "page": "285",
+   "lines": [
+    [
+     515,
+     9
+    ],
+    [
+     515,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 515,
+     "page": "285",
+     "text_layer": "The eggs average three inches and three quarters in length, by two inches and a quarter in their greatest breadth, and thus are considerably elongated, being particularly narrowed from the bulge to the smaller end, which is rather pointed.",
+     "text": "The eggs average three inches and three quarters in length, by two inches and a quarter in their greatest breadth, and thus are considerably elongated, being particularly narrowed from the bulge to the smaller end, which is rather pointed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n408/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest12",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 515,
+   "page": "285",
+   "lines": [
+    [
+     515,
+     18
+    ],
+    [
+     515,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 515,
+     "page": "285",
+     "text_layer": "On approaching the female while sitting on her eggs, I assured myself that she incubates with her body laid flat upon them, in the same way as the domestic Duck, and that, on perceiving the intruder, she squats close, and so remains until he is almost over her, when she springs up with great force, and makes at once for the water, in a scrambling and sliding manner, pushing herself along the ground.",
+     "text": "On approaching the female while sitting on her eggs, I assured myself that she incubates with her body laid flat upon them, in the same way as the domestic Duck, and that, on perceiving the intruder, she squats close, and so remains until he is almost over her, when she springs up with great force, and makes at once for the water, in a scrambling and sliding manner, pushing herself along the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n408/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 516,
+   "page": "286",
+   "lines": [
+    [
+     516,
+     1
+    ],
+    [
+     516,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 516,
+     "page": "286",
+     "text_layer": "They swim and dive extremely well even at this early stage of their existence, and after being fed by regurgitation for about a fortnight, receive portions of fish, aquatic insects, and small reptiles, until they are able to maintain themselves.",
+     "text": "They swim and dive extremely well even at this early stage of their existence, and after being fed by regurgitation for about a fortnight, receive portions of fish, aquatic insects, and small reptiles, until they are able to maintain themselves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n409/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 516,
+   "page": "286",
+   "lines": [
+    [
+     516,
+     14
+    ],
+    [
+     516,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 516,
+     "page": "286",
+     "text_layer": "When the young are well able to fly, the mother entices them to remove from the pond or lake on which they have been bred, and leads them on wing to the nearest part of the sea, after which she leaves them to shift for themselves.",
+     "text": "When the young are well able to fly, the mother entices them to remove from the pond or lake on which they have been bred, and leads them on wing to the nearest part of the sea, after which she leaves them to shift for themselves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n409/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 520,
+   "page": "290",
+   "lines": [
+    [
+     520,
+     15
+    ],
+    [
+     520,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "290",
+     "text_layer": "In the Fur Countries it is plentiful; and, as I have already stated, it breeds in many parts of the United States.",
+     "text": "In the Fur Countries it is plentiful; and, as I have already stated, it breeds in many parts of the United States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 520,
+   "page": "290",
+   "lines": [
+    [
+     520,
+     17
+    ],
+    [
+     520,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "290",
+     "text_layer": "It is found equally in Europe, and the northern parts of Asia.",
+     "text": "It is found equally in Europe, and the northern parts of Asia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food11",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 520,
+   "page": "290",
+   "lines": [
+    [
+     520,
+     20
+    ],
+    [
+     520,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "290",
+     "text_layer": "Unlike the Cormorant, the Loon usually swallows its food oder the water, unless when it happens to bring up a shell-fish or a erustacsous animal, which it munches for awhile before it swallows it.",
+     "text": "Unlike the Cormorant, the Loon usually swallows its food under the water, unless when it happens to bring up a shell-fish or a crustaceous animal, which it munches for awhile before it swallows it.",
+     "differences": [
+      {
+       "text_layer": "food oder the",
+       "scan": "food under the"
+      },
+      {
+       "text_layer": "a erustacsous animal",
+       "scan": "a crustaceous animal"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food12",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 520,
+   "page": "290",
+   "lines": [
+    [
+     520,
+     22
+    ],
+    [
+     520,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "290",
+     "text_layer": "Fishes of numerous kinds, aquatic insects, water-lizards, frogs, and leeches, have been found by me in its stomach, in which there is also generally much coarse gravel, and sometimes the roots of fresh-water plants.",
+     "text": "Fishes of numerous kinds, aquatic insects, water-lizards, frogs, and leeches, have been found by me in its stomach, in which there is also generally much coarse gravel, and sometimes the roots of fresh-water plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "habitat1",
+     "habits3",
+     "food4",
+     "voice4",
+     "range4",
+     "habitat3",
+     "nest9",
+     "size2",
+     "nest10",
+     "size3",
+     "nest12",
+     "food5",
+     "habitat4",
+     "range7",
+     "range8",
+     "food11",
+     "food12"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 508,
+   "parts": [
+    [
+     "When it has acquired",
+     "its avocations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 508,
+   "parts": [
+    [
+     "View it as it",
+     "unerring Wisdom."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 508,
+   "parts": [
+    [
+     "You will find",
+     "are checkered."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 508,
+   "parts": [
+    [
+     "Indeed, as is",
+     "wintry season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 513,
+   "parts": [
+    [
+     "are seen to alight",
+     "or peninsulas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 513,
+   "parts": [
+    [
+     "These modes of",
+     "the sea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 513,
+   "parts": [
+    [
+     "I think, however,",
+     "the coast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 513,
+   "parts": [
+    [
+     "But whether you",
+     "the smallest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 513,
+   "parts": [
+    [
+     "When travelling, or",
+     "it may be."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 513,
+   "parts": [
+    [
+     "On emerging, and",
+     "the future."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 513,
+   "parts": [
+    [
+     "Sailors, in particular,",
+     "as portentous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 513,
+   "parts": [
+    [
+     "Although I have",
+     "during that"
+    ],
+    {
+     "leaf": 514,
+     "p": [
+      "delightful and peculiarly",
+      "refresh themselves."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 514,
+   "parts": [
+    [
+     "Another strange notion,",
+     "its nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 514,
+   "parts": [
+    [
+     "I have never",
+     "twenty pairs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 514,
+   "parts": [
+    [
+     "On such occasions",
+     "its office."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 514,
+   "parts": [
+    [
+     "I have ascertained",
+     "great lakes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 514,
+   "parts": [
+    [
+     "Dr. Ricnuarpson states",
+     "of latitude."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 514,
+   "parts": [
+    [
+     "The situation and",
+     "to circumstances."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 514,
+   "parts": [
+    [
+     "Other nests, found",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 514,
+   "parts": [
+    [
+     "Authors have said",
+     "of Maine."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 514,
+   "parts": [
+    [
+     "One that I saw",
+     "inches deep."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 514,
+   "parts": [
+    [
+     "But, in cases",
+     "of “crawls.’?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 515,
+   "parts": [
+    [
+     "The weight of",
+     "and a half."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 515,
+   "parts": [
+    [
+     "In Maine the",
+     "the Wabash."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 515,
+   "parts": [
+    [
+     "When the eggs",
+     "flies off."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 515,
+   "parts": [
+    [
+     "At other times,",
+     "flies off."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 515,
+   "parts": [
+    [
+     "Should you not",
+     "the herbage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 515,
+   "parts": [
+    [
+     "Once while approaching",
+     "such occasions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 516,
+   "parts": [
+    [
+     "Now and then,",
+     "out singly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 516,
+   "parts": [
+    [
+     "Having given you",
+     "uniform ash-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 516,
+   "parts": [
+    [
+     "I was told, while",
+     "as a fact."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 516,
+   "parts": [
+    [
+     "As if perfectly",
+     "means slow"
+    ],
+    {
+     "leaf": 517,
+     "p": "of foot.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 517,
+   "parts": [
+    [
+     "The bird and",
+     "my journal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 517,
+   "parts": [
+    [
+     "These birds are",
+     "of fish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 517,
+   "parts": [
+    [
+     "On the other",
+     "winter commenced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 517,
+   "parts": [
+    [
+     "The Great Northern",
+     "the surface."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 517,
+   "parts": [
+    [
+     "In Labrador, where",
+     "it, whena »"
+    ],
+    {
+     "leaf": 518,
+     "p": "sailor put out his hand to take it up.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 518,
+   "parts": [
+    [
+     "The Loon, however,",
+     "lost to us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 518,
+   "parts": [
+    [
+     "When fatigued with",
+     "of retiring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 518,
+   "parts": [
+    [
+     "On seeing a Loon",
+     "as possible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 518,
+   "parts": [
+    [
+     "The bird commonly",
+     "it proceeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 518,
+   "parts": [
+    [
+     "The sportsman imitates",
+     "at intervals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 518,
+   "parts": [
+    [
+     "The Loon, in",
+     "considerable caution."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 518,
+   "parts": [
+    [
+     "He shews the",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 519,
+   "parts": [
+    [
+     "Colonel Montagu, than",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 519,
+   "parts": [
+    [
+     "Having myself seen",
+     "the limbs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 519,
+   "parts": [
+    [
+     "“A young bird",
+     "the grass."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 519,
+   "parts": [
+    [
+     "On these occasions",
+     "usual plaint."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 519,
+   "parts": [
+    [
+     "The pupil of",
+     "his prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 520,
+   "parts": [
+    [
+     "Though at length",
+     "svitable asylum.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 520,
+   "parts": [
+    [
+     "The same valued",
+     "is immense."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 520,
+   "parts": [
+    [
+     "It occurs on",
+     "Columbia river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 520,
+   "parts": [
+    [
+     "In all these",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 520,
+   "parts": [
+    [
+     "From the point",
+     "oz. avoirdupois."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 520,
+   "parts": [
+    [
+     "The trachea, which",
+     "inches long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 520,
+   "parts": [
+    [
+     "The intestines were",
+     "Swan’s quill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 520,
+   "parts": [
+    [
+     "The tongue resembled",
+     "Ivory-billed Woodpecker."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 521,
+   "parts": [
+    [
+     "Dr. Rrcuarpson informed",
+     "Colymbus Richardsoni."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 521,
+   "parts": [
+    "Great NortHern Diver or Loon, Wils."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 521,
+   "parts": [
+    "CoLymeus GLaciaLis, Great Northern Diver, Swains.’and Rich."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 521,
+   "parts": [
+    "Young Male, in winter, 314, 5434."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 521,
+   "parts": [
+    [
+     "During winter dispersed",
+     "the north-west."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 521,
+   "parts": [
+    "Breeds from Massachusetts northward to very high latitudes."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 521,
+   "parts": [
+    [
+     "Feet short, rather",
+     "very numerous"
+    ],
+    {
+     "leaf": 522,
+     "p": [
+      "narrow scutella, the",
+      "depressed, blunt."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 522,
+   "parts": [
+    [
+     "Feet, tarsi, and",
+     "the middle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 522,
+   "parts": [
+    [
+     "On the throat",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 522,
+   "parts": [
+    [
+     "Length to the",
+     "153 — 144"
+    ],
+    {
+     "leaf": 523,
+     "p": [
+      "Depth of body,",
+      "Tarsus, ."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 523,
+   "parts": [
+    [
+     "F;: é: s — 3335",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 523,
+   "parts": [
+    [
+     "Feet dusky externally,",
+     "the middle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 523,
+   "parts": [
+    [
+     "A fine male killed",
+     "very tenacious."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 523,
+   "parts": [
+    [
+     "The tongue is",
+     "horny point."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size20",
+   "leaf": 523,
+   "parts": [
+    [
+     "On the palate",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size21",
+   "leaf": 523,
+   "parts": [
+    [
+     "The aperture of",
+     "and behind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size22",
+   "leaf": 523,
+   "parts": [
+    [
+     "The pharynx is",
+     "contracts to 14."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size23",
+   "leaf": 524,
+   "parts": [
+    [
+     "The proventriculus is",
+     "continuous belt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size24",
+   "leaf": 524,
+   "parts": [
+    [
+     "The right lobe",
+     "lobe 53."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size25",
+   "leaf": 524,
+   "parts": [
+    [
+     "The heart is",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size26",
+   "leaf": 524,
+   "parts": [
+    [
+     "The stomach is",
+     "of each."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 524,
+   "parts": [
+    [
+     "In the stomach",
+     "lines long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size27",
+   "leaf": 524,
+   "parts": [
+    [
+     "The intestine measures",
+     "6 lines."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size28",
+   "leaf": 524,
+   "parts": [
+    [
+     "The rectum is",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size29",
+   "leaf": 524,
+   "parts": [
+    [
+     "The cceca are",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size30",
+   "leaf": 524,
+   "parts": [
+    [
+     "The trachea, when",
+     "lowest united."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "habitat1",
+  "habits3",
+  "food4",
+  "voice4",
+  "range4",
+  "habitat3",
+  "nest9",
+  "size2",
+  "nest10",
+  "size3",
+  "nest12",
+  "food5",
+  "habitat4",
+  "range7",
+  "range8",
+  "food11",
+  "food12"
+ ]
+}

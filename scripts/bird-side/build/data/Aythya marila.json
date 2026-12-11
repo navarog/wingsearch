@@ -1,0 +1,891 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aythya marila",
+ "common": "Greater Scaup",
+ "card": {
+  "id": 480,
+  "common": "Greater Scaup",
+  "set": "promoCA",
+  "points": 2.0,
+  "wingspan_cm": 77,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Scaups, which flock in groups of thousands called rafts, can dive up to 6 meters deep.",
+  "power": "Draw 3 [card] from the deck. Keep 1 or tuck 1 behind this bird. Then return the other 2 to the top of the deck, in either order.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     0
+    ],
+    [
+     105,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "FULIGULA MARILA. Scaup Duck. Anas marila, Linn. Faun. Suec., p. 39.",
+     "text": "FULIGULA MARILA. Scaup Duck. Anas marila, Linn. Faun. Suec., p. 39.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Scaup Duck”, Fuligula marila: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     18
+    ],
+    [
+     105,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "The Scaup Duck with us is strictly a winter visitant; for, although it is stated that Sir William Jardine shot a female attended by her young on a small loch between Loch Hope and Eriboll, in Satherlandshire, in the month of June 1834, that is, I believe, the only instance of such an occurrence, and it is Just possible that lhe may have been mistaken as to the young bird.",
+     "text": "The Scaup Duck with us is strictly a winter visitant; for, although it is stated that Sir William Jardine shot a female attended by her young on a small loch between Loch Hope and Eriboll, in Sutherlandshire, in the month of June 1834, that is, I believe, the only instance of such an occurrence, and it is just possible that he may have been mistaken as to the young bird.",
+     "differences": [
+      {
+       "text_layer": "in Satherlandshire",
+       "scan": "in Sutherlandshire"
+      },
+      {
+       "text_layer": "is Just possible",
+       "scan": "is just possible"
+      },
+      {
+       "text_layer": "lhe may",
+       "scan": "he may"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     21
+    ],
+    [
+     105,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "Scaups, like many other species, begin to arrive from the north in autumn, and immediately spread themselves over the maritime portion of Britain, where they enter bays, estuaries, and the mouths of all the great rivers, from north to south.",
+     "text": "Scaups, like many other species, begin to arrive from the north in autumn, and immediately spread themselves over the maritime portion of Britain, where they enter bays, estuaries, and the mouths of all the great rivers, from north to south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     23
+    ],
+    [
+     105,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "If the weather be severe, the London markets receive a fair supply; no epicure, however, would think of purchasing a Scaup for the table, any more than he would a Scoter or a Sheldrake—the flesh of this molluscous-feeding bird being strong, fishy, tough, and unpalatable, when compared with that of the delicate grass-eating Pintail, Teal, Widgeon, and Mallard.",
+     "text": "If the weather be severe, the London markets receive a fair supply; no epicure, however, would think of purchasing a Scaup for the table, any more than he would a Scoter or a Sheldrake—the flesh of this molluscous-feeding bird being strong, fishy, tough, and unpalatable, when compared with that of the delicate grass-eating Pintail, Teal, Widgeon, and Mallard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     30
+    ],
+    [
+     105,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "In a state of nature the Scaup is a fine showy species, the males with their large dark-green heads and hoary-grey backs presenting a strong contrast to the brown bodies and white faces of the other sex.",
+     "text": "In a state of nature the Scaup is a fine showy species, the males with their large dark-green heads and hoary-grey backs presenting a strong contrast to the brown bodies and white faces of the other sex.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     34
+    ],
+    [
+     105,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "In Iceland the Scaup breeds freely, and most of the collectors who have visited that island have had no difficulty in procuring its eggs.",
+     "text": "In Iceland the Scaup breeds freely, and most of the collectors who have visited that island have had no difficulty in procuring its eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     35
+    ],
+    [
+     105,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "Professor Reinhardt states that it is also found in Greenland, at which we need not be surprised, since it is known to inhabit the whole of the northern regions of America, as well as all the countries in the same latitude in the Old World, from Norway to Siberia, China, and Japan; the Scaup is, in fact, a frequenter of the countries just within and without the arctic circle in all situations suitable to its habits.",
+     "text": "Professor Reinhardt states that it is also found in Greenland, at which we need not be surprised, since it is known to inhabit the whole of the northern regions of America, as well as all the countries in the same latitude in the Old World, from Norway to Siberia, China, and Japan; the Scaup is, in fact, a frequenter of the countries just within and without the arctic circle in all situations suitable to its habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     39
+    ],
+    [
+     105,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "That in the cold season it goes as far south as Amoy, in China, we have the authority of Mr. Swinhoe; while, nearer home, it not only occurs at the same period in all parts of Southern Europe, but also in Algeria and in most of the other provinces of Africa north of the line.",
+     "text": "That in the cold season it goes as far south as Amoy, in China, we have the authority of Mr. Swinhoe; while, nearer home, it not only occurs at the same period in all parts of Southern Europe, but also in Algeria and in most of the other provinces of Africa north of the line.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     42
+    ],
+    [
+     105,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "In India it 1s scarce and, according to Mr. Jerdon, is only found on the northern hills.",
+     "text": "In India it is scarce and, according to Mr. Jerdon, is only found on the northern hills.",
+     "differences": [
+      {
+       "text_layer": "it 1s scarce",
+       "scan": "it is scarce"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     48
+    ],
+    [
+     105,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "Why this should be, it is not easy to explain; and hence it will answer no good end to enumerate in detail the rivers, lakes, and indentations of the sea in which the Scaup has been seen or shot in this country; but I may state that, besides being found on the southern part of the European continent, it is especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey, &c.",
+     "text": "Why this should be, it is not easy to explain; and hence it will answer no good end to enumerate in detail the rivers, lakes, and indentations of the sea in which the Scaup has been seen or shot in this country; but I may state that, besides being found on the southern part of the European continent, it is especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey, &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 106,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     106,
+     27
+    ],
+    [
+     106,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "unnumbered page",
+     "text_layer": "Eggs of the Scaup-Duck were brought from Iceland by Mr. Proctor, who states that the bird is very common there, that it sometimes places its nest among the thick herbage and at others upon the bare stones by the edge of the freshwater lochs, and that it makes only a slight nest of a few stems of grass, but thickly lined with down, and lays from five to eight eggs of a uniform clay-brown, two inches and threeeighths in length, by one inch and five-eighths in breadth.",
+     "text": "Eggs of the Scaup-Duck were brought from Iceland by Mr. Proctor, who states that the bird is very common there, that it sometimes places its nest among the thick herbage and at others upon the bare stones by the edge of the freshwater lochs, and that it makes only a slight nest of a few stems of grass, but thickly lined with down, and lays from five to eight eggs of a uniform clay-brown, two inches and three-eighths in length, by one inch and five-eighths in breadth.",
+     "differences": [
+      {
+       "text_layer": "threeeighths",
+       "scan": "three-eighths"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n105/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 106,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     106,
+     48
+    ],
+    [
+     106,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "unnumbered page",
+     "text_layer": "In Lapland Mr. Wheelwright found the Scaup Duck not uncommon, and he often met with them breeding, both in the low grounds and on the fell-meadows.",
+     "text": "In Lapland Mr. Wheelwright found the Scaup Duck not uncommon, and he often met with them breeding, both in the low grounds and on the fell-meadows.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n105/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 106,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     106,
+     53
+    ],
+    [
+     106,
+     54
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "unnumbered page",
+     "text_layer": "Female.—Bill leaden black, crossed by a band of grey near the tip; irides, legs, and feet as in the male; weight 2lbs. 7 oz.",
+     "text": "Female.—Bill leaden black, crossed by a band of grey near the tip; irides, legs, and feet as in the male; weight 2lbs. 7 oz.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n105/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range3",
+     "habitat1",
+     "food1",
+     "range4",
+     "nest1",
+     "habits1",
+     "range5",
+     "range6",
+     "habitat2",
+     "size1",
+     "nest6",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 105,
+   "parts": [
+    [
+     "Zool., vol. xi.",
+     "Rarer Brit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 105,
+   "parts": [
+    "Phil. of Zool., vol. ii. p. 260."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 105,
+   "parts": [
+    "Deutschl., p. 911. leuconotus, Brehm, ibid., p. 913."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 105,
+   "parts": [
+    [
+     "How much more",
+     "the equator!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 105,
+   "parts": [
+    [
+     "Such genera as",
+     "British Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 105,
+   "parts": [
+    [
+     "If the various",
+     "in Shetland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 105,
+   "parts": [
+    [
+     "“The Scaup,” says",
+     "rivers as"
+    ],
+    {
+     "leaf": 106,
+     "p": [
+      "admit the influence",
+      "bivalve shell-fish."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 106,
+   "parts": [
+    [
+     "It is in this",
+     "peculiar economy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 106,
+   "parts": [
+    [
+     "It seldom arrives",
+     "frozen up."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 106,
+   "parts": [
+    [
+     "On the advance",
+     "latitudes. . . ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 106,
+   "parts": [
+    [
+     "The Scaup is",
+     "its bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 106,
+   "parts": [
+    [
+     "Its flight is",
+     "the wind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 106,
+   "parts": [
+    [
+     "In confinement, it",
+     "Wild Duck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 106,
+   "parts": [
+    [
+     "It makes a hoarse",
+     "the water.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 106,
+   "parts": [
+    [
+     "Richard Dann informed",
+     "than westerly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 106,
+   "parts": [
+    [
+     "It breeds on",
+     "considerable numbers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 106,
+   "parts": [
+    [
+     "Being a diving",
+     "open water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 106,
+   "parts": [
+    [
+     "They are also",
+     "birch-wood grows."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 106,
+   "parts": [
+    [
+     "To show the wild",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 106,
+   "parts": [
+    [
+     "Soon after the",
+     "Norwegian frontier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 106,
+   "parts": [
+    [
+     "After about a",
+     "conspicuous bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 106,
+   "parts": [
+    [
+     "At the remote",
+     "plume themselves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 106,
+   "parts": [
+    [
+     "On a little moor",
+     "from snow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 106,
+   "parts": [
+    [
+     "Some ten days",
+     "xi. p. 427."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range3",
+  "habitat1",
+  "food1",
+  "range4",
+  "nest1",
+  "habits1",
+  "range5",
+  "range6",
+  "habitat2",
+  "size1",
+  "nest6",
+  "size2"
+ ]
+}

@@ -1,0 +1,981 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Monticola solitarius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Solitarius, the second word of its scientific name, means “solitary”.",
+   "key_sha256": "08c8c876c696e7e7a46dc76054c98d66eb8d7c5606fe4242edd5fb63f4d6e7f0",
+   "note": "The grounds say \"the specific epithet […]\\\"\"; the specific epithet is the second word of the name.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the word points to a habit of the bird’s. The book itself calls the bird by another scientific name, Petrocossyphus cyanus.",
+   "key_sha256": "61f7406a5de131fc0bd66931302b0f2c50aa18be792edf8adf2cc328ea48b5db",
+   "note": "Gould 1873 says solitarius \"had reference to this peculiarity in its habits\", and the book's heading is \"PETROCOSSYPHUS CYANUS. Blue Rock-Thrush.\"",
+   "rests_on": [
+    "habits3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer watched the bird in Malta. There it was often to be seen perched alone on the front walls of the flat-roofed houses, and on the Maltese islands he never saw two together on the same wall.",
+   "key_sha256": "dbff45bebd1204d3f9cdc8b2c8f4acdbe92df3fe2b31bcc3dceb48aa78bdcf3b",
+   "note": "The book says \"from what I saw of it in Malta, where it was frequently to be seen perched solitary on the front walls of the flat-roofed houses\" and \"I never saw two together on the same wall\"; 'often' keeps the hedge 'frequently'.",
+   "rests_on": [
+    "habits4",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Malta has made it its official national bird; it has held that place since 1971.",
+   "key_sha256": "e14631bb3cb27d47ef6438f4c891be4cb7bed8eda8d0976ae1d91650dd926092",
+   "note": "The grounds say it \"is the official […]\" and \"became the national […]\"; the present tense carries 'has held that place since'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 21–23 cm",
+   "key_sha256": "d9f9e5b7cc1b978fdbc9f171a165a12781c5e1d0744d1bc9ba0c0843d72537dd",
+   "note": "The sentence gives \"21–23 cm […]\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one subspecies, the one the article calls the nominate, a breeding male cannot be mistaken: he is blue-grey all over, except for his darker wings.",
+   "key_sha256": "6ce02387805b55a4b8cfd3c7317abda2a2a839e98c6f12cb38ddbcad03c4a03f",
+   "note": "The grounds say \"The breeding male […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young birds are much plainer: dark brown above and, below, a paler brown with a scaly look.",
+   "key_sha256": "bfb8d973893a83b5c68f3e74726299b86cd594ac49919b5818b0b196531e401f",
+   "note": "The grounds say \"Females and immatures […]\"; 'plainer' is a plain word for 'less striking'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies philippensis the male is rufous-chestnut, a reddish brown, from the middle of his breast down to under his tail.",
+   "key_sha256": "76e3362dbb2052bb3380c8a42d0d874b9a423858d019cc83c91f55dc81dc2516",
+   "note": "The grounds say \"rufous-chestnut plumage […]\"; 'a reddish brown' is only a plainer gloss of 'rufous-chestnut'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is the size of a starling, and its bill is long and slim.",
+   "key_sha256": "915214264260365f7ef8106673de6d45bcd0054e62549bdac07f421396118899",
+   "note": "The grounds say \"a starling-sized bird ... with a long […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rock thrush has reddish outer feathers in its tail. In the blue rock thrush neither sex has them.",
+   "key_sha256": "297d8c14a262e00ef07e7f9c1da5e7557de5910f3acb7071481010d2033e5d9f",
+   "note": "The grounds say \"Both sexes lack […]\"; this carries both that the rock thrush has them and that neither sex here does.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book calls its colouring unusual. The book’s figures, drawn life-size from specimens from Mentone, show what its writer took for a male and a female.",
+   "key_sha256": "a6544d2bba1afb496bc82124ab9450d71c5640dd9f0657ad8b75f245cd9fdfb1",
+   "note": "The book says 'its colouring is unusual' and 'The figures represent what I consider to be male and female, drawn from Mentone specimens, of the size of life', and the grounds show 1873.",
+   "rests_on": [
+    "habits2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it takes to the mountains, where the land is open. Its usual places are rocky cliffs, escarpments (steep slopes) and outcrops of rock on the coast.",
+   "key_sha256": "f13d3c87bd365b1d6997cb9b9b3749d162b92dab7dc5748e38cbdfbaf2fb2e57",
+   "note": "The grounds say 'breeds in open […]' and 'its usual rocky […]'. The line keeps 'usual' and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 2005 to 2009 a study looked at the blue rock thrushes of Hongdo, an island of South Korea. For a home the birds there strongly preferred cliffs of rock, and bare rock faces above all.",
+   "key_sha256": "f4721d91736226af7b1b62a089ba6255cbf25bf36cc6e047ae9f51bf860485fe",
+   "note": "The grounds name 'Hongdo Island, South […]' and 'a strong preference […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "dens",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs on one km², by estimate: about 8 pairs",
+   "key_sha256": "b9ab8a57bf3b3564cd40f2ccc9300ce3c645a5e8dad5e7d5773c62e0bd31b84c",
+   "note": "The sentence says 'Breeding density was […]²'. The number, the unit, 'about' and the estimate are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A territory, on average: about 2.87 ha",
+   "key_sha256": "f1f6f69cf1bd408cc8c723a3339c9186dee7680b1a1a5ee9b42e86fcec0b3cb2",
+   "note": "The sentence says 'individual territories averaged […]'. The number, the unit, 'about' and the average are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives beside people too: in Malta, pairs have been found that live in towns.",
+   "key_sha256": "08d78252decb58b6aa710b45d401a65d11a1bf52b72565e487cda00903978e6a",
+   "note": "The ground says 'Pairs have also […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore: it eats both animals and plants. Insects of many kinds and small reptiles are on its list, and so are seeds and berries.",
+   "key_sha256": "4dc6392db69c93556349f8a1347819b1dd6036f361fc4e1ca9f41c0e8e7df547",
+   "note": "The ground says 'An omnivore ... eats a wide […]'. 'Both animals and plants' only explains 'omnivore'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "34358b6fd88e4b1cf2fbd5316df4ca969a17ee6c91d9ddeb338e13f3c4cf48f9",
+   "note": "The sentence says 'usually lays 3 […]', and the line keeps 'usually' and the span.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest in a hollow in the rock or in a wall. The eggs it lays are usually three to five.",
+   "key_sha256": "d98feb01598d910ce150c101cd022c2023025c2202d40fa7662da9dca5cd3f0f",
+   "note": "The ground says 'nests in rock […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "El Bouni, in Algeria, has the first confirmed successful nest in a town. A study followed the birds there through three breeding seasons, 2016 to 2018.",
+   "key_sha256": "dfdbcccbba27e0595f8d0b6b8b404c5aed609e34b31db48955b2bdeb6ee60bbd",
+   "note": "The ground says 'first confirmed case […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That nest was under the roof of a house where people lived: very unlike the cliffs and rocky outcrops the bird usually picks.",
+   "key_sha256": "ace640e7b6d11c12579d3460aa59b5e294d9297769fbe5002bff6d18f252742d",
+   "note": "Grounds: \"a nest beneath […]\". \"A house where people lived\" is a plainer word for a residential building.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s call is clear and tuneful. It resembles the rock thrush’s call, but is louder.",
+   "key_sha256": "21c0eed7a2fd4c941cd91f91be12aa5b553941c23c78b715070cae5b14602141",
+   "note": "Grounds: \"sings a clear […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of the Europe group and of the Asia group each have a long song and a short one, made of much the same tuneful whistles and trills, and of notes that are more burry.",
+   "key_sha256": "a3ed5aa685dabb5ef1a324d6e188b69ea5c63eae5e7618bcb59d066fdbbfb0dd",
+   "note": "Grounds: both groups have \"short song and […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Asia group, birds use their long song a little more.",
+   "key_sha256": "a46e33f6e973fb74cd95204e30b063dcd1871ae3f4c2ea7334aaadd5262f6cb5",
+   "note": "Grounds: \"The long song […].\"",
+   "rests_on": [
+    "wp:Vocalizations/p2/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds that live in Indonesia have four basic calls.",
+   "key_sha256": "b75ed4bd9aaad2a1885df4112be34507b82b8fedab78e22c61ad180fd81b64dd",
+   "note": "Grounds: \"Among populations in […].\"",
+   "rests_on": [
+    "wp:Vocalizations/p2/s6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild bird’s life: usually 5–10 years",
+   "key_sha256": "98540cbd58e6428d4d72b95317caa8189908fc8a28d1b14fc41d6c31c5cd5dfd",
+   "note": "Grounds: \"typically lives 5 […]\". \"Usually\" keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "France, Portugal and Spain are filled as their main parts, without their far islands; Germany, India and Malta whole, though of Germany the book names only the south. All of Northern Africa is filled for the book’s own words; Egypt and Algeria, named beside it, lie inside it. Savoy and Palestine are not drawn.",
+   "key_sha256": "c67746390ce18c66307d9321d416b2abd191a1b04f8f3ddbd55ec2882a015900",
+   "note": "The note matches the legend and map as given: France, Portugal and Spain as main parts; Germany, India and Malta whole; Northern Africa with Egypt and Algeria; Savoy and Palestine \"named in the book, not drawn\". It also rightly says that for Germany the book names only \"the south\".",
+   "rests_on": [
+    "range6",
+    "range5",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands are the south of Europe and the north-west of Africa, and then a band of Asia: from Central Asia as far as northern China and Malaysia.",
+   "key_sha256": "f20f9b9405c7b36060cdafc2117d48705acd53c2f798eeabc261127a10024168",
+   "note": "Grounds: \"breeds in southern […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of Europe, north Africa and south-east Asia mostly stay all year, except for moves up and down the mountains. Other Asian birds migrate more: they spend the winter in Africa south of the Sahara, in India and in south-east Asia.",
+   "key_sha256": "f3f0b469927860b0f6fa8e4970eb138d681b5651948b237e86806fa1be7f0f37",
+   "note": "Grounds: \"mainly resident, apart […]\" and \"more migratory, wintering […]\". The hedge \"mainly\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the north and west of Europe it comes as a visitor, and a very uncommon one.",
+   "key_sha256": "ef0c56f09fb79c857caa3d4100b6c8ff832166133c97ab89422b9708c8bbb85c",
+   "note": "Grounds: \"a very uncommon […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book, on the birds of Great Britain, had little doubt that the bird would sooner or later be counted among that country’s accidental visitors, since it lived as near as France, Portugal and Spain.",
+   "key_sha256": "dc752da7d3fecc817e38fcbc4e7c727830533d8f052fece813fe3c10f2d3c4b3",
+   "note": "The book says \"there can be but little doubt\" that the bird would \"sooner or later\" be among \"our accidental visitors\", since it is \"dispersed over countries close at hand (France, Portugal, and Spain)\". Its title, volume and year (The Birds of Great Britain, vol. 2, 1873) match the line.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book called it a common bird of the lands further south and east, “even in India”.",
+   "key_sha256": "9d1958f5808489a7877574c0e1f54f7c4a870731920a490308573d266a2f3ed5",
+   "note": "The book says \"in those lying further to the south and east (even in India) the bird is a common denizen\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three sightings are known from North America: one of 1997 in British Columbia, one of 2024 in Oregon and on the Farallon Islands, and one of September 2026 in Portland.",
+   "key_sha256": "18b7ae76047737ac1f5ea2b9bd147a427b182fdf0524422afd76e10fc95e6290",
+   "note": "The ground says \"three times: once […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says most writers of its day took this bird to be the “sparrow which sitteth alone on the house-top”. Having watched it in Malta, the book’s writer thought they were probably right.",
+   "key_sha256": "7e72cb2f04512cfb1b6ddf71e037e56b5f4bd99e36288d563e55ffcdaa9e3b0c",
+   "note": "The book says \"by most recent writers it is supposed to be the 'sparrow which sitteth alone on the house-top'\" and \"from what I saw of it in Malta ... I think the supposition is probably correct\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "habits2",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Malta’s former currency had coins of Lm 1, and this bird was on them.",
+   "key_sha256": "61c4dfd4bdc95d8db3fbbea1ec2d48d9b89529db4dfa3a3675216e6bab0523f3",
+   "note": "The ground says \"It was on […]\". The other ground, on Maltese culture, shows that the country is Malta.",
+   "rests_on": [
+    "wp:In_culture/p1/s3",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Maltese the bird is called Merill, and it runs deep in Malta’s culture. It has inspired songs, poems, stamps, cartoons and place names, books too, and old sayings about talkativeness.",
+   "key_sha256": "bde37b6477af0929f994e34fd88596d1c31bed0c1b95760543c8749eb8bccc96",
+   "note": "The grounds say \"deeply imbedded in […])\". They also say it inspired \"place names […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and named it Turdus solitarius. That was in his Systema Naturae, tenth edition.",
+   "key_sha256": "9f09834c28795f9e90cb90fdfb91943e504a7a0102f0559aded18a469148ab93",
+   "note": "The ground says \"described by Carl […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Monticola, the first word of its scientific name, joins the Latin for “mountain” and “to dwell”.",
+   "key_sha256": "437c7e4f5a5a46d4d62ba9ca74273ce2a5443e40be3f5d5b757b07a27f29b841",
+   "note": "The ground says \"Monticola is from […] that \"The scientific name […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article counts it as a chat. It looks like a thrush and was once counted in the family Turdidae; then molecular studies of kinship put the rock thrushes closer to the Old World flycatchers.",
+   "key_sha256": "fa32a60f61e27ae54d8e7d2a606467068785affeb64e866c1fa69258d8b69d32",
+   "note": "The grounds say it is \"a species […]\", a \"thrush-like Old […]\". They add that \"molecular phylogenetic studies\" show the genus Monticola is \"more closely related to\" the Muscicapidae.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five subspecies are recognised. A formal proposal of 2010 would split the bird into two species, a western and an eastern one; early in 2026 there was still no agreement on it.",
+   "key_sha256": "61e7adb4131ac4414ec55663f423d74dae6aaeffe14eac37b2a71e7cc2bc78c7",
+   "note": "The grounds say \"five recognised subspecies\" and give \"The first formal […]\", with a western and an eastern taxon. They also say \"As of early […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s5",
+    "wp:Taxonomy/p4/s6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blue rock thrush”, the revision of 27 November 2026: no sentence gives one. Wikidata, item Q152144: no wingspan. Gould, 1873, vol. 2, the passages held of the bird’s account: none.",
+   "key_sha256": "ee787d77f9437d08f23f8f627c23757985322c825442dda641d12e34013d270d",
+   "note": "The article gives only a length (\"21–23 cm […]\") and no wingspan in its sentences, lists, captions or box. Wikidata has no P2050 statement, and the book passages give no wingspan."
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight of the grown bird. Read for it: Wikipedia, “Blue rock thrush”, the revision of 27 November 2026: no sentence gives one. Wikidata, item Q152144: its only mass is 5.95 gram, marked “birth weight”. Gould, 1873, vol. 2, the passages held of the bird’s account: none.",
+   "key_sha256": "b73c2ef9984a379051d1b764ed2d0e1f8f4f593e8226578f17dfa3234ccd15fc",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata's only P2067 is \"5.95 gram; marked: ... birth weight\", and the book passages give none."
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A flying beetle stands for “insects” and a snake for “reptiles”.",
+   "key_sha256": "5593dbb8ad7a3674a0327cbd48e8d193d0f37346fbe0f2f8edba3999ed6cfd21",
+   "note": "All four words come from \"eats a wide […]\". The readers' notes hold both the beetle (flying-beetle) and the snake as stand-ins for \"insects\" and \"reptiles\", as the line says.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Savoy”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "ddd17ab73d38bb8ab01752b062ff779218c4fd2f71f252702fae0ab7b157ae3f",
+   "note": "The book has \"in Savoy\" among the places of occurrence. The map's listing shows it as \"Named in the book, not drawn\", and Savoy is a region, not a country or subunit name. The map's full set is not given in the grounds.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: an old name: the Palestine of an 1873 book is no one area of the map’s set, and by a ruling of 7 Dec 2026 on that name it is not drawn.",
+   "key_sha256": "b14baff5cd999fe0adf71259294a6d4ee97b226fd1fde03ea423be07db563242",
+   "note": "The book names \"Palestine\", and the map's listing shows it as \"Named in the book, not drawn\". The ruling of 7 Dec 2026 is not among the grounds, so it is taken as stated.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1873; Malaysia and Indonesia are added for sentences of Wikipedia’s. Not drawn: the rest of southern Europe; Central Asia and northern China, two ends of the Asian breeding range; the winter lands south of the Sahara and elsewhere in south-east Asia; Great Britain, where the book only expected a stray; South Korea, named under Habitat for one small island; and North America, with its three sightings. India is “Lives” for the book and a winter land in the article. France and Germany are the book’s: the article has the bird in Europe’s north and west as a visitor, a very uncommon one, and names no land there.",
+   "key_sha256": "accea02fb1319d8098ae077cf47fb1f0cd9cec448f057ea13545086372c5c9bd",
+   "note": "Each claim matches the grounds. Malaysia comes from \"from Central Asia […]\" and Indonesia from the Indonesia calls sentence. India is \"a common denizen\" in the book and a winter land in the article (\"wintering in sub […]\"). The bird is \"a […]\", Hongdo Island, South Korea is the only Korean place named, and there are three North American sightings.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range5",
+    "habits4",
+    "wp:lead/p1/s3",
+    "wp:Vocalizations/p2/s6",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in France, Portugal, and Spain; it also occurs in the south of Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7952b3b91c92f124bf16e11020c4bf4c7426ed1d4e70f271aa067f4da5a91243",
+   "note": "The book says \"the Blue Rock […] found in France\", which names the land and says the bird is there, as \"Lives\" requires.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in France, Portugal, and Spain; it also occurs in the south of Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e2bf4570777f9afe75ff20cfd23224c2efdf41d41724473aaa66a406f3adbc3e",
+   "note": "The book says the bird \"is found in France, Portugal, and Spain\", which names Portugal as a place where it is found.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in France, Portugal, and Spain; it also occurs in the south of Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3644305109676c936240e3b786f2e58ad41d8c032a4d12d5a504e36a86f8c299",
+   "note": "The book says the bird \"is found in France, Portugal, and Spain\", which names Spain as a place where it is found.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in France, Portugal, and Spain; it also occurs in the south of Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6cd5ebefc708dee2144d2560b16f3591e2c566b60c1c61a33f97bc3a62c33a07",
+   "note": "The book says \"it also occurs in the south of Germany\", which is occurrence in a named land. It means only the south of Germany, but filling the whole area is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Egypt, Algeria, Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e90f7f4f97a3172dc84209da173490d4e6c9c1858c115bf17e17e5e26348d137",
+   "note": "The book says \"it also occurs in ... Egypt\", which names the area and says the bird is found there, so \"Lives\" fits.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Egypt, Algeria, Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "135b1998e7be7dbe000b3356f569120b7a0ab24ff810048c968593f00b6c9a65",
+   "note": "The book says \"it also occurs in ... Algeria\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “Egypt, Algeria, Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31c82db3bd9cc9f5695e867388719a7484c128bbdafd61924ee6a9ff8b7a2f75",
+   "note": "The book says \"it also occurs in ... Northern Africa\", naming the subregion itself. The book likely means only part of it (e.g. not all of Sudan or Western Sahara), which is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “even in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "48cdba0085dd8f49a7b5ff64ff9e60fd23879033e0d9b3a539e19e0b24698ddd",
+   "note": "The book says \"(even in India) the bird is a common denizen\", so it is found there, and \"Lives\" fits.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malta” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “what I saw of it in Malta”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "58ceeb2684860c7cbd7640c28d4f7d5cd85e217ff3ce951b5cdc6188aea06178",
+   "note": "The book says that in Malta \"it was frequently to be seen perched solitary on the front walls\", so the bird is found there.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Malaysia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3270a4e91a49f112b4488efb16b1dfbc74999244873796a83ba00ee62c1ed7ae",
+   "note": "\"It breeds ... from Central Asia […]\" names Malaysia as an end of the breeding range, so \"Breeds\" fits.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c7875c7c6464dd21f726099e399db66cf7bba3a2033cacadba9f1d5aca7c2757",
+   "note": "\"Among populations in […]\" speaks of calls. It names Indonesia only in passing, though it implies that populations are there.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s6"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that sits alone",
+   "key_sha256": "506fe7b41462b3561259ed6d0c5065d236ba823f575af442627c303d42fa06ff",
+   "note": "The grounds carry the title: solitarius means \"solitary\", and the book says the bird was \"perched solitary\" and that the writer \"never saw two together on the same wall\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "habits3",
+    "H:s",
+    "habits4",
+    "habits3",
+    "wp:lead/p1/s4",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a18e1f6bc2f09e51fbcf7b54ebf2d0393530df5ed3403853d6842f27a2a46062",
+   "note": "What stands under the title is length, bill, plumage of the sexes and subspecies, and tail feathers, all of it size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "habits2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at hatching",
+   "key_sha256": "d8918c5d17bf32b1cf603f0661c0c5312b970a75bb0c8951d90a1d66fa3b0931",
+   "note": "Wikidata gives mass 5.95 gram with the role \"birth weight\"; for a bird, birth weight is weight at hatching.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure; the item calls it the birth weight.",
+   "key_sha256": "2efe3e9671f47ed854f673e30ba8e476971250201fe9889d2b521ac0b722a493",
+   "note": "Wikidata's statement reads \"mass: 5.95 gram; marked: object of statement has role: birth weight\", so the line's \"the item calls it the birth weight\" matches the grounds. The line claims nothing more.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the line only introduces what the card prints, claiming nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "France, Portugal and Spain are filled as their main parts, without their far islands; Germany, India and Malta whole, though of Germany the book names only the south. All of Northern Africa is filled for the book’s own words; Egypt and Algeria, named beside it, lie inside it. Savoy and Palestine are not drawn.",
+   "key_sha256": "c8aafd332dee9a6245e504dec8b1e8c840375ae04efbb617c6419a6f50050ae6",
+   "note": "The fills match the map's grounds: France, Portugal and Spain as 'main part', Germany, India, Malta and Northern Africa as given, and Savoy and Palestine 'named in the book, not drawn'. But 'without their far islands' and 'Egypt and Algeria … lie inside it' are not stated in any ground; they rest on outside knowledge of what 'main part' and 'Northern Africa' cover.",
+   "rests_on": [
+    "range6",
+    "range5",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1873 alone. Not drawn: the rest of southern Europe; Central Asia, northern China and Malaysia, the ends of the Asian breeding range; Indonesia, named under Behaviour for its birds’ calls; the winter lands south of the Sahara and in south-east Asia; Great Britain, where the book only expected a stray; South Korea, named under Habitat for one small island; and North America, with its three sightings. India is “Lives” for the book and a winter land in the article. France and Germany are the book’s: the article has the bird in Europe’s north and west as a visitor, a very uncommon one, and names no land there.",
+   "key_sha256": "e862e642c7d3c5b3781621fd345750d342e8f87f201a46da84d5cfe29632e538",
+   "note": "Most of the line matches the grounds: the book of 1873, the breeding range 'from Central Asia […]', the 'very uncommon visitor […]', and the three North American sightings. But 'one small island' (the grounds say only 'Hongdo Island') and the section names 'under Behaviour' and 'under Habitat' are not shown in the grounds.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range5",
+    "habits4",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Vocalizations/p2/s6",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "France, Portugal and Spain are filled as their main parts; Germany, India and Malta whole, though of Germany the book names only the south. Northern Africa is filled whole for the book’s own words, beside Egypt and Algeria. Savoy and Palestine are not drawn.",
+   "key_sha256": "3500a4b79b4198d17a14ad8e4c2fec11d8a0ebcbae39c073469eaa321bf7a2f2",
+   "note": "The legend and the map's rule match the line: France, Portugal and Spain are filled as main parts; Germany, India and Malta are filled whole; Northern Africa is filled beside Egypt and Algeria; Savoy and Palestine are 'Named in the book, not drawn'. The book says 'the south of Germany', and filling only part of what it means is no fault under the rule. India rests on 'even in India the bird is a common denizen' and Malta on 'frequently to be seen'.",
+   "rests_on": [
+    "range6",
+    "range5",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1873 alone. Not drawn: the rest of southern Europe; Central Asia, northern China and Malaysia, the ends of the Asian breeding range; Indonesia, which this page names for its birds’ calls; the winter lands south of the Sahara and in south-east Asia; Great Britain, where the book only expected a stray; South Korea, named for a study on one island, Hongdo; and North America, with its three sightings. India is “Lives” for the book and a winter land in the article. France and Germany are the book’s: the article has the bird in Europe’s north and west as a visitor, a very uncommon one, and names no land there.",
+   "key_sha256": "fdb1abed30b7129705779bff51bb2b251e23fd6aea61072ff91c467c1e7037a6",
+   "note": "Most of the note is carried: the map is from the 1873 book alone, and the article names 'Central Asia to […]', winter lands 'sub-Saharan Africa […]', Indonesia's 'four basic calls', Hongdo in South Korea, the three North American sightings, and the book's 'accidental visitors'. But the last sentence sets France and Germany under the article's 'very uncommon visitor […]'. That can be read as saying the article has them only as visitor lands, while the article's 'breeds in southern Europe' may take in southern France, which the note itself counts as southern Europe.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range5",
+    "habits4",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Vocalizations/p2/s6",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 alone. Not drawn: the rest of southern Europe; Central Asia, northern China and Malaysia, the ends of the Asian breeding range; Indonesia, which this page names for its birds’ calls; the winter lands south of the Sahara and in south-east Asia; Great Britain, where the book only expected a stray; South Korea, named for a study on one island, Hongdo; and North America, with its three sightings. India is “Lives” for the book and a winter land in the article. Germany is filled whole for the book’s “the south of Germany”; a line below, from the article, has the bird in Europe’s north and west as a visitor, a very uncommon one.",
+   "key_sha256": "a06dc42827e98a4dcb6dee572c72b4190b1c6f2631a48ba00ce1b8166ae3e018",
+   "note": "The map's own words ('Lives: France (main part), Portugal (main part), Spain (main part), Germany, Egypt, Algeria, Northern Africa, India, Malta') come from Gould's 1873 book alone. Each 'not drawn' place matches the article and book lines: 'breeds in southern Europe… from Central Asia […]'; 'populations in Indonesia… four basic calls'; 'Hongdo Island, South Korea'; 'spotted in North […]'; 'included in the list of our accidental visitors'; 'very uncommon visitor […]'. Germany is filled whole for 'the south of Germany', and India is a 'common denizen' in the book and a winter land in the article.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range5",
+    "habits4",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Vocalizations/p2/s6",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "605",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird today, or whether its numbers rise or fall. Read for it: Wikipedia, “Blue rock thrush”, the revision of 27 November 2026: no sentence speaks of either. Wikidata, item Q152144: the status alone. Gould, 1873, vol. 2, the passages held of the bird’s account: none.",
+   "key_sha256": "2bea603ccdabfbdc00617e55e5836547855e7ca501bf4bfef9b2504e0e8a20ae",
+   "note": "No sentence, list, caption or box row of the article names a threat or a rise or fall in numbers; the box gives only 'Least Concern (IUCN 3.1)', and the Hongdo study gives a density, not a trend. Wikidata gives only the P141 status on this, and the Gould passages say nothing of threats or trends ('a common denizen' speaks of abundance, not change)."
+  },
+  {
+   "bird": "Monticola solitarius",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "651",
+   "verdict": "true",
+   "line": "On Hongdo, by the study’s estimate, there were about 8 breeding pairs on one square kilometre. A territory there was about 2.87 hectares on average. Both numbers are for that island.",
+   "key_sha256": "7911e68aab17e55bdc69c9f4ba38a6803476de966d9b7647319f093d4ba3a48c",
+   "note": "The grounds say \"Breeding density was […]\", right after the Hongdo Island study by Choi et al. The line keeps the hedges \"estimated\", \"about\" and \"averaged\", and ties the figures to that island as the passage does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  }
+ ]
+}

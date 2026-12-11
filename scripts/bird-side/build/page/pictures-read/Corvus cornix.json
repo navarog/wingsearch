@@ -1,0 +1,25 @@
+{
+ "bird": "Corvus cornix",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf435",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a crow standing on a shore, seen from the side and facing left. Its head and throat, its wings and its tail are dark, and its back and underside are pale; behind it are the sea with a small boat, a few birds in the air and clouds.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a crow standing on a sandy shore in side view with its head to the left; head, throat, wings and tail are black, the mantle and the underparts are pale, and behind it are the sea with a small boat with a slanting mast at the left, clouds, and several small birds in the air (two at the upper right, others low over the water). Everything the line says can be seen and it says nothing that is not there. It leaves out that the dark throat runs down as a jagged-edged bib onto the upper breast, that the bill and legs are dark, that a low spit of land with a beacon post lies on the horizon at the right, and that pebbles and weed lie in the foreground; the book page prints the name THE HOODED CROW under the figure, where the line says only a crow.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-08",
+   "round": "610"
+  },
+  {
+   "figure": "saunders1899-leaf435",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 245, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints the running head CORVIDAE and the page number 245, and the figure stands in the upper part of the page, above the heading THE HOODED CROW and the text. I searched all four quarters and read no name, initials or monogram: the only letter-like marks are a faint pale A-shaped fleck in the cloud at the left edge and a few short ground strokes below the tail tip and in the weed at the bottom, and none of them reads as lettering. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-08",
+   "round": "610"
+  }
+ ]
+}

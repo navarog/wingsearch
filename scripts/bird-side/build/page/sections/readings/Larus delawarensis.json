@@ -1,0 +1,894 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Larus delawarensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This gull is a well-known sight on the parking lots of North America. Large numbers can regularly be found gathered there.",
+   "key_sha256": "869168cc4438641fc9687bb8c999d4621f9ee2abb97a78660017cb14db16219b",
+   "note": "Grounds: 'a familiar sight […]'. The line keeps 'regularly' and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has adapted well to people: it takes food that they throw away, or even food they leave unwatched.",
+   "key_sha256": "d83ab3aeaa6c17474ffebb605fb38ff902e9ea39f474d94fd339da0cbcd625e6",
+   "note": "Grounds: 'adapted well to […]'. 'Thrown away' and 'unwatched' are plainer words for the same; dropping 'opportunistic' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a crowded beach it is ready to steal food nobody is guarding, so many beach-goers think it a pest.",
+   "key_sha256": "bf56c9f350bcff612a1133d896ec6e529e5a806dca6331b81d73ae6e92d1eb91",
+   "note": "Grounds: 'regarded as a […]'. The line keeps 'many' and the reason.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts it among the commonest species of North America, along the coasts and inland alike.",
+   "key_sha256": "29b2ee62bdd58677ebede7401ffb23a07e39100165859ba03b8c1f4ed9b41e36",
+   "note": "Coues, Key to North American Birds, 1903, a book: 'North America at large, one of the commonest species, both coastwise and in the interior'. The source kind and year are right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No gull of eastern North America is more common.",
+   "key_sha256": "6a1cebec0ad18354f4cc18f206489f7d96326a155648a8c7d0da10880b52606f",
+   "note": "Grounds: 'it is the […]'. 'No gull ... is more common' says the same and keeps the region.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average length: 43–54 cm",
+   "key_sha256": "1e6f4a32d532422b07642e844171ea107856eed61f7cc451f300dd792f7c8415",
+   "note": "Grounds: 'an average length […]'. The number, unit, span and the word 'average' all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 105–117 cm",
+   "key_sha256": "a1285efb5bc203ef97f598f9141578296be17c2cd350abf317d627ce68473327",
+   "note": "Grounds: 'a wingspan that […]'. 'Wings spread' names the wingspan, and the figures match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight: 300–700 g",
+   "key_sha256": "e99a14e15b0218a67009e69f11937c0c972e67b3310ca5df4346fce0ff6d486f",
+   "note": "Grounds: 'Adults weigh from […]'. The line says this of adults, with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its yellow bill is rather short and has a black ring. Head, neck and underside are white, back and wings silver grey, legs yellow; the wingtips are black and bear white “mirrors”.",
+   "key_sha256": "0dc15ace2638b5dc9cfa2cf841d04387dc7780569e3d62afb8515723c31634d9",
+   "note": "Grounds: 'head, neck and […]; back and wings silver grey with […]; legs are yellow'. Every part matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eyes are yellow, rimmed with red. A 1903 book has the iris straw-yellow, the edges of the eyelids red, and the feet greenish-yellow in life.",
+   "key_sha256": "93060ebcf091213de53d9f1df1f36dea992c87c76ebb891618dab3e8dde7f084",
+   "note": "Wikipedia: 'The eyes are […]'. Coues 1903, a book: 'greenish-yellow in life; edges of eyelids red; iris straw-yellow'. All of these match the line.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds near a lake or a river, or near the coast.",
+   "key_sha256": "99f9dbb61e6cec454e46ca79f6074f2a88e5746aef4f813e76624943c20d8425",
+   "note": "The grounds say 'The breeding habitat […]'. The line leaves out the range (Canada, northern United States), which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: in summer it is chiefly an inland bird, nesting on lakes and marshes; at other seasons it ranges along the coasts.",
+   "key_sha256": "d7c8cbdcbaeb4718a51ffe8de5f6da291d34a0fbf241eb7ca7a0e6385242c1cb",
+   "note": "The 1903 Coues book says 'chiefly an inland species, nesting on lakes and marshes; but at other seasons it ranges coastwise'. The hedge 'chiefly' is kept, and the source and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people feed them by hand, the birds flock together: in parks and at docks, marinas and beaches.",
+   "key_sha256": "38c8e3cf4e8973c0e9bc0902206ee402087f75d3eff0cd48f3f4286b2ae9e0e1",
+   "note": "The grounds say 'congregate at beaches […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore: fish, insects, earthworms, rodents, grain and eggs may all be part of its food.",
+   "key_sha256": "c37f0d59e2fb1297c4d3accd6b89ab8da62c24d13aeda50eed7c47f6a355d93a",
+   "note": "The grounds say 'omnivorous; their diet […]'. The line keeps the hedge 'may' and the same six items.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the wing, or picks things up as it walks, wades or swims.",
+   "key_sha256": "cdd40cb3ed8eba0114b1cf4c31fa8a1a11f7e6bbb316ccab6560b9f625140de1",
+   "note": "The grounds say 'forage in flight […]'. The line matches.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also robs other birds of their food, and it often scavenges.",
+   "key_sha256": "63e895485af303a85726ecb730a6901fb93e68e25705a729082362bf3f3905f0",
+   "note": "The grounds say 'steal food from […]'. 'Often' is a fair rendering of 'frequently'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, in a colony, often on an island. More and more of these gulls also nest on flat factory roofs.",
+   "key_sha256": "44c3f6d6960c741eb331dc6efaa13021c4e128ddf3ebeb99d35c381fa5c51f53",
+   "note": "The grounds say 'nest colonially on […]'. The hedge 'often' and the word 'increasingly' are both kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the measure of the eggs as 2.40 × 1.70. It names no unit there.",
+   "key_sha256": "02cfb4585af0b1a7edce2810767a5316e1859ad51ccbbbb6aac65360957838e0",
+   "note": "The 1903 Coues book gives 'Eggs 2–3, usually 3, 2.40 × 1.70' with no unit. The line's figure and its remark that no unit is named are both correct.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Here and there it is pushing out birds that are less aggressive, the common tern for one.",
+   "key_sha256": "6046828343e7e2d0279db341ed5f3986560808aaa09301f2c77611a156f95d67",
+   "note": "The grounds say 'In some areas […]'. 'Here and there' keeps the hedge 'in some areas'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural predators are eagles, hawks and owls, and also foxes, coyotes, dogs, cats, raccoons and rats.",
+   "key_sha256": "d4d2391ba54a720e032e0c802cccf931bff7211f8ecd625cb3e17960463d1cf6",
+   "note": "The grounds list 'rats, foxes, dogs […] ... and owls'. The line gives the same predators and only leaves out the parenthesis about chasing hawks.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book takes the bird south only to Mexico and Cuba. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "c1705f7fe0145ce83202fe187a8cd611aaf0b7f88b97323ba4ae58cffb3470bd",
+   "note": "The book says \"North America at large\" and \"extends S. in winter to Mexico and Cuba\", so Mexico and Cuba are its southern limit. The map grounds list \"Named in the book, not drawn\", which supports the \"About this map\" line.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a native of North America. It breeds over most of Canada; in the United States it breeds in the north.",
+   "key_sha256": "a9d2c3d16b2aa248b5cb5791fce09d5d09e9ffe2ac60fbae6daeef86010b4462",
+   "note": "The grounds say \"native to North America\" and breeding \"across most of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates. Most fly south: they head for the Gulf of Mexico, for northern Mexico, and for the Pacific and the Atlantic coast of the United States.",
+   "key_sha256": "9000c88b7be5c1217dee2a0e8d41127eab78d18c45b959d144ff09d87f82699a",
+   "note": "The grounds say \"They are migratory […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some stay in Canada for the winter, where it is mildest: in the southwest of British Columbia, on the Pacific coast, and in Nova Scotia, on the Atlantic coast.",
+   "key_sha256": "741c3accdea7dd86a7c271c15837197838bcac93040c66db1bcc9706496f6c45",
+   "note": "The grounds say \"some remain in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Europe sees it regularly as a wanderer. In Great Britain and Ireland, where several birds regularly spend the winter, it no longer counts as a rarity, though since about 2010 it has grown rarer again.",
+   "key_sha256": "30eb1e4318a4e5010a913221f20865f9661428e2d4f712377bcf12dc835fc727",
+   "note": "The grounds say \"regular wanderer to […]\" and \"rarer again since […]\". \"Several\" for \"multiple\" is a plain rewording.",
+   "rests_on": [
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1990s, the peak, Great Britain had 77 of them a year on average. The 2010s brought just 16 a year, and 2020–2022 only six a year.",
+   "key_sha256": "5f25e3e5f82cc6b22ff53151b508d17c8e54c3bc760abb73876cf30a6af5a70e",
+   "note": "The grounds say \"peak period ... 1990s with […]\".",
+   "rests_on": [
+    "wp:Vagrancy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the late 1800s people hunted it for its feathers. Its numbers have recovered since.",
+   "key_sha256": "833f6d3b982b3c619793aef3dd809d0581704af40532b208d72db7053881318f",
+   "note": "The grounds say \"In the late […] ... hunted for its plumage\" and \"Its population has […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With the young birds and every population counted in, an estimate of 2006 put the total at 2.55 million birds. In 2018 the estimate was still the same.",
+   "key_sha256": "01e6140d70b40e3d482d9d8124b06fe61b7b2fe460ca8cfe9c6c3e2e67f11da3",
+   "note": "The grounds say \"estimated as 2.55 […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most pairs breeding in the east, about 1990: about 875,000 pairs",
+   "key_sha256": "2542e0268dff1525fb3c50f00235f4e27c38c04f9b925b2d94946fae7590529a",
+   "note": "The grounds say \"reaching a maximum […]\" (eastern North America) \"in around 1990\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average life of one that grows up: 10.9 years",
+   "key_sha256": "96b18f8dbd0b77452f9a85e99681b8213c2fa97b9513287b1c0bd6c02e3052b3",
+   "note": "The grounds say \"The average lifespan […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest on record: 28 years",
+   "key_sha256": "be2d7fa1ea3454248371134a263b4102b4f741882b6521641eb0c201fe917dbd",
+   "note": "The sentence says the oldest on record was \"still alive at […]\" in 2021. The figure, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hawks are among the birds that hunt this gull. Yet ring-billed gulls have been seen chasing hawks, in pairs.",
+   "key_sha256": "fa942e38d357897b8a30170eeb68c95f9612d4729b2ff75507a6a6d5a2e2bb57",
+   "note": "The ground lists hawks among the \"natural predators\" and adds \"they have been […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young ring-billed gull is largely brown. It needs three years to get its breeding plumage, and its look changes with every autumn moult.",
+   "key_sha256": "e807fc48d5afc1a2df63c53d3ed704c1674efce81168f033f82b81e5d26b15a2",
+   "note": "The ground has \"largely brown juvenile plumage\", \"takes three years […]\" and \"appearance changing with […]\". Autumn is a plain word for fall.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Year after year it tends to stay true to its nesting place, if not to its mate.",
+   "key_sha256": "2c0a5c236337cc75397f0f17f9ca4558eb13f9f6b2fd80775d2044e9499f5fe6",
+   "note": "The ground says \"tends to be […]\", and the hedge \"tends\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second half of its scientific name, delawarensis, points to the Delaware River.",
+   "key_sha256": "1058cffc3805571ff6b8a2fe27ebd5d9be0cf0ada43ad548ba09070c05c3a19b",
+   "note": "The ground says \"The specific delawarensis […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts the word into English as “Of Delaware”.",
+   "key_sha256": "2890ced559a1aa4851c2ac736ba97a1e5c41bd4352b1ad1aacfbc11518f7168e",
+   "note": "Coues, Key to North American Birds, 1903, gives \"L. delawaren'sis. (Of Delaware.)\", which matches the book and year the line names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first half, Larus, is Latin. The word seems to have meant a gull, or some other big seabird.",
+   "key_sha256": "e21ec6bf79077ff85d2d7300241020ccb8a60a7627ba918040a1e9f8b5acd072",
+   "note": "The ground says \"from Latin Larus […]\", and the hedge \"appears\" is kept as \"seems\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it a second English name as well: the Common American Gull.",
+   "key_sha256": "31cbf23a34e8896045f42795b680766e5740c9bce375b2dc1483f1a16c147b80",
+   "note": "The 1903 Coues entry lists \"Ring-billed Gull. Common American Gull.\" as names for the bird.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a rat for “rodents”. The three words are Wikipedia’s.",
+   "key_sha256": "14e292d80302c395cc70586dbc2291ef2340814ff5a43ba671a10fc394a859ec",
+   "note": "The pictures under \"insects\" and \"rodents\" are a beetle and a rat, both judged stand-ins. The three words insects, grain and rodents all come from the Wikipedia diet sentence.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds in some of the U. S.”, and the map does not draw it: “some of” the land, and the book names no State; the United States stay filled as a part of North America, under “Lives”.",
+   "key_sha256": "037d4bd045bf60fe6b28e0920753aa46df5bb89a2952b0773c503b738d8e8968",
+   "note": "The book says \"breeds in some of the U. S.\" and names no State, so no breeding fill is carried. Its \"North America at large\" supports keeping the United States filled under Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to far north”, and the map does not draw it: a direction: the book says how far north the bird breeds and names no land.",
+   "key_sha256": "f2930691f892083b43ef5845cecb6c7a20f2c20cab8a2b9d6e9ae55a426a4f39",
+   "note": "The book says \"breeds ... mainly in British America, to far north\". \"To far north\" is a direction naming no land, so not drawing it is right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extends S. in winter to Mexico and Cuba”, and the map does not draw it: a limit (“extends S. … to”): the book says how far south the bird goes in winter; the two lands are ends of the range, not places of their own.",
+   "key_sha256": "4fcf75c5ebc916e73bffd97cd40748674d74fd84493724a13eee0660837ef266",
+   "note": "\"Extends S. in winter to Mexico and Cuba\" is worded as a southern limit of the winter range, so leaving both lands undrawn as places of their own fits the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; a sentence of Wikipedia’s adds Mexico as a winter land, though it names only the north of Mexico. The United States, where the bird both breeds and winters, are shown only as a part of North America. Cuba, British Columbia and Nova Scotia are not marked as winter lands. Western Europe, Ireland and Great Britain, which wanderers reach, are not filled.",
+   "key_sha256": "b8d45931c1905c5064687c55d3bcf6d04ac9abeddd8daf2846a432be16ebcdbe",
+   "note": "The map rule shows Lives: North America, Breeds: Canada, Winters: Mexico, and the picture covers only North America. Wikipedia says \"wintering mainly in […]\", the bird breeds in the northern US, and some winter in southwest British […] Nova Scotia. Western Europe, Ireland and Great Britain are reached by wanderers. Each claim of the note matches these grounds.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest was seen in Cleveland in 2021, and was still alive then.",
+   "key_sha256": "24721a24b1672edb3b9feab1a5234f33f8e5d303abe1eeb426ac5be9b28b56f0",
+   "note": "Grounds: \"The oldest ring […].\" The row beside the note keeps \"on record\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b39a59f32cd3957bbba1e0415a900274405c747305e05250e2db60ec0e678d1",
+   "note": "\"North America at large\" names the area North America and says the bird is found throughout it, so filling it whole under Lives fits the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “mainly in British America”. The legend’s word rests on: “breeds in some of the U. S. but mainly in British America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31732b6973537d4433edcafa0bf27c8b5074d2217d61ca51c705d2d278dde1a1",
+   "note": "\"British America\" is an older name for the land that is now Canada, and the book says the bird \"breeds ... mainly in British America\", which supports Breeds. The book may mean only part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f4c06958245376f45ab10c13a5bb742ef1f72fae80d44db5aa31e61c482d58fa",
+   "note": "Wikipedia says \"wintering mainly in […]\". Northern Mexico is a part of Mexico where the bird winters, and by the page's clause a part fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The gull of the parking lot",
+   "key_sha256": "94d0d54670cce7ecd19b75771f5dab49d34589c3669259e953b7a810942f6f8d",
+   "note": "The grounds say it \"is a familiar […]\". The title rests on this, though no ground says the bird is known by that name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "range3",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its length",
+   "key_sha256": "5d167a83693e17b5fa87c21a0aa963c4cea205ef8f56c036553a59debf866eb1",
+   "note": "The sentence gives \"an average length […]\", but the row name \"Its length\" drops \"average\" and may claim more than the source's figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d5583046ca84892e2ce08bb28267ce0388a4630c13ae193acc5a76006e90867d",
+   "note": "The sentence says \"a wingspan that […]\", and \"Its wings, spread\" names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "6641c4c0c5ab37b3ec4338e20a9f3ec42818393d6c2f03a41116d17870f72400",
+   "note": "Wikidata gives mass 566 gram with sex 'male organism' and role 'adult weight', which is what 'a grown male, on Wikidata' says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "79ab87985a3e22502321e42698f406017398e61291ef6ff14d20b543b01bd5e2",
+   "note": "Wikidata gives mass 471 gram with sex 'female organism' and role 'adult weight', which matches 'a grown female, on Wikidata'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6f48116a1b71272c0ff71080cdeb3affcd227bcc7e221656374641f5ae2ff80e",
+   "note": "The part holds length, wingspan, weights and the colours of bill, plumage, eyes and feet, so 'Size and look' claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "112cf66bc297ddaf9dae3b0b3aa6fd9bbccbcf99afba88467d769829055e7240",
+   "note": "Coues gives 'Eggs 2–3, usually 3', the number of eggs laid, which the title 'Eggs in a clutch' names fairly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of a 1903 book.",
+   "key_sha256": "524645f37f5155478506dd8716777397db74f31a585147cf9bdb49eb2d6cc707",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, so 'a 1903 book' names the right kind of source and the right year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A slow decline followed, largely because the gulls were kept, on purpose, from feeding at landfill sites.",
+   "key_sha256": "11e2f0ecf8c9a6ff9653bff1776fa2ef725775256857f727d2d798883a1796f5",
+   "note": "The source says 'a deliberate policy […]'. 'Kept … from feeding' reads as stopping them altogether, which is more than reducing their access.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "afee29a93d0b3256e7581a998369ae430952125ec1253559b067100cf53b0019",
+   "note": "The part holds the Red List status, the past hunting, the population figures, the average lifespan of 10.9 years and the oldest record of 28 years, all of which the title covers.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its average length",
+   "key_sha256": "336776f3c3b0f6570bc2a69800c6c4445ac2bb59f4f098a973aae5c90902402b",
+   "note": "The sentence says \"having an average […]\", so \"Its average length\" fits the figure 43–54 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A slow decline followed, largely because their access to landfill sites as feeding places was cut down on purpose.",
+   "key_sha256": "a4c1293189a6f1271b28017faec7ab164468da6c6f149f5794f9b98df0a99a19",
+   "note": "The sentence says \"with a slow […]\". The line keeps \"largely\", and \"cut down on purpose\" is a plain rendering of the deliberate policy to reduce.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a rat for “rodents”. The words are Wikipedia’s.",
+   "key_sha256": "32d6eda62230f6fdec991edc17f31bde66c5b3201778d35faa7ba866089fc1fa",
+   "note": "Wikipedia's words are \"their diet may […], … and rodents\". The pictures under \"insects\" and \"rodents\" are a beetle (a scarab) and a rat, each a stand-in for the wider word, which is what the line says.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1903; a sentence of Wikipedia’s adds Mexico for winter, naming only its north. The United States, where the bird breeds in the north and also winters, are shown only as part of North America. Cuba, Nova Scotia and British Columbia (the article names its southwest) are not marked as winter lands. Western Europe, Ireland and Great Britain, which wanderers reach, are not filled.",
+   "key_sha256": "050871d9ae2a96eca26c005bcd22a248421f00f4b78cc7060f7f9ceb3cae2184",
+   "note": "The 1903 book (Coues) already names Mexico for winter: \"extends S. in winter to Mexico and Cuba\". Saying a Wikipedia sentence \"adds Mexico for winter\" misplaces where Mexico comes from; Wikipedia only narrows it to \"northern Mexico\". The rest holds: the US \"winters mainly in the […] breeds in the north; British Columbia, Nova Scotia, Cuba and Europe are not filled.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "That bird was alive when seen, in Cleveland in 2021.",
+   "key_sha256": "6e91a2b46c796767a6e54cb2f0963c1d90c2f7c5643f701d40af61a2fff422cf",
+   "note": "The grounds say the oldest on record \"was […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Larus delawarensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a 1903 book. Mexico is marked for winter by a sentence of Wikipedia’s that names only its north. The United States, where the bird breeds in the north and also winters, are shown only as part of North America. Cuba, Nova Scotia and British Columbia (named for its southwest) are not marked as winter lands. Western Europe, Ireland and Great Britain, which wanderers reach, are not filled.",
+   "key_sha256": "bde501af1d956608c3a2f4df1d7f39a0a6f4179329a2eb5364dfbdbdee66c3e7",
+   "note": "The map legend shows Lives: North America, Breeds: Canada, Winters: Mexico, and lists the book's 'extends S. in winter to Mexico and Cuba' as not drawn. Mexico's winter fill thus rests on Wikipedia's 'wintering mainly in […]', which names only its north. The rest is borne out by the grounds: the US 'breeding in… the northern Contiguous […]'; Cuba, southwest British Columbia and Nova Scotia are not filled as winter lands; and western Europe, Ireland and Great Britain are not filled, the article calling the bird 'a regular wanderer […]'.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "range3",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p1/s2"
+   ]
+  }
+ ]
+}

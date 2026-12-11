@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading line in capitals with hyphen, comma and full stop as given. The Latin name is set in small capitals (large M on 'Mergus' only) with 'Linn.' in italics; type style only. A handwritten pencil cross stands before 'Mergus'; it is not print.",
+   "words": "BUFF-BREASTED MERGANSER, OR GOOSANDER. Mergus merganser, Linn."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This species may be said to be a constant resident with us, as many individuals breed in the interior of the states of New York, Massachusetts, and Maine. When I first resided in Kentucky, some bred there also, although at the present day none pass the summer in that country. In the latter part of autumn, in winter, and in early spring, they are found in all parts of the Union; in Texas I procured some in April, 1837, and in the beginning of May saw a considerable flock in Galveston Bay."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'Bachman' is set in small capitals with a large B; type style only.",
+   "words": "On the Mississippi, the Ohio, and their tributaries, Goosanders are found during the coldest weather; and when the larger streams are covered with ice, they betake themselves to such smaller creeks as have very rapid currents or cascades, about which they feed. But there are parts of our southern coast, where they are exceedingly rare, such as South Carolina, where my friend Dr. Bachman has never seen one, and the Floridas, in which none occurred to me during my rambles there."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'MacCulloch' and 'Richardson' are set in small capitals (large M, C and R); type style only. The last letter of 'Red-breasted' is a little broken (its bowl stands slightly apart from its stem) but reads as 'd'. A speck stands over the 'o' of 'found' in the last line; it looks like dirt. 'numbers' is divided at the line end.",
+   "words": "I have been assured by Professor MacCulloch of Pictou that it now and then breeds in Nova Scotia. Yet I found none in Labrador or Newfoundland, where the Red-breasted species was breeding in great numbers. Dr. Richardson found it in abundance in the Fur Countries."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Like the Grebes it has the power of sinking backwards, and it dives expertly, remaining occasionally several minutes beneath the surface. It usually swims and dives against the current, and close by the shores, extricating itself from floating ice by passing under it. Its voracity is great, so that it consumes an extraordinary quantity of fish. I have found fishes in its stomach seven inches in length, and of smaller kinds so many as to weigh more than half a pound. Digestion takes place with great rapidity, insomuch that some which I have fed in captivity devoured more than two dozen of fishes about four inches in length, four times daily, and yet always seemed to be desirous of more."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "When rising from the water, whatever number may be in the flock, they all start together, paddle off with their feet and wings, stretching out their necks, and thus run as it were on the water to the distance of twenty or thirty yards with great velocity, extending in a front, or following each other in a line, according to the extent of the space before them."
+  },
+  "food6-1": {
+   "same": true,
+   "words": "The food of the Goosander consists chiefly of fish, but also of bivalve shells, snails, leeches, aquatic lizards, crays, and frogs."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The islands on which the Goosander is wont to breed are mostly small, as if selected for the purpose of allowing the sitting bird to get soon to the water in case of danger. The nest is very large, at times raised seven or eight inches on the top of a bed of all the dead weeds which the bird can gather in the neighbourhood. Properly speaking, the real nest, however, is not larger than that of the Dusky Duck, and is rather neatly formed externally of fibrous roots, and lined round the edges with the down of the bird."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "The interior is about seven and a half inches in diameter, and four inches in depth. There are seldom more than seven or eight eggs, which measure two inches and seven-eighths in length, by two inches in breadth, are of an elliptical form, being nearly equally rounded at both ends, smooth, and of a uniform dull cream-colour."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "The young are led to the water in a few hours after they are hatched, and are covered with fur-like hair, of a reddish-brown colour about the head and neck, the body lightish grey. They are excellent divers, and run on the surface with surprising velocity; but they are not able to fly for nearly two months, when, being fat, they are easily fatigued if closely pursued, and on such occasions will often betake themselves to the shore, lie down, and even allow you to lay hold of them."
+  },
+  "nest16-1": {
+   "same": true,
+   "words": "Many writers have said that this bird breeds in the hollows of trees, or on their branches; but of the various nests which I have found, not one occurred in such situations; and the Hooded Merganser is the only species of this genus which I have observed nestling in an elevated place."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The notes of the Goosander are harsh, consisting of hoarse croaks, seldom uttered unless the bird be suddenly startled, or when courting. The females are usually silent, but when with their young brood, and pursued, they emit the same guttural sounds as the males."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length to end of tail 27 inches"
+  },
+  "number3-1": {
+   "same": true,
+   "note": "This picture shows the same line as number1-1.",
+   "words": "Length to end of tail 27 inches"
+  },
+  "number3-2": {
+   "same": true,
+   "note": "The words given stand between a semicolon before and a semicolon after; neither is compared.",
+   "words": "extent of wings 36"
+  },
+  "size11-1": {
+   "same": true,
+   "note": "'Female.' stands on a line of its own above the paragraph.",
+   "words": "Female. The female is much smaller. The bill, eyes, and feet are coloured as in the male, but the ridge of the bill is black, and the nail whitish; the longitudinal crest is much more elongated, being composed of linear feathers, some of them fully two inches and a half long. Head and upper part of neck brownish-red; throat white; all the upper parts, with the sides of the body and rump deep ash-grey, the feathers paler at the margin."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Phoenicurus ochruros",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "tiny crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: pointed head with a round eye, long feelers sweeping back, ringed tail segments, small legs, tail fan (could also be: a crayfish or small lobster (but no big claws are drawn); shrimp is likelier)",
+   "verdict": "fits",
+   "note": "A shrimp is a plain, familiar example of the group of crustaceans, though the picture cannot show that they are tiny.",
+   "round": "9a-1"
+  }
+ ]
+}

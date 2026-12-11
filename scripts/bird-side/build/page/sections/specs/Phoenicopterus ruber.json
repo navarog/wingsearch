@@ -1,0 +1,903 @@
+{
+ "bird": "Phoenicopterus ruber",
+ "slug": "american-flamingo",
+ "name": "American Flamingo",
+ "sources": {
+  "wikipedia": "American_flamingo",
+  "wikidata": "Q208004"
+ },
+ "why": [
+  "The lead is the stance on one leg: the article counts it among the bird’s most distinctive traits and gives a whole paragraph to what it may be for. A child knows a flamingo by that pose. The page has no picture, so the lead is three plain lines and Size opens with figures.",
+  "Where the sources give numbers they are drawn: male against female weight, and a Florida flock of 1902 against the largest seen since. Florida’s story fills Conservation, because the article tells the bird’s loss and return there at length and names no threat elsewhere. Habitat was cut to one line and stands with Range under “Where it lives”. The map is filled from the 1903 book and from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "On one leg",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This flamingo tends to stand on just one leg. Few things about it are as distinctive.",
+      "on": [
+       "wp:Thermoregulation/p4/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Why is not finally settled, but strong evidence says the pose helps it control its body heat.",
+      "on": [
+       "wp:Thermoregulation/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Like most birds, it loses the most heat through legs and feet. A leg held up against the underside of the body leaves less surface for heat to escape by.",
+      "on": [
+       "wp:Thermoregulation/p4/s3",
+       "wp:Thermoregulation/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Around mid-day, when it is hotter, flamingos have been seen on both legs.",
+      "on": [
+       "wp:Thermoregulation/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "120–145",
+        "unit": "cm",
+        "as": "120 to 145 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "span-book",
+         "word": "size2",
+         "from": "extent 5 feet or more",
+         "to": "extent 5 feet or more"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "wt-m",
+         "fig": "2.8",
+         "unit": "kg",
+         "as": "an average of 2.8 kg",
+         "on": [
+          "wp:Description/p2/s3"
+         ],
+         "others": [
+          {
+           "id": "wt-m-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "fig": "2.2",
+         "unit": "kg",
+         "as": "average 2.2 kg",
+         "on": [
+          "wp:Description/p2/s3"
+         ],
+         "others": [
+          {
+           "id": "wt-f-wd",
+           "wd": "P2067:3"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of its feathers are pink. The coverts of the wing are red, its flight feathers black. The pink-and-white bill has a large black tip; the legs are all pink.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6",
+       "wp:Description/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book: stature nearly 5 feet, weight 6 or 8 pounds; the female like the male in colour, but smaller.",
+      "on": [
+       "size1",
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Adaptations/p1/s6",
+        "from": "small crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Adaptations/p1/s6",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The icon called “shrimp” stands for “small crustaceans”. “Small crustaceans” and “seeds” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It also eats algae, diatoms, small fish, some worms, molluscs, insects with their larvae, widgeon grass and decaying leaves.",
+      "on": [
+       "wp:Adaptations/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It wades on long legs and stirs the bottom with its big webbed feet, so that its food comes up.",
+      "on": [
+       "wp:Adaptations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Lamellae in its downward-hooked bill filter food of different sizes out of the water.",
+      "on": [
+       "wp:Adaptations/p1/s3",
+       "wp:Adaptations/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "While it feeds, its head may stay under water a long time, and it has to hold its breath.",
+      "on": [
+       "wp:Adaptations/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single chalky-white egg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–32",
+        "unit": "days",
+        "as": "28 to 32 days",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Most turns at the nest last",
+       "stat": {
+        "id": "turn",
+        "fig": "21–60",
+        "unit": "hours",
+        "as": "21–60 hours",
+        "on": [
+         "wp:Mating_and_bonding_behaviors/p4/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1903 book: the nest is mud, scraped up into a cone without its point, about 18 or 20 inches or less across at the base and from a few inches to over a foot high.",
+      "on": [
+       "size4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Mended with fresh mud, old nests may grow to over two feet high.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Laid between May and August, the one chalky-white egg rests on a mound of mud. Both parents take turns on it, in equal shares.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Mating_and_bonding_behaviors/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "grow1",
+      "say": "Chicks leave the nest at 7 to 11 days old and gather in crèches. This species’ life expectancy is 40 years, among the longest of any bird.",
+      "on": [
+       "wp:Mating_and_bonding_behaviors/p5/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a honking, like a goose’s.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A 1903 book: a hoarse, guttural cry of one syllable, given the instant the bird is alarmed.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "Courtship, much studied in captive birds: males usually begin it, but females are in control. A pair walks in step, heads held high; in livelier courtship the two hurry along with heads lowered, as if feeding.",
+      "on": [
+       "wp:Mating_and_bonding_behaviors/p1/s1",
+       "wp:Mating_and_bonding_behaviors/p2/s1",
+       "wp:Mating_and_bonding_behaviors/p2/s4",
+       "wp:Mating_and_bonding_behaviors/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "night1",
+      "say": "In the dark hours flamingos tend to tuck the head under a wing, which saves body heat.",
+      "on": [
+       "wp:Thermoregulation/p3/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "BHS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Bahamas",
+       "to": "Bahamas"
+      }
+     },
+     {
+      "area": "US-FL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Florida",
+       "to": "Florida"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Gulf Coast",
+       "to": "Gulf Coast"
+      },
+      "why": "a coast, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "and southward",
+       "to": "and southward"
+      },
+      "why": "a direction; the book names no land for it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "said to have been N. to S. Carolina",
+       "to": "said to have been N. to S. Carolina"
+      },
+      "why": "a limit (“N. to”), which the book gives only as a report (“said to have been”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Bahamas and Florida are each filled whole. The book’s Gulf Coast, its “and southward” and its report from South Carolina are not drawn.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CUB",
+      "JAM",
+      "TTO"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Trinidad and Tobago",
+      "to": "Jamaica"
+     }
+    },
+    {
+     "area": "DOM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "the Dominican Republic"
+     }
+    },
+    {
+     "area": "HTI",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Haiti"
+     }
+    },
+    {
+     "area": "su-ECG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Galápagos Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Bahamas and Florida are filled from a 1903 book; in Florida the bird is now an uncommon visitor. Marked Wikipedia: islands where the article has it breeding. Colombia, Venezuela, Brazil and Mexico are not filled: the sentence names only a coast or the north of each; nor is the rest of the United States, where a storm carried flamingos in 2023.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng3",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other flamingo lives naturally in North America. This one breeds on islands of the West Indies, among them Cuba, Jamaica, Hispaniola and Trinidad and Tobago; on the northern shore of Mexico’s Yucatán Peninsula; and in South America on the coasts of Venezuela and Colombia, in northern Brazil and on the Galápagos.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes salty lagoons, mudflats and lakes that are shallow and brackish, on the coast or inland.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It once bred in the south of Florida too. Today it is an uncommon visitor to Florida, with a few small groups that may stay all year.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Howe’s report of 1902, the last to tell of a big flock",
+        "stat": {
+         "id": "flock-1902",
+         "fig": "500–1,000",
+         "unit": "birds",
+         "as": "over 500 to 1,000 flamingos",
+         "on": [
+          "wp:In_Florida/p2/s4"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Florida’s largest since, in 2014",
+        "other": true,
+        "stat": {
+         "id": "flock-2014",
+         "fig": "147",
+         "unit": "birds",
+         "as": "over 147 flamingos",
+         "on": [
+          "wp:In_Florida/p4/s6"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the 1800s naturalists saw flocks of up to a thousand in Florida. Many of their reports tell of heavy hunting; around 1900 the numbers collapsed.",
+      "on": [
+       "wp:In_Florida/p2/s1",
+       "wp:In_Florida/p2/s2",
+       "wp:In_Florida/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Later, most flamingos seen in Florida were taken for escaped captives. A study of 2018 found that they are probably wild, and that some live there all year.",
+      "on": [
+       "wp:In_Florida/p4/s2",
+       "wp:In_Florida/p5/s1",
+       "wp:In_Florida/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Stretched out, a flamingo’s windpipe would be longer than its whole body. It has 330 rings of cartilage.",
+      "on": [
+       "wp:Respiratory_system/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It mostly drinks salt water. A salt gland in its bill gets rid of the extra salt through the nostrils.",
+      "on": [
+       "wp:Osmoregulation/p2/s1",
+       "wp:Osmoregulation/p2/s3",
+       "wp:Osmoregulation/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A hurricane of 2023, Idalia, carried flamingos in large numbers over the east of the United States. Probably they were flying from the Yucatán Peninsula to Cuba when it caught them.",
+      "on": [
+       "wp:In_Florida/p6/s1",
+       "wp:In_Florida/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Linnaeus described it in 1758 as Phoenicopterus ruber, the name it still bears: Latin for “flamingo” and “red”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is also called the Caribbean flamingo, though it lives on the Galápagos Islands too. An earlier name, for its pink feathers, was rosy flamingo.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book calls it the American Red Flamingo.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The greater flamingo of the Old World used to be counted as a subspecies of this bird.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Sometimes three or four birds share one nest. In a trio of two males and a female, the lower-ranking male often does most of the sitting and of the chick care.",
+   "on": [
+    "wp:Mating_and_bonding_behaviors/p3/s4",
+    "wp:Mating_and_bonding_behaviors/p4/s3"
+   ],
+   "why": "needs rank among birds explained; three fun facts stand already"
+  },
+  {
+   "say": "A pair usually keeps together for choosing the nest site, sitting on the egg and raising the young.",
+   "on": [
+    "wp:Mating_and_bonding_behaviors/p1/s2"
+   ],
+   "why": "the other half of its sentence is not for a child of ten, and half a sentence would say too much"
+  },
+  {
+   "say": "Florida’s tie to the flamingo likely goes back to a hotel of the 1920s in Miami Beach that was named after the bird.",
+   "on": [
+    "wp:In_Florida/p1/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "A young flamingo found abandoned in Key West was given a radio tag; it stayed in Florida Bay the whole year, among other flamingos.",
+   "on": [
+    "wp:In_Florida/p5/s3"
+   ],
+   "why": "one bird’s story; Conservation has four tiles already"
+  },
+  {
+   "say": "The flamingos of the Galápagos are smaller than those of the Caribbean and lay smaller eggs; some authors count them as a subspecies of their own.",
+   "on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "one population; the page ran long"
+  },
+  {
+   "say": "It is known to swallow mud as well, for the tiny living things in it.",
+   "on": [
+    "wp:Adaptations/p1/s7"
+   ],
+   "why": "Food has four tiles already"
+  },
+  {
+   "say": "When it is hot it lets its body warm to between 40 and 42 degrees, which saves water; it also pants.",
+   "on": [
+    "wp:Thermoregulation/p3/s5",
+    "wp:Thermoregulation/p3/s10"
+   ],
+   "why": "the generator’s list of units has no degree of temperature, so the figure cannot be drawn; as a line it was cut for length"
+  },
+  {
+   "say": "Blood vessels in its legs and feet run side by side in opposite directions, so that little heat is lost while it wades in cold water.",
+   "on": [
+    "wp:Organization_of_circulatory_system/p1/s12",
+    "wp:Organization_of_circulatory_system/p1/s13",
+    "wp:Organization_of_circulatory_system/p1/s14"
+   ],
+   "why": "hard to say plainly from the article’s words; the lead already tells how the legs lose heat"
+  },
+  {
+   "say": "Parents feed a chick less and less until it is about 105 days old; once chicks are off the nest they are fed mainly at night.",
+   "on": [
+    "wp:Mating_and_bonding_behaviors/p5/s1",
+    "wp:Mating_and_bonding_behaviors/p5/s3"
+   ],
+   "why": "the page ran long; Nesting keeps the day the chicks leave"
+  },
+  {
+   "say": "Hurricanes have driven flocks north before; rare sightings came from Virginia, Pennsylvania, Ohio, New York and Kentucky.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "the fun fact on the storm of 2023 tells the same with a year"
+  },
+  {
+   "say": "It is a vagrant on Puerto Rico, Anguilla and Barbados and in Honduras.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "a list of lands the bird only strays to; none is filled on the map"
+  },
+  {
+   "say": "A 1903 book finds the birds generally fat, but their flesh rank, oily and unfit to be eaten.",
+   "on": [
+    "food1"
+   ],
+   "why": "about the table of 1903, not about the bird"
+  },
+  {
+   "say": "A 1903 book measures its length at about 4 feet and its wing at 16.00 inches.",
+   "on": [
+    "number1",
+    "number3"
+   ],
+   "why": "the article’s standing height is shown, and a length from bill to tail beside it would confuse; the book’s stature and extent are told"
+  },
+  {
+   "say": "Linnaeus drew on Mark Catesby, who had described and pictured the flamingo of the Bahamas around 1730.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names has three tiles already"
+  },
+  {
+   "say": "A 1903 book says a colony comes back to the same spot to breed year after year, and that an old nest is probably taken by other birds of the colony than its builders.",
+   "on": [
+    "size4"
+   ],
+   "why": "the line on the nest is long already"
+  },
+  {
+   "say": "From far off, an untrained eye can take a roseate spoonbill for it.",
+   "on": [
+    "wp:In_Florida/p4/s3"
+   ],
+   "why": "a side note in the Florida story"
+  },
+  {
+   "say": "At night flamingos may also shiver to make heat.",
+   "on": [
+    "wp:Thermoregulation/p3/s12"
+   ],
+   "why": "the page ran long; the tucked head is the better picture"
+  },
+  {
+   "say": "No flamingo of the Americas is larger, though on average it is smaller than the greater flamingo.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "built once and cut for length; the height and the weights say how big it is"
+  },
+  {
+   "say": "Where it settles hangs on warmth, the depth of the water, food, how easily a place is reached and the plants where it feeds; when food or temperature fails it, it moves on.",
+   "on": [
+    "wp:Adaptations/p1/s9",
+    "wp:Adaptations/p1/s10"
+   ],
+   "why": "built once and cut for length, and Habitat with it: the one line left stands under “Where it lives”"
+  },
+  {
+   "say": "A 1903 book: shallow bays of salt water and lagoons of salt or brackish water are at once its feeding grounds and its nesting places.",
+   "on": [
+    "food1"
+   ],
+   "why": "says what the article’s line on its waters says; cut for length"
+  },
+  {
+   "say": "A 1903 book: it gets its food by scooping up and sifting the very soft, sticky ooze of the bottom.",
+   "on": [
+    "food1"
+   ],
+   "why": "cut for length; the lines on the feet and on the bill tell the same of today"
+  },
+  {
+   "say": "Pairs that have long been together seldom court; they often eat, sleep and stand close to each other.",
+   "on": [
+    "wp:Mating_and_bonding_behaviors/p2/s8",
+    "wp:Mating_and_bonding_behaviors/p2/s9"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "It travels only short distances, to find enough food or because its home has been disturbed: high water, for one, makes wading hard.",
+   "on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "It may be ready to breed at 3 to 6 years, but usually does not before it is 6.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "cut for length; the life expectancy is the better figure for a child"
+  },
+  {
+   "say": "The parents mostly change places on the egg late in the afternoon or early in the morning.",
+   "on": [
+    "wp:Mating_and_bonding_behaviors/p4/s9"
+   ],
+   "why": "cut for length; the figure of the turns stands"
+  },
+  {
+   "say": "After 1902 only a few birds at a time were seen in Florida for many decades, and the 1940s have no record at all.",
+   "on": [
+    "wp:In_Florida/p2/s5",
+    "wp:In_Florida/p4/s1"
+   ],
+   "why": "cut for length; the ruler shows the flock of 1902 and the largest since"
+  },
+  {
+   "say": "As flamingos recover around the Caribbean, the study of 2018 says, more may come and settle Florida again.",
+   "on": [
+    "wp:In_Florida/p5/s4"
+   ],
+   "why": "a forecast; cut for length"
+  },
+  {
+   "say": "To make up for so long a windpipe, flamingos usually take deep, slow breaths.",
+   "on": [
+    "wp:Respiratory_system/p3/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Molecular studies show that this bird and the greater flamingo are each the other’s nearest relative.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "cut for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the stance on one leg is taken as what the bird is known for, on the article’s own word that it is among the most distinctive traits. The pink colour stands under Size and look; the article does not say where the colour comes from.",
+  "The weight: Wikipedia gives averages, 2.8 kg for males and 2.2 kg for females. Wikidata has 3.579 kg (male) and 2.525 kg (female), each marked “adult weight”, from a paper on body sizes; they are higher and stand behind the “i” of each row as another source. The 1903 book says 6 or 8 pounds, about 2.7 to 3.6 kg, which spans both; it is told in a small line.",
+  "The wingspan: the article gives none in its sentences. Wikidata’s 1.53 m is shown and named as Wikidata’s; the 1903 book’s “extent 5 feet or more” (5 feet is 152.4 cm) stands under it in the book’s own words, and the card prints 153 cm. The three agree.",
+  "The height: the article’s 120 to 145 cm is how tall the bird stands. The 1903 book’s “stature nearly 5 feet” (about 150 cm) lies a little above it and is told in a small line; the book’s length of about 4 feet is another measure and is among the candidates.",
+  "The clutch: the article says a single egg; Wikidata’s “litter size” of 1 agrees and is not shown twice. The 1903 book speaks of “the eggs” of the nests in the plural and gives no number.",
+  "The turns at the nest: the article’s sentence says most spells of attendance last 21–60 hours; “most” is no hedge the generator knows, so it stands in the name over the figure.",
+  "The breeding age: the hedge “usually” stands far before the figure of 6 years in its sentence, so it could not be drawn; as a line it was cut for length and is among the candidates.",
+  "Habitat has no part of its own: after the cuts for length one line of the article was left, and it stands under “Where it lives”.",
+  "Lamellae: the page keeps the article’s word and does not explain it; its sources do not.",
+  "The windpipe and the salt gland: the article says both of flamingos in general, in this bird’s own article. The fun facts say “a flamingo’s” and “it” as the sentences do.",
+  "Courtship: the article says it was studied in captivity; the line says so first.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no part on conservation and names no Red List status. Two of its sentences use a status word: one on the bird’s loss from Florida by 1900, one on a 2018 study that asked for protection in the United States; neither is a listing, and both are named in status_read.",
+  "The map, the book’s fills: the Bahamas and Florida as “Lives”, each for its name in the 1903 book. Florida is filled although the article has the bird largely gone from it by 1900: the book says the bird is there, the article has it there again today as a visitor that is not common, with some small groups that may be resident, and the line under the map says so. Not drawn from the book: the Gulf Coast (no area of that name), “and southward” (a direction) and the report north to South Carolina (a limit, and hearsay).",
+  "The map, the places from Wikipedia: Cuba, Jamaica, Haiti, the Dominican Republic, and Trinidad and Tobago as “Breeds” for the one stretch of the sentence that names them one after the other (clause “named”); the Galápagos Islands as “Breeds”, as the part of Ecuador that the sentence names and the set has. The Bahamas, named in the same sentence as a breeding land, keep the book’s “Lives”: a sentence does not paint over a book’s fill.",
+  "The map, the Galápagos: its flamingos differ in their genes from those of the Caribbean and live far from them. The islands are filled all the same: the sentence names them outright, first among the breeding places, and the area is the islands alone, so nothing is filled for a small flock elsewhere in a land.",
+  "The map, the mainland: Colombia, Venezuela, Brazil and Mexico are not filled. The sentence names only the coast of the first two, the north of Brazil and one shore of one peninsula of Mexico; the set has none of these parts (its state called Yucatán is not the peninsula). By the ruling of 7 Dec 2026 on a land of which only a part is named, a land may be left unfilled where the part is small beside it; the page does so for all four alike and says it under the map. The map therefore shows less than the lines under it.",
+  "The map, left out for the count of areas: the Turks and Caicos, and the Virgin Islands, stand in the same sentence as breeding lands. They are not filled and no line of the page names them; the guide asks for about six areas from sentences, and the six filled are the larger lands.",
+  "The map, strays: Puerto Rico, Anguilla, Barbados and Honduras (vagrant) and the states that storms have carried birds to are not filled; of these the page names only the United States, in the fun fact on the storm of 2023, and the line under the map says the rest of that land is not filled.",
+  "Food pictures: a shrimp for “small crustaceans” is a new pair for the reader of pictures; grain under “seeds” was held before. The build has no picture of a mollusc, a fish or algae; they are said in a line. The line under the pictures was worded three times: while the shrimp is unread, a second reader would not take “a shrimp stands for …” (nothing showed that the picture is seen as a shrimp), and then doubted which words “both” meant. It now names the icon by the name its maker gave it. Should the reader of pictures find that the shrimp does not fit, the picture and the line go and the food is said in a line.",
+  "The line under the map was read false once: its first form could be taken to call the bird an uncommon visitor in the Bahamas too. It now says so of Florida alone.",
+  "The life expectancy: a first wording said it of “a flamingo”; a second reader doubted that, since the sentence speaks of this species. The line says “this species”.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), “diel cycle: cathemeral” (its source is given only as an item number, and the word needs explaining), and the mass of 142 gram marked “birth weight”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "it tells of the bird’s loss from one state by 1900 and its visits today; it states no status on any list"
+  },
+  {
+   "on": "wp:In_Florida/p5/s1",
+   "why": "a study’s call for protection in one country, not a listing and not the Red List"
+  }
+ ]
+}

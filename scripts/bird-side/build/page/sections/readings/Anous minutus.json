@@ -1,0 +1,632 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anous minutus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This seabird is black, with a white cap.",
+   "key_sha256": "fbdc32c112a4a9f6c5bc93b2bc0708b47834151924b2a4db53893f9797db2843",
+   "note": "The grounds say 'a medium-sized […]', and the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a kind of tern. Another name for it is the white-capped noddy.",
+   "key_sha256": "3280cf88e10f7caf96c2006bbf1842350f05852d8ba8c2a794bb5ed1cd14d9a4",
+   "note": "The grounds say 'also known as […]', which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks very much like the lesser noddy. Once the two were counted as a single species.",
+   "key_sha256": "72be10c7c6c567d7149e4a7c5a66a4667260c9589f0083dc24aa1cf231cd6acb",
+   "note": "'Closely resembles the […]' and 'at one time […]' carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are a little darker than the lesser noddy’s, and its lores (the patches between eye and bill) are dark where the other’s are pale.",
+   "key_sha256": "52fd97ccd4a5e08ae680e77de5140cec3031d2d5758d4c540656865d6c49d8ed",
+   "note": "The grounds say 'slightly darker plumage […]'. The gloss on lores only explains the word and claims nothing of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 35–37 cm",
+   "key_sha256": "7d86aa8712ab1a6b45bf035032a4a6541983e6ef2503dc8906d24feeb455f36b",
+   "note": "The grounds say 'a length of […]'; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 98–144 g",
+   "key_sha256": "0740be9bcf8ab42956edecfb0af95d35909457b67ddc4f2308b5f2c5d783491f",
+   "note": "The grounds say 'a weight of […]'; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 66–72 cm",
+   "key_sha256": "367dd1716679c7aa6f4bf8cc58a0a6dfab932bb4a8d4c2e4ad168605f297f7f1",
+   "note": "The grounds say 'a wingspan of […]', and 'its wings, spread' names the wingspan rather than the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A white spot sits over each eye, and a small crescent of white under it.",
+   "key_sha256": "43c7057a46fffb40019ca41a294061f8d2073852a7fbc3268d550e7ef3707c6c",
+   "note": "The grounds say 'a small white […]', which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is black and comes to a sharp point.",
+   "key_sha256": "23925d31464ab051056a63237a06c66472271f58f0187935275d8ae4cec35c45",
+   "note": "The grounds say 'The sharply pointed […]', which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its wings are long and narrow towards the tip, and its tail looks cut off short.",
+   "key_sha256": "6f2baf32b891d64e7dba403ca6b6d802586ac3589413ab71f14f2f5b50a919b7",
+   "note": "'Long tapering wings' is carried. 'Truncated tail' means squared off at the end, but 'looks cut off short' can be read to say the tail is short, which the grounds do not say.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feet are webbed all the way. In most subspecies they are black; in the one called melanogenys they are orange.",
+   "key_sha256": "39514b6a017f9c93607ca06aa1493e09ec6dc14b6b06bb11a0a0857f3ba35170",
+   "note": "Matches 'fully webbed and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the sea, in the tropics and the subtropics.",
+   "key_sha256": "312f1d3f5c35cb504661c38df8e0e333a37581f44be9bf5f81e8d4b07b5538d5",
+   "note": "Matches 'worldwide distribution in […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is seen near its breeding colonies when at sea, no farther than 80 km from shore.",
+   "key_sha256": "06070d6328c882ce6755297b43de020fab0a7cf321faca5d4ab2d9af4d2832d6",
+   "note": "Matches 'At sea it […]'; the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is squid and fish.",
+   "key_sha256": "f0b83d3a8b7a473ac70ac6b16e5f2d6fa7894aafb171960f27c0b48b9dd84a57",
+   "note": "Matches 'They feed on […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies low over the sea and picks its food up from the surface.",
+   "key_sha256": "3b5c2445a977b83f27cb4b1e987aa0e898a326e527d81fba634dd127417a360a",
+   "note": "Matches 'gather by flying […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may join other seabirds in places where hunting fish chase small fish up to the surface.",
+   "key_sha256": "b1cfb477040a98b847fd30768732ed8fe8c6d52689e20a31746d3c418c99c307",
+   "note": "Matches 'may associate with […]'; the hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "2b2c8dc0da9f8b0dd57833571e8cd77035ffbf297611dc424a5e491d0fd57cac",
+   "note": "Matches 'One egg is […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a flat platform, often built in the branches of a tree.",
+   "key_sha256": "c2bb90b66f1871e1f44b4ebdb5f8aedce9e52dc25118440efc385cfacafdd1cd",
+   "note": "Matches 'a level platform […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is made from dried leaves that are covered with bird droppings.",
+   "key_sha256": "fcb582c5f9df839a8a669a44360d2d820cfdb2b6b23538377dd4d984c2f2326e",
+   "note": "In the source, 'often created in […]' may put 'often' over the materials as well. The line states the materials without that hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each season a single egg is laid.",
+   "key_sha256": "b90e18818870c053e2e5f8e8cd3164f4da4b673dd56bbb4302310652822b3a4f",
+   "note": "Matches 'One egg is […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same nest is used again in later years.",
+   "key_sha256": "f3ed22c1437640d62709670fdc4e6757ac6865eda334bb86069d22ed7e0243cf",
+   "note": "The grounds say \"nests are re […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many kinds of tree serve for nesting, Pisonia trees most often. A large tree often holds several nests.",
+   "key_sha256": "d906333fed77bb1beb7484eb31c9879d647a16b78975d60181b1c1052756017d",
+   "note": "\"The trees used […]\" is carried with both hedges (\"most often\", \"often\") kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In their breeding display, male and female dip their heads again and again.",
+   "key_sha256": "f3926cf8e963af9e4267e79d293767bd74da3768e550810c05059fba9941a8de",
+   "note": "\"Both sexes … constantly dip their […]\" carries the line. The hedge \"may\" applies only to how the name \"noddies\" arose, which the line does not claim.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night the birds come back to roost, at their colonies or on other islands.",
+   "key_sha256": "a020fd9a3adcee836bfa2f15a93726b4d8913243daf404d24efe1902a5dc25f8",
+   "note": "\"Birds return to […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata calls it active by day.",
+   "key_sha256": "b76562a2a62e89bd95bc2f4c1473660dfdc1c979d752bc9867e3f2ff65ccdb45",
+   "note": "Wikidata states \"diel cycle: diurnality\", which means active by day.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The Caribbean is filled whole, with all the island lands of that region, though the sentence says only that colonies are scattered across it.",
+   "key_sha256": "38b2987bc88515155643aa15204ab8c89d4d31844005d286ddb66eb6e23f77e3",
+   "note": "The grounds show only that the map fills \"Caribbean\" (86° W to 58° W, 28° N to 9° N) under Lives. They do not say whether that fill takes in \"all the island lands of that region\", so the line may claim more than the grounds show.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Pacific Ocean its colonies are found far and wide.",
+   "key_sha256": "e736c6178bc94edc95d2fd714f90abf3de57d3dd7d2c9846ab223a7fc78eac4f",
+   "note": "\"colonies widespread in […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the Caribbean, the central Atlantic and the north-east of the Indian Ocean they are more thinly scattered.",
+   "key_sha256": "33d3a91e175f0064bb3fae0b50fe5a3a286de20cddcbec81a4bbed8892f103e1",
+   "note": "\"more scattered across […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is wide: it is found right round the world.",
+   "key_sha256": "288708cc2de111eba957fd5732194fd78bcbc7778d79ad03f3f4db3d0a20ceb5",
+   "note": "\"has a worldwide distribution\" carries \"found right round the world\". Leaving out \"in tropical and […]\" is an omission and does not add a claim.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds put up with people so well that one can even be picked up from its nest.",
+   "key_sha256": "e055b3d1b64a0ab73c3a4b0e0db6ec53802f9db8157cc451b1ff93f4590ba2d6",
+   "note": "\"very tolerant of […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their droppings, called guano, put a great deal of plant food into the soil. For the plants of coral islands that matters very much.",
+   "key_sha256": "41e5c1296a1f7d249425763199002d2da8769ae633306fb809bf3a93c5e12d0f",
+   "note": "The source says the guano \"adds large quantities […]\". The line says only this, in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anous, the first half of its scientific name, means “stupid” or “foolish” in ancient Greek.",
+   "key_sha256": "75347bb3881b4ed50235199ab122bd5f4e9411ff07683f8ef29d12ca25301d2a",
+   "note": "The source says \"The genus name […]'\". Calling the genus the first half of the scientific name is a plain rewording.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “noddy” may come from the way both sexes keep dipping their heads in the breeding display.",
+   "key_sha256": "d0de5d04f6f5042c8a229edadbe1959070d2ca7d3be6106e9b40ddddac86fdd1",
+   "note": "The hedge \"may have become […]'\" is kept as \"may come from\". Both sexes and the dipping of heads in the breeding display are as the source has them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Friedrich Boie, a German naturalist and lawyer, first described it in 1844, under the scientific name it still has.",
+   "key_sha256": "5c5e8350160641d900fa4d6901c69083042b0a3b314bed531c7307a68b761ef3",
+   "note": "The source says \"first formally described […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second half of that name, minutus, is Latin for “small”.",
+   "key_sha256": "f376f9a3ad763c6dc798584a4cfe0da931bc2425c66786886c276cf260ac24c9",
+   "note": "The source says \"The specific name […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes in seven subspecies.",
+   "key_sha256": "f1690b68696ada376f8d8f35c06187c4b1adfcad2b78de3b9a9ee8b6086eca9a",
+   "note": "The source says \"There are seven subspecies\", and the taxonomy list names seven.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Black noddy”, the revision of 16 November 2026: no sentence speaks of either. Wikidata, item Q1273772, as it stood on 8 September 2026: of how the bird fares, the status alone.",
+   "key_sha256": "73f2912f443891eb552ce423b2bf6cdd363359386cfc93ba3b449dc8525b90ea",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or of a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Of how the bird fares, Wikidata has only P141 \"least concern\"."
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, which names seas. Of its names, only the Caribbean is also a region of lands in the map’s set, so its islands are filled. The Pacific Ocean, where the line below says the colonies are widespread, the central Atlantic and the north-east of the Indian Ocean are left plain: the sentence names no land there.",
+   "key_sha256": "580f4660cee3807259dfb68b5a0d70af1bee8f7bc0cea09d1ee362b48d1a60b2",
+   "note": "The map grounds give \"Lives: Caribbean\" only. The sentence names the Pacific Ocean, central Atlantic and northeast Indian Ocean only as seas, so leaving them plain matches its words.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Lives”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a822152661217ccfc7f30e13538f823d61b8b0518790a99f75839bc2270f7a0",
+   "note": "The sentence says the colonies are \"more scattered across […]\", which places the bird there without a hedge; \"more scattered\" speaks of density and is not a hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white cap",
+   "key_sha256": "1b8c37f0541b7cc7af70507a083ff023de3c8099d8437bb92e214a79a343e31f",
+   "note": "The part under the title says the bird is black \"with a white cap\" and gives its other name, white-capped noddy. The title claims nothing beyond this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ecac7f25493a5810bc2a33b2cb8445e7a01e74c2626da6500a545a5fe8d8a6e2",
+   "note": "The row stands over \"35–37 cm\", which the sentence gives as the bird's length (\"has a length […]\"), so the label is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8ac3159729ad9531234563b24feae43d559795a81294eea5bac3c38913d45610",
+   "note": "The part holds the length, wingspan and weight figures and lines on the eye marks, bill, wings, tail and feet, each from the article's description. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\" and the page shows \"platform\" under the label, so the label claims no more than the card.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its wings are long and narrow towards the tip, and its tail ends as if it were cut off.",
+   "key_sha256": "e8e755e2c8884bfcececdcfc8a9ea57a425aa38a2f2324af23fe42319e809b2b",
+   "note": "\"Long tapering wings […]\" is put in plainer words: narrowing towards the tip, and a tail ending as if cut off. Nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Often it is made of dried leaves that are covered with bird droppings.",
+   "key_sha256": "d67da5f942a509495ab638f4f44b3d365221e0ddbe5dddba6dd9b21b8abd8d2a",
+   "note": "The source's \"often created ... by a series […]\" keeps its hedge \"often\" in the line. Leaving out \"in the branches […]\" is an omission and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Caribbean is filled whole, though the sentence says only that colonies are scattered across it.",
+   "key_sha256": "fce294f69b9518189e62e31968826a4e841ce8864d6e477d390b0b2c508abc91",
+   "note": "The map grounds show the whole Caribbean filled under Lives. The sentence says only \"more scattered across […]\", and the line reports exactly that gap without claiming more.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anous minutus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "db80856cb1301eebfa39bdb8639ee83c2c1b7a8955bb8e6696192700a79f5915",
+   "note": "The title stands over length, weight and wingspan figures and over plumage, bill, wing, tail and feet descriptions. All of these are size or look, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Aythya marila",
+ "files": {
+  "sections/wikipedia/Greater_scaup.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_scaup",
+   "fetched": "2026-12-07T20:01:40Z",
+   "bytes": 300783,
+   "sha256": "87d08558d7f0dc8e1f241c948859192c88c6914c934223505f395e1570ed7f7a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26635.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26635.json",
+   "fetched": "2026-12-05T05:46:48Z",
+   "bytes": 194678,
+   "sha256": "1e0aac2aab5c519ac750ae73d05c9575b9e37568636ae54dbb08a6be2618257f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26635.html": {
+   "url": "https://www.wikidata.org/wiki/Q26635",
+   "fetched": "2026-12-07T20:01:45Z",
+   "bytes": 711682,
+   "sha256": "6fb95440563f708f735ae5a1d595c0e0199e6826856e108732c86c5e2a8ea55e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

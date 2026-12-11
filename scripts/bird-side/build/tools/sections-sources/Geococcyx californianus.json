@@ -1,0 +1,26 @@
+{
+ "bird": "Geococcyx californianus",
+ "files": {
+  "sections/wikipedia/Greater_roadrunner.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_roadrunner",
+   "fetched": "2026-12-07T16:33:50Z",
+   "bytes": 301660,
+   "sha256": "75ee99bf88a849f43a956dbac67f66a48c57586e9d64ea83901d3f9d35dcbbc3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q634804.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q634804.json",
+   "fetched": "2026-12-05T02:42:15Z",
+   "bytes": 133927,
+   "sha256": "a060f85fc39ba71250e5bb8fd1bc51685a1b79b2674403b28fb3ecc2f04690ff",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q634804.html": {
+   "url": "https://www.wikidata.org/wiki/Q634804",
+   "fetched": "2026-12-07T16:34:00Z",
+   "bytes": 484720,
+   "sha256": "afdf7e6676c01dcf8d8583d04a51036201800739dbf5daafa0bd1970a1c71c19",
+   "licence": "CC0 1.0"
+  }
+ }
+}

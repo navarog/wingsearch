@@ -1,0 +1,687 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a pair sings its duet, people find it hard to hear that there are two birds and not one. Each gives roughly a note a second, half a second after its partner.",
+   "key_sha256": "a997b6d9b57d24ffc8e73320fb00d728b01e80e6555df65d2e13362c9e98cb57",
+   "note": "The grounds say \"each partner producing […]\". \"Roughly\" keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Duet_singing/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some 200 kinds of bird worldwide are known to sing duets. This bird’s duet is teamwork: the pair sings together to guard its territory.",
+   "key_sha256": "e0f9f15f83539b24303d0c47e40127be8ad81ddb24f91934db9ddc98cb96e099",
+   "note": "\"200-odd species … known to sing […]\" carries \"Some 200 kinds\". \"The duet singing […]\" carries \"teamwork\" and \"guard its territory\".",
+   "rests_on": [
+    "wp:Duet_singing/p1/s1",
+    "wp:Duet_singing/p4/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length it reaches, full-grown: 25–30 cm",
+   "key_sha256": "a9d327e12c80b4710c3cdf6a2adf898f00884efc0e27af546846617e298daa58",
+   "note": "The sentence reads \"reaching 25 to […] … long when fully grown\". Number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 63.9–118 g",
+   "key_sha256": "4edab5e8d65a4157083f5aa6575c1dd762e44626c443e56de3814e0f579e6190",
+   "note": "The sentence reads \"the weight range […] … for males\". This matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 70–94.5 g",
+   "key_sha256": "eac0b4e80f81a11bf8c511c96d7a478661ff87c336fad96c1b009cdaf647079b",
+   "note": "The sentence reads \"70 to 94.5 g … for females\". This matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes are black and white, in different patterns. A white throat marks the female; the male’s throat is black, and he has a white “eyebrow”.",
+   "key_sha256": "86263bb26a2a403e262a6e39385553da2c6dfa184bae51173deb9f95f9886602",
+   "note": "The grounds say \"both have black […]\" and \"the female has […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book tells the female by her white forehead and throat. Its writer settled it many times by dissection, against some naturalists who took the sexes for two species.",
+   "key_sha256": "11f91e904d8e3ebc977862504e1283cfad5416c9141011b06de6a9e3506f5473",
+   "note": "The ground is Gould, The Birds of Australia, vol. 2, 1848, so \"an 1848 book\" is right. It says the female \"may at all times be distinguished … by her white forehead and throat, a fact I determined many times by actual dissection\", against \"some naturalists\" who held them \"two distinct species\".",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live in many kinds of country: all it needs is soft, bare ground to feed on, mud and a tree for its nest.",
+   "key_sha256": "6260cc850ea1ef0b7faf567fb88492d7345229ac133c10b0c6d358499bedc230",
+   "note": "The grounds say it \"can adapt to […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All round Australia it is a well-known sight: on telephone wires, or patrolling bare ground, foreshores or swamps above all.",
+   "key_sha256": "34153148253c7ca5965b82c951791f2269d0b9960a44ddd007d68cd932770caf",
+   "note": "The grounds say \"a familiar sight […]\". \"Above all\" keeps \"especially\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly animals: small creatures of every sort.",
+   "key_sha256": "6caff2d73b46ba95d0d7856b93a7c0c2b89cb722fe4b7b27ca394a963a034652",
+   "note": "The grounds say \"A primarily carnivorous […]\". \"Mainly\" keeps the hedge \"primarily\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book believed it fed on insects alone: particularly water grubs, grasshoppers and beetles generally.",
+   "key_sha256": "8b6aae1f068917ed8da9963b49fbc8051c97aafa60735b0fec4644ef3b64c4a2",
+   "note": "Gould 1848 says \"I believe it feeds solely upon insects… particularly aquatic grubs, grasshoppers, and coleoptera generally\". Beetles is a plain word for coleoptera, and the hedge \"I believe\" is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "79dc8bdff6623e3a2e70a68b900234603c9ce453c0e63b9cdc6a1656cce7faed",
+   "note": "The source says \"a clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: about 3 weeks",
+   "key_sha256": "fabf204a6748e1bdb12692a0bfbae8b6989a4c86e18506ed08606419a9c5a220",
+   "note": "The source says \"the young birds […]\", and the line keeps the \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is round, about 150 mm across, with upright sides: grass and other plant stuff plastered thick with mud, lined with fur, feathers and grass.",
+   "key_sha256": "4b19720e5274e5246f5fa6c3f5332a174ecf68e627cf0b149b23263210c90916",
+   "note": "The grounds say \"round, about 150 […]\" and \"grass and plant […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has the nest “from five to six inches in breadth and three in depth”; its mud, once hard, has precisely the look of “a massive clay-coloured earthenware vessel”.",
+   "key_sha256": "8eb0bd99c21016bf7e5bc64eed582c776a36a32bd32d090f081d3c6b4f6e3016",
+   "note": "Gould 1848 says \"from five to six inches in breadth and three in depth\" and that the mud, \"soon becoming hard… has precisely the appearance of a massive clay-coloured earthenware vessel\". The quotes and the year are correct.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual place for it is a flat branch close to water, or a telephone pole’s horizontal beam.",
+   "key_sha256": "07bd214c21b162850b55b0784a89f19c5f99b875401d8e43dda0bbf34a5552b8",
+   "note": "The source says \"Usually they are […]\", and the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, which take up to eighteen days to hatch.",
+   "key_sha256": "87d4a69e720bbff298f3a2a8643c5ea1ca6ca5a4f46d29310c661ed95f209077",
+   "note": "The grounds say \"Both parents incubate\" and \"Incubation of eggs […]\". The \"up to\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its territory fiercely and without fear, even against larger birds such as the wedge-tailed eagle, kookaburras, ravens and magpies.",
+   "key_sha256": "4eff9e07ca4d301b5442b07e02423c4fdd5005e2bf8ee79dbc38fdbc863eb19d",
+   "note": "The source says \"aggressively territorial, and […]\". The line only reorders the list.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also known to go for people in defence of its nesting area.",
+   "key_sha256": "2df1d1c3fd4344f37512db3b152a23e78b9e2a11439b3cc3b8d0f98846289d14",
+   "note": "The source says \"also known to […]\"; \"go for\" is a plain word for attack.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule a pair stays together for life, though partings are not unknown, and defends one territory together.",
+   "key_sha256": "83a510dc6bf9a2ded4d28511f296bc8d9787bc13b7ce26ec30d719b93eb3e215",
+   "note": "The source says \"generally pair for […]\". \"As a rule\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls its flight very peculiar: a heavy flapping like the Common Pewit’s, but noiseless and generally in a straight line.",
+   "key_sha256": "60f670bfd5871454285b36a0c186b10dfe83720a7181168cb3fc6c8939e2de82",
+   "note": "Gould 1848: \"very peculiar\", \"much resembles that of the Common Pewit of Europe\", \"same heavy flapping motion\", \"passing noiselessly and generally in a straight line\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural note, the same book says, is “a peculiarly shrill whining whistle often repeated”.",
+   "key_sha256": "03c6493e3cf0a8d9a49bdbd990442f1c130e802de924194306a882954dd7e478",
+   "note": "Quoted exactly: \"Its natural note is a peculiarly shrill whining whistle often repeated.\" Same 1848 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New South Wales is filled whole, though the book’s writer never saw the bird very near the coast there. Swan River, Port Essington and most of Australia, where the book only expects the bird, are not drawn.",
+   "key_sha256": "93ab7b5005c72f5b0acc41e9b3c180228f523f8885506f0f1f8961de2782db4f",
+   "note": "The NSW part fits: \"never seen very near the coast\". But \"where the book only expects the bird\" can be read to cover Swan River and Port Essington too, and the book says \"I have specimens in my collection from ... Swan River, and Port Essington\". The expectation (\"in all probability\") is only of \"the greater portion of Australia\".",
+   "rests_on": [
+    "range2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all over Australia, with two gaps: Tasmania, and part of the inland desert of Western Australia’s far north-west.",
+   "key_sha256": "e33f2664fea1e6879a60c2a0cdf3ccacdf43fcb21bbd5bc7a492f40372e7599c",
+   "note": "\"occupying all parts […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also on Timor and in the south of New Guinea.",
+   "key_sha256": "a9023f6543dd41f409301fbf72cda6f6e1faa324fa4b6d2df4f871c9e7328003",
+   "note": "\"It is also […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common and very widespread, seems to have taken well to people, and has gained from farming.",
+   "key_sha256": "1f570f19f8fe880fc1bb25e43777336ce0279358adc23f02e61f400f61a4f62d",
+   "note": "\"common and very widespread\", \"appears to have […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to attack windows, mirrors and other shiny things: it mistakes its own reflection for an intruder.",
+   "key_sha256": "26f6ac19e5cb20fb635981542ff1e486da0d9b1624851ff9114b094d692504da",
+   "note": "\"known to attack […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When nesting, these birds also sing sham duets: one bird alone copies its missing partner’s part, so other birds still believe that two are there.",
+   "key_sha256": "b960935feecf00d02c2ad6d5b61dacd248a56f01e98147ff4fd38180c06d2aeb",
+   "note": "\"pseudo-duets when nesting ... one individual mimics […]\".",
+   "rests_on": [
+    "wp:Duet_singing/p4/s4",
+    "wp:Duet_singing/p4/s5"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They know just who their neighbours are. When an experimenter plays a neighbouring pair’s recorded calls from the “wrong” place, the reaction is powerful.",
+   "key_sha256": "f760d75d5e103305e7a69e494db377a3c004dba9ba879a2ad38166692f46c332",
+   "note": "\"A pair of […].\"",
+   "rests_on": [
+    "wp:Duet_singing/p4/s3"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cyanoleuca joins Ancient Greek words for “dark blue” and “white”, though the bird is black and white. Still, its black back can show a bluish sheen.",
+   "key_sha256": "fd97632178cdc0377993839a4acb11661524a897d7a3ec0c2746f2e434265538",
+   "note": "\"derived from the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mudlark and pugwall are names taken from its nest (“pug” means clay); peewee and peewit come from its call.",
+   "key_sha256": "ec76dae70f1dc1345e32c2b2838ea84f4431a9f516579e6583bcaba4907312b6",
+   "note": "The grounds say \"mudlark ... or pugwall (pug […] ..., peewit, from its call\". The line drops only the regional notes, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book heads its account “Grallina australis” and “Pied Grallina”, and gives “Magpie Lark” as the colonists’ name in New South Wales.",
+   "key_sha256": "0525861041805fa42630d92584bc6f6c046343127e6df0d7e44dcbf083ee12b6",
+   "note": "The book's heading reads \"GRALLINA AUSTRALIS ... Pied Grallina\" and gives \"Magpie Lark, Colonists of New South Wales\". The grounds show it as Gould, The Birds of Australia, 1848.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a long time it was held to be a mud-nest builder. Now it is placed among the monarch flycatchers.",
+   "key_sha256": "4d8a5fb3f60da964dba91fe6105d01abe6cfdbff818554b539f72fb955ed6dd8",
+   "note": "The grounds say \"Long thought to […])\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Magpie-lark”, the revision of 26 November 2026: no sentence, list, table, caption or box gives one. Gould, The Birds of Australia, vol. 2, 1848: none in the heading and the thirteen passages held. Wikidata, item Q1190650, as it stood on 27 October 2026: none.",
+   "key_sha256": "4ae575a6548eaaf5057334fe3acc54a26c9e5487b512c6b57729443ae9410c47",
+   "note": "The article gives only a length (\"25 to 30 cm ... long\"), weights and a nest size. The book's passages give nest and egg sizes. The Wikidata statements include no P2050 wingspan, so no wingspan is found anywhere."
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure lies below both of Wikipedia’s spans.",
+   "key_sha256": "bf8136d11e56309465fa82c8436d1a78502a33b55799fcd077ca9209b71073a6",
+   "note": "Wikidata's adult weight of 47.5 g lies below the start of both spans, \"63.9 to 118 g\" for males and […]\" for females.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "9bb84ecfeee45edacf84727497edb2f424ba20134e3397a5d37f3b05a586f58f",
+   "note": "The picture under \"insects\" is delapouite/flying-beetle, seen as a beetle with wings spread and held to be a stand-in. The book says \"insects of various kinds ... coleoptera generally\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Swan River, and Port Essington”, and the map does not draw it: by their names a river and a port, not lands.",
+   "key_sha256": "1871ed2dc75fddb72499a9ad4fef7e1522c56c5efdb91b4187414567c1d12fb3",
+   "note": "The book names \"New South Wales, Swan River, and Port Essington\". By their names the last two are a river and a port, which the rule does not fill, and the map lists them as not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Future research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia”, and the map does not draw it: what the writer expects future research to establish, not where he says the bird is found.",
+   "key_sha256": "adc21f8d5598a278046a5ea1e5e58a75cb2c2fbcc95a148e79dfad9e83bbcc72",
+   "note": "The words are \"Future research will, in all probability, establish the fact of this bird being universally dispersed\". That is an expectation, not a statement of where the bird is found.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New South Wales is filled from a book of 1848; New Guinea, whole though only its south is named, and Timor, as East Timor, for a sentence of Wikipedia’s. Australia is not filled as a whole: that fill would cover the book’s one state. Tasmania and Western Australia are not filled: their sentence names them for where the bird is missing. Swan River and Port Essington are not drawn: a river and a port by name. Europe is not filled: the book names it for another bird.",
+   "key_sha256": "80b01b0b96f9fa25e3a332ac4491cd128bb0b37c135ff555884b74c92738d0eb",
+   "note": "The fills it reports match the map: New South Wales, the New Guinea areas and East Timor. But \"Western Australia ... names them for where the bird is missing\" overstates the grounds, which say the bird occupies all of Australia except \"some of the […]\". The reason given for not filling Australia (\"would cover the book's one state\") is not carried by the grounds.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat3",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “came under my observation in New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec5b672d60e791cbb0466cb35afda0a42026ba56452eb2779a8a85e80384dc8b",
+   "note": "The book says \"Those that came under my observation in New South Wales ... frequented the rich alluvial flats\". It names the state as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “southern New Guinea”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "348f0a5d124a99f10923d5ab44791934c857f6f8c4ef9e6a688cf9c0273cba3c",
+   "note": "The sentence says \"native to ... southern New Guinea\". That carries the southern parts of Papua New Guinea and Papua. It is unclear that it covers \"Papua Barat\", which lies mostly in the west of the island, even under the rule that a part fills the whole.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “East Timor” is filled and listed under “Lives”, for these words of Wikipedia’s: “Timor”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5bf5ea116c09cd82fbc7dd42e77dab0ef135f7b4b826647856585a0cde88fe24",
+   "note": "The sentence says \"native to Australia, Timor\" with no hedge. East Timor lies on Timor, though the sentence names the whole island, not East Timor alone.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duet that sounds like one bird",
+   "key_sha256": "8fba42e24dbd5e370d30ae6e04a5c41e6a5b936da94221532a83f33a6a4721cc",
+   "note": "The sentence says humans \"find it […]\", so the title claims no more than that.",
+   "rests_on": [
+    "wp:Duet_singing/p1/s1",
+    "wp:Duet_singing/p1/s1",
+    "wp:Duet_singing/p4/s1"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird, on Wikidata",
+   "key_sha256": "b84bd58b8f5241f5e01091df20264cd0ab7a9ab3e49ff4ee8a39d96903020d9e",
+   "note": "Wikidata gives \"mass: 47.5 gram\" with the role \"adult weight\", which fits \"A grown bird, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2005bde33c93c590f96e83887f088a39346c6132f666a74303c8d08122dcbf6f",
+   "note": "Under the title stand length, weights and plumage patterns from the sentences given. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "e810fd76151f9f91a36a0210f47f09d023107b85f3c1654e2ef0bac60725c9d7",
+   "note": "The quotation is from John Gould, The Birds of Australia, vol. 2, 1848, which is a book of 1848.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book’s writer never saw the bird very near the coast there. Swan River and Port Essington are not drawn. Nor is most of Australia, where the book only expects the bird.",
+   "key_sha256": "62c4ab2e0269c5728d2eef6d19b5dc2ae2abc029a02da296b6c2a0cba270a64d",
+   "note": "The book says the birds it saw in New South Wales \"were never seen very near the coast\", and the map lists Swan River and Port Essington as \"Named in the book, not drawn\". The book only expects the bird over \"the greater portion of Australia\" (\"Future research will, in all probability, establish\"), so leaving that undrawn is faithful.",
+   "rests_on": [
+    "range2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848; the south of New Guinea, as Papua New Guinea’s main part and Papua, and Timor, as East Timor, for a sentence of Wikipedia’s. Australia is not filled as a whole: the book’s one state stands, and the sentences name no other state as a place of the bird. Tasmania, which lacks the bird, and Western Australia, named only for some inland desert that lacks it, are not filled. Swan River and Port Essington are not drawn: a river and a port by name. Europe is not filled: the book names it for another bird.",
+   "key_sha256": "0c6c8a94718dec0addafa025c655848edc0a8aa88bcbbf8871a1c3d7eeed1bf1",
+   "note": "New South Wales rests on the 1848 book, and \"southern New Guinea\" and \"Timor\" rest on the Wikipedia sentence. Tasmania lacks the bird, and Western Australia is named only for \"some of the […]\" that lacks it. The Pewit is called \"of Europe\", another bird, and Swan River and Port Essington are a river and a port by name.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat3",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Grallina cyanoleuca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)” and “Papua” are filled and listed under “Lives”, for these words of Wikipedia’s: “southern New Guinea”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0621a7b1becd8a2b371ac7201dd39713866a6919be5980c2baeee94d5395483e",
+   "note": "\"native to ... southern New Guinea\" says the bird lives in the south of the island, which takes in parts of both Papua New Guinea's main part and Papua. Only part of each area is meant, and the page's stated clause fills the whole land for a part.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

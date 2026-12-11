@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The first line is in capitals in both. The second line is set in capitals and small capitals as a type style, with large initials N, B and C and a small-capital b in billed, which agrees with Narrow-billed Bronze Cuckoo.",
+   "words": "Sp. 385. LAMPROCOCCYX BASALIS. Narrow-billed Bronze Cuckoo."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "If the residents in the southern portion of Australia will examine the little Bronze Cuckoos which annually visit them in summer, they will find that they are of two distinct species."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Tas- / mania is an ordinary division at a line end.",
+   "words": "I have specimens of this species from South Australia and Moreton Bay, and I believe I may state that it is the Common Bronze Cuckoo of Tasmania, but of this I am not certain; the chances are that both it and the L. lucidus is found there."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "in- / vestigating is an ordinary division at a line end.",
+   "words": "Having said thus much about these little parasitic Cuckoos, I leave to the rising ornithologists of Australia the task of investigating the subject, and of informing the scientific world whether there be any differences in the eggs of the two birds, and the character of the plumage of their nestlings."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A thin slanting scratch crosses the top of narrower; it is not an accent.",
+   "words": "The other species is about the same size, but has a narrower bill, a lighter-brown head, a paler-coloured back; the outer"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "The print divides rufous-chestnut at a line end after the hyphen (rufous- / chestnut), so the print cannot show whether the hyphen belongs to the word; the words give rufous-chestnut. con- / spicuously is an ordinary division.",
+   "words": "feathers of the tail strongly barred, as in the last, and the basal portion of the next three feathers on each side rufous-chestnut, which colour must, I presume, show very conspicuously when the bird is flying, or when sitting on a tree with its tail spread."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "The print divides stout-billed and narrow-billed at line ends after the hyphen (stout- / billed, narrow- / billed), so the print cannot show whether the hyphens belong to the words; the words give both with a hyphen.",
+   "words": "After a careful examination I have come to the conclusion that the stout-billed bird is the C. plagosus of Latham, and that the narrow-billed one is identical with the Javan species to which Horsfield gave the appellation of C. basalis."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "rufous chestnut stands without a hyphen in the print here, as in the words. The last letter of brown in wings brown is a little worn but reads as n.",
+   "words": "Crown of the head and nape bronzy brown; over the eye a stripe of dull white; feathers of the back, wing-coverts, upper tail-coverts, and two centre tail-feathers dark shining green, edged with grey; wings brown, glossed with green and margined with grey; outer tail-feather on each side alternately and broadly barred with blackish brown and white; the three rest on each side rufous chestnut at the base, passing into green towards the extremity, and ending in blackish brown spotted with white; ear-coverts and sides of the neck brown; under surface buffy white, mottled with"
+  },
+  "size2-2": {
+   "same": true,
+   "words": "bars of pale brown on the throat, and strongly barred on the flanks with bronzy brown; under surface of the shoulder similarly but not so strongly barred."
+  }
+ }
+}

@@ -1,0 +1,926 @@
+{
+ "bird": "Picoides borealis",
+ "slug": "red-cockaded-woodpecker",
+ "name": "Red-Cockaded Woodpecker",
+ "sources": {
+  "wikipedia": "Red-cockaded_woodpecker",
+  "wikidata": "Q27074917"
+ },
+ "why": [
+  "The article says one thing of this bird that it says of no other woodpecker: its holes are made in living pines and nowhere else. So the lead is the hole: how long the carving takes, the fungus that softens the old pines, and the resin the birds keep running round the entrance against snakes. The packet names no figure of the book, so the page opens with its lead and a ruler of the bird against its spread wings.",
+  "Where the sources give numbers they are drawn: the weight beside Wikidata’s, the eggs and the days, the years a hole takes, the share of the birds that is left. The book of the 1840s stands beside the article wherever its writer watched the bird himself (on the ground, on a brick wall, at the nest), and where the two disagree both are shown. The map is the book’s alone: three states where it found the bird most numerous."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The woodpecker that carves its home into living pines",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Other woodpeckers dig their holes into dead trees, whose wood has gone soft with rot. Only this one carves its holes in nothing but living pines.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "18–23",
+         "unit": "cm",
+         "as": "18–23 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "34–41",
+         "unit": "cm",
+         "as": "34–41 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Carving one hole can take under a year, or it can take several decades. Once a hole is finished, it can stay in use for decades.",
+      "on": [
+       "wp:Behavior/p3/s4",
+       "wp:Behavior/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its favourite pines are older trees, and these often have a fungus called red heart rot: it attacks the middle of the trunk and softens the wood inside.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "resin1",
+      "say": "On a tree whose hole is in use, the birds keep up small resin wells around the entrance, which ooze sap. The flow of resin often reaches several metres below the entrance.",
+      "on": [
+       "wp:Behavior/p5/s1",
+       "wp:Behavior/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "resin1b",
+      "say": "The resin protects the birds from rat snakes, and possibly from other predators too. It makes the bark smoother, so a snake gets less grip, and resin that sticks to the scales of a snake’s underside hampers its climbing.",
+      "on": [
+       "wp:Behavior/p5/s4",
+       "wp:Behavior/p5/s5",
+       "wp:Behavior/p5/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "weight",
+         "fig": "40–56",
+         "unit": "g",
+         "as": "40–56 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "An adult’s weight, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Black and white stripes run across its back. What marks it out most is its black cap and nape, which ring a large white patch on each cheek.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is a small to middle-sized woodpecker. In size it stands between the downy and the hairy, the two woodpeckers most widespread in North America.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A book of the 1840s notes that on a high tree it looks as if it were entirely black.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the pine savanna, a kind of country that depends on fire.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Most often it prefers longleaf pines; other southern pines will do as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of the 1840s says that pine barrens suit it best.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s1",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior/p1/s1",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats spiders, cockroaches, caterpillars, ants, beetles and insects that bore into wood. Occasionally it takes berries and fruit.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for its food on pines by far the most, and it strongly prefers large trees. Occasionally it also searches hardwoods, or even goes after corn earworms in cornfields.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The writer of a book of the 1840s repeatedly watched it on the ground in the pine barrens of Florida, searching for grain and fruits that had fallen from the trees. At such times, he writes, it is always silent.",
+      "on": [
+       "food7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three to four eggs",
+        "on": [
+         "wp:Behavior/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1840s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "usually four",
+         "to": "as many as six"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–13",
+        "unit": "days",
+        "as": "10–13 days",
+        "on": [
+         "wp:Behavior/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest hole",
+       "stat": {
+        "id": "nestling",
+        "fig": "26–29",
+        "unit": "days",
+        "as": "about 26–29 days",
+        "on": [
+         "wp:Behavior/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Carving a hole",
+        "stat": {
+         "id": "dig1",
+         "fig": "1–3",
+         "unit": "years",
+         "as": "generally excavated over 1 to 3 years",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s5"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "In a longleaf pine, on average",
+        "other": true,
+        "stat": {
+         "id": "dig2",
+         "fig": "4.4",
+         "unit": "years",
+         "as": "an average of 4.4 years",
+         "on": [
+          "wp:Behavior/p3/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The second figure is for longleaf pines alone; the first names no kind of tree."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole carved into a live pine, and the longleaf pine is the favourite. The nesting season is April to June.",
+      "on": [
+       "wp:Behavior/p3/s1",
+       "wp:Behavior/p3/s2",
+       "wp:Behavior/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In a book of the 1840s the nest is not seldom bored in a decayed stump about thirty feet high: the wreck of a pine that a hurricane destroyed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are small and white. The female of the breeding pair lays them in the hole where her mate roosts; then members of the group sit on them.",
+      "on": [
+       "wp:Behavior/p2/s3",
+       "wp:Behavior/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A book of the 1840s calls the eggs smooth and pure white. The young, it says, crawl out of their holes and wait on the branches around for the food their parents bring.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Young birds that have fledged often stay on with their parents. That makes groups: more typically of three or four members, though there can be as many as nine, or more.",
+      "on": [
+       "wp:Behavior/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In each group only one pair breeds, and normally it raises just one brood a year. The other birds of the group are known as helpers. Usually they are males of the previous breeding season. They help to sit on the eggs and to bring up the young.",
+      "on": [
+       "wp:Behavior/p2/s7",
+       "wp:Behavior/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Every member of the family needs a hole to roost in. The top male usually has the best one. Young birds are left with poorer holes or with none, and then have to spend the night outside on a branch.",
+      "on": [
+       "wp:Conservation/p5/s5",
+       "wp:Conservation/p5/s3",
+       "wp:Conservation/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A book of the 1840s has it gliding up and sideways along trunks and branches. At every move it gives a short, shrill and clear note, which can be heard a considerable way off.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "nowhere more numerous than in those of the Floridas",
+       "to": "nowhere more numerous than in those of the Floridas"
+      }
+     },
+     {
+      "area": "US-GA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "Georgia",
+       "to": "Georgia"
+      }
+     },
+     {
+      "area": "US-SC",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "food1",
+       "from": "South Carolina",
+       "to": "South Carolina"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "from Texas to New Jersey",
+       "to": "inland as far as Tennessee"
+      },
+      "why": "the two ends of a stretch (“from … to …”) and a limit (“as far as”): the words tell how far the bird was found, and fill nothing"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "From Texas to New Jersey",
+       "to": "Lower Mississippi"
+      },
+      "why": "the two ends of a stretch once more, a coast that the book does not name by a land, and a limit in the interior (“to”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida, Georgia and South Carolina are each filled whole, though the book speaks of their pine barrens. Its “from Texas to New Jersey” and “as far as Tennessee” tell how far the bird was found, and fill nothing.",
+    "on": [
+     "food1",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of the 1840s: the three states where it found the bird most numerous. Virginia, Texas and Oklahoma, which the first line below names as the ends of today’s range, are left plain; each would stand apart from the three filled states.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the south-east of the United States and nowhere else. Today its groups are found between Florida and Virginia, and westwards as far as eastern Texas and the south-east of Oklahoma.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Historically its range was wider. It took in Maryland and New Jersey, and reached inland to Tennessee, Missouri and Kentucky. In all five of those states the bird has since died out.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It does not migrate.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A book of the 1840s calls it resident, and common from Texas to New Jersey along the Atlantic districts.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In the United States, the Fish and Wildlife Service lists it as Threatened. The law behind that listing is the Endangered Species Act, which dates from 1973.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Left of the original population",
+       "stat": {
+        "id": "share",
+        "fig": "1",
+        "unit": "%",
+        "as": "about one percent",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ],
+        "q": "about"
+       },
+       "whose": "By today’s estimate: about 5,000 groups, or 12,500 birds. Once the number was above 1 million."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "When pines it could live in are taken away, its habitat breaks into pieces, and the bird suffers. Where a bigger cluster of birds is split up, the young find it hard to get mates.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "To raise its numbers, wildlife managers in states such as Alabama, Georgia, Louisiana and Texas make holes for it in longleaf pines. In the newest and most respected way, a hole is cut into the tree and a man-made wooden box that resists rot is set in, with a PVC pipe so small that only this woodpecker fits through.",
+      "on": [
+       "wp:Conservation/p4/s1",
+       "wp:Conservation/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Such boxes are known as inserts and can last for up to 10 years. Birds have been seen roosting in one as early as the very night it was put in.",
+      "on": [
+       "wp:Conservation/p4/s4",
+       "wp:Conservation/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At least 27 kinds of animals with backbones use its holes after it, among them eastern bluebirds, evening bats, gray treefrogs and broad-headed skinks. Ants, moths, bees and wasps move in too.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of the 1840s tells of one bird that got out onto the floor of an unfinished room. It hopped to the wall and went up the bare bricks as if they were the bark of a favourite tree, peeping into the gaps and seizing the spiders and other insects that lurked there.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Snakes are among its main predators, and yet they also help it in a roundabout way: they prey on flying squirrels, which are main predators of the woodpecker too.",
+      "on": [
+       "wp:Behavior/p7/s1",
+       "wp:Behavior/p7/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name comes from the male’s cockade: a small streak of red on either side of his black cap. It can rarely be seen, except perhaps in the breeding season and when a territory is being defended.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of the 1840s says that generally, even on a bird seen close at hand, the red line over the eye is covered by the feathers next to it; at least it was so on the two birds its writer tells of.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p2/s1",
+   "why": "it names the law of the United States and the year it was passed, and says that people worked for the bird even earlier; it states no status"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s3",
+   "why": "it names five states where the bird has died out; that is no Red List status and no listing, and the second line of Range tells it"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article also measures the wing chord (9.5–12.6 cm), the tail (7–8.2 cm), the bill (1.9–2.3 cm) and the tarsus (1.8–2.2 cm).",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "measures for people who handle birds; cut for length"
+  },
+  {
+   "say": "A book of the 1840s gives 8½ inches for the length to the end of the tail and 14½ for the extent of the wings; of a female, seven and three eighths, and 13¼.",
+   "on": [
+    "number1",
+    "number3",
+    "number4",
+    "size12"
+   ],
+   "why": "the book’s measures carry fractions and may not stand as figures; in metric (21.6 and 36.8 cm; the female’s wings 33.7 cm) they lie inside the article’s spans or just under them, and a line of inches says little to a child"
+  },
+  {
+   "say": "All the trees with holes together are called a cluster: 1 to 20 trees or more, on between 3 and 60 acres. A group’s territory is typically some 125 to 200 acres.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the article gives these areas in acres, and the metric figures in brackets after them are garbled (areas written as lengths); a figure of this page is metric only"
+  },
+  {
+   "say": "Where the birds live close together they seem to spend more time defending territory, perhaps at the cost of feeding and of breeding.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "hedged twice in the article and hard for a child of ten; cut for length"
+  },
+  {
+   "say": "The birds are territorial, and a bird frequently keeps one mate for several years.",
+   "on": [
+    "wp:Behavior/p2/s1"
+   ],
+   "why": "cut for length: Behaviour has its four tiles"
+  },
+  {
+   "say": "As a rule the young females go away from the group ahead of the breeding season that follows.",
+   "on": [
+    "wp:Behavior/p2/s9"
+   ],
+   "why": "the sentence says what they go looking for in words that can be read two ways (lone males, or groups of males); not shown"
+  },
+  {
+   "say": "At the nest rat snakes are the main predators, and corn snakes are a threat too. Studies have looked at whether southern flying squirrels harm its numbers, by competing for holes and by taking eggs and nestlings.",
+   "on": [
+    "wp:Behavior/p2/s10",
+    "wp:Behavior/p2/s11"
+   ],
+   "why": "the lead tells of the resin against snakes and a fun fact of snakes and flying squirrels; a list of what takes eggs and young is not told for its own sake"
+  },
+  {
+   "say": "The tree must be thick enough to hold a hole in its heartwood, where no resin seeps; resin that seeps into a hole can trap a bird, which then dies.",
+   "on": [
+    "wp:Behavior/p3/s3"
+   ],
+   "why": "grim, and not needed: the lead says how the bird uses resin"
+  },
+  {
+   "say": "How long the carving takes varies greatly; what the tree is like counts most at the start and in the late stages.",
+   "on": [
+    "wp:Behavior/p3/s6"
+   ],
+   "why": "cut for length; the lead and the ruler give the times"
+  },
+  {
+   "say": "For decades writers have suggested a link between the bird and fungi that rot the heart of pines. A study of late points to the birds as carriers of fungi from holes in use to holes just begun. What that means is not yet understood.",
+   "on": [
+    "wp:Behavior/p4/s1",
+    "wp:Behavior/p4/s2",
+    "wp:Behavior/p4/s3",
+    "wp:Behavior/p4/s4",
+    "wp:Behavior/p4/s5"
+   ],
+   "why": "the article itself calls the meaning of the findings unknown; the lead keeps the plain fact that the old pines often have red heart rot"
+  },
+  {
+   "say": "Longleaf pines give more resin than other pines: one more reason why they are the trees most used.",
+   "on": [
+    "wp:Behavior/p5/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Besides the holes they roost in, a colony keeps a number of holes that are only begun, and goes on carving them over time.",
+   "on": [
+    "wp:Behavior/p6/s1",
+    "wp:Behavior/p6/s2"
+   ],
+   "why": "cut for length; the lead says how long the carving can take"
+  },
+  {
+   "say": "It is called a keystone species of the pine forests of the south.",
+   "on": [
+    "wp:Ecology/p1/s1"
+   ],
+   "why": "a term the article does not explain; the first fun fact shows what it means: who else uses the holes"
+  },
+  {
+   "say": "Pileated woodpeckers often make its holes bigger. The tree is then no use to it, but gives a home to larger birds such as wood ducks, American kestrels and eastern screech owls.",
+   "on": [
+    "wp:Ecology/p2/s1"
+   ],
+   "why": "a fourth fun fact; cut for length"
+  },
+  {
+   "say": "Smaller animals may compete with it for holes that have not been made bigger: two other woodpeckers and the southern flying squirrel.",
+   "on": [
+    "wp:Ecology/p2/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Birds that set out to find a new place to settle run into the habitats of other woodpeckers, which compete with them.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "cut for length; the line on threats keeps the broken habitat and the young that find no mates"
+  },
+  {
+   "say": "Pairs are set free in Florida, at the DuPuis Management Area among other places.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "one place in one state; cut for length. The sentence names Florida, which the map fills for the book"
+  },
+  {
+   "say": "Much of the management goes into making nest sites better and more numerous; clusters of nest trees are spared from forestry, so that old and thick trees stay.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2",
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "cut for length; the line on man-made holes tells the main thing"
+  },
+  {
+   "say": "Controlled fires are used to hold down deciduous growth around the colonies where it nests, since the bird prefers nest sites with less of it. They call for caution, because the resin on its trees burns very easily.",
+   "on": [
+    "wp:Conservation/p3/s4",
+    "wp:Conservation/p3/s5",
+    "wp:Conservation/p3/s6"
+   ],
+   "why": "cut for length: Conservation has its four tiles"
+  },
+  {
+   "say": "The older way is to drill a hole into the tree and hope that birds settle in it.",
+   "on": [
+    "wp:Conservation/p4/s2",
+    "wp:Conservation/p4/s5"
+   ],
+   "why": "cut for length; the page tells the newer way"
+  },
+  {
+   "say": "Carving new holes costs much energy, so the birds spend more of it competing for home ranges that exist than settling new areas. Where holes are made for them, they will even come back to ranges they had left.",
+   "on": [
+    "wp:Conservation/p5/s1",
+    "wp:Conservation/p5/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The usual way to protect a hole is a restrictor plate, which keeps other species from making the entrance bigger or changing its shape. The plates have to be watched, and adjusted while the tree grows.",
+   "on": [
+    "wp:Conservation/p6/s1",
+    "wp:Conservation/p6/s2",
+    "wp:Conservation/p6/s3",
+    "wp:Conservation/p6/s4",
+    "wp:Conservation/p6/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Devices that keep southern flying squirrels out are one more thing to think of. One study advised setting new clusters far from streams, and keeping spare holes few. A pepper substance at the holes could be a cheap method.",
+   "on": [
+    "wp:Conservation/p6/s6",
+    "wp:Conservation/p6/s7",
+    "wp:Conservation/p6/s8"
+   ],
+   "why": "detail of management, hedged throughout; cut for length"
+  },
+  {
+   "say": "The writer of the 1840s book found the bird mated in January in Florida, and preparing a breeding place in February.",
+   "on": [
+    "nest1"
+   ],
+   "why": "earlier than the article’s nesting season (April to June), which stands on the page; told in the doubts"
+  },
+  {
+   "say": "In the gizzard of one bird the writer of the 1840s book found the heads of small ants, crammed in, and a few minute beetles.",
+   "on": [
+    "food5"
+   ],
+   "why": "the bird had died in the writer’s keeping; the article’s list of food names ants and beetles too"
+  },
+  {
+   "say": "The 1840s book calls it fond of the company of the small woodpeckers, and of two other small birds that it names in Latin.",
+   "on": [
+    "food5"
+   ],
+   "why": "the two Latin names are old ones, and no source in hand turns them into the names of today"
+  },
+  {
+   "say": "The 1840s book has it moving in pairs at all seasons; while the eggs are sat on, each male is constantly chasing intruders of its own kind, with cries much louder and sharper than usual.",
+   "on": [
+    "habits1"
+   ],
+   "why": "cut for length; the article has groups where the book has pairs (told in the doubts)"
+  },
+  {
+   "say": "The 1840s book: on the wing it gives its note at the start of each curve of its wavy flight; perched, it often gives a trembling note; in the love-season its cries ring through the pine woods.",
+   "on": [
+    "voice1"
+   ],
+   "why": "cut for length; Behaviour keeps the note it gives while climbing"
+  },
+  {
+   "say": "The 1840s book heads its account “Red-cockaded Woodpecker” and says the species was first described by Wilson.",
+   "on": [
+    "H:s",
+    "food1"
+   ],
+   "why": "the heading is the card’s own name, and the book says no more of Wilson than his name; cut for length"
+  },
+  {
+   "say": "Wikidata’s item also holds an image of a range map.",
+   "on": [
+    "wd:P181"
+   ],
+   "why": "the statement names no source, and a page reads nothing from a map of someone else’s"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book’s year: the packet’s citation gives 1840–44 for the volume; the page says “a book of the 1840s”.",
+  "The nest tree: the article says that this woodpecker alone makes its holes only in living pines; the 1840s book says the nest is “not unfrequently” bored in a decayed stump, the wreck of a pine. The two disagree and both are shown: the article’s in the lead and in the first line on the nest, the book’s in the small line under it (“not seldom” stands for the book’s two words).",
+  "The clutch: the article has three to four eggs, the 1840s book usually four and as many as six. Both are shown, the book’s under the article’s figure, in the book’s own words.",
+  "How long a hole takes: the article says three things in two places (generally 1 to 3 years; 4.4 years on average in a longleaf pine; under a year at the least and several decades at the most). All three are shown: two on a ruler with a line under it, the third in the lead. The first figure reads “usually 1–3 years”: the page’s “usually” is the sentence’s “generally”. The word “over” before the figure means “during” there, and the figure is written with it only because the generator takes that word for a hedge when it stands right before a number.",
+  "The nesting season: the article says April to June; the writer of the 1840s book found the bird mated in January in Florida and preparing a breeding place in February. The page gives the article’s season; the book’s months are among the candidates.",
+  "Pairs or groups: the article has family groups with helpers; the 1840s book says it moves in pairs at all seasons. Behaviour tells the article’s; the book’s line is among the candidates.",
+  "Weight: Wikipedia’s 40–56 g stands on a ruler. Wikidata’s 47 gram (marked as an adult’s weight, from a paper on the body sizes of birds) lies inside that span and stands on the same ruler, named as Wikidata’s; the item does not say whether it is a mean.",
+  "Length and wingspan: Wikipedia’s 18–23 cm and 34–41 cm stand on the ruler of the lead. The game card prints a wingspan of 36 cm, inside the span. The 1840s book’s measures (8½ and 14½ inches, which are 21.6 and 36.8 cm; a female’s wings 13¼ inches, 33.7 cm, just under the article’s span) carry fractions: they may not stand as figures, and two of its passages hold a fraction that no font of the page has. They are among the candidates.",
+  "The count of birds: the article’s sentence gives an estimate of about 5,000 groups, or 12,500 birds, about one percent of what there once was (over 1 million). A first build showed 12,500 birds as a figure; the second reader of round 601 doubted that it kept the sentence’s “about”, which stands too far before the number to go into a figure. So the count stands, in the sentence’s own order, in the small line under the share. The “1 million” is written in a way the build cannot draw, so there is no ruler of then and now.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. One sentence of the article states the same status for the IUCN, without a year, and beside it the listing of the United States (Threatened, by the Fish and Wildlife Service); the opening names the law of 1973 for that listing. A country’s own listing that stands today is shown as the second line of the status tile, resting on both sentences. Two more sentences that the generator finds by its words (the law and its year; the five states where the bird has died out) state no status and are named in status_read.",
+  "The map, the book: Florida, Georgia and South Carolina are filled as “Lives” for the book’s sentence that the bird is nowhere more numerous than in the pine barrens of those three. “The Floridas” is read as an older name of Florida, and the second reader read all three fills true. Georgia is a fill of its own, the state and not the country of that name. The book also says “at any time of the year” of the three, and “Resident”: “Lives” was chosen all the same, and the third line of Range says that the bird does not migrate.",
+  "The map, what the book names and is not drawn: “from Texas to New Jersey”, “inland as far as Tennessee”, “along the Atlantic districts” and “in the interior to Lower Mississippi” are the ends of a stretch, limits and a coast without a land’s name; they fill nothing and are listed in the box “About this map”.",
+  "The map, the sentences of the article: a first build filled Texas whole (clause “part”, for the sentence on today’s range, which names its east) and Louisiana and Alabama (clause “named”, for the sentence on the man-made holes, which names four states at work for the bird). In round 601 the second reader read Texas true and Louisiana and Alabama false: that sentence speaks of what the states’ managers do and does not say that the bird lives there. The two came out without argument. Texas then stood alone in the west, far from the book’s three states. The sentence names it as the western end of today’s range, and an end of a range that would stand apart from the other fills is not filled; so Texas came out as well. Virginia and Oklahoma, the other ends in that sentence, stand apart in the same way (and of Oklahoma only the south-east is named). The map is therefore the book’s alone, and the line under it says which ends of today’s range are left plain. Put to the builder as a decision.",
+  "The map, not added: the states of the older range (New Jersey, Maryland, Missouri, Kentucky, Tennessee), where the article says the bird has died out; and the United States as a whole for the opening’s words on its south-east, since sentences name states, which are parts the map’s set has.",
+  "No sentence of the article stands in quotation marks as the words of another work; none was left out for that. One sentence sets a single word in quotation marks (what the nest boxes are called); the page uses that sentence and says the word without the marks.",
+  "The first fun fact: the article’s sentence counts 27 or more kinds of vertebrates that use the holes, and then lists insects among its examples. The page keeps the count for the animals with backbones and tells the insects in a sentence of their own.",
+  "The article’s areas of clusters and territories are given in acres, with metric figures after them that are garbled (areas written as lengths). None is shown; they are among the candidates.",
+  "Food pictures: the three pairs (an ant for “ants”, a scarab beetle for “beetles”, a caterpillar for “caterpillars”) were all read before; the page asks for no new reading of a picture. Fruit and berries, which the bird takes occasionally, are told in the line.",
+  "Not used from Wikidata: the range map image (it names no source, and nothing is read from a map of someone else’s).",
+  "“Fledged” is the article’s word and is kept in the first line of Behaviour: no source in hand says whether it means leaving the nest or the first flight.",
+  "Length of the page: 57 statements and about 1,460 words on the face, above the 500 to 800 aimed at; the sources’ lines, the map with its legend and its two lines, three rulers and the status with its fixed lines make up a good part of it. What was cut for length is among the candidates."
+ ]
+}

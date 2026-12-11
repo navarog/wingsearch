@@ -1,0 +1,26 @@
+{
+ "bird": "Catharus guttatus",
+ "files": {
+  "sections/wikipedia/Hermit_thrush.html": {
+   "url": "https://en.wikipedia.org/wiki/Hermit_thrush",
+   "fetched": "2026-12-07T16:34:11Z",
+   "bytes": 180825,
+   "sha256": "29427172562a95b36efb23f990cbf510939819ce46523258d27a28721cab08bf",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q846350.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q846350.json",
+   "fetched": "2026-12-05T02:42:25Z",
+   "bytes": 148987,
+   "sha256": "cc905d20a6dfdd37afb8278246ff92cd5b12afad01d316a1e7597fc57d449e22",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q846350.html": {
+   "url": "https://www.wikidata.org/wiki/Q846350",
+   "fetched": "2026-12-07T16:34:21Z",
+   "bytes": 542520,
+   "sha256": "d5b075fada175529b8528495d85c99e7eb28ca594149dd4d9f29b67324644c6d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

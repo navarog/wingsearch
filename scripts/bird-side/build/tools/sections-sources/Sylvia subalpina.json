@@ -1,0 +1,40 @@
+{
+ "bird": "Sylvia subalpina",
+ "files": {
+  "sections/wikipedia/Moltoni%27s_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Moltoni%27s_warbler",
+   "fetched": "2026-12-07T20:32:53Z",
+   "bytes": 117010,
+   "sha256": "67552127e980a86bc9c8b4264e3a7b953541169ce2ab3713bd302469d7e2d385",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q110257513.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q110257513.json",
+   "fetched": "2026-12-05T03:12:28Z",
+   "bytes": 94587,
+   "sha256": "0ac2fd1eda5cb1f0700fa5084fc6723f9e3aec1071bb1baf01fb11125a6c787a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q110257513.html": {
+   "url": "https://www.wikidata.org/wiki/Q110257513",
+   "fetched": "2026-12-07T20:33:04Z",
+   "bytes": 345743,
+   "sha256": "7e12d9973e8bd87a1c08bbe74eb59485d88c59e80bfe089942c104af58f8f088",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q16635925.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16635925.json",
+   "fetched": "2026-12-05T02:55:05Z",
+   "bytes": 62501,
+   "sha256": "af9c94ddc1344ffdf2dd83032e77f4c59a9ad64460c7e28fd33d98118f305fbe",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q16635925.html": {
+   "url": "https://www.wikidata.org/wiki/Q16635925",
+   "fetched": "2026-12-07T20:32:58Z",
+   "bytes": 251242,
+   "sha256": "3d3dad89c539b442f6b5ff46a44b23514a41ea24683529fe0d23f37c95ce2c1f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

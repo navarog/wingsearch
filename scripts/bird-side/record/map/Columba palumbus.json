@@ -1,0 +1,36 @@
+{
+ "bird": "Columba palumbus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "is found in summer over the wooded districts of Europe",
+   "fact": "map1",
+   "why": "The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Europe is filled whole, the Faroe Islands with it, and the lines under the map name them. That is more land than the book means",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "all-year",
+   "words": "resident in the central and southern districts as well as in Northern Africa",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "up to lat. 65°–66° N.",
+   "why": "a limit (“up to”): a line of latitude that tells how far north in Europe the book has the bird in summer, and the map’s set has no area for it",
+   "fact": "nd1"
+  },
+  {
+   "words": "The nearer islands of the Azores and Madeira seem to mark the western limit",
+   "why": "the book names the islands only as what seems to mark the western limit of the range, and a limit is not filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "eastward the range cannot be traced with certainty beyond long. 60° E., a meridian which skirts the Ural Mountains and the Persian Gulf",
+   "why": "a direction and a limit: the book names a line of longitude, a range of mountains and a gulf to say how far east the bird could be traced",
+   "fact": "nd2"
+  }
+ ]
+}

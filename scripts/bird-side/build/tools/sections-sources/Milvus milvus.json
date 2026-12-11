@@ -1,0 +1,26 @@
+{
+ "bird": "Milvus milvus",
+ "files": {
+  "sections/wikipedia/Red_kite.html": {
+   "url": "https://en.wikipedia.org/wiki/Red_kite",
+   "fetched": "2026-12-07T20:34:01Z",
+   "bytes": 573188,
+   "sha256": "5892125497d438e8d5da09579ad55c74b1f626ffddcc6fec2e0f371f681e7c3c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q156250.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q156250.json",
+   "fetched": "2026-12-05T02:55:57Z",
+   "bytes": 221461,
+   "sha256": "176df12c76421fb85bf7182216449dfe877755f202ebc51a239f3502889cf3fd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q156250.html": {
+   "url": "https://www.wikidata.org/wiki/Q156250",
+   "fetched": "2026-12-07T20:34:06Z",
+   "bytes": 788185,
+   "sha256": "0090cf8c0f982f453517418171bfd13438df5c94098b5af93a0a0ded1d3e335f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

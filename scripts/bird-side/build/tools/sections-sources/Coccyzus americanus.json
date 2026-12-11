@@ -1,0 +1,26 @@
+{
+ "bird": "Coccyzus americanus",
+ "files": {
+  "sections/wikipedia/Yellow-billed_cuckoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-billed_cuckoo",
+   "fetched": "2026-12-07T15:12:35Z",
+   "bytes": 201658,
+   "sha256": "55088dfeb4c14134c2f0bcc93debfc52364928b4bb8dc99a212397b913475c46",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q852265.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q852265.json",
+   "fetched": "2026-12-05T02:49:12Z",
+   "bytes": 155062,
+   "sha256": "4f9156b1ddaf10fd433f8ad3d0e6272e773f50607eaf9bda635d61c2d7f39cda",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q852265.html": {
+   "url": "https://www.wikidata.org/wiki/Q852265",
+   "fetched": "2026-12-07T15:12:45Z",
+   "bytes": 569098,
+   "sha256": "68b14398d1812d83c7c7a1eb975a8939f31dbfdd31278eff6aec0e189164d1cf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

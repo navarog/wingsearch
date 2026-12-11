@@ -1,0 +1,912 @@
+{
+ "bird": "Pelecanus erythrorhynchos",
+ "slug": "american-white-pelican",
+ "name": "American White Pelican",
+ "sources": {
+  "wikipedia": "American_white_pelican",
+  "wikidata": "Q735190"
+ },
+ "why": [
+  "The lead is the fishing in company: the article has these pelicans feed in groups and herd fish for each other where a brown pelican would dive, and a book of 1840–44 watched a flock drive small fishes into the shallows. The game card’s own line is about the same habit.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the male’s bill against the female’s, a wild bird’s years against the record in captivity. The book says of itself that it knows nothing of nests, eggs or young, so Nesting is the article’s. The packet names no figure of the book: the page has no picture."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Fishing together",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A brown pelican dives after its food. This pelican does not: it takes its prey as it swims.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "These pelicans like to feed in groups of twelve or more, so that they can work together and herd fish for each other.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1840–44 tells how the pelicans drive the little fishes toward the shallow shore, and what they do there:",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "size2",
+      "from": "with their enormous pouches",
+      "to": "devour them in thousands."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, about",
+       "stat": {
+        "id": "len",
+        "fig": "130–180",
+        "unit": "cm",
+        "as": "130–180 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "word": "number2",
+          "from": "Length to end of tail",
+          "to": "61¾ inches"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, about",
+       "stat": {
+        "id": "span",
+        "fig": "240–300",
+        "unit": "cm",
+        "as": "240–300 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "number3"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, typically",
+       "stat": {
+        "id": "mass",
+        "fig": "5.0–9.1",
+        "unit": "kg",
+        "as": "5.0 and 9.1 kg",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An old male in a book of 1840–44:",
+        "stat": {
+         "id": "mass-book",
+         "word": "number4",
+         "from": "17½ lbs.",
+         "to": "17½ lbs."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s bill",
+       "stat": {
+        "id": "bill-m",
+        "fig": "290–390",
+        "unit": "mm",
+        "as": "290–390 mm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s bill",
+       "stat": {
+        "id": "bill-f",
+        "fig": "260–360",
+        "unit": "mm",
+        "as": "260–360 mm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "But for their size, male and female look exactly alike: bright white nearly all over, with black flight feathers that hardly show unless the bird is flying.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In the breeding season the bill, the feet and the bare skin round the eye are vivid orange; outside it these parts are duller.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For nesting it chooses islands in remote lakes, of fresh or brackish water, inland in North America.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it prefers bays, lakes and estuaries, and is rarely seen on the open shore of the sea.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Food one bird eats in a day: more than",
+       "stat": {
+        "id": "daily",
+        "fig": "1.8",
+        "unit": "kg",
+        "as": "1.8 kg",
+        "on": [
+         "wp:Food_and_feeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The fish it eats may be as small as a minnow or as big as a pickerel of 3.5 pounds; typical prey are carp, chub, perch, trout and catfish.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s5",
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1840–44 tells of one young bird killed in East Florida: its stomach held several hundred fishes of the size of minnows.",
+      "on": [
+       "food7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "usually two or three eggs",
+        "on": [
+         "wp:Reproduction/p2/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Pairs at one breeding site",
+       "stat": {
+        "id": "pairs",
+        "fig": "10,000",
+        "unit": "pairs",
+        "as": "up to 10,000 pairs",
+        "on": [
+         "wp:Reproduction/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest the birds scrape a shallow hollow in the ground and gather some sticks, twigs, reeds or other such bits into it.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays her eggs after about a week of courting and nest-building: sometimes only one, sometimes as many as six. Both parents sit on them, for about a month.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Three to four weeks after hatching the young go from the nest; by then, usually, just one chick of a nest is still alive.",
+      "on": [
+       "wp:Reproduction/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1840–44 found these pelicans almost idle for most of the day: they fished only soon after sunrise and again about an hour before sunset. At times the whole flock would rise high into the air and circle widely.",
+      "on": [
+       "habitat8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Among North America’s birds only the California condor has a larger wingspan on average. Such wings let the pelican soar with ease on migration.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A book of 1840–44, in its account of this pelican, writes of a",
+      "on": [
+       "voice6"
+      ]
+     },
+     "more": {
+      "id": "voice1q",
+      "quote": "voice6"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-KY",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Kentucky, Pelicans",
+       "to": "frequently seen"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat9",
+       "from": "from Texas to South Carolina",
+       "to": "from Texas to South Carolina"
+      },
+      "why": "a limit (“from … to”): the book tells its winter range by the two ends and does not name the lands between them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat9",
+       "from": "the Missouri, Mississippi, and Ohio",
+       "to": "the Missouri, Mississippi, and Ohio"
+      },
+      "why": "rivers: the book speaks of the lakes and rivers that adjoin them, not of the states of those names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat9",
+       "from": "from California northward",
+       "to": "lat. 61°"
+      },
+      "why": "a limit and a direction (“from … northward to”), and the far end is a line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat9",
+       "from": "Accidental in the Middle Atlantic Districts",
+       "to": "Accidental in the Middle Atlantic Districts"
+      },
+      "why": "the book calls the bird accidental there, which is a straggler"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "food7",
+       "from": "East Florida, one of them",
+       "to": "chanced to pass"
+      },
+      "why": "the book tells there of a single bird that chanced to pass, in a story about its food; it does not say that the bird is found in that land"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range1",
+       "from": "that found in Europe",
+       "to": "that found in Europe"
+      },
+      "why": "the book speaks there of another bird: it says the white pelican of Europe is not this one"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Kentucky is filled whole for birds seen on one river there, the Ohio. The winter range that the book tells by two ends (“from Texas to South Carolina”) fills nothing, and neither does East Florida, where it tells of a single bird.",
+    "on": [
+     "habitat1",
+     "food7",
+     "habitat9"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-MB",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_ecology/p2/s3",
+      "from": "Manitoba"
+     }
+    },
+    {
+     "area": [
+      "CA-ON",
+      "US-NV"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_ecology/p1/s5",
+      "from": "southeastern Ontario",
+      "to": "western Nevada"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_ecology/p3/s1",
+      "from": "central California"
+     }
+    },
+    {
+     "area": "US-MN",
+     "kind": "winters",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_ecology/p3/s1",
+      "from": "St. Paul, Minnesota"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A book of 1840–44 fills Kentucky; sentences of Wikipedia’s fill Manitoba, Ontario and Nevada for their colonies, California and Minnesota for the winter. The words “interior North America” are not drawn: of Canada and the United States only these parts are filled. Florida and Costa Rica, named below with the winter range, are left plain; so are Texas and South Carolina, the two ends the book gives.",
+    "of": [
+     "map1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding grounds lie inland in North America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Each spring about 180,000 of these pelicans fly to Canada to breed: 40% of all there are in the world. Manitoba has half of them.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1",
+       "wp:Distribution_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It spends the winter on two coasts and along a river. On the Pacific and on the Gulf of Mexico its winter range begins at central California and at Florida and runs down to Costa Rica; the river is the Mississippi.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng4",
+      "say": "A book of 1840–44 calls it common in winter from Texas to South Carolina, and has it breeding from California northward to latitude 61°.",
+      "on": [
+       "habitat9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Around the middle of the 1900s its numbers dropped sharply; too much spraying of DDT and poisons like it on farms, and the draining and fouling of wetlands, are blamed.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "After stricter laws to protect the environment came into force, the populations recovered well. Today they hold steady or grow a little.",
+      "on": [
+       "wp:Status_and_conservation/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A wild bird may live",
+        "stat": {
+         "id": "life-wild",
+         "fig": "16",
+         "unit": "years",
+         "as": "more than 16 years",
+         "on": [
+          "wp:Distribution_and_ecology/p4/s1"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "The record in captivity",
+        "other": true,
+        "stat": {
+         "id": "life-kept",
+         "fig": "34",
+         "unit": "years",
+         "as": "over 34 years",
+         "on": [
+          "wp:Distribution_and_ecology/p4/s2"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the breeding season a flattened “horn” grows on the upper bill of both sexes; no other of the eight pelican species has one. It drops off after the birds have mated and laid their eggs.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "If one pelican happens to gape, says a book of 1840–44, all the others open their long, broad bills one after another, as if out of sympathy,",
+      "on": [
+       "habits4"
+      ]
+     },
+     "more": {
+      "id": "ff2q",
+      "quote": "habits4",
+      "from": "yawning lazily",
+      "to": "ludicrously."
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name says “red-billed pelican”: Pelecanus is Latin for a pelican, and erythrorhynchos is built from Ancient Greek words for “red” and “bill”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789 and coined the name Pelecanus erythrorhynchos.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1840–44 gives it the scientific name Pelecanus Americanus. Its writer says the bird had till then been taken for the white pelican of Europe; he found it quite different and named it for his own country.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Deep water is one place where working together is hard, since the fish can dive away there; then the birds prefer to feed alone.",
+   "on": [
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "the page ran long; the lead keeps the fishing in company"
+  },
+  {
+   "say": "After leaving the nest the young live for a month in a group, a creche or “pod”; there they moult and at last learn to fly.",
+   "on": [
+    "wp:Reproduction/p3/s3"
+   ],
+   "why": "the page ran long; Nesting ends with the young going from the nest"
+  },
+  {
+   "say": "Once the young can fly, father and mother look after them for about three weeks more.",
+   "on": [
+    "wp:Reproduction/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The birds are back on their breeding grounds by March or April and go south again by September or October.",
+   "on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p3/s5"
+   ],
+   "why": "the page ran long; Range keeps where, not when"
+  },
+  {
+   "say": "Pelicans that nest on salty lakes, where there is little to eat, will go a long way to feed.",
+   "on": [
+    "wp:Food_and_feeding/p1/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It also eats crayfish and amphibians, and now and then the larvae of salamanders.",
+   "on": [
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "the page ran long; Food keeps the fish"
+  },
+  {
+   "say": "Now and then these pelicans steal food from other birds: fish from gulls, cormorants and other pelicans on the water; once a great blue heron was robbed as both big birds flew.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3",
+    "wp:Food_and_feeding/p2/s4"
+   ],
+   "why": "the page ran long (cut in the pass for the checker); two fun facts stay"
+  },
+  {
+   "say": "A feeding pelican lets people come fairly near; yet the birds may leave their nests for a while when someone comes too near the colony. Another bird they may fight off with their bills.",
+   "on": [
+    "wp:Predation/p1/s5",
+    "wp:Predation/p1/s6"
+   ],
+   "why": "the page ran long; Behaviour keeps the book’s day and the soaring"
+  },
+  {
+   "say": "Foxes and coyotes prey on colonies they can reach; several gulls and the raven take eggs and nestlings; owls, hawks and eagles may hunt the young. A full-grown pelican has few enemies.",
+   "on": [
+    "wp:Predation/p1/s2",
+    "wp:Predation/p1/s3",
+    "wp:Predation/p1/s7"
+   ],
+   "why": "lists of other animals; they say little of this bird"
+  },
+  {
+   "say": "The colony farthest north is on islands of the Slave River, where it runs in rapids; a town of Alberta lies on one side and a town of the Northwest Territories on the other.",
+   "on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ],
+   "why": "the two lands are named for two towns, and the sentence does not say on which side the colony lies; nothing is drawn for it"
+  },
+  {
+   "say": "About 10–20% of all these pelicans nest on one island of Great Salt Lake, Gunnison Island.",
+   "on": [
+    "wp:Distribution_and_ecology/p1/s4"
+   ],
+   "why": "the page ran long; the sentence names no land the map has"
+  },
+  {
+   "say": "In Canada the nesting lands run from British Columbia’s coast eastward to two lakes of Ontario.",
+   "on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ],
+   "why": "the two ends of a stretch; Range keeps the count of birds and Manitoba’s share"
+  },
+  {
+   "say": "Since 2015 several groups have come to one bird sanctuary on a bay in Washington state.",
+   "on": [
+    "wp:Distribution_and_ecology/p1/s3"
+   ],
+   "why": "one place and a few groups; no line and no fill for it"
+  },
+  {
+   "say": "Hurricanes often blow birds off their way; such strays have turned up in the Caribbean. Colombia had its first in 1997, on San Andrés Island.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s4",
+    "wp:Distribution_and_ecology/p3/s5"
+   ],
+   "why": "strays; the map fills no land for them"
+  },
+  {
+   "say": "More than 100,000 grown birds were thought to live in the wild by the 1980s; Canada then had 33,000 nests in 50 colonies, the United States 18,500 nests in 14 to 17.",
+   "on": [
+    "wp:Status_and_conservation/p3/s3"
+   ],
+   "why": "counts of the 1980s; the page ran long, and Range has the newer count for Canada"
+  },
+  {
+   "say": "As far as is known, nests fail most often because habitat is lost; floods and droughts keep coming back. People cause losses too: fishing gear in which birds get caught, boats that disturb them, poaching.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the fall and the recovery of the numbers"
+  },
+  {
+   "say": "Shores that wash away at colonies are still a problem in places, and now and then many birds are poisoned at once where pesticides are used.",
+   "on": [
+    "wp:Status_and_conservation/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A law of 1918 on migratory birds protects it.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "the sentence gives the law’s name and no more"
+  },
+  {
+   "say": "A book of 1840–44 says its eyes seemed to rival the purest diamond in brightness, and that it carries its crest spread wide, as if parted in two.",
+   "on": [
+    "size4"
+   ],
+   "why": "the page ran long; the article gives the eye a colour that changes with age and season"
+  },
+  {
+   "say": "The same book: in spring the orange-red of legs, feet, pouch and bill is far richer; in the autumn months these parts are pale.",
+   "on": [
+    "size4"
+   ],
+   "why": "it says what the article’s line on the bare parts says"
+  },
+  {
+   "say": "The same book: plumage pure white; the crest, the long feathers on the breast and some near the edge of the wing pale yellow; the large quills of the wing black.",
+   "on": [
+    "look1"
+   ],
+   "why": "it agrees with the article’s line on the plumage; the page ran long"
+  },
+  {
+   "say": "The feathers of the breast are yellowish from early spring until breeding is over; after the moult the top of the head is often greyish.",
+   "on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The book’s writer could say nothing of nests, eggs or young: he had not been in the countries where the birds were said to breed.",
+   "on": [
+    "nest6"
+   ],
+   "why": "about the writer, not the bird; said among the doubts"
+  },
+  {
+   "say": "The book’s writer often saw these pelicans on the sand-bars of the Ohio when he first moved to Kentucky, somewhat more than thirty years before.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the map’s legend shows these words; no line of its own"
+  },
+  {
+   "say": "Gmelin went by a “rough-billed pelican” of John Latham’s, described in 1785; Latham had three specimens in London; they had come from New York and from the region of Hudson Bay.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page ran long; the two places are named for specimens, not as places of the bird"
+  },
+  {
+   "say": "In North America few native birds are as long; in length it rivals the trumpeter swan.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a ranking by length; the ranking by wingspan is shown"
+  },
+  {
+   "say": "Its weight can be anything from 3.5 to 13.6 kg. One study weighed eleven males (6.34 kg on average) and half a dozen females (4.97 kg).",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ],
+   "why": "too many figures for one bird; the typical span is shown"
+  },
+  {
+   "say": "A young bird is light grey, its nape darker and brownish. A chick has no feathers at first; white down comes next.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On migration it flies over deserts and mountains but keeps away from the open ocean.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s3"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives about 130–180 cm. The book’s old male measured 61¾ inches to the end of the tail; behind the “i” it stands in the book’s own words and unit and is not turned into centimetres (the checker cannot hold a number with a fraction sign against a conversion). It lies inside the article’s span.",
+  "The wingspan: the article gives about 240–300 cm. The book’s old male had 103 inches (shown as 261.6 cm behind the “i”), inside that span. The card prints 274 cm. Wikidata’s 271.5 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies: not shown.",
+  "The weight: the article’s typical span (5.0 to 9.1 kg) stands on the face. The book’s old male weighed 17½ lbs.; it is shown in the book’s own words and unit and is not turned into kilograms. As a figure (number4) the generator could not take it: it stops on the sign for a half (request written). Wikidata gives a male 6.92 kg and a female 4.97 kg from a paper on body sizes; the article’s study has 6.34 kg for males and the same 4.97 kg for females. Neither pair is shown.",
+  "The hedge “about” of the length and the wingspan stands in the names over the figures, because in the sentence it stands before the figure in inches and cannot be taken into the figure’s own words. The same for “typically” (the weight) and “more than” (the food of a day).",
+  "Who named it: the book’s writer says the bird had been taken for Europe’s white pelican until he found it different, and names it Pelecanus Americanus. The article has it described and named by Gmelin in 1789, after Latham’s account of 1785. Both are shown, each with its source; the page does not say which name holds today beyond using the card’s.",
+  "The breeding range: the book has it from California northward to latitude 61°; the article names inland North America, its farthest colony north on the Slave River and its farthest south in Ontario and Nevada. The lines are the article’s, with the book’s range under them as the book’s.",
+  "The winter range: the book has Texas to South Carolina, on the coast and on waters near three rivers; the article has two coasts, beginning at central California and at Florida and ending at Costa Rica, and the Mississippi up to a town of Minnesota. Both are shown.",
+  "The article places the southernmost colonies in the south-east of Ontario and gives two lakes in the west of that province as the eastern end of nesting in Canada. The page takes no side: the legend shows the sentence’s words, and Ontario is filled whole.",
+  "The colonies: one sentence gives several hundred pairs to a colony, another up to 10,000 pairs at a site. The larger figure is shown and named as an upper end. A third sentence (under Predation) says the birds only occasionally nest on islands that lie apart; the page follows the sentence that has them nest on islands.",
+  "Nesting rests on the article alone: the book says in its own words that its writer knew nothing of nests, eggs or young.",
+  "The voice: the book’s passage begins in the middle of a sentence. The page shows it as a quotation and says only that it stands in the book’s account of this pelican.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year; its sentence on California’s own listing is a state’s, not the Red List’s, and is not shown.",
+  "The map, the book: Kentucky is filled for the birds seen on the Ohio at Louisville. Florida was filled at first for the one bird killed in East Florida; a second reader doubted that one bird that chanced to pass makes a place of the bird, so the fill went out and the words are listed as not drawn. The book’s ranges are told by their ends and by a line of latitude and fill nothing; its Missouri, Mississippi and Ohio are rivers.",
+  "The map, the article: Manitoba, Ontario and Nevada are filled for the sentences that place colonies there; California for the winter (the sentence names a part of it, and as the northern end of the Pacific winter coast it touches the filled Nevada); Minnesota for the winter too (the end of the winter stretch on the Mississippi; it touches the filled Manitoba and Ontario, which are breeding lands). Canada and the United States are filled in these parts only, since the sources name parts that the map’s set has.",
+  "The map, “interior North America”: by the ruling of 7 Dec 2026 on a region of North America named as a whole these words are drawn as Canada and the United States. Tried once; the second reader, who is not given the ruling, read the fill false (the words name a continent, neither land), so it went out and the line under the map says the words are not drawn. The generator refuses the main part of the United States beside the book’s state, so the one try used the whole land, which holds Alaska and Hawaii.",
+  "Not drawn for the article: Florida and Costa Rica (ends of the winter range that would stand apart from the filled lands), British Columbia (an end that would stand apart), Alberta and the Northwest Territories (named for two towns), Washington (one sanctuary), the Caribbean and Colombia (strays), New York and the region of Hudson Bay (specimens). The line under the map says of Florida and Costa Rica only that they are left plain: a second reader twice doubted the reason when the line gave it, because California, named beside Florida in the same sentence, is filled.",
+  "Europe, in the line on the book’s name, is the land of another pelican: the book says its bird is not that one. It is listed among the book’s words that are not drawn. Germany stands there only as a naturalist’s home.",
+  "No food picture: the build has no picture of a fish, which is the main food; the food is said in lines.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 56 statements and a little over 1,000 words on the face; the map with its legend and its two lines takes about 150 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "a listing of one state, by a department of California; not the Red List, and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

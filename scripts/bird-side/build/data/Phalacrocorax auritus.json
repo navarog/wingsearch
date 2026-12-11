@@ -1,0 +1,1356 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phalacrocorax auritus",
+ "common": "Double-Crested Cormorant",
+ "card": {
+  "id": 99,
+  "common": "Double-Crested Cormorant",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 132,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Cormorant colonies can be so dense that their guano kills the trees.",
+  "power": "Discard 1 [fish] to tuck 2 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-6",
+   "leaf": 693,
+   "page": "423",
+   "lines": [
+    [
+     693,
+     1
+    ],
+    [
+     693,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 693,
+     "page": "423",
+     "text_layer": "THE DOUBLE-CRESTED CORMORANT. ~PHALACROCORAX DILOPHUS, Swains. PLATE CCCCXVI.—Mate.",
+     "text": "THE DOUBLE-CRESTED CORMORANT. Phalacrocorax dilophus, Swains. PLATE CCCCXVI.—Male.",
+     "differences": [
+      {
+       "text_layer": "~PHALACROCORAX DILOPHUS",
+       "scan": "Phalacrocorax dilophus"
+      },
+      {
+       "text_layer": "Mate.",
+       "scan": "Male."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Double-crested Cormorant”, Phalacrocorax dilophus, Swains.: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n562/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the word “Male” in capitals and small capitals; they are set here with small letters. The mark before the scientific name on the scan is a cross in pencil, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 693,
+   "page": "423",
+   "lines": [
+    [
+     693,
+     26
+    ],
+    [
+     693,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 693,
+     "page": "423",
+     "text_layer": "To the low islands above alluded to, the beautiful Cormorant represented in the plate before you, resorts each spring, for the purpose of breeding. It arrives from the south about the beginning of May, or as soon as the waters of the Gulf are sufficiently free of ice to enable it to procure food.",
+     "text": "To the low islands above alluded to, the beautiful Cormorant represented in the plate before you, resorts each spring, for the purpose of breeding. It arrives from the south about the beginning of May, or as soon as the waters of the Gulf are sufficiently free of ice to enable it to procure food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n562/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 693,
+   "page": "423",
+   "lines": [
+    [
+     693,
+     29
+    ],
+    [
+     693,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 693,
+     "page": "423",
+     "text_layer": "The winter it spends on our eastern coasts, but it rarely proceeds farther south than the Capes of North Carolina, about which it meets its southern friend the Florida Cormorant, on whose dominions, however, it does not venture.",
+     "text": "The winter it spends on our eastern coasts, but it rarely proceeds farther south than the Capes of North Carolina, about which it meets its southern friend the Florida Cormorant, on whose dominions, however, it does not venture.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n562/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 694,
+   "page": "424",
+   "lines": [
+    [
+     694,
+     1
+    ],
+    [
+     694,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 694,
+     "page": "424",
+     "text_layer": "They enter our large bays, rivers and creeks, going up as far as the tide, but are seldom or never seen fishing in freshwater.",
+     "text": "They enter our large bays, rivers and creeks, going up as far as the tide, but are seldom or never seen fishing in fresh-water.",
+     "differences": [
+      {
+       "text_layer": "freshwater",
+       "scan": "fresh-water"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 694,
+   "page": "424",
+   "lines": [
+    [
+     694,
+     3
+    ],
+    [
+     694,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 694,
+     "page": "424",
+     "text_layer": "Their stay along the Middle Districts continues from the beginning of October to the middle of April; farther east they are seen a month earlier, and disappear a fortnight later. A good number breed on the Seal Islands off the Bay of Fundy, but the greater part return to Labrador and Baffin’s Bay, where Dr. Ricuarpson found this species.",
+     "text": "Their stay along the Middle Districts continues from the beginning of October to the middle of April; farther east they are seen a month earlier, and disappear a fortnight later. A good number breed on the Seal Islands off the Bay of Fundy, but the greater part return to Labrador and Baffin’s Bay, where Dr. Richardson found this species.",
+     "differences": [
+      {
+       "text_layer": "Ricuarpson",
+       "scan": "Richardson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 694,
+   "page": "424",
+   "lines": [
+    [
+     694,
+     17
+    ],
+    [
+     694,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 694,
+     "page": "424",
+     "text_layer": "A few miles from one of the entrances of the Harbour of Whapatiguan, is a low and flat island about a mile in length, on which the present species breeds. As we sailed past it, we could easily observe the birds on their nests, all over the rock, which was completely white-washed with their excrement, that emitted a disagreeable odour to a great distance.",
+     "text": "A few miles from one of the entrances of the Harbour of Whapatiguan, is a low and flat island about a mile in length, on which the present species breeds. As we sailed past it, we could easily observe the birds on their nests, all over the rock, which was completely white-washed with their excrement, that emitted a disagreeable odour to a great distance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 694,
+   "page": "424",
+   "lines": [
+    [
+     694,
+     33
+    ],
+    [
+     694,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 694,
+     "page": "424",
+     "text_layer": "At the first shot, hundreds of young ones scrambled out of their nests, and huddled together in packs of fifteen or twenty. When the men approached them, they opened their bills, squeaked, hissed, and puffed in a most outrageous manner; and the noise produced by the multitudes on the island was not merely disagreeable, but really shocking.",
+     "text": "At the first shot, hundreds of young ones scrambled out of their nests, and huddled together in packs of fifteen or twenty. When the men approached them, they opened their bills, squeaked, hissed, and puffed in a most outrageous manner; and the noise produced by the multitudes on the island was not merely disagreeable, but really shocking.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n563/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 695,
+   "page": "425",
+   "lines": [
+    [
+     695,
+     10
+    ],
+    [
+     695,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 695,
+     "page": "425",
+     "text_layer": "The Double-crested Cormorant forms its nest of sea-weeds, some sticks, moss, and clods of earth, with grass adhering to them, which it piles up into a solid mass, often as high as three feet from the rock, with a diameter of fifteen or eighteen inches at the top, and of two and a half feet at the base.",
+     "text": "The Double-crested Cormorant forms its nest of sea-weeds, some sticks, moss, and clods of earth, with grass adhering to them, which it piles up into a solid mass, often as high as three feet from the rock, with a diameter of fifteen or eighteen inches at the top, and of two and a half feet at the base.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 695,
+   "page": "425",
+   "lines": [
+    [
+     695,
+     15
+    ],
+    [
+     695,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 695,
+     "page": "425",
+     "text_layer": "The nests are placed as near each other as the nature of the ground will permit, and a great number which appeared to have stood out against the winter storms, had been enlarged and repaired that season.",
+     "text": "The nests are placed as near each other as the nature of the ground will permit, and a great number which appeared to have stood out against the winter storms, had been enlarged and repaired that season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 695,
+   "page": "425",
+   "lines": [
+    [
+     695,
+     22
+    ],
+    [
+     695,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 695,
+     "page": "425",
+     "text_layer": "The eggs are three or four, average two and a half inches in length by one inch and four and a half eighths in breadth, and have an elongated form. ‘They are covered with a calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint",
+     "text": "The eggs are three or four, average two and a half inches in length by one inch and four and a half eighths in breadth, and have an elongated form. They are covered with a calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint",
+     "differences": [
+      {
+       "text_layer": "‘They",
+       "scan": "They"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 700 % and set beside the full stop after “form” in the same cut-out, the mark after “tint” has a tail below the line: the print has a comma where the paragraph ends, a misprint; the passage now ends at “tint”, before that mark, so that no mark is shown that the print does not have; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "greenish-blue tint.",
+        "picture_has": "greenish-blue tint,",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. Everything else agrees. The last mark, after 'tint' at the end of the paragraph, looks like a point with a short tail below it, that is more like a comma than like the clean round full stops after 'day' and 'form' in the same cut-out. It may be a full stop with spread ink or a speck under it; I could not read it for certain and did not decide in favour of the words.",
+      "words": "The eggs are three or four, average two and a half inches in length by one inch and four and a half eighths in breadth, and have an elongated form. They are covered with a calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint.",
+      "then": "corrected: enlarged to 700 % and set beside the full stop after “form” in the same cut-out, the mark after “tint” has a tail below the line: the print has a comma where the paragraph ends, a misprint; the passage now ends at “tint”, before that mark, so that no mark is shown that the print does not have; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All the words given agree. After the last word 'tint' the print has a closing mark that is slightly worn: it looks like a full stop, possibly a comma; it lies after the last word given and is not compared. A small raised speck stands before 'inch' in line 2; it looks like a flaw in the paper.",
+       "words": "The eggs are three or four, average two and a half inches in length by one inch and four and a half eighths in breadth, and have an elongated form. They are covered with a calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 695,
+   "page": "425",
+   "lines": [
+    [
+     695,
+     27
+    ],
+    [
+     695,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 695,
+     "page": "425",
+     "text_layer": "The young when just hatched, are of a bluish-black colour, tinged with purple, and look extremely odd. They remain blind for several days, and for about a fortnight are fed by the parents with the greatest care, the food being regurgitated into their open throats.",
+     "text": "The young when just hatched, are of a bluish-black colour, tinged with purple, and look extremely odd. They remain blind for several days, and for about a fortnight are fed by the parents with the greatest care, the food being regurgitated into their open throats.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 695,
+   "page": "425",
+   "lines": [
+    [
+     695,
+     37
+    ],
+    [
+     695,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 695,
+     "page": "425",
+     "text_layer": "By the middle of August all these birds remove southward, along Newfound- Jand, by Cape Breton Island, and the shores of Nova Scotia, scarcely any remaining on the coast of the first during winter, when indeed net many are seen farther east than the Bay of Halifax.",
+     "text": "By the middle of August all these birds remove southward, along Newfoundland, by Cape Breton Island, and the shores of Nova Scotia, scarcely any remaining on the coast of the first during winter, when indeed not many are seen farther east than the Bay of Halifax.",
+     "differences": [
+      {
+       "text_layer": "Newfound- Jand",
+       "scan": "Newfoundland"
+      },
+      {
+       "text_layer": "net many",
+       "scan": "not many"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n564/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 696,
+   "page": "426",
+   "lines": [
+    [
+     696,
+     6
+    ],
+    [
+     696,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 696,
+     "page": "426",
+     "text_layer": "The flight of this species is strong and well sustained, altho not so rapid as that of the Florida Cormorant. It sails at times in a beautiful manner, and at a great height above the waters.",
+     "text": "The flight of this species is strong and well sustained, although not so rapid as that of the Florida Cormorant. It sails at times in a beautiful manner, and at a great height above the waters.",
+     "differences": [
+      {
+       "text_layer": "altho not",
+       "scan": "although not"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 696,
+   "page": "426",
+   "lines": [
+    [
+     696,
+     8
+    ],
+    [
+     696,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 696,
+     "page": "426",
+     "text_layer": "Like other species, the Doublecrested Cormorants are fond of sunning themselves, with their wings spread out. They walk awkwardly, and cannot run without the aid of their wings. In order to arise from the water, in which they sink so as nearly to be covered when swimming, they are obliged to run and beat the surface for many yards, before they get fairly on wing.",
+     "text": "Like other species, the Double-crested Cormorants are fond of sunning themselves, with their wings spread out. They walk awkwardly, and cannot run without the aid of their wings. In order to arise from the water, in which they sink so as nearly to be covered when swimming, they are obliged to run and beat the surface for many yards, before they get fairly on wing.",
+     "differences": [
+      {
+       "text_layer": "Doublecrested",
+       "scan": "Double-crested"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 696,
+   "page": "426",
+   "lines": [
+    [
+     696,
+     13
+    ],
+    [
+     696,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 696,
+     "page": "426",
+     "text_layer": "Their food consists of shrimps, lents, capelings, codlings, and other fishes, scarcely any kind coming amiss unless too strong or of too great a size.",
+     "text": "Their food consists of shrimps, lents, capelings, codlings, and other fishes, scarcely any kind coming amiss unless too strong or of too great a size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 696,
+   "page": "426",
+   "lines": [
+    [
+     696,
+     34
+    ],
+    [
+     696,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 696,
+     "page": "426",
+     "text_layer": "Common as far south as the coast of Maryland, in winter. Breeds in Newfoundland and Labrador, as well as on the Saskatchewan.",
+     "text": "Common as far south as the coast of Maryland, in winter. Breeds in Newfoundland and Labrador, as well as on the Saskatchewan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size14",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 696,
+   "page": "426",
+   "lines": [
+    [
+     696,
+     33
+    ],
+    [
+     696,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 696,
+     "page": "426",
+     "text_layer": "Male, 33, 51.",
+     "text": "Male, 33, 51.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n565/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-6",
+   "leaf": 697,
+   "page": "427",
+   "lines": [
+    [
+     697,
+     33
+    ],
+    [
+     697,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "427",
+     "text_layer": "Length to end of tail 33 inches",
+     "text": "Length to end of tail 33 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n566/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n566/mode/1up"
+   ],
+   "label": "Length to end of tail, adult male",
+   "value": "33",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "83.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-6",
+   "leaf": 697,
+   "page": "427",
+   "lines": [
+    [
+     697,
+     33
+    ],
+    [
+     697,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "427",
+     "text_layer": "Length to end of tail 33 inches, to end of wings 29, to end of claws 33; extent of wings 51",
+     "text": "Length to end of tail 33 inches, to end of wings 29, to end of claws 33; extent of wings 51",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n566/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n566/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "51",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "129.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest2",
+     "habitat1",
+     "habitat2",
+     "range10",
+     "range5",
+     "nest4",
+     "size2",
+     "nest8",
+     "size3",
+     "food2",
+     "habitat3",
+     "habits2",
+     "habits3",
+     "food8",
+     "range8",
+     "size14",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 693,
+   "parts": [
+    [
+     "The objects that",
+     "of reproduction."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 693,
+   "parts": [
+    [
+     "From the hoary",
+     "cold sky."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 693,
+   "parts": [
+    [
+     "Should the northern",
+     "your lot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 693,
+   "parts": [
+    [
+     "It arrives from",
+     "procure food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 694,
+   "parts": [
+    [
+     "From his account",
+     "Arctic circle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 694,
+   "parts": [
+    [
+     "It is probable",
+     "recognise them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 694,
+   "parts": [
+    [
+     "As we sailed",
+     "great distance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 694,
+   "parts": [
+    [
+     "My son, accompanied",
+     "Mr. Emery."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 694,
+   "parts": [
+    [
+     "The moment they",
+     "large bodies."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 694,
+   "parts": [
+    [
+     "They were so",
+     "were obtained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 694,
+   "parts": [
+    [
+     "When the men",
+     "really shocking."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 694,
+   "parts": [
+    [
+     "Some of the nests",
+     "the nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 694,
+   "parts": [
+    "It was",
+    {
+     "leaf": 695,
+     "p": [
+      "~ curious to",
+      "of turtles."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 695,
+   "parts": [
+    [
+     "The materials and",
+     "brought to me."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 695,
+   "parts": [
+    [
+     "The whole has",
+     "of waterbirds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 695,
+   "parts": [
+    [
+     "Many, however, lay",
+     "during tempests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 695,
+   "parts": [
+    [
+     "The whole surface",
+     "warm day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 695,
+   "parts": [
+    [
+     "They are covered with long",
+     "for themselves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 695,
+   "parts": [
+    [
+     "The fishermen and",
+     "commit Voz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 695,
+   "parts": [
+    "VI. 58",
+    {
+     "leaf": 696,
+     "p": [
+      "great havoc among",
+      "or bait."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 696,
+   "parts": [
+    [
+     "The old birds",
+     "to account."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 696,
+   "parts": [
+    [
+     "I have never",
+     "be procured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 696,
+   "parts": [
+    [
+     "Of the codlings",
+     "deeper water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 696,
+   "parts": [
+    [
+     "I never saw a",
+     "in America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 696,
+   "parts": [
+    "Biog., vol. ili. p. 420; vol. v. p. 629."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 696,
+   "parts": [
+    [
+     "Breeds in Newfoundland",
+     "the Saskatchewan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 696,
+   "parts": [
+    "Adult Male at the commencement of the breeding season."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 697,
+   "parts": [
+    [
+     "Feet short, stout,",
+     "and roundish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 697,
+   "parts": [
+    [
+     "From behind the",
+     "recurved feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 697,
+   "parts": [
+    [
+     "Length to end",
+     "lbs. 7 oz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 698,
+   "parts": [
+    [
+     "The bills are",
+     "recurved feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 698,
+   "parts": [
+    [
+     "The width of",
+     "close together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 698,
+   "parts": [
+    [
+     "Qsophagus 16 inches",
+     "its fundus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 698,
+   "parts": [
+    [
+     "The stomach, c",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 698,
+   "parts": [
+    [
+     "The proventricular glands,",
+     "14 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 698,
+   "parts": [
+    [
+     "The lobes of",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 698,
+   "parts": [
+    [
+     "The duodenum, d",
+     "turns in all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 698,
+   "parts": [
+    [
+     "It measures 5",
+     "44 twelfths,"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest2",
+  "habitat1",
+  "habitat2",
+  "range10",
+  "range5",
+  "nest4",
+  "size2",
+  "nest8",
+  "size3",
+  "food2",
+  "habitat3",
+  "habits2",
+  "habits3",
+  "food8",
+  "range8",
+  "size14",
+  "number1",
+  "number2"
+ ]
+}

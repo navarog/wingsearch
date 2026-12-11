@@ -1,0 +1,768 @@
+{
+ "bird": "Thinornis novaeseelandiae",
+ "slug": "shore-plover",
+ "name": "Shore Plover",
+ "sources": {
+  "wikipedia": "Shore_plover",
+  "wikidata": "Q11842208"
+ },
+ "why": [
+  "The article opens with how rare the bird is, and tells that the whole species once held on at a single island. So the lead is that island, with the count of birds alive beside it; the ruler under Conservation draws the breeding pairs year by year.",
+  "The bird has a book, Buller’s of 1888, and no picture. The book carries the measures in inches, the alarm cry, the feeding beside godwits and an account of the nest by T. H. Potts; the article carries the look, the covered nests, the decline and the rescue. Habitat and Food were thin and stand as one part. The map is the book’s: it still shows the South Island, and the line under it says that the bird is gone from there."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Once down to one island",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is among the rarest shorebirds on Earth. Once it lived right round the coast of New Zealand; today it is found only on a few islands off the shore.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Alive in the world",
+       "stat": {
+        "id": "pop",
+        "fig": "250",
+        "unit": "birds",
+        "as": "around 250 birds",
+        "on": [
+         "wp:Conservation/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The species held on at just one island: Rangatira, among the Chatham Islands. From there people have taken it back to other islands.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20",
+        "unit": "cm",
+        "as": "about 20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "An 1888 book measured the bird in inches:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "bk1q",
+      "quote": "size1",
+      "from": "Length 7·5 inches",
+      "to": "Length 7·5 inches"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is brown on top and white underneath. A male wears a black mask, a female a brown one. A white band that stands out runs round the head, beneath a brown cap.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The legs are a bright orange-red. The bill is orange-red too, brighter in males, and its dark tip is sharply set off.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "The 1888 book gives the adult a red eyelid, and calls the female slightly smaller and duller, with less orange on bill and feet.",
+      "on": [
+       "size4",
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "On the shore",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1888 book tells of flocks in spring and autumn at a river’s mouth, on a harbour’s broad flats and on sandspits.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "That book has it hunting very diligently for its food among sand and dry ooze.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest6",
+        "from": "three",
+        "to": "three"
+       },
+       "whose": "From an account printed in an 1888 book."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is under cover, which is unusual for a shorebird: beneath driftwood or plants, for example, or in a burrow under boulders.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The cover probably protects it from hunting birds: gulls and skuas, where it lives now.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An account printed in the 1888 book has it content with a few leaves of grass, bent and twisted into a ring just about big enough for the eggs.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "The same book tells of one nesting place: a wave-beaten islet some 150 feet high, of only about five acres.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1888 book gives it an alarm cry of “click-click”: the same peculiar cry, it says, that tells of a Banded Dottrel on the sands.",
+      "on": [
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The bird utters this cry on the wing too, several times in quick succession.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The book has it mix freely with flocks of godwits, where they feed and on the high banks where godwits crowd as the tide changes.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The book’s writer admired the way it moves:",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh3q",
+      "quote": "habits1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "In the South Island",
+       "to": "In the South Island"
+      }
+     },
+     {
+      "area": "su-NZC",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "the Chatham Islands",
+       "to": "found breeding"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Queen Charlotte’s Sound",
+       "to": "Queen Charlotte’s Sound",
+       "also": [
+        "voice2"
+       ]
+      },
+      "why": "a sound, which is a water and no land; no area of the map’s set has that name, and the South Island, where the book places it, is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the various inlets",
+       "to": "south-eastern coasts"
+      },
+      "why": "inlets of coasts that the book tells only by direction; they have no name of their own, and their island is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "The mouth of the Piako river, in the Hauraki Gulf",
+       "to": "The mouth of the Piako river, in the Hauraki Gulf"
+      },
+      "why": "the mouth of a river in a gulf; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "the broad flats of Manukau harbour",
+       "to": "the broad flats of Manukau harbour"
+      },
+      "why": "the flats of a harbour; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "the sandspits off Tauranga",
+       "to": "the sandspits off Tauranga"
+      },
+      "why": "sandspits off a place called Tauranga; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole, though the book names only a sound and some inlets there. The book’s other places (a river’s mouth, a harbour’s flats, sandspits) are not drawn.",
+    "on": [
+     "range2",
+     "nest1",
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888. The South Island’s fill shows where the bird lived once: by Wikipedia’s article it was gone from the mainland by the 1870s. Of New Zealand only these two parts are filled. The North Island is left plain: none of the book’s words fills it. So are Auckland and Wellington, which a line below names only to place two small islands. No small island has a fill of its own.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere in the world but New Zealand.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "In the 1800s people reported it from the South Island; from the North Island too, in several parts. By the 1870s it was gone from the mainland. It lived on only in the Chatham Islands.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "An 1888 book names some of its favourite resorts in the South Island: Queen Charlotte’s Sound and inlets of the eastern and south-eastern coasts.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Islands that have got shore plovers back include Motutapu, near Auckland; Mana Island, close to Wellington; and, in the Chathams, Mangere Island.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In 2016, 56 of the 66 wild breeding pairs were in the Chatham Islands.",
+      "on": [
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "In 1937",
+        "stat": {
+         "id": "pairs-1937",
+         "fig": "70",
+         "unit": "pairs",
+         "as": "roughly 70 breeding pairs",
+         "on": [
+          "wp:Conservation/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "In 1982",
+        "stat": {
+         "id": "pairs-1982",
+         "fig": "40",
+         "unit": "pairs",
+         "as": "40 breeding pairs",
+         "on": [
+          "wp:Conservation/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "In 1987",
+        "stat": {
+         "id": "pairs-1987",
+         "fig": "80",
+         "unit": "pairs",
+         "as": "80 pairs",
+         "on": [
+          "wp:Conservation/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "In 2010",
+        "stat": {
+         "id": "pairs-2010",
+         "fig": "94",
+         "unit": "pairs",
+         "as": "94 pairs",
+         "on": [
+          "wp:Conservation/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "In 2016, in the wild",
+        "other": true,
+        "stat": {
+         "id": "pairs-2016",
+         "fig": "66",
+         "unit": "pairs",
+         "as": "66 breeding pairs",
+         "on": [
+          "wp:Conservation/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Breeding pairs, year by year. The 94 pairs of 2010 were a high."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main cause of its decline was predators that people brought in, such as cats gone wild and brown rats.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its covered nests are part of the reason: mammals that hunt get at such nests more easily.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Since early in the 1990s shore plovers have been bred in captivity, in a programme the Department of Conservation started. More than 500 young birds bred this way have been set free in the wild.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Bones of shore plovers from long ago have been found far from the sea: many kilometres inland, close to rivers, where laughing owls, now extinct, used to roost.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The effects of one single brown rat cut a population of shore plovers from 87 birds at its highest to just 10.",
+      "on": [
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2026 a chick grew up to fly on Pitt Island. As was confirmed, no chick had done so there for 150 years.",
+      "on": [
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori name is tūturuatu, its Moriori name tchūriwat’. It is also called the shore dotterel.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1888 book calls it the New-Zealand Shore-Plover and gives two native names: Kohutapu and Tuturuatu.",
+      "on": [
+       "H:s",
+       "name4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In historic times it was found on the coast of New Zealand and nowhere else.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "the page ran long, and the lead already tells that it once lived right round the coast"
+  },
+  {
+   "say": "The 1888 book says Forster’s original specimen came from Queen Charlotte’s Sound, where, as he states, the native people called the bird Tuturuatu.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page ran long; the name stands in two lines of Its names already, and the Sound in a line of the range"
+  },
+  {
+   "say": "A young bird has no full dark mask yet; the pale edges of its brown back feathers are broader, so from above it looks more strongly scaled.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the look keeps the grown bird and what the 1888 book adds"
+  },
+  {
+   "say": "The 1888 book: more bird study in the colony had shown it to be comparatively plentiful on various parts of the coast, north and south, where it had long seemed very rare.",
+   "on": [
+    "range1",
+    "range3"
+   ],
+   "why": "the page ran long; the book’s favourite resorts in the South Island are shown, and the doubts tell how book and article differ"
+  },
+  {
+   "say": "The captive flock that the released birds came from is around 6 to 10 pairs.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the line keeps the number of birds set free"
+  },
+  {
+   "say": "Gmelin’s description rests on a “New Zealand plover” which John Latham, an English ornithologist, had described and drawn in 1785, a bird collected close to Queen Charlotte Sound.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; the 1888 book’s line already names the Sound as the place of the first specimen"
+  },
+  {
+   "say": "A museum bird was once named as a shore plover of the Auckland Islands. Most now take it for a young shore plover whose finding place was written down wrong.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a story of a museum name; it would add one more land that the map does not fill, and Fun facts has three"
+  },
+  {
+   "say": "Cook’s second voyage brought back shore plovers from both tips of the South Island: the Marlborough Sounds and Fiordland.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "Range has three tiles; the South Island is told for the 1800s and for the 1888 book already"
+  },
+  {
+   "say": "A thin white bar runs the whole length of each brown wing; the tail is brown, white at the sides.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the look keeps the mask, the head band, the legs and the bill"
+  },
+  {
+   "say": "Seen close, an adult’s back looks scaly: its brown feathers have thin pale edges.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the line on the young bird tells of the scaly look; the page ran long"
+  },
+  {
+   "say": "The place where the last birds lived was made a reserve in 1954.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "Conservation has four tiles; the ruler takes the count of 1937 from that sentence"
+  },
+  {
+   "say": "In 1999 a second wild flock of about 20 was found on a reef off Chatham Island. It shrank bit by bit; in 2003 people took the last one into captivity.",
+   "on": [
+    "wp:Conservation/p1/s5"
+   ],
+   "why": "Conservation has four tiles; one more small place and two more years"
+  },
+  {
+   "say": "The Department of Conservation states a goal of 250 birds spread over five habitats.",
+   "on": [
+    "wp:Conservation/p1/s7"
+   ],
+   "why": "the article itself counts about 250 birds already; the goal would puzzle a reader"
+  },
+  {
+   "say": "Young birds reared in captivity were moved to Mana Island in the autumn of 2007 (March to May) and bred within months; twenty more followed in February 2008.",
+   "on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "dates of releases; the fun fact tells what a rat then did on that island"
+  },
+  {
+   "say": "On Waikawa, also called Portland Island, the flock was found in 2012 to be down by three quarters, at 20 birds, apparently because of a brown rat; twelve eggs were rescued and taken to Mana Island.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2",
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "a second rat story; one is enough, and the sentence would add Hawke’s Bay to the lands the map does not fill"
+  },
+  {
+   "say": "In 2012, 42 captive-bred birds were let go on Motutapu, cleared of its mammal predators in 2010. They kept flying away: by 2015 five were left, and nineteen more were then let go. Breeding pairs there rose from one in 2015 to three in 2016.",
+   "on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2",
+    "wp:Conservation/p4/s3"
+   ],
+   "why": "a row of years and counts for one island; Conservation and Fun facts are full"
+  },
+  {
+   "say": "More young birds were set free in 2018, 2019 and 2020, some of them on Mana Island.",
+   "on": [
+    "wp:Conservation/p5/s1",
+    "wp:Conservation/p5/s2",
+    "wp:Conservation/p5/s3"
+   ],
+   "why": "a list of releases year by year"
+  },
+  {
+   "say": "The breeding in captivity began at a wildlife centre called Pukaha, or Mount Bruce, and went on later at a second place.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "names of two institutions; the line keeps to what was done"
+  },
+  {
+   "say": "Late in the 20th century it was given a genus of its own, which the hooded plover joined some years after 2000; studies of 2015 and 2022 looked at where that genus belongs.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "needs “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "No subspecies of it are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The 1888 book: the bill is orange for rather more than half its length, then black to the tip; legs and toes are orange.",
+   "on": [
+    "size4"
+   ],
+   "why": "the article’s line on bill and legs stands on the face; the book’s red eyelid is shown, since the article has nothing on the eye"
+  },
+  {
+   "say": "The 1888 book’s other measures: bill along the ridge 1 inch, bare tibia ·5, tarsus ·9, middle toe and claw ·75.",
+   "on": [
+    "size1"
+   ],
+   "why": "the quotation stops after length, wing and tail; the rest is for a bird-skin, not for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Shore plover”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q11842208 (revision 2555243948): no wingspan among the statements read. Buller, 1888, vol. 2, p. 11: the folded wing only (“wing, from flexure, 4·75”)."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Shore plover”, the revision of 15 November 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q11842208 (revision 2555243948): no mass among the statements read. Buller, 1888, vol. 2, pp. 11–12: none."
+  }
+ ],
+ "doubts": [
+  "When the bird left the mainland: the article has it gone from there by the 1870s, living on only in the Chatham Islands. The book of 1888 still calls it comparatively plentiful on various parts of the coast, north and south, and names favourite resorts in the South Island. Both are shown, each with its source; the page does not settle it. The 1888 book is a second edition and may repeat older words.",
+  "The map is the book’s: the South Island as “Lives” (the book names the island and, in it, a sound and inlets of two coasts; filled whole by the rule of names) and the Chatham Islands as “Breeds”. The South Island is a land the bird has since left, by the article. A “not here” for the article’s sentence would have cleared the whole of the book’s only fill on the mainland; it was not made, and the line under the map says in plain words that the fill shows where the bird lived once. This is a case for the owner to rule on.",
+  "Not filled: the North Island (the article has only reports of the 1800s from several parts of it and says the bird left the mainland; the book’s three places there, as far as a reader today knows them, are a river’s mouth, a harbour and sandspits, and no area of the set has their names). Auckland, Wellington and Hawke’s Bay (the article names them to say where three small islands lie, each with a small flock set free there: lands named for a cut-off population). The Auckland Islands (a bird once said to come from there, wrongly as it is now thought). The Marlborough Sounds and Fiordland (where an expedition of the 1770s collected the bird; no area of the set has those names, and both lie in the South Island, which is filled). New Zealand as a whole is not filled, since book and article name its parts.",
+  "The length: the article’s about 20 cm stands on the face; the book’s 7·5 inches come to about 19 cm and agree. The book’s measures are shown in its own words and units, not turned into metric.",
+  "Bill and legs: the article calls them orange-red, the 1888 book orange. The article’s stands on the face. The book alone has the red eyelid and the black eye.",
+  "The sexes: the article tells them apart by the mask (black or brown) and the brighter bill of the male; the book calls the sexes alike but for a slightly smaller, duller female. Both are shown.",
+  "The count: the article’s opening says roughly 250, its part on conservation around 250 birds; the figure is the second, which has the unit word. The article gives no year for it. The goal of 250 birds that it reports sits oddly beside that count and is not shown.",
+  "The ruler of pairs: the 1937 figure is called the world’s, the figures of 1982, 1987 and 2010 simply the population’s, the 2016 figure the wild population’s. The names of the rows keep to the years.",
+  "The rat: the sentence with the 87 and the 10 names no island. It follows two sentences on Mana Island in the same paragraph, but a second reader in round 601 would not take the flock for that island’s on those grounds, so the line names no island.",
+  "T. H. Potts: three passages are his words, which the 1888 book quotes: two on the nest (nest4, nest5) and one on the eggs (nest6), which carries the clutch. A first wording named him; a second reader in round 601 would not pass it, since the grounds a reader is given do not say whose words a passage is. So the lines say what the book prints, and the box behind each “i” says whose words they are. The passage on the islet does not give the islet’s name, so the page gives none.",
+  "The book’s “Native names” and “the natives” are told as two native names and as the people of the place.",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2022.2; the article says endangered too and names no year.",
+  "Food: no sentence of the article says what the bird eats, and the book says only where and how it hunts. The card’s food is not shown, since a page shows only the card’s nest. So there are no food pictures and no part of its own for Food.",
+  "The wingspan: the card prints 38 cm; no source in hand gives one, and a page does not show the card’s.",
+  "Length of the page: 52 statements and 939 words on the face, of which the map with its legend and its two lines, and the fixed lines of the status, take a good part. The cuts made for length and for the map’s sake are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  }
+ ]
+}

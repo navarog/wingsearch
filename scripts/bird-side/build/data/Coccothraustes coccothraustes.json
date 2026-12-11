@@ -1,0 +1,872 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coccothraustes coccothraustes",
+ "common": "Hawfinch",
+ "card": {
+  "id": 145,
+  "common": "Hawfinch",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These birds can be difficult to see because they favor high branches.",
+  "power": "Reset the birdfeeder. If you do, gain 1 [seed] from the birdfeeder after resetting.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 335,
+   "page": "171",
+   "lines": [
+    [
+     335,
+     2
+    ],
+    [
+     335,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "171",
+     "text_layer": "THE HAWFINCH. COCCOTHRAUSTES VULGARIS, Pallas.",
+     "text": "THE HAWFINCH. Coccothráustes vulgáris, Pallas.",
+     "differences": [
+      {
+       "text_layer": "COCCOTHRAUSTES VULGARIS",
+       "scan": "Coccothráustes vulgáris"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Hawfinch”, Coccothraustes vulgaris, Pallas: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 335,
+   "page": "171",
+   "lines": [
+    [
+     335,
+     4
+    ],
+    [
+     335,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "171",
+     "text_layer": "The Hawfinch is a bird of shy and retiring habits, and unless attention be attracted by the shrill and — when once heard — unmistakable whistle, its presence may easily escape detection.",
+     "text": "The Hawfinch is a bird of shy and retiring habits, and unless attention be attracted by the shrill and—when once heard—unmistakable whistle, its presence may easily escape detection.",
+     "differences": [
+      {
+       "text_layer": "shrill and — when once heard — ",
+       "scan": "shrill and—when once heard—"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 335,
+   "page": "171",
+   "lines": [
+    [
+     335,
+     6
+    ],
+    [
+     335,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "171",
+     "text_layer": "There can be no doubt it has been steadily increasing in numbers during the last fifty years, and, though still local in distribution, the nest has been found in every county in England, excepting Cornwall, even as far north as the Lake district and Northumberland, though there the bird becomes rare.",
+     "text": "There can be no doubt it has been steadily increasing in numbers during the last fifty years, and, though still local in distribution, the nest has been found in every county in England, excepting Cornwall, even as far north as the Lake district and Northumberland, though there the bird becomes rare.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 335,
+   "page": "171",
+   "lines": [
+    [
+     335,
+     20
+    ],
+    [
+     335,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "171",
+     "text_layer": "To Ireland this Finch is only a rare and irregular wanderer in winter, and has never been obtained at any of the lighthouses.",
+     "text": "To Ireland this Finch is only a rare and irregular wanderer in winter, and has never been obtained at any of the lighthouses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 335,
+   "page": "171",
+   "lines": [
+    [
+     335,
+     25
+    ],
+    [
+     336,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "171",
+     "text_layer": "Over Central Europe, in suitable",
+     "text": "Over Central Europe, in suitable",
+     "differences": []
+    },
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "localities, it appears to be generally distributed, although nowhere very common; but in the south, from Spain to Turkey, as well as in Asia Minor, it is a more abundant resident species.",
+     "text": "localities, it appears to be generally distributed, although nowhere very common; but in the south, from Spain to Turkey, as well as in Asia Minor, it is a more abundant resident species.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     6
+    ],
+    [
+     336,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia, and has wandered to Egypt and Palestine.",
+     "text": "In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia, and has wandered to Egypt and Palestine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     9
+    ],
+    [
+     336,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "The nest, built at the end of April or early in May, is generally placed in trees overgrown with grey lichens, such as old hawthorns, apple- and pear-trees; the horizontal branches of oaks, beeches and spruce firs, the heads of pollarded hornbeams, and holly bushes are also selected.",
+     "text": "The nest, built at the end of April or early in May, is generally placed in trees overgrown with grey lichens, such as old hawthorns, apple- and pear-trees; the horizontal branches of oaks, beeches and spruce firs, the heads of pollarded hornbeams, and holly bushes are also selected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     15
+    ],
+    [
+     336,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "The eggs, 4-5 in number, are pale olive- or bluish-green, spotted and streaked irregularly with dark olive- and greyish-brown: measurements \"98 in. by 72 in.",
+     "text": "The eggs, 4–5 in number, are pale olive- or bluish-green, spotted and streaked irregularly with dark olive- and greyish-brown: measurements ·98 in. by ·72 in.",
+     "differences": [
+      {
+       "text_layer": "\"98 in. by 72 in.",
+       "scan": "·98 in. by ·72 in."
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     17
+    ],
+    [
+     336,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "Only one brood is reared in the season, but if the first nest is interfered with, another is built.",
+     "text": "Only one brood is reared in the season, but if the first nest is interfered with, another is built.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     19
+    ],
+    [
+     336,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "The young are fed largely on caterpillars, but otherwise the food of this species consists largely of peas, the kernels of cherry-stones (which are crushed by the powerful bill), and of the seeds of the hornbeam and other trees, beechmast, haws and similar berries.",
+     "text": "The young are fed largely on caterpillars, but otherwise the food of this species consists largely of peas, the kernels of cherry-stones (which are crushed by the powerful bill), and of the seeds of the hornbeam and other trees, beechmast, haws and similar berries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     22
+    ],
+    [
+     336,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "In winter small parties and even flocks are formed, and a certain amount of movement — hardly to be called migration — takes place in England.",
+     "text": "In winter small parties and even flocks are formed, and a certain amount of movement—hardly to be called migration—takes place in England.",
+     "differences": [
+      {
+       "text_layer": "movement — hardly to be called migration — takes",
+       "scan": "movement—hardly to be called migration—takes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     25
+    ],
+    [
+     336,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "The song is short and poor; the call-note is a prolonged whistle repeated four times.",
+     "text": "The song is short and poor; the call-note is a prolonged whistle repeated four times.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     27
+    ],
+    [
+     336,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "The adult male in spring has the lores, a narrow frontal line connecting them, and also the throat, deep black; head orange-brown; nape grey; back dull brown, paler on the rump and tail-coverts; upper wing-coverts blackish, followed by a line of white which turns to brown on the secondaries; quills black, with white patches on the inner webs, and with steel-blue tips, which, from the fifth inwards, are jagged; tail-coverts orange-brown, and very long; tail-feathers black at the bases and dark on the outer webs, their ends white; under parts vinous-brown; bill dull black at tip, leaden-blue at the base; legs and feet flesh-colour.",
+     "text": "The adult male in spring has the lores, a narrow frontal line connecting them, and also the throat, deep black; head orange-brown; nape grey; back dull brown, paler on the rump and tail-coverts; upper wing-coverts blackish, followed by a line of white which turns to brown on the secondaries; quills black, with white patches on the inner webs, and with steel-blue tips, which, from the fifth inwards, are jagged; tail-coverts orange-brown, and very long; tail-feathers black at the bases and dark on the outer webs, their ends white; under parts vinous-brown; bill dull black at tip, leaden-blue at the base; legs and feet flesh-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     36
+    ],
+    [
+     336,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "Length 7 in.; wing nearly 4 in.",
+     "text": "Length 7 in.; wing nearly 4 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     36
+    ],
+    [
+     336,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "Length 7 in.",
+     "text": "Length 7 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     36
+    ],
+    [
+     336,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "wing nearly 4 in.",
+     "text": "wing nearly 4 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "4",
+   "unit": "inches",
+   "qualifier": "nearly",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 335,
+   "page": "171",
+   "lines": [
+    [
+     335,
+     23
+    ],
+    [
+     335,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "171",
+     "text_layer": "Even to the south of Scandinavia the Hawfinch is only an occasional visitor, but in Russia it has been found nesting as far north as the St. Petersburg district",
+     "text": "Even to the south of Scandinavia the Hawfinch is only an occasional visitor, but in Russia it has been found nesting as far north as the St. Petersburg district",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 336,
+   "page": "172",
+   "lines": [
+    [
+     336,
+     13
+    ],
+    [
+     336,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "172",
+     "text_layer": "It is a rather flat structure, built of twigs mixed with grey lichen, and lined with fine roots and a little hair.",
+     "text": "It is a rather flat structure, built of twigs mixed with grey lichen, and lined with fine roots and a little hair.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "range2",
+     "range5",
+     "nest3",
+     "range3",
+     "nest4",
+     "nest7",
+     "nest5",
+     "nest6",
+     "food1",
+     "voice2",
+     "voice3",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 335,
+   "parts": [
+    [
+     "In spite of the",
+     "called abundant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 335,
+   "parts": [
+    [
+     "In Scotland, a",
+     "in Sutherland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 336,
+   "parts": [
+    "In winter the bill in both sexes is pale horn-colour."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "range2",
+  "range5",
+  "nest3",
+  "range3",
+  "nest4",
+  "nest7",
+  "nest5",
+  "nest6",
+  "food1",
+  "voice2",
+  "voice3",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

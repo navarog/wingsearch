@@ -1,0 +1,51 @@
+{
+ "id": "saunders1899-leaf673",
+ "volume": "saunders1899",
+ "leaf": 673,
+ "page": "421",
+ "page_from": "the scan data",
+ "source": "illustratedmanua00saun/n672_w1200.jpg",
+ "source_sha256": "8f43c627026459fec022777dbfc4b3c90e4a308169667e62037ab0f11e28a47c",
+ "source_size": [
+  1843,
+  3116
+ ],
+ "box_set_by_eye": [
+  61,
+  193,
+  1624,
+  1368
+ ],
+ "cut": [
+  140,
+  338,
+  1550,
+  1285
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0011,
+   "bottom": 0.0013
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "saunders1899-leaf673.webp",
+ "size": [
+  640,
+  430
+ ],
+ "bytes": 73962,
+ "scan": "https://archive.org/details/illustratedmanua00saun/page/n672/mode/1up",
+ "lettering": "none read",
+ "ground": {
+  "holds": true,
+  "says": "published in London in 1899; the maker is not named (not named in the book (the preface of this second edition names Mr. G. E. Lodge for other cuts and not for this one); no name was read on the cut, its lower corners enlarged)",
+  "makers": [],
+  "published": 1899
+ }
+}
