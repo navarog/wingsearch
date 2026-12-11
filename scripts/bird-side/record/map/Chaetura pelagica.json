@@ -1,0 +1,44 @@
+{
+ "bird": "Chaetura pelagica",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S.",
+   "fact": "map1",
+   "why": "“breeds throughout its North American range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CA-region-eastern-canada",
+   "kind": "breeds",
+   "words": "eastern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "adjoining British Provinces",
+   "why": "no area of the map’s set has that name, and the book does not say which provinces it means",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to lat. 54° in the interior, W. to the Great Plains",
+   "why": "limits (“N. to”, “W. to”), told by a line of latitude and by plains; neither is an area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "S. in winter to Central America",
+   "why": "a limit (“S. … to”): the book says how far south the bird goes in winter; Central America is an end of the range, not a place of its own",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with 'Linn.' in italic, second line 'Jackdaw.'; both agree with the words.",
+   "words": "CORVUS MONEDULA, Linn. Jackdaw."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Print sets a space before each semicolon; no other difference. The cut-out runs on after 'work.' with further words that are not compared.",
+   "words": "To say that the Jackdaw is strictly indigenous to the British Islands, that it is gregarious, and that it associates with Rooks for the greater part of the year will not be adding to the information regarding it already recorded; yet such affirmations are necessary whenever the subject is treated of in an independent work."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "All letters and marks agree, apostrophe in 'Valentine's' is the curly form. A small speck stands at mid-height between 'he' and 'weds'; it looks like a blemish of the paper, not a printed point.",
+   "words": "The formidable Raven is the first to breed, its nest being formed in January or in the beginning of the ensuing month; the Crow is a little later; the Rook, when Valentine’s day comes round, may be seen coquetting with his mate; the impulses of the Daw do not, however, prompt him to perform this duty so early, and it is fully a month later before he weds; and the pairs betake themselves, for the purpose of breeding, to belfries, towers, church-steeples, precipitous rocks on the sea-shore, pits of chalk, old gateways in towns, holes of pollard trees, or deserted rabbit- and fox-holes on the hillside."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "It is not until the beginning of April that they collect sticks and roots to make a platform for the future nest, and wool, old rags, or other soft materials to line it with."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Apparently the sole aim of the bird is to build on from time to time, and pile up from year to year sufficient to raise its nest to the mouth of the opening; and if left undisturbed for a number of years, it generally succeeds in accomplishing its object."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'par-ticularly' is divided at the line end; read as one word.",
+   "words": "The eggs are four or five in number, of a regular oval form, and of a pale greenish blue, covered, particularly at the larger end, with round, distinct spots of dark brown and pale purplish brown; their length varies from one inch and a third to one inch and a half."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Besides his love for the society of man, the popularity of the Jackdaw is enhanced by its graceful and buoyant flight round and about church and other towers, its loquacious cackling, the readiness with which it becomes domesticated, its powers of imitating the human voice, and its droll and comical ways; while in the sheep-walk he is no less interesting for the inquisitive manner with which he probes the close-cropped turf before the nose of the sheep, and perches on their backs with the utmost complacency."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "As a feeder, the Jackdaw may be said to be omnivorous; for he disdains not to eat carrion, insects, grubs, worms, shelled mollusks, and crustaceans; to which are added grain, seeds, and fruits, eggs, and even weakly birds."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Corvus collaris' in italic; '65th' as given.",
+   "words": "As regards distribution, if the Jackdaw of Macedonia (Corvus collaris, Drumm.) be regarded as a mere local variety, then the present bird ranges over central Europe (as far north as nearly to the 65th degree of latitude), the islands of the Mediterranean, North Africa, Cashmere, and Amoorland."
+  },
+  "nest10-1": {
+   "same": true,
+   "words": "They are laid in May, and the young are able to fly by the end of June."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The young have no trace of the hoary hind head until after the first moult; but as they increase in age the crown becomes of a steel-blue, the hinder part of the head and neck hoary; and the irides during the first autumn are generally of a dark brown, which ultimately gives place to pearly white."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Coccothraustes coccothraustes",
+ "files": {
+  "sections/wikipedia/Hawfinch.html": {
+   "url": "https://en.wikipedia.org/wiki/Hawfinch",
+   "fetched": "2026-12-07T12:46:58Z",
+   "bytes": 344507,
+   "sha256": "ed2be4101936100a4e9d2f59f875877f8c5711de3f9b8b959dffe4e5f84f90bc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q174088.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q174088.json",
+   "fetched": "2026-12-05T02:53:52Z",
+   "bytes": 187605,
+   "sha256": "3d8dc54f48887428dfbf5fad49d35efba8c6b7b437d8601e9fe005e7146eae65",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q174088.html": {
+   "url": "https://www.wikidata.org/wiki/Q174088",
+   "fetched": "2026-12-07T12:47:14Z",
+   "bytes": 663431,
+   "sha256": "89319bbaf0eba72da442d141a09158232574260f798b8184f6f9b50b8100c857",
+   "licence": "CC0 1.0"
+  }
+ }
+}

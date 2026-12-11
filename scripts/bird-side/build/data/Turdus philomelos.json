@@ -1,0 +1,871 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Turdus philomelos",
+ "common": "Song Thrush",
+ "card": {
+  "id": 565,
+  "common": "Song Thrush",
+  "set": "promoUK",
+  "points": 3.0,
+  "wingspan_cm": 34,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "These thrushes like to eat snails by smashing them against a stone with a flick of the head.",
+  "power": "When another player gains [invertebrate], gain 1 [invertebrate] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 107,
+   "page": "3",
+   "lines": [
+    [
+     107,
+     1
+    ],
+    [
+     107,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "3",
+     "text_layer": "THE SONG-THRUSH. TuRDUS Musicus, Linn?£us.",
+     "text": "THE SONG-THRUSH. Turdus músicus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "TuRDUS Musicus, Linn?£us.",
+       "scan": "Turdus músicus, Linnæus."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Song-Thrush”, Turdus musicus, Linnæus: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 107,
+   "page": "3",
+   "lines": [
+    [
+     107,
+     3
+    ],
+    [
+     107,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "3",
+     "text_layer": "The Song-Thrush — known in the North as the Throstle or the Mavis — is generally distributed throughout the British Islands, being equally at home in summer in the cultivated regions of the south, or amongst the storm-swept, surf-lashed rocks of the Outer Hebrides (where the birds are small and dark, like the Hebridean Lepidopterd).",
+     "text": "The Song-Thrush—known in the North as the Throstle or the Mavis—is generally distributed throughout the British Islands, being equally at home in summer in the cultivated regions of the south, or amongst the storm-swept, surf-lashed rocks of the Outer Hebrides (where the birds are small and dark, like the Hebridean Lepidoptera).",
+     "differences": [
+      {
+       "text_layer": "The Song-Thrush — known",
+       "scan": "The Song-Thrush—known"
+      },
+      {
+       "text_layer": "Mavis — is",
+       "scan": "Mavis—is"
+      },
+      {
+       "text_layer": "Lepidopterd).",
+       "scan": "Lepidoptera)."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 107,
+   "page": "3",
+   "lines": [
+    [
+     107,
+     9
+    ],
+    [
+     107,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "3",
+     "text_layer": "Especially in the north, a migratory movement takes place among our native birds in autumn, when considerable numbers visit us from the Continent.",
+     "text": "Especially in the north, a migratory movement takes place among our native birds in autumn, when considerable numbers visit us from the Continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 107,
+   "page": "3",
+   "lines": [
+    [
+     107,
+     14
+    ],
+    [
+     107,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "3",
+     "text_layer": "From Norway it breeds (chiefly in the forest region) across Europe and Asia to Lake Baikal; sparingly and at increasing elevations in the south of Europe, down to the Pyrenean chain, the north of Italy, and the Caucasus; while in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia.",
+     "text": "From Norway it breeds (chiefly in the forest region) across Europe and Asia to Lake Baikal; sparingly and at increasing elevations in the south of Europe, down to the Pyrenean chain, the north of Italy, and the Caucasus; while in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 107,
+   "page": "3",
+   "lines": [
+    [
+     107,
+     19
+    ],
+    [
+     107,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "3",
+     "text_layer": "The Song-Thrush is an early breeder, and young birds may sometimes be found by the end of March.",
+     "text": "The Song-Thrush is an early breeder, and young birds may sometimes be found by the end of March.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the left edge of the cut-out fell inside the first word of its second line; the cut-out of the next passage (nest2-1) shows the same line whole, and there, enlarged to 220 %, the line begins “times be found”: the word is “sometimes”, divided at the line's end, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "sometimes",
+        "picture_has": "some- / mes (the letters 'ti' at the start of the second line are cut off by the left edge of the picture)",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The first line ends 'some-' and the second line of the cut-out begins 'mes be found': the left edge of the picture cuts away the first two letters of that line, so the 'ti' of 'sometimes' cannot be compared here (the same line shows whole, beginning 'times', in the cut-out of nest2-1). Everything that is in the picture agrees with the words.",
+      "words": "The Song-Thrush is an early breeder, and young birds may sometimes be found by the end of March.",
+      "then": "kept: the left edge of the cut-out fell inside the first word of its second line; the cut-out of the next passage (nest2-1) shows the same line whole, and there, enlarged to 220 %, the line begins “times be found”: the word is “sometimes”, divided at the line's end, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 107,
+   "page": "3",
+   "lines": [
+    [
+     107,
+     20
+    ],
+    [
+     108,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "3",
+     "text_layer": "The well-known nest, with its smooth water-tight lining of rotten wood and dung, is generally",
+     "text": "The well-known nest, with its smooth water-tight lining of rotten wood and dung, is generally",
+     "differences": []
+    },
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "placed in the middle of a thick bush or among ivy, and not unfrequently in a moss-covered bank; occasionally, but rarely, on level ground.",
+     "text": "placed in the middle of a thick bush or among ivy, and not unfrequently in a moss-covered bank; occasionally, but rarely, on level ground.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n106/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     3
+    ],
+    [
+     108,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "The 4-6 eggs are of a shining greenish-blue, blotched with black or rusty-brown; spotless varieties being not uncommon: measurements i in. by 78 in.",
+     "text": "The 4–6 eggs are of a shining greenish-blue, blotched with black or rusty-brown; spotless varieties being not uncommon: measurements 1 in. by ·78 in.",
+     "differences": [
+      {
+       "text_layer": "measurements i in. by 78 in.",
+       "scan": "measurements 1 in. by ·78 in."
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     5
+    ],
+    [
+     108,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "The female sits very closely, and is assisted to some extent by the male in the task of incubation, which lasts about a fortnight; two and sometimes three broods being produced in the season, and the young, presumably of the fast, aiding in rearing the second.",
+     "text": "The female sits very closely, and is assisted to some extent by the male in the task of incubation, which lasts about a fortnight; two and sometimes three broods being produced in the season, and the young, presumably of the first, aiding in rearing the second.",
+     "differences": [
+      {
+       "text_layer": "of the fast,",
+       "scan": "of the first,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     9
+    ],
+    [
+     108,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "I have known a pair of Thrushes take possession of a Blackbird's nest, and hold it in despite of the owners.",
+     "text": "I have known a pair of Thrushes take possession of a Blackbird’s nest, and hold it in despite of the owners.",
+     "differences": [
+      {
+       "text_layer": "Blackbird's",
+       "scan": "Blackbird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     11
+    ],
+    [
+     108,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "The much-admired song, characterized by a distinct repetition of its three or four component notes, may be heard on a warm bright day very early in the year, continues until the moulting season, and is often resumed in autumn; it is frequently uttered on fine nights.",
+     "text": "The much-admired song, characterized by a distinct repetition of its three or four component notes, may be heard on a warm bright day very early in the year, continues until the moulting season, and is often resumed in autumn; it is frequently uttered on fine nights.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     15
+    ],
+    [
+     108,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "The Song-Thrush also readily adopts the notes of other birds.",
+     "text": "The Song-Thrush also readily adopts the notes of other birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     16
+    ],
+    [
+     108,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "For nine months of the year it feeds on wild berries, insects, worms, and snails, the shells of the latter being broken against some convenient stone; but when fruit is ripe, the bird varies its diet, and in the vine-countries it feeds largely on grapes; while on the sea-coast whelks and other \" shellfish \" are eaten, and this may have something to do with the dark colour of the Hebridean birds.",
+     "text": "For nine months of the year it feeds on wild berries, insects, worms, and snails, the shells of the latter being broken against some convenient stone; but when fruit is ripe, the bird varies its diet, and in the vine-countries it feeds largely on grapes; while on the sea-coast whelks and other “shellfish” are eaten, and this may have something to do with the dark colour of the Hebridean birds.",
+     "differences": [
+      {
+       "text_layer": "\" shellfish \"",
+       "scan": "“shellfish”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     22
+    ],
+    [
+     108,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "Migration takes place at night, when flocks of this species drop suddenly and almost perpendicularly into wooded places, where numbers are frequently snared for the table, especially in Belgium, and also on Heligoland.",
+     "text": "Migration takes place at night, when flocks of this species drop suddenly and almost perpendicularly into wooded places, where numbers are frequently snared for the table, especially in Belgium, and also on Heligoland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     25
+    ],
+    [
+     108,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "It may be mentioned that although the Song-Thrush is called \" Mavis \" in Scotland, yet the French Maiivis is the Redwing.",
+     "text": "It may be mentioned that although the Song-Thrush is called “Mavis” in Scotland, yet the French Mauvis is the Redwing.",
+     "differences": [
+      {
+       "text_layer": "\" Mavis \"",
+       "scan": "“Mavis”"
+      },
+      {
+       "text_layer": "Maiivis",
+       "scan": "Mauvis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     27
+    ],
+    [
+     108,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "Mr. J- H- Gurney informs me that Mr. Bilham of Cromer, kept a Song-Thrush alive about fifteen years.",
+     "text": "Mr. J. H. Gurney informs me that Mr. Bilham of Cromer, kept a Song-Thrush alive about fifteen years.",
+     "differences": [
+      {
+       "text_layer": "J- H-",
+       "scan": "J. H."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     35
+    ],
+    [
+     108,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "Length 9 in.; wing 4\"6 in.",
+     "text": "Length 9 in.; wing 4·6 in.",
+     "differences": [
+      {
+       "text_layer": "4\"6 in.",
+       "scan": "4·6 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 108,
+   "page": "4",
+   "lines": [
+    [
+     108,
+     35
+    ],
+    [
+     108,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "4",
+     "text_layer": "Length 9 in.",
+     "text": "Length 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n107/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "habitat1",
+     "voice3",
+     "nest2",
+     "nest3",
+     "nest4",
+     "nest5",
+     "voice4",
+     "voice5",
+     "food1",
+     "habitat2",
+     "voice6",
+     "voice7",
+     "size1",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 107,
+   "parts": [
+    [
+     "In the Shetlands,",
+     "to nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 107,
+   "parts": [
+    [
+     "Northward the Song-Thrush",
+     "N. lat.)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "habitat1",
+  "voice3",
+  "nest2",
+  "nest3",
+  "nest4",
+  "nest5",
+  "voice4",
+  "voice5",
+  "food1",
+  "habitat2",
+  "voice6",
+  "voice7",
+  "size1",
+  "number1"
+ ]
+}

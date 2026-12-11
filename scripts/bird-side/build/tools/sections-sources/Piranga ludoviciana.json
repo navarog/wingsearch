@@ -1,0 +1,26 @@
+{
+ "bird": "Piranga ludoviciana",
+ "files": {
+  "sections/wikipedia/Western_tanager.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_tanager",
+   "fetched": "2026-12-08T00:10:55Z",
+   "bytes": 290922,
+   "sha256": "3a4c7ca45858c13826a88fec7477b437cd8a3719347c34b4b1d726829156a554",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q384342.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q384342.json",
+   "fetched": "2026-12-05T02:48:16Z",
+   "bytes": 133115,
+   "sha256": "67200c3819d3402154dcd1fb5af08bdac8f2facdc5bb622954b19f6f1cd8ae8a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q384342.html": {
+   "url": "https://www.wikidata.org/wiki/Q384342",
+   "fetched": "2026-12-08T00:11:06Z",
+   "bytes": 493793,
+   "sha256": "6d3b9f8fe72b6edc397efa21b7973a3eb8b88b3f82aaf79f691a6486cb0d68cb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

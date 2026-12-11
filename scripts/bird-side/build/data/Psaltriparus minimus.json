@@ -1,0 +1,669 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Psaltriparus minimus",
+ "common": "Bushtit",
+ "card": {
+  "id": 57,
+  "common": "Bushtit",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 15,
+  "egg_limit": 5.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Bushtits live in flocks, and single adults will help couples raise their young.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-2",
+   "leaf": 402,
+   "page": "160",
+   "lines": [
+    [
+     402,
+     1
+    ],
+    [
+     402,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 402,
+     "page": "160",
+     "text_layer": "CHESTNUT-CROWNED TITMOUSE. Parus minimus, Towns. PLATE CXXX.—Mate anp Femate.",
+     "text": "CHESTNUT-CROWNED TITMOUSE. Parus minimus, Towns. PLATE CXXX.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "Mate anp Femate.",
+       "scan": "Male and Female."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Chestnut-crowned Titmouse”, Parus minimus, Towns.: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     30
+    ],
+    [
+     407,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "A nest presented to me by Mr. Nurratt is of:a cylindrical form, nine inches long and three and a half in diameter.",
+     "text": "A nest presented to me by Mr. Nuttall is of a cylindrical form, nine inches long and three and a half in diameter.",
+     "differences": [
+      {
+       "text_layer": "Nurratt",
+       "scan": "Nuttall"
+      },
+      {
+       "text_layer": "of:a",
+       "scan": "of a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     31
+    ],
+    [
+     407,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "It is suspended from the fork of a small twig, and is composed externally of hypna, lichens, and fibrous roots, interwoven so as to present a smoothish surface, and with a few stems of grasses, and some feathers of Garrulus Stellert intermixed.",
+     "text": "It is suspended from the fork of a small twig, and is composed externally of hypna, lichens, and fibrous roots, interwoven so as to present a smoothish surface, and with a few stems of grasses, and some feathers of Garrulus Stelleri intermixed.",
+     "differences": [
+      {
+       "text_layer": "Stellert",
+       "scan": "Stelleri"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     34
+    ],
+    [
+     407,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "The aperture, which is at the top, does not exceed seven-eighths of an inch in diameter; but for two-thirds of the length of the nest, the internal diameter is two inches.",
+     "text": "The aperture, which is at the top, does not exceed seven-eighths of an inch in diameter; but for two-thirds of the length of the nest, the internal diameter is two inches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     41
+    ],
+    [
+     407,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "The eggs, nine in number, are pure white",
+     "text": "The eggs, nine in number, are pure white",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     25
+    ],
+    [
+     407,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "Length to end of tail 44 inches",
+     "text": "Length to end of tail 4½ inches",
+     "differences": [
+      {
+       "text_layer": "44 inches",
+       "scan": "4½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size22",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     28
+    ],
+    [
+     407,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "Adult Female. The female is rather smaller, and its colours are somewhat paler.",
+     "text": "Adult Female. The female is rather smaller, and its colours are somewhat paler.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size23",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     18
+    ],
+    [
+     407,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "Tail very long, being half the entire length of the bird, slightly arched, much rounded, and a little emarginate.",
+     "text": "Tail very long, being half the entire length of the bird, slightly arched, much rounded, and a little emarginate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size24",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     20
+    ],
+    [
+     407,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "Upper part of the head and hind neck dull greyish-brown; upper parts brownish-grey; wings and tail dusky brown, tinged with grey, the margins of the quills and tailfeathers greyish-white. Cheeks of a paler tint than the head; all the lower parts brownish-white, the sides tinged with reddish.",
+     "text": "Upper part of the head and hind neck dull greyish-brown; upper parts brownish-grey; wings and tail dusky brown, tinged with grey, the margins of the quills and tail-feathers greyish-white. Cheeks of a paler tint than the head; all the lower parts brownish-white, the sides tinged with reddish.",
+     "differences": [
+      {
+       "text_layer": "tailfeathers",
+       "scan": "tail-feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest21",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 407,
+   "page": "161",
+   "lines": [
+    [
+     407,
+     37
+    ],
+    [
+     407,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "161",
+     "text_layer": "This part is lined with the cottony down of willows, carefully thrust into the interstices, and contains a vast quantity of soft feathers, chiefly of Steller’s Jay, with some others, among which can be distinguished those of Tetrao urophasianus, Columba fasciata, and Tanagra ludoviciana.",
+     "text": "This part is lined with the cottony down of willows, carefully thrust into the interstices, and contains a vast quantity of soft feathers, chiefly of Steller’s Jay, with some others, among which can be distinguished those of Tetrao urophasianus, Columba fasciata, and Tanagra ludoviciana.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size6",
+     "habitat4",
+     "size7",
+     "size8",
+     "size21",
+     "size22",
+     "size23",
+     "size24",
+     "nest21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 402,
+   "parts": [
+    [
+     "“We first observed",
+     "middle of May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 402,
+   "parts": [
+    [
+     "Uopping about in",
+     "of recognition."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 402,
+   "parts": [
+    [
+     "They generally flew",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 402,
+   "parts": [
+    [
+     "The following day",
+     "the summit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 402,
+   "parts": [
+    [
+     "The eggs, six",
+     "being hatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 402,
+   "parts": [
+    [
+     "I saw but few",
+     "querulous chirping."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 402,
+   "parts": [
+    [
+     "The following season",
+     "unwearied search."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 402,
+   "parts": [
+    [
+     "As we did not",
+     "it a-ha-ke-lok."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 402,
+   "parts": [
+    [
+     "It is a constant",
+     "tsee, twee."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 405,
+   "parts": [
+    [
+     "WA Z l Males",
+     "Bowen Mhilacl’"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 407,
+   "parts": [
+    "Philadelphia, vol. vii. p. 190."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 407,
+   "parts": [
+    [
+     "Feet of moderate",
+     "edge behind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 407,
+   "parts": [
+    [
+     "Wings short, very",
+     "outer secondaries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 407,
+   "parts": [
+    "Bill black; feet and claws dusky or blackish-brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 407,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 407,
+   "parts": [
+    "tail 44 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size6",
+  "habitat4",
+  "size7",
+  "size8",
+  "size21",
+  "size22",
+  "size23",
+  "size24",
+  "nest21"
+ ]
+}

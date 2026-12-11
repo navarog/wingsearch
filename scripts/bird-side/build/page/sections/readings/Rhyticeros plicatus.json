@@ -1,0 +1,755 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other hornbill is native to New Guinea.",
+   "key_sha256": "cfabe67d7cd01cfc1cce09ca608bc4c1c82ce3c36af3f059426f67203d40fff7",
+   "note": "The ground says \"the only hornbill […]\". The line says the same in other words.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s length: up to 91 cm",
+   "key_sha256": "5db4268ce89b7c5f993fd55c9da8b763232a1f45752cf2f98dc40dd8f4b86de5",
+   "note": "The sentence reads \"Up to 91 […]...\". The figure, the unit and the \"up to\" hedge are all kept, and the figure is said of the grown male.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also among the biggest flying birds of that region.",
+   "key_sha256": "2b6abaac522c2d45cc92b61f99797bcc6097ad8f2c215b4919c10b428e01be16",
+   "note": "The ground says \"one of the […]\", which the line gives as \"among the biggest\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is mostly black. His head is golden or orange-buff, and his throat and tail are white.",
+   "key_sha256": "1a81d1dec4ade2db5a8b75503d3d0e97b3666c86bae40734bf416fc5980ac130",
+   "note": "The ground says \"mainly black plumage […]\". \"Mainly\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eyes are reddish brown. The skin round them is bare and pale blue.",
+   "key_sha256": "b0213e66e6bc817c6da0e04db51f072124537ba9cb092d54879fa24756014c4a",
+   "note": "The ground says \"irises are reddish […]\". The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is smaller. She too is mostly black, with white on her throat and tail.",
+   "key_sha256": "459c2137a4c3997f9ec5b57389ce0c3c60aa0f31eadc6e1765300b3ce84bf86d",
+   "note": "The ground says \"a smaller, mainly […]\". The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like the male, whether they are male or female.",
+   "key_sha256": "20424114b5f29133c1b48964d10034df375be3942183878d43ec6e1acb34dcd8",
+   "note": "The ground says \"Young birds of […]\". The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Male and female both carry a very large bill and casque, coloured like horn. A casque is a hornbill’s helmet: a raised part on top of the bill.",
+   "key_sha256": "32cd6ffc7020ea024d8349615daf66c6558381b61a04965ce26e6eb2d020ed3b",
+   "note": "The ground supports \"Both sexes have […]\". It gives no explanation of a casque, so the added gloss (\"a hornbill's helmet: a raised part on top of the bill\") is not carried by the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Lowland forest is its home, and it is found all through it.",
+   "key_sha256": "1f05057fb2577869e253eeca7a4e30fbb3037309ad97b4ea6a2c7a9203ad39fe",
+   "note": "The ground says it \"occurs throughout lowland […]\" within named regions. \"Found all through it\" drops the limit to those regions, and \"Lowland forest is its home\" may be read as more exclusive than the grounds state.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the canopy, up among the tree tops.",
+   "key_sha256": "d7305b56e91c8a43ccf5f1d3e997b039cf1620a1257232527b5f30a7b58e2274",
+   "note": "The ground says \"inhabiting the forest canopy\". \"Up among the tree tops\" is only a plainer way of saying canopy.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The highest places where it lives lie 1,200 to 1,500 m above the sea; the lowest are at sea level.",
+   "key_sha256": "a506a17a5cbec6c87849aec62ad9c254a8882546b873a6402f704620545c1028",
+   "note": "The grounds say \"from sea level […]\". The line gives the same span and keeps the top as a range.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit is its main food, and figs above all.",
+   "key_sha256": "9c6118512f5d11873d5ee3f72140d4276ea4ef9fe58ef0e8ba8a248a49aa5c78",
+   "note": "The grounds say \"Its diet consists […]\". The line keeps the hedge \"mainly\" as \"main food\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it also eats small animals, insects among them.",
+   "key_sha256": "93ac2faa13b667ac6d0c10c57393ca35fe2c23785515e1e2e653dd3cb7a408dc",
+   "note": "The grounds say \"occasionally supplemented with […]\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 2 eggs",
+   "key_sha256": "d6a3de22e0472b0d2ea5c57a53a81fa89b6b910ccb266052d8b13c74afd37967",
+   "note": "The grounds say \"The clutch size […]\". The number, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest in a big hollow of a rainforest tree.",
+   "key_sha256": "e052c8d7d0bc1c2f84b1bc86c051436a94edcc702c61c546370ee5761f6a769a",
+   "note": "The grounds say \"nests in a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nest-lo",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest height, at least: 18 m",
+   "key_sha256": "992b8fb76915a96cd3c7ddf4b58be150cacacb1634c4355f1980589cad2c46aa",
+   "note": "The grounds say \"from at least […])\" above the ground. The figure and the name match.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nest-hi",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest height, at most: up to 30 m",
+   "key_sha256": "8f76c7e2becc8bfce14ffc2493ae912acae41bb02b20f103cd32420195f0389d",
+   "note": "The grounds say \"up to 30 […]\". The figure and the hedge \"up to\" match.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "seal1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the eggs are sat on, and while the chicks are in the nest, the female stays shut inside the hollow.",
+   "key_sha256": "ed65be81f63726e2fa154bbe3c1fedd4f8a385039c3476750797b69626b8c9dc",
+   "note": "The grounds say \"restricted to the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "seal1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The entrance is plastered up with a mix of rotten wood and fruit pulp, so that she is largely sealed in. Only a narrow gap stays open, and through it the male feeds her.",
+   "key_sha256": "d6d7d716148bd13f7623ddfe3bac315398915d18dd0ce84dd30fcee2f01fe484",
+   "note": "The grounds say \"largely sealed inside […]\". The line keeps \"largely\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies, its wings are loud. They make a rushing noise that you can tell the bird by.",
+   "key_sha256": "ccac0ad3a9e1f7754a76daf402e1afb5b4fca4bfe2965e1b1b146bbade1b5d30",
+   "note": "The grounds say \"the sound of […]\". \"You can tell the bird by\" is a plain wording of \"distinctive\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a number of calls that carry far: throaty grunting and laughing.",
+   "key_sha256": "139fb3647c8c4bb287d9aeb3b97af09a57804f5f1d5a4d720377bbb061b50532",
+   "note": "\"a range of […]\" is carried by \"a number of calls that carry far: throaty grunting and laughing\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Moluccas” is drawn as the two provinces Maluku and Maluku Utara, “New Guinea” as Papua New Guinea’s main part with the provinces Papua and Papua Barat. These five and the Solomon Islands are filled whole; the sentence gives the Solomon Islands as the eastern end of the range.",
+   "key_sha256": "528cac50940163eee87e11d3555a54b8647db105888c08e4fb7f3f5a5a5f691b",
+   "note": "The legend maps \"Moluccas\" to Maluku and Maluku Utara, and \"New Guinea\" to Papua New Guinea (main part), Papua and Papua Barat; the map lists these five and the Solomon Islands under Lives. The sentence's \"as far east […]\" makes them the eastern end of the range.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the Moluccas, on New Guinea and in the Bismarck Archipelago; eastwards it reaches the Solomon Islands.",
+   "key_sha256": "24d9b81043561a2889aded3e151c023c5d14c4150561282b2069931bdeb89929",
+   "note": "\"in the Moluccas […]\". Leaving out the lowland-forest and altitude detail is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In two words, its home is Wallacea and Melanesia.",
+   "key_sha256": "5131af7d8ac574631b08edc9ef795868a7eb5cf5392a569c5c34d0824c55afbe",
+   "note": "\"inhabiting the forest […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are also rare reports of it from Saibai and Boigu, two Torres Strait islands that belong to Queensland in Australia.",
+   "key_sha256": "c8dd2080ba3bdd61715e2c51223c911b820cb9c57f43440ccafa3b11bde35542",
+   "note": "\"rare reported sightings […]\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still widespread all over its large range.",
+   "key_sha256": "f011220cf84a68e04cc8cbf34e0ec90642cdb4dcd6621e72204d91fa122ca510",
+   "note": "\"Still widespread throughout […]\".",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some tribal groups hunt this hornbill.",
+   "key_sha256": "3fc391e5b8bc1037af7b24337d7e3ae2091fe5114295f7f1893a31b23be50dd5",
+   "note": "\"subject to hunting […]\". The hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because of this, it is getting rarer in some parts of New Guinea.",
+   "key_sha256": "ac4e34885863502db78eac0d14627fbea6a73aefc217355c8a92235f3b27cef5",
+   "note": "\"As a consequence […]\". This follows the hunting sentence, and the hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s2",
+    "wp:Status_and_relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet people have hunted it for tens of thousands of years, and it has stood up to that.",
+   "key_sha256": "694c9214998994d0f24c587b8ceb0daee9a607ee9755ca566d95c6095c20cd78",
+   "note": "\"this species has […]\". \"Tens of millennia\" is the same as \"tens of thousands of years\".",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As long as enough of its habitat is kept, hunting alone is unlikely to become a serious threat, unless a growing population also means more hunting.",
+   "key_sha256": "cb863ed81bc0e4e369a33922a1714633737c199c3c2d965bd027045113d54607",
+   "note": "\"as long as […]\". The line is a faithful paraphrase that keeps the hedge \"unlikely\".",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have likened the noise of its wings to steam that escapes from a steam locomotive.",
+   "key_sha256": "f36b0a307ddb0742445409662e1350fe89588a95ea54c04bfbf54c73c2f4c1fa",
+   "note": "Grounds: the rushing noise of its wings \"has been compared […].\" The line keeps the comparison without adding anything.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s pale casque has folds: up to eight, depending on the bird’s age. A young bird’s casque has none.",
+   "key_sha256": "99c21676a7825adf4576385318b0cfbee5b03ee4eecb962372740f559f56307a",
+   "note": "Grounds: \"Adults have up […].\" The hedge \"up to\" and the age dependence are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The hunters put its feathers in headdresses and wear its bill as an ornament. The lower half of the bill serves as the point of a spear.",
+   "key_sha256": "9f2d9b1551d00447b40207a1a2159d00f7b198dcb9e6e19a4efa20d2ce42dec2",
+   "note": "The grounds say \"some tribal groups\" use its feathers, bill and lower mandible. \"The hunters\" drops \"some\" and can be read as all who hunt it, though the uses themselves match.",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also know it as the Papuan hornbill.",
+   "key_sha256": "45fa2379b74228401d9bc2eefb22d4995949fb34b86b96bd994d0b68f25cc933",
+   "note": "Grounds: \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tok Pisin, the local name for it is kokomo.",
+   "key_sha256": "7359e1015023ea6243acb8b50b15f463a23d483527527eecb916df40a7156e94",
+   "note": "Grounds: \"Its local name […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its everyday name honours Edward Blyth (1810–1873). He was an English zoologist, and looked after the Asiatic Society of Bengal’s museum as its curator.",
+   "key_sha256": "caf364c237aeacd404e64be7f36fd5a5691d535dc8af6408fcb7fc9a3f8a96d7",
+   "note": "Grounds: \"commemorates Edward Blyth […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be put in the genus Aceros, not in Rhyticeros.",
+   "key_sha256": "e454cdcc7fa8299afb54ccb5d7d844a80547c8f5761e184f5ba4298cf49e4c80",
+   "note": "Grounds: \"Previously, this hornbill […]\", and the lead names it Rhyticeros plicatus, so \"not in Rhyticeros\" is carried.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blyth’s hornbill”, the revision of 17 June 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q1193728, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "a3fa0b35a7a15569912a2ed3fde1f61e0ab20612d008766f640473db03a82ffc",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the Description gives only a length of \"Up to 91 cm\". The Wikidata item has only P141 and two P2067 statements, and no P2050."
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s; the male’s is the greater.",
+   "key_sha256": "4227999a28564b5ea97a73753ce6ba7eae35723bb03fd6ff349a08a3622ce9ed",
+   "note": "Both weights are Wikidata P2067 statements: male 1.803 kilogram and female 1.61 kilogram, so the male's is the greater.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The cherry stands for fruits of every kind, the beetle for insects.",
+   "key_sha256": "9f2c4d18c2d740cb039e18802bafbaeeb8d0dc19bd94a946a1c65215cf921b5c",
+   "note": "Both pictures are held as stand-ins, and \"the beetle for insects\" is fine. \"Fruits of every kind\" can be read as saying the bird eats every kind of fruit, while the grounds say only \"mainly of fruits […]\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "So high above the ground is the tree hollow with the nest.",
+   "key_sha256": "2b3cb7ac088ec32ec5ed7f9336b472e704009c69eb98cb937ed288ffae82949c",
+   "note": "The source says the nest is in 'a large […]'. That matches the two rows beside the line.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1",
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s. The Bismarck Archipelago in the first line below, and Wallacea in the smaller line, have no fill of their own. Melanesia is not filled as a whole: only the lands the first line names are. Queensland in Australia stays plain: the last line tells only of rare reports of sightings there, on the islands Saibai and Boigu.",
+   "key_sha256": "09adca0939a57fd19232c560171476da46d45490d850ed6de8923467feaa69d2",
+   "note": "The map lists only Maluku, Maluku Utara, Papua New Guinea (main part), Papua, Papua Barat and Solomon Islands, so the Bismarck Archipelago, Wallacea and Melanesia have no fill of their own. Queensland is named only for 'rare reported sightings […]', which the note states rightly.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Maluku” and “Maluku Utara” are filled and listed under “Lives”, for these words of Wikipedia’s: “Moluccas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3bf7c9fa64ed6473aec2f9b73f3d9238dd8b284da395eb9a08ada3cb84455c6f",
+   "note": "'occurs throughout lowland forests ... in the Moluccas' names the Moluccas as a place where the bird lives, with no hedge. The Moluccas are covered by Maluku and Maluku Utara.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "31d57bdecb455620ec097dc8a056fee6847ad86f3ef4738059f93ab42bb0020d",
+   "note": "'occurs ... in the Moluccas […]' names New Guinea as a place where the bird lives, with no hedge. The island is made up of mainland Papua New Guinea, Papua and Papua Barat.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Solomon Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Solomon Islands”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "c081615ca5f7da71b2ce65b2cd3fa03e0dcfe898dad76ba482c15b4c28df73e3",
+   "note": "'occurs ... as far east […]' names the Solomon Islands as the eastern end of a range where the bird occurs, so 'Lives' is carried.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3aa36e2689dbeedd50397826ca72d430609efbd7fd928f5cba14a447f4e2fdbc",
+   "note": "'assessed as least […]' states no other Red List status and gives no year at all.",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Guinea’s only native hornbill",
+   "key_sha256": "4928b85c7aa29744b61e43d058fad8a76ad47c7e9ea949cd7c6788ec46ea32b8",
+   "note": "'It is the […]' carries the title exactly.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male weighs",
+   "key_sha256": "abb853c5192d224b442c193eeafc3150f833d298644787fdc4c269671a120324",
+   "note": "Wikidata gives 'mass: 1.803 kilogram; sex or gender: male organism; role: adult weight', which is what 'A grown male weighs' claims.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "4290aea52caeca2a0150abd4ef238f4fbdf188fefcebd2d934d59a12c0fe7676",
+   "note": "Wikidata gives 'mass: 1.61 kilogram; sex or gender: female organism; role: adult weight', which is what 'A grown female weighs' claims.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2c1725a97bc4f8a4915b2de1f7030f3378ac980d3eb9a132c9cda8e9be9c13af",
+   "note": "Under the title stand the weights, 'The female is […]' bird, and the plumage, eye, bill and casque descriptions. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The label \"On the game card, the nest is:\" stands over \"cavity\", and the game card prints \"nest: cavity\"; it claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Male and female both carry a very large bill and casque, coloured like horn.",
+   "key_sha256": "58a1de77b3482dc1d2764dbbe22d5706f98308458ec1617dbb033fdab9ccc2fa",
+   "note": "The line restates \"Both sexes have […]\" in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the lands where it lives, it is found throughout the lowland forests.",
+   "key_sha256": "ef819ea01ad6774ea44edaf4bef170bedc80b4735bd6721e3a19543aafc69ab8",
+   "note": "The ground says it \"occurs throughout lowland forests\" in the Moluccas […] the Solomon Islands. \"In the lands where it lives\" keeps that limit, and leaving out the altitude span is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Some tribal groups put its feathers in headdresses and wear its bill as an ornament. They use the lower half of the bill as the point of a spear.",
+   "key_sha256": "78edfbdaadfe60e14edc8ec0eb4ec2912766ded226b13d65e1fb2deb30f02dc4",
+   "note": "The line keeps the hedge \"some tribal groups\" and gives the feathers in headdresses, the bill as adornment and \"the […]\" (the lower half of the bill), as the ground says.",
+   "rests_on": [
+    "wp:Status_and_relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, a beetle for “insects”.",
+   "key_sha256": "9c289caeb1e4cad7ef7dbe99cd8097ae038934b8bc7fd6ca760c4a397d7526fb",
+   "note": "The readers saw cherries under \"fruits\" and a scarab beetle under \"insects\", so the note's \"a cherry\" and \"a beetle\" match the pictures. Both words stand in the diet sentence, and the note claims only what each picture stands for.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhyticeros plicatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "33b6d86041fe04f3e36fe40b37f585c72c61c59dff01edce53d8589b17e4bfae",
+   "note": "The title stands over the male and female masses and lines on plumage, eyes, bill and casque, and what young birds look like. These are size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  }
+ ]
+}

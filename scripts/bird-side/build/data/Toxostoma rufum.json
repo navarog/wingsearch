@@ -1,0 +1,1282 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Toxostoma rufum",
+ "common": "Brown Thrasher",
+ "card": {
+  "id": 581,
+  "common": "Brown Thrasher",
+  "set": "promoUS",
+  "points": 2.0,
+  "wingspan_cm": 31,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Brown thrashers aggressively defend their nests and boast repertoires of more than 1,000 songs.",
+  "power": "Discard 1 [card] in the tray with a “When Activated” (brown) power; you may copy its power. You may reset or refill the tray before discarding.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 21,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     21,
+     1
+    ],
+    [
+     21,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "unnumbered page",
+     "text_layer": "FERRUGINOUS MOCKING-BIRD. + OrnpPHEevs RUFUS, Linn. PLATE CXLI.—Mate, Femate, anp Nest.",
+     "text": "FERRUGINOUS MOCKING-BIRD. Orpheus rufus, Linn. PLATE CXLI.—Male, Female, and Nest.",
+     "differences": [
+      {
+       "text_layer": "+ OrnpPHEevs RUFUS",
+       "scan": "Orpheus rufus"
+      },
+      {
+       "text_layer": "Mate, Femate, anp Nest.",
+       "scan": "Male, Female, and Nest."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Ferruginous Mocking-bird”, Orpheus rufus, Linn.: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n18/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     3
+    ],
+    [
+     22,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "The Brown Thrush, or Thrasher, by which names this bird is generally known, may .be said to be a constant resident in the United States, as immense numbers are found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas.",
+     "text": "The Brown Thrush, or Thrasher, by which names this bird is generally known, may be said to be a constant resident in the United States, as immense numbers are found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas.",
+     "differences": [
+      {
+       "text_layer": "may .be",
+       "scan": "may be"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 250 %, the mark between “may” and “be” is a small speck below the line, paler than the ink and much smaller than the comma after “known”; it is a blemish of the paper and no mark of the print, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "known, may be said",
+        "picture_has": "known, may ,be said (a small comma-shaped mark low on the line between 'may' and 'be')",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Everything else agrees. Between 'may' and 'be' a small comma-shaped mark sits on the base line, apart from 'may' and close before 'be'. A comma makes no sense there and it does not sit where a printed comma sits, so it is probably a stray mark or a blemish, but I cannot tell that for certain from the picture and do not decide it in favour of the words.",
+      "words": "The Brown Thrush, or Thrasher, by which names this bird is generally known, may be said to be a constant resident in the United States, as immense numbers are found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas.",
+      "then": "kept: enlarged to 250 %, the mark between “may” and “be” is a small speck below the line, paler than the ink and much smaller than the comma after “known”; it is a blemish of the paper and no mark of the print, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     7
+    ],
+    [
+     22,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "During spring and summer they are met with in all our Eastern States.",
+     "text": "During spring and summer they are met with in all our Eastern States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     8
+    ],
+    [
+     22,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "They also enter the British provinces, and are sometimes seen in Nova Scotia; but I observed none farther north.",
+     "text": "They also enter the British provinces, and are sometimes seen in Nova Scotia; but I observed none farther north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     11
+    ],
+    [
+     22,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "Those which breed in the Middle and Eastern Districts return to the south about the beginning of October, having been absent fully six months from that genial region, where more than half of the whole number remain at all seasons.",
+     "text": "Those which breed in the Middle and Eastern Districts return to the south about the beginning of October, having been absent fully six months from that genial region, where more than half of the whole number remain at all seasons.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     20
+    ],
+    [
+     22,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "No sooner has the bird reached its destined abode, than whenever a fair morning occurs, it mounts the topmost twig of a detached tree, and pours forth its loud, richly varied, and highly melodious song.",
+     "text": "No sooner has the bird reached its destined abode, than whenever a fair morning occurs, it mounts the topmost twig of a detached tree, and pours forth its loud, richly varied, and highly melodious song.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice8",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     35
+    ],
+    [
+     22,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "The actions of this species during the period of courtship are very curious, the male often strutting before the female with his tail trailing on the ground, moving gracefully round her, in the manner of some pigeons, and while perched and singing in her presence, vibrating his body with vehemence.",
+     "text": "The actions of this species during the period of courtship are very curious, the male often strutting before the female with his tail trailing on the ground, moving gracefully round her, in the manner of some pigeons, and while perched and singing in her presence, vibrating his body with vehemence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     39
+    ],
+    [
+     22,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "In Louisiana, the Brown Thrush builds its nest as early as the beginning of March; in the Middle Districts rarely before the middle of May; while in Maine, it seldom has it finished before June.",
+     "text": "In Louisiana, the Brown Thrush builds its nest as early as the beginning of March; in the Middle Districts rarely before the middle of May; while in Maine, it seldom has it finished before June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     9
+    ],
+    [
+     23,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "But wherever it is situated, you find it large, composed externally of dry twigs, briars, or other small sticks, imbedded in and mixed with dried leaves, coarse grass, ~ and other such materials, thickly lined with fibrous roots, horse hair, and sometimes rags and feathers.",
+     "text": "But wherever it is situated, you find it large, composed externally of dry twigs, briars, or other small sticks, imbedded in and mixed with dried leaves, coarse grass, and other such materials, thickly lined with fibrous roots, horse hair, and sometimes rags and feathers.",
+     "differences": [
+      {
+       "text_layer": "grass, ~ and",
+       "scan": "grass, and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     13
+    ],
+    [
+     23,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "The eggs are from four to six, of a pale dull buff colour, thickly sprinkled with dots of brown.",
+     "text": "The eggs are from four to six, of a pale dull buff colour, thickly sprinkled with dots of brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     14
+    ],
+    [
+     23,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "Two broods are usually raised in the Southern States, but rarely more than one in the Middle and Northern Districts.",
+     "text": "Two broods are usually raised in the Southern States, but rarely more than one in the Middle and Northern Districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest11",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     26
+    ],
+    [
+     24,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "Both male and female sit on the eggs.",
+     "text": "Both male and female sit on the eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice15",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     28
+    ],
+    [
+     24,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "They resent the intrusion even of man, assaulting him, and emitting a strong guttural note resembling échaz, tchaz, accompanied by a plaintive wed, and continued until the enemy retires.",
+     "text": "They resent the intrusion even of man, assaulting him, and emitting a strong guttural note resembling tchai, tchai, accompanied by a plaintive weō, and continued until the enemy retires.",
+     "differences": [
+      {
+       "text_layer": "échaz, tchaz",
+       "scan": "tchai, tchai"
+      },
+      {
+       "text_layer": "plaintive wed",
+       "scan": "plaintive weō"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     34
+    ],
+    [
+     24,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "The food of this Thrush, which is also known by the name of French Mocking-bird, consists of insects, worms, berries, and fruits of all sorts.",
+     "text": "The food of this Thrush, which is also known by the name of French Mocking-bird, consists of insects, worms, berries, and fruits of all sorts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     36
+    ],
+    [
+     24,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "In winter, they resort to the berries of the dogwood, the sumach, and holly, and ascend to the tops of the tallest trees in search of grapes.",
+     "text": "In winter, they resort to the berries of the dogwood, the sumach, and holly, and ascend to the tops of the tallest trees in search of grapes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 25,
+   "page": "13",
+   "lines": [
+    [
+     25,
+     9
+    ],
+    [
+     25,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "13",
+     "text_layer": "It is abundant in the Texas, and breeds there.",
+     "text": "It is abundant in the Texas, and breeds there.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n22/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n22/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range3",
+     "range4",
+     "range6",
+     "voice4",
+     "voice8",
+     "nest4",
+     "habitat3",
+     "nest6",
+     "nest7",
+     "nest11",
+     "voice15",
+     "food5",
+     "food6",
+     "range12"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 21,
+   "parts": [
+    [
+     "Reaver, look attentively",
+     "of life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 21,
+   "parts": [
+    [
+     "Another male of",
+     "the sufferers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 21,
+   "parts": [
+    [
+     "The birds in",
+     "imminent danger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 21,
+   "parts": [
+    [
+     "But the snake",
+     "of exultation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 22,
+   "parts": [
+    "Indeed some spend the winter in Virginia and Maryland."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 22,
+   "parts": [
+    [
+     "It is the most",
+     "Migratory Thrush."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 22,
+   "parts": [
+    [
+     "They migrate by",
+     "their abundance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 22,
+   "parts": [
+    [
+     "They fly low,",
+     "or river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 22,
+   "parts": [
+    [
+     "It scarcely possesses",
+     "and summer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 22,
+   "parts": [
+    [
+     "Ah! reader, that",
+     "the Mocking-bird!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 22,
+   "parts": [
+    [
+     "But, alas! it",
+     "listen to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 22,
+   "parts": [
+    [
+     "In the southern",
+     "breeding season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 22,
+   "parts": [
+    "It is placed without much",
+    {
+     "leaf": 23,
+     "p": [
+      "eare in a briar",
+      "old fields."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 23,
+   "parts": [
+    [
+     "Although the bird",
+     "breed there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 23,
+   "parts": [
+    [
+     "In the Southern",
+     "more care."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 23,
+   "parts": [
+    [
+     "They breed well",
+     "of confinement."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 23,
+   "parts": [
+    [
+     "The young are",
+     "the Mocking-bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 23,
+   "parts": [
+    [
+     "In cages it sings",
+     "approach it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 23,
+   "parts": [
+    [
+     "The young begin",
+     "did Paganini."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 23,
+   "parts": [
+    [
+     "By the following",
+     "are developed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 23,
+   "parts": [
+    [
+     "My friend Bacuman,",
+     "of birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 23,
+   "parts": [
+    [
+     "The instant it",
+     "its view."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 23,
+   "parts": [
+    [
+     "I once knew a",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 24,
+   "parts": [
+    [
+     "It follows the",
+     "its nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 24,
+   "parts": [
+    [
+     "When two nests",
+     "the females."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice12",
+   "leaf": 24,
+   "parts": [
+    [
+     "On such occasions,",
+     "the charge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 24,
+   "parts": [
+    [
+     "They bathe in",
+     "of insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 24,
+   "parts": [
+    [
+     "When disturbed on",
+     "has retired."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice13",
+   "leaf": 24,
+   "parts": [
+    [
+     "During the period",
+     "at a time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 24,
+   "parts": [
+    [
+     "It ascends to",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice14",
+   "leaf": 24,
+   "parts": [
+    [
+     "Its song over,",
+     "the branches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 24,
+   "parts": [
+    [
+     "Their mutual attachment,",
+     "the country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 24,
+   "parts": [
+    [
+     "At this season,",
+     "in captivity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 24,
+   "parts": [
+    [
+     "Some planters complain",
+     "the purpose"
+    ],
+    {
+     "leaf": 25,
+     "p": [
+      "of picking up",
+      "the crops."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 25,
+   "parts": [
+    [
+     "The young acquire",
+     "first winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 25,
+   "parts": [
+    [
+     "It was not observed",
+     "beyond them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 25,
+   "parts": [
+    [
+     "According to Dr.",
+     "northern limits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 25,
+   "parts": [
+    [
+     "Dr. T. M. Brewer",
+     "thing to add."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 25,
+   "parts": [
+    [
+     "I will therefore",
+     "belonging to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 25,
+   "parts": [
+    [
+     "I found this",
+     "the issue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 25,
+   "parts": [
+    [
+     "In a few moments",
+     "flew off."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 25,
+   "parts": [
+    [
+     "She returned in",
+     "other egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 25,
+   "parts": [
+    [
+     "This done, they",
+     "possible way."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 25,
+   "parts": [
+    "They afterwards forsook the nest."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 25,
+   "parts": [
+    [
+     "The eggs measure",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 25,
+   "parts": [
+    "They never raise more than one brood in a season here.”"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 25,
+   "parts": [
+    "Biog., vol. ii. p. 102; vol. v. p. 441."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range3",
+  "range4",
+  "range6",
+  "voice4",
+  "voice8",
+  "nest4",
+  "habitat3",
+  "nest6",
+  "nest7",
+  "nest11",
+  "voice15",
+  "food5",
+  "food6",
+  "range12"
+ ]
+}

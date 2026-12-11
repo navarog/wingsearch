@@ -1,0 +1,26 @@
+{
+ "bird": "Grus americana",
+ "files": {
+  "sections/wikipedia/Whooping_crane.html": {
+   "url": "https://en.wikipedia.org/wiki/Whooping_crane",
+   "fetched": "2026-12-07T15:17:20Z",
+   "bytes": 536914,
+   "sha256": "d3027a8f5cd9f492de997fc0ae6e461aff2a141c1be67be174d23f927a742142",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q457477.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q457477.json",
+   "fetched": "2026-12-05T02:48:41Z",
+   "bytes": 143928,
+   "sha256": "6e4e3741fbd842bdc6a85c632e03e43feab16e482a3646b262287171546df410",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q457477.html": {
+   "url": "https://www.wikidata.org/wiki/Q457477",
+   "fetched": "2026-12-07T15:17:26Z",
+   "bytes": 530942,
+   "sha256": "c4f7e6e8d1af18eab6ef59eb04dcd44bdc7220b4fb0e95afac285e0427b8d5ca",
+   "licence": "CC0 1.0"
+  }
+ }
+}

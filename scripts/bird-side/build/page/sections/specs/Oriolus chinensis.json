@@ -1,0 +1,791 @@
+{
+ "bird": "Oriolus chinensis",
+ "slug": "black-naped-oriole",
+ "name": "Black-Naped Oriole",
+ "sources": {
+  "wikipedia": "Black-naped_oriole",
+  "wikidata": "Q74092"
+ },
+ "why": [
+  "The lead is the mark the bird is named for: the black mask whose stripe widens and meets behind the neck, which Wikipedia sets against the short stripe of the Indian golden oriole. The page has no picture, since the book’s leaves hold no figure among the text.",
+  "The old book (Gould, 1850–83) knew the bird only from the Philippine islands and says it never occurs in China; the article counts birds of north-eastern China in the species. So the book’s sentence stands under Its names as the book’s own, and the map fills the Philippines for the book and the other lands for the article’s sentences. Nesting carries the figures: eggs, days to hatching, weeks to fledging."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black mask, black nape",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This golden bird wears a broad black mask. The stripe through its eye gets wider and joins up on the back of its neck: the nape is black as well.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By contrast, the eye-stripe of the Indian golden oriole is only a short and narrow one.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its bill is pink and strong, and stouter than the bill of the golden oriole.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "A book of 1850–83 gives the total length as 11·5 inches."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "mass",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, marked as an adult’s weight."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look very much alike, but the lining of the female’s wings is more greenish.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird has streaks on its underside.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found in forests, in plantations and in gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It feeds in the canopy of the trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p2/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_habitat/p2/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It has been recorded eating a range of berries, those of Trema orientalis and of Ficus among them, as well as insects.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It has been noted in India taking nectar from big flowers, those of Erythrina and Salmalia for example.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Now and then these orioles can prey on the nests of smaller birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "eggs, two to three",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "14 to 16 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s9"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks more to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest, a deep cup, sits where a tree forks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It often builds close to a black drongo’s nest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: salmon pink. The spots are reddish and the blotches darker.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "It breeds from April to June; on the Nicobars, from January to March.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a nasal niee or myaa"
+     },
+     "lead_in": "Its usual call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "song",
+      "say": "The song of the subspecies diffusus is fluty.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its flight is a dipping one.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female stays closer to the nest. She takes part in keeping it clean (carrying off the chicks’ droppings), in driving predators away and in feeding the young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "When it comes to feeding and guarding, the males are more active.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "PHL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the Philippine archipelago",
+       "to": "Zebu"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "name1",
+       "from": "never to occur in China",
+       "to": "never to occur in China"
+      },
+      "why": "the book says its bird is missing there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "Mindanao and Balabac",
+       "to": "Mindanao and Balabac"
+      },
+      "why": "no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Philippines are filled whole; the book of 1850–83 names Luzon, Guimaras, Negros, Zebu, Mindanao and Balabac, and the map’s set has no area for these. Nothing in China is filled for the book: it says its bird never occurs there.",
+    "on": [
+     "range1",
+     "range2",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Siberia"
+     }
+    },
+    {
+     "area": "CN-region-northeast-china",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northeastern China"
+     }
+    },
+    {
+     "area": [
+      "KOR",
+      "PRK",
+      "JPN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Korea, Japan"
+     }
+    },
+    {
+     "area": "VNM",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Vietnam"
+     }
+    },
+    {
+     "area": "su-INX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "India"
+     }
+    },
+    {
+     "area": [
+      "THA",
+      "MMR"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Thailand and Myanmar"
+     }
+    },
+    {
+     "area": "IN-AN",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Andaman and Nicobar Islands"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Singapore"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Philippines are filled from a book of 1850–83, every other land for a sentence of Wikipedia’s. Russia in Asia is filled whole for eastern Siberia, and Vietnam whole for its north; of China only the north-east is filled. India’s main part is filled whole, though the lines below say mainly its north-east and the peninsula. Sri Lanka, where a line below has the bird as a very rare migrant, is not drawn. Of eastern Asia and Southeast Asia only the lands in the legend are filled. Ussuriland and Krakatoa, named on this page, are not drawn.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw10",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "con1",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The subspecies diffusus breeds in Japan, Korea, north-eastern China and northern Vietnam, and in Ussuriland and eastern Siberia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Orioles that breed in eastern Asia pass the winter in tropical parts of Southeast Asia, Myanmar and Thailand for example.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter diffusus is widespread across India, mainly in its north-east and on the peninsula. It is found in Bangladesh too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Diffusus is a migrant to South India, uncommon there in many parts, and a very rare one to Sri Lanka.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "On the Andamans and the Nicobars the orioles are resident: they stay all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People trap these orioles for the bird trade, and sell them, in many places across Southeast Asia.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One suggestion is that these orioles may have helped Ficus plants spread to Krakatoa, an island where the orioles too were among the early pioneers.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The female may build two or three nests; in the end one of them is chosen for the eggs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Now and then a male may sit next to one of the nests left unused.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Today these orioles are common in Singapore, even in gardens inside the city. Yet it is believed that they settled there as breeding birds not before the 1920s.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The French zoologist Brisson described the bird in 1760. He wrongly believed that his specimen had been collected in Cochinchina, once a French colony, in the south of today’s Vietnam.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1850–83 calls it one of the first Orioles known to science, and yet by no means common in collections.",
+      "on": [
+       "known1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1766 Linnaeus gave it the scientific name it still has, Oriolus chinensis: “Chinese oriole”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Later the “type location” of the species, the place it was first described from, was corrected: it is Manila, in the Philippines.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s7",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1850–83 calls the bird the Philippine Oriole. Its writer says he gives it the name chinensis with regret, for the bird, he says, is known never to occur in China.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The book adds that China does have an Oriole of the same black-naped group.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Wikipedia’s article recognises twenty subspecies. One of them, diffusus, breeds in north-eastern China, among other lands.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Only the female sits on the eggs.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ],
+   "why": "the page passed sixty statements; Nesting keeps the three figures, the nest, the eggs and the season"
+  },
+  {
+   "say": "On the Andamans and on the Nicobars the birds’ calls are said to differ a good deal.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page passed sixty statements; the voice keeps the usual call and the song"
+  },
+  {
+   "say": "A book of 1850–83 says the figure in its plate was drawn life-size from a Manila skin in the writer’s own collection.",
+   "on": [
+    "plate1"
+   ],
+   "why": "the page shows no picture, so a line about the plate would point at nothing"
+  },
+  {
+   "say": "The grown male’s middle tail feathers have yellow tips, and the side ones show more yellow.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a detail of the tail; the look keeps to what tells male from female and old from young"
+  },
+  {
+   "say": "The female’s mantle is more greenish or olive.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "“mantle” needs explaining to a child of ten; the wing lining says the same kind of thing"
+  },
+  {
+   "say": "On the Andamans the birds have all-black wings; on the Nicobars the nape band is so broad that yellow is left on the crown alone.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "two subspecies of twenty; the page ran long"
+  },
+  {
+   "say": "In Southeast Asia the yellow of the forehead shrinks and the yellow plumage grows duller from north to south.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a trend among populations, hard for a child of ten"
+  },
+  {
+   "say": "Diffusus is seen most regularly in the Western Ghats.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a range of mountains, which the map cannot show; the line under the winter lands keeps South India and Sri Lanka"
+  },
+  {
+   "say": "They were thought rare in the 1880s; for the present the article calls them fairly common in Singapore.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the sentence about the 1880s does not itself name Singapore; the fun fact keeps to the one sentence that does"
+  },
+  {
+   "say": "Crows, treepies and hawks are among the robbers of its nests.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s13"
+   ],
+   "why": "the page ran long; Behaviour keeps the voice, the flight and the care of the young"
+  },
+  {
+   "say": "Black bulbuls and Eurasian tree sparrows may sometimes use nests that have been given up.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s12"
+   ],
+   "why": "the page ran long, and the sentence does not say whose nests they are"
+  },
+  {
+   "say": "The slender-billed oriole was once counted as a subspecies of this bird.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "needs “subspecies” and “species” set against each other; Its names has four tiles"
+  },
+  {
+   "say": "Brisson’s Latin names are not recognised, because they do not follow the two-word system.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "about the rules of naming, not about the bird"
+  },
+  {
+   "say": "The Eurasian oriole and the Indian golden oriole belong inside the same group of close relatives as this bird’s subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s two to three, which stands as the figure; told in the doubts"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black-naped oriole”, the revision of 7 December 2026: no sentence gives one, and nothing else in the article does. Wikidata, item Q74092, revision 2568886892: no wingspan. Gould, The Birds of Asia, vol. 2, 1850–83, the passages of the bird’s account that this page holds: a total length and no wingspan."
+  }
+ ],
+ "doubts": [
+  "The species then and now: the book of 1850–83 heads its account “Philippine Oriole”, knows its bird from islands of the Philippines alone, and says the bird never occurs in China, where it knows another Oriole of the same black-naped section. The article counts twenty subspecies in the species, and has one of them, diffusus, breeding in north-eastern China. The page tells the book’s sentence as the book’s (Its names) and fills the north-east of China for the article. Whether the book’s Chinese Oriole is the bird the article calls diffusus, no source in hand says; the page does not say it.",
+  "The year of the book: the citation gives 1850–83 for the whole work and no year for this account, so the page says “a book of 1850–83”.",
+  "The length: the article gives none. The book’s total length of 11·5 inches is the only one in hand and stands as the book’s; the generator shows it as it shows every book’s number.",
+  "The weight: the article gives none. Wikidata’s 82 gram is marked as an adult weight; its source is a paper on the resident birds of Taiwan. It is shown and named as Wikidata’s.",
+  "The clutch: the article has two to three eggs, which stands as the figure. Wikidata’s “litter size” is 2, from a paper on clutch sizes; it lies inside the article’s span and is not shown.",
+  "The wingspan: no source in hand gives one. The card prints 50 cm, which is the game’s and is not shown.",
+  "The song: the article marks the song it writes out as that of diffusus, so the line says so; the call written out in the block is the usual call.",
+  "The care of the young: one sentence has the females feeding the young and driving predators away, the next has the males more active in feeding and guarding. The page gives both, each as its sentence has it.",
+  "Two sentences of the Description, on the nestling and on a more yellowish head and nape, are not clear enough to be told; the page does not use them.",
+  "Wikidata’s “endemic to: Indonesia” names no source and is against the article; it is not shown.",
+  "The map, the Philippines: filled whole as “Lives” for the book’s words, which name the Philippine archipelago and four of its islands; Mindanao and Balabac stand in the next passage, and the set has no area for an island of the Philippines. The article names the Philippines only for the corrected type location (Manila), and Southeast Asia as a region, so the fill rests on the book; the land lies inside a region the article names.",
+  "The map, China: the book says its bird never occurs there, and nothing is filled for the book. The article’s sentence names north-eastern China as a breeding land of diffusus; the set has that part as an area, and it alone is filled (“Breeds”).",
+  "The map, Russia: the sentence names eastern Siberia and Ussuriland. Siberia is drawn as Russia in Asia, whole, by the clause “part”; the set has no area named Ussuriland.",
+  "The map, Korea and Japan: Korea fills North Korea and South Korea; Japan is filled whole. Vietnam is filled whole for its north (clause “part”).",
+  "The map, India: the sentence has the bird widespread across India in winter, mainly in the north-east and on the peninsula. India’s main part is filled whole as “Winters” (the sentence names the land; the set has a region for the north-east and none for the peninsula). The Andamans and Nicobars, which another sentence names for a resident population, are filled as “All year”; the main part is taken because the article names those islands by themselves.",
+  "The map, Bangladesh: the sentence says the bird is also found there, after the winter lands; it is filled as “Lives”, since the sentence’s words for the season can be read of India alone.",
+  "The map, Sri Lanka: the sentence calls diffusus a very rare migrant there. A fill as “Lives” was tried once, by the ruling of 7 Dec 2026 that rare is no hedge; the second reader read it false in round 601 (a stray bird, not a land where the bird lives). The land is left plain, a line of Range says what the sentence says, and the line under the map says that Sri Lanka is not drawn. South India, where the same sentence has the bird an uncommon migrant, lies inside the filled India.",
+  "The map, Singapore: filled as “Lives” for the sentence that calls the bird common there today; that it breeds there the sentence gives only as a belief.",
+  "The map, not drawn: Asia and Southeast Asia as wholes (the sentences speak of many parts and of tropical areas); Krakatoa (no area of the set); Cochinchina, where Brisson wrongly placed his specimen (Vietnam is filled for another sentence); the Western Ghats (a range of mountains).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status."
+ ]
+}

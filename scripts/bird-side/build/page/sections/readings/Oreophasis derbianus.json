@@ -1,0 +1,894 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its forehead stands a tall “horn” of red flesh. Nothing else marks the bird out so well.",
+   "key_sha256": "a672d213b865c5e88baec5bdfc59f76e82bb6c525f505503e05e2f195953fb3b",
+   "note": "Grounds: 'Its most distinctive […].' 'Nothing else marks the bird out so well' renders 'most distinctive'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s horn is taller than a female’s. A young bird’s horn is smaller than an adult’s.",
+   "key_sha256": "4e56f16ff1cafa7f74c6d0ade19f6a7abec5e0abfd5b88732e41e2d4e32619bb",
+   "note": "Grounds: 'males have a […] 'Juveniles ... have a smaller horn'. The line says just this.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no close relative of the other guans: it only looks like them in shape and colour. Its horn is more like that of the helmeted curassows.",
+   "key_sha256": "010fb11c82e73a1e06c3d44598abc43bcc00b63dc62eae4d8d42cafbc8d5c9bb",
+   "note": "Grounds: 'not closely related […]'. 'Only looks like them' keeps the sense of 'merely'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 75–85 cm",
+   "key_sha256": "032f3f4320439efb43eac096b951b3c11bd556a72de5dfaa8fc48588b5f529f3",
+   "note": "Grounds: 'is 75 to […]'. The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is glossy black on its head, neck and upper side, with a bluish shine. Its underside is whitish with black flecks on the throat, the breast and the upper belly, and brown on the lower belly and the flanks.",
+   "key_sha256": "870363fef8498a5bcf628173473e938fd9a093707fc598460b34cef8d560c967",
+   "note": "Grounds: 'Adults have a […]' and 'throat, breast, and […]'. The line follows these faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the base of its black tail runs a broad band of white.",
+   "key_sha256": "330d2c507ecac9647b5346b72df0dffac5e3360cd945b1d6bcd3f452373abf50",
+   "note": "Grounds: 'tail is black […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is yellow and the iris white. Legs and feet are red, and so is its small dewlap.",
+   "key_sha256": "dd79aa3eacc3c62dcd4aa9233156970fde9d7d7c295e84b375b1bb36b2c1a485",
+   "note": "Grounds: 'a small red […]'. Every colour matches.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is small, its legs long and strong, its tail long and broad.",
+   "key_sha256": "41dff11944db47f0f7ef706e56194cbf5a8862e2847894adc1aa50b9a2fefbdf",
+   "note": "Grounds: 'a small head […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike in their feathers, but the male’s wings, tail and legs are longer.",
+   "key_sha256": "dccdd1c042530227914bda24dce4c536ccf931bd56eeef7bdd79a564233db078",
+   "note": "Grounds: 'sexes are alike […]'. The line leaves out the horn, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in humid evergreen forest of the subtropical mountains, in cloud forest, and in forest of pine and oak.",
+   "key_sha256": "3620d11049e396d5080a4e51dbe8f486d0de0d5e70dec72f18b8502a95f6203f",
+   "note": "Grounds: 'humid subtropical montane […]'. The line only puts these in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives there is much undergrowth: tree ferns, mosses, vines and epiphytes.",
+   "key_sha256": "f1af9c9846cec2dfc9f1a07f00e63e9c55256b5f257eef13c7b399a7b3e9f792",
+   "note": "The source says \"much undergrowth of […]\"; the line names the same four things in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "alt-main",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it mostly lives: 2,300–3,100 m",
+   "key_sha256": "b3dbc7b0313c3cc7718e3d1c0658b25b8720475da05e37e21c33bdc01a264a11",
+   "note": "The source says \"mostly ranges between […]\", and the line keeps both the hedge \"mostly\" and the span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "alt-low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lowest, in some places: 1,200 m",
+   "key_sha256": "b42e5082aa8375dfe282952e58797dfbea31e55358221d8527324c62be9cbcac",
+   "note": "The source says \"locally occurs as […]\"; \"in some places\" keeps the hedge \"locally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "alt-high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest, in some places: up to 3,350 m",
+   "key_sha256": "4c8b99abd6ed69bc28a689e46037980a89230cbd9ac7715c9ffa240878d212cd",
+   "note": "The source says \"locally occurs ... as high as […]\"; \"in some places: up to 3,350 m\" matches the figure and the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit is most of what it eats, and it takes a very wide range of kinds.",
+   "key_sha256": "09f0f6fec9ed66962660fd0bb039eb4f15d32152f34f94a05bea5953f9068894",
+   "note": "The source says \"feeds mostly on […]\"; the line keeps both \"mostly\" and \"very wide\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Green leaves matter a lot in what it eats, too. It also eats a little of other things: flowers, and possibly insects.",
+   "key_sha256": "34816e158fe4d3e9954e41f2d48368327006064ec1e3c16049efc55f48dfd28a",
+   "note": "The source says \"green leaves are […]\"; the line keeps \"possibly\" and \"small amounts\" (\"a little\").",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds at every height of the forest, the ground included, alone or in a small group.",
+   "key_sha256": "1f24828e0bf24e2568d1515fe1dcd77c5f509e6be45e60062feb8958944d4d82",
+   "note": "The source says \"forages singly or […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "The source says \"The clutch size […]\", which matches the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 34–36 days",
+   "key_sha256": "50fb39c384b7e8231e65f58bffba6465dc8595d24fdf19a2cc084b87354b62ee",
+   "note": "The source says \"The female incubates […]\"; the span and unit match, and leaving out the female is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is oval, built from roots and dry leaves. It sits high up in a tree, usually with running water close by.",
+   "key_sha256": "7dd9d71ba6765323a535a74fa1a972cd3064b7dc12d504b6a39a634be2786837",
+   "note": "The source says \"an oval structure […]\"; the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The season for breeding seems to run from January to March at the least.",
+   "key_sha256": "e4bc9b8d868db042beb68cfa5b3e283ff20658bd7ea06bbd56faff7e1a1157e3",
+   "note": "The grounds say \"appears to span […]\"; \"seems\" keeps the hedge and \"at the least\" keeps \"at least\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs.",
+   "key_sha256": "3f9b548ed8266bab8756d35d78a1a1792123fb161415179b3669d76b6456397d",
+   "note": "The grounds say \"The female incubates […]\"; the line only leaves out the days.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks are about 3 to 6 days old when they leave the nest.",
+   "key_sha256": "b051086a87eef6b76df13ed0603f67eb51003f77ca32e922ec9993c8f3b7d1f2",
+   "note": "The grounds say \"chicks leave the […]\"; the line keeps the \"about\" and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "mate1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought that one male has three to five mates and stays a few days with every one of them.",
+   "key_sha256": "da0ad5280b39eca738b5f22199a35e290703b9d5d506fdd26720a27e336e7321",
+   "note": "The grounds say \"believed to be […]\"; \"It is thought\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females have very different calls.",
+   "key_sha256": "4972aca55e2639e54af5e79572f10eba8c302e8bad0dfa091222a1bc61a7d35a",
+   "note": "The grounds say \"Male and female […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has seven or eight calls; a male has five or more.",
+   "key_sha256": "a4734ba74ddf0df32d7215e8e89bb161be5f03972b96c4c202b8b042347a2480",
+   "note": "The grounds say \"at least five calls\" for males and \"seven or eight\" for females; \"five or more\" means the same.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main call of a male is a kind of mooing: soft, slow and very deep. He can repeat it for an hour.",
+   "key_sha256": "187e257cbafb2bfc5151d3a8d8952c93e7b918651b5c8e02060501ee7a37e114",
+   "note": "The grounds give \"main call\", \"very deep, slow […]'\" and \"can be repeated […]\"; the line keeps \"can\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has seven notes: one short hum, then six hums in pairs.",
+   "key_sha256": "088bda1b3f9bb04c00391a7a3e15c7eda6f61d2bcb16392100e675c0762c4b7e",
+   "note": "The grounds say \"seven notes, a […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s calls usually come as an answer to a male.",
+   "key_sha256": "78cf5eaf607b0438a113863c3dbc4dff33d7730fbbc9a87e99ec419ea8378e14",
+   "note": "The grounds say \"Females usually call […]\"; the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her calls are throaty, and louder than a male’s.",
+   "key_sha256": "3f857b52e541093a31d010e5972cf3364b7043f69ad319565285be2b415ad62e",
+   "note": "The grounds say the female's calls are […]\"; \"throaty\" is a plain word for guttural.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guatemala is filled whole, though the sentence names only its south. Of Mexico, only the state of Chiapas is filled.",
+   "key_sha256": "b1acf1f7564a646e126930fbd855436a2a178afa013c42ac1c30b7496135d280",
+   "note": "The legend fills Guatemala for \"southern Guatemala\" and Chiapas for \"Chiapas\", and the map's list is \"Lives: Chiapas, Guatemala\". The line says rightly that the sentence names only the south of Guatemala and that Oaxaca, only \"possibly\", is not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is Chiapas, a state in the south of Mexico, and the south of Guatemala. Possibly it lives in Oaxaca too.",
+   "key_sha256": "763b15d9f68988e89c13c2fc562209328123cd42a4c46d4d9cb4c5cb9ad5ec00",
+   "note": "\"found in the […]\". The hedge \"possibly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been reported from Honduras, but nobody has confirmed those reports.",
+   "key_sha256": "3e38a09524ac008fb50f9b09f45de26868012b6a8a552a1f7f543bdf0cddc202",
+   "note": "\"Reports from Honduras […]\" carries both that there were reports and that none are confirmed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is not one unbroken stretch: the bird is very local, found only here and there.",
+   "key_sha256": "33e866bd661ef1df1d704a566af22db355e53ad89b4b53d60df8f1c3d42b914c",
+   "note": "\"Its distribution is […]\". \"Very local, found only here and there\" is a plain restatement.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Everywhere in its range it stays the whole year.",
+   "key_sha256": "adfb6c774a09ccf9066f3c685621ffc298b8fc4a04dd814b323754ba58d5e6da",
+   "note": "\"a year-round […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Guatemala the last populations hold on only in cloud forests high on volcanoes; Tajumulco is one such place, and the Atitlán complex another.",
+   "key_sha256": "5ce189cec4d42563ea3b020e79a348ffb2a190471e1d0428473eeca2157de200",
+   "note": "\"remnant populations are […]\". The line gives the two places as examples, as the source does.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN has rated it Endangered since 2000. Its first rating, in 1988, was Threatened; in 1994 it became Vulnerable.",
+   "key_sha256": "4ea1dba7e32f5a8fe017879eba760f838e1888772a8a40ef97017f14b12dd39d",
+   "note": "\"originally in 1988 assessed ... as Threatened, then […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds, as estimated: 600–1,700 birds",
+   "key_sha256": "98d0dd48aa8bef74b6df442ff27734903f3b2578c9f4bd8f56445bb378da91fb",
+   "note": "\"estimated population of […]\". The hedge \"estimated\", the span and the sense of mature birds are all kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very small, and it has shrunk. The causes: logging, the gathering of firewood, forest turned into farmland, and hunting for food.",
+   "key_sha256": "2a8adf8edb372f34124a061563b0387015caf612a13f807cdbd11a400fb028c0",
+   "note": "\"a very limited […]\". \"Hunting for food\" is a fair plain word for subsistence hunting.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Climate change is expected to make the declines worse, by shifting a range that is already small.",
+   "key_sha256": "ac06a54aab8bb733997859f87bb7bf53949cbd0975622bbb12b5c2c3ea2812e5",
+   "note": "\"Climate change is […]\". The hedge \"expected\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and Guatemala each have one protected area or more where it lives. But the volcano Tacaná, which stands on the border of the two countries, is not protected, and it holds one of the bird’s largest populations.",
+   "key_sha256": "d302c84ed2b8f8b2651cd41481ca91e62f6d1e3cba2e88e2b78b5252115d9948",
+   "note": "\"It does occur […]\" and \"one of its […]\" carry the line, and the hedge \"one of\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its populations are cut off from each other, and that puts the bird at special risk of dying out in still more places.",
+   "key_sha256": "d295060d7903de761ccbc0391d4185084c099df7e3ce0adb6889564fbd65bb24",
+   "note": "\"The isolation of […]\" is said in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only bird left of a very old branch of its family.",
+   "key_sha256": "40ae4bd3efdcaed1a20d8dedafc3b3828b0e6eaa13406b5551ee58ab395cf810",
+   "note": "\"the only survivor […]\" (Cracidae is its family) carries the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For 20 million years or more, and possibly for as long as 40 million, that branch has gone its own way, apart from every other living member of the family.",
+   "key_sha256": "201a71be36c1d35023e7de35aceda5e843cc3e33887ba49c882f148dbdef113e",
+   "note": "\"evolving independently from […]\": the figures and the hedge \"possibly\" are kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many seeds come out whole after a trip through the bird.",
+   "key_sha256": "aef9a91dd3b96d5a50c3bcb933dc11d3fb8fe1152b8f262a42ed123b36537c68",
+   "note": "\"Many seeds pass […]\" is said in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That hints that it might be an important spreader of seeds.",
+   "key_sha256": "e008ebca39b0dc5b1af7dcf647c82ee328984c77915e0d9bff3f59d7cd6fdf02",
+   "note": "\"which suggests that […]\": the hedges \"suggests\" and \"might\" are kept as \"hints\" and \"might\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At World Museum in Liverpool lies the holotype specimen of this bird.",
+   "key_sha256": "e1796cfad1db6409f01798047da0c797be3e890845207dc049b2fa4bca9ab079",
+   "note": "\"held in the […]\" places the holotype at World Museum, under Liverpool's national museums.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Don Joaquin Quinones collected it about 1843 on Volcán de Fuego in Guatemala.",
+   "key_sha256": "168c60d7e2a9bf22ea1cd23f0dc0d8a1209566a4072092fa53b25a83e9cc92f8",
+   "note": "\"collected from Volcán […]\": \"about\" keeps the hedge \"circa\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Horned guan”, the revision of 11 October 2026: nothing in it gives one. Wikidata, item Q147327, revision 2569209611: no mass.",
+   "key_sha256": "915d468b0506383e6cd9e15418e7dcfff0c77820c8af20987e240ab85e9d51ec",
+   "note": "No sentence, list, caption or box row of the article gives a weight, and the Wikidata statements read hold no P2067 mass."
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Horned guan”, the revision of 11 October 2026: it says only that a male’s wings are longer than a female’s. Wikidata, item Q147327, revision 2569209611: no wingspan.",
+   "key_sha256": "d815e1c9fe10e6034fe6902831f815199d3b9659611e7babd02aeca17c0408f0",
+   "note": "The article gives no wingspan; it has only \"males have ... longer wings, tail […]\". The Wikidata statements read hold no P2050 wingspan."
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high up in the mountains the bird is found.",
+   "key_sha256": "fd0c0150632ef3a2a1402502430f1f205d80b1068be9411ea872f8ed141daa3f",
+   "note": "The grounds give heights ('In elevation it […] … locally … as low as […]'). They never say 'mountains', so the words 'in the mountains' add a place the sentence does not name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for fruits of many kinds.",
+   "key_sha256": "7e86d7143de7cff4d9debaa9a046910f2f0803b1a65f037ce8ff8c293a0bd396",
+   "note": "The cherry picture is held as a stand-in for 'fruits', and the sentence says 'a very wide […]', which carries 'fruits of many kinds'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. Guatemala is filled whole, though that sentence says southern Guatemala. Mexico is not filled whole: only its state of Chiapas is, where the sentence places the bird. Oaxaca and Honduras, named in the lines below, are not filled: the bird is only possibly in Oaxaca, and nobody has confirmed the reports from Honduras.",
+   "key_sha256": "da2505be82e340cc4f90208a78c6d9467cc053536e905151d009af5948a0a58d",
+   "note": "The map fills 'Lives: Chiapas, Guatemala', matching 'found in the […] … and in southern Guatemala'. 'Possibly in Oaxaca' and 'Reports from Honduras […]' carry the reasons given for leaving those two unfilled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chiapas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chiapas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c15c0d87b9124d337294a22faec614714189917c287c9fc55780eee3770240fd",
+   "note": "'The horned guan […]' names Chiapas as a place where the bird lives, with no hedge on it; the hedge 'possibly' belongs to Oaxaca.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Guatemala”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "36882a41159c9c353d2eda304d8cba95337f236dcb8bf3fdb1f61814c6aa8a57",
+   "note": "'found … in southern Guatemala' says the bird lives in Guatemala, though only in its south. Filling the whole land for that part is the page's stated rule, and the note under the map says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ad29d0d72987b2521a03ef1d676630edf73a8a585825df03fb529355a1b07ee2",
+   "note": "The sentence says only 'is an endangered species'. That states no other status and no newer year than Wikidata's 'endangered'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5af4c2333d872dbf8c07434d2f991729d0dc4a4cc833c8e05d8454ace137d362",
+   "note": "'especially vulnerable to […]' uses 'vulnerable' as a plain word, not as a Red List category. The sentence states no status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red horn",
+   "key_sha256": "b1952074cf1c430d2c9de5cbc8607db0b1fc3efd7662deb759a7df9ee6781610",
+   "note": "Everything under the title speaks of the horn: 'Its most distinctive […]\"', males' 'taller horn', juveniles' 'smaller horn', and that 'the horn is […]'. 'The red horn' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f28d210f2999d81ef37f8898cc96afdcc16278e089cccfd5a1f53b1ed307d9fc",
+   "note": "Under the title stand the length ('75 to 85 cm … long') and descriptions of plumage, bill, iris, legs, shape and the sexes. That is size and look, and the title claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The words introduce what the card prints, and the card prints 'nest: platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hums of a male, in Wikipedia’s words",
+   "key_sha256": "827ef8c70966c0c3260ea4982019ae4f3178963964175a7ddf39e675b53a68b0",
+   "note": "The words under it, 'hum; hum, hummm […]', are the article's quoted rendering of 'The male's main call', so 'the hums of a male, in Wikipedia's words' fits them.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Behaviour and voice",
+   "key_sha256": "3f13e047b6de373def81317d55227756abfbe2a18c2bff77b6d6828958d735a1",
+   "note": "Everything under the title is about calls ('very different vocalizations', 'repertoire of at […]', 'mooing', 'guttural and louder'). Nothing speaks of other behaviour, so 'Behaviour and' may claim more than stands under it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number is thought to be going down.",
+   "key_sha256": "019c72f04c5a9178c7f287631488fc157b7f668a62a3dcda0e9c1881af078c18",
+   "note": "'its estimated population […]': 'thought to be going down' keeps the hedge 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The heights at which the bird is found.",
+   "key_sha256": "e89cb4062a901e413563b45ebfd5aec828f9916015db6827b0aafb54ef953ae0",
+   "note": "The note only says what the ruler shows. The figures beside it are heights: 'In elevation it […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its calls",
+   "key_sha256": "f2a7673fa21c867ed39d8efecc6d9ade0d29dffbb09b06d70920f1281ab499ac",
+   "note": "Everything under the title is about the bird's calls: 'very different vocalizations', 'a repertoire of […]', 'The male's main call…', 'Female's calls…'. 'Its calls' claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreophasis derbianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Its calls",
+   "key_sha256": "896262da7579cfc22b41e80cbca13dfabc8fd8e33ac37679de94ed125da10d17",
+   "note": "The title \"Its calls\" claims nothing beyond what stands under it: every statement there is about the vocalizations of male and female […] (\"very different vocalizations\", \"repertoire of at […]\", \"The male's main call\", \"Female's calls\").",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s3"
+   ]
+  }
+ ]
+}

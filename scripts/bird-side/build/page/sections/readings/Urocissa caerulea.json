@@ -1,0 +1,886 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is black on the breast, the neck and the head, and mostly blue everywhere else.",
+   "key_sha256": "709c80c35bc6051c8b306a3b7dbd48b0c3d1c55953eda7513e498cc41ba27152",
+   "note": "The grounds say \"The head, neck […]\" and \"The rest of […]\"; the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also goes by the name long-tailed mountain lady.",
+   "key_sha256": "25a075b59f371354750cefafc0cd5503986d74b941cda98eda07664c4cf0f843",
+   "note": "The article gives \"or the 'long […]'\" as one of the bird's names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 63–68 cm",
+   "key_sha256": "164b23f4cac51598225da7605887a4d0452d8a8d829b00b98f0734b98dcdc47b",
+   "note": "\"It is 63 […]\": the number, unit and span match, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: about 34–42 cm",
+   "key_sha256": "77e888180c86200222956f9a32f57261ab13d47798ec1c24bad04afd003344a9",
+   "note": "\"The tail measures […]\": the span matches and \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings: 20 cm",
+   "key_sha256": "c9d1daaacd36777631dbd0a6fa469a74838d03b70133a187a8bdaeee062cb571",
+   "note": "\"the wings are […]\": the figure is said of the wings, not the wingspan, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls it the Formosan Blue Pie. It says the bird differs from all the others of its group, its genus, by its “remarkably intense blue colouring”.",
+   "key_sha256": "01e96b7d98b9ae73dac116130d8fbf98b9be3ed0d5c47ae7008b62fa77b23063",
+   "note": "The 1850–83 book (Gould, Birds of Asia) heads the entry \"Formosan Blue Pie\". The \"last-mentioned new and beautiful species\" refers back to U. cærulea, the last bird in the preceding list, and \"differs from that and all the other members of its genus in its remarkably intense blue colouring\" carries the line.",
+   "rests_on": [
+    "H:s",
+    "size2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls it a “new and beautiful species”.",
+   "key_sha256": "6b45f35b975b74c12696d70ee17369fd4d9cd6b587b79fc147eefce95b7831ae",
+   "note": "\"The last-mentioned new and beautiful species\" refers to U. cærulea, the last bird named in the list sentence.",
+   "rests_on": [
+    "size2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its longest tail feathers are the two in the middle; the others have black bands. Tail feathers and wings end in white tips.",
+   "key_sha256": "7f94021c3408e0a3f78ff04c0202e63b5b5fde79fe05b9887d3250e01a5d3ae2",
+   "note": "The grounds say \"The central pair […]\" and \"The wings and […]\".",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 254–260 g",
+   "key_sha256": "c75d98ff551463fc0da2fa4ed5a2bd6fe97a6ad3920929b56dd58bac19a071b3",
+   "note": "\"It weighs 254 […]\": the figure matches exactly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is red and so are its feet; its eyes are yellow. Male and female have much the same feathers.",
+   "key_sha256": "cee79f2871a8863acab9e2b9112791ea6164b1389a01a25ce22df174cd886492",
+   "note": "The grounds say \"The eyes are […]\" and \"The plumages of […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick is greyish. Its tail is short and its eyes are greyish-blue.",
+   "key_sha256": "41bf60536ec17f650b4ed2adbc045504655fc2ea4c668a3b97fccb742ea51f49",
+   "note": "The line matches \"Chicks are greyish […].\"",
+   "rests_on": [
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1850–83 book calls it nearly as big as another bird of its genus, U. magnirostris, and says its plate shows the bird “nearly of the size of life”.",
+   "key_sha256": "b94d16e240377205a2eb7fe04b927ea0ac1afb20bfafbdce78aee0cfb39af1c6",
+   "note": "\"nearly equal in size to the U. magnirostris\" and \"nearly of the size of life\" are carried by the book, and its list of members of \"this lovely form\" places U. magnirostris in the same genus. The source is named as the 1850–83 book, as the grounds give it.",
+   "rests_on": [
+    "size2",
+    "size3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest of broad-leaved trees.",
+   "key_sha256": "bf5123b5224a41663d5f391649f27cf794c3b93e312d2a5bebcc7cb0c08287b0",
+   "note": "\"It lives in […]\" says this. Leaving out the elevation is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it lives: 300–1,200 m",
+   "key_sha256": "e4baf4111d0d889bde738fb788cc439ef8e3db6f6cea999845fbf79b0cd3f385",
+   "note": "\"at elevations of […]\": the number, unit and span are the same, and so is the name of the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has little fear of people. It can be found close to houses in the mountains, or to newly farmed land.",
+   "key_sha256": "a120b9d329fb2dd8c8b02c116492b8598f906b5fb1c6157853e325c18838bb40",
+   "note": "\"not very afraid […]\" and \"can be found […]\" are said in plainer words, and the \"can\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats animals and plants alike, and scavenges too. Small insects are on its list, and so is carrion: the flesh of dead animals.",
+   "key_sha256": "55bf5d32e644b2931ae9bdb77cfcfe5c29cd26317a4d66cb80dd31e79e2f8e09",
+   "note": "\"scavengers and omnivores\" and \"Their diet includes ... small insects, carrion\" carry the line. The gloss of carrion only explains the word and adds no claim.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds’ eggs and chicks are taken as well.",
+   "key_sha256": "d3f082341ebc4b62850084171223b17760c6e402117aea8bd4fdc5d9573c68bb",
+   "note": "\"eggs and chicks […]\" is in the diet list.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food that people throw away is eaten too.",
+   "key_sha256": "21b474c2bbc5e33aa2c1f1a7f79787ddd86f7b6c649b268f8634ce4256dcb3df",
+   "note": "\"They also feed […]\" says this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leftovers are sometimes stored on the ground under a cover of leaves, to be fetched later. Sometimes it stores food among leaves or branches.",
+   "key_sha256": "e539a59f0a0743a7ccde8952ffc83ade6b5d7bc04fbccb6a25ad915e479ba56e",
+   "note": "Both sentences keep \"sometimes\": \"store leftovers […]\" and \"store food in […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–8 eggs",
+   "key_sha256": "edceeca6e83879c223557f8290cae8fede158d8e74c8738aefb4abe7ece88462",
+   "note": "\"Usually there are […]\": the hedge \"usually\" and the span are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "chicks",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks in a nest: 3–7 young",
+   "key_sha256": "0f41916a7fc2195a16a7c97f9eb088aca401e42e9d3d031c66ff560c59e6e2e7",
+   "note": "\"There are 3 […].\" The number, span and meaning match.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 17–19 days",
+   "key_sha256": "747df09e17944cea8659d8e849b09d6da2f1701e8db4d8546ae8ea34f29dbe19",
+   "note": "\"Hatching takes 17 […].\" The span and unit match, and the name fits.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a chick stays in the nest: 21–24 days",
+   "key_sha256": "d6fa53ee7ab110ce98e643ca38437c5fc5a9d6428edf039fe1c9ab3e1540a393",
+   "note": "\"Chicks leave the […]\" means the chicks stay that long in the nest, so the name and figure fit.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is light green and marked with brown. The female sits on the eggs, and the male helps with building the nest and with feeding.",
+   "key_sha256": "bf1f085f6cec4d5f97eaf2c9cc05963ba33f647ae38be2a5083a1d514ed84458",
+   "note": "\"Eggs are light […]\" and \"Females incubate eggs […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The months for breeding are March to July. Each bird keeps to one mate.",
+   "key_sha256": "1cb20625db709aa4f987999f43c91d03adb495ce3d1b29e505660bcdee0be9dc",
+   "note": "\"The breeding season […]\" and \"is monogamous\" carry the months and the single mate.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bowl of twigs, built on a high branch of a tree.",
+   "key_sha256": "27c3bf76a3254056120d5038d0148c16b4e0ecd5e5d8fcc234ae5548068c9ff0",
+   "note": "\"built on high […]\" and \"in the shape […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few days after they leave the nest, the chicks can start to fly short distances. Some pairs then breed a second time.",
+   "key_sha256": "b6e73c09454ff53e916caa421e374e438a7dfc555289abad9f2aaae0ad242d8d",
+   "note": "\"can start flying […]\" follows \"leave the nest […]\", most plainly meaning after leaving. \"Some pairs breed […]\" keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes company. A group usually numbers three to twelve.",
+   "key_sha256": "ddcd9d8876a2e37a4a407d8554a13be0a37035f343dccfd06b65780b89c98373",
+   "note": "\"They are gregarious […]\": the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group often flies in a line, each bird behind the next. That is sometimes called a long-tailed formation.",
+   "key_sha256": "c7a86219ae0f1fc11277398733e8fdbd0044595bbebb006b189fb3e7998f6979",
+   "note": "\"The birds often […]\" and \"sometimes called 'long […]'\": both hedges are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its nest hard: an intruder is attacked until it goes away. People have been attacked too.",
+   "key_sha256": "06088f14198b94337ec46a0087454addae6469d450894ebe76f998abee604c92",
+   "note": "\"strong nest defence […]\" and \"have attacked humans […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s14",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the nest it has helpers, mostly young birds from earlier breeding seasons. They help with feeding the chicks and with guarding the nest.",
+   "key_sha256": "b7f99e005af8ab3cf0116725bca018d3dd1506c1b471df672bbc8efdfa3eb521",
+   "note": "The grounds say \"has helpers at […]\" and \"help to feed […]\". The line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names one land for this bird, “the Island of Formosa”, drawn here as Taiwan. The other lands in that sentence are the homes of five other birds of the same group, and are not drawn.",
+   "key_sha256": "e47d47f9e874d78e08e439a009c05a76c3da043c7c901b8e9ce64e3501945645",
+   "note": "The book gives \"U. cærulea from the Island of Formosa\" (Formosa = Taiwan) and names five other Urocissa birds of \"this lovely form\", from Nepaul, China, Siam, Sikim and Kulu. The legend and the map show only Taiwan.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the island of Taiwan and nowhere else.",
+   "key_sha256": "6047ee18255c14de796a4717586d5d3ab94a4613180bfd74cd04634ebd4290a6",
+   "note": "Wikipedia says \"endemic to Taiwan\" and Wikidata says \"endemic to: Taiwan Island\", which carries \"on the island of Taiwan and nowhere else\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183:3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1850–83 book calls its island Formosa. Wikipedia’s article gives Formosan blue magpie as another name for the bird.",
+   "key_sha256": "63af2d64f40fb10b61be2e0e3fc3658abdbce1894caabfd3c9cc505b1b921e80",
+   "note": "The book (1850–83) says \"the Island of Formosa\", and the article says \"also called ... Formosan blue magpie\".",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it lives nowhere else, it has been listed among other wildlife that deserves conserving, and Taiwan’s Wildlife Conservation Act protects it.",
+   "key_sha256": "36b85866b6d8c600c97c7fbd80707f058ee5f770e4a8b517542f1378b218d508",
+   "note": "The ground says \"Due to its endemism ... listed as other […]\", which the line follows faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are suspected to be holding steady.",
+   "key_sha256": "0040be49e8a7aa3e2bf2702960470d1bf17eabd4cbe052f4816a1c93d77c76ff",
+   "note": "The ground says \"population trend is […]\", and the line keeps the hedge \"suspected\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A car may hit it, or people may catch it. Predators kill it too, such as Gurney’s eagle, the spot-bellied eagle owl, the white-bellied sea eagle and the crested goshawk.",
+   "key_sha256": "30484a32adc19352744393e6a0dbbac253fae86430d65a8fe5a14a0a100840bd",
+   "note": "The grounds say \"may be hit […]\" and name the same four predators, introduced with \"such as\".",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Catching it is against the law. It still happens at times, but less often than before, it seems.",
+   "key_sha256": "dcd8c89533bc26bf4f4ef2cad6df816ac0208934c8913ba7c0487ca5a08f1ab7",
+   "note": "The ground says \"sometimes illegally captured ... the number of […]\". \"Illegally\" carries \"against the law\", and the line keeps the hedges \"sometimes\" and \"seems\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red-billed blue magpies, brought in by people, live in small numbers at Wuling Farm in Taichung. In 2007 three chicks of mixed blood were found in Taichung, in one nest, with parents of both kinds looking after them.",
+   "key_sha256": "90739fa49ab550db3ee802761525570189727a0d129bdd79c1001e9889df9bc5",
+   "note": "The grounds say \"small population ... introduced to Wuling […])\" and \"In 2007, three […]\".",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That caused some worry among people who protect nature. Taiwan’s Endemic Species Research Institute has been catching red-billed magpies and moving their nests, to keep their numbers down.",
+   "key_sha256": "0f7285360d4f2ace58238deea9393d96cfb28340ee37748e030c1f1e8e7971d5",
+   "note": "The grounds say \"caused some concern […]\" and \"Endemic Species Research […]\". The line leaves out the hwamei reason, which is allowed.",
+   "rests_on": [
+    "wp:Status/p2/s3",
+    "wp:Status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Bunun, the Thao and the Tsou, three peoples of Taiwan, hold this bird sacred. In their stories of a great flood it gave its own life, and helped to bring the last tinder for a fire from the top of Yu Shan to the people who had fled up the mountains.",
+   "key_sha256": "cab492c6ccf762fbd5d7c1fa5f4a2b912b7a17beccfb0e3fdb420989527c1b07",
+   "note": "Grounds: 'sacred bird of […]', the flood survivors 'escaped ... to high mountain summits', and the bird 'sacrificed itself and […]'. The black bulbul variant is given in ff1b.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s3",
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some tellings the sacred bird of the story is a black bulbul instead.",
+   "key_sha256": "298c7292c96af8465d1720fb2f3d7f7fcd5f106e2aba314fb430e585124f5253",
+   "note": "Grounds: 'in some versions […]'. 'Some tellings' keeps the hedge.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2007 a birding association held a vote to choose a national bird for Taiwan. More than a million votes came in from 53 countries, and this magpie beat the Mikado pheasant.",
+   "key_sha256": "1ba83b06c05f07ffe5fca41b30104da263b1224e38ebe1a648ca9449e0da8143",
+   "note": "Grounds: 'In 2007, the […]', and it 'defeated the Mikado pheasant'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2",
+    "wp:Relationship_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet the result was not accepted in any formal way.",
+   "key_sha256": "9211bb2fc608575eb82e13f4592dee373236f306be18553609c850b43f6208c9",
+   "note": "Grounds: 'the vote was […]'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2017 the airline China Airlines showed an Airbus A350 painted in a Taiwan blue magpie design. Of all the A350s that Airbus had built, this plane was number 100.",
+   "key_sha256": "9fc0bba608a88e145bf875eb5f6f629f62dcbcccc8389c5d3d28f2d0bb106185",
+   "note": "Grounds: 'In 2017 China […]' and 'The aircraft was […]'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p4/s1",
+    "wp:Relationship_with_humans/p4/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are Taiwan magpie and Formosan blue magpie.",
+   "key_sha256": "7797c5328fa9dbbc198769319c0318c27bfcc976d7bfeaf27b1821c3c4892e5f",
+   "note": "Grounds: 'also called the […]'. Leaving out the other names is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Hokkien name was put into English by Robert Swinhoe as Long-tailed Mountain-Nymph.",
+   "key_sha256": "3a08770019c0d0205db219786b2d8377c3f634f650bde608334c41a59b0678d8",
+   "note": "Grounds: 'Swinhoe translated the […]\"', and the collector is named as Robert Swinhoe.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robert Swinhoe collected the bird and John Gould described it.",
+   "key_sha256": "b7c999f454c29348978a7feaba9c8742a08c62ea0085d1167ba62779058a0bfb",
+   "note": "Grounds: 'collected by Robert […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1850–83 book that this page quotes is John Gould’s own, The Birds of Asia. Its heading gives the name as Urocissa cærulea, Gould.",
+   "key_sha256": "2a16dedea7c242e9e996ac34449fed24f491f0c7439bf7c21d765ddb5f1e5b88",
+   "note": "Grounds: 'UROCISSA CÆRULEA, Gould. ... [John Gould, The Birds of Asia, vol. 5, 1850–83'. The author, title, years and heading name all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Taiwan blue magpie”, the revision of 11 October 2026: no sentence gives one, and no list, caption or box; it gives the length of the wings (20 cm), not their spread. Wikidata, item Q94533, as it stood on 13 November 2026: no wingspan. Gould, 1850–83, vol. 5, the unnumbered page of the account: none in the passages in hand.",
+   "key_sha256": "45194f0b56a3cf79c4159b07cc58274783524bba56bbff59f2c9e4c9c1403309",
+   "note": "No sentence, caption, list or box of the article gives a wingspan; it says only 'the wings are […]'. Wikidata has no P2050 statement, and the Gould passages give no wingspan."
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By these figures the tail makes up about half of the bird’s length, or more.",
+   "key_sha256": "1dfe63cbc6668cee5143d278f4b5d2484f8b7b8f8a142b98cece52d8b5ac90a0",
+   "note": "A tail of \"around 34–42 cm\" against a length of \"63–68 cm\" is between half (34 of 68) and about two-thirds (42 of 63) of the length. \"About half … or more\" holds, and \"about\" keeps the source's \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The second, Wikidata’s weight of a grown bird, is lighter than that range.",
+   "key_sha256": "d21c49aa7e7e52a041b1bf52d56a198d9cc17bd664d263fb0dcda31f6ba97672",
+   "note": "Wikipedia gives \"254–260 g\". Wikidata gives \"mass: 235 gram\" with the role \"adult weight\", which is lighter than the whole range.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a cherry for “fruits”.",
+   "key_sha256": "b9083d51dab2e08acab0ca8c0ee8e7367cca8be738b6e3a3313af5ba853bb843",
+   "note": "\"snakes\", \"rodents\", \"fruits\" and \"seeds\" are words of the sentence \"Their diet includes […], … fruits, and seeds\". The rat and cherry pictures are marked \"stand-in\" for \"rodents\" and \"fruits\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83: it draws the book’s “Island of Formosa” as Taiwan, the one land that the first line below names. The lines name no land that the map leaves out.",
+   "key_sha256": "d1f541d45028aa40dda32159245698f67faaa9975b752210b46c25d084edf1af",
+   "note": "The book's \"the U. cærulea from the Island of Formosa\" is drawn as Taiwan; the article's \"Formosan blue magpie\" ties Formosa to Taiwan. The map shows only \"Lives: Taiwan\", and the lines name no other land.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183:3",
+    "range1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Taiwan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Island of Formosa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "27f62c0af8f6fb4517f134b702890053a8f33e8a2c54812e28d9b9f04eff4e20",
+   "note": "\"the U. cærulea from the Island of Formosa\" says the bird is found on Formosa, an older name for Taiwan, which fits \"Lives\". The book means only the main island and not the whole area, which is no fault under the page's rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4894e5ba47befbacba4254e6bd6cc5b46eab2738495aa91df1abf1f4e26f2bd8",
+   "note": "The sentence states only \"least concern\" (\"has currently assessed […]\"). It gives no year and no other status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Intense blue, and a long tail",
+   "key_sha256": "35f8a10d6d4212a6899fd52a7f3b13bc89cf94383276cb7361bda731cdc7cfcc",
+   "note": "The book's \"remarkably intense blue colouring\" carries \"intense blue\". The name \"long-tailed mountain lady\" and the tail of \"around 34–42 cm\" carry \"a long tail\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "H:s",
+    "size2",
+    "range1",
+    "size2",
+    "range1",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a grown bird",
+   "key_sha256": "f370c8045ccd91abbc7c3b8f0629a6121313604b23117e2dec65805cec62b22c",
+   "note": "Wikidata's \"mass: 235 gram\" is marked \"object of statement has role: adult weight\", which matches \"a grown bird\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c53df739ded41fc5272933ebaae16d096027657553fb3791ab7b5249d944de69",
+   "note": "The part gives weights, size against U. magnirostris (\"nearly equal in size\"), and colours of bill, feet, eyes, plumage and chick. All of this is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wd:P2067",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s10",
+    "size2",
+    "size3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label stands over that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its harsh call, in Wikipedia’s words",
+   "key_sha256": "468ab93ca66a6922c899764c1c3e5b0259867787222fd598308fbdd544f09ea6",
+   "note": "The sentence says \"they have a […]\". \"Harsh\" is a plain word for \"raucous\", and the words shown are the article's own.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83: it draws the book’s “Island of Formosa” as Taiwan, the one land that the line below names. That line names no land that the map leaves out.",
+   "key_sha256": "c1dd96fb41289fe5bd2842a8df54e4ed34904b86498ef7ed75afed46072ed492",
+   "note": "Gould's The Birds of Asia (1850–83) names \"the U. cærulea from the Island of Formosa\", and Formosa is an older name for Taiwan, the one land the map fills (\"Lives: Taiwan\"). The line names no land the map leaves out.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183:3"
+   ]
+  },
+  {
+   "bird": "Urocissa caerulea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a cherry for “fruits”.",
+   "key_sha256": "e66d560f5c8393783dedb6d4070d0298025b9a3a8100becd40e1d01aee1f3a2d",
+   "note": "The words snakes, rodents, fruits and seeds are each in Wikipedia's sentence \"Their diet includes […].\" The rat and the cherry are judged stand-ins for \"rodents\" and \"fruits\", which is what the note says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  }
+ ]
+}

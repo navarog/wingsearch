@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals TROGLODYTES EUROPÆUS. with the Æ ligature and a full stop; second line Common Wren. with full stop.",
+   "words": "TROGLODYTES EUROPÆUS. Common Wren."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "As it is the habit of the Wren to frequent holes and caverns, hollow stems of decayed trees, and to build round dome-shaped structures for the purpose of roosting in during the long and severe nights of winter, the generic appellation of Troglodytes assigned to it is not inappropriate."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Long dash between 'features' and 'shyness' as in the words.",
+   "words": "The Wren is a cheery little bird, which in its disposition exhibits two very opposite features—shyness and familiarity. The former is shown by the way it retires from man by diving into the thicket and, mouse-like, running under and between the herbage, entering a furze-brake on one side and making its exit at the other, or by creeping through the interstices in a stone wall, and flying unseen to a distance."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "pigstye spelt so in the print.",
+   "words": "Its familiarity, on the other hand, is exhibited in its frequently perching in his immediate presence on some upright spray or stone, and pouring forth its sprightly warbling song: this ended, its engagements during the next few minutes are among the flowers of the garden, the interior of the greenhouse, the barn, or perchance the pigstye."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "aërial is printed with the diaeresis; no comma after 'the Wren' before 'which enters', as in the words. Small specks stand on the paper after 'form' and before 'part'; they are blemishes, not punctuation.",
+   "words": "The neighbourhood of the ground appears to be its proper province; for, its wing-powers being limited, it seldom resorts to the branches of the high trees, and rarely flies high in the air; hence the Martin, which builds under the eaves, and the Wren which enters by the study window, are the very antipodes of each other in their habits and modes of life; yet the two birds partake of the same kind of food, for both are insect-eaters—the migratory Martin living on winged aërial creatures, and the stationary Wren on those frequenting interstices in the bark, of which spiders and their eggs form no inconsiderable part."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Wren, then, is the familiar bird, equally known to the wealthiest noble and to the inmate of the most remote Highland bothy."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Apostrophe in Land's End is curly in the print, as in the words.",
+   "words": "Persons living at the Land’s End, and those who dwell in the Outer Hebrides, are alike cheered by its presence, amused by its peculiar actions, and charmed with its oft-repeated song."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "In these and many other situations the Wren builds its artfully formed domed structures, either for the purpose of depositing its eggs, or for a roosting-place for the male; for doubtless the number of nests which are made in a garden where there is but a single pair of Wrens is for both these purposes."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The cock-nests, as they are very generally called in England, are less neatly constructed than those in which the act of incubation is performed; they are also less complete, being seldom lined with finer materials or feathers."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "First, then, the Common Wren inhabits all parts of Europe, but does not visit Iceland, as stated by Yarrell and Morris."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "T. Nipalensis with capital N and T. punctatus with small p, as in the words.",
+   "words": "Our bird also visits North Africa, but not India, its place in that part of the world being filled by the T. Nipalensis and T. punctatus of the Himalayas."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "The eggs are from six to nine in number, of a fleshy-white colour, sparingly spotted and speckled with reddish brown."
+  },
+  "name3-1": {
+   "same": true,
+   "note": "Figures 278, 24, 30 and 349 as in the words; 'vol. i. p. 349' so printed; single curly quotation marks round both titles, the full stop and the comma standing inside the closing marks. The print divides super-stitious at a line end; read as one word.",
+   "words": "For a singularly interesting and detailed account of the manner in which this bird constructs its nest, and of the number of times the young birds were fed during the course of a single day, amounting to no less than 278, I must refer my readers to the notes communicated by Mr. Weir to Mr. Macgillivray, and which will be found at pages 24 to 30 of the third volume of his ‘History of British Birds.’ In like manner I must refer them to vol. i. p. 349 of Mr. Thompson’s ‘Natural History of Ireland,’ for an account of the superstitious and other customs connected with this bird in that country."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The only difference in the outward appearance of the sexes is the somewhat smaller size of the female."
+  }
+ }
+}

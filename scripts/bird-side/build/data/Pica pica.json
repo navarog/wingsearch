@@ -1,0 +1,889 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pica pica",
+ "common": "Eurasian Magpie",
+ "card": {
+  "id": 113,
+  "common": "Eurasian Magpie",
+  "set": "european",
+  "points": 1.0,
+  "wingspan_cm": 56,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These birds are considered to have very high intelligence, similar to great apes.",
+  "power": "Choose 1 other player. For each action cube on their [grassland], cache 1 [wild] from the supply on any of your birds.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     0
+    ],
+    [
+     253,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "PICA CAUDATA. Magpie.",
+     "text": "PICA CAUDATA. Magpie.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Magpie”, Pica caudata: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     35
+    ],
+    [
+     253,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "The Magpie is so generally dispersed over the British Islands, that any minute account of its distribution is unnecessary; but I may state that it does not go so far north in Scotland as the Orkney, Shetland, or Western Islands.",
+     "text": "The Magpie is so generally dispersed over the British Islands, that any minute account of its distribution is unnecessary; but I may state that it does not go so far north in Scotland as the Orkney, Shetland, or Western Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     37
+    ],
+    [
+     253,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "In Ireland it is said to have been introduced about the time of Elizabeth; a long dissertation on which subject may be found in the valuable work, on British Birds, by my late friend Mr. Yarrell.",
+     "text": "In Ireland it is said to have been introduced about the time of Elizabeth; a long dissertation on which subject may be found in the valuable work, on British Birds, by my late friend Mr. Yarrell.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     39
+    ],
+    [
+     253,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "On the continent of Europe it is nowhere more common than in Norway and Sweden; and, indeed, it occurs throughout Europe to the borders of the Mediterranean.",
+     "text": "On the continent of Europe it is nowhere more common than in Norway and Sweden; and, indeed, it occurs throughout Europe to the borders of the Mediterranean.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     40
+    ],
+    [
+     253,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "In an eastern direction its apparent limit is the neighbourhood of the rivers Don and Volga; at least we find, to the east and south of this, Magpies which, although bearing a general resemblance, are specifically distinct.",
+     "text": "In an eastern direction its apparent limit is the neighbourhood of the rivers Don and Volga; at least we find, to the east and south of this, Magpies which, although bearing a general resemblance, are specifically distinct.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     50
+    ],
+    [
+     253,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "The sexes in our bird, as well as in all the other members of the genus, closely assimilate in their colouring, and, moreover, are not subject to any seasonal change: from the nest, they are Magpies to a feather.",
+     "text": "The sexes in our bird, as well as in all the other members of the genus, closely assimilate in their colouring, and, moreover, are not subject to any seasonal change: from the nest, they are Magpies to a feather.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     2
+    ],
+    [
+     254,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "A minute description of this fabric would fill a page of this work: briefly, I may say that the foundation is composed of crossed sticks — of various sizes; next follow shreds of bark, earth, clay, moss, or any similar material near at hand; then comes a ling of fine roots and tendrils; and lastly, a thick and impenetrable dome, which, with the nest, forms a spherical mass.",
+     "text": "A minute description of this fabric would fill a page of this work: briefly, I may say that the foundation is composed of crossed sticks of various sizes; next follow shreds of bark, earth, clay, moss, or any similar material near at hand; then comes a lining of fine roots and tendrils; and lastly, a thick and impenetrable dome, which, with the nest, forms a spherical mass.",
+     "differences": [
+      {
+       "text_layer": "crossed sticks — of",
+       "scan": "crossed sticks of"
+      },
+      {
+       "text_layer": "a ling of",
+       "scan": "a lining of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     10
+    ],
+    [
+     254,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "The situation of the nest is most varied, sometimes on the top of a high silver fir in a plantation, on an elm or other tree on the field-side, or in a low thick thorn-bush in a hedgerow, whence the name of Hedge-Magpie is given to those that choose such situations for their nest.",
+     "text": "The situation of the nest is most varied, sometimes on the top of a high silver fir in a plantation, on an elm or other tree on the field-side, or in a low thick thorn-bush in a hedgerow, whence the name of Hedge-Magpie is given to those that choose such situations for their nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     16
+    ],
+    [
+     254,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are usually six or seven in number, of a pale-bluish white, spotted all over with ash-grey and two tints of greenish brown; they are one inch four-and-a-half lines long, by one inch broad.",
+     "text": "The eggs are usually six or seven in number, of a pale-bluish white, spotted all over with ash-grey and two tints of greenish brown; they are one inch four-and-a-half lines long, by one inch broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     20
+    ],
+    [
+     254,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "The food of such assemblies consists principally of worms, grubs, and insects; but they will readily eat carrion of any kind, and a stranded sheep or sick lamb must carefully guard their eyes, or a worse calamity may befal them.",
+     "text": "The food of such assemblies consists principally of worms, grubs, and insects; but they will readily eat carrion of any kind, and a stranded sheep or sick lamb must carefully guard their eyes, or a worse calamity may befal them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     22
+    ],
+    [
+     254,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "To this kind of food the eges and young of the Pheasant, the Domestic Fowl, or of almost any bird, are added, if opportunities for pufermeg them be afforded: they also consume fruits of every kind, and berries of various sorts.",
+     "text": "To this kind of food the eggs and young of the Pheasant, the Domestic Fowl, or of almost any bird, are added, if opportunities for pilfering them be afforded: they also consume fruits of every kind, and berries of various sorts.",
+     "differences": [
+      {
+       "text_layer": "the eges and",
+       "scan": "the eggs and"
+      },
+      {
+       "text_layer": "for pufermeg",
+       "scan": "for pilfering"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     24
+    ],
+    [
+     254,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "In its disposition it is prying and most inquisitive; in actions pert and cunning; somewhat garrulous during the months of spring, if anything strange, such as the discovery of a sleeping Owl, a Fox, a wired Hare, or a nest-robbing Squirrel excites its ire; it then utters a peculiar chattering noise, betokening that something wrong or unusual has taken place.",
+     "text": "In its disposition it is prying and most inquisitive; in actions pert and cunning; somewhat garrulous during the months of spring, if anything strange, such as the discovery of a sleeping Owl, a Fox, a wired Hare, or a nest-robbing Squirrel excites its ire; it then utters a peculiar chattering noise, betokening that something wrong or unusual has taken place.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 254,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     254,
+     35
+    ],
+    [
+     254,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 254,
+     "page": "unnumbered page",
+     "text_layer": "In some individuals the power of mimicry is complete and very extraordinary: the mew of the eat, the sawyer at his work, the young chanticleer, the whining dog, are each successfully imitated.",
+     "text": "In some individuals the power of mimicry is complete and very extraordinary: the mew of the cat, the sawyer at his work, the young chanticleer, the whining dog, are each successfully imitated.",
+     "differences": [
+      {
+       "text_layer": "of the eat,",
+       "scan": "of the cat,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n253/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     6
+    ],
+    [
+     253,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "I rrusr the day may arrive when the people of this country will have acquired a greater taste for the ornamental than at present; they may then have their eyes opened to the charms of that one of our native birds in which is combined all that is graceful and elegant in form and beautiful in colouring: I mean the British Magpie—the Magot Pie of the immortal Shakspeare.",
+     "text": "I trust the day may arrive when the people of this country will have acquired a greater taste for the ornamental than at present; they may then have their eyes opened to the charms of that one of our native birds in which is combined all that is graceful and elegant in form and beautiful in colouring: I mean the British Magpie—the Magot Pie of the immortal Shakspeare.",
+     "differences": [
+      {
+       "text_layer": "I rrusr the",
+       "scan": "I trust the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     13
+    ],
+    [
+     253,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "I observe how in this country it sedulously avoids man, and particularly the keeper of game, while he walks, gun in hand, his daily rounds; while in others, such as Norway and Sweden, it is just as familiar in the approaches it makes to the gardens and to the houses, to the roofs of which it flies for protection, if protection be necessary. How fortunate, then, are the Magpies of those countries, and of France, where they are similarly treated!",
+     "text": "I observe how in this country it sedulously avoids man, and particularly the keeper of game, while he walks, gun in hand, his daily rounds; while in others, such as Norway and Sweden, it is just as familiar in the approaches it makes to the gardens and to the houses, to the roofs of which it flies for protection, if protection be necessary. How fortunate, then, are the Magpies of those countries, and of France, where they are similarly treated!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name4",
+     "habits2",
+     "range2",
+     "range3",
+     "range4",
+     "habitat1",
+     "nest2",
+     "nest4",
+     "nest7",
+     "size1",
+     "food1",
+     "food2",
+     "nest9",
+     "food3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 253,
+   "parts": [
+    "Orn., part 2. p. 883, pl. 139. fig. 1."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 253,
+   "parts": [
+    [
+     "For my own part,",
+     "of admiration."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 253,
+   "parts": [
+    [
+     "I observe how",
+     "be necessary."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 253,
+   "parts": [
+    [
+     "If Mr. Waterton",
+     "the scene."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 253,
+   "parts": [
+    [
+     "The one from",
+     "be characterized."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 253,
+   "parts": [
+    [
+     "In the great",
+     "P. media."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 253,
+   "parts": [
+    [
+     "The northern parts",
+     "the west."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 253,
+   "parts": [
+    [
+     "In Northern Africa",
+     "P. Mauritanica."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 253,
+   "parts": [
+    [
+     "In my history",
+     "New World."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 253,
+   "parts": [
+    "As an architect, perhaps no bird is more clever; and the",
+    {
+     "leaf": 254,
+     "p": "construction of its nest is well worthy of our attention.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 254,
+   "parts": [
+    [
+     "No basket-work was",
+     "ordinary skill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 254,
+   "parts": [
+    [
+     "Generally there is",
+     "of incubation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 254,
+   "parts": [
+    [
+     "The young generally",
+     "in pairs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 254,
+   "parts": [
+    [
+     "The flight of",
+     "utmost agility."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 254,
+   "parts": [
+    [
+     "When hawking was",
+     "u. p. 109."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 254,
+   "parts": [
+    [
+     "Crown black, slightly",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name4",
+  "habits2",
+  "range2",
+  "range3",
+  "range4",
+  "habitat1",
+  "nest2",
+  "nest4",
+  "nest7",
+  "size1",
+  "food1",
+  "food2",
+  "nest9",
+  "food3"
+ ]
+}

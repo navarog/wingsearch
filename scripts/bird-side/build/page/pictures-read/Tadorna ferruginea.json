@@ -1,0 +1,25 @@
+{
+ "bird": "Tadorna ferruginea",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf673",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a duck standing on the ground beside tall grass and bushes, seen from the side. It has a pale head, a dark band round its neck, a pale patch on its folded wing and webbed feet; water and low hills lie behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of a duck standing on bare ground, seen side-on, with a pale head, a narrow dark collar round the neck, a pale patch on the folded wing and webbed feet; tall grass and bushes stand beside and behind it, and line-shaded water with a low hilly far shore lies in the background. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the bird faces left, that its bill, wing tips and tail are dark, that one foot is set ahead of the other, and that a bare branch reaches out over the water behind it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf673",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 421, at the head of the bird’s account. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 421 beside the running head ANATIDAE, and the figure stands at the top of that page directly above the heading THE RUDDY SHELD-DUCK, Tadorna casarca (Linnaeus), so it is at the head of the bird's account. I searched all four quarters and found no name, initials or monogram: the loose strokes in the lower-left grass and on the ground at the lower right are grass and pebble marks, not letters that can be read. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

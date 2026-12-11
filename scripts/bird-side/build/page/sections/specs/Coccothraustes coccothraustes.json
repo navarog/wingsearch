@@ -1,0 +1,967 @@
+{
+ "bird": "Coccothraustes coccothraustes",
+ "slug": "hawfinch",
+ "name": "Hawfinch",
+ "sources": {
+  "wikipedia": "Hawfinch",
+  "wikidata": "Q174088"
+ },
+ "why": [
+  "The lead is the bill: Wikipedia has the bird cracking cherry kernels with it and gives the pull of its jaw muscles as a load in kilograms, and the 1899 book has cherry-stones crushed by it. The scientific name, which says the same in Greek, stands under Its names.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the days on the eggs and in the nest, and the fall in numbers in the United Kingdom. The map takes three lands of North Africa and Turkey from the 1899 book, and Europe and the lands of Asia from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf335",
+  "alt": "An old black-and-white engraving of one stout bird perched on a rough branch, seen from the side and facing left. It has a very thick, cone-shaped bill, a dark patch under the bill and around the eye, a pale band on its dark wing, and a short tail.",
+  "credit": "From Saunders, 1899, p. 171, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cherry-stone cracker",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The hawfinch is a large finch with a massive, powerful bill. With it the bird can crack the seeds of plums and cherries. Seeds and the kernels of fruit are its main food, cherry kernels above all.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:lead/p3/s4",
+       "wp:lead/p4/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Jaw-muscle force, as a load",
+       "stat": {
+        "id": "jaw",
+        "fig": "30–48",
+        "unit": "kg",
+        "as": "approximately 30–48 kg",
+        "on": [
+         "wp:Feeding/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book counts “the kernels of cherry-stones” among its food, “which are crushed by the powerful bill”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16.5–18",
+        "unit": "cm",
+        "as": "16.5–18 cm",
+        "on": [
+         "wp:lead/p4/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "29–33",
+        "unit": "cm",
+        "as": "29 to 33 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "46–70",
+        "unit": "g",
+        "as": "46–70 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Length of the bird"
+       },
+       {
+        "of": "span",
+        "label": "Wings spread out",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A stocky bird: its neck is thick, its head big and round, its tail short. The bill is wide and strong, cone-shaped, and looks like metal.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The head is orange-brown and the throat black. A black ring round each eye runs on to the bill and round its edge. In flight the white bars on the wings and the white tail tip stand out.",
+      "on": [
+       "wp:lead/p4/s2",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9",
+       "wp:lead/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "To breed, it likes woods with large trees best, hornbeams above all. The woods may be deciduous or mixed, and parkland counts too. It also comes into places where people live, such as gardens and parks.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In autumn and winter it looks for woods that offer food, above all woods with cherry trees and plum trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s3",
+        "from": "cherries"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "“Seeds” and “caterpillars” are an 1899 book’s words; “cherries” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is hard seeds from trees, and the seeds of fruit too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Other common foods are berries, sprouts and pine seeds, and now and then a beetle or a caterpillar.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book names peas, the seeds of the hornbeam and other trees, beechmast, and haws and similar berries; the young, it says, are fed largely on caterpillars.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s7",
+        "from": "normally 4–5 eggs"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–13",
+        "unit": "days",
+        "as": "11–13 days",
+        "on": [
+         "wp:Breeding/p3/s11"
+        ]
+       }
+      },
+      {
+       "kicker": "Days before the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p3/s15"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A hawfinch lays 2–7 eggs. They differ a good deal in shape and colour: squiggles of pale grey and purple-brown, on a ground colour that may be pale bluish, grey-green or buff.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Breeding/p3/s8",
+       "wp:Breeding/p3/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest normally sits high up in a tree. Its branch is a level one, easy to reach from the air. It is untidy: a bulky base of twigs, with a shallow cup whose lining is lichens, grasses and roots.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book finds it generally in trees overgrown with grey lichens, such as old hawthorns, apple trees and pear trees, and calls it a rather flat structure of twigs mixed with grey lichen.",
+      "on": [
+       "nest4",
+       "nest7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "The parents generally bring up just one brood in a year.",
+      "on": [
+       "wp:Breeding/p3/s16"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The hawfinch is shy, which makes it hard to watch and to study.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1899 book says the bird may easily go unnoticed, unless its shrill whistle draws attention to it.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Most of the day it stays up on high branches, in the breeding season above all. It is seen on the ground only when it looks for seeds or drinks water, and always near trees.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A hard “chick” is its call. Its song is quiet and mumbled.",
+      "on": [
+       "wp:lead/p5/s3",
+       "wp:lead/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls the song short and poor, and the call-note a prolonged whistle, repeated four times.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MAR",
+       "DZA",
+       "TUN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "In Morocco the Hawfinch is rare",
+       "to": "occurs in Tunisia"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "as well as in Asia Minor",
+       "to": "resident species"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "excepting Cornwall",
+       "to": "Northumberland"
+      },
+      "why": "Cornwall is the one county where the book says no nest had been found. The Lake district and Northumberland stand after “as far north as”: they tell how far north in England the nests reach, and the book adds that the bird becomes rare there. All three are parts of England; the map’s set has no area for any of them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "To Ireland",
+       "to": "wanderer in winter"
+      },
+      "why": "the book has the bird there only as a rare and irregular wanderer in winter: a straggler"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "Over Central Europe",
+       "to": "from Spain to Turkey"
+      },
+      "why": "“Central Europe” and “the south” are parts of a continent, told by their place in it, and no area of the map’s set has such a name; “from Spain to Turkey” is a span between two ends"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "has wandered to Egypt and Palestine",
+       "to": "has wandered to Egypt and Palestine"
+      },
+      "why": "the book says the bird has wandered there: a straggler"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range5",
+       "from": "Even to the south of Scandinavia",
+       "to": "occasional visitor"
+      },
+      "why": "the book calls the bird only an occasional visitor there"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range5",
+       "from": "as far north as the St. Petersburg district",
+       "to": "as far north as the St. Petersburg district"
+      },
+      "why": "a limit (“as far north as”), and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "From the book the map takes Morocco, Algeria and Tunisia, and Turkey, which is filled for the book’s “Asia Minor”. England and the European part of Russia, where the book tells of nests, have no fill of their own: both lie inside the Europe that is filled for Wikipedia’s words. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range3",
+     "nest3",
+     "nest1",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "northern Iran"
+     }
+    },
+    {
+     "area": "AFG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": [
+      "su-RUA",
+      "CN-region-northeast-china",
+      "PRK"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Siberia",
+      "to": "North Korea"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "North Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Morocco, Algeria, Tunisia and Turkey are filled from a book of 1899; Europe and the lands of Asia are marked for words of Wikipedia’s. Europe is filled whole: with Iceland, where the first line below says the bird is missing, with all of the British Isles and the Mediterranean islands, and with the Faroe Islands and Svalbard, which no source names. Iran and Japan are filled whole, though Wikipedia names only their north. All of Russia in Asia is filled for “Siberia”, and Northeast China for “Manchuria”. Eastern Asia, named in the first line below, is not filled as a whole: of it the map fills Japan, North Korea and Northeast China, and Russia in Asia beside them. The Caucasus and Turkistan, named in the second line below, are not filled: the map has no area of either name.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The hawfinch lives all over Europe, in North Africa (Morocco, Algeria and Tunisia) and in Eastern Asia, the north of Japan included. It is missing from Iceland, from part of the British Isles and from certain islands of the Mediterranean.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Turkistan and the Caucasus, Afghanistan and northern Iran, Manchuria, Siberia and North Korea: these are parts of Asia where one can find it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Europe it mostly stays all year. Many of Asia’s birds fly further south for the winter.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Around the world its numbers appear to be stable. Europe alone is estimated to hold between 7.2 and 12.6 million hawfinches.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in the United Kingdom, 1968 to 2011",
+       "stat": {
+        "id": "dec2",
+        "fig": "76",
+        "unit": "%",
+        "as": "76 percent",
+        "on": [
+         "wp:Status/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "For the United Kingdom, an estimate of 2013 gave only 500–1000 pairs that breed. Why the numbers fell there is not understood.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s5",
+       "wp:Status/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hist1",
+      "say": "An 1899 book was sure that the bird had been increasing steadily for fifty years, and says its nest had been found in every county of England except Cornwall.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Here the male picks the place for the nest and starts to build it. Among cardueline finches, the group of finches it belongs to, that is highly unusual: the female does both jobs in the other species.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A courting pair stands apart, face to face, and each bird reaches out to touch the other’s bill. The male also puffs out the feathers of his chest, neck and head, lets his wings droop forward, and then bows deeply.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Hawfinch parents keep the nest clean right up to the day the chicks fledge: they carry away the nestlings’ droppings, which come in sacs. Most finches stop doing so once the first few days are over.",
+      "on": [
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Coccothraustes comes from Greek: kokkos means a kernel or a seed, and thrauō means to shatter or break.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Francis Willughby, an ornithologist, used the English name “hawfinch” in 1676. Haws are berries: the red ones of the common hawthorn.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Hawfinch” and gives the bird another scientific name, Coccothraustes vulgaris.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Grey on the neck, at the sides and behind; the upper wings deep black, with three stripes: white, brown and blue.",
+   "on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ],
+   "why": "Size and look has two lines already, and the picture shows the wing"
+  },
+  {
+   "say": "Male and female look similar; she is a little paler.",
+   "on": [
+    "wp:lead/p5/s2",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The bill is black in summer and paler in winter. An 1899 book has a spring male’s bill dull black at the tip and leaden-blue at the base.",
+   "on": [
+    "wp:lead/p4/s2",
+    "size1"
+   ],
+   "why": "a detail of colour; Size and look is full"
+  },
+  {
+   "say": "An 1899 book gives the wing as nearly 4 inches, which is 10.2 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing, not the spread wings: beside Wikipedia’s wingspan it would mislead a child"
+  },
+  {
+   "say": "It turns up in pine woods as well, provided water is near; and it lives at any height, as far up as trees of some size grow.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "the page ran long, and the second sentence is vague"
+  },
+  {
+   "say": "In spring it often chooses fruit-bearing trees; the article gives oaks as its example.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "says little more than the first line of Habitat"
+  },
+  {
+   "say": "Both parents feed the nestlings: seeds brought up from the crop, and caterpillars carried in by the mouthful.",
+   "on": [
+    "wp:Breeding/p3/s12"
+   ],
+   "why": "the 1899 book’s word on caterpillars for the young stands under Food"
+  },
+  {
+   "say": "It can crack olive seeds as well.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the lead names cherries and plums; a third fruit adds little"
+  },
+  {
+   "say": "It feeds in groups, in winter above all, and is usually seen as a pair or a small group; an 1899 book has small parties and even flocks in winter.",
+   "on": [
+    "wp:Feeding/p1/s6",
+    "wp:lead/p3/s4",
+    "voice2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It has been seen catching insects in the air, and it flies as high as 200 m.",
+   "on": [
+    "wp:Flight/p1/s4",
+    "wp:Flight/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Over a short way it flies fast and straight, on long flights it rises and dips; on the ground it hops.",
+   "on": [
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s2",
+    "wp:Flight/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "At food and at water it behaves in a fairly aggressive, dominant way, even to bigger birds.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "With chicks it guards a small territory; at other times, the article says, whole woods.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "the two sentences are hard to follow, and the reason the article gives is not one for a child of ten"
+  },
+  {
+   "say": "An 1899 book gives 4–5 eggs, calls them pale olive-green or bluish-green with spots and streaks of dark olive-brown and greyish-brown, and measures them ·98 by ·72 in.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the clutch is the same as Wikipedia’s; the egg line is the article’s, and the book’s measure has no figure in the packet"
+  },
+  {
+   "say": "An egg is on average 24.1 mm by 17.5 mm; one is laid each day, early in the morning.",
+   "on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s10"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book: the nest is built at the end of April or early in May; one brood in the season, and another nest if the first is interfered with.",
+   "on": [
+    "nest4",
+    "nest6"
+   ],
+   "why": "the brood line is the article’s and says the same; the page ran long"
+  },
+  {
+   "say": "He makes a layer out of dry twigs, and some days later the female carries on.",
+   "on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the first fun fact says who starts the nest"
+  },
+  {
+   "say": "It first breeds at one year old; a pair sometimes stays together from year to year, and pairs form while the winter flocks still hold.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "About 30 days after leaving the nest the young no longer need their parents.",
+   "on": [
+    "wp:Breeding/p3/s15"
+   ],
+   "why": "Nesting has three figures already"
+  },
+  {
+   "say": "The oldest ringed bird known, in Germany, reached an age of 12 years plus 7 months.",
+   "on": [
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "a record is no fun fact by itself, and Conservation is full"
+  },
+  {
+   "say": "Britain knew it in the 1700s only as a rare visitor in winter; the first record of breeding is from early in the 1800s; numbers peaked from 1983 to 1990 and then fell by 37% to 45% in the 1990s.",
+   "on": [
+    "wp:British_Isles/p1/s1",
+    "wp:British_Isles/p1/s2",
+    "wp:British_Isles/p1/s4",
+    "wp:British_Isles/p1/s5"
+   ],
+   "why": "the page keeps the one fall that the article’s part on status gives, and the 1899 book’s word on the rise before it"
+  },
+  {
+   "say": "Since the 1950s its range has spread further north, up to northern Norway.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; Norway lies inside the filled Europe"
+  },
+  {
+   "say": "An 1899 book calls it a more abundant resident in the south, from Spain to Turkey, and in Asia Minor; over Central Europe it was nowhere very common.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the words stand in the map’s legend and in “About this map”"
+  },
+  {
+   "say": "An 1899 book knew it in Ireland only as a rare and irregular wanderer in winter; the article has it there every winter in small numbers, with one flock of 15 to 30 birds.",
+   "on": [
+    "range2",
+    "wp:British_Isles/p3/s9"
+   ],
+   "why": "the page ran long; the book’s words stand in “About this map”, and the doubts tell of the two"
+  },
+  {
+   "say": "The places in Britain where bird-watchers go to see it, from Bedgebury Pinetum to Scone Palace.",
+   "on": [
+    "wp:British_Isles/p2/s2",
+    "wp:British_Isles/p3/s7"
+   ],
+   "why": "a list of sites, not facts about the bird"
+  },
+  {
+   "say": "Conrad Gesner, a Swiss naturalist, described and pictured the bird in 1555 under the Latin name; Linnaeus named it Loxia coccothraustes in 1758, and Brisson gave it a genus of its own in 1760.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "three names and three years; Its names keeps what the name means"
+  },
+  {
+   "say": "It is the one living species of its genus.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "needs “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "Romania, Croatia and Germany are named for their large numbers of pairs, and for the whole world the article offers, tentatively, 14.7 to 50.4 million birds.",
+   "on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ],
+   "why": "spans of pairs for three countries, and a world figure that rests on an assumption; the page gives Europe’s estimate"
+  },
+  {
+   "say": "A stray bird has now and then reached islands off the west of Alaska.",
+   "on": [
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "a vagrant: no place of the bird, and not on the map"
+  },
+  {
+   "say": "Flocks of the north move south for the winter, while birds of milder lands often stay; in autumn a few birds of northern Europe come to Britain. An 1899 book speaks of some movement in England in winter, hardly to be called migration.",
+   "on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3",
+    "voice2"
+   ],
+   "why": "the third line of Range says who stays and who leaves"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s opening gives 16.5–18 cm, its Description 18 cm; the 1899 book gives 7 inches, which is 17.8 cm and lies inside the span. The span stands on the face, the book’s figure behind the “i”.",
+  "The wingspan: Wikipedia’s 29 to 33 cm stands alone. Wikidata’s 31 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 30.",
+  "The clutch: the article’s part on breeding says normally 4–5, its opening 2–7; the 1899 book has 4–5. The normal clutch stands as the figure, in Wikipedia’s words, because “normally” is no hedge the generator knows and would be lost from a plain figure; the wider span stands in the egg line. Wikidata’s “litter size” of 4.5 is no whole number and is not shown.",
+  "Days on the eggs: Wikipedia has 11–13 days; Wikidata’s 12 days lies inside and is not shown.",
+  "The voice: the article has a hard “chick” for the call and a quiet, mumbled song; the 1899 book has a shrill whistle, and a call-note that is a prolonged whistle repeated four times. Both are shown, each as its source’s.",
+  "The egg colours: the article has squiggles in pale grey and purple-brown on a ground of pale bluish, buff or grey-green; the 1899 book has pale olive-green or bluish-green with dark spots and streaks. The article’s stand on the face, the book’s among the candidates; the article itself says the eggs vary a good deal.",
+  "The book’s name: the 1899 book heads the account “Coccothráustes vulgáris, Pallas”; the page writes Coccothraustes vulgaris without the accents, which are the book’s marks of stress. That this is the card’s bird under an older name is the builder’s finding; the page says only that the book gives another name.",
+  "Ireland: the 1899 book knew the bird there only as a rare and irregular wanderer in winter; the article has it as a visitor every winter, in small numbers. The book’s words stand in “About this map”; Ireland lies inside the Europe that is filled for the article’s words.",
+  "The map, Europe: the article’s sentence on where the bird is found names the whole of Europe, and the continent of the map’s set is filled for it as “Lives” (clause “named”), as the row “Throughout Europe” of the rulings of 7 Dec 2026 draws such words. The set’s Europe holds Iceland, where the next sentence but one says the bird is missing; the generator takes a land out only of a book’s fill, so Iceland stays filled and the line under the map says so. It also holds the Faroe Islands, Svalbard and Jan Mayen, which no source names, all of the British Isles and the Mediterranean islands. The line under the map names them, but for Jan Mayen.",
+  "The map, the book’s places inside Europe: by the rule of names England (nests found in every county but one) and Russia (found nesting, drawn as Russia in Europe by the rulings) would each be a fill of the book’s, as “Breeds”. The generator lets no fill of Wikipedia’s paint over the whole of a book’s fill, so the two cannot stand under the filled Europe; they are left to it, and the line under the legend says so. The map therefore shows “Lives” where the book would show “Breeds” for those two.",
+  "The map, North Africa: Morocco, Algeria and Tunisia are one fill of the book’s, as “Lives”, though the book says of Algeria that the bird breeds there sparingly: one legend word for the three keeps the map’s list short and says less, not more. Morocco is filled although the book calls the bird rare there (ruled 7 Dec 2026: rare is not a straggler). The article names the same three lands.",
+  "The map, Turkey: filled as “All year” for the book’s “Asia Minor”, an older name of most of the land, where the book calls the bird a resident. The article does not name Turkey; it names Europe, the Caucasus and northern Iran around it. The ruled row “Palestine” (not drawn) is the nearest of the rulings; the page takes “Asia Minor” for another kind of word, a name of one land of the set.",
+  "The map, the lands of Asia: Iran and Japan are filled whole for a part (northern Iran, North Japan; clause “part”); Afghanistan for its name; Russia in Asia whole for “Siberia” (the ruled row), Northeast China for “Manchuria”, an older name of that land, and North Korea, the three as one place of the legend. Turkistan and the Caucasus have no area. “Eastern Asia” is an area of the set, but it holds all of China, Mongolia and Taiwan, and the sentence narrows it at once; it is not filled.",
+  "The map, places the book names that are not filled: Egypt and Palestine (the bird has wandered there), Scandinavia (only an occasional visitor, even in its south), Ireland (a rare wanderer), Central Europe and the south “from Spain to Turkey” (no area; a span), Cornwall, the Lake district, Northumberland and the St. Petersburg district (no area; limits). All but Egypt and Palestine lie inside the filled Europe.",
+  "The fall in Britain: the article gives two, 37% to 45% for the 1990s in its part on the British Isles and 76 percent from 1968 to 2011 in its part on status. The page shows the second as a figure and keeps the first among the candidates.",
+  "“Cardueline finches” is the article’s term; the page keeps it and says only that it is the group the bird belongs to, which the sentence implies. “Droppings, which come in sacs” is the page’s wording for the article’s faecal sacs.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The lead: the bill and what it cracks is taken as what the bird is known for; its shyness stands under Behaviour and voice.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Food pictures: “seeds” under the grain picture and “caterpillars” under the caterpillar are pairs a reader has held; “cherries” under the cherry picture is new and waits for a reader of pictures. The caterpillars are the book’s food of the young; the line beside the pictures says so."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s7",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

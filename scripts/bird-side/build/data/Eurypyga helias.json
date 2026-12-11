@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eurypyga helias",
+ "common": "Sunbittern",
+ "card": {
+  "id": 689,
+  "common": "Sunbittern",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 65,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The otherwise drab sunbittern will open its wings to display two striking eyespots when threatened.",
+  "power": "All players draw 4 [card] from the deck, add 1 to their hands, and discard the rest. You may tuck 1 card behind this bird instead of discarding it.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eurypyga helias.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 10,
+  "read_by_a_person": "No account of this bird stands on the leaves the look names. Sharpe’s Wonders of the Bird World (1921) names the Sun-Bittern three times: leaf 168 (p. 149), one line of a table of the orders (nest of sticks in trees, two eggs, South America); leaf 273 (p. 254), two sentences in the passage on the Kagu, on its display of plumage; leaf 389 (p. 370), a mention beside the Kagu. None stands under a heading of the bird. The other lines are of the book’s index and of catalogues."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,1136 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Turdus migratorius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "No land bird of North America is more numerous: a database of 2019 puts the American robin at 370 million birds.",
+   "key_sha256": "025c89fd59d5c2efb20dd57d348c9368202235c584d7109c59cd73f7cd39d84d",
+   "note": "The source credits the ranking to the database: \"According to the […]\". The line states \"No land bird of North America is more numerous\" as plain fact and credits only the 370 million figure to the database.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 already counted it a bird that everybody knew:",
+   "key_sha256": "10a526893880502bf4d87dfa2f5cd5a1ff13b72687588ecd50ad3549a0ff63ae",
+   "note": "Audubon, The Birds of America, vol. 3, 1840–44: \"Every one knows the Robin and his song.\" The book and its dates match the line.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The robin is taken for a sign of spring.",
+   "key_sha256": "aec52b85b9fcb9bdb92a1e6171de5b4dc219b4a42a2782fb1c8b44b69b0b69e2",
+   "note": "\"The species is […].\"",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robins tend to travel with the line where the average temperature is 3 °C: north in spring, and south again in autumn.",
+   "key_sha256": "b05068ff684d32ed68131328486432ec4a96d6974978c1e7697995a4e031caeb",
+   "note": "\"tend to follow […]\". The hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:In_culture/p3/s5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long (eastern birds): 23–28 cm",
+   "key_sha256": "c7d6f5276a0e7e3f5be53c2e027e730eb69641d7e03c24b0f46446fc83ec2dbe",
+   "note": "\"The eastern subspecies […] ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread (eastern birds): 31–41 cm",
+   "key_sha256": "5c25cae397d2a071b4697fa72eb97f812f138faf71fea5921b0101e796446927",
+   "note": "\"with a wingspan […]\", said of the eastern subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: about 77 g",
+   "key_sha256": "01a45faa410d9c9a1088a45ea0322039628ce5f6598eff80d6bfb1355bebe62e",
+   "note": "\"The species averages […]\". The hedge \"about\" and the average are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown robin is brown on the back. Its breast is reddish-orange, anything from a rich maroon red to a peachy orange.",
+   "key_sha256": "66abb95035c5aba4e1fe482e8b40fa3e91eee91a549d1fb91fc3dd081342ff2d",
+   "note": "\"The adult has […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female tends to be less bright than a male; a book of 1840–44 gives her paler tints.",
+   "key_sha256": "d4b7a792edb08e641f60514fce845eb1d30469d389261d6e8eb9a529c9a1ab07",
+   "note": "Wikipedia: \"females tend to […]\". Audubon, 1840–44: \"Female with the tints paler.\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in woodland, and also in more open farmland and in towns.",
+   "key_sha256": "e42b81ad4b49f7a71de20d560613cd46c26135c2436660b8fb8f65067b06519f",
+   "note": "\"The breeding habitat […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting close to people’s homes does not trouble it.",
+   "key_sha256": "37c7f938d1bc57d84820f8c5f1d33d759ec563c431b8ac22e3417edca67a6d0d",
+   "note": "\"not shy about […]\" carries the line's plainer wording.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the nest is frequently placed on a level branch of an apple-tree.",
+   "key_sha256": "c75b4fc4bda9367aba2d318d23d4b30d3b68b1d80e344479a66d2b66fa2ec5aa",
+   "note": "Audubon, The Birds of America, vol. 3, 1840–44: \"frequently placed on the horizontal branch of an apple-tree\"; the hedge \"frequently\" is kept and the year is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "inv",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small invertebrates, as a rule: about 40%",
+   "key_sha256": "546cb193a44c865befd192ad28eec0f7b48e373b3c1f1bcf6401b09f597d6974",
+   "note": "\"generally consists of […]\": \"as a rule\" matches \"generally\" and \"about\" matches \"around\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "fruit",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Fruits and berries, as a rule: 60%",
+   "key_sha256": "baae1b809366881ba870016310085ed20e47bb4f489902134266332abe513d17",
+   "note": "The sentence's \"around\" governs both figures (\"around 40 percent ... and 60 percent\"). The line gives a bare \"60%\" and so loses that hedge.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts soft-bodied invertebrates mostly on the ground. It spots a worm with its eyes, or sometimes hears it, then pounces and pulls it out.",
+   "key_sha256": "20cbfc2ae062addf9838b839054c62924fd810a34bd8737c350a790f104377d3",
+   "note": "\"forage primarily on […]\": the hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has it eating snails and worms in spring and summer, berries and fruits in winter.",
+   "key_sha256": "c4c0a40a80e3a22a92976f7321f949dcd00c37a20d5895981b1c82b5b423b301",
+   "note": "Audubon, 1840–44: \"During summer and spring they devour snails and worms\" and \"During the winter they feed on the berries and fruits\".",
+   "rests_on": [
+    "food5",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "6df5e4afc772e512e8764e97f722fcb9c0733b721f301e2681c9fa406a194b77",
+   "note": "\"A clutch consists […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 14 days",
+   "key_sha256": "cacd15c444ac1fd49b8a3800b523a8162a3490b6efb646425f70c968197fd532",
+   "note": "\"The eggs hatch […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest alone, most often in a thick bush or where two branches of a tree fork, 1.5 to 4.5 metres above the ground.",
+   "key_sha256": "3b796556a57973d1b1a5d2c9d991c445e99dbc1f0adf1ec552d4245044dccfd9",
+   "note": "\"most commonly located […]\": the hedge is kept as \"most often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside are twigs, paper, feathers and long, coarse grass. Inside she smears mud and pads it with soft things such as fine grass.",
+   "key_sha256": "9c8bff106c06464e7ffc78948ce1313ef40b81a9d420ff56cc33346223f92bb4",
+   "note": "\"outer foundation consists […]\". \"She\" rests on \"built by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are cyan in colour. A book of 1840–44 calls them a beautiful bluish-green, without spots.",
+   "key_sha256": "00a5dc18400ca2bd8f37a3aab848b441ddc3d43001fd396bdbfa68f065f0e575",
+   "note": "Wikipedia says \"cyan-colored eggs\" and Audubon (1840–44) says \"of a beautiful bluish-green, without spots\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few North American birds lay their eggs as early. Normally the robin has two or three broods in a breeding season, April to July, and builds another nest for each.",
+   "key_sha256": "67968e36044d604c063eb52cc5e99f74757c95bdec6535019907e32bc7ce4791",
+   "note": "The sources say \"one of the […]\" and \"builds a new […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active mostly by day. In its winter quarters it gathers at night in big flocks, which roost in trees in hidden swamps or thick growth.",
+   "key_sha256": "a7a6525ec21fae2211e67fb8902e79616dad6a59b5653de15bc259accfbf8158",
+   "note": "The source says \"active mostly during […] that on winter grounds it […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s song is complex and goes on almost without a break. People commonly call it a cheery carol.",
+   "key_sha256": "1a7b4a20626a9721da43dae62111ec339b8eb846a0405943fbcb8e2868b4014e",
+   "note": "The source says the male has \"a complex […]\" that is \"commonly described […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robins often sing among the earliest of the songbirds, at dawn or hours before it, and among the last when evening comes.",
+   "key_sha256": "aead73042011d5bdc7d0c5a6ccc5a69787af8accac1be2ec051fd30467a614a6",
+   "note": "The source says \"often among the […]\", and the line keeps the \"often\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the male often courts on the ground. Its writer often saw him at earliest dawn on a May morning, strutting round the female as pompously as a pigeon.",
+   "key_sha256": "2444063ddfa2a52538f07d34b190f8185a8fd4132c7756458158d4c72bb0fd53",
+   "note": "Audubon (1840–44) says the male courts \"frequently on the ground\" and \"I have often seen him, at the earliest dawn of a May morning, strutting around her with all the pomposity of a pigeon\".",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled whole for the book’s “Labrador”. Where the book tells the range by its ends (“from … to …”), those words fill nothing.",
+   "key_sha256": "0a3394fe4d5c0255ef5f4175a3d129e9c1cb39d2d1d26d8072fb98fc263b43c4",
+   "note": "The legend fills Newfoundland and Labrador under Lives for \"the rugged shores of Labrador\", where the book does find the bird; the book means only part of the area, which is no fault under the rule. The \"from … to …\" ranges are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "voice1",
+    "habitat4",
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over most of North America: south from Canada and Alaska as far as Mexico and the north of Florida.",
+   "key_sha256": "3fba93031fa8c22f83e9c4628984987ac8d83939f64e87da33735f72ea7754df",
+   "note": "The source says \"breeds throughout most […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most robins winter south of Canada: along the Pacific Coast, and in the stretch between Florida, the Gulf Coast and central Mexico.",
+   "key_sha256": "ab6567527ab5084c66ae8c4fe2e5c2278940a785c21dae58516f18573d11adee",
+   "note": "The source says \"most migrate to […]\"; leaving out the occasional northern overwintering is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says flocks stay all winter even in snowy Massachusetts and Maine, while thousands move to Louisiana, the Floridas, Georgia and the Carolinas.",
+   "key_sha256": "b9228d6a311c3a9a20ff4f603867ab54b652e039d9c55406fc024a48e9b44c32",
+   "note": "Audubon (1840–44) says \"notwithstanding the snow and occasional severe winters of Massachusetts and Maine, flocks remain in those States the whole season\" and \"Thousands, however, migrate into Louisiana, the Floridas, Georgia, and the Carolinas\".",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The robin has a very wide range and a large population, and its numbers appear to be holding steady.",
+   "key_sha256": "d0704b56021f075b59bf576399424c32abbaf29776cb338f9c85965fd0f5c6f3",
+   "note": "The grounds say \"an extensive range\", \"a large population […]\" and \"the population trend […]\". The line keeps the hedge \"appear\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once killed robins for their meat. Now a law protects the bird wherever it lives in the United States.",
+   "key_sha256": "72f386487326b9e23ca9d256c97730f1f725e6384730d2f7bc92bb68fc551790",
+   "note": "The grounds say \"At one point […]\" and \"now protected throughout […]\". The line leaves the act unnamed but says no more than this.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The average life: about 2 years",
+   "key_sha256": "f9ec7dc1e5625ce1d31b5b2eb8126e774f49da9d7a6a7f0c9dd5aa2f12562090",
+   "note": "The grounds say \"the average lifespan […]\". The figure, its unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest wild robin known: 14 years",
+   "key_sha256": "ad503136b2f21f65efbe135febeb33103de9eac50a746199e350f00d33cc5904",
+   "note": "The grounds say \"The longest known […] name \"oldest wild robin known\" fits that.",
+   "rests_on": [
+    "wp:Breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pyracantha berries that have fermented draw robins in flocks. A bird that has eaten enough behaves as if drunk: it may fall over while it walks.",
+   "key_sha256": "7fec560652e84ffb403b16a4dfcd4176a500be335feaf7f0daf32dc981d21680",
+   "note": "The grounds say \"will flock to […]\". The line's \"may\" does not overstate that example.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A robin can find an earthworm under the ground just by listening, experiments have shown.",
+   "key_sha256": "7080aaee684d10a685b93adb8a28062fd7d00936de4c83d6bc073c6b62a0cd2d",
+   "note": "The grounds say \"Experiments have shown […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says a robin will follow its owner and come to his call, and reports robins kept for nearly twenty years.",
+   "key_sha256": "305c6b387268430a664503f4c05deafe0fd37636b8bb4338bdb13fc35916f269",
+   "note": "Audubon's The Birds of America, vol. 3, 1840–44, says \"It will follow its owner, and come to his call\" and \"instances are reported of its having been kept for nearly twenty years\". The book and the years are named rightly.",
+   "rests_on": [
+    "voice14"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from the European robin, for its breast is reddish-orange. The two birds are not close relatives.",
+   "key_sha256": "eadbfedab4894fd8a2c13252510c2f6d8ee691f0692251bca2e165e9a804d440",
+   "note": "The grounds say \"named after the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Turdus migratorius in 1766. In Latin turdus is a thrush, and migrare means to migrate.",
+   "key_sha256": "017e75e3cdc852c6e4620898626c683caa6fe620998d8c26e3048a25dabf63fb",
+   "note": "The grounds say \"first described in […] ... as Turdus migratorius\" and \"turdus, 'thrush', and […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it the American Robin or Migratory Thrush.",
+   "key_sha256": "ce797aaf7310ae11e1cd2758e721839433b14f0a100a47227e308196c48ff008",
+   "note": "Audubon's book of 1840–44, p. 14, heads the entry \"AMERICAN ROBIN OR MIGRATORY THRUSH\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs gave their name to a colour: robin egg blue.",
+   "key_sha256": "5e62deb1e1916848284c8410875d4ad167ab0a4b000c4bc812451e5ec729d276",
+   "note": "The grounds say 'Robin egg blue […].'",
+   "rests_on": [
+    "wp:In_culture/p3/s7"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are of the eastern subspecies; the article gives the others a similar size.",
+   "key_sha256": "24ea19a793829838f6bb707db6fd2fc3295651fbdf514ee8e0748ef4f111bcd9",
+   "note": "Both figures are given for 'The eastern subspecies […] the sentence adds 'with similar size […].'",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”. “Berries” and “fruits” are a book’s words (1840–44); “caterpillars” is Wikipedia’s.",
+   "key_sha256": "2e2427a817c69f684f078417ef5028bdef8fc76c6c588ad3b70c6a332e86831e",
+   "note": "The cherry picture is judged a 'stand-in' for 'fruits'. 'berries and fruits' are quoted from Audubon (1840–44) and 'caterpillars' from the Wikipedia sentence, as the line says.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from North Carolina, on the eastern side of the Alleghany Mountains, to the 56th degree of north latitude”, and the map does not draw it: a limit (“from … to”): the book says between which ends it breeds, east of the mountains, and one end is a line of latitude.",
+   "key_sha256": "a2082838fb94a24766968d5ab992fba0c4dcc2a511ce9e2c3686c3a553b93763",
+   "note": "'This bird breeds from North Carolina, on the eastern side of the Alleghany Mountains, to the 56th degree of north latitude' is a from…to limit of breeding with a latitude as one end. The line does not contradict the book's 'and perhaps still farther'.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the lower parts of Kentucky to Canada”, and the map does not draw it: a limit (“from … to”): the book says between which two lands it is found all year, west of the mountains.",
+   "key_sha256": "686319cf1a4bbd3a550786c0b9ec7e92a1c1eb0771fc9ad5784a41ddc7903671",
+   "note": "'On the western side of those mountains, it is found tolerably abundant, from the lower parts of Kentucky to Canada, at all times of the year' is a from…to limit between two lands, for all year, west of the mountains.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Texas to the 56th degree of north latitude, and from the Atlantic coast to the Columbia river”, and the map does not draw it: limits (“from … to”) of the breeding range: a land named as one end, a line of latitude, a coast and a river.",
+   "key_sha256": "d2faa2ebfa109ba231903f601b26dd7bcfcf465889b52b0c13f31bdb1da3c982",
+   "note": "'its breeding from the Texas to the 56th degree of north latitude, and from the Atlantic coast to the Columbia river' gives breeding limits: a land, a latitude, a coast and a river.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills seven states and Newfoundland and Labrador; a sentence of Wikipedia’s fills Canada, the United States and Mexico. The whole United States is filled, even far-off Hawaii, where no line here places the bird. In Florida the book has the bird in winter; the first line below adds breeding in its north.",
+   "key_sha256": "c8b037f2d4009bdd4dd1c9af328adc6ba7ba69b0f484ca67f1bbf1f07f32ead9",
+   "note": "The map's own words list Lives: Newfoundland and Labrador; Winters: seven states (Louisiana, Florida, Georgia, North Carolina, South Carolina, Massachusetts, Maine); Breeds: Canada, United States of America, Mexico. The Wikipedia line 'breeds… southward to northern Florida' adds breeding in Florida's north. No ground places the bird in Hawaii.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81e946271eab14142a3fb69eff7ce1675f9095df60a101ae36c812ad94b89209",
+   "note": "'Thousands, however, migrate into Louisiana… where, in winter, one cannot walk in any direction without meeting several of them' names Louisiana as a place where the bird is in winter.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc720f8a5c85b560a562d41cd2be6c7fba570b02315d222b84ca409ab3b5881a",
+   "note": "'migrate into… the Floridas… where, in winter…' covers the land of Florida, an older name for it. 'The Floridas' may reach beyond the present state, but the filled area holds no land outside the book's words.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "91c717db9ab2e80e98e782a3c76a85edb9a9191850407d1af6c8e80ca83d9f45",
+   "note": "'migrate into… Georgia… where, in winter, one cannot walk in any direction without meeting several of them' names Georgia as a place where the bird is in winter.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b8c6611a83ae5c3411afbfa4cdaf754f372f951171557f81104b277ac09a0e8",
+   "note": "\"Thousands, however, migrate into ... the Carolinas, where, in winter, one cannot walk ... without meeting several of them\" names both Carolinas as winter ground, so North Carolina is covered. The separate \"breeds from North Carolina\" is only a limit and is not what this fill rests on.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2e215fe80df11f79f70e1f5a30efd9a32e418ff62d15a3d352366227fe1145b9",
+   "note": "\"Migrate into ... the Carolinas, where, in winter...\" covers South Carolina as a place where the bird spends the winter.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Massachusetts” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters of Massachusetts and Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a8a754e83bb51d12f84c4a9b415d1581b17ffa1e2b879b5c2da97559aa610ca",
+   "note": "\"Notwithstanding the snow and occasional severe winters of Massachusetts and Maine, flocks remain in those States the whole season\" says the bird spends the winter in Massachusetts.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters of Massachusetts and Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "048d7343588a8f03f68ddccf5a31b9e4a1496c990aef5af2ab07b274f2dadbb3",
+   "note": "The same words, \"flocks remain in those States the whole season\" despite the \"winters of Massachusetts and Maine\", say the bird winters in Maine.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Newfoundland and Labrador” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the rugged shores of Labrador”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab297a20f9af48c3b28cb404e80af14650cfaa4223432613ef5dbe5db32021c4",
+   "note": "The book names only \"the rugged shores of Labrador\". The area as given, Newfoundland and Labrador, also holds the island of Newfoundland, a land the book's words neither cover nor set apart.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Canada” and “United States of America” are filled and listed under “Breeds”, for these words of Wikipedia’s: “most of North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bd60abac6f77133e00c902f8c6555ed135b21053b9bdab144371c0b370c401b9",
+   "note": "The words cited, \"most of North America\", name a continent, not Canada or the United States, so they do not name a part of either land. The United States is not named in the sentence at all; Canada appears only in \"from Alaska and Canada\", which is not the clause the fill is said to rest on.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "7e2c69c486586ba06b6f844dc58c153d4bcad0933acb2b2cd483c8599890c4e5",
+   "note": "\"southward to northern […]\" names Mexico as the end of the range. It is unclear whether this says the bird breeds in Mexico or only marks a limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7f8f5d4b5ba125699967f245b19b181e3a9f21b5bcddb1cc85c91668ba44b575",
+   "note": "The sentence says the IUCN \"evaluated it as […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The bird everyone knows",
+   "key_sha256": "2fe72d3d58fcc2f43d86bf9a3d3ae7ebe1fb3bfe80b502dc120eef3bc98e7010",
+   "note": "\"Every one knows the Robin and his song\" is Audubon's claim of 1840–44, while the title states it as a present fact. The grounds on abundance and the bird as a sign of spring support a well-known bird, but do not say that everyone knows it.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "nest1",
+    "nest1",
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8e6c16baa4e50cff2f36a65214d7ab6d6174fe7ce628e636d31b5bce67cc11d0",
+   "note": "\"23 to 28 cm ... long\" is the length of the eastern subspecies, and the sentence adds \"with similar size […]\", so naming the row \"Its length\" claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "79e0c9952e46876f2385360f93fde717639bb521d13f83ff5ef92c1e092a63b3",
+   "note": "The ground gives 'a wingspan ranging […]', so 'Its wings, spread' fairly names the 31–41 cm figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7a54abf105e615b4f9ec0f3a322569fa87d9820a54ea129794bbf8ec2a4c3b05",
+   "note": "Under the title stand the length (23–28 cm), the wingspan (31–41 cm), the weight (about 77 g) and the plumage colours, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "8bbd848765b1714f8df57fd67c91185a0d99434ff4430e39a82e4f25984d6d7a",
+   "note": "The quotation is from Audubon's 'The Birds of America … vol. 3, 1840–44', which is a book of 1840–44 as the label says.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and song",
+   "key_sha256": "53d68cd02dd44b6cf22208d4741e0ac45b83ae4be25136089846ae36710c60c0",
+   "note": "Under the title stand daytime activity, night roosting in flocks, the male's song and dawn and evening singing, and Audubon's account of courtship, which are all behaviour and song.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s5",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "7e0600848197bce5ef05a5b74db4f0f4e12b79266b5b38639a2273db35b1b536",
+   "note": "Under the title stand the IUCN 'least concern' status, the range and population trend, the Migratory Bird […] protection, and the lifespans ('average lifespan is […]', 'longest known … 14 years'), which are conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Breeding/p4/s8",
+    "wp:Breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "By a database of 2019, no land bird of North America is more numerous than the American robin, with 370 million birds.",
+   "key_sha256": "3ccfd72eab878af3454bb0dc4e6937639b198794fc6dd6ee8d5e8827e6b93860",
+   "note": "\"According to the […])\" carries every part of the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "food0",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "As a rule, small invertebrates (mainly insects) make up about 40 percent of its food, and wild and grown fruits and berries about 60 percent.",
+   "key_sha256": "5c63f7fa70c5f3a4acb23c04c0c89a65b5634bc98a93a165a311b56c5b443510",
+   "note": "\"generally consists of […]\". \"As a rule\" keeps \"generally\", and \"about\" keeps \"around\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida is filled for the book’s “the Floridas”, both Carolinas for “the Carolinas”. Labrador is not drawn, and the book’s words that tell the range by its ends (“from … to …”) fill nothing.",
+   "key_sha256": "57b87fd613bc8999da5f033adc54917c0337ab9b2c12d96f66bcda379b84ba61",
+   "note": "The map fills Florida for \"the Floridas\" and North and South Carolina for \"the Carolinas\". It lists \"the rugged shores of Labrador\" and the \"from … to …\" phrases under \"Named in the book, not drawn\", so the line matches the map.",
+   "rests_on": [
+    "voice1",
+    "habitat4",
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “the rugged shores of Labrador”, and the map does not draw it: no area of the map’s set is Labrador alone: the set’s area of that name holds the island of Newfoundland too, which the book’s words do not cover.",
+   "key_sha256": "65a111721ac0ca215b35547902969074262e4276be60c3a104c2d4ca234c3ca6",
+   "note": "The book's words, \"the rugged shores of Labrador\", are given. The grounds do not list the map's set of areas, so the claim that the set's area of that name also holds the island of Newfoundland cannot be checked from them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills seven states; sentences of Wikipedia’s fill Alaska, Canada, California and Mexico. The words “most of North America” fill nothing: of the United States only nine states are filled. Mexico is a winter land on the map; the first line below takes the breeding range there too.",
+   "key_sha256": "0272dfb9fcf4444a4c74f12446f22dd34ec84b421d759c2848cdc5356234948b",
+   "note": "The book fills seven areas: Louisiana, Florida, Georgia, North Carolina, South Carolina, Massachusetts and Maine. Adding Wikipedia's Alaska and California gives nine US states. Mexico is under Winters, and the breeding sentence says \"southward to northern […]\".",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Alaska” and “Canada” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska and Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "07e8ed05759048ee16b7b91b43a8412304ba8d918fbf739ac8c0cc55590557c9",
+   "note": "\"The species breeds […]\" names Alaska and Canada as part of the breeding range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “central California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1db7f12c4710ad243a5adf0f8b894040dd19d78e2ea683bc4ef0d639bcef8a85",
+   "note": "\"The western subspecies […]\" speaks of one subspecies and its spread. The bird's presence in California is only implied, so it is unclear whether this carries \"Lives\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “central Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "38f02c6b7c09c3a66310b22127bce9c5f98266be11da5659a284042ab03f0bc0",
+   "note": "\"most migrate to winter … from Florida and […]\" puts part of Mexico inside the winter range, and under the rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Robins by the million",
+   "key_sha256": "6099427bdfd05f621a4023b31c208152794d25fb82461366bd930ddc4463b76b",
+   "note": "The title rests on \"(with 370 million individuals)\" and the \"most abundant […]\" statement, so it claims no more than they say.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "nest1",
+    "nest1",
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s5"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Florida is filled for the book’s “the Floridas”, both Carolinas for “the Carolinas”. Labrador is not drawn, and the book’s words that tell the range by its ends (“from … to …”) fill nothing.",
+   "key_sha256": "0217f911325eebd2c6eb383191dd39d6e0f163944e822cc872629178bbde4046",
+   "note": "The book says thousands \"migrate into Louisiana, the Floridas, Georgia, and the Carolinas, where, in winter\", which carries the Winters fill of Florida and of both Carolinas. The map's own words list \"the rugged shores of Labrador\" and every \"from … to …\" span under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "voice1",
+    "habitat4",
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “the rugged shores of Labrador”, and the map does not draw it: the map’s set has no area for Labrador by itself.",
+   "key_sha256": "2e7a9823337e2eed499f000cbb42baf083734a45ad1f5411dc7d9803a4d77aee",
+   "note": "The book does name \"the rugged shores of Labrador\", and the map does not draw it. But the map's set of areas is not among the grounds, so whether it has no area for Labrador cannot be checked.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills seven states; a sentence of Wikipedia’s fills Alaska and Canada. The words “most of North America” fill nothing: of the United States only eight states are filled. Mexico, an end of the range in the first two lines below, would stand apart from the filled lands and is left plain.",
+   "key_sha256": "2f53859998c98299859f98211b0c631d3be73057f0c19522e4c4e5b3779f095d",
+   "note": "The book fills seven states (Louisiana, Florida, Georgia, North Carolina, South Carolina, Massachusetts, Maine), and with Alaska that makes eight of the United States filled. \"Most of North America\" fills nothing, and Mexico, named as an end of the range in both the breeding line and the wintering line, is not filled on the map.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “the rugged shores of Labrador”, and the map does not draw it: a shore where the writer landed; no area of the map’s set has that name.",
+   "key_sha256": "3d306e4e40f85a88a724b0590ed8f7d9dc0440fab0f09e828c74fd652cc70a42",
+   "note": "The book's words carry 'a shore where the writer landed' ('when I stepped upon the rugged shores of Labrador'). The claim that 'no area of the map's set has that name' cannot be checked, because the grounds do not give the map's set of names, and a set holding an area such as 'Newfoundland and Labrador' could bear on it.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The book names “the rugged shores of Labrador”, and the map does not draw it: the words name a shore, where the writer stepped on land.",
+   "key_sha256": "6472782b1e4178d474309e625177bb70275038fd05b375afb28bcf20a2bc1216",
+   "note": "The words do name a shore where the writer 'stepped upon the rugged shores of Labrador', but they also say 'the first land-bird seen by me ... was the Robin', so they do place the bird there. The note's reason can be read to say the book only names a landing place, and the grounds do not show whether Labrador is among the map's areas, so 'the map does not draw it' cannot be checked.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Florida is filled for the book’s “the Floridas”, both Carolinas for “the Carolinas”. The book’s words that tell the range by its ends (“from … to …”) fill nothing.",
+   "key_sha256": "d401a5ac7cb54dfc8f995bf397775265a35252a6c8ba59c255f66d8c6f9ffbb7",
+   "note": "The book says thousands \"migrate into Louisiana, the Floridas, Georgia, and the Carolinas, where, in winter\". \"The Floridas\" is an older name that takes in Florida, and \"the Carolinas\" covers North and South Carolina. The map lists the \"from … to …\" phrases as \"Named in the book, not drawn\", so they fill nothing.",
+   "rests_on": [
+    "habitat4",
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Turdus migratorius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills seven states; a sentence of Wikipedia’s fills Alaska and Canada. The words “most of North America” fill nothing: of the United States only eight states are filled. Mexico, an end of the range in the first two lines below, would stand apart from the filled lands and is left plain.",
+   "key_sha256": "6c8307fc17e19b786abaebcedf4fff8405cedcb8e20c9355f8fc8f248da8d9cc",
+   "note": "The book fills Louisiana, Florida, Georgia, North Carolina, South Carolina, Massachusetts and Maine: seven states. With Alaska from Wikipedia's \"from Alaska and Canada\" that makes eight US states. Mexico ends the range in both lines below (\"as far as Mexico\", \"central Mexico\") and borders none of the filled lands.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat4"
+   ]
+  }
+ ]
+}

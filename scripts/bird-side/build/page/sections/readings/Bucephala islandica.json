@@ -1,0 +1,1128 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bucephala islandica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A white crescent marks the front of a grown male’s face. His head is dark and shines purplish.",
+   "key_sha256": "6dbc79c821d0bc63b4c7a0b7f7e45676f0c6bcdf30cfedd35bda52f4c9f4b6dd",
+   "note": "Matches \"Adult males have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the mark as a large white spot before the eye, wedge-shaped, triangular or crescentic, running up in a point. The gloss of the head it calls chiefly purple and violet, “pansy-purple”.",
+   "key_sha256": "7942277fd44af56532ed5675f6ccb8bbf08977b9febab5f2ccbbcd088471dc2b",
+   "note": "Follows Coues 1903, p. 929: \"large wedge-shaped, triangular or crescentic white spot before eye, running up in a point\" and \"Gloss of head chiefly purple and violet (pansy-purple)\". The kind of source and the year are right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds look much like the common goldeneye. But the male of that duck has round white patches on his face instead, shines greenish, has a bigger bill, and shows not so much black on his back.",
+   "key_sha256": "c7bc36aab0d9b2e063095ec1c5e5275b3b314373fe8596e93a88a1a673c161c8",
+   "note": "\"Similar in appearance\" is fairly rendered as \"much like\". The four differences (round white patches, greenish gloss, larger bill, less black on […]) are those the sentence gives for the male common goldeneye.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the male in full plumage well marked off from the duck before it in the book, but the female and the young male not easily told from it.",
+   "key_sha256": "ba698c7d9d31f3ec5472d6a4340854154fb3b8eb1ed79770111613552e77270d",
+   "note": "Renders \"Well distinguished from the foregoing in the full plumage of the ♂, but the ♀ and young ♂ are not easily discriminated\" (Coues 1903, p. 930). \"The foregoing\" is fairly read as the duck before it in the book.",
+   "rests_on": [
+    "diff1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length, on average: 49 cm",
+   "key_sha256": "38694baf44b4fbb47a03ec485adbd9b2d686aa934c7371ba70a665237fce9abd",
+   "note": "\"On average, adult […] ... long\": the number, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: usually 43 cm",
+   "key_sha256": "7f22b4ba5b941051b0e9eee8d024df2a28b69f23e4a458d35499075bfe44a87f",
+   "note": "\"Females are typically […] ... long\": \"usually\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 70–73 cm",
+   "key_sha256": "bef531abf088fe0337c7ea06a9f49c97bc7984e71b732d312d04c05aef354b6d",
+   "note": "\"Wingspan of 70 […]\": the span and unit match, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 0.97 kg",
+   "key_sha256": "29aebb11fe75ccd444351fdbb81548fab804377a02a22ce568504c75fa2e4f24",
+   "note": "\"On average, adult males ... weigh 0.97 kg\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, typically: 0.59 kg",
+   "key_sha256": "202dbbaadc5d91447d4692aac239cf13e9275128a1b4f213988d8362afc5fcaa",
+   "note": "\"Females are typically ... 0.59 kg\": the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female has a bill that is mostly yellow. On a female common goldeneye only the tip of the bill is yellow, and her head is less round.",
+   "key_sha256": "4ddcd607aae3fedf0cd77bd7cbd7c66b55fba1c37baf3548c957be4c13cbce71",
+   "note": "Matches \"Adult females have […]\" and \"the common goldeneye […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book notes that a dark bar more or less divides the white area on the wing.",
+   "key_sha256": "113cbf7896b55bf5171148eb930f51daa9fd027da5c58b9818174799eea0573a",
+   "note": "Coues, Key to North American Birds, 1903: \"White area on wing more or less divided by a dark bar\". The source kind, the year and the hedge are all kept.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are lakes and ponds among woods. It tends not to live in the same places as the common goldeneye, which is far more numerous.",
+   "key_sha256": "0772588f3a5b00a3b84ec163361b8f5cf746e50d65b7ca339fa3edda2918d6c3",
+   "note": "\"breeding habitat consists […]\" and \"tend not to […]\". Leaving out the regions is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p3/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most spend the winter on sheltered waters along the coast, or on open waters inland.",
+   "key_sha256": "713a611f831ea5cc79e370dc93bbc8bb2690d9e5eaa2f9fbc8ee292cfa300f23",
+   "note": "\"most winter in […]\". The hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like many other sea ducks, it relies on estuaries by the coast where towns have grown up. They are important places on its migration, and excellent places to stop or to spend the winter.",
+   "key_sha256": "5e861dd05c64b0df85ad0cf1b96fbee1136c942d1931d6fd0ba950652dddfddc",
+   "note": "\"along with many […]\" and \"provide excellent wintering […]\". \"Where towns have grown up\" is a plain rendering of \"urbanized\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is a diver: it looks for its food under water. It eats insects that live in water, crustaceans and the plants of ponds.",
+   "key_sha256": "2095360a53d0a70b0d133ea5e81790eddb679e7316ecb7f53c40ae88a71b95ae",
+   "note": "\"These diving birds […]\" and \"eat aquatic insects […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mussels and gastropods (snails and their relatives) make up a large part of its food. Its main staples are two crustaceans of the sea, which scientists call Calliopius laeviusculus and Gammarus oceanicus.",
+   "key_sha256": "c5f259d8a1f8f263c727f22d023a8e410f310fa993df0f2f7d2f75f0d62202b0",
+   "note": "\"A large part […]\" and \"main staples ... Gammarus oceanicus and […]\". The gloss of gastropods adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 6–12 eggs",
+   "key_sha256": "0b6510d679e831764ed9712c17c3f2d33a9c02b8413d578c50703946b9b4c7ec",
+   "note": "\"6–12 eggs […]\" gives the same span and the same thing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 5.7–7 cm",
+   "key_sha256": "55c791dd90eea57a85cbddea9851b15455076727eafd5fc4a1cd47eafc613e35",
+   "note": "\"each measuring 5.7 […] ... in length\" gives the same number, unit and span, said of each egg.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 3.96–4.72 cm",
+   "key_sha256": "43473031e7c3595d1a538ada708da300fe4aa375bfae69f45266e0ac0ab343d8",
+   "note": "\"3.96–4.72 cm ... in width\" gives the same number, unit and span, said of each egg.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It counts as a bird of the trees, because it does a good deal of its nesting in holes in full-grown trees. It also uses burrows and sheltered spots on the ground for its nest.",
+   "key_sha256": "2a0218eaa3447612d7e44d0f263198281fe8ce8fb9d18aaa64ac284a6ea0a52e",
+   "note": "\"considered an arboreal […]\" and \"also nest in […]\". \"A good deal\" keeps the hedge \"much\".",
+   "rests_on": [
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Year after year a female comes back to breed in the same place, and she tends to pick the same nest site again.",
+   "key_sha256": "4f326a45a99a6df5e98588f38ed10c4697cd410e1456059c720121bbc18ddc7e",
+   "note": "The grounds say females \"return to […]\". The line keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female picks the hole where the eggs will lie, and she alone looks after the nest.",
+   "key_sha256": "5c0b498dd83670033a5cccf4d894f9149bd33b5f9e5d6b3bfd5102d7f5ac0f7e",
+   "note": "The grounds say \"The female selects […]\". \"She alone looks after the nest\" is a plainer wording of that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, which finds females and young males hard to tell from the duck before it in the book, calls the nest and the eggs “indistinguishable”.",
+   "key_sha256": "530a5e44b0f6dda27359915d0356873ae48a8b931e459cf61c91ad9800b5557a",
+   "note": "The 1903 Coues book says \"the ♀ and young ♂ are not easily discriminated\" from \"the foregoing\", and \"The nest and eggs are indistinguishable\". The line gives the right kind of source and year.",
+   "rests_on": [
+    "diff1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a rather quiet bird. As a rule it calls only when it is courting and in the breeding season. Its calls can include squeaks, grunts and croaks, all low in volume.",
+   "key_sha256": "52e5f6d19a70ae6a28e710072424e7d6faf287d1452f423d6f39bdd5254a6031",
+   "note": "\"Relatively quiet\" and \"generally only makes […]\" are kept as \"rather quiet\" and \"as a rule\". The grounds name \"low volume squeaks […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to defend its ground against other birds that come into it, and the drakes most of all. It may come to a fight.",
+   "key_sha256": "c24e9be875aa7cd46ef22c79859356cb018978654280f185d14c4d20238a7932",
+   "note": "The grounds give \"tend to be […]\" and \"Confrontations may occur […]\". The line keeps every hedge.",
+   "rests_on": [
+    "wp:Behavior/p3/s4",
+    "wp:Behavior/p3/s5",
+    "wp:Behavior/p3/s6"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A drake often puts on a display along the edges of his territory, on land and on water alike. Such a show lasts about 6 minutes on average, and it often prompts other males to start a show of their own.",
+   "key_sha256": "f214a8037849d272ee0916f48b2a02dd0f794bc30f74f32dd0854325aba7e6b2",
+   "note": "The grounds say \"often do a […]\" and \"average about 6 minutes... often trigger other males\". The hedges are kept.",
+   "rests_on": [
+    "wp:Behavior/p3/s7",
+    "wp:Behavior/p3/s8",
+    "wp:Behavior/p3/s9"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male stays with his mate all winter and guards their territory in the breeding season. Then he goes off to moult. A pair often holds together even so, though the two are apart for long stretches of the summer, and they meet again where they spend the winter.",
+   "key_sha256": "22c5c5062ae9d962be93569faf267e66600f5c618b59c450a922341f34c9c7db",
+   "note": "The line follows \"stay with their […]... apart for long periods... over the summer\" and \"reunites at wintering areas\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "moult",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days it cannot fly while it moults: 20–40 days",
+   "key_sha256": "1ae19749f4cf1526806c3b9b9170a4c716f5f6dfde76f1bac202f3761dc25309",
+   "note": "The sentence says \"flightless for anywhere […]\". The number, unit and span match, and the name of the figure is right.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "“North America, northerly” names the north of a continent, and the map fills nothing under that name. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means",
+   "key_sha256": "b160fefe313b61843c3ae581ef728328f47f469109d4f3f2c9378452a791895e",
+   "note": "The line first says \"the map fills nothing under that name\", then says Canada and the United States (main part) are filled under it, as the legend shows; the two statements clash. The rest matches the book's \"North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\" and the line admits the fill is more land than the book means.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the United States (main part) are filled whole for the book’s “North America, northerly”, and Greenland whole for the book’s one word. That is more land than the book means: it has the bird in the continent’s north, and in winter south to a row of places in the United States. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "4ad5b528c3ecb7a65614f96bb29f32904aeac8c7d299a7925c07f77aed4f32ef",
+   "note": "The legend and the map's words show Canada, the United States (main part) and Greenland under Lives for the book's \"North America, northerly\" and \"Greenland\". The places named but not drawn (\"in winter S. to New York...\") are listed as the line says, and the line admits the fill is more land than the book means.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in the north-west of North America. There are scattered breeding places in the east of Canada and in Iceland as well.",
+   "key_sha256": "8725f1e428520001ae153983d64d64279b13ef7c1ba69fc2c543a8c26ca0693a",
+   "note": "The line follows \"primarily in northwestern […]\"; \"mainly\" keeps the hedge \"primarily\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lake Mývatn in northern Iceland is one place where it is common.",
+   "key_sha256": "b3fea24e150da4fab0a82374187a82a0b56714204850db0c6663120b16cf845f",
+   "note": "The line follows \"it is a […]\" (Iceland).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is a migratory bird. Western Europe and the south of North America see it only as a vagrant, and an extremely rare one.",
+   "key_sha256": "cc4b8691539dcf29a1e8d175b93208f16def0b6c6f8873b7a5deb71cde7124ec",
+   "note": "The grounds say \"migratory\" and \"an extremely rare […]\". The added \"only\" claims it occurs there in no other way, which the grounds do not say, and the grounds themselves have it breeding in Iceland.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three vagrants are on record from Scotland. No other records from Europe outside Iceland are accepted as wild birds.",
+   "key_sha256": "df5a77a868aed29238124ecbce664bccd944f3ca6e7f9d26dc1442938dbf094f",
+   "note": "The line follows \"three records of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the bird belongs to North America, and is rare or only casual in Europe, even in Iceland.",
+   "key_sha256": "181e8e8f99872b54d200f084e02f8657057c037b22550c14c6eb6c6d324636a8",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, as the line says. The line follows \"belongs to North America, and is rare or only casual in Europe, even in Iceland\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oil spill of 1989 that is known as the Exxon Valdez spill hit this duck hard. It did great harm to the areas where the birds winter, and their numbers there went down after the spill.",
+   "key_sha256": "bc3a5da3e4e3803c3716b98421e35efc298650106719c6a735e0ff399b528c32",
+   "note": "The line follows \"greatly affected by […]\" and \"greatly impacted the […] ... decreased after the spill\".",
+   "rests_on": [
+    "wp:1989_Exxon_Valdez_oil_spill/p1/s1",
+    "wp:1989_Exxon_Valdez_oil_spill/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ducks met the oil mainly in the mussel beds of the shallow water along the coast.",
+   "key_sha256": "e7ce494e9989b4f62c617b362b5de5a4b3ea93abc22a4dbf0de297d196ddf35e",
+   "note": "The line follows \"exposure to the […]\", and keeps \"mainly\".",
+   "rests_on": [
+    "wp:1989_Exxon_Valdez_oil_spill/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies, its wings beat so fast that they make a low whistling sound.",
+   "key_sha256": "f0b344d283c2ddd4d286d56d5cfbcc31fb4ce495eb134e2acfb1a0f3f43648ce",
+   "note": "The line follows \"During flights, the […].\"",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Iceland its name is húsönd, which means “house-duck”.",
+   "key_sha256": "aa771bb01b426f725ed6ad113fc704452564ddf196d27057caf662b78f682aa5",
+   "note": "The line follows \"In Iceland the […])\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of Brisson, to its writer “the greatest ornithologist of the last century”: he described this duck unmistakably from one specimen, yet thought it was the common golden-eye.",
+   "key_sha256": "fa3556cbca77fae54a7efe6f2e6d80f53bcb17e292e0c444c7df59aacf120ab9",
+   "note": "The ground is Coues, 1903, a book, as the line says. The line follows \"The greatest ornithologist of the last century, Brisson, described it unmistakably from a specimen ... though he thought it was the common Golden-eye\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is named in honour of Sir John Barrow.",
+   "key_sha256": "d97f3477dcb184ebd7130ac53230147c7dd2f7131a7d75e711276ca43125c1b0",
+   "note": "\"This bird was […]\" carries \"named in honour of Sir John Barrow\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it was Dr. Richardson who dedicated “the handsome bird” to Sir John Barrow, “of Arctic fame”, in 1831.",
+   "key_sha256": "d233f3a716b9f90d12c63cbffe0fa1d3553b88840aee2bdec3ff2cc49eccb2d1",
+   "note": "Coues 1903, p. 930: \"Fn. Bor.-Am. ii, 1831, p. 456, when and where Dr. Richardson dedicated the handsome bird to Sir John Barrow, of Arctic fame\". The book, the year and the quotes all match.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second half of its scientific name, islandica, means Iceland. Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1789 and named it Anas islandica.",
+   "key_sha256": "f4e4ecb8ae107ac0e9f36acf556c5dcf50637b241985127fe354315faf9e6cdf",
+   "note": "The grounds give \"The species name […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Bucephala, which it shares with the bufflehead and the common goldeneye. Spencer Baird, an American naturalist, set the genus up in 1858.",
+   "key_sha256": "d8e9c2d5d06e1be0d3cdce6c351d79f70d29d3fc5c5fe01b74591439e31519a1",
+   "note": "\"placed with the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bucephala comes from an Ancient Greek word for “bullheaded”. It points to the bulb-like shape of the bufflehead’s head.",
+   "key_sha256": "ae9bb83a9ea5892d2b202441eddcc33e80081630e17909170277d552de4ae8fd",
+   "note": "\"derived from Ancient […]\". \"Bulb-like\" is a plain rendering of \"bulbous\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book sets the bird under the short name “C. islan'dica”, explains the name as “Of Island or Iceland”, and calls it Barrow’s Golden-eye and Rocky Mountain Garrot.",
+   "key_sha256": "dad39d3fb5839aafe0faa385f91f1c866a4f9e1f1c88d7e80cf3d240f9cac449",
+   "note": "Coues 1903, p. 929: \"C. islan'dica. (Of Island or Iceland ...) Barrow's Golden-eye. Rocky Mountain Garrot.\" The abbreviated genus makes \"short name\" fair.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s span for a male lies above the average that Wikipedia gives for one.",
+   "key_sha256": "6e47d9308362cd7f830b2d8899051c2e9c5c57bc91d71b93e8d45368267ecf42",
+   "note": "The page's book span is 50.8–57.1 cm (\"♂ length 20.00–22.50\", which the page takes as inches). Wikipedia's male average is 49 cm, so the whole span lies above it. The book's words show no unit.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”, and a shrimp stands for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "f450201d256189785ef31114605177a76722530b03d5df0186b003deea407a38",
+   "note": "\"insects\" and \"crustaceans\" are both in \"They eat aquatic […]\", and the beetle was read as a beetle. But the shrimp picture is marked \"unread\": its reader wrote nothing, so it is not shown that it reads as a shrimp.",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay; breeds from the Gulf of St. Lawrence, mountains of Oregon, and in the Rocky Mts. from Colorado, N. to high latitudes”, and the map does not draw it: limits (“S. to”, “from … N. to”), told by states, a bay, a gulf and mountains: they say how far south the book has the bird in winter and where its breeding lands begin, and none is filled by itself.",
+   "key_sha256": "064ea08b5f192203ca7451c547c502b0adec379db4548a76c8b22cfc926e7b95",
+   "note": "The book's words are \"in winter S. to ...\" and \"breeds from ... N. to high latitudes\". These are limits given by states, a bay, a gulf and mountains, so leaving them unfilled is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rare or only casual in Europe”, and the map does not draw it: the book has the bird in Europe as rare or only casual, a visitor that may be no more than a straggler, and a straggler’s place is not filled.",
+   "key_sha256": "fa22d79d16b2475304b37e031b575a73b0570ded54051f69245f59c5b79fbbc2",
+   "note": "Coues says the bird \"is rare or only casual in Europe\". \"Casual\" marks a straggler, so not filling Europe is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada, the United States (main part) and Greenland are filled from a book of 1903, each whole. Iceland is marked “Breeds” for a sentence of Wikipedia’s; the book names Iceland too, but calls the bird rare or only casual even there. Europe apart from Iceland is not filled: the book says rare or only casual, and the lines below have only stray birds there, three of them in Scotland. The north-west of North America and the east of Canada, where the first line below has the bird breed, are not marked “Breeds”. Alaska is not filled: no source of this page names it for the bird.",
+   "key_sha256": "04bb6f74582087a2aa376093d17b9556b8362cf98bf57339a0e301f99c6fd688",
+   "note": "The map lists Lives: Canada, United States (main part), Greenland, and Breeds: Iceland only. The book (p. 930) says \"rare or only casual in Europe, even in Iceland\", and Wikipedia has \"three records of […]\". No ground names Alaska.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent, and the map fills nothing under that name. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ee54e0d593f531a3e57245ce16365eca91e62bf8c3bc0020ba227e748f863330",
+   "note": "Judged by the ruling of 7 Dec 2026: the book gives \"North America, northerly ... breeds from the Gulf of St. Lawrence ... N. to high latitudes\", which places the bird in Canada. The book means only part of the land, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent, and the map fills nothing under that name. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b41041983b23dfab8da34fcc4d0866af2144788de2bd42feb53e7eac60e8900e",
+   "note": "Judged by the ruling: the book has the bird \"in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\" and breeding in the \"mountains of Oregon\" and the Rocky Mountains \"from Colorado\". So it is found in the main part of the United States, though the book means only part of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Greenland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "27a4f5aafa29240f34d907ca9acb9170391818360f143a22405d8f08b3d6b035",
+   "note": "The book's range line names \"Greenland\" as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d102de507ab7f123abba9338702576de3754e3eab87431dc5ccf6f99ff8af9c8",
+   "note": "The sentence says the \"breeding habitat\" includes \"scattered locations in […]\", so the bird breeds in Iceland. The fill under \"Breeds\" is carried, though the sentence names only scattered places within the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white crescent",
+   "key_sha256": "c49b60577aed73bbd43e391741784d256b4377c6e0ecee51698b1025f491f1e3",
+   "note": "The part below speaks of \"a white crescent […]\" of adult males, and the book's \"crescentic white spot before eye\". The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "look1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "diff1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length in a 1903 book",
+   "key_sha256": "f4ecbc4491738f5ba8fe960370dc343b8c291c340024c2782c0af7ff08ebe4da",
+   "note": "The book gives \"♂ length 20.00–22.50\", a male's length, which stands as 50.8–57.1 cm. The source and year (Coues, 1903) are right.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, of a male:",
+   "key_sha256": "331d2dd14d1deacee117a2dcb3e859077e2b99683482649bcb004c2995beb5b4",
+   "note": "The book gives \"♂ ... extent 30.00 or more\", the male's spread, which stands as 76.2 cm or more. The words name the 1903 book and the male rightly.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "606fe7d396afe86af0c0203a6b42b1f7eeb4318e632bcea2440705ac8d3c72b9",
+   "note": "What stands under the title is lengths, wingspan, weights and points of appearance (bill colour, the wing bar), all drawn from the cited sentences. \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "lenm",
+    "wp:Description/p1/s3",
+    "extm",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label says only that this is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding is over, the birds travel to particular places to moult: they lose their feathers and grow new ones.",
+   "key_sha256": "21493bc08320a07ba40c3f29df6d7b3739b35df39080fbc88335655c0cb2ecf2",
+   "note": "The grounds say \"the birds migrate […] line says no more than this.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "69986ea732f56071f8ef896872d271cef7fa4999b161405784f72f1556f46af6",
+   "note": "The title stands over calls (\"relatively quiet… vocalizations during the […]\") and over territorial, display and pair behaviour. That is all behaviour and voice, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Behavior/p3/s4",
+    "wp:Behavior/p3/s5",
+    "wp:Behavior/p3/s6",
+    "wp:Behavior/p3/s7",
+    "wp:Behavior/p3/s8",
+    "wp:Behavior/p3/s9",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "“North America, northerly” names the north of a continent and no one land. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled for them, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means",
+   "key_sha256": "68350f86e008b216f7e698a80b55b81f02ac9ca99d265f2b4a792e436107c980",
+   "note": "The book reads \"North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\". The line describes this rightly as a continent's north with winter limits at places in the United States, and it names the ruling and admits that more land is filled than the book means.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is a migratory bird. In western Europe and in the south of North America it is a vagrant, and an extremely rare one.",
+   "key_sha256": "aff2871292a96fbcfa96bcf601d600e5c2682015d1a1392dea0da70150edbc34",
+   "note": "\"They are migratory\" and \"an extremely rare […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "72c988679d3b4761f6396d9fe95c62d908172521adf42fd7ed51eccb957e66fc",
+   "note": "The reader saw \"a scarab beetle\", held as a stand-in for \"insects\". \"Insects\" and \"crustaceans\" both stand in \"They eat aquatic […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Canada, the United States (main part) and Greenland are filled from a book of 1903, each whole. Iceland is marked “Breeds” for a sentence of Wikipedia’s; the book names Iceland too, but calls the bird rare or only casual even there. Europe apart from Iceland is not filled: the book says rare or only casual, and the lines below have only stray birds there, three of them in Scotland. The north-west of North America and the east of Canada, where the first line below has the bird breed, are not marked “Breeds”. Alaska is not filled: no source of this page names it for the bird.",
+   "key_sha256": "5c03c9c7c1491cc90bec5ba5e6ee5e5376084a9fb880d1476e98cef96f25bc1f",
+   "note": "Most of the note matches the map and the grounds. But \"only stray birds there, three of them in Scotland\" suggests other strays in Europe, while the grounds call the three Scottish records \"the only records […]\".",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled for them, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f1e8141089fa5d728aa055c690382fc0aad3b66a7a40d4a31a3fd493c21a7efd",
+   "note": "Under the ruling of 7 Dec 2026, \"North America, northerly\" fills Canada whole as a place where the bird is found. The book means only the north of the continent, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled for them, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "882c1340deceb78613d4556d20449ffb7fd1020ce00912fcab31f5bda7638790",
+   "note": "Under the ruling, the United States (main part) is filled whole for \"North America, northerly\". The book has the bird there (\"in winter S. to New York, Virginia…\", \"mountains of Oregon\", \"Rocky Mts. from Colorado\"), though only in part of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Canada, the United States (main part) and Greenland are filled from a book of 1903, each whole. Iceland is marked “Breeds” for a sentence of Wikipedia’s; the book names Iceland too, but calls the bird rare or only casual even there. Europe apart from Iceland is not filled: the book says rare or only casual, and the lines below have the bird there as an extremely rare vagrant: the three records accepted as wild are all from Scotland. The north-west of North America and the east of Canada, where the first line below has the bird breed, are not marked “Breeds”. Alaska is not filled: no source of this page names it for the bird.",
+   "key_sha256": "7e38ce8556267bd3817f869123e7dcbf0d394590c1f39128b7b17d62204a87a9",
+   "note": "Most of the note matches its grounds: the map fills Canada, the United States and Greenland as 'Lives' from Coues 1903 'North America, northerly', and Iceland as 'Breeds' from the Wikipedia sentence. The book says 'rare or only casual in Europe, even in Iceland', and 'three records of […]' is right. But the note says the lines below have the bird as an extremely rare vagrant in all of 'Europe apart from Iceland', while the sentence says only 'an extremely rare […]', so the note widens the area.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Canada, the United States (main part) and Greenland are filled from a book of 1903, each whole. Iceland is marked “Breeds” for a sentence of Wikipedia’s; the book names Iceland too, but calls the bird rare or only casual even there. Europe apart from Iceland is not filled: the book calls the bird rare or only casual in Europe, and in the lines below the only records from there that are accepted as wild are three vagrants in Scotland. The north-west of North America and the east of Canada, where the first line below has the bird breed, are not marked “Breeds”. Alaska is not filled: no source of this page names it for the bird.",
+   "key_sha256": "37bf969b4aea91f5655e769dae3f833914142a7f47a737886abeae3bc85f26c4",
+   "note": "The map's own words ('Lives: Canada, United States (main part), Greenland. Breeds: Iceland') match the note's account of the fills. The book's 'rare or only casual in Europe, even in Iceland' and the line 'three records of […]' carry the rest, and no ground names Alaska.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "0ea3dc1b8e95d07cb1ddb29d6a0c29077fbcece4c88bc1ffbb42d290967aed6d",
+   "note": "The picture under “insects” is a beetle and is marked as a stand-in, so the note is right to say it stands for the word. “Insects” and “crustaceans” both come from the sentence “They eat aquatic […]”; shortening “aquatic insects” to “insects” only leaves a word out.",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "“North America, northerly” names the north of a continent and no one land. The map fills Canada and the United States (main part) for it, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means",
+   "key_sha256": "86bb417c0c8662bad0d298162cb297adc904b42186fad2c752ada67d9ff2361c",
+   "note": "The book says \"North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\". The note rightly says this names part of a continent and no one land, that the book's winter limit lies in the United States, and that filling both countries whole is more land than the book means.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. The map fills Canada and the United States (main part) for it, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7777110d7b1064603fa9bc83c252d75f1676cd0be634ba2d7cfaa7b67834b693",
+   "note": "\"North America, northerly\" names part of a continent, not Canada by its name or an older or shorter name of it. The words do not name this area, so the Lives fill has no ground under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. The map fills Canada and the United States (main part) for it, each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f70078400b271593de3b6a36bd2bdaf1874ce5018772be4c0263f2becf8988b0",
+   "note": "\"North America, northerly\" is a continent with a direction, not a name of the United States. The places named in the United States stand only as a winter limit (\"in winter S. to\"), which carries no Lives fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "“North America, northerly” names the north of a continent and no one land. For such words this page’s maps do not go by a name: they fill Canada and the United States (main part), each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means",
+   "key_sha256": "99e1cfa7830f27618a10cc37c1cddc31af292fd51bf5b8df873e4e99f383a2c5",
+   "note": "The book says \"North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\". The line rightly calls this the north of a continent rather than one land, rightly says the winter limits are places in the United States, and itself admits that filling Canada and the United States whole is more land than the book means.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. For such words this page’s maps do not go by a name: they fill Canada and the United States (main part), each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4e4d68e62a49b785d86cff1f18dc9a695598824bee1779d18649c7c171eb1803",
+   "note": "\"North America, northerly\" names no area of the map's set, neither by the name Canada nor by an older or shorter name for it, so the fill does not meet the name rule. The book's breeding words (\"Gulf of St. Lawrence … N. to high latitudes\") do cover much of Canada, so it is unclear rather than plainly wrong.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. For such words this page’s maps do not go by a name: they fill Canada and the United States (main part), each whole, as far as the book has the bird there; this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30a63ce508f097b8b559a4f6412a59e27f6819ca350b029b8c17e4a5fedcb455",
+   "note": "\"North America, northerly\" is a direction-qualified part of a continent and does not name the United States. The book's US places are only winter limits (\"in winter S. to New York, Virginia…\"), so filling the main part of the United States whole under \"Lives\" holds land the book's words do not cover.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "“North America, northerly” names the north of a continent and no one land. A ruling of 7 Dec 2026 for this page’s maps fills Canada and the United States (main part) for words such as “Temperate N. Am.”; the page takes these words as of that kind and fills both, each whole, as far as the book has the bird there: this book has it in winter south to places in the United States. That is more land than the book means",
+   "key_sha256": "b5b534da5617045273e18e251e274a8b8be246502b87b925441b00c0d8d8bbcb",
+   "note": "The grounds read \"North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\". The line correctly calls this the north of a continent rather than one land, says the winter range reaches US places, and admits the fill covers more land than the book means. The ruling of 7 Dec 2026 is named by the item and not given in the grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. A ruling of 7 Dec 2026 for this page’s maps fills Canada and the United States (main part) for words such as “Temperate N. Am.”; the page takes these words as of that kind and fills both, each whole, as far as the book has the bird there: this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6b355a94924895264a3816f78b48f7eae810cd23d2e5b8f1d68ade047805b7d8",
+   "note": "Under the named ruling of 7 Dec 2026, words like \"Temperate N. Am.\" fill Canada. \"North America, northerly\" says the bird is found there, which fits \"Lives\". The book also has it breeding \"N. to high latitudes\", though that covers only part of Canada, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucephala islandica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “North America, northerly”. The legend’s word rests on: “North America, northerly” names the north of a continent and no one land. A ruling of 7 Dec 2026 for this page’s maps fills Canada and the United States (main part) for words such as “Temperate N. Am.”; the page takes these words as of that kind and fills both, each whole, as far as the book has the bird there: this book has it in winter south to places in the United States. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fdced7192343c70b6bf303e6dd4ce8d56d8e8c1d03844edf7a8486193bda8392",
+   "note": "Under the named ruling, the United States (main part) is filled. The book has the bird there: it winters \"S. to New York, Virginia, Illinois, Utah, and San Francisco Bay\" and breeds in the \"mountains of Oregon\" and the \"Rocky Mts. from Colorado\", so \"Lives\" holds. It covers only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

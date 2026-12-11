@@ -1,0 +1,769 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Loddigesia mirabilis",
+ "common": "Marvelous Spatuletail",
+ "card": {
+  "id": 2009,
+  "common": "Marvelous Spatuletail",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 111,
+   "page": "92",
+   "lines": [
+    [
+     111,
+     1
+    ],
+    [
+     111,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "92",
+     "text_layer": "Racket-tailed Humming-bird (Loddigesia mirabilis).",
+     "text": "Racket-tailed Humming-bird (Loddigesia mirabilis).",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Racket-tailed Humming-bird”, Loddigesia mirabilis: the card’s bird under the book’s English name; the words open the book’s passage on it, in the running text",
+   "scan": "https://archive.org/details/cu31924022567279/page/n111/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 111,
+   "page": "92",
+   "lines": [
+    [
+     111,
+     1
+    ],
+    [
+     111,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "92",
+     "text_layer": "It well deserves its specific name of mradilis or wonderful, for it is certainly one of the most extraordinary birds in existence.",
+     "text": "It well deserves its specific name of mirabilis or wonderful, for it is certainly one of the most extraordinary birds in existence.",
+     "differences": [
+      {
+       "text_layer": "mradilis",
+       "scan": "mirabilis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 111,
+   "page": "92",
+   "lines": [
+    [
+     111,
+     4
+    ],
+    [
+     111,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "92",
+     "text_layer": "It was first discovered at Chachapoyas in Upper Amazonia, and was described by Gould in 1847, and to conceive of the way in which the majority of the Humming-birds are restricted to a limited area, I may state that Mr. Gould offered a large sum to travellers about to visit South America, if they would bring him back",
+     "text": "It was first discovered at Chachapoyas in Upper Amazonia, and was described by Gould in 1847, and to conceive of the way in which the majority of the Humming-birds are restricted to a limited area, I may state that Mr. Gould offered a large sum to travellers about to visit South America, if they would bring him back",
+     "differences": []
+    },
+    {
+     "leaf": 111,
+     "page": "92",
+     "text_layer": "specimens of the Loddigesia, and yet up to the time of his death in 1881 he had never succeeded in obtaining an example of this rare species, which up to that time remained unique in the Loddiges collection.",
+     "text": "specimens of the Loddigesia, and yet up to the time of his death in 1881 he had never succeeded in obtaining an example of this rare species, which up to that time remained unique in the Loddiges collection.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 117,
+   "page": "98",
+   "lines": [
+    [
+     117,
+     13
+    ],
+    [
+     117,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "98",
+     "text_layer": "The adult birds in showing off their tail would sometimes give an extraordinary position to the outer tail-feathers, so that the two rackets would range themselves above the bird’s head.",
+     "text": "The adult birds in showing off their tail would sometimes give an extraordinary position to the outer tail-feathers, so that the two rackets would range themselves above the bird’s head.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 117,
+   "page": "98",
+   "lines": [
+    [
+     117,
+     32
+    ],
+    [
+     117,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "98",
+     "text_layer": "The note of the adult male is not known, but the young males and the females utter a cry ¢sz-ts¢-¢s¢/ rapidly repeated.",
+     "text": "The note of the adult male is not known, but the young males and the females utter a cry tsi-tsi-tsi! rapidly repeated.",
+     "differences": [
+      {
+       "text_layer": "¢sz-ts¢-¢s¢/",
+       "scan": "tsi-tsi-tsi!"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 118,
+   "page": "99",
+   "lines": [
+    [
+     118,
+     1
+    ],
+    [
+     118,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "99",
+     "text_layer": "In November a female was seen collecting moss for its nest, and this was the season of the manceuvres.",
+     "text": "In November a female was seen collecting moss for its nest, and this was the season of the manœuvres.",
+     "differences": [
+      {
+       "text_layer": "manceuvres",
+       "scan": "manœuvres"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 118,
+   "page": "99",
+   "lines": [
+    [
+     118,
+     3
+    ],
+    [
+     118,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "99",
+     "text_layer": "That the wonderful tail of Loddigesta mirabilis is nothing more than ornamentation, cannot be doubted, and it is equally certain that the rackets are rather a hindrance to the bird’s flight, and not an assistance, as was supposed by Gould.",
+     "text": "That the wonderful tail of Loddigesia mirabilis is nothing more than ornamentation, cannot be doubted, and it is equally certain that the rackets are rather a hindrance to the bird’s flight, and not an assistance, as was supposed by Gould.",
+     "differences": [
+      {
+       "text_layer": "Loddigesta",
+       "scan": "Loddigesia"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 111,
+   "page": "92",
+   "lines": [
+    [
+     111,
+     14
+    ],
+    [
+     111,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "92",
+     "text_layer": "In 1880, however, the celebrated Polish traveller Stolzmann revisited the town of Chachapoyas, whence the original example came from, and succeeded in rediscovering the species.",
+     "text": "In 1880, however, the celebrated Polish traveller Stolzmann revisited the town of Chachapoyas, whence the original example came from, and succeeded in rediscovering the species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits8",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 117,
+   "page": "98",
+   "lines": [
+    [
+     117,
+     25
+    ],
+    [
+     117,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "98",
+     "text_layer": "Stolzmann has seen one of these Humming-birds drinking the water of a brook, in which it had sought out a little cascade, and one can well understand that it is only in such a manner that it can assuage its thirst.",
+     "text": "Stolzmann has seen one of these Humming-birds drinking the water of a brook, in which it had sought out a little cascade, and one can well understand that it is only in such a manner that it can assuage its thirst.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 118,
+   "page": "99",
+   "lines": [
+    [
+     118,
+     7
+    ],
+    [
+     118,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "99",
+     "text_layer": "The tail is wonderfully formed, for in the females and young males ten tail-feathers are present, as in the majority of Humming-birds, but the adult male has only four. The two central ones are very tiny and scarcely visible, while the other pair are developed into wire-like plumes, with the large racket at the end; these cross each other twice.",
+     "text": "The tail is wonderfully formed, for in the females and young males ten tail-feathers are present, as in the majority of Humming-birds, but the adult male has only four. The two central ones are very tiny and scarcely visible, while the other pair are developed into wire-like plumes, with the large racket at the end; these cross each other twice.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "range1",
+     "range2",
+     "voice7",
+     "nest1",
+     "habits6",
+     "range3",
+     "habits8",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name2",
+   "leaf": 111,
+   "parts": [
+    [
+     "“It seems to",
+     "i. p. 321."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 112,
+   "parts": [
+    "of between 7000 and gooo feet above sea-level."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 112,
+   "parts": [
+    [
+     "The country is",
+     "Northern Peru."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 112,
+   "parts": [
+    [
+     "The remainder of",
+     "ancient forests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 112,
+   "parts": [
+    [
+     "The greater part",
+     "with alders."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 112,
+   "parts": [
+    [
+     "It is in these",
+     "its subsistence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 112,
+   "parts": [
+    [
+     "As this flower",
+     "its ease."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 112,
+   "parts": [
+    [
+     "It loves also",
+     "of myrtle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 112,
+   "parts": [
+    [
+     "The female is",
+     "be common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 112,
+   "parts": [
+    [
+     "Whilst some Humming-birds",
+     "performance of"
+    ],
+    {
+     "leaf": 113,
+     "p": [
+      "a song, one never",
+      "of time."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 113,
+   "parts": [
+    [
+     "The females are",
+     "its course."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 113,
+   "parts": [
+    [
+     "On arresting its",
+     "other Humming-birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 113,
+   "parts": [
+    [
+     "The two lateral",
+     "each other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 113,
+   "parts": [
+    [
+     "“The humming noise",
+     "persistent persecutor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 113,
+   "parts": [
+    [
+     "It emits a higher",
+     "shorter wings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 116,
+   "parts": [
+    [
+     "latter locality there",
+     "of shade."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 116,
+   "parts": [
+    [
+     "Two young males",
+     "to side."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 116,
+   "parts": [
+    [
+     "One can nearly",
+     "the neighbourhood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 116,
+   "parts": [
+    "On the plateau mentioned above they had a favourite thicket."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 117,
+   "parts": [
+    [
+     "Only once have",
+     "young one.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 118,
+   "parts": [
+    [
+     "Mr. O. T. Baron,",
+     "full flower."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 118,
+   "parts": [
+    [
+     "“Hardly was the",
+     "Loddigesia mirabilis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 118,
+   "parts": [
+    "I saw a beautiful Loddzgesza in the bush, too near to shoot."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 118,
+   "parts": [
+    [
+     "Immediately the male",
+     "his bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 118,
+   "parts": [
+    [
+     "The young one",
+     "extreme of its"
+    ],
+    {
+     "leaf": 119,
+     "p": [
+      "course, producing a",
+      "flapped together."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "range1",
+  "range2",
+  "voice7",
+  "nest1",
+  "habits6",
+  "range3",
+  "habits8",
+  "size3"
+ ]
+}

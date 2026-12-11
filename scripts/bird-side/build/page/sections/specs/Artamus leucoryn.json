@@ -1,0 +1,716 @@
+{
+ "bird": "Artamus leucoryn",
+ "slug": "white-breasted-woodswallow",
+ "name": "White-Breasted Woodswallow",
+ "sources": {
+  "wikipedia": "White-breasted_woodswallow",
+  "wikidata": "Q795046"
+ },
+ "why": [
+  "The article calls these birds well known for one habit, the tight huddle of a flock on a branch or a wire, so the lead is the huddle: what it is good for, how big a flock is (the page’s one ruler) and the evening roost. The page has no picture, because the packet names no figure of the book.",
+  "The book is a 1909 manual of Philippine birds whose measures carry no unit: its length stands in the book’s own words, beside what its preface says of its measurements, and its nests on a river of Mindoro and its local names stand as quotations. The map is filled from the book’s words for Australia and the Andaman Islands, and from a sentence of the article for Indonesia; the Philippines stay plain, and the line under the map says why."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The huddle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This is a sociable bird, well known for one habit: a flock huddles up tightly, usually on a branch or a power line.",
+      "on": [
+       "wp:Behaviour/p1/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Sitting packed like this helps the birds to keep warm and to save energy.",
+      "on": [
+       "wp:Behaviour/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A flock, generally",
+        "stat": {
+         "id": "flock",
+         "fig": "10–50",
+         "unit": "birds",
+         "as": "10-50 birds",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Sometimes one flock holds up to 100."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When evening comes, flocks tend to bunch up for the night’s roost.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "The longest known",
+       "stat": {
+        "id": "len",
+        "fig": "18",
+        "unit": "cm",
+        "as": "maximum known size of 18 centimetres",
+        "on": [
+         "wp:Description/p1/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "35–45",
+        "unit": "g",
+        "as": "between 35 and 45 grams",
+        "on": [
+         "wp:Description/p1/s8"
+        ],
+        "others": [
+         {
+          "id": "weight-wd",
+          "wd": "P2067"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "bk-len",
+      "say": "A 1909 manual of Philippine birds, whose preface says all its measurements are metric and speaks of millimetres, gives a grown bird’s length. Read as millimetres, it is a little more than the 18 cm above:",
+      "on": [
+       "size7",
+       "unit",
+       "H:p",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "bk-lenq",
+      "quote": "size7",
+      "from": "Length, 190 to 200.",
+      "to": "Length, 190 to 200."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head and neck are dark grey and its underparts white. The white is where its common name comes from.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its bill is stout and bluish grey, black at the tip. The tail is black and short, and the feet are grey.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female look exactly alike.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Young birds are more brownish about the head and mantle, usually with heavy streaking.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Across its vast range it is found in forests, open woodland and semi-arid plains, among grasses, shrubs, mangroves and forest clearings, often near a watercourse.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Found from sea level up to",
+       "stat": {
+        "id": "elev",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "1,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives mainly on insects, which it catches on the wing or from a perch.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it takes nectar from flowers as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also searches for food on the ground or among the treetops, though mostly it feeds on insects it catches flying.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Birds often feed together when a catch is too big for one of them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s9",
+        "from": "between 2 and 5 eggs"
+       },
+       "whose": "A normal clutch."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "15",
+        "unit": "days",
+        "as": "15 days",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow bowl made of grass, twigs and roots, with fine grass as its lining.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is placed in the fork of a tree or in a hollow stump.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-bk",
+      "say": "A 1909 manual of Philippine birds found it breeding in abundance along the Baco River, Mindoro, in April 1904, and says of the nests:",
+      "on": [
+       "nest8",
+       "nest9"
+      ]
+     },
+     "more": {
+      "id": "nest-bkq",
+      "quote": "nest9"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are tapered ovals, cream or pinkish, speckled with a darker brown.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Male and female both build the nest, sit on the eggs and feed the young.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "With its large, pointed wings it is very agile in the air, whether it flaps or glides.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It flies fast, and it is one of the few passerines able to soar.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Small as they are, these birds can be aggressive and are quite territorial. In groups they mob bigger birds, as a way of defending themselves.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "They are cooperative breeders: birds that are not the parents help to look after the young.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Australia",
+       "to": "Australia"
+      }
+     },
+     {
+      "area": "su-INA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Andaman Islands",
+       "to": "Andaman Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Papuan",
+       "to": "Papuan"
+      },
+      "why": "the book’s Papuan islands are a group of islands, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Malay Archipelago",
+       "to": "Malay Archipelago"
+      },
+      "why": "an archipelago; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest8",
+       "from": "along the Baco River, Mindoro",
+       "to": "along the Baco River, Mindoro"
+      },
+      "why": "a river; and no area of the map’s set has the name Mindoro"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the 1909 book’s words Australia is filled whole, and so are the Andaman Islands. The book’s Papuan islands and its Malay Archipelago are not drawn: no area of the map has those names.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IDN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Indonesia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia and the Andaman Islands are filled from a book of 1909, Indonesia for a sentence of Wikipedia’s. The first line below says only the north of Australia; the whole is filled. The Philippines are left plain: the one sentence of Wikipedia’s that names them tells only where a specimen came from. Nor are the places drawn that this page names from the 1909 manual of Philippine birds (the Baco River on Mindoro, Ticao, Lubang, Bohol): the map has no areas of those names.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd3",
+     "rng1",
+     "rng1b",
+     "nest-bk",
+     "nam4q"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range starts at the Andaman Islands and runs east, through Indonesia and through the north of Australia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Brisson, a French zoologist who described the bird in 1760, had examined a specimen from Manila, on Luzon in the Philippines.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is partly a migrant: in autumn southern flocks move north, and in spring they go back south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The species has an extensive range and a large, stable population, and it is recognised as common.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is the only woodswallow with no white on its tail: the tail is black all over.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its tongue is divided in two and tipped like a brush, the kind usually linked with nectar feeders. Yet it eats mainly insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Woodswallows are known to move into nests that magpie-larks have abandoned, and to use them as their own.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “woodswallow” is misleading: these birds are not close relatives of the true swallows.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Their family, the Artamidae, is also the family of the Australian magpie, the currawongs and the butcherbirds.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1771. He put it among the shrikes.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1909 manual of Philippine birds calls it the White-bellied Swallow Shrike.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The same manual sets down two local names with their places:",
+      "on": [
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam4q",
+      "quote": "name1"
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Outside the breeding season they are quite nomadic: they go after flying insects and roost in big flocks.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "the page ran long; the lead keeps the huddle, the size of a flock and the evening roost"
+  },
+  {
+   "say": "A female inviting a male to mate lifts her wings over her back in a V and trembles towards him; then she waggles her tail and quietly calls “eep”.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long, and a mating display is the hardest of the lines for a child of ten"
+  },
+  {
+   "say": "The breeding season varies with the place: usually March to May in northern areas, August to January in the south, before the wet season and during it.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long (read true in round 601); a list of months, and the sentence leaves open which season the wet one goes with"
+  },
+  {
+   "say": "The species part of its scientific name comes from two Ancient Greek words: leukos, “white”, and rhynchos, “bill”.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page ran long (read true in round 601); and the bill is bluish grey, so the line would need a word more than its sentence gives"
+  },
+  {
+   "say": "Nothing shows that its numbers are falling.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "the line beside the status already says large and stable"
+  },
+  {
+   "say": "Its genus, Artamus, holds 11 species today. Louis Pierre Vieillot set the genus up in 1816.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps the names a child meets"
+  },
+  {
+   "say": "A young bird’s chest is tinted buff, and its brownish bill has a dark tip.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the line on the young bird keeps the brown head and the streaks"
+  },
+  {
+   "say": "The 1909 manual’s own words for the range name Australia, the Papuan and Andaman Islands and the Malay Archipelago.",
+   "on": [
+    "range1"
+   ],
+   "why": "two of the names fill the map and the line under the legend names the other two; a quotation under the map would say it a third time"
+  },
+  {
+   "say": "A related bird, the great woodswallow, is a glossier black above.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "about another bird; the look has its lines"
+  },
+  {
+   "say": "Nine subspecies are recognised. Small differences in bill size, wing length, overall size and colour tell them apart.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p1/s9"
+   ],
+   "why": "needs “subspecies” explained, and the article’s list of the nine is no sentence; Its names is full"
+  },
+  {
+   "say": "The 1909 manual measured a male from Siquijor and a female from Luzon: wing, tail, bill and tarsus, in figures without a unit.",
+   "on": [
+    "size1",
+    "size2",
+    "unit"
+   ],
+   "why": "ten bare figures of two birds; the book’s length says enough, and a child cannot tell a culmen from a tarsus"
+  },
+  {
+   "say": "The 1909 manual has the grown bird slate-gray above with pure white upper tail-coverts, blackish slate from chin to chest, pure white below; bill light blue with a black tip, legs black.",
+   "on": [
+    "size6"
+   ],
+   "why": "the article’s colours stand on the face; the book’s black legs against the article’s grey feet are told in the doubts"
+  },
+  {
+   "say": "The 1909 manual says the down of a nestling is light buff.",
+   "on": [
+    "size8"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "Linnaeus rested his account on a bird that Brisson had named, in French, the shrike of Manila.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a French name of 1760 that the page would have to translate without a source"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-breasted woodswallow”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q795046, as it stood on 14 November 2026: no wingspan. McGregor, 1909, pp. 590–591: the length of the wing only (“Wing, 136”)."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The length: the article gives 18 centimetres as the greatest known size; the 1909 manual gives “Length, 190 to 200” for a grown bird, with no unit beside it, and its preface says that all its measurements are metric and that inches of copied descriptions were turned into millimetres. Read as millimetres the book’s birds are longer than the article’s longest. Both are shown, the book’s in its own words; the line over them now says that, read as millimetres, the book’s length is a little more than the 18 cm.",
+  "The weight: the article’s 35 to 45 grams stands on the face. Wikidata’s 39 gram (marked adult weight, with a paper as its source) lies inside that span and stands behind the “i” of the weight as another source. Wikidata’s “litter size” of 3.5 is no whole number and is not shown; the clutch and the days on the eggs are the article’s.",
+  "Not used from Wikidata: “endemic to: Australia” (no source, and against the article and the book alike) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The name and the white: one sentence of the article has the white underparts give the bird its common and its scientific name, another derives the species part of the scientific name from the Greek for white and for bill, and the bill is bluish grey in article and book. The page takes the common name from the first; the Greek words are among the candidates.",
+  "The legs: the article says grey feet, the 1909 manual “legs and nails black”. The article’s stands on the face; the book’s colours are among the candidates.",
+  "The book: McGregor’s manual of 1909. Its heading is cited for its English name alone (White-bellied Swallow Shrike) and is not shown as a quotation. Its line of local names is read as names with their places (Ticao, Lubang, Manila, Bohol), not as places of the bird’s range. The measured male and female (Siquijor, Luzon) are not shown.",
+  "The map, the book’s fills: “Australia” fills Australia whole (the book names no far part by itself) as “Lives”, though the article’s sentence has the bird breed in northern Australia only; the set has no area for the north. “Andaman Islands” fills the area Andaman Is. Not drawn: the book’s Papuan islands (a group of islands; the set has Papua New Guinea and two Indonesian provinces with Papua in their names, none of them the group) and the Malay Archipelago (no area of that name); the Baco River on Mindoro (a river, and an island the set does not have).",
+  "The map, the places from sentences: Indonesia is filled as “Breeds”, clause “named”, for the opening sentence, whose range runs through it. The Philippines are not filled. They were first filled as “Lives”, clause “part”, for the sentence on a specimen that came from Manila, on Luzon, the only sentence of the article that names the land; a second reader in round 601 would not pass it (the land is named in passing, as the place one specimen came from), and the fill was taken out. The book is a manual of Philippine birds, but none of its kept passages names the Philippines, and its places there (Mindoro, Siquijor, Luzon, Ticao, Lubang, Bohol) are no areas of the set. So the map shows less than the page’s lines say, and the line under the map says so. Australasia, named once in the article, is no area of the set.",
+  "The clutch: the article’s sentence gives a span for the normal clutch. A figure cannot carry the word “normal” (a second reader in round 601 doubted the bare figure), so the span stands under “Eggs in a clutch” as Wikipedia’s own words, with a small line that says it is a normal clutch.",
+  "“Passerines” stands in the line on soaring as the article’s word; the page cannot explain it from its sources.",
+  "The season: the article’s sentence on the months ends with the wet season, and it is not plain whether that is said of the south alone or of both; the line is among the candidates.",
+  "Length: 55 statements and about 925 words on the face; the map’s legend, the line under the legend and the line under the map take about 140 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

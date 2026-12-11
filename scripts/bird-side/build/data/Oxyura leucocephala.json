@@ -1,0 +1,433 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oxyura leucocephala",
+ "common": "White-Headed Duck",
+ "card": {
+  "id": 443,
+  "common": "White-Headed Duck",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 66,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Droughts and agriculture have dried up the lakes that were this endangered bird's breeding habitat.",
+  "power": "Draw 3 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     9
+    ],
+    [
+     163,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "WHITE-HEADED DUCK. Undina leucocephala, Mzhi. Anas leucocephala, Linn.",
+     "text": "WHITE-HEADED DUCK. Undina leucocephala, Mihi. Anas leucocephala, Linn.",
+     "differences": [
+      {
+       "text_layer": "Mzhi.",
+       "scan": "Mihi."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“White-headed Duck”, Undina leucocephala (Anas leucocephala, Linn.): the card’s bird under an older genus name",
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     15
+    ],
+    [
+     163,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "The contour of its form, the character of its plumage, and especially that of its graduated tail, composed of stiff elastic feathers, together with the large feet and the elevated position of the posterior lobated toe, indicate it to be exclusively aquatic in its habits; so near, in fact, does it approach the genus Hydrobates of M. Temminck, containing the Lobated Duck of New Holland, that we have no hesitation in asserting it to form the type of a closely allied genus.",
+     "text": "The contour of its form, the character of its plumage, and especially that of its graduated tail, composed of stiff elastic feathers, together with the large feet and the elevated position of the posterior lobated toe, indicate it to be exclusively aquatic in its habits; so near, in fact, does it approach the genus Hydrobates of M. Temminck, containing the Lobated Duck of New Holland, that we have no hesitation in asserting it to form the type of a closely allied genus.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     20
+    ],
+    [
+     163,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "The White-headed Duck is almost entirely restricted to the eastern countries of Europe, being very abundant in Russia, Poland, Hungary, and Austria; hence in Germany, France, and Holland it may be considered unknown.",
+     "text": "The White-headed Duck is almost entirely restricted to the eastern countries of Europe, being very abundant in Russia, Poland, Hungary, and Austria; hence in Germany, France, and Holland it may be considered unknown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     22
+    ],
+    [
+     163,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "In its native countries it chiefly inhabits large sheets of saline waters and arms of the sea; and we are informed by M. Temminck, that so exclusively aquatic are the habits of this bird that its nest is even so constructed as to float upon the water, being composed of reeds and other water-plants.",
+     "text": "In its native countries it chiefly inhabits large sheets of saline waters and arms of the sea; and we are informed by M. Temminck, that so exclusively aquatic are the habits of this bird that its nest is even so constructed as to float upon the water, being composed of reeds and other water-plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     27
+    ],
+    [
+     163,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "Its stiff elastic tail and waterproof plumage tend to support an opinion that, like the Cormorant and Darters, it swims almost entirely submersed beneath the surface, while its short concave wings and broadly webbed feet also assure us that in the power of diving it is second to none.",
+     "text": "Its stiff elastic tail and waterproof plumage tend to support an opinion that, like the Cormorant and Darters, it swims almost entirely submersed beneath the surface, while its short concave wings and broadly webbed feet also assure us that in the power of diving it is second to none.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     30
+    ],
+    [
+     163,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "Its food is said to consist of molluscous animals and fishes.",
+     "text": "Its food is said to consist of molluscous animals and fishes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     34
+    ],
+    [
+     163,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "Beak fine bluish lead colour; crown of the head black; forehead, cheeks, throat, and occiput pure white; chest, flanks, scapularies, and the whole of the upper part, of a fine reddish brown, transversely intersected with irregular zigzag lines of blackish brown; quills and tail black; under surface dull russet brown; tarsi and feet brownish; irides fine yellow.",
+     "text": "Beak fine bluish lead colour; crown of the head black; forehead, cheeks, throat, and occiput pure white; chest, flanks, scapularies, and the whole of the upper part, of a fine reddish brown, transversely intersected with irregular zigzag lines of blackish brown; quills and tail black; under surface dull russet brown; tarsi and feet brownish; irides fine yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     31
+    ],
+    [
+     163,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "The female differs from the male more in the obscurity of her markings and in the general dullness of her colouring than in any decided contrast, a circumstance in which we may again trace a resemblance to the New Holland Duck already alluded to.",
+     "text": "The female differs from the male more in the obscurity of her markings and in the general dullness of her colouring than in any decided contrast, a circumstance in which we may again trace a resemblance to the New Holland Duck already alluded to.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 163,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     163,
+     25
+    ],
+    [
+     163,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "unnumbered page",
+     "text_layer": "Although we have no account of its powers of diving, or mode of progression in its native element, we cannot for a moment doubt that it possesses every facility for making active and vigorous exertions in its congenial element.",
+     "text": "Although we have no account of its powers of diving, or mode of progression in its native element, we cannot for a moment doubt that it possesses every facility for making active and vigorous exertions in its congenial element.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "size2",
+     "food1",
+     "size3",
+     "look1",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "size2",
+  "food1",
+  "size3",
+  "look1",
+  "habits1"
+ ]
+}

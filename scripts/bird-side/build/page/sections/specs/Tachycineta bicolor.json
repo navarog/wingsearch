@@ -1,0 +1,868 @@
+{
+ "bird": "Tachycineta bicolor",
+ "slug": "tree-swallow",
+ "name": "Tree Swallow",
+ "sources": {
+  "wikipedia": "Tree_swallow",
+  "wikidata": "Q922192"
+ },
+ "why": [
+  "The article says twice what sets this swallow apart: much research has been done on it, and it moves into nest boxes willingly. So the lead is the research and the boxes, with what the boxes did to where it breeds.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and wingspan, and on the card’s nest. Where the article gives numbers the page draws them (the bird against its wings, the heights it hunts at, the days from egg to flight); the map is filled only for sentences that name a land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The much-studied swallow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A great deal of research has been done on this swallow, and it is willing to breed in nest boxes.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "For these two reasons Jason Jones, a biologist, advised that it be treated as a model organism; sometimes it is counted as one.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:lead/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It nests in holes that are already there. Such holes used to be found in forested regions only; since people build nest boxes, the bird has spread into open habitats too.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12–14",
+        "unit": "cm",
+        "as": "between about 12 and 14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "17–25.5",
+        "unit": "g",
+        "as": "approximately 17 to 25.5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wings, tip to tip",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "30–35",
+         "unit": "cm",
+         "as": "30 to 35 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "others": [
+          {
+           "id": "span-wd",
+           "wd": "P2050"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male is mostly a glossy blue-green above, with blackish wings and tail. Below, and on a patch of the cheek, he is white.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female’s colours are duller, and her forehead is sometimes brown.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird is brown above, with a grey-brown wash on its breast.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds mainly in open areas and in wooded ones, above all where water is near.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Outside the breeding season it roosts every night. Its favourite resting places are beds of reed or cane over water; it is found over land too, and on wires and trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "From roost to roost",
+       "stat": {
+        "id": "roost",
+        "fig": "100–150",
+        "unit": "km",
+        "as": "generally 100 to 150 kilometres",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s3"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are most of its food; some spiders, mollusks and fruit come on top.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p2/s2",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”. The three words are Wikipedia’s, for its food in North America."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Flies in its food, in North America",
+       "stat": {
+        "id": "flies",
+        "fig": "40",
+        "unit": "%",
+        "as": "about 40%",
+        "on": [
+         "wp:Feeding/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Hunting height",
+        "stat": {
+         "id": "high",
+         "fig": "50",
+         "unit": "m",
+         "as": "up to 50 meters",
+         "on": [
+          "wp:Feeding/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Height, feeding its chicks",
+        "other": true,
+        "stat": {
+         "id": "high-chicks",
+         "fig": "12",
+         "unit": "m",
+         "as": "up to 12 meters",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "With chicks to feed it usually goes no further than 200 m from the nest, and mostly keeps it in sight."
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "usually four to seven) pure white eggs",
+        "on": [
+         "wp:lead/p2/s5"
+        ],
+        "q": "usually"
+       },
+       "whose": "It can be as few as two or as many as eight."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The eggs are sat on for",
+        "stat": {
+         "id": "incub",
+         "fig": "11–20",
+         "unit": "days",
+         "as": "11 to 20 days",
+         "on": [
+          "wp:Breeding/p7/s2"
+         ]
+        }
+       },
+       {
+        "label": "Most hatch after",
+        "stat": {
+         "id": "incub-most",
+         "fig": "14–15",
+         "unit": "days",
+         "as": "14 to 15 days",
+         "on": [
+          "wp:Breeding/p7/s2"
+         ]
+        }
+       },
+       {
+        "label": "Chicks fledge after",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "18–22",
+         "unit": "days",
+         "as": "about 18 to 22 days",
+         "on": [
+          "wp:Breeding/p9/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The female sits on the eggs, usually from the time the last egg but one is laid."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The cup of the nest is moss, grass, water plants and pine needles, which mostly the female collects. Its lining is feathers; the male gathers most of those, in fights.",
+      "on": [
+       "wp:Breeding/p1/s17"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It usually nests in the same area as the year before. In a year only about 14% of the females, and 4% of the males, move to a new site to breed.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pure white, and translucent when they are laid. They are roughly 19 by 14 mm.",
+      "on": [
+       "wp:Breeding/p7/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents bring food to the chicks, the male less than the female: about 10 to 20 feeds an hour.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "While it breeds it is aggressive. The rest of the year it is sociable and forms flocks; sometimes a flock numbers thousands of birds.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Near the nest, mobbing is common: swallows swarm and dive at an intruder, without actually hitting it.",
+      "on": [
+       "wp:Predation/p1/s4",
+       "wp:Predation/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "They start their dives about 5 to 20 m up, and usually come to within about 0.5 to 2 m of the enemy.",
+      "on": [
+       "wp:Predation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Three parts make up its song: a chirp, a whine and a gurgle.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It hunts alone or in groups, and its flight mixes flapping with gliding. Insects are caught in flight, and sometimes picked from plants, the ground, the water or upright surfaces.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s8",
+      "from": "US"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s8",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "north-central Alaska"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s9",
+      "from": "West Indies"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "For “US” the map fills the main part of the United States, and for “West Indies” the Caribbean. That main part and Canada are filled whole, though the range stops at Canada’s tree line and, southwards, goes as far as Tennessee, Kansas, New Mexico and California. Alaska is filled whole for its north-central part.",
+    "on": [
+     "wp:lead/p1/s8",
+     "wp:lead/p1/s9",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. The main part of the United States is filled as a breeding land, and its southern coasts and the Gulf Coast, which a line below names for the winter, are not marked as winter lands. Panama and South America’s north-western coast, where that line ends the winter range, are not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in North America, in Canada and the US. Northwards its range reaches north-central Alaska and, in Canada, the tree line.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s8",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "Southwards it is found down to Tennessee in the east, Kansas in the middle, and New Mexico and California in the west. Now and then it also breeds south of that line, still in the US.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In winter it is found in the West Indies and along coasts: from the southern US by way of the Gulf Coast as far as Panama and South America’s north-western coast.",
+      "on": [
+       "wp:lead/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "On migration it often makes use of stop-over sites. In autumn it spends 57 days at them on average.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How many, by estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "20,000,000",
+        "unit": "birds",
+        "as": "about 20,000,000 individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ],
+        "q": "about"
+       },
+       "whose": "Its numbers are stable."
+      },
+      {
+       "kicker": "An average life",
+       "stat": {
+        "id": "life",
+        "fig": "2.7",
+        "unit": "years",
+        "as": "2.7 years",
+        "on": [
+         "wp:Survival/p1/s1"
+        ]
+       },
+       "whose": "The longest: 12 years."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "About 79% do not live through their first year. Cold weather is likely behind most deaths: it leaves fewer insects, and the birds starve.",
+      "on": [
+       "wp:Survival/p1/s2",
+       "wp:Survival/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It suffers when forests are cleared and when marshes shrink; with fewer marshes it has less habitat for the winter.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Two laws protect it: Canada’s Migratory Birds Convention Act and, in the US, a law of 1918 named Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Near lakes that people have turned acid, its sources of extra calcium are harder to find: mainly fish bones, clam shells, the shells of birds’ eggs and the hard cases of crayfish.",
+      "on": [
+       "wp:Feeding/p3/s10"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "To get them, the adults must go further than they usually do, now and then as far as 650 m from the nest; and near such lakes chicks can end up eating plastic.",
+      "on": [
+       "wp:Feeding/p3/s11",
+       "wp:Status/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a predator is close, the alarm call can get older chicks to crouch and beg no more.",
+      "on": [
+       "wp:Voice/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Noise made by people can get in the way: in a 2014 study, broods that had white noise played to them were not as likely to crouch or go quiet at an alarm call.",
+      "on": [
+       "wp:Voice/p2/s1",
+       "wp:Voice/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the nest, a chick nearer the entrance is more likely to get fed. So is one that begs first, or begs more often.",
+      "on": [
+       "wp:Feeding/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is white-bellied swallow: its underparts are white.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Louis Pierre Vieillot, a French ornithologist, was the first to describe it, in a book published in 1807. He called it Hirundo bicolor.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its genus today, Tachycineta, was set up by Jean Cabanis in 1850, and the bird was put into it then.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Bicolor is Latin for “two-colored”. Tachycineta, the genus name that is generally accepted, goes back to takhykinetos, “moving quickly” in Ancient Greek.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s1",
+       "wp:Taxonomy_and_etymology/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among the males that breed, as many as 8% have more than one mate.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:lead/p2/s3"
+   ],
+   "why": "the opening says about 8%, the part on breeding up to 8%; and the article’s long account of which male fathers which chick is not for a child’s page"
+  },
+  {
+   "say": "A natural nest hole is 3.4 m above the ground on average, but about 45% are lower than 2 m.",
+   "on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "left out for length: Nesting has its four tiles"
+  },
+  {
+   "say": "The way in is often 4 to 5 cm wide.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "left out for length; “often” is no hedge a figure may carry"
+  },
+  {
+   "say": "It usually defends a circle of about 4.6 m around its nest.",
+   "on": [
+    "wp:Breeding/p1/s16"
+   ],
+   "why": "left out for length; mobbing tells how it defends the nest"
+  },
+  {
+   "say": "On its way to the winter range it often follows one of three flyways.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the flyways are told by mountains and lakes, which the map cannot fill; Mexico is named only as the far end of one of them"
+  },
+  {
+   "say": "For nest sites it has to compete with starlings, house sparrows, bluebirds and house wrens.",
+   "on": [
+    "wp:Status/p1/s6"
+   ],
+   "why": "left out for length: Conservation has its four tiles"
+  },
+  {
+   "say": "From the first chick to the last, hatching takes 28 hours on average.",
+   "on": [
+    "wp:Breeding/p7/s5"
+   ],
+   "why": "left out for length; the ruler of days is enough"
+  },
+  {
+   "say": "About 88% of nests bring out at least one chick, and about 80% of chicks fledge.",
+   "on": [
+    "wp:Breeding/p7/s3",
+    "wp:Breeding/p9/s7"
+   ],
+   "why": "two shares of two different things, easy to mix up"
+  },
+  {
+   "say": "Elsewhere flies are about 90% of its food.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the sentence does not say what it sets against North America: another place, or another time of year"
+  },
+  {
+   "say": "A young female’s brown feathers likely let her look over nest sites, since a male that holds one tends to go easier on her.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "one study’s guess of 1987, and hard to say shortly for a child"
+  },
+  {
+   "say": "Snakes, crows, kestrels, owls, hawks, cats, weasels, bears and raccoons are among its enemies.",
+   "on": [
+    "wp:Predation/p1/s2",
+    "wp:Predation/p1/s3"
+   ],
+   "why": "two long lists; Behaviour tells how it meets an enemy at the nest"
+  },
+  {
+   "say": "Laying runs from the start of May to the middle of June, and comes earlier than before as the climate changes.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "left out for length; the opening and the part on breeding word the season differently"
+  },
+  {
+   "say": "After the first year, 40 to 60% die each year.",
+   "on": [
+    "wp:Survival/p1/s2"
+   ],
+   "why": "left out for length; the first year’s share is the striking one"
+  },
+  {
+   "say": "Birds exposed to mercury raised, on average, one chick fewer.",
+   "on": [
+    "wp:Status/p1/s12"
+   ],
+   "why": "one study among several on pollution; left out for length"
+  },
+  {
+   "say": "Strays sometimes turn up far away: in Greenland, in Europe, inside the Arctic Circle and in the northern Pacific.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "strays, not part of the range; left out for length, and the map’s line would have to name each land"
+  },
+  {
+   "say": "In the west the winter range begins at California and south-western Arizona; in the east, at south-eastern Virginia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the line on the winter already runs from the southern US to Panama; three more states are more than a child needs"
+  },
+  {
+   "say": "Its berries and seeds come mainly from plants of the genus Myrica, and it takes them mainly outside summer.",
+   "on": [
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "a genus name a child does not know; left out for length"
+  },
+  {
+   "say": "Any part of the song may be repeated or left out, and each can stand alone.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Iridoprocne, the other genus name, joins iris, Greek for rainbow, with Procne, a figure said to have turned into a swallow.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ],
+   "why": "a name that is no longer the bird’s; left out for length"
+  },
+  {
+   "say": "A female in her second year is brown above too, with some blue feathers; how many varies.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the opening and the description do not agree on her age (first year, second year); left out"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: the article has 30 to 35 cm; Wikidata has 0.298 m, from a study of flight speeds, a little under the article’s span. The article’s figure stands on the face, Wikidata’s behind its “i”. The card prints 38 cm, which is more than either; a page shows only the card’s nest.",
+  "The clutch: two to eight, usually four to seven, in the opening and in the part on breeding alike. The figure is read in the opening’s sentence, where the word for the eggs stands close enough to the numbers. Wikidata’s “litter size” of 5.5 is no whole number and is not shown.",
+  "The days on the eggs: the opening gives around 14 to 15, the part on breeding 11 to 20 with most eggs hatching after 14 to 15. The ruler shows the span and, as a row of its own, the days after which most hatch.",
+  "The brown female: the opening calls her a first-year female, the description a second-year female. The page follows the description, which is the fuller of the two.",
+  "Males with more than one mate: about 8% in the opening, up to 8% further down. Not shown.",
+  "Two figures of the article carry a unit that cannot be right as written: the size of the range (a length where an area is meant) and the room inside a nest hole (a length where a volume is meant). Neither is shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in two sentences, and names no year.",
+  "The map rests on sentences alone. Filled: the main part of the United States and Canada (breeds, each named outright in one sentence of the opening), Alaska (lives, a part: the sentence has the range reach its north-central part and does not say “breeds” itself), the Caribbean (winters, named: the opening has the bird winter in the West Indies). Four places.",
+  "“US” is drawn as the main part (the United States without Alaska and Hawaii) and not as the whole land, because another sentence names Alaska by itself and none names Hawaii; so the map does not paint Hawaii. The lines of the page say “main part”, as the map’s set does.",
+  "The United States is filled whole (its main part) and not in its states. The states the article names for the breeding range (Tennessee, Kansas, New Mexico, California) are named as how far south the bird is found: ends of a range, not places of their own, and each lies inside the fill. The states named for the winter (California, the south-west of Arizona, the south-east of Virginia) are where the winter range begins; they lie inside the breeding fill, and a state can carry one kind only. They keep the breeding colour. The page’s lines do not name these three states for the winter (a candidate says why); the line under the map says that the southern coasts and the Gulf Coast are not marked as winter lands. Whether the ruling on parts asks for Arizona and Virginia to be filled as winter lands in place of that is a question for the builder.",
+  "Not filled: Panama and the coast of South America (ends of the winter range that would stand apart: no sentence names a land between them and the United States); North America as a continent (one sentence has the bird breed there, but the continent would take in the winter lands and Greenland; the sentence that names the two countries is used); Greenland and Europe (strays, and no line of the page names them); Mexico (named only as where one flyway leads); Saskatchewan, Nova Scotia, New York, and Alaska and Tennessee a second time (named in passing, for studies).",
+  "The food pictures: flies, beetles and ants are the article’s words for its food in North America; each picture had been held against its word before this page, the beetle as a stand-in. The share of flies is shown for North America alone; what the article sets against it (about 90%) is not shown, because its sentence does not say of what."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s6",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,996 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This little owl is named for its voice. Its calls reminded people of the rasp of a saw as it is sharpened on a whetstone.",
+   "key_sha256": "387af179038cc5e15abc57fc78fd4e87076032ac2f484151c47e2a6db15dca82",
+   "note": "The grounds say it was known 'by the moniker […]', which carries both 'named for its voice' and the saw-on-whetstone likeness.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call itself is a whistled toot, given again and again.",
+   "key_sha256": "bef94d452c322ee17b2aeedd2310cbff3a1a5ff1922433c14d7a841e5774b0ec",
+   "note": "'makes a repeated […]' matches 'a whistled toot, given again and again'.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "carry",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far off its call has been heard, through forest: up to 300 m",
+   "key_sha256": "0c38be33e07bd932d57062acd4a3891266b78fb39295db4996b10ba92a553ece",
+   "note": "'has been heard […]': the number, unit, hedge and setting all match.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 17–22 cm",
+   "key_sha256": "0e242c464ab498eda248e9a9abde3691e75f79d78315e22ae9a9eaed9a77bb45",
+   "note": "'Adults are 17 […]' gives the same span and unit, and it is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 42–56.3 cm",
+   "key_sha256": "8efa5b39f62ac7b62ef0de35e923976a988367f6c0d246f0f9343d730c88d6a5",
+   "note": "'with a 42 […]' gives the same span, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 54–151 g",
+   "key_sha256": "fed4b5dd3f42236aa66f0b6f97eccf368c8d729f227d06acf4bce0c02f73c090",
+   "note": "'They can weigh […]' gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "robin",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An American robin: 78.5 g",
+   "key_sha256": "964a5925c05adabfbeef8a0917d89fd18fa75d3f5343ce624dffb6a040266e8b",
+   "note": "'similar in size […])' gives the robin's figure as 78.5 g.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "small1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among North America’s owls it is one of the smallest.",
+   "key_sha256": "fdc49db504970d1d9c8591d89df150100c469d07971aa39fb0008c0532d0cad4",
+   "note": "'making them one […]' is kept with its 'one of'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The round face is light and white, streaked with brown and cream; the beak is dark and the eyes are yellow. Above, the owl is reddish or brown and spotted with white; below it is pale, with areas shaded dark.",
+   "key_sha256": "ca6df041a441ffa66d3e450db6cc4f0d5ced36b465bc29e07c831d17c6f04f98",
+   "note": "'round, light, white […]' and 'upper parts are […]' are all restated faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females wear the same plumage, so they are often told apart by size. Females are the larger: on average one weighs 100 g, and a male 75 g.",
+   "key_sha256": "a0fa2561bd3866ab089bcb3f134e231fffa56f4de8edb06ef5cb8aecc1baec59",
+   "note": "'do not exhibit […]' and 'Females on average […]' match, and the hedges 'often' and 'on average' are kept.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in conifer forests across North America, and sometimes in deciduous or mixed woods.",
+   "key_sha256": "00e276443806764da251705fb92e80832a3da20d01e081a77a8b8c4c4e3b8f1c",
+   "note": "The ground says 'coniferous forests, sometimes […]'. The line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting, most choose thick conifer forest close to wetlands. In winter they prefer stands of conifers, or thickets of shrubs, near water.",
+   "key_sha256": "a3d7d8ddba443ddc0bd808706fd512522a30f3de4ea8a6e8ba6d7d36c858b204",
+   "note": "The grounds say 'Most birds nest […]' and 'Wintering birds prefer […]'. The line keeps 'most' and only leaves out the 'may also' alternatives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may be found in a dense thicket, often at the height of a person’s eyes, but also some 6.1 m up.",
+   "key_sha256": "dea25ce3cf8c90100f2810b0eae30fe3ad6ccd082543e584ae6e0fac560717d8",
+   "note": "The ground says 'can be found […]'. The line keeps 'often' and 'some', and the metric figure is the source's own.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "mammals",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals in what it ate, across ten studies: 88–100%",
+   "key_sha256": "9b927f9d18cd40a6ffabbfaafaba20d8eb399510c9cc8a958e705582a26e19dc",
+   "note": "The ground says 'reviewed ten studies […]%)'. The figure, the span and the name of the row match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "mice",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deer mice, roughly, in one Wisconsin study: 68%",
+   "key_sha256": "ce8b0b4bfcfdd982b28418da04f44e534fce311ababb61a9590c969c326a0eba",
+   "note": "The ground says 'in their Wisconsin study ... deer mice (Peromyscus […])'. The word 'roughly' carries the '~' hedge.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "voles",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voles, roughly, in that study: 16%",
+   "key_sha256": "4de40e1d346414658423198c2bb398143b8f13f164bc20ff7c9595f5e97092af",
+   "note": "The ground gives 'voles (...; ~16%)' in the same Wisconsin study. 'Roughly' and 'in that study' match it.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it catches other mammals too: shrews, squirrels, moles, bats and other kinds of mice. Small birds add to its diet.",
+   "key_sha256": "66c612cf55a59719a90ffaf2b37af099dcce576a824fcfe670cfb6a42975d62a",
+   "note": "The grounds say 'preyed on occasionally […]' and 'Also supplementing the […]'. 'Now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1",
+    "wp:Food_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes no nest hole of its own. It relies on holes that came about naturally or that other animals dug: it lays in natural hollows of trees or in woodpecker holes.",
+   "key_sha256": "06c431042ce1a8e6574a929b5912a14a5a9fe6919ca805e3f214e86d1f008726",
+   "note": "The grounds say 'do not make […]' and 'in natural tree […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. The mother sits on them and keeps watch, and the hunting falls to the father.",
+   "key_sha256": "4ff2b45f858becdcb8428e6e731f5803ed096ac9cb1df2143391a9d9dd3352a3",
+   "note": "The grounds say 'white-colored eggs' and 'The father does […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one breeding season a female can lay more than one clutch, each with a different male. Once the young of her first nest have their feathers, she leaves them in their father’s care and goes to find another male.",
+   "key_sha256": "bb50e446d9c683e54796858834cbc4e4e4bb8f66da2f660586f41a1507f1a921",
+   "note": "The grounds say 'Females can have […]' and 'Once the offspring […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts at night. From a high perch it waits, then swoops down on its prey.",
+   "key_sha256": "94e8c1f466fadf1acc92d4bcf0beac886486f515fcff952c96f8df6420236005",
+   "note": "The grounds say the birds \"wait […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two ears are set at different heights, and their openings differ in shape. A sound does not reach both ears at the same moment or with the same strength, and from that the owl can tell very exactly where its prey is. So it can hunt by hearing alone, even when it is completely dark.",
+   "key_sha256": "e057a44761b097155f55017246c85ab832e8a3d756f05cd352cf61810621409e",
+   "note": "\"Vertically asymmetrical ears […]\", \"different time and ... different intensity\", \"very precisely localize\" and \"complete darkness by […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The callers are usually males in search of a mate. So the call may be heard more often from January until the breeding season ends in early July, though the owls do call all year.",
+   "key_sha256": "c24f40b2392be6645a7f0c0b4090b218bbf97407bde2f9534b4ec36afdb7932f",
+   "note": "The line keeps \"usually\" and \"more often\", and it keeps the span from January to the end of […]\" carries \"call all year\".",
+   "rests_on": [
+    "wp:Vocalisation/p1/s3",
+    "wp:Vocalisation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "No land of the map’s set is called “Eastern N. Am.”. The map’s owner ruled on 7 Dec 2026 that Canada and the United States (main part) are filled for these words, each whole; that is more land than the book means",
+   "key_sha256": "9701cae6f40a61682e09f401f560d6bf1a67028cf5547a6fb0caa5adc8a4bd8b",
+   "note": "The book's words carry that \"Eastern N. Am.\" names no single land and that the book means less than the whole of Canada (\"N. to lat. 52° in British Am.\"). The grounds do not show the ruling of 7 Dec 2026 that the line cites, so that part cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book has the owl in the United States “from Atlantic to Pacific” and names “Eastern N. Am.”: for these words the map fills Canada and the United States (main part), each whole. That is more land than the book means: it has the owl go north only to latitude 52° in “British Am.”. Mexico is filled whole for “S. into Mexico”.",
+   "key_sha256": "d0de2340453f0b14344c6aa0a1dc8c590c292c761a145dd32148a8a44a7fed66",
+   "note": "The legend gives Canada and the United States (main part) for \"Eastern N. Am., inhabits the U. S. from Atlantic to Pacific\" and Mexico for \"S. into Mexico\". The line rightly says the book has the owl go only \"N. to lat. 52° in British Am.\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It lives over most of North America, from the boreal forest southward: in Canada’s south, in the United States for the most part, in Alaska’s south-east and south-centre, and in the central mountains of Mexico.",
+   "key_sha256": "aab2301c9d5b0746f0a3ffd8f638529d5da1ef0fad624f49fcba81ddabba7d3d",
+   "note": "The grounds say \"south of the […]\". \"From the boreal forest southward\" can be read to take in the boreal forest itself, which the grounds do not say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of these owls stay all year where they are. Others may go south when winter comes, or come down from high ground. The owl is a migrant, but one that follows no strict pattern.",
+   "key_sha256": "aa25b33e61521e918f5cf60b346767810fe2582076d0b28a8908fe6bc25dae02",
+   "note": "The grounds give \"Some are permanent […]\" and \"migratory bird without […]\". The line keeps the hedges \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These owls can breed farther north than anyone had recorded before: beyond 50° N, a study found.",
+   "key_sha256": "5db78e88e178bd97fe1abfa4cf1dd08c17bf4d55cf0f8003bcde5d7d64ec7b66",
+   "note": "The grounds say \"can breed northward […]\" and name a study by Buidin et al., which matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it go north to latitude 52° in “British Am.”.",
+   "key_sha256": "280fd546a884ce7b9c90dc7ccb100fe021d88a0e4c5580a2ddf6411141eb2a43",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which says \"goes N. to lat. 52° in British Am.\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Partners in Flight estimates that 2 million of these owls breed in the world. It rates them 8 of a possible 20 by the Continental Concern Score, which points to a bird of low conservation concern.",
+   "key_sha256": "9e5eba26f87bd43965c5e6f9db5b7708ad8cf76e1846ca847f126a5441fa28ff",
+   "note": "The grounds say Partners in Flight […] rates the species \"8 out of […]\". The line keeps \"estimates\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, their numbers have probably fallen in past decades, because habitat was lost.",
+   "key_sha256": "824ece47a7bac64b0d957fbc397b78df58158cf62dfb86515bd478c41064f541",
+   "note": "The ground says \"their general population […]\"; the line keeps \"probably\", the time span and the reason.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It readily moves into nest boxes, and these can make up for natural sites that are lost.",
+   "key_sha256": "1802e7ae6ac4e7a992fee6352d6253b13de718c7761c25739d1901ff0bd2753c",
+   "note": "The ground says nest boxes \"can be used […]\". \"Make up for\" can be read as full compensation, which is more than \"mitigate\" (lessen).",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book already tells that the bird has sometimes moved into shelters people set up for it.",
+   "key_sha256": "b4491c53291faa879ac8403e33c72460f5d2a0332d041067d8efe1051fa133ff",
+   "note": "The 1903 Coues ground says \"sometimes the bird has occupied artificial retreats set up for its accommodation\". The line keeps \"sometimes\", and the source and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shine ultraviolet light on the underside of its wing, and feathers there glow neon pink.",
+   "key_sha256": "90d228e2e0cc2d2addaee559aba6cc1b067fd6f6f3d3895da268c13469bc0fb9",
+   "note": "The ground says \"When exposed to […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On November 16, 2020, while the Christmas tree of Rockefeller Center was being put up, workers found a grown female saw-whet owl among its wrapped branches, dehydrated and hungry.",
+   "key_sha256": "abb73787b8ab179e037c7dff057e92a4f03ea18b3c92781fe1ef2c04a65249e7",
+   "note": "The grounds say \"An adult female ... found dehydrated and […]\" and \"discovered by workers\".",
+   "rests_on": [
+    "wp:Popular_culture/p1/s1",
+    "wp:Popular_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The workers had carried the spruce 274 km, from Oneonta to New York City, and she came through a road trip of three days. Named Rockefeller, or Rocky, she was nursed to full strength and released.",
+   "key_sha256": "e99da77f82dbf46228e697017d767be9904b204eb6d67a1e1146de25cec55540",
+   "note": "The grounds give \"transported the spruce […]\", \"named Rockefeller (Rocky)\" and \"nursed to […]\".",
+   "rests_on": [
+    "wp:Popular_culture/p1/s2",
+    "wp:Popular_culture/p1/s3",
+    "wp:Popular_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can even take a bird as big as a rock dove, which typically weighs about 4 times as much as the owl itself.",
+   "key_sha256": "5c62ab71813c9a0049eb38c80cc61004d3d480febb750068caa915287a004282",
+   "note": "The ground says \"larger birds, up […]\". The line keeps \"typically\" and \"about\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During his travels in the early 1800s, John James Audubon noted that people in Massachusetts already called it the saw-whet.",
+   "key_sha256": "ee97d16dd0ded6c20aa28207e827a7772818a08f1f992b0f81e0d5f5f88b76df",
+   "note": "The ground says Audubon \"noted, during […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Acadicus, the second word of its scientific name, comes from “Acadia”: that was once a colony of France, in Nova Scotia.",
+   "key_sha256": "e2e06d7ac55a25be1b4210abf5c23284ca049f89ac989c4fbe2558134663863a",
+   "note": "The ground says \"The specific epithet […].\"",
+   "rests_on": [
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Acadian Owl. Saw-whet Owl.” and gives the Latin acadica as “of Acadia”.",
+   "key_sha256": "e7a63daa84cfa00e925ba9103967384967736e257ed31a03bb4be470483e5254",
+   "note": "The 1903 Coues ground reads \"(Lat. acadica, of Acadia.) Acadian Owl. Saw-whet Owl.\", and the source and year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article sets the owl beside the American robin: the two are similar in size.",
+   "key_sha256": "050cb99c0fa065095bc160a653d1d02c7ed27e4563d94f7abc88d729974035e5",
+   "note": "The article says \"They are similar […])\", which is what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, which are Wikipedia’s words.",
+   "key_sha256": "2cb42c1407b2ca7c00c1fb14dc567c84d4e4c60e14149f3b28ec3ec11423d1a6",
+   "note": "The words are the article's (\"a strong focus […]\"). The picture is a small rodent, held as a stand-in for the word, so a rat standing for \"small mammals\" is fair.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of the prey caught, as that study counted them. Deer mice and voles were eaten most often, ahead of shrews.",
+   "key_sha256": "55e57b0eb3a375b2a2752fbc2e1196f4781e8c3619617ae5f285d89a56b914fc",
+   "note": "The article gives the Swengels' Wisconsin counts as \"~68% of captured prey\" for deer mice, ~16% for voles and ~9% for shrews. The page keeps the hedge as \"roughly\", and the order of the line matches the figures.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s9",
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “goes N. to lat. 52° in British Am.”, and the map does not draw it: a limit (“N. to”), given as a line of latitude; the map’s set has no area that ends at such a line.",
+   "key_sha256": "fb8663d67014cf3ac7bf88dd1a02548c06bb8f1b8f3fa2781e889fc23b9ff4a5",
+   "note": "\"goes N. to lat. 52° in British Am.\" is a limit given as a line of latitude. By the rule such words are not filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in regions E. of the Mississippi Valley it is most frequently found in the N. half of the U. S., but in the Rocky Mts. ranges throughout”, and the map does not draw it: parts told by a river’s valley, a half of a land and a range of mountains; no area of the map’s set has such a name; the United States, which these words name, is filled already.",
+   "key_sha256": "55bd491a088014aad1c244240208c36c0c0fd6ad687368e44aba78a841f2ae93",
+   "note": "The words mark parts by \"E. of the Mississippi Valley\", \"the N. half of the U. S.\" and \"the Rocky Mts.\". None of these is an area of the map's set, and the U. S. is already filled from the same book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada, the United States (main part) and Mexico are filled from a book of 1903, each whole. Alaska is filled whole for a sentence of Wikipedia’s that names only its south-east and south-centre. The first line below says less than the map shows: of Canada it names the south, of Mexico the central mountains, and of the United States the greater part.",
+   "key_sha256": "f344b66c3bc377d50081b144d632e672cfc68193affe84330d2c2313f5a00909",
+   "note": "The map's own words show Canada, the United States (main part), Mexico and Alaska filled whole. The Wikipedia sentence names only \"southeastern and southcentral […]\", as the note admits.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: No land of the map’s set is called “Eastern N. Am.”. The map’s owner ruled on 7 Dec 2026 that Canada and the United States (main part) are filled for these words, each whole; that is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e02e64e5619b113b8b1519c495f3ef7e00b4a11a86e6c32dcb50683551a4ea53",
+   "note": "The book says the bird is \"found in Eastern N. Am.\" and no area of the set has that name. Canada is filled whole by the ruling of 7 Dec 2026, which the line names and which I judge by.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: No land of the map’s set is called “Eastern N. Am.”. The map’s owner ruled on 7 Dec 2026 that Canada and the United States (main part) are filled for these words, each whole; that is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "52bf4a7a2971b246aaed6ff068d3b90a1bd1184ee6835bde8c6f3db2722502f8",
+   "note": "The book's words name the land itself: the bird \"inhabits the U. S. from Atlantic to Pacific\". This carries \"Lives\" for the United States (main part), and the ruling of 7 Dec 2026 agrees.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. into Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f4b75d4925fd0ef947628f5c15f4b4f75cdff2d36b657c0794a4d45eb021603f",
+   "note": "\"goes ... S. into Mexico\" says the range reaches into Mexico, so the bird is found in it. This is more than a bare limit, but it covers only part of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeastern and southcentral Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "38a57f81d3af13b1ea1a43cd96e698f0317d9a04dc7bf8deeda7e55c4860738b",
+   "note": "The sentence counts \"southeastern and southcentral Alaska\" within the bird's range, so it lives there. This is only part of Alaska; the page fills the whole land by its stated clause, and note-6 says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5998198e9794f3c13d943f5e8da5dd1c5b5427bdf85f21fa27660920ab2ae83a",
+   "note": "The sentence says only that it is \"listed as a […]\". That is a local listing, not a Red List status, and it gives no newer Red List year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2559ad0a2b09770957257b55a2b19ffcead09a2d109a0c1a3ba57f6882577e40",
+   "note": "\"8 out of […]\" and \"low conservation concern\" come from Partners in Flight, not the IUCN Red List. No other Red List status or year is stated.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for a saw",
+   "key_sha256": "4f824de72af7e6e989dc824f76af2bc3b373784cae0b281eaf3fd3b15af3a1bb",
+   "note": "The grounds say the name saw-whet likens its calls to \"the rhythmic […]\". Coues says its notes, \"being likened to filing a saw, have occasioned its name\". The title is a plain shortening of this.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s1",
+    "voice1",
+    "wp:Vocalisation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around 80 g is the average.",
+   "key_sha256": "cd87df7511920d9746fdbd99d8a6e97296fe77d38ada2492dd2891ece05f843e",
+   "note": "The sentence reads \"with an average […]\", and the hedge \"around\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A saw-whet owl",
+   "key_sha256": "71b4ad579284dd4d220c1eee98e18fa932a6af1e535a0471fbe536abcf9c867b",
+   "note": "The row names the bird itself, and the sentence gives the range \"They can weigh […]\" for this owl. The row name claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c2bd510799b1e91cf8efeb5b5213a89368ad861342875897b9ee0d66278eb878",
+   "note": "Everything under the title concerns length, wingspan, weight, plumage and size differences between the sexes, so \"Size and look\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "range1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of those mammals were rodents.",
+   "key_sha256": "e7061b18e0de3fa48c5f5e54d54dec5686f666dd7db58383b02cf6ba71aa297b",
+   "note": "The sentence reads \"with most of […]+%)\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "811d09059d516636936495cb0816126936f03453b694cd10ef14154006cd148c",
+   "note": "The sentence reads \"lay about four […]\", which is the number laid in a nest, so \"Eggs in a clutch\" claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "9d5ee41c09bfe8fd39d6714a4c85ab9575756ed118598c0999f7e99b979bafe5",
+   "note": "The grounds cite Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 638, which is a book of 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9c7c795f5507e36c0efec47fec6380e5ecf3a8cef270d214d5f4bfa25f5a358e",
+   "note": "The section stands over behaviour (hunting at night from a high perch, being shy, retiring and nocturnal, hunting by hearing) and voice (calls usually produced by […], vocalizing year round), so the title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "habitat1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Vocalisation/p1/s3",
+    "wp:Vocalisation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "“Eastern N. Am.” names no land of the map’s set. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole. That is more land than the book means",
+   "key_sha256": "cccafbe5f98b6ad6024417973d838278bb02ed4fda21e238b26ee9855d2def7c",
+   "note": "The book's words are \"the most diminutive species found in Eastern N. Am.\" The line rightly says this names no area of the map's set. It openly states the 7 Dec 2026 ruling that fills Canada and the United States whole, and admits this is more land than the book means.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives over most of North America southward of the boreal forest: in Canada’s south, in the United States for the most part, in Alaska’s south-east and south-centre, and in the central mountains of Mexico.",
+   "key_sha256": "759f76f15c44225270eba9165ca06cfa2d78d3aaea72226d15f31b43889607b5",
+   "note": "The line follows \"most of North […]\" with every hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where natural sites are lost, nest boxes can be used to ease the loss; the owl takes to them readily.",
+   "key_sha256": "a9ce573826107486458f9b032f26152b3b0a7ddf963b180bb22d7807f1320606",
+   "note": "The line restates \"Saw-whets take […]\" without adding anything.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Canada, the United States (main part) and Mexico are filled from a book of 1903, each whole. Alaska is filled whole for a sentence of Wikipedia’s that names only its south-east and south-centre. The first line below says less than the map shows: of Canada it names the south, of Mexico the central mountains, and of the United States the greater part.",
+   "key_sha256": "d187010baa4101247502f88508ae119ae9ffa6acb03bef69acc9a32550729afe",
+   "note": "The map's own words list Canada, United States (main part), Mexico and Alaska under \"Lives\", which matches the note. The book's \"S. into Mexico\" and \"inhabits the U. S.\" back the book-based fills, and the note is frank that Alaska is filled whole for \"southeastern and southcentral Alaska\" and that the range line names only parts.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: “Eastern N. Am.” names no land of the map’s set. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "736b8622ed93da1f24c9dcb5ea3439053308e259cf88062784de7961e0333083",
+   "note": "The words \"Eastern N. Am., inhabits the U. S.\" do not name Canada, but the item names the 7 Dec 2026 ruling that fills Canada for \"Eastern N. Am.\", and I judge by that ruling. The book means only eastern Canada, which is no fault under the whole-area rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: “Eastern N. Am.” names no land of the map’s set. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "84726255e7b7a3f84de1577605b44f8935e828f6f4a4a6752c73e8a4714ccfe7",
+   "note": "The book says the bird \"inhabits the U. S. from Atlantic to Pacific\", naming the area and saying the bird is found there, which carries \"Lives\"; the ruling likewise fills it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "“Eastern N. Am.” names no land of the map’s set. The book goes on to the U. S., from Atlantic to Pacific, and north into “British Am.”, an older name for Canada: Canada and the United States (main part) are filled, each whole. That is more land than the book means",
+   "key_sha256": "1f3cf58816836cdd94b3f1e2e442524c15abe1be683fa4ca4a4e134b9bb8c0eb",
+   "note": "The book does say the bird \"inhabits the U. S. from Atlantic to Pacific\". For British America it says only \"goes N. to lat. 52° in British Am.\", which is a limit (\"north to …\"), and the page's rule does not fill on a limit, so it is unclear that the words carry filling Canada. \"British Am.\" as an older name for Canada is also loose, since the term could cover more than Canada.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: “Eastern N. Am.” names no land of the map’s set. The book goes on to the U. S., from Atlantic to Pacific, and north into “British Am.”, an older name for Canada: Canada and the United States (main part) are filled, each whole. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6f03d2d2dd5d37e66f082e0518c266ff83aef27f52b70c4104c155eef61112aa",
+   "note": "The quoted words \"Eastern N. Am., inhabits the U. S. from Atlantic to Pacific\" do not name Canada or any older name for it. Elsewhere the book speaks of British America only as a limit (\"goes N. to lat. 52° in British Am.\"), which the rule does not fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: “Eastern N. Am.” names no land of the map’s set. The book goes on to the U. S., from Atlantic to Pacific, and north into “British Am.”, an older name for Canada: Canada and the United States (main part) are filled, each whole. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f776726f1677d9a5a800d03cb6226f4fe864ec3b523100d727469bc0b7eebd3b",
+   "note": "\"Inhabits the U. S. from Atlantic to Pacific\" names the United States and says the bird is found there, which carries \"Lives\" for the main part. The book may mean only part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "“Eastern N. Am.” names a part of a continent and no land of the map’s set; the book then has the owl in the U. S. from Atlantic to Pacific and north to latitude 52° in “British Am.”. For such words this page’s maps do not go by a name alone: they fill Canada and the United States (main part), each whole. That is more land than the book means",
+   "key_sha256": "54332d2ab43952151087c9eeec52fb3a7f882a0611fee65069d5f7cf256d2b6a",
+   "note": "The book says \"the most diminutive species found in Eastern N. Am., inhabits the U. S. from Atlantic to Pacific, goes N. to lat. 52° in British Am.\", and the line reports this faithfully. It also rightly says that filling both lands whole is more than the book means.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: “Eastern N. Am.” names a part of a continent and no land of the map’s set; the book then has the owl in the U. S. from Atlantic to Pacific and north to latitude 52° in “British Am.”. For such words this page’s maps do not go by a name alone: they fill Canada and the United States (main part), each whole. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b6e0acb3d448837b0b48138d41f50f2b91958b7bf984af1d45be43887fbffe5",
+   "note": "The quoted words \"Eastern N. Am., inhabits the U. S. from Atlantic to Pacific\" name no part of Canada. The only northern words, \"goes N. to lat. 52° in British Am.\", are a limit, which the page's rule does not fill, and \"British Am.\" need not mean Canada alone.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegolius acadicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am., inhabits the U. S. from Atlantic to Pacific”. The legend’s word rests on: “Eastern N. Am.” names a part of a continent and no land of the map’s set; the book then has the owl in the U. S. from Atlantic to Pacific and north to latitude 52° in “British Am.”. For such words this page’s maps do not go by a name alone: they fill Canada and the United States (main part), each whole. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f8e9ee6c8fe4cc0de84b753cc89087c2b1ae0b0c7727365230bf5d649422989",
+   "note": "\"inhabits the U. S. from Atlantic to Pacific\" names the United States and says the owl is found there, which carries \"Lives\" for the main part.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

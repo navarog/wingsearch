@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: Sp. 548. ARDEA NOVÆ-HOLLANDIÆ, in full capitals with both ligatures Æ and a hyphen, then Lath. in italics; WHITE-FRONTED HERON. in capitals and small capitals (capital W and H only).",
+   "words": "Sp. 548. ARDEA NOVÆ-HOLLANDIÆ, Lath. White-fronted Heron."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The White-fronted Heron is abundantly dispersed over every part of Tasmania, the colonies of New South Wales, South Australia, and Swan River; but I have never seen it from the north coast, and consequently infer that it is not found there."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "knee-deep and salt-marshes with hyphens; above mentioned as two words; one semicolon after it; as in the words.",
+   "words": "Low sandy beaches washed by the open ocean, arms of the sea, and the sides of rivers and lagoons, both in the interior of the country as well as near the coast, are equally tenanted by it; consequently it is one of the commonest species of the genus in all the countries above mentioned, and may frequently be seen wading knee-deep in the water of the salt-marshes in search of food, which consists of crabs, fish, and marine insects."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "The dot of the i in like is slanted and looks a little like an accent; it is a worn dot, the letter is i.",
+   "words": "Its flight is heavy and flapping like that of the other Herons, but it runs more quickly over the ground, and is continually moving about when searching for food, and never stands motionless in the water as the true Herons do; these active habits are, in fact, necessary to enable it to capture insects and crabs, upon which it mainly subsists."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The n of banks is broken in the print but reads as n. October 1838 without a comma between, as in the words.",
+   "words": "Some nests I observed in the month of October 1838, on the banks of the Derwent, were placed on the tops of the smaller gum-trees, and most of them contained newly hatched birds; Mr. Kermode informed me that it annually breeds in the neighbourhood of his estate, near the centre of Tasmania."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is of a moderate size, and is composed of sticks and leaves."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The eggs are four in number, of a pale"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "bluish green, one inch and seven-eighths long by one inch and a quarter broad."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The stomach is very capacious, and the weight of the adult bird about one pound five ounces."
+  }
+ }
+}

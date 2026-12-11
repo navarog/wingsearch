@@ -1,0 +1,27 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "317. ARDEA CANDIDISSIMA, Gm. (SNOWY EGRET.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (24·0, 9·5, 4·0) are raised points in the print, as in the words. A pencil stroke crosses the right margin beside crest of and bill; it is handwriting, not print, and hides no letter.",
+   "words": "Description.—White above and beneath; adult with a long occipital crest of decomposed feathers and dorsal plumes lengthened; lores and toes yellow; bill black, yellow at base; legs black, behind yellowish at the lower part: whole length 24·0 inches, wing 9·5, tail 4·0."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "In throughout the second o (between h and u) is broken at its right side and looks like a c (throughcut); taken as a damaged o, not certain from the letter shape alone.",
+   "words": "The Snowy Egret is common on the pampas, and throughout all the warm portions of North and South America; but does not range so far south as Ardea egretta."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is a very pretty bird in its dazzling white plumage, and is more active and social in its habits than most Herons, being usually seen in small flocks, and often associates with Ibises and other aquatic species."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "North and South America."
+  }
+ }
+}

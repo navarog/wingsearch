@@ -1,0 +1,58 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "macru'rus",
+     "picture_has": "macru′rus",
+     "class": "quotes"
+    }
+   ],
+   "note": "Letters, capital Q and both full stops agree, and the stress mark stands in the same place (after the u). Only its form differs: the print has a short slanted stroke like a prime or acute stress mark, the words have a straight upright apostrophe. Heading is in bold type.",
+   "words": "Q. macru'rus.",
+   "then": "kept: the mark after “macru” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book that the build holds; nothing was corrected (the heading has no possessive)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All figures, decimal points (on the line, not raised), short dashes between the pairs of figures, commas and semicolons agree. 'averaging' is divided at the line end. The print sets a space before each semicolon (width of spaces, not counted).",
+   "words": "Length 17.00–20.00, averaging about 18.50; extent 23.00–24.00; wing 7.50–8.00; tail about 9.00, graduated 2.50–3.50; bill 1.75."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures, decimal points on the line, dashes and semicolons agree.",
+   "words": "Length 11.50–13.50; extent 18.00–19.00; wing 5.50–6.50; tail about the same; bill 1.30."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Words, capitals, 'S.' with its full stop and all commas agree.",
+   "words": "Lower Rio Grande of Texas and S. through Mexico to Nicaragua, very abundant, swarming in towns, where conspicuous by its curious antics as well as great size and numbers."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Words, commas, the semicolon after 'water', the figures 30 and 40 and the closing full stop agree.",
+   "words": "Breeds in colonies, either in reedy marshes, when the nest is placed in the rushes over water, or anywhere about settlements in trees away from water; sometimes there are many nests in one tree, some at an altitude of 30 or 40 feet."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Agrees, with the comma after 'trash' and the closing full stop.",
+   "words": "Nests built of any trash, usually with mud."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Agrees as far as the words go. The 5 stands at the head of the second line and is followed in print by a comma, which lies after the last word given and is not compared.",
+   "words": "Eggs in April, May, and June, usually 3, often 4, rarely 5"
+  },
+  "s-2": {
+   "same": true,
+   "note": "Print is set in capitals and small capitals: large capitals F, C, B, T, G, the rest small capitals (the t of TAILED is a small capital). Read as type style this agrees with the words; hyphen and both full stops agree. The name runs over a line end after FAN-TAILED.",
+   "words": "Fan-tailed Crow Blackbird. Texas Grackle."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Figures 1.25 and 0.85 with points on the line, the multiplication sign, the semicolon, both hyphens in 'greenish- or purplish-white', the commas and the closing full stop agree.",
+   "words": "averaging 1.25 × 0.85; greenish- or purplish-white, clouded oftener over smaller end than at the other, irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints."
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "bird": "Sayornis saya",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. in Lower California and Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-region-western-canada",
+   "kind": "breeds",
+   "words": "western and south central Canada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ND",
+   "kind": "breeds",
+   "words": "North Dakota",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "breeds",
+   "words": "New Mexico",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "all-year",
+   "words": "western Colorado",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "southern California",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Western U. S.",
+   "why": "a part of a land, told by a direction; the whole land is not filled for it, because the book sets one state of that land apart: in Massachusetts the bird is only accidental",
+   "fact": "nd4"
+  },
+  {
+   "words": "British Provinces",
+   "why": "the words name no single land: they speak of provinces called British, and do not say which",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to Arctic regions in Alaska, E. to Kansas, Iowa, Wisconsin, etc.",
+   "why": "limits (“N. to”, “E. to”): the book says how far north and how far east the bird goes",
+   "fact": "nd2"
+  },
+  {
+   "words": "accidental in Massachusetts",
+   "why": "the book says it is there only by accident, not that it lives there",
+   "fact": "nd3"
+  }
+ ]
+}

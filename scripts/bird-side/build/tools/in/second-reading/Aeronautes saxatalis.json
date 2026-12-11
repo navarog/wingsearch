@@ -1,0 +1,35 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads: A. saxa(stress mark)tilis. (Lat. saxatilis, rock-inhabiting; saxum, a rock.) WHITE-THROATED ROCK SWIFT. The stress mark after 'saxa' is a slanted tick (prime) in the print; the words give it as a straight apostrophe, mark present in the same place. English name is in small capitals with large initials W, R, S, compared as type style.",
+   "words": "A. saxa'tilis. (Lat. saxatilis, rock-inhabiting; saxum, a rock.) White-throated Rock Swift."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures, the en dash in 6.50-7.00 and the baseline decimal points agree.",
+   "words": "Length 6.50–7.00; extent about 14.00; wing about the same as length; tail about 2.66, forked, soft."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "All six lines agree. A small speck stands just before 'occur' at the end of the fourth line (looks like dirt or a stray tick, raised, not a letter); not counted.",
+   "words": "Western U. S., Rocky Mts. to the Pacific, and S. in winter to Guatemala; N. to Montana and Idaho; E. to W. Texas and eastern foothills of the mountains, as the Black Hills of S. Dakota, etc.; migratory in most of its U. S. range, but resident on and near our southern border; occurs in Lower California and on some of the islands; not yet known to occur in Oregon, Washington, or anywhere N. of the U. S.; breeds in suitable places throughout its U. S. range."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Long dash after 'Swift' as in the words; 'high-flier' hyphenated in print.",
+   "words": "This is a large and beautiful Swift — a high-flier of almost incredible velocity, with a loud shrill twitter, nesting in the most inaccessible cliffs, sometimes by thousands, in May, June, and July."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The 'e' of 'nest' in 'The nest is securely' is worn and looks like 'c' ('ncst'); taken as a broken 'e', cannot be read for certain. 'indu-rated' is divided at the line end. Multiplication sign in '5 x 2' is a true cross in print.",
+   "words": "The nest is securely placed far in holes and crevices of rocks or indurated earths, usually at a great height; it is a saucer-like structure, about 5 × 2 inches, with a shallow cavity, made of various vegetable materials well glued together with saliva, and lined with feathers."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'0.87 x 0.52' with baseline points and a true multiplication cross; 'white.' begins the next line.",
+   "words": "Eggs several, in one instance 5, narrowly subelliptical, 0.87 × 0.52, white."
+  }
+ }
+}

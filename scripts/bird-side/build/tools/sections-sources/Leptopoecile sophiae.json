@@ -1,0 +1,26 @@
+{
+ "bird": "Leptopoecile sophiae",
+ "files": {
+  "sections/wikipedia/White-browed_tit-warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/White-browed_tit-warbler",
+   "fetched": "2026-12-08T00:12:34Z",
+   "bytes": 165881,
+   "sha256": "978b04c65ed707707ce73a0a88dc3652d67431816ddcfb51fd5485db2b822121",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1590939.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1590939.json",
+   "fetched": "2026-12-05T05:28:51Z",
+   "bytes": 122853,
+   "sha256": "8cd2792fd91f804d8585445998b7980ed63d151cf47245b4483597c1bc6131c2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1590939.html": {
+   "url": "https://www.wikidata.org/wiki/Q1590939",
+   "fetched": "2026-12-08T00:12:44Z",
+   "bytes": 435369,
+   "sha256": "2f2b5cbad61a9f22365ef1875804da3a01251830308e8f5f0efa322bb20a103e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "bird": "Lophophorus impejanus",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "The native habitat of this fine bird is the hilly regions of Upper India generally",
+   "fact": "map1"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-XZ",
+   "kind": "lives",
+   "words": "southern Tibet",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "Bhutan",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-JK",
+   "kind": "lives",
+   "words": "Jammu and Kashmir",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-AR",
+   "kind": "lives",
+   "words": "Arunachal Pradesh",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "chiefly in those portions of the Himalayas which range between seven and ten thousand feet above the level of the sea",
+   "why": "a range of mountains and a span of heights, not the name of a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "should not, like the Common Pheasant, have long since been naturalized in Europe",
+   "why": "the book says here that the bird has not been naturalized in Europe",
+   "fact": "nd2"
+  },
+  {
+   "words": "brought many living examples of both sexes to England",
+   "why": "living birds were carried there and kept in a collection of birds and in an aviary; the book does not give England as a home of the bird in the wild",
+   "fact": "nd3"
+  }
+ ]
+}

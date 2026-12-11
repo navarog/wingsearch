@@ -1,0 +1,26 @@
+{
+ "bird": "Grus grus",
+ "files": {
+  "sections/wikipedia/Common_crane.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_crane",
+   "fetched": "2026-12-07T20:04:11Z",
+   "bytes": 418921,
+   "sha256": "af65c273b76df8d71c7bf7ba8991be6a247b806c0e2947d44d9baaa92614aa8b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q4764.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4764.json",
+   "fetched": "2026-12-05T05:43:42Z",
+   "bytes": 221194,
+   "sha256": "1607d8f8d3b2541f1764b0d8619da9bdd900db2a3ce2c4c9c3bb28c1db289133",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q4764.html": {
+   "url": "https://www.wikidata.org/wiki/Q4764",
+   "fetched": "2026-12-07T20:04:16Z",
+   "bytes": 790472,
+   "sha256": "d29f1a85440ab4bc127a2f3b97f31addea8ddb471bbb60835cd773ad1a514872",
+   "licence": "CC0 1.0"
+  }
+ }
+}

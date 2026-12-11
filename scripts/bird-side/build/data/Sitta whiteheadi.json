@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sitta whiteheadi",
+ "common": "Corsican Nuthatch",
+ "card": {
+  "id": 96,
+  "common": "Corsican Nuthatch",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 21,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "This vulnerable species is found only on the island of Corsica, where it feeds on pine seeds.",
+  "power": "Draw 1 new bonus card. Then gain 1 [die] from the birdfeeder.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Sitta whiteheadi.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 14,
+  "read_by_a_person": "No account of this bird stands on the leaves the look names. The headings “The Nuthatch” in Saunders’s Manual (leaf 255) and in Gould’s Birds of Great Britain (volume 1, leaf 75; volume 2, leaf 95) and the lines of Gould’s Birds of Europe (volume 3, leaves 350 to 354) are of the Eurasian Nuthatch and other nuthatches, not of the bird of Corsica. Sharpe’s Wonders of the Bird World (1921), leaf 373 (p. 354), names “Sitta whiteheadi of Corsica” once, in a list of the birds of a region."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

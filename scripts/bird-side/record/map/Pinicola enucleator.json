@@ -1,0 +1,96 @@
+{
+ "bird": "Pinicola enucleator",
+ "fills": [
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "the bird is plentiful in Northern Russia",
+   "fact": "map1",
+   "why": "The book names “Northern Russia” and then Siberia, so its Russia is the part that lies in Europe: Russia in Europe is filled. It is filled whole, which is more land than the book’s “Northern Russia”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "across Siberia to Kamchatka",
+   "fact": "map2"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "winters",
+   "words": "To Denmark the Pine-Grosbeak is only a rare winter-visitor",
+   "fact": "map3",
+   "why": "The book calls the bird a rare winter-visitor to Denmark. Rare is not a straggler, so the land is filled; and the visits fall in winter, so it is listed under “Winters”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-USK",
+   "kind": "lives",
+   "words": "Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "western mountains of the United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Canada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Fennoscandia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Fennoscandia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "Fennoscandia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "at the utmost a very rare visitor to the British Islands",
+   "why": "the book allows the bird there as a very rare visitor at the most: a stray guest, and a land of strays is not filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "its occurrences, even in the suitable conifer woods of North-eastern Germany, Silesia, and Poland, are irregular",
+   "why": "the book says the bird turns up in those lands only irregularly; it tells of no home and of no season there",
+   "fact": "nd2"
+  },
+  {
+   "words": "as at Pulmak in Lapland",
+   "why": "the book names one place there, Pulmak, and Lapland is not filled under that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "as a straggler it has also been obtained in the Kuril islands, to the north of Japan",
+   "why": "the book calls the bird a straggler there, and names Japan only to say where the islands lie",
+   "fact": "nd4"
+  },
+  {
+   "words": "migrating southward in winter to California, Colorado and the northern portions of the Eastern States",
+   "why": "a limit (“southward … to”): the words say how far south the bird comes in winter",
+   "fact": "nd5"
+  }
+ ]
+}

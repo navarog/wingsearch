@@ -1,0 +1,1052 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird has a crest shaped like a fan, and the crest can be raised.",
+   "key_sha256": "23a7b586956fce6fd18817d3de7bc8ed2a28dd1b4a17ed32336a43eaa874c3cc",
+   "note": "\"It has an […]\": the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies O. c. coronatus the female’s crest is orange or yellow; the male’s is red, tipped with blue.",
+   "key_sha256": "388101e793f286cd16ec6d3d6a72e88b9feae66322c97302ec751a0189ef82b0",
+   "note": "\"In the nominate […]\": the colours and the subspecies match.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apart from the crest’s colour, the plumage of male and female is alike.",
+   "key_sha256": "4d6b9970e3d0e56c90889a716746fab693239232ac614e3341d3bb0dd708c67f",
+   "note": "\"The sexes' plumages […]\", after the crest colours: the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird itself is usually quiet and not easily noticed.",
+   "key_sha256": "6a2d7759a6c73fbfc73b60cd9aa109e918212bc73a0bd8b7c8b3d7b64291fb6d",
+   "note": "\"usually inconspicuous and quiet\": the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 12.5–18 cm",
+   "key_sha256": "8277dd6c4df72ce1fc48333a155969e0c8ec6c1fbe7994990c04346daf4d3354",
+   "note": "\"approximately 12.5 to […] ... long\": the span and unit match, and \"about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 9.7–21 g",
+   "key_sha256": "50f6755153eb61df5f0a92754abc44a861f67894ab89834cc5e9ffdf72975d37",
+   "note": "\"weighs 9.7 to […]\": the number and unit match. The sentence's \"approximately\" stands with the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Above it is dark brown, with narrow bars of black and buff on the lower back. The tail and the rump are cinnamon-rufous, and the tail turns browner near its end.",
+   "key_sha256": "06f3fdd5ece03bc1d32e43660220097098f72e73f7203b9a33c312c8cb0b9379",
+   "note": "The grounds say \"Their upperparts...\" and \"Their rump and tail...\", but do not show who \"their\" is; it may be one subspecies (likely the nominate) rather than the whole bird. The details otherwise match.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Underneath, the throat is whitish and the belly a plain warm buff; the breast is warm buff too, crossed by narrow black bars.",
+   "key_sha256": "a5e08f54f1572d071a35006ec3aae48670c79b220e5cfab973c0d735d20ae44b",
+   "note": "\"Their throat is […]\": the details match, but the grounds do not show whom \"their\" means, perhaps one subspecies only.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest of the subspecies is O. c. mexicanus.",
+   "key_sha256": "5e2375cc681fb42e37df4e817d9918d9974c9aaf38aa53608b8e84a078a97608",
+   "note": "\"O. c. mexicanus […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "O. c. occidentalis is mostly a bright buffy brown. Its tail is pale tawny, and its breast has no markings.",
+   "key_sha256": "673c76cfe1f22f0194d78ba4e72b619d1406375fc409038d817d25f4a38068d9",
+   "note": "\"It is mostly […]\", where \"It\" is occidentalis: the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forest in humid lowlands: in second growth as well as in primary evergreen forest.",
+   "key_sha256": "bdefe372c68a9600f0c26d930cafa34e9f99ac97b05209f8b5708dc6c0e5a2ca",
+   "note": "Matches 'inhabits humid lowlands […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within the forest it belongs to the lower levels and the middle storey. Often it is found along streams, and in várzea forest, which floods with the seasons.",
+   "key_sha256": "71fe5fe12d073099fce3eba82f21034a26ab70d996eb4bfc1099f6da423f1dbd",
+   "note": "Matches 'a bird of […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "high-ca",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia, and much of Central America: up to: 1,200 m",
+   "key_sha256": "c83339c5221b696874e20407d6645890632af4dbe34377be597482ed55dea668",
+   "note": "Matches 'from sea level […]'. The Costa Rica exception is left out, but 'much of' covers it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "high-bra",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil: below: 1,000 m",
+   "key_sha256": "27ef7d968032d1114edd30429e87e218df0a12cfdbcd7b694b7f7612ccd2f4b6",
+   "note": "Matches 'In Brazil it […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "high-ecw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Ecuador: below […]",
+   "key_sha256": "888ea901979a92cb29514a171457a7826a2f3098ba51b890b900db2267e4adf3",
+   "note": "Matches 'in western Ecuador […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "high-ece",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastern Ecuador: below […]",
+   "key_sha256": "65d221f54f85b40400abeee08ad12ee1d0e61e2eac7d9fa01dc98c9ff28f6d0f",
+   "note": "Matches 'in eastern Ecuador […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects.",
+   "key_sha256": "eb0b4914c5816211d743b924a1c1ff440b3a0b9d5931bd87eb32ddedfcd90ea4",
+   "note": "Plain wording of 'is insectivorous'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for food alone, less often as a pair. Now and then it joins flocks in which several species feed together.",
+   "key_sha256": "00d3442104487ea7468896c08bceda6e6e6f93b717b6b4db46205ff4f4e5bced",
+   "note": "Matches 'typically forages singly […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch prey it flies out from a perch and takes it in the air, or off leaves and branches. Then it returns and eats it on the perch.",
+   "key_sha256": "759b52849d4768a805873a267c1515bc1b7891027e04bf991efcbbcbebb5ca6e",
+   "note": "Matches 'sallies from a […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "for-low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most subspecies, at most: about 3 m",
+   "key_sha256": "45f02eba6fa59ad34c331e294e4e08321c49d2f5d0ee0616be3dd709dded2669",
+   "note": "Matches 'Most subspecies forage low … up to about […] above the ground'. The hedges 'most' and 'about' are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "for-high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "O. c. occidentalis, often: up to 15 m",
+   "key_sha256": "490db7edc65f6047b926223e4e292827288a6e0f4bae39d11a4558a5dd24a747",
+   "note": "The source says O. c. occidentalis […]\". The line keeps \"often\", the subspecies and the figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "b8478f75e3281c96d88ffc69cf8c9777d63441d8836487947636afea7560929c",
+   "note": "The source says \"The clutch is […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is narrow and long. It hangs from a vine or a branch, usually over water.",
+   "key_sha256": "88c948bdb712d2c5d1db6af7cbeed09677ecf978c5811d8d793759f365a928d6",
+   "note": "The source says the nest is \"long […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. She alone also broods the chicks and feeds them.",
+   "key_sha256": "cd4ff73302ec1e0d2a118a2cee7b8877c2cace759c146a5c4dd908d3218274db",
+   "note": "The source says \"only the female […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At what time of year it breeds has not been made out.",
+   "key_sha256": "19547b9fcef990bd54d22fac28ce74e6b3d1aab3c2a32019797333a52c6c07c8",
+   "note": "The source says the \"breeding season has […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The songs are not the same in all subspecies.",
+   "key_sha256": "4cf5f67e890f3333db2b4ab0e3491f85e18f078eda8d845014b221ca78b0f759",
+   "note": "The source says \"Its songs differ […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico, O. c. mexicanus sings whistles that sound plaintive, usually 5 to 8 of them in a row, descending and slowing down.",
+   "key_sha256": "fced9fc18eea0faa89dc237cdc4623eebbbc482be2dfce97979a917118c771eb",
+   "note": "The source describes the song of […] as \"a descending, slowing […]\". The line keeps \"usually\" and the span.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "O. c. castelnaui and O. c. coronatus sing long, tuneful whistles in a row: a loud opening note on a flat pitch, then lower, mellow whistles of two syllables each.",
+   "key_sha256": "6fd3e6bae1c5a16833f87a329898f65b3bce7c2341ef756705e5b97fcf3c703a",
+   "note": "The source gives \"a series of […]\" for coronatus and castelnaui. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every land is filled whole. Colombia’s sentence has the words “much of” before its name, and Ecuador’s names the east and the west of that land. “Central America”, of which the sentence says “most of”, is drawn as seven lands: Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.",
+   "key_sha256": "21669198390a82fd8cb625c9b202353110c888d67520c2f3e8507a44bf168ef3",
+   "note": "The sentences read \"most of Central America\", \"much of Central […]\", and \"eastern Ecuador ... western Ecuador\". The legend shows every land filled whole, with Central America drawn as the seven lands named.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from Mexico south over most of Central America. In South America it lives in every country of the mainland but four: Uruguay, Paraguay, Chile and Argentina.",
+   "key_sha256": "6161e2944d85ed904c4175034ad842a92061b68565da009001f07b04e92d1eea",
+   "note": "The source says \"found in Mexico […]\". The line names the same four countries.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range it seems to stay the whole year.",
+   "key_sha256": "b1fa6019bb83dc06576a47916ffd9a2260ba7f41046a6f85dcdc14302165f233",
+   "note": "\"appears to be […]\": the hedge \"appears\" is kept as \"seems\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In south-western Ecuador and on Mexico’s Yucatán Peninsula, some movements with the seasons have been noted.",
+   "key_sha256": "cf06b66fdf751873307dd719db6d0389bb26fba6c5d3e0f8b79c190b3eb360aa",
+   "note": "\"Some seasonal movements […]\": the places and \"some\" are kept.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN follows a handbook that splits the Atlantic royal flycatcher and the tropical one into four species. So it has judged the northern, the Amazonian and the Pacific royal flycatcher each by itself: the first two are of least concern, the Pacific is assessed as vulnerable.",
+   "key_sha256": "81b30b177dfd86358d367adb6b9b9ab96e2f9c81f7a0b137951791f1377d62a9",
+   "note": "HBW \"treats the […] three. The statuses (Least Concern, Least Concern, Vulnerable) match.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s5",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern royal flycatcher’s range is very large. How many of them there are is not known; the number is thought to be going down. Nothing has been found that threatens it right now.",
+   "key_sha256": "4a94c4c9008adb0b3328b7ef760f1c1152efa71faf14cc2b3c77882a83d5032c",
+   "note": "\"very large range […]\": each part is matched, with the hedges kept.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Amazonian royal flycatcher’s range is extremely large. Its numbers are estimated at 500,000 mature birds or more, and they are thought to be falling. Here too, nothing has been found that threatens it right now.",
+   "key_sha256": "b2ca0adebe524b8dec02ec2ba5444eaaf65eed2de4c7d4da3c8ed9b1617fecfb",
+   "note": "\"extremely large range […]\" and \"No immediate threats\": \"500,000 or more\" equals \"at least\".",
+   "rests_on": [
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Pacific royal flycatcher has a limited range. Estimates of its numbers run from 2,500 to 10,000 mature birds, and the numbers are thought to be falling.",
+   "key_sha256": "94801dab1dd0469ea12d192bc8d27e7dcc9206eaf115bd620c685ac74f369cfd",
+   "note": "\"limited range and […]\": the span and hedges match.",
+   "rests_on": [
+    "wp:Status/p1/s8",
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main threat: forest is cleared to make room for more housing, for farming and for ranching.",
+   "key_sha256": "09fcb2e68507c20bb64f6936cefa1015e1e988cee55c3062a12ed5a7d45ed77a",
+   "note": "\"The principal threat […]\": \"Its\" refers to the Pacific royal flycatcher, as in the preceding line and the grounds.",
+   "rests_on": [
+    "wp:Status/p1/s8",
+    "wp:Status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the whole this is a rather uncommon bird, and O. c. occidentalis is held to be scarce to rare.",
+   "key_sha256": "0a224e58007431cc8eb767ffc3287fb9874a468ad392914cebc69151456bd767",
+   "note": "\"overall rather uncommon […]\": the line matches, with \"considered\" kept as \"held to be\".",
+   "rests_on": [
+    "wp:Status/p1/s11"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The zoologist who described it in 1776 went by a hand-coloured picture that François-Nicolas Martinet had engraved. It showed the bird under the name “Tyran hupé de Cayenne”.",
+   "key_sha256": "d7bce713244c770e4fe323297107e4779a32316e5f7907265360d492b8867102",
+   "note": "\"formally described in […]\" and \"based his account […]\": these carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its classification is still unsettled. The American Ornithological Society’s committees count the Atlantic royal flycatcher and the tropical one as a single species, the royal flycatcher; a handbook of BirdLife International treats the two as four species.",
+   "key_sha256": "f8f3990659f51b52fdba012277514bfdccca33e117258be7ff0df2d0bda79466",
+   "note": "\"taxonomy remains unsettled\". The AOS committees \"combine the tropical […]\", and HBW (BirdLife International) \"treats ... as four species\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, O. c. occidentalis, has a song that was seldom recorded and that nobody has described.",
+   "key_sha256": "c2e9a23bb846e4f3005457fd077a12f2debf7fba2a1e522f8f1fc69394d0c7b8",
+   "note": "The grounds say 'The song of […].' The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s6"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Philipp Statius Müller, a German zoologist, described it formally in 1776. The name he gave it was Muscicapa coronata.",
+   "key_sha256": "b9e507d6deee24f6248e3cc3567b8ce80c13105f2c91fe56762cd9fd6fa514bd",
+   "note": "The grounds say 'formally described in […].' Every part of the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coronatus is Latin and means “crowned”.",
+   "key_sha256": "a8a61b1c7a1b6e7666f2f43a3431661ba41aafdd77605de539bfff1afe9579bd",
+   "note": "The grounds say 'from Latin coronatus […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in the genus Onychorhynchus, together with the Atlantic royal flycatcher. Gotthelf Fischer von Waldheim, a German naturalist, introduced that genus in 1810.",
+   "key_sha256": "93286079d8c4d0dd46ab74ec98da45ad5dca5e176632184a4150d14fed08a796",
+   "note": "The grounds say 'now placed together […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most systems of classification put it in the family Onychorhynchidae.",
+   "key_sha256": "077e1cc190f4b608fcbdaaa35ef1d821a1399b0ae3756d40ef1d12ce334ff333",
+   "note": "The grounds say 'most taxonomic systems […]'. The line keeps the hedge 'most'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Subspecies: 5 subspecies",
+   "key_sha256": "26597530d49848efe150f8193b758f9ae10551176c62e6f21890e82daec0d38f",
+   "note": "The grounds say 'The IOC and […]'. The figure drops 'IOC and Clements' and states five subspecies flatly, which can be read as more than the grounds carry.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times O. c. occidentalis has been counted as a species of its own, and so has O. c. mexicanus.",
+   "key_sha256": "a48415f69cc735ff5ad029a4dc4cadf9ed414b4f9d1e1d6b04b95dcb7c035d78",
+   "note": "The grounds say 'have sometimes been […]'. 'At times' keeps the hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Tropical royal flycatcher”, the revision of 6 October 2025: no sentence, list, caption or box gives one. Wikidata, item Q81901857, as it stood on 6 September 2026: no wingspan.",
+   "key_sha256": "96dc2fffcb009a149b5202c7aa9c47dc26b9476d4a8b8c08cde94996c468077a",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata file holds only P141, so no P2050 (wingspan) is stated."
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high above the sea the bird lives, land by land. The top bar starts at sea level; in Costa Rica the bird does not go as high as that bar.",
+   "key_sha256": "e3b4d875fec537ec535344b2789d1d4afe2ff6300e7e03b8f607b2d4d550f4fd",
+   "note": "The grounds say 'from sea level […]'. The bar starts at sea level, and Costa Rica is said to fall short of the 1,200 m bar, which reads 'lower' as the plain sense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far above the ground the bird looks for food.",
+   "key_sha256": "fa182ea2c05be4c84c891b82d684641c4a0f97a187ae38872e840acbf925dfcd",
+   "note": "The grounds say 'forage low in […]'. The note describes these two bars without adding anything.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of South America only Colombia, Ecuador and Brazil are filled, each named in a sentence. The first line below says more, every country of that mainland but four; the others are left plain. The Yucatán Peninsula of the second line has no fill of its own: it is a part of Mexico, which is filled whole.",
+   "key_sha256": "7d7f31f5bba425f8793ccc633c637274f4edfe03dab2b36fbba9c63d7d80f5d2",
+   "note": "The map's 'Lives' list matches the note: of South America only Colombia, Brazil and Ecuador are filled, each named in a sentence. The 'every mainland South […]' line is left unfilled, and the Yucatán sits inside Mexico, which is filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "308d0995ce027d8bdccc4cc45fb740a13b446311ef009d1cc67325e198fcd227",
+   "note": "'It is found […]' names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3b3bbabc8016d4d8100bd0dca001de483b52b1359a09db0defb9c57fa04f6708",
+   "note": "The sentence says only 'south through most […]': it names none of the seven countries. 'Most' means not all of the region, so filling every one of the seven claims more than the grounds carry.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "317272963979886108c842cd04d6ecdde6d8f56a42f125e2f4e3eb68250f6aa0",
+   "note": "'In elevation it […]' says the bird is present in Colombia. Under the rule, a part fills the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4441a741bf5f5c5388d3c42dfc2c49db3f6e8c8ea164dba26c8249f6c449966a",
+   "note": "'In Brazil it […]' says the bird is found in Brazil, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "300f2ab296140f330567a77ab22b307895cef926b5b319edc8ec0621f87c5f82",
+   "note": "'in eastern Ecuador […]' names parts of Ecuador where it occurs. Under the rule, a part fills the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fan-shaped crest",
+   "key_sha256": "11bf5480f629fbbb1f6b8011cb8f236bf83f2e0b361533973538404169f26d0c",
+   "note": "'It has an […]' carries the title. The lines under it are about the crest, plus the bird being 'usually inconspicuous and quiet'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "964c0a5978eddb5430dbb99d29c819bf2bc173d0ddfa43177aa4c7eee11ba878",
+   "note": "'approximately 12.5 to […] ... long' is a length, and the row's figure keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4dc3195c7fa5dd420dd05f7d4fcb99098fbd4672213d0623fd902be381545ff1",
+   "note": "What stands under the title is length, weight and plumage ('upperparts are dark brown...', 'mexicanus is the […]'), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "'The game card: nest: wild.' is what the card prints after the words 'nest'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its calls, in Wikipedia’s words",
+   "key_sha256": "999032bb265a29afa7cbb957a222f31c7f44dde0d640b5562e07b42a03968fbd",
+   "note": "The article lists several calls, among them \"a loud, mellow […]\", so calling it \"one of its calls\" in Wikipedia's words is carried.",
+   "rests_on": [
+    "wp:Vocalization/p1/s7"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "85210fcb4658a4c263f1d984044b1684546337d207fddd99eb30beac71701dae",
+   "note": "Everything under the title is the bird's calls and its songs by subspecies (\"The species' calls include…\", \"Its songs differ […]\"), so \"Its voice\" claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s7",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "As recognized by the IOC and by Clements.",
+   "key_sha256": "383e21e5fd2e01d1c6371192ffaa2db84d06f479ca3d22b4ae5357032ad59515",
+   "note": "\"The IOC and […]\" carries the figure \"5 subspecies\" as recognized by both.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Grown birds are dark brown above, with narrow bars of black and buff on the lower back. The tail and the rump are cinnamon-rufous, and the tail turns browner near its end.",
+   "key_sha256": "3e304dcfed4d06099b3171c69c51e2f00dd7cf1632ae2cd77c973b626ccdce57",
+   "note": "Matches \"upperparts are dark […]\" and \"rump and tail […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Underneath, a grown bird’s throat is whitish and its belly a plain warm buff; the breast is warm buff too, crossed by narrow black bars.",
+   "key_sha256": "e70cd3ffaebc9eceae6927461110ea3e321715ae9dddb2f656580e25361a5fcf",
+   "note": "Matches \"throat is whitish […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every land is filled whole. Colombia’s sentence has the words “much of” before its name, and Ecuador’s names the east and the west of that land. Costa Rica is named only for the height the bird reaches there.",
+   "key_sha256": "a9892127f9ff2d6ed9a4e3ab6af62c0f91c3d57652c123c6949e42e637c019f6",
+   "note": "The legend lists every land as filled. The grounds show \"in much of […]\", \"eastern Ecuador\" and \"western Ecuador\", and \"though lower in […]\", which speaks only of elevation.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Subspecies recognized by the IOC and by Clements: 5 subspecies",
+   "key_sha256": "52dcad37f99a44f03ed5c97c795e89dbf17d778c789a6b81afbd0bc490471bfa",
+   "note": "\"The IOC and […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The map shows less than the first line below. Of Central America, of which that line says “most”, only Costa Rica is filled. Of South America only Colombia, Ecuador and Brazil are filled, though the line has the bird in every country of the mainland but four. The Yucatán Peninsula of the second line has no fill of its own: it is a part of Mexico, which is filled whole.",
+   "key_sha256": "ca7cb86e4d534511825ea20f9c923880ba0fa9829ea7c008c420c8afebf59366",
+   "note": "The map fills only Mexico, Costa Rica, Colombia, Brazil and Ecuador, against \"most of Central […]\" four. The Yucatán is called \"Mexico's Yucatán Peninsula\", and Mexico is filled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21472f214fcf864a3857891400a74afa9776f60e739ade8fee94ddb0f82a2fa1",
+   "note": "\"though lower in […]\" speaks of elevation only. The bird's presence there is implied rather than stated, so the land may be named only in passing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8cf29bcf56fda809a313a8833f7c2d36013f8aa95287025d2ed467b0392a973f",
+   "note": "Under the title stand the length (\"approximately 12.5 to […]\"), the weight, the plumage and subspecies size and look, all of which fit \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Every land is filled whole. Colombia’s sentence has the words “much of” before its name, and Ecuador’s names the east and the west of that land.",
+   "key_sha256": "da27b34b15087bd3415ce88a00b8eb881f44d68d5ab1752ec8d8309db2696021",
+   "note": "The map lists Lives for Mexico, Colombia, Brazil and Ecuador with no part of a land marked. The sentence reads \"in much of […]\", so \"much of\" stands before the words that hold Colombia's name. The Ecuador sentence names \"eastern Ecuador\" and \"western Ecuador\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The map shows less than the first line below. Of Central America, of which that line says “most”, no land is filled. Of South America only Colombia, Ecuador and Brazil are filled, though the line has the bird in every country of the mainland but four. The Yucatán Peninsula of the second line has no fill of its own: it is a part of Mexico, which is filled whole.",
+   "key_sha256": "7775c51f3561592f09ffbfcc24409773207a337694fad1fa9d908f9da6563f9c",
+   "note": "The map fills only Mexico, Colombia, Brazil and Ecuador, each from a Wikipedia sentence. That leaves no Central American land filled against \"most of Central […] only three South American countries against \"every mainland South […]\" four. The source's own words \"Mexico's Yucatán Peninsula\" carry that the peninsula is a part of filled Mexico.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Subspecies recognized by the IOC: 5 subspecies",
+   "key_sha256": "55305dd236cec4fd06cab871ef5b0d4c47fdc4ee73dbf8a87826ea163bf18af4",
+   "note": "The grounds say \"The IOC and […]\"; the line gives the same count, five, and credits it to the IOC, which the sentence names.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "The species has at least three kinds of call.",
+   "key_sha256": "a98cbfe9142c575cc574a7f12eb577398c679510e56b35dc34699dda3b7a012a",
+   "note": "The grounds say the calls \"include\" three quoted calls (keeeyup, sur-líp, whee-uk). \"At least three\" keeps the open-endedness of \"include\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s7"
+   ]
+  },
+  {
+   "bird": "Onychorhynchus coronatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "8fed98ece5bdc2bf91b93b163081916091b2fd29c1b1b3b7a7e272f92f71e5f6",
+   "note": "Everything under the title is about the bird's calls and songs, which \"Its voice\" fairly names. The title claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s7",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s3"
+   ]
+  }
+ ]
+}

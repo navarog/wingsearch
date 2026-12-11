@@ -1,0 +1,40 @@
+{
+ "bird": "Ixobrychus minutus",
+ "files": {
+  "sections/wikipedia/Little_bittern.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_bittern",
+   "fetched": "2026-12-07T20:30:53Z",
+   "bytes": 184752,
+   "sha256": "bdb62bf0f64878044f4523f3118bd967cfd846019529e10f128838d88e7a109b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25587867.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25587867.json",
+   "fetched": "2026-12-05T03:11:52Z",
+   "bytes": 182961,
+   "sha256": "067f82c5fe591cf69fdb8cd4eb0385dc5787ef46af0325da38e603b63b5520d0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25587867.html": {
+   "url": "https://www.wikidata.org/wiki/Q25587867",
+   "fetched": "2026-12-07T20:31:04Z",
+   "bytes": 674489,
+   "sha256": "cbc7bdbd16a4f524d863d8704bfbe303039ded5fc967dd6494b3c41795b145c3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26129.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26129.json",
+   "fetched": "2026-12-05T02:51:06Z",
+   "bytes": 25740,
+   "sha256": "080a985d90c8dad393376be0eb0e48440bb90657896a3021b32a925198d3365d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26129.html": {
+   "url": "https://www.wikidata.org/wiki/Q26129",
+   "fetched": "2026-12-07T20:30:59Z",
+   "bytes": 111994,
+   "sha256": "edbb02c7cc371a05db42809a049e162ec433d91d7dc77e1872ffdda0277547ed",
+   "licence": "CC0 1.0"
+  }
+ }
+}

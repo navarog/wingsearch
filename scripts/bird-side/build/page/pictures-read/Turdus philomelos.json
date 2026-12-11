@@ -1,0 +1,25 @@
+{
+ "bird": "Turdus philomelos",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf107",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one bird perched on a branch among leaves with spiky edges, seen from the side and facing right. Its back and wings are dark, and its pale breast and belly are covered with small dark spots; far behind it stands a small house.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving on yellowed paper of a single thrush-like bird gripping a bare forked branch, body in profile and head and bill turned to the right, with holly-like spiky leaves below and behind it. The upper parts and folded wing are dark and finely hatched, and the pale throat, breast, flanks and belly carry many small dark arrow-shaped spots; a small cottage stands in the distance at the lower right. Everything the line says can be seen and nothing in it is absent from the picture. It leaves out the sprig of berries behind the bird at the upper left, the long tail pointing down to the left, the pale ring round the eye, and that the cottage has a smoking chimney, a fence in front and trees behind.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf107",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 3, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the running head TURDINAE (printed with the AE ligature) and the page number 3 at the upper right, and on the whole page the figure fills the upper part, above the heading THE SONG-THRUSH and the text. I searched all four quarters and found no name, initials, monogram or title: the only small marks are notches on the bark under the bird's feet, a mark on the cottage gable and thin grass or ground strokes at the lower edge, none of which reads as lettering. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

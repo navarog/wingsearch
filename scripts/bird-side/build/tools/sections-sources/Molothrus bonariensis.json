@@ -1,0 +1,26 @@
+{
+ "bird": "Molothrus bonariensis",
+ "files": {
+  "sections/wikipedia/Shiny_cowbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Shiny_cowbird",
+   "fetched": "2026-12-07T15:08:29Z",
+   "bytes": 238805,
+   "sha256": "bb9054d32e71c86fcdf5cf7a7b4abb31f595a0e8e7b81e71b6273f9d2bb1061a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1586890.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1586890.json",
+   "fetched": "2026-12-05T05:35:27Z",
+   "bytes": 134356,
+   "sha256": "a624d545f9e05a49b1fc91cb2b1562db2514ef429e0546ac6f65614a1fb96080",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1586890.html": {
+   "url": "https://www.wikidata.org/wiki/Q1586890",
+   "fetched": "2026-12-07T15:08:34Z",
+   "bytes": 491629,
+   "sha256": "67cf4a7ef7c152d64f4a967a9f299d6cc8c7da8f6d1a95e422bf6c00c8a6eddc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

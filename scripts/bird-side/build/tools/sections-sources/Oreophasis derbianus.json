@@ -1,0 +1,26 @@
+{
+ "bird": "Oreophasis derbianus",
+ "files": {
+  "sections/wikipedia/Horned_guan.html": {
+   "url": "https://en.wikipedia.org/wiki/Horned_guan",
+   "fetched": "2026-12-07T16:37:28Z",
+   "bytes": 219948,
+   "sha256": "e203ef971dfde494d9be7a3f805868c0c2ea031dfadaf0e0f21bed83223992ae",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q147327.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q147327.json",
+   "fetched": "2026-12-05T05:32:27Z",
+   "bytes": 124786,
+   "sha256": "63fe26688cd8ed2b74d39167ac66e0ffe14f603a24b4f6742bdeb6ce83decaf3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q147327.html": {
+   "url": "https://www.wikidata.org/wiki/Q147327",
+   "fetched": "2026-12-07T16:37:34Z",
+   "bytes": 449594,
+   "sha256": "47fcff22eb695f16e2a58a87b429bfbf56f1a0befca28c5cc643c5c06a3052bb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

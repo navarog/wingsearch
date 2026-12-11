@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'FULIGULA MARILA.', then 'Scaup Duck.', then 'Anas marila, Linn. Faun. Suec., p. 39.' The full stop after 'Linn' is printed very weakly: a small faint point is visible there, much lighter than the points after 'Faun.' and 'Suec.'; not read with full certainty.",
+   "words": "FULIGULA MARILA. Scaup Duck. Anas marila, Linn. Faun. Suec., p. 39."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The Scaup Duck with us is strictly a winter visitant; for, although it is stated that Sir William Jardine shot a female attended by her young on a small loch between Loch Hope and Eriboll, in Sutherlandshire, in the month of June 1834, that is, I believe, the only instance of such an occurrence, and it is just possible that he may have been mistaken as to the young bird."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Scaups, like many other species, begin to arrive from the north in autumn, and immediately spread themselves over the maritime portion of Britain, where they enter bays, estuaries, and the mouths of all the great rivers, from north to south."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The long dash after 'Sheldrake' and both hyphens ('molluscous-feeding', 'grass-eating') are in the print. The T of 'Teal' is slightly worn but readable.",
+   "words": "If the weather be severe, the London markets receive a fair supply; no epicure, however, would think of purchasing a Scaup for the table, any more than he would a Scoter or a Sheldrake—the flesh of this molluscous-feeding bird being strong, fishy, tough, and unpalatable, when compared with that of the delicate grass-eating Pintail, Teal, Widgeon, and Mallard."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In a state of nature the Scaup is a fine showy species, the males with their large dark-green heads and hoary-grey backs presenting a strong contrast to the brown bodies and white faces of the other sex."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Iceland the Scaup breeds freely, and most of the collectors who have visited that island have had no difficulty in procuring its eggs."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'arctic circle' has a small a in the print, as in the words.",
+   "words": "Professor Reinhardt states that it is also found in Greenland, at which we need not be surprised, since it is known to inhabit the whole of the northern regions of America, as well as all the countries in the same latitude in the Old World, from Norway to Siberia, China, and Japan; the Scaup is, in fact, a frequenter of the countries just within and without the arctic circle in all situations suitable to its habits."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "That in the cold season it goes as far south as Amoy, in China, we have the authority of Mr. Swinhoe; while, nearer home, it not only occurs at the same period in all parts of Southern Europe, but also in Algeria and in most of the other provinces of Africa north of the line."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In India it is scarce and, according to Mr. Jerdon, is only found on the northern hills."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Why this should be, it is not easy to explain; and hence it will answer no good end to enumerate in detail the rivers, lakes, and indentations of the sea in which the Scaup has been seen or shot in this country; but I may state that, besides being found on the southern part of the European continent, it is especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey, &c."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'three-' stands at a line end and 'eighths' begins the next line; the words give 'three-eighths', in keeping with 'five-eighths' printed within the last line.",
+   "words": "Eggs of the Scaup-Duck were brought from Iceland by Mr. Proctor, who states that the bird is very common there, that it sometimes places its nest among the thick herbage and at others upon the bare stones by the edge of the freshwater lochs, and that it makes only a slight nest of a few stems of grass, but thickly lined with down, and lays from five to eight eggs of a uniform clay-brown, two inches and three-eighths in length, by one inch and five-eighths in breadth."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "In Lapland Mr. Wheelwright found the Scaup Duck not uncommon, and he often met with them breeding, both in the low grounds and on the fell-meadows."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Print has '2lbs. 7 oz.' with no space between 2 and lbs., as in the words.",
+   "words": "Female.—Bill leaden black, crossed by a band of grey near the tip; irides, legs, and feet as in the male; weight 2lbs. 7 oz."
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Accipiter cooperii",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf141",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a hawk’s head and shoulders, seen from the side and facing right. It has a short, strongly hooked bill, a large dark eye, a dark crown with a whitish patch behind it, and fine markings on the throat and breast.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone of a hawk's head, neck and shoulders in profile, facing right: a short, strongly hooked bill, a large dark eye with a highlight, a dark crown, a whitish patch streaked with dark at the back of the head, fine streaks on the throat and fine cross-bars down the side of the neck and breast. Everything the line says can be seen and it adds nothing that is not there. It leaves out the pale patch between the eye and the bill, the plain grey ground with no perch or scenery, and the small white monogram in the lower right corner.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "coues1903-2-leaf141",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 661, in the middle of the page. The picture is signed “LAF”, the monogram of Louis Agassiz Fuertes.",
+   "agrees": true,
+   "remark": "The page number printed at the top right of the page is 661, beside the running head FALCONIDAE - ACCIPITRINAE: HAWKS, and the figure (captioned Fig. 453 - Cooper's Hawk) stands in the middle band of the page, at the left margin and reaching a little below the centre, under the separate beak-and-talons figure at the upper right. In the lower right corner of the figure a white monogram of the joined letters L, A and F is readable, followed by two small dots; no other lettering was found in the four quarters. That the monogram stands for Louis Agassiz Fuertes is not spelled out on the figure or in its caption, and the author Coues and the year 1903 cannot be seen on these pictures either, so those parts were not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

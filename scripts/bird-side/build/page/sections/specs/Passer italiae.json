@@ -1,0 +1,805 @@
+{
+ "bird": "Passer italiae",
+ "slug": "italian-sparrow",
+ "name": "Italian Sparrow",
+ "sources": {
+  "wikipedia": "Italian_sparrow",
+  "wikidata": "Q937933"
+ },
+ "why": [
+  "The lead is what the bird is known for: a sparrow that stands between two others. The article has its look as in between the Spanish and the house sparrow, and a DNA study that points to a beginning as a cross of the two; the 1837 book, which has the bird under older names, already found its female hard to tell from another bird’s. The older names are said there, where the page first quotes the book.",
+  "The book’s passages give the colours of male and female and name no land, so the map is filled from two sentences of the article alone, and the page has no picture. Where the article gives numbers they are drawn: length, tail and wing on one ruler, the weight of winter and of summer on a second, the two falls in its numbers on a third."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Between two sparrows",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "To look at, the Italian sparrow is something in between the Spanish sparrow and its close relative, the house sparrow.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Unofficially, it is counted as Italy’s national bird.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-m",
+      "say": "The male’s head has the pattern of a Spanish sparrow’s, with a chestnut crown and white cheeks. But his pale grey underparts lack that bird’s black streaks.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead-f",
+      "say": "The female is nearly the same as a female house sparrow. Unlike a female Spanish sparrow, she has no black streaks underneath.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "An 1837 book has the bird under the names of its own day: “Alpine Sparrow” and “Pyrgita cisalpina”. It says the female is so like that of “P. domestica” that “one description will apply to both”.",
+      "on": [
+       "H:s",
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "old1b",
+      "say": "In summer, the book says, the top of the male’s head and the back of his neck are “a pure bright chestnut”; after the autumn moult they are redder.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dna1",
+      "say": "How did such a bird begin? As a hybrid, a cross of Spanish sparrows with house sparrows: that is what a study of its DNA, published in 2011, indicates.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "dna1b",
+      "say": "Where Italian and Spanish sparrows both live, the two now breed side by side without crossing.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14–16",
+        "unit": "cm",
+        "as": "14–16 centimetres",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Its tail",
+       "stat": {
+        "id": "tail",
+        "fig": "5.3–6",
+        "unit": "cm",
+        "as": "5.3–6 centimetres",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A male’s wing",
+       "stat": {
+        "id": "wing",
+        "fig": "7.3–8.2",
+        "unit": "cm",
+        "as": "7.3–8.2 centimetres",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "tail",
+        "label": "Its tail",
+        "other": true
+       },
+       {
+        "of": "wing",
+        "label": "A male’s wing",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight in winter",
+        "stat": {
+         "id": "w-winter",
+         "fig": "30",
+         "unit": "g",
+         "as": "30 grams",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Its weight in summer",
+        "other": true,
+        "stat": {
+         "id": "w-summer",
+         "fig": "26",
+         "unit": "g",
+         "as": "26 grams",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Its weight changes with the seasons: it is heavier in winter."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Small and chunky, it is a bird of grey and brown feathers. Male and female differ in the pattern of their plumage, and slightly in length.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The 1837 book tells the female from that of “P. domestica” by a lighter ash-colour on the head and the back of the neck, and by tints that are generally paler.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives where people live: in towns and cities, and on farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Over most of its range it is a plentiful, well-known bird of houses.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs on one square kilometre",
+       "stat": {
+        "id": "dens",
+        "fig": "58–160",
+        "unit": "pairs",
+        "as": "58 to 160 pairs per square kilometer",
+        "on": [
+         "wp:Distribution_and_habitat/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In most of Italy’s cities the Eurasian tree sparrow lives beside it. In Naples there are some parts where that bird has taken its place entirely.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is seeds and insects.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–8",
+        "unit": "eggs",
+        "as": "two to eight eggs",
+        "on": [
+         "wp:Behaviour/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A brood may hold as few as two eggs or as many as eight. The average is about 5.2.",
+      "on": [
+       "wp:Behaviour/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Its eggs seem to be no different from those a house sparrow lays.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "To tell others that a nest is his, a male calls “chreep”, much as a Spanish sparrow does.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A faster form of the same call is part of his courtship display.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The 1837 book could learn nothing about the nesting or the eggs of the two species on its plate; this bird is one of the two.",
+      "on": [
+       "nest1",
+       "name1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This sparrow is a social bird. In many ways it behaves as the house sparrow does.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Hybrids of this bird and the Eurasian tree sparrow have been recorded as well.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Mostly it stays put. Outside the breeding season it does wander to some extent, mostly not far, though such wanderings may reach southern France.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls and songs are similar to both a house sparrow’s and a Spanish sparrow’s.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "In natural surroundings they carry better than a house sparrow’s.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Across southern Italy the song of the males shades slowly into the Spanish sparrow’s. Where Italian and house sparrows overlap, the two sound alike.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-ITX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Italy"
+     }
+    },
+    {
+     "area": "su-FXC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Corsica"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Italy is filled as its main part, whole: one sentence names the land, and another places the bird in its north and middle. Corsica is filled as its sentence names it.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for two sentences of Wikipedia’s alone: Italy, drawn as its main part, and Corsica. One sentence names Italy as a land; the first line below places the bird in its north and middle. Slovenia, Austria, Switzerland and France are left plain: the sentence gives the bird only small parts of them. Sicily, Sardinia, Malta and Crete are plain too: the lines below tell of birds in western Sicily that resemble Spanish sparrows, of Spanish sparrows on Sardinia, and of in-between birds on Malta and Crete. So is southern France, which wandering birds may reach.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3",
+     "rng3b",
+     "beh2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in the north and the middle of Italy, on Corsica, and in small parts of Slovenia, Austria, Switzerland and France.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Width of the strip where it and the house sparrow cross",
+       "stat": {
+        "id": "zone",
+        "fig": "20–30",
+        "unit": "km",
+        "as": "about 20–30 km",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ],
+        "q": "about"
+       },
+       "whose": "This narrow strip of hybrids lies in the southern Alps, where the bird’s range reaches furthest north."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "From around Naples south to western Sicily, the birds grow more and more like Spanish sparrows, in looks and in way of life. In western Sicily they resemble pure Spanish sparrows.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Sardinia has Spanish sparrows. The sparrows of Malta, of Crete and of the islands near them are in-between birds that resemble the Italian sparrow.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its breeding pairs are believed to number between 5 and 10 million. Of these, an estimated 750,000 to 900,000 pairs live in towns and cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fall in Italy, 2000 to 2005",
+        "stat": {
+         "id": "fall-it",
+         "fig": "27.1",
+         "unit": "%",
+         "as": "27.1 percent",
+         "on": [
+          "wp:Distribution_and_habitat/p4/s4"
+         ]
+        }
+       },
+       {
+        "label": "Fall in towns, 1998 to 2008",
+        "other": true,
+        "stat": {
+         "id": "fall-town",
+         "fig": "50",
+         "unit": "%",
+         "as": "about 50 percent",
+         "on": [
+          "wp:Distribution_and_habitat/p4/s5"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The fall in Italy mirrors the falls of the house sparrow all over Europe."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Up to the middle of the 1990s its numbers kept growing, probably because towns and cities were growing.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A study lists a large number of possible causes for the bird’s decline; too little insect food, more intensive farming and fewer green areas are among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Enrico Hillyer Giglioli, a zoologist from Italy, wrote in 1881 that this sparrow holds “conservative opinions”: it keeps strictly inside the political frontiers of his day.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At Pompeii, pictures have been found of this sparrow or of one of its relatives.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The male’s black patch on throat and chest is called a bib, or a badge. In fresh plumage outside the breeding season it is dull; wear and preening make it brighter.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the cisalpine sparrow.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The heading of the 1837 book’s account also carries the name “Le Gros-bec cisalpin”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Just what this bird is has been argued over. It has been taken for a stable hybrid of two sparrows, the Spanish and the house sparrow, and for a subspecies of the one or of the other.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "If only for convenience, many authorities treat it as a species of its own.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Others see just a hybrid in it and pay it no heed; many conservation groups are among them.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The tarsus, a part of the leg, measures 18.6 to 21 millimetres.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "a word a child would need explained, which the article does not do; the ruler of the body is in centimetres"
+  },
+  {
+   "say": "Now and then an albino bird is recorded.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "a bare remark; the article tells nothing more of it"
+  },
+  {
+   "say": "The scientists of the 2011 study hold that the bird has to be counted as a species by itself, being a group with genes of its own that is cut off in breeding from both parent species.",
+   "on": [
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "hard for a child of ten, and the page passed 60 statements; Its names keeps the plainer line on the many authorities"
+  },
+  {
+   "say": "Its chromosomes are unlike the house sparrow’s, while another kind of DNA speaks for a near kinship with that bird; it carries that kind of DNA from both parents.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "terms of the trade that the article does not explain"
+  },
+  {
+   "say": "In the thinly peopled strip of the Alps where it crosses with the house sparrow, the males’ plumage changes rather sharply from one kind to the other.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "the strip and its width stand under Range; what the sharp change is taken to mean needs terms a child does not have"
+  },
+  {
+   "say": "The slow change towards the Spanish sparrow in the south may be only on the surface, and one handbook of the world’s birds counts the birds of Sicily and of Crete as Italian sparrows.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "Range is full with the map and three tiles; the disagreement is told in the doubts, and the map leaves Sicily plain"
+  },
+  {
+   "say": "On Malta the town sparrows behave much as house sparrows do and the country ones as Spanish sparrows do; house and Spanish sparrows also pass through and winter there.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "about Malta’s sparrows, which the article does not call Italian sparrows"
+  },
+  {
+   "say": "Parts of North Africa have one mixed, very variable population made up of Spanish sparrows and house sparrows.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "about two other birds, not about this one"
+  },
+  {
+   "say": "In Italy it has been among the wild birds that people most often ate.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s2"
+   ],
+   "why": "three fun facts are the most a page has, and the three chosen are ones a child would sooner repeat"
+  },
+  {
+   "say": "Like the house sparrow, it is taken as a living sign of pollution.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s4"
+   ],
+   "why": "the article gives the term and does not say what the bird shows or how; a line could not explain it from the source"
+  },
+  {
+   "say": "The house sparrow now and then spends the winter in northern Italy.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "The 1837 book gives the male pure white cheeks and says that in other respects his colour is like that of “our own bird”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s line has the white cheeks already, and the passage does not say which bird “our own bird” is"
+  },
+  {
+   "say": "The 1837 book says its plate shows a male of each of the two species it figures, and the head of the female of “P. cisalpina”.",
+   "on": [
+    "name1",
+    "nest1",
+    "H:s"
+   ],
+   "why": "this page shows no picture, and a line on a plate that is not there tells a child little; the line on the nesting says that the book figured two species"
+  },
+  {
+   "say": "In Italian cities it is one of the commonest birds, though the European goldfinch and some others are commoner.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s7"
+   ],
+   "why": "the page ran long; Habitat keeps the tree sparrow, which lives beside it"
+  },
+  {
+   "say": "The 1837 book adds that after the autumn moult every feather of the male’s head and neck is edged with rufous.",
+   "on": [
+    "size1"
+   ],
+   "why": "“rufous” is a hard word, and the line on the male’s summer and autumn colours is long enough"
+  },
+  {
+   "say": "On his upper side the male is a bright chestnut.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the lead’s line on the male is long enough with the head and the underparts"
+  },
+  {
+   "say": "The Spanish sparrow is a bird of the Mediterranean and of Central Asia.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "about another bird"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Italian sparrow”, the revision of 14 September 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q937933, as it stood on 14 November 2026: it has no statement of a wingspan. Gould, 1837, vol. 3, the unnumbered page of the “Alpine Sparrow”: the passages held give no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. One passage of the book speaks of its plate; the page uses it only to say, in the line on the nesting, that the book figured two species of which this bird is one, and does not speak as if a plate stood beside the text.",
+  "The older name: Gould’s account is headed “Alpine Sparrow. Pyrgita cisalpina, Cuv. Le Gros-bec cisalpin.” The page says once, in the lead, where it first quotes the book, that the book has the bird under the names of its own day, and keeps to what the heading carries; the third name stands under Its names. That the heading’s bird is today’s Italian sparrow is the builder’s finding in the bird’s data, not something a passage says.",
+  "“P. domestica” and “our own bird”: the book sets the female beside that of “P. domestica” and the male beside “our own bird”. No passage in hand says which bird either is, so the page keeps the book’s own words and sets the article’s sentence on the female and the house sparrow beside them without saying that the two mean the same bird.",
+  "The book’s account speaks of two species figured together and says it could learn nothing of the nesting or the eggs of either. Which the second species is, the kept passages do not say; the page says “the two species on its plate” and that this bird is one of them, which rests on the heading and on the passage that names the plate’s birds.",
+  "The clutch: the article has broods that may hold two to eight eggs, about 5.2 on average. The span stands as the figure “Eggs in a clutch”; the “may” and the average are said in the line under it, since a figure can carry neither. Wikidata’s litter size (5) and days on the eggs (13) name as their source a handbook this site links and never copies; neither is shown.",
+  "The wingspan: the article and Wikidata give none (a note says so). The card prints 23 cm; a page shows only the card’s nest.",
+  "The weight: the sentence gives one figure for winter and one for summer, winter first; both stand on one ruler. The length: the sentence says the bird is about as big as a house sparrow and gives the span; the “about” is said of the likeness, not of the figure.",
+  "The two falls in numbers: the first is said of Italy’s population for the years 2000 to 2005; the second of urban populations for 1998 to 2008, and the sentence does not say of which land. The row’s name says “in towns” and no more.",
+  "The status is Wikidata’s (vulnerable, the Red List’s edition 2021.3). No sentence of the article speaks of a status on a list; its box gives the same status, without a year. One sentence speaks of a study of the bird’s “status” and means how it fares; the page takes from it the possible causes of the decline.",
+  "The map, Italy: the article’s opening sentence names Italy as a land where the bird is found; the range sentence names the north and the middle of Italy, parts for which the set has no area. The fill was first made for the range sentence, by the clause “part”; the second reader of round 601 doubted it, because the fill takes in the south of the mainland, where the article has the birds grading into Spanish sparrows. It now rests on the opening sentence, by the clause “named”, and Italy is drawn as its main part, since the source speaks of a bird of Europe and the set has Sardinia and Sicily as areas of their own. The line under the legend and the line under the map both say that another sentence places the bird in the north and the middle, and the third line of Range tells of the south.",
+  "The map, the four lands of which the sentence names small parts (France, Switzerland, Austria, Slovenia): the parts are small beside the lands and the set has no area for them, so the four are left plain and the line under the map names them with the sentence’s “small parts”. Corsica, which the sentence names by itself, is filled.",
+  "The map, Sicily: one sentence has the birds of western Sicily resembling pure Spanish sparrows; the next says that this may be only on the surface and that one handbook counts Sicily’s and Crete’s birds as Italian sparrows. That is a hedged naming by one authority, so Sicily is left plain and named under the map. A caption of the article’s box shows a male in Sicily; a page cites no caption.",
+  "The map, the other islands and southern France: Sardinia is given to the Spanish sparrow; the sparrows of Malta and Crete are called in-between birds that resemble this one, not this bird; southern France is named only for wanderings that may reach it. None is filled, and each is named under the map. The set has no area for Crete alone.",
+  "The lead: the in-between look and the hybrid beginning are taken as what the bird is known for; that it is counted, unofficially, as Italy’s national bird stands as the small line under the first.",
+  "The 2011 study: the article says the analysis indicates a hybrid origin and that, according to its authors, the bird must be counted as a species. The page keeps “indicates” and gives the authors’ conclusion only among the candidates; under Its names it says what many authorities and what others do.",
+  "Food pictures: “seeds” under the grain and “insects” under the beetle are pairs a reader of pictures has held before (the first fits, the second is a stand-in, which the line under the pictures says).",
+  "Length: 57 statements and about 1,190 words on the face, above the guide’s aim; the map with its legend and its two lines takes some 200 of them, since the line under the map has to name nine lands that are left plain. The cuts made for length are among the candidates.",
+  "The opening sentence that fills Italy adds, without naming them, further parts of the lands round the Mediterranean. That is a wide region and no area of the map’s set; nothing is drawn for it, and no line of the page names it."
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "bird": "Chrysococcyx basalis",
+ "files": {
+  "sections/wikipedia/Horsfield%27s_bronze_cuckoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Horsfield%27s_bronze_cuckoo",
+   "fetched": "2026-12-07T21:32:00Z",
+   "bytes": 247994,
+   "sha256": "d69788c5c23aec04db20d7ae53c14855bd26830de7bf78baeaf0ba7ccf0f1db8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28108874.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28108874.json",
+   "fetched": "2026-12-05T03:12:07Z",
+   "bytes": 36712,
+   "sha256": "e395ced752db104993907202e6ef76ba3011cdf823733b02f7a2fdb9525da4b5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28108874.html": {
+   "url": "https://www.wikidata.org/wiki/Q28108874",
+   "fetched": "2026-12-07T21:32:11Z",
+   "bytes": 177631,
+   "sha256": "ae1e46bdbe8ec10d7c41cf302b4bf9a08f3a89eb99b164745743ab7e4eea7709",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q765837.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q765837.json",
+   "fetched": "2026-12-05T03:02:43Z",
+   "bytes": 106530,
+   "sha256": "427474f58f53645488af843b097a36ddb80acfab057747b09759d0edf6e23de4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q765837.html": {
+   "url": "https://www.wikidata.org/wiki/Q765837",
+   "fetched": "2026-12-07T21:32:06Z",
+   "bytes": 382084,
+   "sha256": "df8a5fbbe6a4d301bbb006b2e69a4f660c30e09b3678f819092873804a82e619",
+   "licence": "CC0 1.0"
+  }
+ }
+}

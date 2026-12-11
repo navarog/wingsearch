@@ -1,0 +1,26 @@
+{
+ "bird": "Oxyura jamaicensis",
+ "files": {
+  "sections/wikipedia/Ruddy_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruddy_duck",
+   "fetched": "2026-12-07T14:41:59Z",
+   "bytes": 240988,
+   "sha256": "81ec277c40d88d2ed6542ca9016e2bc800697c092a9859e09d002cc351ce53ad",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q647461.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q647461.json",
+   "fetched": "2026-12-05T00:42:37Z",
+   "bytes": 169840,
+   "sha256": "6888a09b72e917f6e10ca7609e5ee8e092da3d06be2673a266d73b46155508f0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q647461.html": {
+   "url": "https://www.wikidata.org/wiki/Q647461",
+   "fetched": "2026-12-07T14:42:04Z",
+   "bytes": 628828,
+   "sha256": "cc406238d5e93cc694bcb0daaa66cf5bd82e4e819de92b1bbb9c7cc8e9d15be8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

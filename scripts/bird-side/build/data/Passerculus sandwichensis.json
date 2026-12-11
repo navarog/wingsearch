@@ -1,0 +1,1060 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passerculus sandwichensis",
+ "common": "Savannah Sparrow",
+ "card": {
+  "id": 216,
+  "common": "Savannah Sparrow",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 18,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This sparrow is named after both Savannah, Georgia, and Sandwich Sound, Alaska.",
+  "power": "Play an additional bird in your [grassland]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 152,
+   "page": "68",
+   "lines": [
+    [
+     152,
+     18
+    ],
+    [
+     152,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "68",
+     "text_layer": "SAVANNAH BUNTING. EMBERIZA SAVANNA, Wils.",
+     "text": "SAVANNAH BUNTING. EMBERIZA SAVANNA, Wils.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Savannah Bunting”, “Emberiza Savanna, Wils.”: the card’s bird, the Savannah Sparrow, under an older scientific name; the account calls it the Savannah Finch",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n113/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 152,
+   "page": "68",
+   "lines": [
+    [
+     152,
+     21
+    ],
+    [
+     152,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "68",
+     "text_layer": "This species is one of the most abundant of our Finches.",
+     "text": "This species is one of the most abundant of our Finches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n113/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n113/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 152,
+   "page": "68",
+   "lines": [
+    [
+     152,
+     21
+    ],
+    [
+     152,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "68",
+     "text_layer": "It is also one of the hardiest, standing the winter of our Middle Districts, ranging as far north as Labrador, and crowding our old fields and open woods of the south from October to April.",
+     "text": "It is also one of the hardiest, standing the winter of our Middle Districts, ranging as far north as Labrador, and crowding our old fields and open woods of the south from October to April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n113/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n113/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     2
+    ],
+    [
+     157,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "During winter it associates with the Field Sparrow and Bay-winged Sparrow, and with these it is often seen in open plains of great extent, scantily covered with tall grasses or low clumps of trees and briars.",
+     "text": "During winter it associates with the Field Sparrow and Bay-winged Sparrow, and with these it is often seen in open plains of great extent, scantily covered with tall grasses or low clumps of trees and briars.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     10
+    ],
+    [
+     157,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "Its flight, although rather irregular, is considerably protracted, for it crosses, I believe, without resting, the broad expanse of the Gulf of St. Lawrence.",
+     "text": "Its flight, although rather irregular, is considerably protracted, for it crosses, I believe, without resting, the broad expanse of the Gulf of St. Lawrence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     16
+    ],
+    [
+     157,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "The nest of the Savannah Finch is placed on the ground at the foot of a tuft of rank grass, or of a low bush.",
+     "text": "The nest of the Savannah Finch is placed on the ground at the foot of a tuft of rank grass, or of a low bush.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     17
+    ],
+    [
+     157,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "It is formed of dry grasses, and is imbedded in the soil, or among the grass, the inner part being finished with straw and blades of a finer texture.",
+     "text": "It is formed of dry grasses, and is imbedded in the soil, or among the grass, the inner part being finished with straw and blades of a finer texture.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     19
+    ],
+    [
+     157,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "The eggs, from four to six in number, are of a pale bluish colour, softly mottled with purplish-brown.",
+     "text": "The eggs, from four to six in number, are of a pale bluish colour, softly mottled with purplish-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     22
+    ],
+    [
+     157,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "It generally breeds twice every season in the Middle States, but never more than once to the eastward of Massachusetts.",
+     "text": "It generally breeds twice every season in the Middle States, but never more than once to the eastward of Massachusetts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     27
+    ],
+    [
+     157,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "Although this little Finch cannot be said to have a song, it is yet continually pouring out its notes.",
+     "text": "Although this little Finch cannot be said to have a song, it is yet continually pouring out its notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     28
+    ],
+    [
+     157,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "You see it perched ona fence rail, the top of a stone, or a tall grass or bush, mimicking as it were the sounds of the common cricket.",
+     "text": "You see it perched on a fence rail, the top of a stone, or a tall grass or bush, mimicking as it were the sounds of the common cricket.",
+     "differences": [
+      {
+       "text_layer": "perched ona fence",
+       "scan": "perched on a fence"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     32
+    ],
+    [
+     157,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "In spring, when disturbed and forced from its perch, it flies quite low over the ground in a whirring manner, and re-alights as soon as an opportunity offers.",
+     "text": "In spring, when disturbed and forced from its perch, it flies quite low over the ground in a whirring manner, and re-alights as soon as an opportunity offers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     37
+    ],
+    [
+     157,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "The Savannah Finch was found by Mr. Townsenp on the Rocky Mountains and about the Columbia river, where it was common.",
+     "text": "The Savannah Finch was found by Mr. Townsend on the Rocky Mountains and about the Columbia river, where it was common.",
+     "differences": [
+      {
+       "text_layer": "Mr. Townsenp on",
+       "scan": "Mr. Townsend on"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 157,
+   "page": "69",
+   "lines": [
+    [
+     157,
+     38
+    ],
+    [
+     157,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "69",
+     "text_layer": "It extends along the coast of the Gulf of Mexico to within the Texas.",
+     "text": "It extends along the coast of the Gulf of Mexico to within the Texas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat9",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 158,
+   "page": "70",
+   "lines": [
+    [
+     158,
+     10
+    ],
+    [
+     158,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "70",
+     "text_layer": "From Texas to the Columbia river, and along the whole Atlantic coast to Nova Scotia.",
+     "text": "From Texas to the Columbia river, and along the whole Atlantic coast to Nova Scotia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 158,
+   "page": "70",
+   "lines": [
+    [
+     158,
+     11
+    ],
+    [
+     158,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "70",
+     "text_layer": "Extremely abundant during winter in all the Southern States.",
+     "text": "Extremely abundant during winter in all the Southern States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 158,
+   "page": "70",
+   "lines": [
+    [
+     158,
+     12
+    ],
+    [
+     158,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "70",
+     "text_layer": "Breeds from Maryland eastward.",
+     "text": "Breeds from Maryland eastward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 158,
+   "page": "70",
+   "lines": [
+    [
+     158,
+     34
+    ],
+    [
+     158,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "70",
+     "text_layer": "Length 53 inches; extent of wings 83; bill along the ridge -, along the S° 9 gap 75; tarsus 13.",
+     "text": "Length 5½ inches; extent of wings 8½; bill along the ridge 5⁄12, along the gap 6⁄12; tarsus 10⁄12.",
+     "differences": [
+      {
+       "text_layer": "Length 53 inches",
+       "scan": "Length 5½ inches"
+      },
+      {
+       "text_layer": "wings 83;",
+       "scan": "wings 8½;"
+      },
+      {
+       "text_layer": "ridge -, along the S° 9 gap 75;",
+       "scan": "ridge 5⁄12, along the gap 6⁄12;"
+      },
+      {
+       "text_layer": "tarsus 13.",
+       "scan": "tarsus 10⁄12."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 158,
+   "page": "70",
+   "lines": [
+    [
+     158,
+     34
+    ],
+    [
+     158,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "70",
+     "text_layer": "Length 53 inches",
+     "text": "Length 5½ inches",
+     "differences": [
+      {
+       "text_layer": "Length 53 inches",
+       "scan": "Length 5½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n117/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "habitat3",
+     "habits1",
+     "nest1",
+     "habitat5",
+     "nest2",
+     "range3",
+     "voice1",
+     "habitat6",
+     "habits2",
+     "habitat7",
+     "range4",
+     "habitat9",
+     "range6",
+     "range7",
+     "size2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat2",
+   "leaf": 157,
+   "parts": [
+    [
+     "not very distant",
+     "deep woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 157,
+   "parts": [
+    [
+     "It migrates by",
+     "insidious Minx."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 157,
+   "parts": [
+    [
+     "In June, 1853,",
+     "in abundance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 157,
+   "parts": [
+    [
+     "Some eggs have",
+     "any markings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 157,
+   "parts": [
+    [
+     "While searching for",
+     "has commenced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 157,
+   "parts": [
+    [
+     "Indeed, when out",
+     "he heard."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 157,
+   "parts": [
+    [
+     "During winter, it",
+     "more musical."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 157,
+   "parts": [
+    [
+     "As it is plentiful",
+     "situation Vox."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 157,
+   "parts": [
+    "III. 11",
+    {
+     "leaf": 158,
+     "p": [
+      "and size of the",
+      "United States."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 158,
+   "parts": [
+    [
+     "The nests were",
+     "same materials."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 158,
+   "parts": [
+    [
+     "The eggs mm most",
+     "light umber."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 158,
+   "parts": [
+    [
+     "They measured 63",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 158,
+   "parts": [
+    [
+     "It breeds abundantly",
+     "near Boston."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 158,
+   "parts": [
+    "Biog., vol. ii. p. 63; vol. v. p. 516."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 158,
+   "parts": [
+    "THe InpIAN PiInK-RooT oR WorM-GRASS."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "habitat3",
+  "habits1",
+  "nest1",
+  "habitat5",
+  "nest2",
+  "range3",
+  "voice1",
+  "habitat6",
+  "habits2",
+  "habitat7",
+  "range4",
+  "habitat9",
+  "range6",
+  "range7",
+  "size2",
+  "number1"
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dryocopus martius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No woodpecker in Europe is bigger, and none in its part of Asia. It ranks among the largest woodpeckers of the world.",
+   "key_sha256": "45ac5c86028f36a8eb25b3b2ae1a2cda5bf13ee2980151b19dbd58b32858b069",
+   "note": "\"easily the largest […]\" carries both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 45–55 cm",
+   "key_sha256": "b81fc529980b6ae68653e900e1853eafa2d70e39c065739f51b39ebc2a76d4f1",
+   "note": "\"measures 45 to […] ... long\": the number, unit and span match, and it is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 64–84 cm",
+   "key_sha256": "f8607520a4d2e122a81ff69d25ccdb9c1820402f96788b37b5ebd4bc5d073614",
+   "note": "\"a 64 to […]\": it is the wingspan, not the wing chord, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 5–6.7 cm",
+   "key_sha256": "5f5ddcf5946b2dfb368b5250f05b16ee301925313c4c151703b533162bddca0a",
+   "note": "\"the very long […]\": the figure is said of the bill and matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "key1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The holes it digs give homes to many other kinds of birds and mammals. So in many of the habitats it uses, it is counted a “keystone” species.",
+   "key_sha256": "4eaae3344647d47bd2cecd8ec5734e540a86b0b290d4c6f315e34cf4f1667d9a",
+   "note": "\"provide homes for […]\": the hedge \"many\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average weight: about 250–400 g",
+   "key_sha256": "0d44c092c8dec51d0dc5193cf5238244043ca5eed869584bc9bd5c4244a70a74",
+   "note": "\"approximately 250 to […] ... on average\": both \"about\" and \"average\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the size of a crow, and black all over but for its red crown.",
+   "key_sha256": "7931338246daa9548bd77ec0c9cfaeeafd08d8c864b7da114b2f9c3ea374c115",
+   "note": "\"crow-sized woodpecker […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in forested country and prefers wide stretches of mature woodland, whether coniferous, tropical, subtropical or boreal.",
+   "key_sha256": "75bb38074e8a5c0cc37734c2cdab6e50a681e79b46b829b4dd9604361299b919",
+   "note": "\"mainly found in […]\": the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very widespread in mountain and lowland forests, and has been seen from 100 m up to 2,400 m.",
+   "key_sha256": "0161bcb025282bae71e438ea59a3ce2bb5f95d9938fe93946a2534879c605b49",
+   "note": "\"very widespread throughout […]\" and \"observed at elevations […]\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet is mostly carpenter ants. It hammers at dead trees with its bill to dig them out, and the grubs of wood-boring beetles too.",
+   "key_sha256": "40f610c614c9c78e4997d3995283e58ba1b619fe9de02d2edf74115f7c2f9ba0",
+   "note": "\"diet consists mostly […]\" and \"using its bill […]\" match the line.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it eats insects, and searches for them in the crevices of the bark of decaying trees.",
+   "key_sha256": "82c6425ffc9632b7b9a2e785791a4909e8156f806657a5316fb438fd51b3734c",
+   "note": "Gould 1873: 'its food consists of insects, which it searches for in the crevices of the bark of decaying trees.' The kind of source and the year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–8 eggs",
+   "key_sha256": "c0a78dc12142044180ffae438826bad7af37fb40b66658b57140ef46cdddb2e2",
+   "note": "'a single clutch […] span and unit match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young leave after: 18–35 days",
+   "key_sha256": "b681cca0d30d3eec13be68b2aade7fe612d486cad7fbf1beba849a0d111381e8",
+   "note": "'After 18 to […]'. The span and what it measures match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it more than likely picks a tree sick with a fungus, heart rot for one; some birds use a healthy, living tree.",
+   "key_sha256": "ca3363f8ff270a936f8748e4d5986ba203f4f7015c749a8dfa9017929cf32722",
+   "note": "'will more than […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it has a hole, it chips down through the trunk to make a nesting chamber, lined with nothing but the woodchips of the work.",
+   "key_sha256": "e9352d8c43356bddc31bc273eb9b4c931d1357ff080a87c786bd13e383e8d8b4",
+   "note": "'chips downwards through […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays one clutch, on average of four to six eggs. Both parents take turns sitting on the eggs, and both feed and brood the chicks.",
+   "key_sha256": "426e708c597b4bb0d7acf295fd7f98f46d32dd0ed4c90faa785931856f6d334d",
+   "note": "'the average being […]' and 'take it in […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike other woodpeckers, it does not fly in dips and bounds: it beats its wings slowly, in a way that looks unsteady, and holds its head up.",
+   "key_sha256": "588a0dc813428ff9c633e8d8b45ca1ce77a5c3878a555e358116cb8c1f298443",
+   "note": "'does not have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two calls: a single short, high note, a loud whistle written kree-kree-kree, and a shrill screech given in flight.",
+   "key_sha256": "e1092e47303bf35a76ec8fa26d41bb64a6f4de616ab797e14556d0b1ba2635bb",
+   "note": "'two different calls', 'a short single […]' and 'screech-like shrill […]'. Leaving out 'done only twice […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Norway (its main part) and Sweden are each filled whole, though the book speaks of their pine-forests. Finmark and the Ionian Islands, which it also names, are not drawn.",
+   "key_sha256": "19c265451b495f5d94026595a310561898f1d482db1e27374043f04a9ef22cfb",
+   "note": "The legend fills Norway (main part) and Sweden for 'the pine-forests of Norway, Sweden'. The line itself says the book means only the forests. Finmark and the Ionian Islands stand under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "habitat6",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Spain its range spreads east over the whole of Europe, except Great Britain, Ireland and the far north of Scandinavia.",
+   "key_sha256": "acd7d5aa6b5b194cc45f16828b504bfdede9ff67887f1b22cfbb22a4d602be3e",
+   "note": "'spreads east from […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parts of Asia are home to it too, Korea, Japan and China among them; the article adds the Middle East, naming Iran and Kazakhstan.",
+   "key_sha256": "860514382bdf171fd1c0d99a70fb1e618a6dc7fc764bdd326608e67f807e2022",
+   "note": "Matches \"native to parts […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. Its range reaches farthest south in Spain and Italy.",
+   "key_sha256": "c199ff1abae36d6972d4d83f1da6431e59850ae4f8548006dd7395bd66d3b926",
+   "note": "\"This non-migratory species\" and \"The southern limits […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is noticeably missing from the British Isles. People have reported about 80 sightings in the UK, some of them disputed.",
+   "key_sha256": "f91c85f729e019a0428dbc9df70a14723879b48016656b480a278ee6fa06baf6",
+   "note": "\"noticeably absent from […]\" and \"Approximately 80 sightings ... have been reported […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s 1873 book on the birds of Great Britain tells of thirty reported instances there. Gould believed that not one claimant could point to an authenticated British-killed specimen.",
+   "key_sha256": "f0e5f68052cc0f8f338465d9211249f6ce39587db3fb4c6a52fee9cb0d5fec97",
+   "note": "Gould's 1873 Birds of Great Britain gives \"a total of thirty reported instances of this bird in Great Britain\" (counted by Harting, reported by Gould) and \"not one, I believe, has been able to verify ... an authenticated British-killed specimen\".",
+   "rests_on": [
+    "voice1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is expanding. It can breed with success in most places where wide woodland is left.",
+   "key_sha256": "9dcb1702c87573ff33b9a822b27fc154eb311835c70ebce4649f9458fab23db5",
+   "note": "\"its range is expanding\" and \"can successfully […]\". \"Wide\" is a plainer word for \"extensive\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It declined when forests were cleared across much of Asia and Europe. Where forest was restored, it has increased in parts of Europe.",
+   "key_sha256": "930aa3c6430534fd4d07145d8d90557838ac452d28919d1a134525ddc6ef9440",
+   "note": "\"when much of […]\". The hedge \"some parts\" is kept as \"parts\".",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In fairy tales across its range it plays the villain, thanks to its piercing yellow eyes and its manic, high-pitched calls.",
+   "key_sha256": "37c428b16d29bbd21c588a8f75b7c7095a9dc4ff0baf955779dbb491abf809ad",
+   "note": "\"The piercing yellow […].\"",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book suspected that some “British” specimens came from London’s markets, where they were often brought in the flesh from the Continent. He knew of one bought there and palmed off as British.",
+   "key_sha256": "a4601118eab46bbc96478b2ba73064d3b86f77c53525f937e34bedbdf1d14e35",
+   "note": "Gould 1873: \"often brought in the flesh from the Continent to the London markets, and I suspect ... some of the reputed British examples\" and \"one instance in which a specimen was purchased there ... and palmed off as such\".",
+   "rests_on": [
+    "habitat14"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, described it formally in 1758 and gave it the name Picus martius. That was in his Systema Naturae, tenth edition.",
+   "key_sha256": "47a3a36f26dacd95c5fde82f8614bbfe17d9afbc1a2add9f7f4451dfb817ef75",
+   "note": "\"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Great Black Woodpecker”.",
+   "key_sha256": "8be331eafaec854e94dfc5a732bbcd323a705fc38c1c77e5c986b910b9051739",
+   "note": "Gould's 1873 book heads the account \"DRYOCOPUS MARTIUS. Great Black Woodpecker.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "02d4866a96e867fbcdab342813e468032260e28fc236a06d4f293a3c3a4fde5f",
+   "note": "The picture under “insects” is described as a flying scarab beetle and held as a “stand-in”, so a beetle stands for insects.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Finmark”, and the map does not draw it: the passage sets this name beside Norway and Sweden and says no more of where it lies.",
+   "key_sha256": "7ee4f7631f3a3886b19f4a26c61bfef0e1c78fa2236768f5a32664dfccc10bed",
+   "note": "“In the pine-forests of Norway, Sweden, and Finmark” sets Finmark beside Norway and Sweden and says nothing more of where it lies.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Ionian Islands”, and the map does not draw it: a group of islands, named as a whole; the passage names no single island.",
+   "key_sha256": "62036957c585627cb350d9cba400fb977018bef0b3152b31e7c679b7331d15e5",
+   "note": "The passage lists “the Ionian Islands” as a whole among other lands and names no single island.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “if I mistake not, Mr. Swinhoe showed me specimens from Northern China”, and the map does not draw it: the book’s writer is not sure of it (“if I mistake not”), and he speaks of specimens that were shown to him.",
+   "key_sha256": "86a6850e53b062305c8995efb28b26dce7d3b1b659080da7f747ce501a5e9d29",
+   "note": "“if I mistake not, Mr. Swinhoe showed me specimens from Northern China” is hedged, and it speaks of specimens shown to the writer.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it had sometimes been seen in Devonshire”, and the map does not draw it: a report that the book passes on: one man informed another that the bird had sometimes been seen there.",
+   "key_sha256": "7f505dbfaa5e42f12405783ffd317bc00a35062ccf42b5a9b4e144eb1f64d60e",
+   "note": "“Mr. Tunstall, who informed him that it had sometimes been seen in Devonshire” is a report passed from one man to another.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “thirty notices of its occurrence in various English counties”, and the map does not draw it: notices that others recorded, and sightings that people stated to the writer: the passage tells what was reported.",
+   "key_sha256": "7ceb9c3784420f9fcea5b25be7f60373dfd0c0fa3d031583d5972a92e4c090e5",
+   "note": "“thirty notices of its occurrence … have been recorded” and others “have stated to me … they had seen” are reports, as the line says.",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “thirty reported instances of this bird in Great Britain”, and the map does not draw it: instances that were reported, and that another man counted up: reports of the bird, not a statement of the book’s own that it lives there.",
+   "key_sha256": "03629ff517b1f67d3726102b7973dba4ce430a3616812d20c869027202904ff5",
+   "note": "Mr. Harting “has enumerated a number of others, making a total of thirty reported instances”: reported instances counted up by another man.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Apart from England, and even just over the North Sea”, and the map does not draw it: England is named as the land set aside (“apart from England”), and “just over the North Sea” tells a direction across a sea, not a land.",
+   "key_sha256": "1d148ba6dbaafc0ad4011a13e04dd13c03bc2eed7a12600883debe58f6f8ad95",
+   "note": "“Apart from England, and even just over the North Sea … tolerably common” sets England aside, and the North Sea phrase gives a direction across a sea, not a land.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “It is not found in the Atlas range, in North Africa; at least it is not included in Loche’s ‘List of the Birds of Algeria’; consequently the European shores of the Mediterranean is the limit of its range in a southern direction”, and the map does not draw it: the book says the bird is not found in North Africa, and gives the European shores of the Mediterranean only as the southern limit of its range.",
+   "key_sha256": "b72474074d209fbda7db0d10003f011e865f540e4ae80374cdf54d1c08484217",
+   "note": "The book says “not found in the Atlas range, in North Africa” and hedges it with “at least it is not included in Loche’s ‘List of the Birds of Algeria’”; the line widens this to all of North Africa and drops the hedge.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “brought in the flesh from the Continent to the London markets”, and the map does not draw it: dead specimens carried to market: the passage does not give London as a home of the bird, and “the Continent” names no single land.",
+   "key_sha256": "9f681045f940d90d78c4bcf6b4139a0b25f5d7f5d0b7c40cc4ea6f732e85ddee",
+   "note": "“brought in the flesh from the Continent to the London markets” speaks of specimens for sale, not of London as a home, and “the Continent” names no single land.",
+   "rests_on": [
+    "habitat14"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873; for sentences of Wikipedia’s it adds Italy (its main part), Korea, China, Iran and Kazakhstan. The book’s “Russia, Siberia” is drawn as Russia in Europe and in Asia. Great Britain is not filled, neither England nor Devonshire: the book tells of thirty reported instances of the bird there, and its writer believed that none was verified. Ireland, which the first line below leaves out of the range, is not filled; nor is Spain, named below as an end of the range. No other land of Europe or Asia is filled, though that first line gives the bird the whole of Europe but Great Britain, Ireland and the far north of Scandinavia; Norway (its main part) and Sweden are filled whole all the same. Finmark and the Ionian Islands, which the book also names, are not drawn; nor is North Africa, where it says the bird is not found. China is filled for Wikipedia’s sentence alone: the book names Northern China with an “if I mistake not”.",
+   "key_sha256": "8da6df0c957dbd8dc553ac01dbf69e96881adfdf6ef28904cbdc72d44a09dd0d",
+   "note": "The map's Lives list matches the note: the book's lands plus Italy (main part), North and South Korea, China, Iran and Kazakhstan from 'native to parts […] … Iran and Kazakhstan'. Gould's 'thirty reported instances' and 'not one … has been able to verify his statement' carry the Great Britain part, and 'It is not found in the Atlas range, in North Africa' carries the North Africa part.",
+   "rests_on": [
+    "habitat6",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat6",
+    "range2",
+    "range2",
+    "habitat2",
+    "voice1",
+    "habitat5",
+    "habitat7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "voice1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the pine-forests of Norway, Sweden”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72a1cbef1b124dd4ee352b602212e846b53d8c58ac6d639055625ddc16890eef",
+   "note": "'In the pine-forests of Norway, Sweden, and Finmark it finds a congenial home, breeds' says the bird is found in Norway. The book means only its pine forests, which is no fault under the rule.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the pine-forests of Norway, Sweden”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7953cd93bccfde69c30521b362bee2a5b80b8b8bbd7e02cdd915569cadada201",
+   "note": "'In the pine-forests of Norway, Sweden … it finds a congenial home, breeds' says the bird is found in Sweden. Only part of the land is meant, which the rule allows.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Switzerland, Sicily, Turkey, Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dfbce2d3630bbf31d82eba4b4d5eaa72eda938f09eb26c91fea0295d726ebf73",
+   "note": "'It also inhabits Switzerland' says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Switzerland, Sicily, Turkey, Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "650edbbe9236d6e39ce7aeeb41321ba11b4e648e68da738eb2dd681c384c6969",
+   "note": "'It also inhabits … Sicily' names the area and says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Switzerland, Sicily, Turkey, Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "10c3be006dbc769e649be8eb2e2387dc7d6c5d2380f8a3499826c3b0d406f186",
+   "note": "'It also inhabits … Turkey' says the bird is found there. The Turkey of 1873 was larger, but the book's word still holds the modern area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Switzerland, Sicily, Turkey, Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8b34befbc65e198512c156d2357c022a6ad7672aa00f738a03b4f7d32230848",
+   "note": "'It also inhabits … Greece' says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Siberia, and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "35c83ea7a1ab0cd6c05d98b026be012e57b74a0531e355795c0b5e8ca3330dcd",
+   "note": "'It also inhabits … Germany' says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Siberia, and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "12c52d4b73bb8af80b2116d4a3502b743586c40f2a35e176b097d683bdd16fb3",
+   "note": "'It also inhabits … Russia' says the bird is found there, and Russia in Europe falls within the book's Russia.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Siberia, and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9222b19c34011ef975926b68d4463de72636d6e6d83de2fe4994a364137abc9f",
+   "note": "'It also inhabits … Russia, Siberia' says the bird is found there. Siberia, and the Russia of 1873, cover Asian Russia, though the book may mean only part of it, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Siberia, and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4cf188c17f143297c30af492fb30acda47207875bf9aacae890ef647b15299fc",
+   "note": "Gould writes \"It also inhabits ... Japan\", which names the area and says the bird is found there, matching \"Lives\". The year 1873 is as the grounds show it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Italy”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "73da0e0adb614ce937833fd0efd9c0e79ccb3605e646d3b183022f0fb28a75b8",
+   "note": "\"The southern limits […]\" places part of the range inside Italy, so the bird lives there. Filling the whole main part for a part of the land follows the page's stated clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Korea” and “South Korea” are filled and listed under “Lives”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dfedcc7f6807770d890d24ec7e693c53d01dadd344e16d89341ce032c2ab31b2",
+   "note": "\"native to parts […]\" names Korea as a place the bird lives. Under the ruling of 6 Dec 2026 the name fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7516edfe7cf93dbf0e451c5aa1a67185544b9c873f4a004fae1259798767cec5",
+   "note": "\"native to parts […] ... China\" names China as a place the bird is native to, with no hedge on it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iran” and “Kazakhstan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Iran and Kazakhstan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ff326bad2cd5087d6a49338d7dc83711b322a219ba5f511b88076ba029f30f69",
+   "note": "\"and to the […]\" names both lands as places the bird is native to.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The biggest woodpecker of Europe",
+   "key_sha256": "4c6a394e7652044d3bc891eb352d759c3cf0dc7e8704dd123c5a9a8b2d52afdb",
+   "note": "\"easily the largest […]\" carries the title \"The biggest woodpecker of Europe\", and the items under it are each grounded.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "92010a51925d0418e3c6844a75f57d21108aeaf6bc360d3ae7c3828a74d800b4",
+   "note": "The title stands over body weight (\"approximately 250 to […]\") and plumage (\"crow-sized ... entirely black apart […]\"), which are size and look. It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", so the words before it claim nothing more than the card does.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “It is not found in the Atlas range, in North Africa; at least it is not included in Loche’s ‘List of the Birds of Algeria’; consequently the European shores of the Mediterranean is the limit of its range in a southern direction”, and the map does not draw it: the book says the bird is not found in the Atlas range, in North Africa (at least a list of the birds of Algeria does not include it), and names the European shores of the Mediterranean as the limit of its range to the south.",
+   "key_sha256": "95bb82773e7f04c52f737740bbb4d33ecb05a5c8591dc010e08a3d44dd5b8ab0",
+   "note": "Gould (1873) says 'It is not found in the Atlas range, in North Africa; at least it is not included in Loche's List of the Birds of Algeria; consequently the European shores of the Mediterranean is the limit of its range in a southern direction'. The line's paraphrase keeps the hedge 'at least', drops only Loche's name, and adds nothing; leaving these words unmapped is right, since they state an absence and a limit.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Dryocopus martius",
+   "fact": "call1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It has two calls. The first is a short, high note, a loud whistle written kree-kree-kree; the second is a shrill screech given in flight.",
+   "key_sha256": "a3518ebb4cc2c2e20af03f674baec67477218e0a5549552fb1124359fcb12025",
+   "note": "The grounds say \"it has two […]\" and \"a screech-like […]\". The line drops \"done only twice […]\", which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  }
+ ]
+}

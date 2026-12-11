@@ -1,0 +1,82 @@
+{
+ "bird": "Cettia cetti",
+ "fills": [
+  {
+   "area": "su-ITY",
+   "kind": "lives",
+   "words": "It is abundant in Sicily",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "Italy",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "Greece",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "England and Wales",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "England and Wales",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "Scotland",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "Ireland",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it has been killed in England",
+   "why": "the book itself doubts this report: it fears that Temminck was misinformed",
+   "fact": "nd1"
+  },
+  {
+   "words": "the southern and eastern portions of the European continent and the northern regions of Africa",
+   "why": "parts of two continents, told by directions, and the book says no more than that it is inclined to consider the bird a native there",
+   "fact": "nd2"
+  },
+  {
+   "words": "the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally",
+   "why": "marshes, the borders of a lake and the country round a city; no area of the map’s set has these names",
+   "fact": "nd3"
+  },
+  {
+   "words": "a common species in Tuscany, where it breeds",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,589 @@
+{
+ "bird": "Rhyticeros plicatus",
+ "slug": "blyths-hornbill",
+ "name": "Blyth's Hornbill",
+ "sources": {
+  "wikipedia": "Blyth%27s_hornbill",
+  "wikidata": "Q1193728"
+ },
+ "why": [
+  "The article says of this bird that New Guinea has no other hornbill of its own, and that few birds that fly there are as big: that is the lead, with the male’s length beside it. The noisy wings, the walled-up nest and the folds of the casque follow in their parts.",
+  "The bird has no book and no picture: the page rests on the article, on Wikidata’s status and its two weights, and on the card’s nest. The article is short (26 sentences), so of Wikipedia’s own words the page shows only the figures that matter most, two food words and three names on the map; the map is filled for the one sentence that names lands of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "New Guinea’s only native hornbill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other hornbill is native to New Guinea.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A grown male’s length",
+       "stat": {
+        "id": "len",
+        "fig": "91",
+        "unit": "cm",
+        "as": "Up to 91 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is also among the biggest flying birds of that region.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male weighs",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female weighs",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s; the male’s is the greater."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is mostly black. His head is golden or orange-buff, and his throat and tail are white.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its eyes are reddish brown. The skin round them is bare and pale blue.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is smaller. She too is mostly black, with white on her throat and tail.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds look like the male, whether they are male or female.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Male and female both carry a very large bill and casque, coloured like horn.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the lands where it lives, it is found throughout the lowland forests.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It lives in the canopy, up among the tree tops.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The highest places where it lives lie 1,200 to 1,500 m above the sea; the lowest are at sea level.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit is its main food, and figs above all.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_ecology/p2/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_ecology/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it also eats small animals, insects among them.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "about two eggs",
+        "on": [
+         "wp:Distribution_and_ecology/p3/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes its nest in a big hollow of a rainforest tree.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest height, at least",
+        "stat": {
+         "id": "nest-lo",
+         "fig": "18",
+         "unit": "m",
+         "as": "at least 18 m",
+         "on": [
+          "wp:Distribution_and_ecology/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "Nest height, at most",
+        "other": true,
+        "stat": {
+         "id": "nest-hi",
+         "fig": "30",
+         "unit": "m",
+         "as": "up to 30 m",
+         "on": [
+          "wp:Distribution_and_ecology/p3/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "So high above the ground is the tree hollow with the nest."
+     }
+    },
+    {
+     "line": {
+      "id": "seal1",
+      "say": "While the eggs are sat on, and while the chicks are in the nest, the female stays shut inside the hollow.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "seal1b",
+      "say": "The entrance is plastered up with a mix of rotten wood and fruit pulp, so that she is largely sealed in. Only a narrow gap stays open, and through it the male feeds her.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it flies, its wings are loud. They make a rushing noise that you can tell the bird by.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It has a number of calls that carry far: throaty grunting and laughing.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "ID-MA",
+      "ID-MU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Moluccas"
+     }
+    },
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "SLB",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Solomon Islands"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "“Moluccas” is drawn as the two provinces Maluku and Maluku Utara, “New Guinea” as Papua New Guinea’s main part with the provinces Papua and Papua Barat. These five and the Solomon Islands are filled whole; the sentence gives the Solomon Islands as the eastern end of the range.",
+    "on": [
+     "wp:Distribution_and_ecology/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s. The Bismarck Archipelago in the first line below, and Wallacea in the smaller line, have no fill of their own. Melanesia is not filled as a whole: only the lands the first line names are. Queensland in Australia stays plain: the last line tells only of rare reports of sightings there, on the islands Saibai and Boigu.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives on the Moluccas, on New Guinea and in the Bismarck Archipelago; eastwards it reaches the Solomon Islands.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In two words, its home is Wallacea and Melanesia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "There are also rare reports of it from Saibai and Boigu, two Torres Strait islands that belong to Queensland in Australia.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is still widespread all over its large range.",
+      "on": [
+       "wp:Status_and_relationship_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Some tribal groups hunt this hornbill.",
+      "on": [
+       "wp:Status_and_relationship_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Because of this, it is getting rarer in some parts of New Guinea.",
+      "on": [
+       "wp:Status_and_relationship_with_humans/p1/s2",
+       "wp:Status_and_relationship_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Yet people have hunted it for tens of thousands of years, and it has stood up to that.",
+      "on": [
+       "wp:Status_and_relationship_with_humans/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "As long as enough of its habitat is kept, hunting alone is unlikely to become a serious threat, unless a growing population also means more hunting.",
+      "on": [
+       "wp:Status_and_relationship_with_humans/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People have likened the noise of its wings to steam that escapes from a steam locomotive.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A grown bird’s pale casque has folds: up to eight, depending on the bird’s age. A young bird’s casque has none.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Some tribal groups put its feathers in headdresses and wear its bill as an ornament. They use the lower half of the bill as the point of a spear.",
+      "on": [
+       "wp:Status_and_relationship_with_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also know it as the Papuan hornbill.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Tok Pisin, the local name for it is kokomo.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its everyday name honours Edward Blyth (1810–1873). He was an English zoologist, and looked after the Asiatic Society of Bengal’s museum as its curator.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It used to be put in the genus Aceros, not in Rhyticeros.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "At times it and the plain-pouched hornbill have been treated as one species; some have also taken the Narcondam and the wreathed hornbill for subspecies of it.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "not what a child asks first, and the sentence’s word for it needs an explanation that the sentence does not give"
+  },
+  {
+   "say": "Several subspecies have been described over its range.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the sentence gives no number; the six stand only in the box and in a list, which the page does not cite"
+  },
+  {
+   "say": "The upper limit of where it lives (1,200 to 1,500 m), as a figure of its own.",
+   "on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ],
+   "why": "said in a line of Habitat instead: on this short article a page may show 25 of Wikipedia’s own words, and they are spent on the length, the clutch, the nest’s height, two food words and the map’s three names"
+  },
+  {
+   "say": "It is a large hornbill.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the lead and the figures say how big"
+  },
+  {
+   "say": "The tree hollow of the nest is in the rainforest, 18 to 30 m up.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ],
+   "why": "the two heights stand on a ruler in Nesting; a line in Habitat would say them twice"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blyth’s hornbill”, the revision of 17 June 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q1193728, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Blyth’s Hornbill; the article uses that name in its title and Papuan hornbill in its body. The page’s head is the card’s, and Its names tells the other.",
+  "The length: the article gives its one length in a clause about the grown male, so the figure is named as the male’s; of the female it says only that she is smaller.",
+  "The weights are Wikidata’s alone (1.803 kg marked male, 1.61 kg marked female, each marked as an adult’s weight and each with a paper as its source); the article has no weight. The ruler they stand on ends at 10 kg, the nearest end the build has above them: a request for a shorter end is written.",
+  "The wingspan: the game card prints 150 cm; neither the article nor the item has one, and a page shows only the card’s nest. Said once, in the sources.",
+  "The casque: the article uses the word and does not say what a casque is. A first wording added a plain meaning for a child (a helmet, a raised part on top of the bill); the second reader of round 601 did not pass it, since no source in hand says it, so the word stands alone.",
+  "Who plasters the nest’s entrance: the sentence does not say whether the female, the male or both do the work, so the line is in the passive.",
+  "The last line of Conservation is the article’s own judgement about hunting; the page keeps its “unlikely” and its “unless”. Whose growing numbers the sentence means it does not say; the line says “a growing population” and no more.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year. The article’s box also names a trade convention’s appendix; that is no Red List status and stands only in the box, which the page does not cite.",
+  "The map rests on one sentence. Filled as “lives”: Maluku and Maluku Utara for the one name “Moluccas” (named); Papua New Guinea’s main part, Papua and Papua Barat for the one name “New Guinea” (named); the Solomon Islands (an end of the range: the sentence has the bird reach them in the east). Six areas.",
+  "The Solomon Islands as an end: on a map of islands no fill touches another. They are filled because they are the next island group beyond the islands of Papua New Guinea’s main part, which is filled; Bougainville, an area of its own in the set that lies between, is named by no sentence and stays plain. A list of subspecies in the article (a list, not a sentence) gives Bougainville and Buka a subspecies of their own, so the bird is there; the map cites sentences alone. A question for the builder.",
+  "Melanesia is an area of the set and the opening sentence names it as the bird’s home; another sentence names parts of it that the set has, so by the ruling of 6 Dec 2026 on parts and whole lands the parts are filled and Melanesia is not filled whole (Fiji, Vanuatu, New Caledonia and Bougainville stay plain). The line under the map says so. Wallacea is no area of the set.",
+  "The Bismarck Archipelago has no area of its own in the set; its islands lie inside Papua New Guinea’s main part, which is filled for “New Guinea”. The line under the map says only that it has no fill of its own.",
+  "Queensland and Australia are not filled: the one sentence that names them tells of sightings that are both rare and only reported, on two small islands of the Torres Strait. The ruling of 7 Dec 2026 that a land called rare for the bird is filled was not applied: here the word goes with reports of sightings, which is a hedge, and the part named is small beside the land.",
+  "The food pictures: a cherry for “fruits” and a beetle for “insects” are both stand-ins, and both pairs were read by a reader of pictures for earlier pages; the line under them says so. Figs, the favourite fruit, have no picture and are said in a line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_relationship_with_humans/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

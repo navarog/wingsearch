@@ -1,0 +1,191 @@
+{
+ "bird": "Eurylaimus ochromalus",
+ "fills": [
+  {
+   "area": "ID-BT",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "map1"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "map1"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "map1"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "map1"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "map1"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "map1"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Malaysia, Thailand, Myanmar, Singapore, and Brunei",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Malaysia, Thailand, Myanmar, Singapore, and Brunei",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Malaysia, Thailand, Myanmar, Singapore, and Brunei",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Malaysia, Thailand, Myanmar, Singapore, and Brunei",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRN",
+   "kind": "lives",
+   "words": "Malaysia, Thailand, Myanmar, Singapore, and Brunei",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KR",
+   "kind": "lives",
+   "words": "Riau Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KB",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KT",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KS",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KI",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-AC",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BB",
+   "kind": "lives",
+   "words": "Bangka Island, Belitung",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Tenasserim",
+   "why": "a name of the book’s, left in the book’s own words; the page fills no area for it",
+   "fact": "nd1"
+  },
+  {
+   "words": "Malacca",
+   "why": "a name of the book’s, left in the book’s own words; the page fills no area for it",
+   "fact": "nd2"
+  },
+  {
+   "words": "Borneo",
+   "why": "a name of the book’s, left in the book’s own words; the page fills no area for it",
+   "fact": "nd3"
+  }
+ ]
+}

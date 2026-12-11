@@ -1,0 +1,809 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Charadrius dubius",
+ "common": "Little Ringed Plover",
+ "card": {
+  "id": 408,
+  "common": "Little Ringed Plover",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 45,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "When they nest in hot open areas, these birds soak their feathers in water to cool off their chicks.",
+  "power": "Discard 1 [card] from your hand. If you do, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     0
+    ],
+    [
+     171,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "AEGIALITIS MINOR. Little Ringed Plover.",
+     "text": "ÆGIALITIS MINOR. Little Ringed Plover.",
+     "differences": [
+      {
+       "text_layer": "AEGIALITIS",
+       "scan": "ÆGIALITIS"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Little Ringed Plover”, Ægialitis minor: the card’s bird under an older name",
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     18
+    ],
+    [
+     171,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "In the British Islands the Little Ringed Plover is but seldom seen, and must be regarded as a merely accidental visitor during its periodical migrations, nearly every instance of its occurrence having taken place in spring and autumn.",
+     "text": "In the British Islands the Little Ringed Plover is but seldom seen, and must be regarded as a merely accidental visitor during its periodical migrations, nearly every instance of its occurrence having taken place in spring and autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     20
+    ],
+    [
+     171,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "On the continent of Europe it is numerous, and there, as well as in India and China, it is a regular migrant.",
+     "text": "On the continent of Europe it is numerous, and there, as well as in India and China, it is a regular migrant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     21
+    ],
+    [
+     171,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "From the vast powers of flight possessed by all the Plovers, we must not be surprised at learning that it is also found in Africa, being plentiful on the Nile and in the provinces of Algeria and Constantine.",
+     "text": "From the vast powers of flight possessed by all the Plovers, we must not be surprised at learning that it is also found in Africa, being plentiful on the Nile and in the provinces of Algeria and Constantine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     27
+    ],
+    [
+     171,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "Although frequently found on the shingly beaches of the coast, it is on the whole less maritime than its congener; for it rather affects the sides of inland waters",
+     "text": "Although frequently found on the shingly beaches of the coast, it is on the whole less maritime than its congener; for it rather affects the sides of inland waters",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     32
+    ],
+    [
+     171,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "With the exception of Britain, the Little Ring-Dotterel breeds in all the countries above mentioned, depositing its four freckled eggs either on the bare shingle or among the scanty herbage growing in the situations it affects.",
+     "text": "With the exception of Britain, the Little Ring-Dotterel breeds in all the countries above mentioned, depositing its four freckled eggs either on the bare shingle or among the scanty herbage growing in the situations it affects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     42
+    ],
+    [
+     171,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "Several of the common species were on the side of the reservoir at the same time; and Mr. Harting observed that its note was not a double whistle like the note of that bird, but was similar to that of the Common Sandpiper.",
+     "text": "Several of the common species were on the side of the reservoir at the same time; and Mr. Harting observed that its note was not a double whistle like the note of that bird, but was similar to that of the Common Sandpiper.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 172,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     172,
+     0
+    ],
+    [
+     172,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "unnumbered page",
+     "text_layer": "Nilsson states that it occasionally visits Sweden in summer, Temminck that it is found in Germany and Central Europe; it certainly inhabits Provence and Italy; Bailly gives it a place in his ‘ Ornithologie de la Savoie;’ Lord Lilford found it tolerably abundant in Corfu in April and May, particularly in the Val de Corissia and Potamo, but only remaining a few days; Mr. Wright says it is common in Malta and Gozo, where it arrives in March.",
+     "text": "Nilsson states that it occasionally visits Sweden in summer, Temminck that it is found in Germany and Central Europe; it certainly inhabits Provence and Italy; Bailly gives it a place in his ‘ Ornithologie de la Savoie;’ Lord Lilford found it tolerably abundant in Corfu in April and May, particularly in the Val de Corissia and Potamo, but only remaining a few days; Mr. Wright says it is common in Malta and Gozo, where it arrives in March.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n171/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 172,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     172,
+     33
+    ],
+    [
+     172,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "unnumbered page",
+     "text_layer": "The Little Ring-Plover is said to migrate in small companies of from five to ten in number, the movement being always made at night—to be sociable in its habits, several broods being brought out im the same locality—and not shy, but admitting of a somewhat near approach.",
+     "text": "The Little Ring-Plover is said to migrate in small companies of from five to ten in number, the movement being always made at night—to be sociable in its habits, several broods being brought out in the same locality—and not shy, but admitting of a somewhat near approach.",
+     "differences": [
+      {
+       "text_layer": "out im the",
+       "scan": "out in the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n171/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 172,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     172,
+     35
+    ],
+    [
+     172,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "unnumbered page",
+     "text_layer": "Its food consists of larve, worms, and the infinite number of insects which occur on the borders of the waters it frequents.",
+     "text": "Its food consists of larvæ, worms, and the infinite number of insects which occur on the borders of the waters it frequents.",
+     "differences": [
+      {
+       "text_layer": "of larve,",
+       "scan": "of larvæ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n171/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     44
+    ],
+    [
+     171,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "The thick and fleshy ring round the eye was of a bright straw-yellow; the bill black, with a tinge of fleshy yellow at the base of the under mandible; the eyes black, full, and round; the outer tail-feathers, instead of being wholly white (as is generally the case in the ordinary species), had a dusky spot on their inner webs; the primaries are of a uniform blackish brown, with the exception of the shaft of the outer one, which is white; while in the larger species the shafts of all the primaries are white.",
+     "text": "The thick and fleshy ring round the eye was of a bright straw-yellow; the bill black, with a tinge of fleshy yellow at the base of the under mandible; the eyes black, full, and round; the outer tail-feathers, instead of being wholly white (as is generally the case in the ordinary species), had a dusky spot on their inner webs; the primaries are of a uniform blackish brown, with the exception of the shaft of the outer one, which is white; while in the larger species the shafts of all the primaries are white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 171,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     171,
+     50
+    ],
+    [
+     171,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "unnumbered page",
+     "text_layer": "The weight of this specimen, a young male bird of the year in capital condition, was 1+ oz. and 65 grains, while that of a female of the Common Ring-Dotterel shot the same day was 2! oz.",
+     "text": "The weight of this specimen, a young male bird of the year in capital condition, was 1¼ oz. and 65 grains, while that of a female of the Common Ring-Dotterel shot the same day was 2¼ oz.",
+     "differences": [
+      {
+       "text_layer": "was 1+ oz.",
+       "scan": "was 1¼ oz."
+      },
+      {
+       "text_layer": "was 2! oz.",
+       "scan": "was 2¼ oz."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "habits1",
+     "habitat1",
+     "nest1",
+     "voice2",
+     "range5",
+     "nest6",
+     "food1",
+     "habits6",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 171,
+   "parts": [
+    "Vog., tom. i. p. 324, fluviatilis, Bechst."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 171,
+   "parts": [
+    "Deutschl., tom. iv. p. 422. —_-—_—— curonicus, Beseke, Vog."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 171,
+   "parts": [
+    "Ross.-Asiat., tom. il. p. 144? —__——— intermedius, Ménét."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 171,
+   "parts": [
+    "Eur., p. 71. minor, Boie, Isis, 1822, p. 558."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 171,
+   "parts": [
+    [
+     "It will be seen,",
+     "extensive range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 171,
+   "parts": [
+    [
+     "Many of the habits",
+     "the wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 171,
+   "parts": [
+    [
+     "The following notes",
+     "August 1864."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 171,
+   "parts": [
+    [
+     "I have stated",
+     "well, per-"
+    ],
+    {
+     "leaf": 172,
+     "p": [
+      "haps, to name",
+      "been observed."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 172,
+   "parts": [
+    [
+     "Dickson and Ross",
+     "its habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 172,
+   "parts": [
+    [
+     "Mr. Hoy informed",
+     "it breeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 172,
+   "parts": [
+    [
+     "It lays its eggs",
+     "being used."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 172,
+   "parts": [
+    [
+     "It is very partial",
+     "the Continent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 172,
+   "parts": [
+    [
+     "It may also frequently",
+     "wiry grass.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 172,
+   "parts": [
+    [
+     "Mr. Yarrell describes",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 172,
+   "parts": [
+    [
+     "Bailly states that",
+     "4. heatecula."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 172,
+   "parts": [
+    [
+     "It arrives in",
+     "its congener."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 172,
+   "parts": [
+    [
+     "For the purpose",
+     "same purpose."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 172,
+   "parts": [
+    [
+     "In May and June",
+     "of water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 172,
+   "parts": [
+    [
+     "“Its habits, manners,",
+     "ordinary species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 172,
+   "parts": [
+    [
+     "If the nest or",
+     "flute-like cries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 172,
+   "parts": [
+    [
+     "Sometimes they are",
+     "AL. cantianus.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "habits1",
+  "habitat1",
+  "nest1",
+  "voice2",
+  "range5",
+  "nest6",
+  "food1",
+  "habits6",
+  "size2"
+ ]
+}

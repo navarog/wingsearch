@@ -1,0 +1,110 @@
+{
+ "bird": "Coccothraustes coccothraustes",
+ "fills": [
+  {
+   "area": "MAR",
+   "kind": "lives",
+   "words": "In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia",
+   "fact": "map1"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia",
+   "fact": "map1"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia",
+   "fact": "map1"
+  },
+  {
+   "area": "TUR",
+   "kind": "all-year",
+   "words": "as well as in Asia Minor, it is a more abundant resident species",
+   "fact": "map2"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "northern Iran",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Siberia, Manchuria and North Korea",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-northeast-china",
+   "kind": "lives",
+   "words": "Siberia, Manchuria and North Korea",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "lives",
+   "words": "Siberia, Manchuria and North Korea",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "North Japan",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "excepting Cornwall, even as far north as the Lake district and Northumberland",
+   "why": "Cornwall is the one county where the book says no nest had been found. The Lake district and Northumberland stand after “as far north as”: they tell how far north in England the nests reach, and the book adds that the bird becomes rare there. All three are parts of England; the map’s set has no area for any of them",
+   "fact": "nd1"
+  },
+  {
+   "words": "To Ireland this Finch is only a rare and irregular wanderer in winter",
+   "why": "the book has the bird there only as a rare and irregular wanderer in winter: a straggler",
+   "fact": "nd2"
+  },
+  {
+   "words": "Over Central Europe, in suitable localities, it appears to be generally distributed, although nowhere very common; but in the south, from Spain to Turkey",
+   "why": "“Central Europe” and “the south” are parts of a continent, told by their place in it, and no area of the map’s set has such a name; “from Spain to Turkey” is a span between two ends",
+   "fact": "nd3"
+  },
+  {
+   "words": "has wandered to Egypt and Palestine",
+   "why": "the book says the bird has wandered there: a straggler",
+   "fact": "nd5"
+  },
+  {
+   "words": "Even to the south of Scandinavia the Hawfinch is only an occasional visitor",
+   "why": "the book calls the bird only an occasional visitor there",
+   "fact": "nd6"
+  },
+  {
+   "words": "as far north as the St. Petersburg district",
+   "why": "a limit (“as far north as”), and no area of the map’s set has that name",
+   "fact": "nd7"
+  }
+ ]
+}

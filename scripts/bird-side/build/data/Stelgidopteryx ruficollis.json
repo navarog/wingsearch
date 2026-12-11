@@ -1,0 +1,283 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Stelgidopteryx ruficollis",
+ "common": "Southern Rough-Winged Swallow",
+ "card": {
+  "id": 681,
+  "common": "Southern Rough-Winged Swallow",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 29,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These swallows circle over water catching insects, and nest in burrows in banks.",
+  "power": "Discard 1 [invertebrate] to draw 2 [card]. You may tuck 1 or both of them behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 72,
+   "page": "36",
+   "lines": [
+    [
+     72,
+     9
+    ],
+    [
+     72,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "36",
+     "text_layer": "32. STELGIDOPTERYX RUFICOLLIS (VieilL). (RED-NECKED SWALLOW.)",
+     "text": "32. STELGIDOPTERYX RUFICOLLIS (Vieill.). (RED-NECKED SWALLOW.)",
+     "differences": [
+      {
+       "text_layer": "(VieilL).",
+       "scan": "(Vieill.)."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Red-necked Swallow”, Stelgidopteryx ruficollis: the card’s bird under the book’s English name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 72,
+   "page": "36",
+   "lines": [
+    [
+     72,
+     13
+    ],
+    [
+     72,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "36",
+     "text_layer": "Description. — Above brown, head darker, rump paler; wings and tail blackish brown, coverts edged with pale brown, external secondaries margined with whitish; beneath pale ashy brown; throat rufous; middle of belly pale yellowish; crissum white, tipped with black: total length 5-0 inches, wing 4-3, tail 2'0.",
+     "text": "Description. — Above brown, head darker, rump paler; wings and tail blackish brown, coverts edged with pale brown, external secondaries margined with whitish; beneath pale ashy brown; throat rufous; middle of belly pale yellowish; crissum white, tipped with black: total length 5·0 inches, wing 4·3, tail 2·0.",
+     "differences": [
+      {
+       "text_layer": "5-0 inches",
+       "scan": "5·0 inches"
+      },
+      {
+       "text_layer": "wing 4-3",
+       "scan": "wing 4·3"
+      },
+      {
+       "text_layer": "tail 2'0",
+       "scan": "tail 2·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 72,
+   "page": "36",
+   "lines": [
+    [
+     72,
+     16
+    ],
+    [
+     72,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "36",
+     "text_layer": "total length 5-0 inches",
+     "text": "total length 5·0 inches",
+     "differences": [
+      {
+       "text_layer": "5-0 inches",
+       "scan": "5·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "5·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 72,
+   "page": "36",
+   "lines": [
+    [
+     72,
+     19
+    ],
+    [
+     72,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "36",
+     "text_layer": "Mr. Barrows tells us that this species is abundant in Entrerios throughout the summer, arriving from the north early in August, and is said to nest in holes in banks.",
+     "text": "Mr. Barrows tells us that this species is abundant in Entrerios throughout the summer, arriving from the north early in August, and is said to nest in holes in banks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 72,
+   "page": "36",
+   "lines": [
+    [
+     72,
+     18
+    ],
+    [
+     72,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "36",
+     "text_layer": "Hob. South America.",
+     "text": "Hab. South America.",
+     "differences": [
+      {
+       "text_layer": "Hob.",
+       "scan": "Hab."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "nest1",
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "number1",
+  "nest1",
+  "range1"
+ ]
+}

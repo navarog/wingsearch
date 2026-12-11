@@ -1,0 +1,728 @@
+{
+ "bird": "Nyctidromus albicollis",
+ "slug": "common-pauraque",
+ "name": "Common Pauraque",
+ "sources": {
+  "wikipedia": "Pauraque",
+  "wikidata": "Q1122212"
+ },
+ "why": [
+  "The lead is the bird on the ground: the article has it long-legged for a nightjar, more of a ground bird than its kin, ready to run where others would fly, and often at rest on a road. That sets it apart from the nightjars a child may know, and it is easy to picture.",
+  "The article is short, so the page spends few of Wikipedia’s own words: the length, one number word for the clutch, one food word and the names of five lands on the map. The 1903 book describes one form of the bird only, the one of Texas, and every line from it says so. The map has two filled ends and an empty middle; the line under it says why."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Long legs, for a nightjar",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The pauraque’s legs are long, as nightjars go, and it keeps to the ground more than most related birds do.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Startled, it will sometimes run off instead of taking wing.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Roads and tracks are among its frequent resting places.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a bird of the night, like other nightjars, and takes to the air when dusk falls.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22–28",
+        "unit": "cm",
+        "as": "22–28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2",
+          "from": "Length 13.00",
+          "to": "extent 25.00"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for a grown bird."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It comes in two colourings: mottled greyish-brown, or mottled reddish-brown.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its tail is long, and its wings are broad and rounded.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A buff ring round the eye and a buff stripe on the face stand out against the face’s reddish sides.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "On a grown male there is a white band close to each wing tip, and the outer feathers of his tail are mostly white.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "sex1b",
+      "say": "The female has a narrower band on the wing and less white in her tail.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is open woodland and grassland, and scrub and fields of crops as well.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "As a rule it likes a mix best: thick plants to hide in by day, forest above all, and open country for hunting after dark, maybe even a river or a wetland.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_ecology/p3/s6",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The word under the picture is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like the birds related to it, it eats insects that it catches on the wing.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Usually it catches them in flights from a low perch; it also searches for food over open ground.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Distribution_and_ecology/p4/s1",
+        "from": "two"
+       },
+       "also": {
+        "label": "A 1903 book, for one form of the bird:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "Eggs 2",
+         "to": "Eggs 2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A grown bird, by Wikidata"
+       },
+       {
+        "label": "At birth, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "hatch",
+         "wd": "P2067:1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest. The eggs are laid straight on bare ground or on fallen leaves.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the eggs of the bird’s Texas form laid on the ground, in woods or thickets.",
+      "on": [
+       "nest1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pinkish, long and elliptical. Sometimes there is only one egg.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s1",
+       "wp:Distribution_and_ecology/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book describes eggs of the Texas form as “creamy-buff or salmon-color”, splashed and spotted with pinkish, brown and lilac.",
+      "on": [
+       "nest1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A male’s song varies a great deal. Among its sounds are soft “puk puk” notes and a whistle like “who-r-you”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "In his courtship flight he flutters round the female and gives a “whip” note.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "The female’s own call: “whip” sounds in quick succession.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "into Texas, where common",
+       "to": "into Texas, where common"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "N. E. Mexico",
+       "to": "N. E. Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the valley of the Lower Rio Grande",
+       "to": "the valley of the Lower Rio Grande"
+      },
+      "why": "a river’s valley, for which the map’s set has no area; Texas, where the book places it, is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas and Mexico are each filled whole, though the 1903 book, which describes one form of the bird, names only the north-east of Mexico and, in Texas, the valley of the Lower Rio Grande.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_ecology/p2/s1",
+      "from": "central and southern Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_ecology/p2/s1",
+      "from": "adjacent parts of Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_ecology/p2/s1",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_ecology/p2/s1",
+      "from": "Argentina"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_ecology/p2/s1",
+      "from": "Uruguay"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Texas and Mexico are filled from a book of 1903 that describes only the bird’s form there; the five lands of South America are filled from one sentence of Wikipedia’s. Brazil and Bolivia are filled whole, though that sentence names only the centre and south of Brazil and the parts of Bolivia beside them. Between Mexico and Brazil nothing is filled: the first line below takes the breeding range right through, but no source read names a land there. Of the United States only Texas is filled. The Paraná is a river and is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range covers the tropics and subtropics of the Americas, from southern Texas down to the region of the lower Paraná River.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most pauraques stay in the same place all year. The ones that breed in the United States may fly to eastern Mexico for the winter.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "One form of the bird holds the southern end: Brazil’s centre and south, the parts of Bolivia next to them, Paraguay, and on into Argentina and Uruguay.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Even there the birds do not seem to migrate. Right at the limit, though, they live only here and there.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It adapts easily and puts up well with people changing its habitat. A little clearing of forest has in fact helped it.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Logging leaves patches of low, regrowing plants, and there the birds hunt better.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It does give up places that are heavily built over or cut completely bare.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Dogs and cats that have gone wild are a great danger to it: where there are many of them, the pauraque disappears.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its genus name, Nyctidromus, is built from two Ancient Greek word parts: one meaning “night”, the other “racer”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1783 an English bird expert described it under the name “white-throated goatsucker”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Its scientific name still says so: albicollis is made from Latin for “white” and “necked”.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The word “pauraque” may simply copy the wailing call that the bird gives.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Common pauraque” is its other name; the first word sets it apart from similar species.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its genus holds just one other bird, Anthony’s nightjar.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a German naturalist, described it for science in 1789 and named it Caprimulgus albicollis, in one genus with every other nightjar.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its genus of today, Nyctidromus, was set up in 1838 by John Gould.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book spells the name another way: it calls the bird’s Texas form “Merrill’s Parauque”, after a Dr. J. C. Merrill.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book, after its words on the eggs of the Texas form: “They are found in Texas from the middle of April through June.”",
+   "on": [
+    "nest1",
+    "range2"
+   ],
+   "why": "“They” may be the eggs or the birds; the book does not make it plain, so the page tells neither reading"
+  },
+  {
+   "say": "At the edge of the range it is scarce in the Brazilian state of Rio Grande do Sul, and no breeding is on record from Argentina’s province of Entre Ríos.",
+   "on": [
+    "wp:Distribution_and_ecology/p2/s3"
+   ],
+   "why": "a state and a province whose names tell a child little; the small line under the southern lands keeps that the bird is patchy at the limit. Both lie inside lands the map fills"
+  },
+  {
+   "say": "Of the bird in Uruguay not much is known, apart from a fair-sized population along one river, the Yaguarón.",
+   "on": [
+    "wp:Distribution_and_ecology/p2/s3"
+   ],
+   "why": "a detail of one river; told in the doubts, where the fill of Uruguay is weighed"
+  },
+  {
+   "say": "The article counts six subspecies in one place and seven in another.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the article is at odds with itself, and “subspecies” wants explaining"
+  },
+  {
+   "say": "The 1789 description goes back to a preserved bird kept in London; people believed it was from Cayenne, in French Guiana.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a land named in passing and with a hedge; Its names is full"
+  },
+  {
+   "say": "Wikidata calls the bird nocturnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source there is given only as an item number; the lead says the same from the article"
+  },
+  {
+   "say": "Wikidata has a second mass, 8 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "nothing read says whether an egg or a hatchling was weighed"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 1.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a number with a fraction, which a page may not show as a count"
+  },
+  {
+   "say": "The 1903 book gives the eggs of the Texas form as “1.25 × 0.92”, the length varying by about 0.25.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book names no unit"
+  },
+  {
+   "say": "The same book measures wing and tail of the Texas form at 7.50 each.",
+   "on": [
+    "size2"
+   ],
+   "why": "the book names no unit; its length and its spread of wings stand behind the “i” of the length"
+  },
+  {
+   "say": "The lower leg is bare.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ],
+   "why": "the article’s word for that part of the leg wants explaining"
+  },
+  {
+   "say": "The whistle of the song is also written “weeeow wheeooo”.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the page keeps the easier “who-r-you”, and so spends fewer of Wikipedia’s own words"
+  },
+  {
+   "say": "The English expert of 1783 was John Latham, in a book he called a General Synopsis; Gmelin wrote in an edition of the Systema Naturae.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "names of people and titles of old books; Its names is full"
+  },
+  {
+   "say": "Among nightjars it is of middle size.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the length says as much"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book: Coues, 1903, describes only the form merrilli, which it calls Merrill’s Parauque and places in north-eastern Mexico and Texas. Every line of the page that rests on it is told as of the bird’s Texas form, not of the whole species.",
+  "The length: the article gives 22–28 cm. The 1903 book’s “Length 13.00” names no unit; as inches it would be 33 cm, above the article’s span. The article says its subspecies differ in size, so the two need not be at odds. The article’s figure stands on the face; the book’s words are behind the “i” of the length and are not turned into centimetres.",
+  "The wingspan: no sentence of the article gives one, and Wikidata has none. The book’s “extent 25.00” for the Texas form names no unit (as inches, 63.5 cm; the card prints 56). It is shown only in the book’s own words, behind the “i” of the length, so the page has no note that a wingspan was not found.",
+  "The weight: the article gives none. Wikidata’s 53 gram, marked as an adult’s weight and taken from a paper on bird sizes, is shown and named as Wikidata’s. Its other mass, 8 gram, is marked as a birth weight and is not shown.",
+  "The clutch: the article has two eggs, sometimes one; the 1903 book has “Eggs 2” for the Texas form. Both are shown. Wikidata’s “litter size” of 1.4 is a number with a fraction and is not shown.",
+  "The eggs’ colour: the article calls them pinkish, the 1903 book creamy-buff or salmon-coloured with spots. Both are told, each as its source’s.",
+  "The subspecies: the article counts six under Taxonomy and seven under Description. The page gives no count.",
+  "The book’s sentence on Texas from the middle of April through June begins with “They”, right after its account of the eggs. It may mean the eggs or the birds. The page shows neither reading; the sentence is among the candidates, and no fill and no legend word of the map rests on it.",
+  "The map, Texas and Mexico: filled as “Lives” from the 1903 book’s one sentence on the range of the form merrilli. Mexico is filled whole for “N. E. Mexico” and Texas whole for the book’s valley of the Lower Rio Grande, by the rule of names; the line under the legend says so. The article names southern Texas as the northern end of the breeding range and eastern Mexico as a possible winter land of the United States birds; both lands are filled from the book already, so no sentence adds a fill there.",
+  "The map, South America: Brazil, Bolivia, Paraguay, Argentina and Uruguay are filled as “Lives” from the one sentence on the southernmost subspecies. Brazil and Bolivia by the clause “part” (the sentence names the centre and south of the one and the neighbouring parts of the other; the set has no area for either part, and neither is small beside its land), the other three by the clause “named”. These five do not join the fills of Texas and Mexico. They are not ends named with “south to”: the sentence names them as lands where a form of the bird lives, so they are filled, and the line under the map says which parts of Brazil and Bolivia the sentence names and that nothing between Mexico and Brazil is filled.",
+  "The map, Uruguay: the sentence on the southernmost subspecies names it plainly; a later sentence says that little is known of the bird there beyond a fair-sized population on one river. That is taken as scarce and little known, not as a straggler or a hedge on whether the bird is there, and the land is filled.",
+  "The map, parts inside the fills: a later sentence names a state the set has, Rio Grande do Sul, where it calls the bird scarce, and a province the set has no area for, Entre Ríos, where no breeding is on record. Brazil is filled whole all the same: the state is named as an example of the patchy limit, not as the bird’s one place in Brazil. Argentina is filled whole, Entre Ríos included. No line of the page names either.",
+  "The map, the middle of the range: the article’s opening places the bird in the New World’s tropics and subtropics; no sentence names a land between Mexico and Brazil. The game card prints Central America and South America. The map shows less than the first line of Range says, and the line under it tells the reader so.",
+  "The map, French Guiana: named in the article only as where an old specimen was believed to come from. Not filled, and not named on the page.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status and names no year.",
+  "When it is active: the lead says from the article that it is a bird of the night. Wikidata says so too, but names its source only by an item number, so that statement is not shown.",
+  "The song: the article writes the whistle out in two ways. The page keeps one of them inside a line of its own and shows no block of Wikipedia’s words.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the days on the eggs, whose source is a work this site links and never copies.",
+  "No ruler: the sources give one length in centimetres and one weight in grams, so no two figures share a unit."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_ecology/p4/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}
