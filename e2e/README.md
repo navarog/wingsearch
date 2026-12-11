@@ -1906,9 +1906,11 @@ in which every address of another host is answered by the test with an empty pag
 and a host of Analytics or of the counter is refused.
 A press on the sign and Enter on it must each open the form's address in a new tab that cannot reach the page it came from,
 with the list left at its address and no card opened;
-a press on the card inside the sign's room,
-beside the sign,
-must open the bird's page;
+a press on the card as a whole,
+which lands at the card's middle,
+must open the bird's page,
+and so must a press on the card inside the sign's room,
+beside the sign;
 and a press on the sign of that page must open the form and leave the page open.
 The requests that left the site must be those three, to the form's address, and nothing else.
 Tab from the card must come to its sign, which must show a ring, Shift+Tab must go back to the card, and Enter on the card must open its page.
@@ -1920,6 +1922,8 @@ and on the card's page at 1280x800,
 The sign's box,
 made 5px larger on every side for the ring the keyboard draws round it,
 must lie on none of the card's marks (each of its pictures, each run of its letters, and the boxes of its name, its habitats, its power and its foot);
+the sign must not lie on the card's middle or within a pixel of it,
+where a press on the card as a whole lands;
 the sign must be inside the card,
 44px wide or more,
 44px high or more in the phone project and 24px in the desktop project,
@@ -1943,7 +1947,7 @@ which has no words for the sign,
 the words must be the English ones and say that they are English on their own element,
 and the link's name must hold the bird's German name;
 the address must still hold the English name.
-With a long made-up translation the sign must stay on its card and off the card's marks,
+With a long made-up translation the sign must stay on its card and off the card's marks and its middle,
 of a size for a mouse or a finger,
 in the list and on the page,
 at the sizes of the list's tests but for 320x568 in the place of 330x640;

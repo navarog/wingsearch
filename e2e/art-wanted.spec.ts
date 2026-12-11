@@ -128,6 +128,8 @@ interface Lies {
   /** The words as they are set: the size of their letters, and whether some of them are cut off. */
   letters: number
   cut: boolean
+  /** Whether the sign lies on the card's middle, or within a pixel of it: where a press on the card as a whole lands. */
+  onMiddle: boolean
 }
 /**
  * Where the sign lies on its card. `holder` is what holds both: a tile of the list, or the card's
@@ -137,7 +139,7 @@ interface Lies {
  */
 const lies = (holder: Element): Lies => {
   const link = holder.querySelector('app-art-wanted a.art-wanted')
-  if (!link) return { sign: null, over: [], outside: [], letters: 0, cut: false }
+  if (!link) return { sign: null, over: [], outside: [], letters: 0, cut: false, onMiddle: false }
   // The ring round the sign while the keyboard is on it: 3px, 2px away.
   const RING = 5
   const card = holder.querySelector('.content-wrapper').getBoundingClientRect()
@@ -169,6 +171,8 @@ const lies = (holder: Element): Lies => {
     ].filter(Boolean),
     letters: parseFloat(getComputedStyle(link).fontSize),
     cut: words.scrollHeight > words.clientHeight + 1 || words.scrollWidth > words.clientWidth + 1,
+    onMiddle: card.left + card.width / 2 > sign.left - 1 && card.left + card.width / 2 < sign.right + 1
+      && card.top + card.height / 2 > sign.top - 1 && card.top + card.height / 2 < sign.bottom + 1,
   }
 }
 /** What is wrong with where a card's sign lies, for a finger where `finger` says so. Nothing, where it lies well. */
@@ -178,6 +182,7 @@ function faults(card: Card, found: Lies, finger: boolean, wholeWords = true): st
   return [
     ...found.over.map(mark => `lies on ${mark}`),
     ...found.outside.map(side => `reaches out of the card at the ${side}`),
+    found.onMiddle ? 'lies on the card\'s middle, where a press on the card lands' : '',
     found.sign.width < 44 - 0.5 ? `is ${found.sign.width}px wide` : '',
     found.sign.height < least - 0.5 ? `is ${found.sign.height}px high, under the ${least}px of a ${finger ? 'finger' : 'mouse'}` : '',
     found.letters < 11 ? `has letters of ${found.letters}px` : '',
@@ -358,7 +363,7 @@ async function withList(page: Page, change: (ids: number[]) => number[]) {
 // Following the sign asks another site for a page, which the guard of fixtures.ts counts against a
 // test. So this test opens a browser profile of its own, in which every address of another host is
 // answered here: the presses and the new tabs are real, and no request reaches GitHub.
-test('a press and Enter on the sign open the form in a tab of its own and leave the list where it is; a press beside the sign opens the bird\'s page', async ({
+test('a press and Enter on the sign open the form in a tab of its own and leave the list where it is; a press at the card\'s middle or beside the sign opens the bird\'s page', async ({
   browser, baseURL,
 }) => {
   const { viewport, deviceScaleFactor, isMobile, hasTouch } = test.info().project.use
@@ -400,14 +405,25 @@ test('a press and Enter on the sign open the form in a tab of its own and leave 
   await expectPath(page, '')
   await expect(page.locator('.card-page')).toHaveCount(0)
 
+  // A press on the card as a whole lands at the card's middle, and the middle is the card's: the
+  // bird's page. (The sign lay over the middle at first, and such a press opened nothing of the card.)
+  await control(tile).click()
+  await expectPath(page, `card/${BIRD.id}`)
+  await shows(page, BIRD.id)
+  expect(context.pages()).toHaveLength(1)
+  await page.goBack()
+  await expectPath(page, '')
+  await expect(page.locator('.card-page')).toHaveCount(0)
+  await expect(sign(tile)).toBeVisible()
+
   // A press on the card beside the sign, inside the room the sign stands in: the bird's page.
   const beside = await tile.evaluate(el => {
     const card = el.querySelector('.content-wrapper').getBoundingClientRect()
     const link = el.querySelector('app-art-wanted a').getBoundingClientRect()
     const room = el.querySelector('app-art-wanted').getBoundingClientRect()
-    // Above the sign, in the middle of what the room has left over it.
-    const point = { x: link.left + link.width / 2, y: (room.top + link.top) / 2 }
-    return { ...point, inRoom: point.y > room.top && point.y < link.top - 1, onCard: point.y > card.top && point.y < card.bottom,
+    // Under the sign, in the middle of what the room has left under it.
+    const point = { x: link.left + link.width / 2, y: (link.bottom + room.bottom) / 2 }
+    return { ...point, inRoom: point.y > link.bottom + 1 && point.y < room.bottom, onCard: point.y > card.top && point.y < card.bottom,
       hit: document.elementFromPoint(point.x, point.y)?.closest('mat-card, app-art-wanted a')?.localName ?? null }
   })
   expect([beside.inRoom, beside.onCard, beside.hit]).toEqual([true, true, 'mat-card'])
@@ -469,8 +485,9 @@ test('Tab reaches the card and then its sign, Shift+Tab goes back to the card, a
 // ---- where the sign lies ----
 
 // Every card that carries the sign, in the list and on its page, at the two sizes of each project:
-// the sign lies on none of the card's marks, also with the ring the keyboard draws round it, it is
-// inside the card, it is large enough for a mouse or a finger, and all of its words are there.
+// the sign lies on none of the card's marks, also with the ring the keyboard draws round it, and
+// not on the card's middle, it is inside the card, it is large enough for a mouse or a finger, and
+// all of its words are there.
 // The cards are gone through in halves, so that no test is long. Each says a limit of its own, by
 // the rule of README.md ("How long a test may take"): a load took 2 s and a look half a second at
 // the most on a busy machine (11 Dec 2026), which is 12 s for a half of twenty-one cards, and the
@@ -574,9 +591,9 @@ test('in German the sign says its words in English and says that they are Englis
 })
 
 // A translation can be longer than the English words. Made up here: a German that has a long
-// sentence for the sign. The words give way (smaller letters, more lines, and dots at the end where
-// four lines do not hold them); the sign stays on its card, off the card's marks, and of a size for
-// a mouse or a finger.
+// sentence for the sign. The words give way (more lines, and dots at the end where the room's
+// lines do not hold them); the sign stays on its card, off the card's marks and its middle, and of
+// a size for a mouse or a finger.
 const LONG = 'Würdest du diesen Vogel vielleicht von Hand für Wingsearch zeichnen oder malen wollen?'
 for (const [project, sizes] of Object.entries({ desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [320, 568]] })) {
   for (const [width, height] of sizes) {

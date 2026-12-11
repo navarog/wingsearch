@@ -1985,13 +1985,14 @@ by a stored choice and by a choice made in the panel;
 a press and Enter on the sign opening the form in a tab of its own,
 in a browser profile of the test's own where the form's address is answered by the test,
 with the list left where it is,
-and a press beside the sign opening the bird's page;
+and a press at the card's middle or beside the sign opening the bird's page;
 Tab reaching the card and then its sign,
 which shows a ring;
 every card that carries the sign,
 in the list and on its page,
 at two sizes of each project,
 with the sign and that ring on none of the card's marks,
+the sign not on the card's middle,
 inside the card,
 of a size for a mouse or a finger and with all of its words;
 the words standing out from their ground;
@@ -8671,28 +8672,41 @@ It is shown to a visitor whose display is the historical plates, in the list and
   the card's English name and its id,
   and nothing of the visitor.
   Its name for a screen reader is its words, the bird's name as the visitor's cards print it, and "(opens GitHub in a new tab)".
-- **The sign's room is a share of the card that no mark of a card reaches.**
+- **The sign's room is a share of the card that no mark of a card reaches, above the card's middle.**
   Whoever draws the sign gives it a box that is the card's (`.card-tile` and `.card-content` are `position: relative` for that),
   and the sign's element is laid out in shares of that box:
-  from 25% to 95% of its width and from 28% to 60.5% of its height.
+  from 25% to 95% of its width and from 26% to 49% of its height.
   Measured on every card of the list,
   in the list and on its page,
   in windows from 320 to 1280px wide:
   the left column of a bird card (points, nest, eggs, beak) ends at 19.2% of the width,
-  the name box of a bird card or a hummingbird card at 27.3% of the height at the most,
-  and the wingspan begins at 63.5% of the height.
-  The sign stands at the foot of that room, as wide as its words and never wider or taller than the room.
+  the name box of a bird card at 22.4% of the height at the most,
+  and that of a hummingbird card at 27.3%.
+  The sign stands at the top of that room, under the card's name, as wide as its words and never wider or taller than the room.
+  On a hummingbird card it begins at 30% of the height, under that card's taller name box.
+  **The room ends above the card's middle, because a card of the list is a control, and a control takes a press at its middle.**
+  The sign stood at the foot of a taller room at first, over the card's middle, and a press on the card as a whole opened the form and not the bird's page.
   The room takes no press (`pointer-events: none`), so a press beside the sign is the card's.
   The letters follow the card's height (`cqh` of the room) between 11 and 16px, and on a small card the words take two lines.
   **The words give way and the target does not**:
   a longer translation takes more lines,
-  up to four,
+  up to three on a bird card and two on a hummingbird card,
+  which is what the room holds on the smallest card,
   and then ends in dots,
   while the link keeps 44px of height below 600px and on a coarse pointer,
   and 24px elsewhere.
   The words are `#33627a` on white, 6.63 to 1, inside a dashed line of the same colour, so that the sign reads as the site's own and not as a part of the printed card.
-  The keyboard shows on it as a ring of 3px, 2px away, with white inside it; the room's edges keep that ring off the card's marks, by 1.6px on the smallest card the list draws (150px wide).
-  **A mark that is added to a card, or moved, and reaches into the room fails `e2e/art-wanted.spec.ts`**, which reads every card that carries the sign at two sizes of each project.
+  The keyboard shows on it as a ring of 3px,
+  2px away,
+  with white inside it;
+  the room's edges keep that ring off the card's marks,
+  by 2.6px on the smallest bird card the list draws (150px wide) and by 0.7px on a hummingbird card of that size.
+  The sign ends 12px or more above the middle of a bird card, and 2.7px above the middle of the smallest hummingbird card that a finger is shown (152px wide).
+  **A mark that is added to a card,
+  or moved,
+  and reaches into the room fails `e2e/art-wanted.spec.ts`**,
+  which reads every card that carries the sign at two sizes of each project;
+  so does a sign that reaches its card's middle.
 - **The list follows the list alone; a bird's page follows what the page knows.**
   The list asks for no file to learn whether a player has sent a picture of a bird.
   A bird's page has the players' file (see "The Fan art part of a bird's page"),

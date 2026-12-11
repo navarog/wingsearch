@@ -1,7 +1,7 @@
 import { Component, Input, inject } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { englishName, submitArtUrl } from '../fan-art/fan-art'
-import { AppState, BirdCard } from '../store/app.interfaces'
+import { AppState, BirdCard, isHummingbirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
 import { SIGN_WORDS, showsArtSign } from './art-wanted'
 
@@ -13,7 +13,8 @@ import { SIGN_WORDS, showsArtSign } from './art-wanted'
  * It is a link of its own and never a part of the card. In the list a card is one control that
  * opens the bird's page, so the sign stands beside that control in the card's tile and lies over
  * the silhouette: a press on it opens the form, a press anywhere else on the card opens the page.
- * On a bird's page it lies over the page's card in the same place.
+ * It lies above the card's middle, so that a press at the middle of the card is the card's, as it
+ * is on every other card. On a bird's page it lies over the page's card in the same place.
  *
  * Which cards carry it, and with which display, is `showsArtSign()` in art-wanted.ts. Whoever
  * draws the sign gives it a box that is the card's: the sign takes its place and its size from
@@ -26,7 +27,9 @@ import { SIGN_WORDS, showsArtSign } from './art-wanted'
   standalone: false,
   selector: 'app-art-wanted',
   templateUrl: './art-wanted.component.html',
-  styleUrls: ['./art-wanted.component.scss']
+  styleUrls: ['./art-wanted.component.scss'],
+  // A hummingbird card's name box reaches further down than a bird card's: the sign begins lower on it.
+  host: { '[class.hummingbird]': 'hummingbird' }
 })
 export class ArtWantedComponent {
   private translate = inject(TranslatePipe)
@@ -44,6 +47,10 @@ export class ArtWantedComponent {
   sent = false
 
   readonly signWords = SIGN_WORDS
+
+  get hummingbird(): boolean {
+    return isHummingbirdCard(this.card)
+  }
 
   get shown(): boolean {
     return !this.sent && showsArtSign(this.assetPack(), this.card.id)

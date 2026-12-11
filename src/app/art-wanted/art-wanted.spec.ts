@@ -197,6 +197,13 @@ describe('ArtWantedComponent', () => {
     expect(link.getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Short-Tailed Woodstar (opens GitHub in a new tab)')
   })
 
+  // A hummingbird card's name box reaches further down than a bird card's, and the stylesheet
+  // begins the sign lower on it: the sign's element says which kind its card is.
+  it('says on its element when its card is a hummingbird\'s, and not when it is a bird\'s', () => {
+    expect(show(WOODSTAR).classList.contains('hummingbird')).toBe(true)
+    expect(show(BOOBY).classList.contains('hummingbird')).toBe(false)
+  })
+
   it('draws nothing for a card of the list that has a plate', () => {
     tryArtWantedList([WOODPECKER.id])
 
