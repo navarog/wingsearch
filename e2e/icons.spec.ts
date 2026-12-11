@@ -91,8 +91,12 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   await searchBox(page).fill('hawk')
   const bonus = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
   await bonus.focus()
+  // The field's suggestions hear a key only once they are drawn.
+  await expect(bonus).toHaveAttribute('aria-expanded', 'true')
   await bonus.press('ArrowDown')
   await expect(page.getByRole('option').first()).toBeVisible()
+  // Enter chooses the suggestion that is marked, and the arrow's mark is drawn in the page's next pass.
+  await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
   await bonus.press('Enter')
   await expect(page.locator('mat-chip-row')).toHaveCount(1)
   const inPanel = await shown()
@@ -107,6 +111,8 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   // The open language picker: the mark of the way to the page about helping with a language.
   await languageButton(page).click()
   await expect(languagePanel(page)).toBeVisible()
+  // The panel is in sight before its rows and its foot are drawn in it.
+  await expect(languagePanel(page).locator('mat-icon.material-icons').filter({ hasText: 'help_outline' })).toBeVisible()
   const inPicker = await shown()
   expect(inPicker).toContain('help_outline')
   await page.keyboard.press('Escape')

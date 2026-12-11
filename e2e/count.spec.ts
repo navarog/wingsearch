@@ -1130,12 +1130,14 @@ test.describe('the words', () => {
       await page.goto(`./?lang=${language}`)
       await expect(page.locator('html')).toHaveAttribute('lang', language)
       await expect(question(page).locator('#consent-heading')).toHaveText(heading.text)
-      expect(await question(page).locator('#consent-heading').getAttribute('lang'), `${language}: the question's line`).toBe(heading.lang)
+      // A line that the language lacks is the English one before the language's file is here too: what says that the
+      // page has drawn the language is the mark on it, so the mark is waited for.
+      await expect.poll(() => question(page).locator('#consent-heading').getAttribute('lang'), `${language}: the question's line`).toBe(heading.lang)
       await expect(question(page)).not.toContainText('GoatCounter')
       await expect(sentence(page)).toHaveText(counted.text)
       await expect(link(page)).toHaveText(more.text)
-      expect(await page.locator('footer .counted > *').evaluateAll(all => all.map(part => part.getAttribute('lang'))), `${language}: the footer's line`)
-        .toEqual([counted.lang, more.lang])
+      await expect.poll(() => page.locator('footer .counted > *').evaluateAll(all => all.map(part => part.getAttribute('lang'))),
+        `${language}: the footer's line`).toEqual([counted.lang, more.lang])
       await expect(page.locator('footer .counted')).toHaveText(`${counted.text} ${more.text}`)
       if (words(HEADING)) expect(words(HEADING), `${language}: the question's line names Google Analytics`).toMatch(/Google/)
       if (words(FOOTER)) expect(words(FOOTER), `${language}: the footer's sentence names the counter`).toContain('GoatCounter')

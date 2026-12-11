@@ -266,6 +266,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await bowl.click()
     await expect.poll(() => address(page)).toMatch(/^\?nest=/)
     const afterwards = address(page)
+    // The address is written inside the click, and the list is drawn in the page's next pass.
+    await expect.poll(() => figures(page)).not.toEqual(plain.figures)
     const narrowed = await list(page)
     expect(narrowed.figures).not.toEqual(plain.figures)
     const all = await entries(page)
