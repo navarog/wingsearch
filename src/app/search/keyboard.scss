@@ -1,0 +1,97 @@
+// What the keyboard needs of the search form: the rulings switch, which became a button, drawn as
+// what it was, and the ring that shows where the keyboard is. The component lists this file last.
+// It is a file of its own because search.component.scss is at the size at which the build warns
+// about a component's stylesheet.
+
+// The rulings switch is a button, so that the keyboard reaches it and a screen reader is told what
+// it is, with nothing of a button's looks. What a button does not take from around it by itself
+// (its font's weight and style, its line, its letter spacing) it is told to take, so that it
+// stands and looks as the box it was.
+.rulings-toggle {
+    appearance: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    font-weight: inherit;
+    font-style: inherit;
+    line-height: inherit;
+    letter-spacing: inherit;
+}
+
+// Up to 460px every button of the form's last column stands 4px lower (search.component.scss),
+// which was written for Reset. The switch stands where it stood, with no margin.
+@media screen and (max-width: 460px) {
+    .flex-column:last-child .rulings-toggle {
+        margin-top: 0;
+    }
+}
+
+// Where the keyboard is: one ring for every control of the form that is not a field of Material's
+// (a field draws a line of its own under itself, 8 to 1 on the panel). A browser's own ring is
+// another colour in every browser; Material's buttons and the panel's header show the keyboard by
+// a shade of their ground, 1.3 to 1. #555555 is 6.8 to 1 on the panel, 7.5 to 1 on the white panel
+// of a narrow window and 5.4 to 1 on the header while the keyboard is on it. Only under
+// `:focus-visible`: a click and a tap draw nothing.
+$ring: #555555;
+
+span[role="button"]:focus-visible,
+.rulings-toggle:focus-visible,
+.row-clear button:focus-visible,
+button[mat-raised-button]:focus-visible,
+button[mat-icon-button]:focus-visible,
+mat-icon[matChipRemove]:focus-visible {
+    outline: 2px solid $ring;
+    outline-offset: 2px;
+}
+
+span[role="button"]:focus-visible {
+    border-radius: 4px;
+}
+
+// A button of a row whose value is out of the list is drawn at half strength, and its ring with
+// it. Black at half strength is 3.9 to 1 on the panel and on white; #555555 would be 2.3 to 1.
+.shrink.inactive:focus-visible {
+    outline-color: #000000;
+}
+
+// The cross in a text field is a circle of 40px in a field that is not much taller: its ring is
+// drawn inside it.
+button[mat-icon-button]:focus-visible {
+    outline-offset: -6px;
+}
+
+mat-icon[matChipRemove]:focus-visible {
+    outline-offset: 0;
+    border-radius: 50%;
+}
+
+// The panel's header: inside its own edge, because the panel cuts off what reaches out of it.
+mat-expansion-panel-header:focus-visible {
+    outline: 2px solid $ring;
+    outline-offset: -2px;
+}
+
+::ng-deep {
+    // A slider's handle, and a chosen bonus card in its field (the keyboard is on a part inside
+    // the chip, which this component's styles do not reach).
+    .custom-slider .ngx-slider .ngx-slider-pointer:focus-visible,
+    mat-chip-row.custom-chip:has(.mat-mdc-chip-action:focus-visible) {
+        outline: 2px solid $ring;
+        outline-offset: 2px;
+    }
+
+    // The option the keyboard is on in an open list. Material shows it by a shade of its ground,
+    // 1.3 to 1 beside the options around it, whether a key or a pointer opened the list. The ring
+    // is drawn while the keyboard works the list: under a list whose field shows the keyboard,
+    // and under the bonus cards field once the keyboard has brought the focus to it or a key
+    // was pressed in it (the form says so on the field, with `by-keys`). A list is drawn outside
+    // the form, in a layer of the page's own, so the rule begins at the page. On the shaded
+    // option the ring is 5.9 to 1.
+    html:has(app-search mat-select:focus-visible) .mat-mdc-option.mat-mdc-option-active,
+    html:has(app-search .long-field.by-keys) .bonus-card-option.mat-mdc-option-active {
+        outline: 2px solid $ring;
+        outline-offset: -2px;
+    }
+}
