@@ -3071,9 +3071,12 @@ and the list starts below all of them;
 from 850px the links and the first card are where they were before the chips appeared,
 also with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
-The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, its place in the grid of a first visit and the `room-opens` keyframes.
+The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, and its place in the grid of a first visit.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
-The form's stylesheet keeps how tall the room is (`--room-below`) and the grid (`.below-panel`); a rule for the row that has to know the form's state says so with `:host-context()`.
+The form's stylesheet keeps how tall the room is (`--room-below`),
+the grid (`.below-panel`) and that box's least height on a first visit,
+which is what slides with the panel there;
+a rule for the row that has to know the form's state says so with `:host-context()`.
 
 **On a first visit the row shares that room with the cookie question, and the two are columns of one grid.**
 `AppComponent` hands the unanswered question to `app-search` as its content and sets `with-question` on it;
@@ -3108,12 +3111,31 @@ A question taller than the 200px would put the cards lower by what it is taller,
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not a length: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
-The one slide the keyword costs, the room going to its 100px while the panel opens on a first visit, is the `room-opens` keyframes beside that rule.
-They start from what the row had of the closed panel's room,
-159px,
-which is the grid's 236px less the question of one row with its margins (77px),
-so that the cards do not jump when the panel begins to open.
-They are outside the width's media query so that a window made wider cannot start them.
+**On a first visit what slides with the panel is the least height of `.below-panel`**,
+the box that holds the row and the question,
+which has one in both states and a transition between them (`search.component.scss`).
+With the panel closed it is the grid's 236px.
+With the panel open it is 177px: the row's 100px and under it the question of one row with its margins (77px), which is what the box holds there.
+So the list goes with the panel both ways, and the room under the panel is in step with it in every frame.
+For a time the opening alone slid, by keyframes on the row that began at 159px (the 236px less those 77px).
+The closing did not: the closed panel's 236px were there in its first frame, 59px more than the box had held, and the list stepped down by that and then went up with the panel.
+**The 177px are made for a question of one row.**
+A question whose buttons stand under its line,
+which a long translation's do in a narrow window,
+is 28px taller,
+and the list goes up by those 28px in the first frame of the closing,
+which is with the panel;
+the opening is smooth for it too.
+The transition is the box's only while the form holds the question,
+so nothing slides when the question leaves,
+and a window made wider cannot start it:
+there the least height comes from none,
+and nothing slides from none.
+**Answering while the filters are open is another matter and is as it was**:
+the question's room goes in one step,
+and the list then slides up by 63px more,
+which is the row's own least height going from its 100px to what it is over the links' foot;
+on `master` before the one-line question it did the same (measured at 1280×800 and 1000×800 on 11 Dec 2026).
 With the panel open, below 850px, and for the row of a visitor who has answered, `.below-panel` is a plain block and the question follows the row.
 A chip is at most as wide as the row and a long word in a label or a note breaks (`overflow-wrap: anywhere`), so nothing reaches out of the row sideways either.
 The question reopened from the footer floats over the corner of the window, as it does over the cards, and is not part of this.
@@ -3136,7 +3158,15 @@ and on the German site.
 The list goes up by what the question is taller than the 200px the room has for it,
 which for a question of one row is nothing:
 it may be where it was or where it rests and nowhere between,
-and nothing on the row may be animating.
+and nothing on the row or on the box that holds it may be animating.
+It also opens and closes the filters with the question still in the form,
+at the three wide sizes and on the German site at 1000×800,
+and reads where the list starts and where the panel ends in every frame:
+the list never goes against the panel,
+the room under the panel stays between what it was and what it comes to,
+but for what a question is taller than one row in the closing's first frame,
+with a question of one row the room is within 2px of where the panel's own progress puts it,
+and the list ends where it began.
 
 `sentence-search.eval.spec.ts` measures all of this through the reducer on the 398 queries of `sentence-search.fixture.json`,
 each with the cards that answer it by grade,

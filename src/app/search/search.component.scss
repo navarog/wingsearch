@@ -47,6 +47,23 @@ $switched-off-symbol: #8e8e8e;
         align-items: start;
         min-height: calc(var(--room-below) - 64px);
     }
+
+    // On a first visit the room slides with the panel as it does for everyone else, and what slides
+    // is this box's least height: the row's own is a keyword while the panel is closed
+    // (understood.component.scss), and nothing slides from a keyword or to one. Under the open panel
+    // the box holds the row's 100px and the question under it (77px: one row of the question, 56px,
+    // and its margins), so that is its least height there, and the list goes with the panel both
+    // ways. A question whose buttons stand under its line, which a long translation's do in a
+    // narrow window, is 28px taller than that: the list then goes up by those 28px in the first
+    // frame of the closing. The moment the question leaves the form this rule is no longer the
+    // box's, and nothing slides.
+    :host(.with-question) .below-panel {
+        transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    :host(.with-question) .search-area.expanded .below-panel {
+        min-height: calc(var(--room-below) + 77px);
+    }
 }
 
 // The row of chips and, on a first visit, the cookie question that app.component.html hands in.

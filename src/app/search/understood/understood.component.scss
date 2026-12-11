@@ -36,31 +36,9 @@
         // least height. A transition runs from one length to another and never from a keyword,
         // so the room is there in one step. From 0 the transition above played: the cards
         // jumped up to the panel and slid down again. (The form's grid keeps the room's height
-        // meanwhile: search.component.scss.)
+        // meanwhile, and is what slides when the panel opens and closes: search.component.scss.)
         min-height: auto;
         margin: 0;
-    }
-}
-
-// The one slide the keyword above would have cost: on a first visit the panel opens and the room
-// under it goes to its 100px, in step with the panel as above. It starts when the panel
-// of a form that holds the question opens and at no other moment: the rule is outside the width's
-// query, so a window that is made wider does not start it (below 850px nothing shows of it: the
-// row is in the flow there and as tall as its chips), the panel is closed when the page starts,
-// and a form is never handed the question later.
-// It starts from what the row had of the closed panel's room: the 236px the form's grid kept less
-// the question, which stood in that room's corner and stands under the row once the panel is open
-// (77px: one row of the question, 56px, and its margins). So the cards do not jump when the panel
-// begins to open. A question whose buttons stand under its line, which a long translation's do in
-// a narrow window, is 28px taller, and the cards then start that much lower for the time of the
-// slide.
-:host-context(app-search.with-question .search-area.expanded) {
-    animation: room-opens 225ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-@keyframes room-opens {
-    from {
-        min-height: 159px;
     }
 }
 

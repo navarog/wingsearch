@@ -26,6 +26,13 @@ import { QUESTION } from './count-lines'
 // On a phone (390x844), where the question and the two links, one under the other, stand between the
 // panel and the list, the first card goes up in one step, to 96px under the panel. The first card
 // starts 20px under the list's top.
+//
+// While the question is still in the form the room slides with the panel, as it does for every other
+// visitor: the last wide tests open and close the filters with the question unanswered and read, in
+// every frame, where the list starts and where the panel ends. For one build the closing did not
+// slide: the room of the closed panel was there in the first frame, so the list stepped down by 59px
+// (at 1280x800: from 1080.8 to 1139.8px) and then went up with the panel. The list may never go
+// against the panel, and with a question of one row the room is in step with the panel all the way.
 
 const WIDE = [[1280, 800], [1024, 768], [1920, 1080]]
 /** A question this tall, with the links under it, takes exactly what the room takes once it has left. */
@@ -51,7 +58,7 @@ interface Seen {
   before: number
   /** Where it started in each frame from the click on. */
   after: number[]
-  /** What the browser was animating on the row of chips in those frames. */
+  /** What the browser was animating in those frames on the row of chips and on the box that holds the row and the question. */
   sliding: string[]
   clicked: boolean
   done: boolean
@@ -103,8 +110,10 @@ const watch = (page: Page) => page.evaluate(() => {
     if (seen.done) return
     if (seen.clicked) {
       seen.after.push(top())
-      for (const moving of document.querySelector('app-understood').getAnimations())
-        seen.sliding.push((moving as CSSTransition).transitionProperty || (moving as CSSAnimation).animationName || 'an animation')
+      for (const room of document.querySelectorAll('app-understood, app-search .below-panel')) {
+        for (const moving of room.getAnimations())
+          seen.sliding.push((moving as CSSTransition).transitionProperty || (moving as CSSAnimation).animationName || 'an animation')
+      }
     }
     requestAnimationFrame(frame)
   }
@@ -163,7 +172,7 @@ for (const [width, height] of WIDE) {
           expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
           expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went, which is what the question was taller than its room')
             .toBe(taller(tall))
-          expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+          expect(seen.sliding, 'what slid on the row of chips or on its box').toEqual([])
 
           // At rest it is where the panel's room puts it, as on the site without this row, and where a
           // visitor who has answered finds it.
@@ -185,7 +194,7 @@ for (const [width, height] of WIDE) {
         expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
         expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went, which is what the question was taller than its room')
           .toBe(taller(tall))
-        expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+        expect(seen.sliding, 'what slid on the row of chips or on its box').toEqual([])
         expect(rest, 'the list, under the closed panel and its room').toBe(await underPanel(page) + ROOM)
 
         // The question floats now, and answering it is no business of the form's.
@@ -194,7 +203,7 @@ for (const [width, height] of WIDE) {
         await expect(banner(page)).toHaveCount(0)
         const answered = await rested(page)
         expect(answered.after.filter(y => y !== rest), 'frames in which the list was anywhere else').toEqual([])
-        expect(answered.sliding, 'what slid on the row of chips').toEqual([])
+        expect(answered.sliding, 'what slid on the row of chips or on its box').toEqual([])
         expect(await answeredVisitor(page, typed), 'the list of a visitor who has answered').toBe(rest)
       })
     }
@@ -221,7 +230,7 @@ test.describe('a first visit on the German site at 1280x800, where the question 
   function expectOneStepUp(seen: Seen, tall: number, under: number) {
     const rest = seen.after[seen.after.length - 1]
     expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
-    expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+    expect(seen.sliding, 'what slid on the row of chips or on its box').toEqual([])
     expect(rest, 'the list, under the closed panel and its room').toBe(under + ROOM)
     expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went, which is what the question was taller than its room').toBe(taller(tall))
   }
@@ -247,6 +256,107 @@ test.describe('a first visit on the German site at 1280x800, where the question 
   })
 })
 
+interface Slide {
+  /** Where the list started and where the panel ended, in each frame from the first look on. */
+  lists: number[]
+  panels: number[]
+  done: boolean
+}
+
+/** Reads where the list starts and where the panel ends once a frame, from now on. */
+const watchPanel = (page: Page) => page.evaluate(() => {
+  const at = (selector: string, edge: 'top' | 'bottom') =>
+    Math.round((document.querySelector(selector).getBoundingClientRect()[edge] + scrollY) * 10) / 10
+  const slide: Slide = { lists: [], panels: [], done: false }
+  ;(window as unknown as { slide: Slide }).slide = slide
+  const frame = () => {
+    if (slide.done) return
+    slide.lists.push(at('app-display', 'top'))
+    slide.panels.push(at('mat-expansion-panel', 'bottom'))
+    requestAnimationFrame(frame)
+  }
+  frame()
+})
+
+/** Waits until the list has moved and has then stood in one place for thirty frames, and hands back every frame. */
+async function slid(page: Page): Promise<Slide> {
+  await expect.poll(() => page.evaluate(() => {
+    const { lists } = (window as unknown as { slide: Slide }).slide
+    const rest = lists[lists.length - 1]
+    return rest !== lists[0] && lists.length >= 40 && lists.slice(-30).every(y => y === rest)
+  }), 'the list goes with the panel and comes to rest').toBe(true)
+  return page.evaluate(() => {
+    const { slide } = window as unknown as { slide: Slide }
+    slide.done = true
+    return slide
+  })
+}
+
+/** How tall a question of one row is, which is what the form keeps room for under the open panel (search.component.scss). */
+const ROW_OF_QUESTION = 56
+/** How far the room under the panel may be from where the panel's own progress puts it, in px. */
+const IN_STEP = 2
+
+/**
+ * The list goes with the panel and never against it, and the room under the panel stays between
+ * what it was and what it comes to. With a question of one row the room is in step with the panel
+ * in every frame. A question whose buttons stand under its line is taller than the form keeps room
+ * for, and the room is smaller by that in the first frame of the closing, which is with the panel.
+ */
+function expectGoesWithThePanel(slide: Slide, tall: number, what: 'opens' | 'closes') {
+  const round = (n: number) => Math.round(n * 10) / 10
+  const down = what === 'opens' ? 1 : -1
+  const against = slide.lists.map((y, i) => i ? round(y - slide.lists[i - 1]) : 0).filter(step => step * down < -0.5)
+  expect.soft(against, `the steps of the list ${what === 'opens' ? 'up' : 'down'} while the panel ${what}, in px`).toEqual([])
+
+  const rooms = slide.lists.map((y, i) => round(y - slide.panels[i]))
+  const [from, to] = [rooms[0], rooms[rooms.length - 1]]
+  const over = Math.max(0, round(tall - ROW_OF_QUESTION))
+  const least = Math.min(from, to) - (what === 'closes' ? over : 0)
+  expect.soft(rooms.filter(room => room < least - 0.5 || room > Math.max(from, to) + 0.5),
+    `the room under the panel outside ${least} to ${Math.max(from, to)}px while the panel ${what}`).toEqual([])
+
+  if (over) return
+  const [start, end] = [slide.panels[0], slide.panels[slide.panels.length - 1]]
+  const off = rooms.map((room, i) => round(room - (from + (to - from) * (slide.panels[i] - start) / (end - start))))
+  expect.soft(off.filter(px => Math.abs(px) > IN_STEP), `how far the room was from the panel's own way while the panel ${what}, in px`).toEqual([])
+}
+
+for (const [code, width, height] of [['en', 1280, 800], ['en', 1024, 768], ['en', 1920, 1080], ['de', 1000, 800]] as const) {
+  const where = code === 'en' ? `${width}x${height}` : `${width}x${height} on the German site, where the question's buttons can stand under its line`
+
+  test.describe(`a first visit at ${where}: the filters open and close with the question still in the form`, () => {
+    test.use({ viewport: { width, height } })
+    test.skip(({ isMobile }) => isMobile, 'a wide window, in the desktop project')
+
+    test('the list goes with the panel both ways, never against it, and ends where it began', async ({ page }) => {
+      await page.goto(code === 'en' ? './' : `./?lang=${code}`)
+      await expect(tiles(page)).toHaveCount(18)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      await expect(question(page)).toBeVisible()
+      await page.evaluate(() => document.fonts.ready)
+      await shows(page, '')
+      const tall = await tallness(page)
+      const began = await listTop(page)
+      const arrow = page.locator('mat-expansion-panel-header .mat-expansion-indicator')
+
+      await watchPanel(page)
+      await arrow.click()
+      const opening = await slid(page)
+      await expect(question(page), 'the question is still in the form, under the open panel').toBeVisible()
+      expectGoesWithThePanel(opening, tall, 'opens')
+      expect.soft(opening.lists[0], 'the list when the panel began to open').toBe(began)
+
+      await watchPanel(page)
+      await arrow.click()
+      const closing = await slid(page)
+      expectGoesWithThePanel(closing, tall, 'closes')
+      expect.soft(closing.lists[closing.lists.length - 1], 'the list once the panel is closed again').toBe(began)
+      expect.soft(began, 'the list, under the closed panel and its room').toBe(await underPanel(page) + ROOM + taller(tall))
+    })
+  })
+}
+
 test.describe('a first visit on a phone: the question leaves the search form', () => {
   test.use({ viewport: { width: PHONE[0], height: PHONE[1] } })
   test.skip(({ isMobile }) => !isMobile, 'a phone')
@@ -264,7 +374,7 @@ test.describe('a first visit on a phone: the question leaves the search form', (
 
     expect(seen.before, 'the list started under the question').toBeGreaterThanOrEqual(question.y + question.height)
     expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
-    expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+    expect(seen.sliding, 'what slid on the row of chips or on its box').toEqual([])
     expect(rest, 'the list, directly under the two links').toBe(await underLinks(page))
     expect(rest, 'and the links one under the other, each 12px under what is above it and 36px tall').toBe(await underPanel(page) + 96)
     expect(await answeredVisitor(page, ''), 'the list of a visitor who has answered').toBe(rest)
