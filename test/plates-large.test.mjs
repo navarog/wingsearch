@@ -523,6 +523,30 @@ test('no edited plate has a larger picture that a look kept out, and the README 
     assert.ok(notes.includes(sentence), `the README does not say: ${sentence}`)
 })
 
+// An edited plate without a larger picture is of one of two kinds: a look kept its larger picture out, and
+// the list above names it, or its scan gives none worth its file. The folder's README and the project notes
+// count the second kind and, with it, the edited plates that were looked at. Those two numbers once stood
+// at an earlier pack's in the project notes, 7 and 149 of 156, while every test was green.
+test('the README and the project notes count the edited plates whose scan gives no larger picture worth its file as the records do', () => {
+    const without = difference(editedInThePack, editedWithOne)
+    const noneWorth = without.filter(id => !EDITED_KEPT_OUT_BY_A_LOOK.includes(Number(id)))
+    const looked = editedInThePack.length - noneWorth.length
+    // Every edited plate is counted once: with the larger picture of its edit, kept out by a look, or without one worth its file.
+    assert.equal(editedWithOne.length + (without.length - noneWorth.length) + noneWorth.length, editedInThePack.length)
+    assert.ok(noneWorth.length > 0 && looked > 0, 'the two sentences below are written for a pack that has both kinds')
+    const listed = cards => cards.length > 1 ? `${cards.slice(0, -1).join(', ')} and ${cards.at(-1)}` : `${cards[0]}`
+    const readme = read('scripts/plates/README.md').replace(/\s+/g, ' ')
+    for (const sentence of [
+        `Of the ${editedInThePack.length} plates that were edited, ${noneWorth.length} have a scan that gives no larger picture worth its file (card${noneWorth.length > 1 ? 's' : ''} ${listed(noneWorth)})`,
+        `each of the other ${looked} was looked at before it came into the pack`,
+    ])
+        assert.ok(readme.includes(sentence), `scripts/plates/README.md does not say: ${sentence}`)
+    const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
+    const sentence = `${editedWithOne.length} of the ${editedInThePack.length} plates that were edited after the cut have the larger picture of their edit. `
+        + `${noneWorth.length} have a scan that gives none worth its file. **Each of the other ${looked} was looked at before it came in**`
+    assert.ok(notes.includes(sentence), `CLAUDE.md does not say: ${sentence}`)
+})
+
 test('the import passes an edited plate with the larger picture of its edit, and refuses one that names an upscaler', needsPython, async () => {
     const id = editedWithOne[0]
     const asItIs = await importOf({ [id]: plates[id] }, { mode: [] })
