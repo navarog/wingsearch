@@ -511,6 +511,10 @@ describe('ViewAddressService', () => {
       moved = []
       step = 0
     })
+    // The rules question page is one of those pages while the site has it (store/rules-page.ts), and
+    // these specs are about the site with it. Without it its address is the list's: the last spec.
+    beforeEach(() => tryRulesPage(true))
+    afterEach(() => tryRulesPage())
 
     /** The router arrives at `url`: the entry is the router's own until the service has put the view back. */
     const arrives = (url: string, how: 'push' | 'replace' | 'first' = 'push') => {
@@ -551,6 +555,18 @@ describe('ViewAddressService', () => {
       expect(address.current.language).toBe('de')
       expect(moved).withContext('the form took the view when it was made').toEqual([])
       expect(bar.search()).toBe('')
+    })
+
+    it('without the rules question page is in the browser\'s language at once at the address that page had: it is the list\'s', () => {
+      tryRulesPage(false)
+      const address = open('', '/rulings')
+      formDrawn(address)
+      // The router turns the address to the list's.
+      routerEvents.next(new NavigationEnd(++step, '/rulings', '/'))
+
+      expect(address.current.language).toBe('de')
+      expect(address.home.language).toBe('de')
+      expect(moved).withContext('the form took the view when it was made').toEqual([])
     })
 
     it('shows the browser\'s language when a card is closed over the list: the form is told, once', () => {
