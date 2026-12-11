@@ -40,7 +40,7 @@
             <span class="edited" [appEnglish]="editedInEnglish(row)">{{line}}</span>
           }
           @if (row.ground) {
-            <span class="ground" [appWords]="row.ground" [after]="row.detail"></span>
+            <span class="ground" [appEnglish]="groundInEnglish(row)">{{groundOf(row)}}</span>
           }
           @for (fact of facts(row); track fact.words) {
             <span class="ground fact" [appEnglish]="fact.english">{{fact.words}}</span>

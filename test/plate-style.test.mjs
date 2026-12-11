@@ -456,10 +456,24 @@ test('what the list of all credits says about the edited plates is true of them'
     // those); the operation that takes the background away keeps it, and what the operation does
     // with it is the tool's plain code (the test of the tool's imports above).
     says("Where a background was taken away, a program marked the bird's outline and plain code removed the rest.")
+    // One kind of operation keeps no mask: inside a small rectangle that the record names, where the program's
+    // outline took a piece of the scene with the bird, plain code clears that piece as well. Such a plate has an
+    // operation that keeps the bird's mask too, the rectangle is a small part of the scan, and the plates are named
+    // here, so that the next one is looked at: the Wood Stork's (card 256), a piece of bank under the tip of a toe.
+    const clearsARectangle = op => op.keep?.length === 0 && Array.isArray(op.region) && op.region.length === 4 && !op.ground && !op.take
+    const CLEARED = ['256']
+    const withARectangle = edited.filter(id => now.records[id].edit.ops.some(op => op.op === 'remove-background' && clearsARectangle(op)))
+    assert.deepEqual(withARectangle, CLEARED, 'the plates with a rectangle that plain code cleared inside the program\'s outline')
+    for (const id of withARectangle) {
+        const { ops, masks } = now.records[id].edit
+        assert.ok(ops.some(op => op.op === 'remove-background' && op.keep?.includes('bird')), `${id}: no operation keeps the bird's mask`)
+        for (const { region: [left, top, right, bottom] } of ops.filter(clearsARectangle))
+            assert.ok((right - left) * (bottom - top) < masks.bird.pixels / 100, `${id}: the cleared rectangle is no small part of the bird's mask`)
+    }
     for (const id of edited) {
         const edit = now.records[id].edit
         for (const op of edit.ops.filter(op => op.op === 'remove-background')) {
-            assert.ok(op.keep?.includes('bird'), `${id}: a background was taken away without the bird's mask`)
+            assert.ok(op.keep?.includes('bird') || clearsARectangle(op), `${id}: a background was taken away without the bird's mask`)
             assert.ok(edit.masks?.bird && edit.maskModel?.name === MASK_MODEL.name && edit.prompts?.bird?.length > 0,
                 `${id}: the bird's mask is not one the record says a program made`)
         }
