@@ -55,6 +55,11 @@ export interface NoteParts {
   around?: () => { whole: Span, least?: Span, press?: Span } | null
   /** Told when the box has opened and when it has closed. */
   changed?: (open: boolean) => void
+  /**
+   * What stands in the note's element and is no part of the note: a control of its own on the note's
+   * line. The keyboard on it and a press on it are the keyboard and a press elsewhere on the page.
+   */
+  apart?: () => Element | null | undefined
 }
 
 /**
@@ -111,7 +116,7 @@ export class NoteBox {
   private frame = 0
   private readonly follow = () => this.placeSoon()
   private readonly pressElsewhere = (event: Event) => {
-    if (!this.parts.host.contains(event.target as Node)) this.hide()
+    if (!this.mine(event.target as Node)) this.hide()
   }
   /**
    * Escape, heard on the document while the box is open and before the page hears it: the dialog
@@ -182,7 +187,7 @@ export class NoteBox {
 
   /** `focusout` on the note. */
   focusOut(event: FocusEvent) {
-    if (!this.parts.host.contains(event.relatedTarget as Node | null)) this.hide()
+    if (!this.mine(event.relatedTarget as Node | null)) this.hide()
   }
 
   /** Another text stands where the note's own stood: the box closes, and the page's own focus opens nothing. */
@@ -232,7 +237,12 @@ export class NoteBox {
   }
 
   private holdsFocus(): boolean {
-    return this.parts.host.contains(document.activeElement)
+    return this.mine(document.activeElement)
+  }
+
+  /** Whether something is the note's: in its element, and not in what stands apart there. */
+  private mine(node: Node | null): boolean {
+    return this.parts.host.contains(node) && !this.parts.apart?.()?.contains(node)
   }
 
   private stay() {

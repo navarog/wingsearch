@@ -12,10 +12,13 @@ import { QUESTION } from './count-lines'
 // click at its cross would hit, and the same for the notes beside the chips and for the question's
 // two buttons. They also hold the two boxes apart as boxes, whatever is in them.
 //
-// The link to the rules question page stands under the form. For a visitor who has answered it is
-// pulled up into the foot of the room under the panel; pulled up on a first visit it lay over the
-// question, and over the last chips of a tall row. So with the question unanswered it follows the form,
-// and the last test here holds it under the row and under the question, taking its own presses.
+// The row of links stands under the form: the link to the daily puzzle, and before it the link to
+// the rules question page while the site has that page (src/app/store/rules-page.ts). For a visitor
+// who has answered the row is pulled up into the foot of the room under the panel; pulled up on a
+// first visit its first link lay over the question, and over the last chips of a tall row. So with
+// the question unanswered the row follows the form, and the last test here holds its first link,
+// whichever that is, under the row of chips and under the question, taking its own presses.
+const FIRST_LINK = '.list-links > :first-child a'
 
 const SIZES = [[850, 800], [900, 700], [1024, 768], [1280, 800], [1366, 768], [1440, 900], [390, 844]]
 
@@ -63,12 +66,12 @@ async function type(page: Page, sentence: { typed: string, chips: number, notes:
   await settled(page)
 }
 
-/** The rules link is under the row and under the question, above the list, and a press on it is its own. */
+/** The first link is under the row and under the question, above the list, and a press on it is its own. */
 async function expectLinkUnderTheForm(page: Page, when: string) {
-  const pressed = await pressesMissed(page, 'app-ruling-finder-link a')
-  expect(pressed.tried, `points tried on the rules link ${when}`).toBe(3)
-  expect(pressed.missed, `presses on the rules link that would miss ${when}`).toEqual([])
-  const link = await page.locator('app-ruling-finder-link a').boundingBox()
+  const pressed = await pressesMissed(page, FIRST_LINK)
+  expect(pressed.tried, `points tried on the first link ${when}`).toBe(3)
+  expect(pressed.missed, `presses on the first link that would miss ${when}`).toEqual([])
+  const link = await page.locator(FIRST_LINK).boundingBox()
   const row = await page.locator('app-understood .understood').boundingBox()
   const question = await banner(page).boundingBox()
   const list = await page.locator('app-display').boundingBox()
@@ -188,7 +191,7 @@ for (const [width, height] of SIZES) {
       expect(question.y, 'the question starts below the row').toBeGreaterThanOrEqual(row.y + row.height)
     })
 
-    test('the rules link follows the form: under the row and under the question, and takes its own presses', async ({ page }) => {
+    test('the first link under the form follows it: under the row and under the question, and takes its own presses', async ({ page }) => {
       await firstVisit(page)
       for (const sentence of [...SENTENCES, MANY]) {
         await type(page, sentence)
@@ -204,9 +207,9 @@ for (const [width, height] of SIZES) {
     })
 
     if (width >= 850)
-      test('nothing moves when the first chip appears: not the question, not the rules link, not the cards', async ({ page }) => {
+      test('nothing moves when the first chip appears: not the question, not the first link under it, not the cards', async ({ page }) => {
         await firstVisit(page)
-        const link = page.locator('app-ruling-finder-link a')
+        const link = page.locator(FIRST_LINK)
         const before = {
           question: await banner(page).boundingBox(), link: await link.boundingBox(), card: (await tiles(page).first().boundingBox()).y,
         }
@@ -215,7 +218,7 @@ for (const [width, height] of SIZES) {
         await expect(tiles(page)).toHaveCount(18)
         await settled(page)
         expect(await banner(page).boundingBox(), 'the question, with the row beside it').toEqual(before.question)
-        expect(await link.boundingBox(), 'the rules link, under the question').toEqual(before.link)
+        expect(await link.boundingBox(), 'the first link, under the question').toEqual(before.link)
         expect((await tiles(page).first().boundingBox()).y, 'where the first card starts').toBe(before.card)
         // The row starts where the panel does, as it does for a visitor who has answered.
         const panel = await page.locator('mat-expansion-panel').boundingBox()

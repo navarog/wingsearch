@@ -1,11 +1,13 @@
 import { Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, openFilters } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // Under the search panel stand the chips of a search read as a sentence, on a first visit the
-// visit-counting question, and the row of two links: to the rules question page and to the daily
-// puzzle. The links stand side by side where the window has room for both and one under the other
-// on a phone, so their row is not one height.
+// visit-counting question, and the row of links: to the daily puzzle, and before it to the rules
+// question page while the site has that page (src/app/store/rules-page.ts). Two links stand side by
+// side where the window has room for both and one under the other on a phone, so their row is not
+// one height.
 //
 // From 850px the row of links is pulled up into the foot of the room the panel keeps under itself,
 // which is where the chips stand too. So while the chips show anything the links are not pulled up:
@@ -17,6 +19,9 @@ import { QUESTION } from './count-lines'
 
 const WIDTHS = [320, 360, 390, 414, 600, 760, 849, 850, 1000, 1199, 1280, 1440]
 const HEIGHT = 800
+/** The links of the row: the puzzle's, and the rules question page's while the site has that page. */
+const LINKS = RULES_PAGE ? 2 : 1
+const THE_LINKS = LINKS === 2 ? 'the two links' : 'the link'
 /** The widths at which the panel keeps a room under itself, and the links are pulled up into it. */
 const WITH_ROOM = WIDTHS.filter(width => width >= 850)
 
@@ -87,7 +92,7 @@ interface Look {
   list: number
   /** Where the first card starts, when a card is shown. */
   card: number | null
-  /** The two links, each as `top..bottom` down the page. */
+  /** The links, each as `top..bottom` down the page. */
   links: string[]
 }
 
@@ -202,7 +207,7 @@ function look(page: Page): Promise<Look> {
 for (const width of WIDTHS) {
   for (const declined of [false, true]) {
     const visit = declined ? 'the question declined' : 'a first visit, the question unanswered'
-    test(`${width}px wide, ${visit}: chips, the question's buttons and the two links each have their own place and take their own presses`,
+    test(`${width}px wide, ${visit}: chips, the question's buttons and ${THE_LINKS} each have their own place and take their own presses`,
       async ({ page, isMobile }) => {
         test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
         await page.setViewportSize({ width, height: HEIGHT })
@@ -212,8 +217,8 @@ for (const width of WIDTHS) {
           const seen = await look(page)
           const when = `with ${sentence.name}`
           expect.soft(seen.parts, `chips, notes, buttons and links looked at ${when}`)
-            .toBe(sentence.chips + sentence.notes + (declined ? 0 : 2) + 2)
-          expect.soft(seen.tried, `points tried ${when}`).toBe(2 * sentence.chips + sentence.notes + (declined ? 0 : 2) + 2 * 13)
+            .toBe(sentence.chips + sentence.notes + (declined ? 0 : 2) + LINKS)
+          expect.soft(seen.tried, `points tried ${when}`).toBe(2 * sentence.chips + sentence.notes + (declined ? 0 : 2) + LINKS * 13)
           expect.soft(seen.over, `what lies over something else ${when}`).toEqual([])
           expect.soft(seen.missed, `presses that would miss ${when}`).toEqual([])
           expect.soft(seen.under, `what reaches under the list ${when}`).toEqual([])
@@ -239,7 +244,7 @@ for (const width of WITH_ROOM) {
       for (const sentence of FIT) {
         await type(page, sentence)
         const seen = await look(page)
-        expect.soft(seen.links, `the two links with ${sentence.name}`).toEqual(before.links)
+        expect.soft(seen.links, `${THE_LINKS} with ${sentence.name}`).toEqual(before.links)
         expect.soft(seen.list, `where the list starts with ${sentence.name}`).toBe(before.list)
         expect.soft(seen.card, `where the first card starts with ${sentence.name}`).toBe(before.card)
       }
@@ -250,7 +255,7 @@ for (const width of WITH_ROOM) {
       // And back: the sentence deleted, everything is where it was.
       await type(page, NOTHING)
       const after = await look(page)
-      expect.soft(after.links, 'the two links, the sentence deleted').toEqual(before.links)
+      expect.soft(after.links, `${THE_LINKS}, the sentence deleted`).toEqual(before.links)
       expect.soft(after.card, 'the first card, the sentence deleted').toBe(before.card)
       expect.soft(after.margin).toBe(before.margin)
 
@@ -277,9 +282,11 @@ for (const width of WITH_ROOM) {
 
 // At these widths the two links stand side by side, in one line. The room the chips leave them does
 // not depend on that: this test puts one link under the other, as on a phone, and holds the same.
+// It needs both links, so it runs while the site has the rules question page.
 for (const width of [850, 1280]) {
   test(`${width}px wide: with the links made two lines the chips are still clear of them and the cards do not move`, async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window on a desk')
+    test.skip(!RULES_PAGE, 'the row has one link while the site has no rules question page (src/app/store/rules-page.ts): there is no second line to make')
     await page.setViewportSize({ width, height: HEIGHT })
     await open(page, true)
     const oneLine = await look(page)
@@ -298,7 +305,7 @@ for (const width of [850, 1280]) {
       expect.soft(seen.missed, `presses that would miss with ${sentence.name}`).toEqual([])
       expect.soft(seen.under, `what reaches under the list with ${sentence.name}`).toEqual([])
       if (sentence !== SIXTEEN) {
-        expect.soft(seen.links, `the two links with ${sentence.name}`).toEqual(before.links)
+        expect.soft(seen.links, `${THE_LINKS} with ${sentence.name}`).toEqual(before.links)
         expect.soft(seen.card, `where the first card starts with ${sentence.name}`).toBe(before.card)
       }
     }

@@ -24,6 +24,7 @@ import { pathToFileURL } from 'node:url'
 import { Memory, byCodePoints, fromWorkbook, keyOf, ordered } from './memory.mjs'
 import { BIRD_FIELDS, BONUS_FIELDS, FLAGS, GOAL_FIELDS, NAMES, PRINTED_OTHER, places, readSite, said, workbookCodes, workbookOf } from './site.mjs'
 import { table } from './workbook.mjs'
+import { ABOUT, notTyped } from './sheets.mjs'
 
 const SYNC = 'scripts/transform/sync-i18n-sheets.py brings a workbook in line with the card data and the template'
 
@@ -33,6 +34,8 @@ const SYNC = 'scripts/transform/sync-i18n-sheets.py brings a workbook in line wi
  */
 export const importWorkbook = (site, code, book) => {
   const name = `i18n/${code}.xlsx`
+  // A workbook that the site serves to readers has the sheets' names of a translators' workbook and is none.
+  if (book.has(ABOUT)) throw new Error(notTyped(name))
   const stats = { lines: 0, withCtx: 0, several: 0, fieldsOfSeveral: 0, typedForSome: 0, onlyThisEdition: 0, flags: 0, goals: 0, interface: 0 }
   const printed = sheet => ({ from: 'official', source: `${name}, sheet ${sheet}: printed edition, typed in by a player` })
   const lines = new Map()

@@ -1,4 +1,5 @@
 import { Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, expectPath, tiles } from './fixtures'
 
 // The note beside a ruling. A ruling's text is the site's summary of an answer, and every ruling,
@@ -54,6 +55,8 @@ const PLACES: { [name: string]: (page: Page) => Promise<Locator> } = {
     return rulings
   },
   'the rules question page': async page => {
+    // A place only while the site has the page: without it every test that opens this place is skipped.
+    test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
     await page.goto(`./rulings?ask=${encodeURIComponent(QUESTION)}`)
     await expect(finder(page).locator('.finder-status')).not.toHaveClass(/waiting/)
     const rulings = finder(page).locator('.ruling')
