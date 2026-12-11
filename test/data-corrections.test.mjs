@@ -602,6 +602,46 @@ test('three appendix entries have the brackets and the comma of the printed appe
   noEntrySays('on any bird not necessarily', 'is what Zebra Dove\'s entry said, without its comma, until December 2026')
 })
 
+// Four translations had the same gaps, and were mended from their own texts: an entry was copied
+// or moved inside a language, and none was translated or typed anew. Where a language has the
+// passage on no bird, the bird shows the English entry there, as before.
+// - Danish, Polish and Portuguese had the passages of Broad-Winged Hawk, Canvasback and
+//   Red-Breasted Merganser on the other birds of the printed cell and not on these three: each
+//   carries what the language's American Kestrel, Northern Shoveler and Black Tern carry.
+// - Danish had no entry on Loggerhead Shrike, which the printed appendix of the base game (p. 7)
+//   names in the row of the caching birds: it carries what the Danish Acorn Woodpecker carries.
+// - Portuguese had no entry on Hooded Merganser: it carries what the Portuguese Gray Catbird
+//   carries.
+// - French had on American Redstart the passage that the printed appendix of the European
+//   expansion (p. 4) gives White-Backed Woodpecker, and no entry on that bird. The base game's
+//   appendix (p. 6) gives American Redstart no passage. The French entry stands on White-Backed
+//   Woodpecker now, as it was typed.
+const COPIED_INSIDE_A_LANGUAGE = {
+  da: ['Danish', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Loggerhead Shrike': 'Acorn Woodpecker' }],
+  pl: ['Polish', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern' }],
+  pt: ['Portuguese', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Hooded Merganser': 'Gray Catbird' }],
+}
+
+for (const [language, [name, copies]] of Object.entries(COPIED_INSIDE_A_LANGUAGE)) {
+  test(`in the ${name} data ${Object.keys(copies).join(', ')} carry the appendix entry of the bird that the same printed cell serves`, () => {
+    const row = translated(language)
+    for (const [bird, source] of Object.entries(copies)) {
+      const entry = row(source)?.Note
+      assert.ok(entry, `the ${name} data has no appendix entry on ${source}, which this test takes ${bird}'s from`)
+      assert.equal(row(bird)?.Note, entry, `the ${name} ${bird} does not carry the entry of ${source}`)
+    }
+  })
+}
+
+test('the French appendix entry about resetting the birdfeeder is on White-Backed Woodpecker and not on American Redstart', () => {
+  const row = translated('fr')
+  assert.ok(!row('American Redstart')?.Note,
+    'the French American Redstart carries an appendix entry again, as it did until December 2026; the printed appendix gives the bird none')
+  assert.ok(row('White-Backed Woodpecker')?.Note, 'the French White-Backed Woodpecker has no appendix entry again, as until December 2026')
+  assert.ok(!birdNamed('American Redstart').Note, 'the English American Redstart has an appendix entry, which this test takes it not to have')
+  assert.ok(birdNamed('White-Backed Woodpecker').Note, 'the English White-Backed Woodpecker has no appendix entry, which this test takes it to have')
+})
+
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
   for (const [file, cards] of [['bonus.json', bonuses], ['master.json', birds], ['hummingbirds.json', hummingbirds]]) {
