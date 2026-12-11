@@ -8368,6 +8368,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
   **The list of fixed names is to stay short.**
   `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under sixty and write the names of screens and of what a page meets out.
+  **The list has 59 names, one short of that limit**: the next control that gets a name meets both tests, and the limit is then raised on purpose, in both, or a name is given up.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
   add its name to the list,
