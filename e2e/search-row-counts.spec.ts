@@ -129,17 +129,27 @@ test.describe('for a visitor who has answered the cookie question', () => {
     // focus, which the CDK marks with classes of its own: those say nothing of the count's state.
     const states = () => counts.evaluateAll(els => els.map(el =>
       Array.from(el.classList).filter(name => name !== 'stats-entry' && !/^cdk-(\w+-)?focused$/.test(name)).join(' ')))
+    // A press is not drawn inside its click. The click's handler writes the address, and the page
+    // draws what the press changed in its next pass, which after a press came with the page's next
+    // frame every time it was measured. One read straight after the press can come before that frame
+    // and see the count as it was (CLAUDE.md, "Tests"). So a read that follows a press waits for the
+    // pressed count to change, as a visitor sees it change a moment later.
+    const changes = (i: number, was: string, what: string) => expect.poll(async () => (await states())[i], what).not.toBe(was)
     const before = await states()
     for (let i = 0; i < 6; i++) {
       const box = await counts.nth(i).boundingBox()
       await press(page, isMobile, box.x + box.width / 2, box.y + box.height / 2)
-      const now = await states()
       // The pressed count has changed, and it alone but for the habitats, which a kind of card switches off with itself.
-      expect(now[i], `count ${i + 1} after a press at its middle`).not.toBe(before[i])
+      await changes(i, before[i], `count ${i + 1} after a press at its middle`)
       await expect(header(page)).toHaveAttribute('aria-expanded', 'false')
       // Back to what it was: a kind of card with one more press, a habitat with two.
-      for (let again = 0; again < 3 && (await states())[i] !== before[i]; again++) await counts.nth(i).click()
-      expect(await states()).toEqual(before)
+      for (let again = 0; again < 3; again++) {
+        const now = (await states())[i]
+        if (now === before[i]) break
+        await counts.nth(i).click()
+        await changes(i, now, `count ${i + 1} after ${again + 1} more of its presses`)
+      }
+      await expect.poll(states).toEqual(before)
     }
     await expect(tiles(page)).toHaveCount(18)
   })

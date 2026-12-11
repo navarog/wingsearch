@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSyn
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
@@ -146,6 +147,8 @@ const PLACES: { [name: string]: (page: Page, language: string) => Promise<{ text
     return { texts: rulings.locator('.ruling-text'), headings: rulings.locator('.ruling-header > h2') }
   },
   'the rules question page': async page => {
+    // A place only while the site has the page: without it the test of this place is skipped.
+    test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
     await page.goto(`./rulings?ask=${encodeURIComponent(QUESTION)}`)
     const finder = page.getByRole('dialog', { name: 'Rules questions' })
     await expect(finder.locator('.finder-status')).not.toHaveClass(/waiting/)
@@ -344,6 +347,8 @@ async function madeUpSite(context: BrowserContext) {
  * shown in translation there, with the ruling it stands in.
  */
 async function originals(page: Page, place: string) {
+  // The rules question page is a place only while the site has it: without it a test of that place is skipped.
+  test.skip(place === 'the rules question page' && !RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
   await noTabs(page)
   await page.goto(WHERE[place])
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
@@ -903,14 +908,16 @@ test.describe('"English original"', () => {
 })
 
 // Analytics hears nothing of either: the rules question page is the place whose rulings report the
-// most (a source that is followed, a card's link), so it is the place that is walked.
+// most (a source that is followed, a card's link), so it is the place that is walked. While the site
+// has no such page the list is walked, the other place whose rulings report a source that is followed.
+const WALKED = RULES_PAGE ? 'the rules question page' : 'the list'
 for (const consent of [undefined, 'denied', 'granted'] as const) {
   test(`Analytics is told nothing of "English original" and of the note's button to the form: ${consent ?? 'unanswered'}`, async ({
     browser, baseURL,
   }) => {
     const told = await visitor(browser, baseURL, consent)
     await madeUpSite(told.context)
-    const { of } = await originals(told.page, 'the rules question page')
+    const { of } = await originals(told.page, WALKED)
     const { button, english, note } = of(0)
     await told.page.waitForLoadState('networkidle')
     const before = { attempts: told.attempts.length, events: events(told) }
@@ -957,7 +964,9 @@ test('the build has a rulings file for exactly the languages whose language file
 // or one a test. (One test walked all of them until there was a rule about a test's time: eighteen
 // pages, 18 to 22 s on a busy machine on 7 Dec 2026, and a page more with every language.)
 for (const code of ['en', ...LANGUAGES]) {
-  const places = ['en', 'de'].includes(code) ? Object.keys(PLACES) : ['a bird\'s page']
+  // The rules question page is one of the places only while the site has it.
+  const everywhere = Object.keys(PLACES).filter(place => RULES_PAGE || place !== 'the rules question page')
+  const places = ['en', 'de'].includes(code) ? everywhere : ['a bird\'s page']
   test(`the build, ${code}: the site asks for a rulings file exactly when the language's file says that it has one`, async ({
     page, context, baseURL, guard,
   }) => {
