@@ -649,15 +649,18 @@ test.describe('a sentence beside filters of the panel', () => {
   })
 })
 
-// The filter panel shows the "Bird display" select while the search text is exactly `images`
-// (ai-pack.spec.ts). That word alone finds no card and names no filter, so it is not read.
+// The filter panel used to show the "Bird display" select only while the search text was exactly
+// `images`. The select is in the panel whatever is typed now (ai-pack.spec.ts), and `images` is a
+// word like any other: alone it finds no card and names no filter, so it is not read.
 test.describe('the word images', () => {
   const select = (page: Page) => page.getByRole('combobox', { name: 'Bird display' })
 
-  test('alone still shows the picture select and no chips, typed or from a link; in a sentence it is a word not used', async ({ page }) => {
+  test('alone finds no card and gets no chips, typed or from a link; in a sentence it is a word not used; '
+    + 'the picture select is in the panel either way', async ({ page }) => {
     await page.goto('./')
-    await searchBox(page).fill('images')
     await openFilters(page)
+    await expect(select(page)).toBeVisible()
+    await searchBox(page).fill('images')
     await expect(select(page)).toBeVisible()
     await expect(row(page)).toHaveCount(0)
     await expect(tiles(page)).toHaveCount(0)
@@ -673,7 +676,7 @@ test.describe('the word images', () => {
     await searchBox(page).fill('images of wetland birds')
     await expect(chip(page, 'Wetland')).toBeVisible()
     await expect(row(page).locator('.understood-note')).toHaveText('Not used: “images”')
-    await expect(select(page)).toHaveCount(0)
+    await expect(select(page)).toBeVisible()
     await expect.poll(() => birdCount(page)).toBe(336)
   })
 })
