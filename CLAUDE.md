@@ -1928,7 +1928,8 @@ with a line for every text that can have one,
 each such text is shown in the language and every other marked text as the part has it.
 `e2e/part-layout.ts` is the look for things that reach past their box, which that spec shares with `e2e/bird-side.spec.ts`.
 `e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
-`e2e/plate-large.spec.ts` and `e2e/bird-side.spec.ts` take from one look to the next without a load:
+`e2e/plate-large.spec.ts`,
+`e2e/bird-side.spec.ts` and `e2e/bird-texts.spec.ts` take from one look to the next without a load:
 the next card inside the open page,
 the way Back and Forward go on to it,
 and the same page in a window made another size.
