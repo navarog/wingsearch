@@ -98,6 +98,17 @@ and `controls()`,
 `members()`,
 `cards()` and `languages()` the names of use by their kinds.
 So a test of the visit or of a game says what it said before a screen had a name, and what the names of use say is held where it is asked.
+**A wait for the counter's requests reads both lists at every look.**
+The stand-in writes a request's address down when the request arrives (`arrived`) and its fields once it has read the request (`counts`), so the second list runs behind the first for a moment.
+A wait that reads the number to reach once, when it begins, can never be met when a request arrives after that.
+The helpers of the count's files waited so and were red once in twelve runs (11 Dec 2026); they wait for the difference of the two lists to be nothing.
+**And a wait for a number of requests is for all of them.**
+A press that says a name is a request more than its page load sent, and it leaves a second and a tenth after the page load's four.
+So a wait for the page load's number is met before the name has left,
+and holds nothing of the press. count.spec.ts waited so after the footer's "Cookie settings",
+and was red once on a busy machine,
+when one look saw three requests and the next five (11 Dec 2026).
+It waits for the whole list, lets the count rest and holds the list again.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
 and after it one each for the screen that is drawn and for the language,
