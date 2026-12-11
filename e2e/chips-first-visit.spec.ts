@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage, openFilters, pressesMissed } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // On a first visit the visit-counting question is part of the page, and from 850px wide it stands in
@@ -46,7 +46,7 @@ const notes = (page: Page) => page.locator('app-understood .understood-note')
 
 async function firstVisit(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(banner(page)).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
 }

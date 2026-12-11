@@ -12,7 +12,7 @@ import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
-import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
@@ -917,7 +917,7 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(question(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       const BOTH = 'app-consent button, .list-links a'
@@ -982,7 +982,7 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       const rows = phone ? (RULES_PAGE ? 96 : 48) : 0
 
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(question(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       const asked = await places()
@@ -990,7 +990,7 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await expect(question(page)).toHaveCount(0)
       const answered = await places()
       await page.reload()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
       const later = await places()
 

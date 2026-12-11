@@ -1,7 +1,7 @@
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { events, leave, visitor } from './analytics-stand-in'
-import { test, expect, tiles, searchBox, expectPath, pressesMissed } from './fixtures'
+import { test, expect, tiles, firstPage, searchBox, expectPath, pressesMissed } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The rules question page (/rulings: a question in plain words, and the closest rulings the site
@@ -260,7 +260,7 @@ test.describe('without the rules question page', () => {
       await context.clearCookies()
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(cookieQuestion(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
 

@@ -836,6 +836,27 @@ to the top and to the end again must take nothing and tell Analytics nothing,
 because a list that shows every card it has does not listen for a scroll.
 Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
 
+[look-list.spec.ts](look-list.spec.ts) is about the list's look (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
+It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
+The page must stand on that ground and on no picture;
+a card must have its edge and its tile no fill and no shadow;
+the cards in a row must be what the window's width says,
+at sixteen widths,
+and four or five with the class `beside-filters` set by the test on the list's element;
+under 660px every tile must have its name under its card,
+the name its button says,
+hidden from a screen reader and inside what a press opens,
+and from 660px none;
+the line over the window's foot must say how many of the cards are shown,
+and the line after the last card that every card is;
+and while cards are still to come the last row must be whole,
+after each of two scrolls at six sizes of window and after a change of the window's width.
+**A test that waits for the list's first page waits for `firstPage(page)` cards** ([fixtures.ts](fixtures.ts)):
+18,
+and 20 in a window 660 to 989px wide,
+where four or five cards stand in a row and the list makes its page up to a whole row.
+In its last tests the footer's "Cookie settings" is pressed by a script: a pointer would first scroll to the footer, where the list takes its next cards and the footer goes further down.
+
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
 summary and title included,

@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage, openFilters } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // Under the search panel stand the chips of a search read as a sentence, on a first visit the
@@ -50,7 +50,7 @@ const notes = (page: Page) => page.locator('app-understood .understood-note')
 
 async function open(page: Page, declined: boolean) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(banner(page)).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
   if (declined) {

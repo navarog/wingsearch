@@ -145,6 +145,15 @@ export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Sear
 /** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
 export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
 
+/**
+ * How many cards the list's first page holds in the page's window: eighteen, made up to whole rows
+ * of the list, which is twenty where four or five cards stand in a row (a window 660 to 989px wide).
+ */
+export const firstPage = (page: Page) => {
+  const { width } = page.viewportSize()
+  return width >= 660 && width < 990 ? 20 : 18
+}
+
 /** A bird tile by the name printed on it. */
 export const birdTile = (page: Page, name: string) =>
   tiles(page).filter({ has: page.locator('app-bird-card .title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })

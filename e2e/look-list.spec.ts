@@ -138,7 +138,7 @@ test('a card stands on the ground with a fine edge, and its tile has no fill and
   expect(shape.card[1], 'what draws the card fills the card\'s place, down').toBeCloseTo(shape.tall, 1)
   expect(await styleOf(page, face, 'border-top-style', '::after'), 'the edge').toBe('solid')
   expect(numbers(await styleOf(page, face, 'border-top-color', '::after')), 'the edge\'s colour').toEqual(edge)
-  // A browser draws a line of 1.5px as whole device pixels: 1px on a screen with one to a CSS pixel.
+  // The rule says 1.5px, and a browser draws a border in whole pixels of its own: 1px in this one.
   const wide = parseFloat(await styleOf(page, face, 'border-top-width', '::after'))
   expect(wide, 'the edge\'s width, at least').toBeGreaterThanOrEqual(1)
   expect(wide, 'the edge\'s width, at most').toBeLessThanOrEqual(1.5)
@@ -245,7 +245,8 @@ for (const [kind, at, first] of [
   ['a hummingbird', './?kind=hummingbird', null],
   ['a bonus card', './?kind=bonus', null],
   ['a bird in German', './?lang=de', 'Abbott-Tölpel'],
-  ['a bird in Japanese', './?lang=ja', null],
+  // Japanese has names for the birds of one set: the list of that set.
+  ['a bird in Japanese', './?lang=ja&expansion=asia&promo=', null],
   ['a bonus card in German', './?kind=bonus&lang=de', null],
 ] as [string, string, string | null][]) {
   test(`${kind} has its name under its card on a narrow screen and none on a wide one`, async ({ page, isMobile }) => {
@@ -505,13 +506,15 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
     // The question asked again from the footer floats over the window's corner, and over the pill:
     // its two buttons take their presses with the pill under them or beside them.
+    // (The footer's button is pressed by a script: a pointer would first have to scroll to the
+    // footer, where the list takes its next cards and the footer goes further down.)
     await page.goto('./')
     await expect(tiles(page).first()).toBeVisible()
-    await toTheEnd(page)
-    await page.locator('.cookie-settings').click()
+    await page.evaluate(() => document.querySelector<HTMLElement>('.cookie-settings').click())
     await expect(page.locator('app-consent.floating mat-card')).toBeVisible()
-    await page.evaluate(() => window.scrollBy(0, -400))
     await expect(pill(page)).toBeVisible()
+    const foot = await pill(page).boundingBox()
+    expect(foot.y + foot.height, 'the pill stays over the window\'s foot under the floating question').toBeCloseTo(height - 10, 0)
     const floating = await page.evaluate(() => {
       const points: boolean[] = []
       for (const button of document.querySelectorAll('app-consent.floating button')) {

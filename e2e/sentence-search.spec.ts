@@ -1,6 +1,6 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
-import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pressesMissed, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage, birdTile, birdCount, openFilters, pressesMissed, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
@@ -158,7 +158,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
 
     async function answered(page: Page) {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
       await expect(page.locator('app-consent')).toHaveCount(0)
       await page.evaluate(() => document.fonts.ready)

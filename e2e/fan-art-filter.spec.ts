@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, searchBox, openFilters, languageName } from './fixtures'
+import { test, expect, tiles, firstPage, searchBox, openFilters, languageName } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
@@ -84,7 +84,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
       // The panel is open, and what stood around the switch is there: the promo packs before it,
       // the "Bird display" field and Reset after it.
