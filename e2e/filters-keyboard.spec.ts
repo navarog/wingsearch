@@ -130,7 +130,10 @@ const focused = (target: Locator) => target.evaluate(el => el === document.activ
  */
 async function suggestionsHear(page: Page) {
   const suggesting = page.locator('mat-form-field.long-field input:focus')
-  if (await suggesting.count()) await expect(suggesting).toHaveAttribute('aria-expanded', 'true')
+  if (await suggesting.count()) {
+    await expect(suggesting, 'the keyboard is in the bonus cards field, whose suggestions open then: the next key waits for them')
+      .toHaveAttribute('aria-expanded', 'true')
+  }
 }
 
 /** Tab, or Shift+Tab, until the keyboard is on `target`. No pointer and no script moves it. */
