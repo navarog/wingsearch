@@ -53,7 +53,7 @@ address, and the font file carries the credit and the address.
 | `bird-side-signs-a.otf` | Bird Side Signs A, the signs → ■ ♀ ♂, made from Source Code Pro Light | Paul D. Hunt, Teo Tuominen | OFL-1.1 | `SourceCodePro-OFL.txt` | https://github.com/adobe-fonts/source-code-pro | the Linux package `adobe-source-code-pro-fonts` 2.030.1.050 | `SourceCodePro-Light.otf`, subset | `0800a4b3a601a848f42b3d866cde07a962f9ff218cb37ddcb94a1c9e267d9489` |
 | `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
 | `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
-| `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts and every kana | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `b6199d53a4c4f699d97ae88c7d4080256aec6f9d4c9e385d4574f06bc93c7d82` |
+| `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts and every kana | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `86d893222db77cd766bb40482fb67f7f665bc4ea1cf56f4e71a4670e4d7e8c7e` |
 | `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP at weight 400 | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the names' characters put together | `b058a3afe3f001a3ef8a9c6487bef3e3f8067b2e87f1636840506af34f91f384` |
 
 What each one is used for:
@@ -288,8 +288,8 @@ page in Japanese are set in the family, and so is what the page says back of a s
 word is typed in kana before it is turned into anything else, and with the texts' characters
 alone the file had 52 of the 86 hiragana and 76 of the 90 katakana: one typed word was then drawn
 by two fonts, the family's and the device's. A typed kanji that no text of the site has is still
-drawn by the device's font. On 11 December 2026 the file was 456 characters, 408 of the texts
-and 48 more that are typed, in 105,800 bytes.
+drawn by the device's font. On 11 December 2026 the file was 458 characters, 410 of the texts
+and 48 more that are typed, in 106,336 bytes.
 
 `scripts/fonts/script-subset.py` makes the file. It draws nothing: every outline, every width and
 how both vary with the weight are the package's, and the script compares each glyph it wrote with

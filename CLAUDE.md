@@ -8289,7 +8289,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   and one typed word was drawn by two fonts:
   the family's for the letters the texts have and the device's for the others.
   **A typed kanji that no text of the site has is still the device's**, beside letters of the family: nobody can list the kanji a visitor will type.
-  On 11 December 2026 the file was 456 characters, 408 of the texts and 48 more that are typed, in 105,800 bytes.
+  On 11 December 2026 the file was 458 characters, 410 of the texts and 48 more that are typed, in 106,336 bytes.
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -8372,7 +8372,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
-  A page in Japanese asks for two files more than before: the script's, 105,800 bytes, and the font of the names, for the name on the picker's button.
+  A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
