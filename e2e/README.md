@@ -1047,6 +1047,17 @@ and that reopened from the footer at the end of the full list (with cards still 
 [consent-one-line.spec.ts](consent-one-line.spec.ts) holds the cookie banner to one line and two buttons.
 It finds the banner by its place in the search form and not by its words, and reads what the browser has drawn of it on a first visit.
 At 1280x800 the line and both buttons are one row in a box no taller than 72px, in English and, a test a language, in every language of `i18n/languages.json`.
+The same test then makes the window 1100 and 1000px wide,
+where the box stands beside the row of chips and is no wider than half the window and 10px:
+the line is one row there,
+with the buttons beside it in a box no taller than 72px or under it in one no taller than 120px.
+Which languages have their buttons under the line there follows the device's letters,
+because the banner is set in a font of the device,
+so the test names none and writes down which it found (an annotation of the test):
+on the machine it was written on,
+the Japanese banner at 1100px and the German,
+the Japanese,
+the Polish and the Ukrainian one at 1000px.
 At 390x844 the box is no taller than 120px, with the English line on one row and the buttons under it or beside it, and at 320x568 nothing of it is cut off and nothing reaches out of the window.
 At every size the elements of the box that hold words are the line and the two buttons and no other,
 the box holds no picture (no picture element, and no ground that is one) and does not name the counter without cookies,

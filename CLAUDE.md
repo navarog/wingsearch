@@ -2218,6 +2218,10 @@ So no browser test changes when a line does, as none changes with the flag of th
 its box on a first visit no taller than 72px at 1280×800,
 with the line and both buttons in one row,
 in every language of the site;
+in a window 1100 and 1000px wide,
+in every language,
+the line on one row with the buttons beside it or under it,
+in a box no wider than half the window and 10px;
 no taller than 120px at 390×844,
 with the English line on one row and the buttons under it or beside it;
 nothing of it cut off and nothing out of the window at 320×568;
@@ -6909,8 +6913,10 @@ The things worth knowing before touching it:
   It is at most 640px wide, and in the search form from 850px at most half the window and 10px, which leaves the row of chips beside it 327px (see "Reading a search as a sentence").
   In a window too narrow for a line beside its buttons the buttons stand under the line and the box is 84px tall:
   at 1100px the Japanese question,
-  at 1000px the German and the Ukrainian too;
+  at 1000px the German,
+  the Polish and the Ukrainian too;
   the English one is one row from 850px.
+  Which languages those are follows the letters of the device the page is drawn on, because the question is set in a font of the device: these were read in the tests' browser on one machine.
   On a phone 390px wide it is as wide as the screen leaves it (385px) and 84px tall, the line and under it the buttons, and 104px in Japanese, whose line takes two rows there.
   On a screen 320px wide it is 84px tall, and 104px in German, French, Japanese, Polish and Ukrainian.
   **The two buttons are one size and a finger's height**: each is as wide as the longer of the two words needs (`grid-auto-columns: 1fr`), 44px tall on every screen, and its word stays on one row.

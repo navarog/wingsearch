@@ -187,11 +187,16 @@ function saidIn(code: string): (text: string) => string {
 // In a wide window the line and both buttons are one row in every language: the box is as wide as
 // the longest of them takes. The Japanese line is the longest, and while the box could be 560px
 // wide at the most its buttons stood under it at 1280x800.
-test.describe('the question in every language of the site, at 1280x800', () => {
+// In a narrower one the box stands beside the row that says how a search was read and is no wider
+// than half the window and 10px, and a line that has no room beside its buttons there has them
+// under it. Which languages that is follows the letters of the device, so the test names none: on
+// the machine these were written on it was the Japanese question at 1100px and the German, the
+// Japanese, the Polish and the Ukrainian one at 1000px, and the test's report says which it is.
+test.describe('the question in every language of the site, at 1280x800 and in a window 1100 and 1000px wide', () => {
   test.skip(({ isMobile }) => isMobile, 'a wide window, in the desktop project')
 
   for (const { code, english } of LANGUAGES) {
-    test(`${english}: the line and both buttons in one row, in a box no taller than 72px`, async ({ page }) => {
+    test(`${english}: one row in a box no taller than 72px at 1280x800, and one row or the buttons under the line in the narrower windows`, async ({ page }) => {
       const said = saidIn(code)
       await firstVisit(page, code)
       const question = await drawn(page)
@@ -201,6 +206,26 @@ test.describe('the question in every language of the site, at 1280x800', () => {
       expect.soft(line.text, `${english}: the line`).toBe(said(QUESTION))
       expect.soft(line.rows, `${english}: the rows of the line`).toBe(1)
       expect.soft(line.right, `${english}: the line ends before the first button begins`).toBeLessThanOrEqual(accept.left)
+
+      const under: string[] = []
+      for (const width of [1100, 1000]) {
+        await page.setViewportSize({ width, height: 800 })
+        const where = `${english} at ${width}x800`
+        const narrower = await drawn(page)
+        expectOneLineAndTwoButtons(narrower, where)
+        expect.soft(narrower.width, `${where}: the box is no wider than half the window and 10px`).toBeLessThanOrEqual(width / 2 + 10.5)
+        const [words, first] = narrower.words
+        expect.soft(words.rows, `${where}: the rows of the line`).toBe(1)
+        const beside = first.left >= words.right - 0.5 && words.top >= first.top && words.bottom <= first.bottom
+        if (beside) {
+          expect.soft(narrower.height, `${where}: how tall the box is with the buttons beside the line`).toBeLessThanOrEqual(ONE_ROW)
+        } else {
+          under.push(`${width}px`)
+          expect.soft(first.top, `${where}: the buttons stand under the line`).toBeGreaterThanOrEqual(words.bottom - 0.5)
+          expect.soft(narrower.height, `${where}: how tall the box is with the buttons under the line`).toBeLessThanOrEqual(ON_A_PHONE)
+        }
+      }
+      test.info().annotations.push({ type: 'the buttons under the line', description: under.join(', ') || 'in neither window' })
     })
   }
 })
