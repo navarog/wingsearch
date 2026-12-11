@@ -2243,7 +2243,12 @@ a pressed count of the search row had its class written inside a frame's callbac
 after a click that a script makes it was written inside a timer's callback in 179 of 240.
 A read that lands between the handler and the frame sees the address the press wrote and the classes from before it.
 `e2e/search-row-counts.spec.ts` read a pressed count's classes once, straight after the press, and was red that way on that commit in the workflow, at the sixth count.
-On the busy machine the same read was red in none of 100 runs with the trace recorded, which is how the tests are run, and in 74 of 100 without the trace, which brings the read forward.
+On the busy machine the test was red in none of 100 runs with the trace recorded,
+which is how the tests are run,
+and in 74 of 100 without the trace,
+which brings the read forward:
+in 67 at that read,
+and in 7 at the single reads that followed the presses which put a count back.
 No read came before the click itself, in 1,920 presses.
 So after `touchscreen.tap`,
 `mouse.click` or a locator's `click()`,
