@@ -12,6 +12,7 @@ import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, PREVIEW, RULINGS_FILE, RULINGS_URL, DAILY_FILE, DAILY_URL, DAILY_TITLE, cardUrl, loadCards, plainText, previewFile, previewUrl,
+  readRulesPage,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -36,6 +37,9 @@ const daily = existsSync(join(dist, DAILY_FILE)) ? read(DAILY_FILE) : ''
 const first = (html, pattern) => (html.match(pattern) || [])[1] ?? ''
 // The rules question page, /rulings. Empty when missing, like a card page.
 const rulings = existsSync(join(dist, RULINGS_FILE)) ? read(RULINGS_FILE) : ''
+// Whether the site has that page: one line of the app's source, which the generator reads too.
+// Without the page the file is the list's own page under that name (rules-page.test.mjs holds it).
+const rulesPage = readRulesPage()
 
 const unescape = text => text.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
 
@@ -59,7 +63,7 @@ test('each page names its card in the title, the heading and the canonical URL',
 })
 
 test('titles and descriptions are unique', () => {
-  const all = [...pages.map(p => p.html), rulings, shell]
+  const all = [...pages.map(p => p.html), ...(rulesPage ? [rulings] : []), shell]
   const titles = all.map(html => first(html, /<title>([^<]*)<\/title>/))
   assert.equal(new Set(titles).size, titles.length)
   const descriptions = all.map(html => first(html, /<meta name="description" content="([^"]*)">/))
@@ -88,7 +92,9 @@ test('every bird\'s page says its power in words, with its kind, once', () => {
 
 // /rulings is a route of the app. Pages serves rulings.html for it with status 200; without the
 // file the address would be answered by 404.html with status 404, as every card once was.
-test('the rules question page is a real page: its own title, canonical URL and summary', () => {
+test('the rules question page is a real page: its own title, canonical URL and summary', {
+  skip: !rulesPage && 'the site has no rules question page (src/app/store/rules-page.ts); rules-page.test.mjs holds what the build has then',
+}, () => {
   assert.ok(rulings, `${RULINGS_FILE} exists`)
   assert.match(first(rulings, /<title>([^<]*)<\/title>/), /^Rules questions/)
   assert.ok(rulings.includes(`<link rel="canonical" href="${RULINGS_URL}">`), 'canonical')
@@ -153,10 +159,10 @@ test('the daily puzzle\'s page names no bird and no card\'s preview picture', ()
   }
 })
 
-test('the sitemap lists exactly the home page, the rules question page, the daily puzzle and every card page', () => {
+test('the sitemap lists exactly the home page, the rules question page while the site has it, the daily puzzle and every card page', () => {
   assert.ok(existsSync(join(dist, 'sitemap.xml')), 'sitemap.xml exists')
   const locs = [...read('sitemap.xml').matchAll(/<loc>([^<]*)<\/loc>/g)].map(m => m[1])
-  assert.deepEqual(locs, [SITE, RULINGS_URL, DAILY_URL, ...cards.map(c => cardUrl(c.id))])
+  assert.deepEqual(locs, [SITE, ...(rulesPage ? [RULINGS_URL] : []), DAILY_URL, ...cards.map(c => cardUrl(c.id))])
   assert.ok(locs.every(u => u.startsWith('https://navarog.github.io/wingsearch/')))
 })
 

@@ -89,6 +89,10 @@ export class TranslationNoteComponent implements OnChanges, OnDestroy {
   @ViewChild('box', { static: true })
   private box: ElementRef<HTMLElement>
 
+  /** The button to the language's spreadsheet, which stands on the note's line. */
+  @ViewChild('sheet', { static: true, read: ElementRef })
+  private sheet: ElementRef<HTMLElement>
+
   readonly WORDS = WORDS
   readonly id = `translation-note-${notes++}`
 
@@ -101,6 +105,7 @@ export class TranslationNoteComponent implements OnChanges, OnDestroy {
     // one's edge: a box beside the mark begins where the texts' holder ends.
     clear: () => this.host.nativeElement.parentElement ?? this.mark.nativeElement,
     changed: open => this.names.emit(open ? this.tints() : ''),
+    apart: () => this.sheet?.nativeElement,
   })
   readonly open = this.note.open
 
@@ -160,8 +165,10 @@ export class TranslationNoteComponent implements OnChanges, OnDestroy {
     this.note.leave(event)
   }
 
-  @HostListener('focusin')
-  onFocus() {
+  @HostListener('focusin', ['$event'])
+  onFocus(event: FocusEvent) {
+    // The keyboard on the button to the spreadsheet is not the keyboard on the note: it opens no box.
+    if (this.sheet.nativeElement.contains(event.target as Node)) return
     this.note.focusIn()
   }
 

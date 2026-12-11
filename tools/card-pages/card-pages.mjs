@@ -604,6 +604,37 @@ export function renderRulingsPage(shell) {
   return html
 }
 
+// Whether the site has the rules question page is one line of the app's source, and this script
+// reads that line as it is written: the page's file and its line of the sitemap then say what the
+// app does, and nothing has to be changed here when the line is.
+export const RULES_PAGE_SOURCE = 'src/app/store/rules-page.ts'
+
+export function rulesPageIn(source) {
+  const line = source.match(/^export const RULES_PAGE: boolean = (true|false)$/m)
+  if (!line) throw new Error(`card-pages: ${RULES_PAGE_SOURCE} has no line that sets RULES_PAGE to true or false; update tools/card-pages`)
+  return line[1] === 'true'
+}
+
+export function readRulesPage() {
+  return rulesPageIn(readFileSync(fileURLToPath(new URL('../../' + RULES_PAGE_SOURCE, import.meta.url)), 'utf8'))
+}
+
+// While the site has no rules question page, its address still has a file: Pages then answers a
+// link from before with status 200, as it did, and the app shows the list in the address's place.
+// The file is the list's own page under that name: the shell as it is, with the list's title and
+// description, nothing inside <app-root> and nothing that names the rules page or leads to it.
+// What it adds is the list's address as the canonical one, so that a search engine files the
+// address under the list and not as a second page with the list's title.
+export function renderRulingsGonePage(shell) {
+  return replaceOnce(shell, /<\/head>/, `  <link rel="canonical" href="${escapeHtml(SITE)}">\n</head>`, '</head>')
+}
+
+// The addresses of the sitemap, in its order: the list, the rules question page while the site has
+// it, the daily puzzle and every card.
+export function sitemapUrls(cards, rulesPage) {
+  return [SITE, ...(rulesPage ? [RULINGS_URL] : []), DAILY_URL, ...cards.map(c => cardUrl(c.id))]
+}
+
 // Birdle, the daily puzzle (src/app/daily), is a route of the app like a card's, and it gets a file for
 // the same reason: without one, Pages answers /birdle from 404.html with status 404, no search
 // engine lists it and a shared link previews as nothing. Pages serves birdle.html for /birdle.
@@ -697,7 +728,7 @@ export function loadBirdSides(dataDir) {
   return new Set(Object.keys(birds))
 }
 
-export function generate(outDir) {
+export function generate(outDir, rulesPage = readRulesPage()) {
   const shell = readFileSync(join(outDir, 'index.html'), 'utf8')
   const cards = loadCards(join(outDir, 'assets', 'data'))
   const art = loadFanArt(join(outDir, 'assets', 'data'))
@@ -712,9 +743,9 @@ export function generate(outDir) {
     writeFileSync(join(outDir, 'card', `${card.id}.html`), page)
   }
 
-  writeFileSync(join(outDir, RULINGS_FILE), renderRulingsPage(shell))
+  writeFileSync(join(outDir, RULINGS_FILE), rulesPage ? renderRulingsPage(shell) : renderRulingsGonePage(shell))
   writeFileSync(join(outDir, DAILY_FILE), renderDailyPage(shell))
-  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap([SITE, RULINGS_URL, DAILY_URL, ...cards.map(c => cardUrl(c.id))]))
+  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap(sitemapUrls(cards, rulesPage)))
   writeFileSync(join(outDir, 'robots.txt'), renderRobots())
   return cards.length
 }

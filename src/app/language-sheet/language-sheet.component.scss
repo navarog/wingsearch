@@ -1,0 +1,95 @@
+// "All texts in this language as a spreadsheet": a line of text that can be pressed, like the button
+// to the form for a better translation, as tall as a finger needs where a finger presses. It takes
+// its face and its size from where it stands. On an English page it draws nothing and takes no room.
+:host {
+  display: inline-block;
+}
+
+.sheet {
+  min-height: 32px;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #1d5f8a;
+  font: inherit;
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+
+  &:hover {
+    color: #134563;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #1d5f8a;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  &[aria-busy="true"] {
+    cursor: progress;
+  }
+
+  @media (max-width: 599px), (pointer: coarse) {
+    min-height: 44px;
+  }
+}
+
+// The line that says a file could not be had: under the button, and nothing while it has no words.
+.failed {
+  display: block;
+  color: #8a2b1d;
+
+  &:empty {
+    display: none;
+  }
+}
+
+// On the line of a card's note the button is as tall as the line, which the note's mark ends: it adds
+// no height to a page. A finger gets its 44 pixels around it, as it does around the mark.
+:host(.on-the-line) {
+  .sheet {
+    position: relative;
+    min-height: 28px;
+    padding: 2px 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  .failed {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  @media (max-width: 599px), (pointer: coarse) {
+    .sheet::after {
+      content: "";
+      position: absolute;
+      inset: -8px 0;
+    }
+  }
+}
+
+// In the language picker the button is a line of the panel's foot, as tall as the panel's rows and
+// with their room at its sides.
+:host(.in-panel) {
+  display: block;
+
+  .sheet {
+    min-height: 40px;
+    padding: 4px 8px;
+    font-size: 14px;
+  }
+
+  .failed {
+    padding: 0 8px 4px;
+    font-size: 14px;
+  }
+}
+
+:host-context(.panel[data-kind="sheet"]) .sheet {
+  min-height: 46px;
+}
