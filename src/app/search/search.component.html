@@ -264,7 +264,7 @@
       </div>
       <!-- The language, where the language select stood: among the filters, so that the panel's
            header holds no control of it and a press on the header only opens and closes the filters. -->
-      <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
+      <app-language-picker [language]="language" (pick)="languagePicked($event)"></app-language-picker>
       <div class="expansion-wrapper">
         <mat-form-field>
           <mat-label appWords="Expansions"></mat-label>

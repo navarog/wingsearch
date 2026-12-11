@@ -86,6 +86,16 @@ const noLetters = (told: Counted) => told.context.addInitScript(() => addEventLi
   if ((event.target as Element).closest?.('a[href^="mailto:"]')) event.preventDefault()
 }, true))
 
+/**
+ * The page is shown by the installed app: in a window of its own, which a browser says by a media query. The
+ * test browser has no such window, so the page is told that it is one. Call it before the page is loaded.
+ */
+const asInstalled = (told: Counted) => told.context.addInitScript(() => {
+  const ask = window.matchMedia.bind(window)
+  window.matchMedia = (query: string) => query !== '(display-mode: standalone)' ? ask(query)
+    : Object.assign(ask('all'), { media: query }) as MediaQueryList
+})
+
 /** The links of the footer, each by the word the code has for it and by its address, in the order of the page. */
 const FOOTER_LINKS: [string, string][] = [
   ['author', 'https://github.com/navarog'],
@@ -184,12 +194,10 @@ for (const [consent, who] of WHO) {
       await over(told)
     })
 
-    test('the filter panel: the "Bird display" list says which display was picked, and the language picker that its field found a language, '
-      + 'that the way to help with a language was pressed, and which language was picked', async ({ browser, baseURL }) => {
+    test('the "Bird display" list says which display was picked, by the word the code has for each', async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       const { page } = told
       await staysHere(told.context)
-      await noLetters(told)
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
       await openFilters(page)
@@ -212,6 +220,24 @@ for (const [consent, who] of WHO) {
       }
       const displays = ['silhouette', 'robbie', 'plates'].map(pack => member('bird-display', pack))
       expect(sorted(displays), 'the displays this test picks are the family\'s').toEqual(sorted(membersOf('bird-display')))
+      await expect.poll(() => pressed(told), soon).toEqual(['filters-opened', 'bird-display', 'link-source'])
+      await expect.poll(() => which(told), soon).toEqual([displays[0], displays[1], member('link-source', 'fan-art'), displays[2]])
+      await page.waitForTimeout(1500)
+      expect(pressed(told)).toEqual(['filters-opened', 'bird-display', 'link-source'])
+      expect(met(told)).toEqual([])
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(/nightpool|github/)
+      await over(told)
+    })
+
+    test('the language picker says that its field found a language, that the way to help with a language was pressed, '
+      + 'and which language was picked; and nothing of what was typed', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await staysHere(told.context)
+      await noLetters(told)
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await openFilters(page)
 
       // The picker: a made-up word typed into its field finds no language and says nothing; letters that find one say so.
       const open = page.getByRole('button', { name: 'Language: English', exact: true })
@@ -242,14 +268,13 @@ for (const [consent, who] of WHO) {
       await languageRow(page, 'Deutsch').click()
       await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
-      const expected = ['filters-opened', 'bird-display', 'link-source', 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
+      const expected = ['filters-opened', 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
       await expect.poll(() => pressed(told), soon).toEqual(expected)
-      await expect.poll(() => which(told), soon)
-        .toEqual([displays[0], displays[1], member('link-source', 'fan-art'), displays[2], member('language-picked', 'de')])
+      await expect.poll(() => which(told), soon).toEqual([member('language-picked', 'de')])
       await page.waitForTimeout(1500)
       expect(pressed(told)).toEqual(expected)
       expect(met(told)).toEqual([])
-      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(new RegExp(`${WORD}|deu|mailto|@|nightpool`))
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(new RegExp(`${WORD}|deu|mailto|@`))
       await over(told)
     })
 
@@ -377,23 +402,23 @@ for (const [consent, who] of WHO) {
       await over(told)
     })
 
-    test('what a page meets without a press: a list that shows no card, an address the site has no page for, a file that does not arrive, '
-      + 'an error that nothing caught and the installed app, each by a fixed name and once', async ({ browser, baseURL }) => {
+    /** A page that is loaded and has said its screen: what it met is then said too, or follows within the second the list rests. */
+    const loaded = async (told: Counted, address: string) => {
+      await told.page.goto(address)
+      await told.page.waitForLoadState('load')
+      await expect.poll(() => sinceLoad(told), soon).toContain('view-list')
+    }
+
+    test('a list that shows no card says so once it has rested, where an address brings the search and where a visitor types it, '
+      + 'and once for a page load', async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       const { page } = told
-      /** A page that is loaded and has said the language: what it met is then said too, or follows within the second the list rests. */
-      const loaded = async (address: string) => {
-        await page.goto(address)
-        await page.waitForLoadState('load')
-        await expect.poll(() => sinceLoad(told), soon).toContain('view-list')
-      }
-
       // A search that an address brings and that finds no card, no name near it and no sentence.
-      await loaded(`./?find=${WORD}${WORD}`)
+      await loaded(told, `./?find=${WORD}${WORD}`)
       await expect(tiles(page)).toHaveCount(0)
       await expect.poll(() => met(told), soon).toEqual(['list-empty'])
       // A list that shows cards says nothing, and one that a visitor's typing empties says so once it has rested.
-      await loaded('./')
+      await loaded(told, './')
       await expect(tiles(page)).toHaveCount(18)
       await page.waitForTimeout(2000)
       expect(met(told)).toEqual([])
@@ -406,57 +431,83 @@ for (const [consent, who] of WHO) {
       await expect(tiles(page)).toHaveCount(0)
       await page.waitForTimeout(2500)
       expect(met(told), 'once for a page load').toEqual(['list-empty'])
+      expect(told.controls()).toEqual(['search-typed'])
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toContain(WORD)
+      await over(told)
+    })
 
-      // An address the site has no page for, and a card's address that names no card: the list is shown, and the count is told
-      // that the address was unknown. The router's own error about it is not counted as an error of the app.
+    test('an address the site has no page for says so by one name, a card\'s address that names no card too, '
+      + 'and an address the site has says nothing', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      // The list is shown at each, and the count is told that the address was unknown. The router's own error about an address
+      // without a route is not counted as an error of the app.
       for (const address of [`./${WORD}/${WORD}`, './card/99999', `./card/${WORD}`]) {
-        await loaded(address)
+        await loaded(told, address)
+        await expect(tiles(page).first()).toBeVisible()
         await expect.poll(() => met(told), { message: address, ...soon }).toEqual(['address-unknown'])
-        await page.waitForTimeout(1500)
-        expect(met(told), address).toEqual(['address-unknown'])
       }
-      // The addresses the site has are known: the list's own, the list as a file, and the address the rules question page had.
+      await page.waitForTimeout(1500)
+      expect(met(told)).toEqual(['address-unknown'])
+      // The addresses the site has are known: the list as a file, the address the rules question page had, and a search.
       for (const address of ['./index.html', './rulings', './?find=heron']) {
-        await loaded(address)
-        await page.waitForTimeout(2000)
+        await loaded(told, address)
+        await page.waitForTimeout(1500)
         expect(met(told), address).toEqual([])
       }
+      expect(told.controls()).toEqual([])
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|99999|rulings|index`))
+      await over(told)
+    })
 
+    test('a file that does not arrive and an error that nothing caught are each told by a fixed name, once, '
+      + 'with no word of the file or of the error', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
       // A language's file that does not arrive: told by the kind of file, with nothing of the language.
       await told.context.route('**/assets/data/i18n/tr.json', route => route.abort('connectionrefused'))
-      await loaded('./?lang=tr')
+      await loaded(told, './?lang=tr')
       await expect.poll(() => met(told), soon).toEqual(['error-file-language'])
 
-      // An error that nothing caught, and a promise that nobody waited for: one name, once, and no word of either.
-      await loaded('./')
+      // An error that nothing caught, and a promise that nobody waited for: one name, once, whatever the error.
+      await loaded(told, './')
       await page.evaluate(word => { setTimeout(() => { throw new Error(`${word} thrown`) }) }, WORD)
       await expect.poll(() => met(told), soon).toEqual(['error-app'])
       await page.evaluate(word => { void Promise.reject(new Error(`${word} refused`)) }, WORD)
       await page.evaluate(word => { setTimeout(() => { throw new TypeError(`${word} again`) }) }, WORD)
       await page.waitForTimeout(2000)
       expect(met(told), 'once for a page load, whatever the error').toEqual(['error-app'])
-      expect(told.errors, 'the errors this test threw').toEqual([`${WORD} thrown`, `${WORD} refused`, `${WORD} again`])
-      told.errors.length = 0
-      await loaded('./')
+      // (Playwright writes down what was thrown, and not a promise that was refused.)
+      expect(told.errors, 'the errors this test threw').toEqual([`${WORD} thrown`, `${WORD} again`])
+      // A promise that is refused with a text, on a page of its own: the same name.
+      await loaded(told, './')
       await page.evaluate(word => { void Promise.reject(`${word} a text that was refused`) }, WORD)
       await expect.poll(() => met(told), soon).toEqual(['error-app'])
       told.errors.length = 0
 
-      // The installed app: a page that is shown in a window of its own, as the browser says by a media query.
-      const session = await told.context.newCDPSession(page)
-      await session.send('Emulation.setEmulatedMedia', { features: [{ name: 'display-mode', value: 'standalone' }] })
-      await loaded('./')
+      expect(told.controls()).toEqual([])
+      for (const count of told.counts)
+        expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|thrown|refused|again|Error|i18n|json|tr\\b`))
+      await over(told)
+    })
+
+    test('the installed app: a visit from it says so, once, and the installing itself has a name of its own', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await asInstalled(told)
+      await loaded(told, './')
       await expect.poll(() => met(told), soon).toEqual(['visit-installed'])
-      // And the installing itself, as the browser says it.
+      // The installing, as the browser says it to the page.
       await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
       await expect.poll(() => met(told), soon).toEqual(['visit-installed', 'app-installed'])
       await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
       await page.waitForTimeout(1500)
       expect(met(told)).toEqual(['visit-installed', 'app-installed'])
-
-      // No control was pressed but the search field, and no word of an error, of an address or of a file is in any request.
-      expect(told.controls().filter(name => name !== 'search-typed')).toEqual([])
-      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|99999|thrown|refused|Error|i18n|json|tr\\b`))
+      // The page of a card in the installed app says it with what the card's page meets.
+      await page.goto(`./card/${BARE.number}`)
+      await expect(sheet(page).locator('.sheet')).toBeVisible()
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(['visit-installed', ...metBy(BARE)]))
+      expect(told.controls()).toEqual([])
       await over(told)
     })
   })
@@ -546,8 +597,7 @@ test('a page that is loaded says no more than four names of what it met before a
   + 'and keeps none of the rest to say later', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL, { views: VIEWS })
   const { page, context } = told
-  const session = await context.newCDPSession(page)
-  await session.send('Emulation.setEmulatedMedia', { features: [{ name: 'display-mode', value: 'standalone' }] })
+  await asInstalled(told)
   for (const file of ['bird-side/*.json', 'bird-sightings/index.json', 'plates.json', 'community-art.json', 'species/en.json'])
     await context.route(`**/assets/data/${file}`, route => route.abort('connectionrefused'))
   await page.goto(`./card/${AVOCET}`)
@@ -673,7 +723,7 @@ test('a card\'s texts that are not printed and a ruling shown in translation: th
     route.fulfill({ json: { rulings: { [ruling]: { t: 'Zzz: eine Regel, die viele Karten teilen.', m: true } }, headings: {} } }))
   await page.goto(`./card/${OWL}?lang=de`)
   expect(made.times()).toBe(1)
-  await expect(sheet(page).locator('.sheet')).toBeVisible()
+  await expect(sheet(page).locator('article.sheet')).toBeVisible()
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
   // The mark of the note on the card's texts, and in its box the button that shows the English text and a row's button to the form.

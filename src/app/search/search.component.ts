@@ -638,11 +638,18 @@ export class SearchComponent implements OnInit {
     }
 
     this.analytics.setLanguage(language)
-    // The count without cookies is told the pick, by the site's code for the language: a row of the
-    // picker, or a button of a first visit's line.
-    this.count.used('language-picked', language)
 
     this.address.show({ query: this.query, language }, false)
+  }
+
+  /**
+   * A row of the language picker was pressed. The count without cookies is told that a language
+   * was picked there, and which, by the site's code for it. A button of the first visit's line
+   * is told by the line itself, by which button it was and never by the language.
+   */
+  languagePicked(language: string) {
+    this.count.used('language-picked', language)
+    this.languageChange(language)
   }
 
   // Only a choice that differs from the default is stored, so the default can change later for

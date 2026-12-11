@@ -7919,6 +7919,15 @@ the food of the row of foods,
 the card whose page is drawn,
 by its number,
 the language the site is shown in.
+And a page says what it meets without a press,
+by a fixed name:
+a historical plate on a bird's page or none,
+a picture of fan art and its maps,
+a list that shows no card,
+an address the site has no page for,
+a file that does not arrive,
+an error that nothing caught,
+and the installed app.
 The kind of each page that is opened is counted by one more such request, to a second address.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
@@ -7962,7 +7971,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   a game's end,
   a control that was used,
   a screen that was drawn,
-  which one of the site's own things it was or a page view;
+  which one of the site's own things it was,
+  what a page met without a press or a page view;
   `r`,
   on a visit and on Birdle's line of a page that was loaded on Birdle,
   the site the visitor came from;
@@ -7974,14 +7984,16 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   A solved game has its last guess's `-successful` and no other end.
   The names follow `GUESS_LIMIT`:
   `count.service.spec.ts` makes the list of everything that can be sent from that limit,
-  from the service's two lists of fixed names and from the site's data (with eight guesses,
+  from the service's three lists of fixed names and from the site's data (with eight guesses,
   sixteen names of a guess,
   the two ends,
   the two paths,
-  the 37 names of controls,
-  the 7 names of screens and a name for every member of the 17 families),
+  the 59 names of controls,
+  the 7 names of screens,
+  the 8 names of what a page meets and a name for every member of the 30 families),
   and holds the service to it whatever it is handed.
   **No name holds anything typed, a value a slider or a field was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
+  **Nor an error's text, an address, a file's name, the browser's own languages, or anything that is kept in the browser.**
   A digit stands in a name in two places: as the number of a guess, and as the number of a card whose page is drawn or that is picked as a bonus filter.
   With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
   Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
@@ -8031,7 +8043,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 37 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 59 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
   **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no value a slider or a field was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
@@ -8067,7 +8079,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   a small "i",
   a link to the bird on another site,
   any other link that leaves the site.
-  A press on the line the page puts after the part, inside the part's element, tells nothing: that line is the site's and no control of the part (below, "Not counted").
+  A press on the line the page puts after the part,
+  inside the part's element,
+  is not the listener's:
+  that line is the site's and no control of the part,
+  and its link says its own name by its own element (`bird-page-form`).
   The frame of a bird's two maps says that it was turned (`MapFrame.changed`), which only a chip, an arrow and a finger do.
   **A template is not checked against the list by the compiler** (`strictTemplates` is off), so a string that is no name is caught in two other places.
   The service sends nothing for it.
@@ -8083,13 +8099,22 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `link-species` for the bird on another site,
   `link-source` for where a ruling,
   a picture or a statement comes from,
-  and `fan-art-submit` for the form.
+  `link-footer` for a link of the footer,
+  `fan-art-submit` and `bird-page-form` for the forms,
+  `link-translations` for the translators' folder and `link-mail` for a letter to the site's owner.
   The address is never read.
+  **After the name of the first three a second name says which site,
+  which kind of source or which link of the footer it was**,
+  by a fixed word of the code (`link-species-ebird`, `link-source-scan`, `link-footer-author`).
+  A template writes the word beside the name (`appCount="link-source" countOf="scan"`).
+  The species links under a card take theirs from the link's label,
+  and the links of the part about the bird,
+  which is markup from a file,
+  from the link's own words (`siteOf()` in `src/app/count-part.ts`):
+  each is looked up in the list of three sites and is sent only if it is one of them.
+  **A link that is added later without such a word, or with a word the code does not have, is counted by the fixed name alone**, and `count.directive.spec.ts` holds it.
   **Not counted**,
   each because of what it is:
-  the two answers to the cookie question,
-  which are the answer about counting,
-  and "Cookie settings";
   the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
   the buttons that clear a field or put a row back,
   and the cross of a chosen bonus card's chip,
@@ -8100,56 +8125,68 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   which only narrows the list a card is picked from;
   the Expansions list as it is opened,
   since the pick is what is counted of it;
-  of the language picker everything but its button and the button to the spreadsheet of the language's texts:
-  its search field,
-  its rows,
-  its cross,
-  and the way to the dialog about helping with a language with everything in that dialog,
-  since what is counted of the picker is its opening,
-  the language the site is then shown in and a press on the button to the spreadsheet;
+  of the language picker its cross,
+  and what is typed into its field while it finds no language;
   a chip of a search read as a sentence;
-  the "Bird display" list at the foot of the filter panel,
-  with everything in the note it opens,
-  which has no name in the list:
-  it was drawn only while the search text was `images` when the names were made,
-  and stands in every filter panel since the plates are what a visitor starts with (see "The display a visitor starts with"),
-  so it is used and not counted,
-  and a name for it is a change of its own;
   the Fan Art Pack's switch,
   which is not drawn and has no name in the list (see "The Fan Art Pack");
-  the controls that came with the languages' own texts and that the site as it is shows to no visitor:
-  the two buttons of a first visit's line about its language,
-  the mark "About this translation" on a card's texts that are not printed with "Show the English text",
-  "English original" under a ruling that is shown in translation,
-  and every "Suggest a better translation";
-  a language that ships with such texts brings controls that are used and not counted,
-  and a name for one of them is a change of its own;
-  the two links of a bird's page that lead to a form (see "A bird's page proposed by players"),
-  the way to propose the part about the bird and the way to correct it,
-  which have no name in the list:
-  the second stands inside the part's element,
-  where the part's one listener would take it for a link that leaves the site and count it as a source,
-  so that listener leaves alone what the page puts after the part;
-  a name for the two is a change of its own;
-  a card opened over Birdle,
-  of which nothing is told (below);
+  the links of the note of a pack that only a local build has;
   the "+N" that shows the rest of the cards a ruling is filed under,
   and its "Show less";
-  the rules question page's own field,
-  its examples and its buttons;
+  the buttons of the rules question page but its examples;
   Birdle's guess box and its questions,
   since a game is counted by its guesses and its end,
-  its link back to the list,
   "Start guessing" on the sheet a newcomer is shown,
-  "Clear my results" and "Try again";
-  "Plate credits" and every "Close";
+  "Clear my results",
+  which asks,
+  and "Try again";
+  and every "Close".
+  **Counted since 11 Dec 2026,
+  each by a name of its own,
+  and not before** (asked on 10 Dec 2026: the count is told everything else that is used and met):
+  the two answers to the cookie question (`consent-accepted`, `consent-declined`),
+  two fixed words that say nothing of who answered or of what is kept of the answer,
+  and "Cookie settings";
+  the "Bird display" list,
+  by its name and after it by which display was picked (`bird-display-plates`),
+  where a pack that only a local build has says the list's name alone;
+  of the language picker that something typed into its field found a language (`language-searched`, and never what was typed),
+  the way to the dialog about helping with a language (`language-help`) with the two links in it,
+  and a pick,
+  by which language it was (`language-picked-de`);
+  a button of a first visit's line about its language (`first-visit-way`),
+  by which of the three buttons it was and never by the language;
+  the mark "About this translation" on a card's texts that are not printed,
+  "Show the English text",
+  "English original" under a ruling that is shown in translation,
+  and every "Suggest a better translation",
+  none of which the site as it is shows to a visitor;
+  the two links of a bird's page that lead to a form (`bird-page-form`),
+  by which of the two it was;
+  a card opened over Birdle (`birdle-card`),
+  which is one fixed name whichever card it is;
+  Birdle's link back to the list and the "Yes, clear" of its results;
+  the rules question page's field,
+  once a question has rested,
+  by whether the page calls a ruling close (`rulings-asked-found`, `rulings-asked-nothing`),
+  and an example that is pressed (`rulings-example`),
+  which is not counted as a question asked;
+  "Plate credits",
+  wherever it stands;
   and the footer's links.
+  **The second way of the two forms of a bird's page stands inside the part's element**,
+  where the part's one listener would take it for a link that leaves the site and count it as a source,
+  so that listener leaves alone what the page puts after the part,
+  and the link is counted by its own element.
+  **`birdle-share` says after the press how the result went out**: by the device's share sheet (`sheet`), copied (`copied`), or neither (`failed`).
+  The press itself is counted by the button, as it was, so a share sheet that the visitor closes is the press alone.
+  **`birdle-sheet` says after the press which of the three buttons it was** (`how-to-play`, `results`, `your-results`).
   A press of the middle button on a link opens the link and is no click to a browser, so it is not counted; a click with Control held is.
   The scrolling of the list is not counted either: no press makes it.
   **A phone and a desk are not told apart**: no name says how the page was laid out.
   The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
   **The list of fixed names is to stay short.**
-  `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under sixty and write the names of screens out.
+  `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under sixty and write the names of screens and of what a page meets out.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
   add its name to the list,
@@ -8168,7 +8205,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the part's next paragraph,
   "Counted only after a yes",
   is the one about Analytics.
-  `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
+  `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`) or by a test of `e2e/count-met.spec.ts`,
+  which `e2e/count-more.ts` lists,
+  and fails until the two send every name of the list between them.
   **Where the control's template already has an element with the same name, the walk is not enough**: a name leaves once after a load, so the walk holds whichever of the two it presses first.
   `test/count.test.mjs` fails on such a template until that test's list has it with the number of its elements,
   and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
@@ -8177,18 +8216,28 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the list hears that a card was picked and the option says which card it was,
   so the test the list names for them picks a card and holds the field's name and the card's number after it.
 - **A family says which one of the site's own things it was.**
-  A family is a fixed name and the values the site's data has for it, 17 families in [src/app/count-families.ts](src/app/count-families.ts) (the third table below).
+  A family is a fixed name and the values the site's data has for it, 30 families in [src/app/count-families.ts](src/app/count-families.ts) (the last table below).
   A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
   **A member comes from a list of the site and never from the visitor**:
   the keys the search form's own query has,
   the numbers the card data gives its cards,
   the codes of `i18n/languages.json`,
   the ids the birds' files give the sections of the part about the bird.
+  Where the site's data has no list of a thing,
+  the members are a few fixed words of the code,
+  written out in `count-families.ts` and chosen there from what the code itself distinguishes:
+  the links of the footer,
+  the kinds of source,
+  the three sites a bird is linked on,
+  the three displays every build has,
+  the ways a result of Birdle goes out.
   `memberName()` looks a value up in its family's list as it is handed over and answers with the list's own name for it,
   so a string the data does not have,
   a number no card has and a code no language has send nothing,
   and no value is sent under another family's name.
-  **The fixed names of the first 35 controls are sent as they were**: a family adds a name and takes none away, so the fixed name is the family's total and the members say how it is shared out.
+  **Every fixed name that was sent before a family stood beside it is sent as it was**:
+  a family adds a name and takes none away,
+  so the fixed name is the family's total and the members say how it is shared out.
   Each member is sent once for a page load, after its control's name.
   A template hands a member over beside the control's name,
   as a value it has from the component's own lists (`appCount="filter-nest" [countOf]="button.nest"`) or written out (`countOf="birds"`),
@@ -8210,17 +8259,13 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   for the reason above;
   a ruling,
   whose id is never told;
-  `link-species` and `link-source`,
-  because which site a link leads to is in its address,
-  which is never read;
-  the language picker,
-  whose pick is told by the language the site is then shown in (below);
   the button that fetches a language's texts as a spreadsheet (`language-spreadsheet`),
   because the file is of the language the site is shown in,
   which the same page load has told (`language-shown-<code>`, below):
   a name of its own for each language would tell the counter nothing more,
   and would be a second request for a press;
-  and every control of Birdle.
+  and of Birdle a card that is opened over it,
+  whose number would say a bird of the game.
   **Where a visitor changes the language and then presses that button, the page load has told two languages, and the file is of the later one.**
   The button's name is sent once for a page load, so a second file, of another language, is not told.
 - **A screen that is drawn is counted by a fixed name, without a press.**
@@ -8255,6 +8300,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The list under a card that a visit started on is counted when the card is left for it.
   **A card's page is also counted by the card's number**, a family of each of the three kinds (`view-card-bird-182`), once for each card for a page load.
   **A card opened over Birdle sends none of it**: it is not opened by an address, the router does not move, and nothing of the card is told, whether it is a guess's bird or the day's.
+  What is told is that a card was opened there, by one fixed name whichever card it is (`birdle-card`).
   **A card that is reached from Birdle is counted by its kind and never by its number.**
   A ruling's link in a card over Birdle leaves Birdle for a card's address, and on 169 of the 707 birds a ruling of the bird's page links to the bird itself.
   The number of the card such a link leads to would say which bird was guessed, or on the reveal's card which bird the day's is, and the number of another card would narrow it down.
@@ -8292,9 +8338,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   one a visitor has chosen,
   or the browser's when the list is seen in a page view that held it back (below).
   The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
-  **A choice has no name of its own**:
-  a row of the picker and the two buttons of a first visit's line about its language are not counted,
-  and what is told of a choice is the language the site is then shown in.
+  **A pick in the picker has a name of its own beside it** (`language-picked`, and after it `language-picked-<code>`):
+  it says that a visitor picked that language,
+  where `language-shown-<code>` says that a page was shown in it,
+  whoever chose.
+  A button of a first visit's line about its language is counted by which button it was (`first-visit-way-english`, `-kept`, `-taken`) and never by the language:
+  what is told of such a choice by its language is the language the site is then shown in.
   That the picker was opened is `language-opened`, by its button.
   Where a visit starts in another language than English nothing is told until that language's file is there, so English is not counted for the moment before it.
   A language whose file cannot be fetched is not told, and neither is the English the page then stays in.
@@ -8316,6 +8365,150 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   of this visit,
   carried in the address until then,
   or the `lang` of a link.
+- **What a page meets without a press is counted by a fixed name, behind everything else.**
+  `STATE_NAMES` in the service is the list, 8 names of what a page meets (the third table below).
+  Three families stand beside it whose members are sent alone,
+  with no fixed name before them (`MET` in `count-families.ts`):
+  the kind of a first visit's line,
+  the maps a bird's page has,
+  and the kind of a file that did not arrive.
+  Each name is sent once for a page load, to the visits address, as an event with nothing beside it, and waits behind everything else a page says (the last of the five lists, below).
+  **A screen or a state is counted without a press only here and by a screen's name**: everything else needs the visitor's press.
+  **Each is told by one call, or by the service itself.**
+  `met()` is told an address the app has no page for (`AppComponent`, at a load and at every arrival of the router),
+  an error and a file that did not arrive ([src/app/count-errors.ts](src/app/count-errors.ts), and the shell for Birdle's code),
+  and a first visit's line (`FirstVisitComponent`, when it draws one).
+  `holds()` is told what the page of a card holds, by the part that knows it: by the "Fan art" part that it has a picture, and by the page which maps it has.
+  `listShows()` is told by the list's own watcher (`CountList`, [src/app/count-list.ts](src/app/count-list.ts)).
+  And the service itself knows a card's plate from the pack's list in the bundle, hears the browser say that the site was installed, and asks whether the page is shown by the installed app.
+  `met()` and `holds()` send nothing for a string that is no such name and for a member the family does not have.
+  **The page of a bird or a hummingbird** says `view-plate` or `view-no-plate`,
+  `view-fan-art` where its "Fan art" part holds a picture (Robbie's drawing or a player's),
+  and which maps it has:
+  `view-bird-maps-both`,
+  `-range`,
+  `-sightings` or `-none`.
+  The range map is read from the part's own markup and the map of sightings from the answer the page waits for, so that name is sent once both are known (`mapsOf()` in `src/app/count-part.ts`).
+  No bird has a map of sightings today, so `-both` and `-sightings` are sent by no page of the site as it is.
+  **They are sent only where the card's own number is sent.**
+  A card that is open over Birdle,
+  a card that the router came to from Birdle and a card whose page was loaded from Birdle say none of them:
+  whether a bird has a plate,
+  a picture of fan art or a map is a thing of the bird,
+  and would narrow down the bird of a guess or of the day.
+  A bonus card's dialog says none.
+  **`list-empty`** says that the list showed no card for a second (`LIST_RESTS` in `count-list.ts`),
+  which is how long `search-typed-nothing` waits too:
+  a word half typed finds nothing for a moment and is not counted.
+  It is sent while the list is what the router is at: an empty list behind a card's page or under Birdle is counted when the list is seen.
+  A search that an address or Back brings and that finds nothing says it too, where `search-typed-nothing` is said only of what was typed.
+  **`address-unknown`** says that the page was opened at,
+  or the router arrived at,
+  an address the site has no page for:
+  a path the app has no route for,
+  or a card's address that names no card (`knownAddress()` in the service).
+  The list's own address, `/index` and `/index.html`, Birdle's, the address the rules question page has or had, and the address of every card the data has are known.
+  Nothing of the address is sent.
+  **An error is counted by one name, `error-app`, once for a page load whatever the error.**
+  Two things tell it.
+  Angular's handler of errors (`CountedErrors` in `count-errors.ts`, provided in `app.module.ts`) is told every error that is thrown while Angular runs the app's code:
+  in a handler of a press,
+  in a drawing,
+  in an effect of the store,
+  and a promise of the app's that is refused with nobody waiting.
+  It tells the count and hands the error on to the console, as before.
+  And the service hears the window's `error` and `unhandledrejection`, which is where an error ends that is thrown outside Angular's zone.
+  Neither reads anything of the error:
+  the handler looks only at whether the error is a request that failed or the router's error for an address without a route (by its number, 4002),
+  which are counted as a file and as an address,
+  and the service's two listeners take no argument.
+  **Not counted as an error of the app**:
+  a request that failed and an address without a route,
+  which have names of their own;
+  an error the app catches itself (the puzzle's code that did not arrive, a share that failed);
+  a picture or a font that does not arrive,
+  of which no handler is told;
+  and an error before the app has started,
+  when nothing listens yet.
+  **A file of the site's data that does not arrive is counted by its kind, `error-file-<kind>`, once for a kind and a page load.**
+  A hearer of the app's own requests (`countMissingFiles` in `count-errors.ts`, an interceptor of `HttpClient`) is told every request that ends in an error:
+  no connection,
+  a status that is no success,
+  or an answer that is no file of that kind,
+  as a page is where a JSON file was asked for.
+  It reads the address that was asked for to tell which kind of file it is (`fileKind()` and its table `FILES` in `count-families.ts`):
+  a language file,
+  a file of the part about the bird,
+  of the maps of sightings,
+  of the plates,
+  the players' pictures,
+  the species links,
+  or a language's rulings.
+  It tells the count the kind and hands the error on unchanged.
+  The eighth kind, `birdle`, is the puzzle's code, which the shell tells where its import fails.
+  A request for anything else (a language's workbook, the card data, a picture) is no kind and tells nothing.
+  **Nothing is asked for again for the count, and nothing is kept to be sent later.**
+  **A visitor without a connection sends nothing**:
+  the request for the file fails and so does the request to the counter,
+  which is a line of the browser's console for each,
+  as before,
+  and nothing waits for the connection to come back.
+  The service does not ask the browser whether it is offline.
+  **A first visit's line about its language is counted by which of its two kinds it is**, `first-visit-line-shown` or `first-visit-line-offered`, when it is drawn, and never by the language.
+  `-shown` says that a page was shown in a language the site picked by itself:
+  the visitor's browser asks for a language of the site that has shipped with an edition or a reader behind it,
+  before any other the site has whole,
+  and the visitor had said nothing yet.
+  `-offered` says that the page stayed English and offered a language that has shipped without either.
+  So the two counts together say how many visitors came with a browser that asks first for a shipped language of the site other than English and had made no choice,
+  and each says how far that language is.
+  They do not say which language.
+  A page that is `-shown` also says `language-shown-<code>`, as every page load does, and nothing says the language that was offered.
+  They say nothing of a browser whose language the site only lists or does not have: such a visit draws no line.
+  **No language has shipped but English today, so no page draws a line and neither name is sent.**
+  **`visit-installed`** is sent with the visit where the page is shown by the installed app:
+  in a window of its own (the media query `(display-mode: standalone)`, which the site's manifest asks for) or where iOS says so (`navigator.standalone`).
+  The service asks once, when the page is first seen.
+  **`app-installed`** is sent when the browser tells the page that the site was installed (`appinstalled`), which a browser that offers the install does and Safari does not.
+  **A page load says at most four of these names before a control was used on it** (`MOST_UNPRESSED` in the service).
+  The page of a bird in the installed app has four (a plate or none, a picture of fan art, its maps, the installed app),
+  and so has an address the site has no page for that is opened in the installed app on a first visit whose list is empty.
+  A page on which nothing fails has no more.
+  So the limit holds back only a fifth name of a page where files fail one after the other,
+  which is neither sent nor kept:
+  **a page that is loaded sends at most four requests more than it sent before a page said what it met**,
+  whatever fails on it.
+  Once a control was used, the page says what it meets as it meets it.
+  `src/app/count-told.spec.ts` holds the handler of errors,
+  the hearer of requests,
+  the list's watcher,
+  the first visit's line and its buttons,
+  the picker's field,
+  the rules question page's field and the "Fan art" part to what each tells the count,
+  on a stand-in of each.
+  `src/app/count.service.spec.ts` holds what the service sends for each and when,
+  with the limit of four,
+  and `src/app/count-part.spec.ts` which site a link of the part leads to and which maps a page has.
+  `e2e/count-met.spec.ts` holds all of it under the published name with the count's stand-in,
+  on both screens,
+  for a visitor who has not answered,
+  one who declined and one who accepted:
+  every control that is counted since 11 Dec 2026 by its own press,
+  each member by its own thing,
+  each of these names by a page that meets it,
+  a file of each kind that does not arrive,
+  an error thrown in the page,
+  an address the site has no page for,
+  the installed app,
+  the limit of four on a page where five files fail,
+  and Birdle played to its end with both cards opened and the result shared in each way,
+  where no card,
+  no bird and no word of the result is in any request.
+  It brings a list of languages of its own for the first visit's line,
+  a German of its own for the texts that are not printed,
+  and made-up maps of sightings,
+  because the site as it is shows none of the three.
+  `e2e/count-more.ts` lists the names that file sends, for the two tests that hold every name of the service's lists to being sent by some test.
 - **What a number of the counter is.**
   The counter counts a name once for one browser name behind one internet address in eight hours ("Sessions").
   So the number beside a name is how many such visitors sent it in a day, and never how often a thing was used.
@@ -8329,11 +8522,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   A page that is loaded sends the visit, the view of its page, the name of its screen and the language: four requests where it sent two, and six on a bird's own address.
   Without a views address it is one fewer of each.
   The limit of four a second holds for all of it (below).
-  **What waits for its turn waits in one of four lists, and a list is sent from only when the lists before it are empty** (`Turn` in the service).
+  **What waits for its turn waits in one of five lists, and a list is sent from only when the lists before it are empty** (`Turn` in the service).
   The first is what was counted before a name said which screen or which one: the visit, Birdle's line, a game's names, a control's name, a view by kind.
   The second is a screen's fixed name.
   The third is the names that say which one it was: a card's own name, the food of the row of foods.
   The fourth is the language.
+  The fifth is what a page met without a press.
   **Only the first list leaves in the task that brought the name**, and the others in the task after it.
   What waits on a promise runs as soon as a listener has returned,
   so the router can arrive at a card between two presses that a script makes in one moment,
@@ -8341,7 +8535,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   So a visit, a guess and a control are sent as they were before a screen had a name: twenty controls pressed in one moment are twenty names, the last 4.4 seconds after the first.
   Sixteen wait in a list at the most, and a name that finds no room in its list is dropped.
   The screens' fixed names are seven and the languages twelve, so neither of their lists is ever full.
+  What a page can meet is 22 names, of which a page load says four at the most before a control is used on it, so that list is full only where sixteen of them come in one moment after a press.
   **What is dropped is a name that says which one.**
+  What a page met takes no turn from any of the rest:
+  it leaves when the four lists before it are empty,
+  so where names wait in every list,
+  the visit,
+  a control,
+  a screen,
+  a card's own name and the language leave when they left before a page said what it met,
+  and what the page met leaves last.
+  Where sixteen of one list wait, the newest name of that list is what is dropped, as before.
   Of fifty cards opened in a hurry, every control and every kind of page is counted, and of the cards those the limit let through: the ones that left meanwhile and the sixteen that waited.
   **With a views address the view of every card that is opened is a request of the first list**, as it was before a screen had a name.
   In such a hurry the views take the turns:
@@ -8426,13 +8630,35 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `bird-part-box` | A small "i" of the part about the bird, or its "About this map" | A bird's page that has the part | `src/app/bird-side/bird-side.component.ts` |
 | `bird-map-switched` | The frame of a bird's two maps turned, by a chip, an arrow or a finger | A bird's page that has a map of sightings | `src/app/bird-side/bird-side.component.ts` |
 | `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
-| `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html` |
+| `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird, the one who drew Robbie's birds | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits, the note of Robbie's birds | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
 | `rules-link` | The link to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | Under the search panel | `src/app/ruling-finder/ruling-finder-link.component.html` |
 | `birdle-link` | The link to Birdle | Under the search panel | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
-| `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-reveal.component.html` |
+| `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-page.component.ts`, `src/app/daily/daily-reveal.component.html` |
+| `birdle-card` | A card opened over Birdle: the button of a guessed bird's row, or the card the reveal draws | Birdle | `src/app/daily/daily-page.component.ts` |
+| `birdle-results-cleared` | "Yes, clear", which clears the results | The results sheet of Birdle | `src/app/daily/daily-stats.component.html` |
+| `birdle-to-list` | The link back to the list | Birdle | `src/app/daily/daily-page.component.html` |
+| `bird-display` | A display picked in the "Bird display" list | The filter panel | `src/app/search/search.component.html` |
+| `language-picked` | A language picked in the language picker | The language picker | `src/app/search/search.component.ts` |
+| `language-searched` | Something typed into the picker's field that finds a language | The language picker | `src/app/language-picker/language-picker.component.ts` |
+| `language-help` | The way to the dialog about helping with a language | The foot of the language picker | `src/app/language-picker/language-picker.component.html` |
+| `first-visit-way` | A button of a first visit's line about its language, which no page of the site as it is draws | Under the search panel | `src/app/first-visit/first-visit.component.html` |
+| `consent-accepted` | "Accept" of the cookie question | The cookie question | `src/app/consent/consent.component.html` |
+| `consent-declined` | "Decline" of the cookie question | The cookie question | `src/app/consent/consent.component.html` |
+| `cookie-settings` | "Cookie settings", which asks the cookie question again | The footer | `src/app/app.component.html` |
+| `rulings-asked` | A question typed into the rules question page's field, once the typing has rested (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The rules question page | `src/app/ruling-finder/ruling-finder.component.ts` |
+| `rulings-example` | One of the example questions pressed (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The rules question page | `src/app/ruling-finder/ruling-finder.component.html` |
+| `translation-note` | The mark "About this translation" on a card's texts that are not printed, which no language of the site has today | A card's page and a bonus card's dialog | `src/app/translation-note/translation-note.component.html` |
+| `translation-english` | "Show the English text" or "Hide the English text" in that note | A card's page and a bonus card's dialog | `src/app/translation-note/translation-note.component.html` |
+| `ruling-original` | "English original" under a ruling that is shown in translation, which no language of the site has today | Wherever a ruling is shown | `src/app/ruling-original/ruling-original.component.html` |
+| `correction-link` | "Suggest a better translation", which opens the form | The note on a card's texts, the note beside a translated ruling and the footer's sentence about such texts, none of which the site as it is shows | `src/app/correction/correction.component.html` |
+| `plate-credits` | The button "Plate credits", which opens the list of every plate's credit | Under the plate of a bird's page, in the footer, and in the note of the plates, which nothing shows today | `src/app/app.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
+| `bird-page-form` | The link to the form that proposes the part about the bird, or to the form that corrects it | A bird's page | `src/app/bird-page-forms/correct-page.component.html`, `src/app/bird-page-forms/propose-page.component.html` |
+| `link-footer` | A link of the footer: the author, the card data, a font, or "What is counted" | The footer | `src/app/app.component.html` |
+| `link-translations` | The link to the translators' folder of the repository | The dialog about helping with a language | `src/app/search/language-dialog/language-dialog.component.html` |
+| `link-mail` | The address that writes a letter to the site's owner | The dialog about helping with a language | `src/app/search/language-dialog/language-dialog.component.html` |
 
 | Screen | What is drawn | Reached by |
 | --- | --- | --- |
@@ -8443,6 +8669,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `view-card-bonus` | The dialog of a bonus card | A tile of the list, a link to the card, the card's address, Back and Forward |
 | `view-bird-part` | The page of a bird or a hummingbird that has the part about the bird, by the list in the bundle | With the page of such a card, however it is reached |
 | `view-no-bird-part` | The page of a bird or a hummingbird that has no such part | With the page of such a card, however it is reached |
+
+| State | What the page met | When it is told |
+| --- | --- | --- |
+| `list-empty` | The list shows no card | Once the list has shown none for a second, while the list is what the router is at |
+| `address-unknown` | An address the site has no page for: a path the app has no route for, or a card's address that names no card | When the page is opened at it, or the router arrives at it |
+| `error-app` | An error that nothing caught | When Angular's handler of errors is told one, or the window says one |
+| `app-installed` | The site was installed as an app | When the browser says so to the page |
+| `visit-installed` | The page is shown by the installed app | With the visit, when the page is first seen |
+| `view-plate` | The page of a bird or a hummingbird that has a historical plate | With the page of such a card, where the card's own number is sent |
+| `view-no-plate` | The page of a bird or a hummingbird that has no historical plate | With the page of such a card, where the card's own number is sent |
+| `view-fan-art` | The "Fan art" part of such a page holds a picture | When the part draws a picture, where the card's own number is sent |
 
 | Names | Members | Where the members come from | Total |
 | --- | --- | --- | --- |
@@ -8459,10 +8696,23 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `bird-part-box-<section>` | 11: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names`, `sources` | The ids of the sections in the files of `src/assets/data/bird-side/` | `bird-part-box` |
 | `bird-map-switched-<view>` | 2: `seen`, `range` | The type `View` of `src/app/bird-sightings/map-frame.ts` | `bird-map-switched` |
 | `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
+| `bird-display-<display>` | 3: `silhouette`, `robbie`, `plates` | `SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build's list has | `bird-display` |
+| `language-picked-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `language-picked` |
+| `first-visit-way-<button>` | 3: `english`, `kept`, `taken` | `FIRST_VISIT_WAYS` in `src/app/count-families.ts`, a word for each button of the line | `first-visit-way` |
+| `rulings-asked-<outcome>` | 2: `found`, `nothing` | `QUESTION_OUTCOMES` in `src/app/count-families.ts` | `rulings-asked` |
+| `bird-page-form-<form>` | 2: `propose`, `correct` | `PAGE_FORMS` in `src/app/count-families.ts`, a word for each of the two forms | `bird-page-form` |
+| `link-footer-<link>` | 9: `author`, `data`, `cardenio-modern`, `jost`, `open-sans`, `pangolin`, `amatic-sc`, `yellowtail`, `what-is-counted` | `FOOTER_LINKS` in `src/app/count-families.ts`, a word for each link of the footer in `src/app/app.component.html`, in the footer's order | `link-footer` |
+| `link-species-<site>` | 3: `ebird`, `all-about-birds`, `wikipedia` | `SPECIES_SITES` in `src/app/count-families.ts`, a word for each site that `src/app/species-links/species-links.service.ts` links a bird on | `link-species` |
+| `link-source-<kind>` | 5: `ruling`, `scan`, `licence`, `fan-art`, `bird-part` | `SOURCE_KINDS` in `src/app/count-families.ts`, a word for each kind of link to a source | `link-source` |
+| `birdle-share-<way>` | 3: `sheet`, `copied`, `failed` | `SHARE_WAYS` in `src/app/count-families.ts` | `birdle-share` |
+| `birdle-sheet-<sheet>` | 3: `how-to-play`, `results`, `your-results` | `BIRDLE_SHEETS` in `src/app/count-families.ts`, a word for each button that opens a sheet | `birdle-sheet` |
 | `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
 | `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
 | `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
 | `language-shown-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
+| `first-visit-line-<kind>` | 2: `shown`, `offered` | The two kinds of `FirstVisit` in `src/app/store/language-choice.ts` | none (its members are sent alone: no page load sends both) |
+| `view-bird-maps-<maps>` | 4: `both`, `range`, `sightings`, `none` | `PAGE_MAPS` in `src/app/count-families.ts` | none (its members are sent alone: `view-card-bird` and `view-card-hummingbird` are the pages that say one) |
+| `error-file-<kind>` | 8: `language`, `bird-part`, `sightings`, `plates`, `fan-art`, `species`, `rulings`, `birdle` | `FILE_KINDS` in `src/app/count-families.ts` | none (its members are sent alone) |
 
 - **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
 - **Birdle's own line is the path `/birdle`,

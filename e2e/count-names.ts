@@ -109,7 +109,8 @@ export interface Drawn {
   plate: boolean, fanArt: boolean, maps: 'both' | 'range' | 'sightings' | 'none'
 }
 const withPart: Record<string, string> = json('src/assets/data/bird-side/index.json').birds
-const packs: Record<string, number[]> = json('src/assets/data/extra-assets.json')
+/** The packs' index: for each pack the cards it has a picture of, by number (src/app/store/asset-packs.ts reads it the same way). */
+const packs: Record<string, Record<string, boolean>> = json('src/assets/data/extra-assets.json')
 const players = Object.keys(json('src/assets/data/community-art.json').pictures).map(Number)
 const sightings: Record<string, unknown> = json('src/assets/data/bird-sightings/index.json').birds ?? {}
 /** Whether the part about that bird has a range map, as the page reads it from the part's own markup (src/app/count-part.ts). */
@@ -122,8 +123,8 @@ const CARDS = new Map<number, Drawn>((['bird', 'hummingbird', 'bonus'] as const)
       const scientific = card['Scientific name']
       const drawn: Drawn = {
         kind, number: card.id, part: kind !== 'bonus' && Object.hasOwn(withPart, scientific),
-        plate: kind !== 'bonus' && packs.plates.includes(card.id),
-        fanArt: kind !== 'bonus' && (packs.robbie.includes(card.id) || players.includes(card.id)),
+        plate: kind !== 'bonus' && !!packs.plates?.[card.id],
+        fanArt: kind !== 'bonus' && (!!packs.robbie?.[card.id] || players.includes(card.id)),
         maps: kind === 'bonus' ? 'none' : mapsOf(rangeMap(scientific), Object.hasOwn(sightings, scientific)),
       }
       return [card.id, drawn] as const

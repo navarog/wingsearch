@@ -126,7 +126,7 @@ test('the service is the one place that sends a count, and its code touches no c
   // Of the window it hears three things, and reads nothing of what it is handed with them: that
   // the site was installed, and an error or a rejected promise that nothing caught. It asks one
   // media query, whether the page is shown by the installed app, and of the browser two marks.
-  assert.deepEqual([...code.matchAll(/\bwindow\.addEventListener\('(\w+)', (\([^)]*\)) =>/g)].map(([, heard, handed]) => `${heard} ${handed}`),
+  assert.deepEqual([...code.matchAll(/\bwindow\.addEventListener(?:\?\.)?\('(\w+)', (\([^)]*\)) =>/g)].map(([, heard, handed]) => `${heard} ${handed}`),
     ['appinstalled ()', 'error ()', 'unhandledrejection ()'])
   assert.deepEqual([...code.matchAll(/\bmatchMedia\('([^']*)'\)/g)].map(([, asked]) => asked), ['(display-mode: standalone)'])
   assert.deepEqual([...new Set([...code.matchAll(/\bnavigator\.(\w+)/g)].map(([, name]) => name))].sort(), ['standalone', 'webdriver'])
@@ -627,7 +627,7 @@ const SEVERAL_OF_ONE_NAME = [
     'e2e/count-met.spec.ts'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
-  ['src/app/first-visit/first-visit.component.html', 'first-visit-way', 3, 'each button of a first visit\'s line says that a button of the line was pressed, and after it which', 'e2e/count-met.spec.ts'],
+  ['src/app/first-visit/first-visit.component.html', 'first-visit-way', 3, 'line says that a button of the line was pressed, and after it which', 'e2e/count-met.spec.ts'],
   ['src/app/page-plate/page-plate.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
@@ -788,6 +788,13 @@ test('what a page met is told by a few calls, each with a name written out and a
     'src/app/fan-art/fan-art.component.ts: this.card.id, \'view-fan-art\'',
   ])
   assert.deepEqual(calls('listShows'), ['src/app/count-list.ts: false', 'src/app/count-list.ts: true'])
+  // A pick in the language picker is told by the language, and a button of a first visit's line never is:
+  // the two reach the form by one road, and only the picker's goes through the function that tells the count.
+  const form = read('src/app/search/search.component.html')
+  assert.match(form, /<app-language-picker [^>]*\(pick\)="languagePicked\(\$event\)"/)
+  assert.match(form, /<app-first-visit \(pick\)="languageChange\(\$event\)"/)
+  assert.match(read('src/app/search/search.component.ts'),
+    /languagePicked\(language: string\) \{\n\s+this\.count\.used\('language-picked', language\)\n\s+this\.languageChange\(language\)\n\s+\}/)
   // Every fixed name of the list is told by one of them or by the service itself, which knows a
   // card's plate from the pack's list in the bundle, hears the window and asks how the page is shown.
   const told = new Set([...calls('met'), ...calls('holds')].flatMap(call => [...call.matchAll(/'([a-z-]+)'/g)].map(([, name]) => name)))
@@ -795,7 +802,12 @@ test('what a page met is told by a few calls, each with a name written out and a
   assert.deepEqual(STATES.filter(name => !told.has(name)), byTheService)
   for (const name of byTheService) assert.ok(service.includes(`'${name}'`), `the service tells ${name} itself`)
   for (const family of MET) assert.ok(told.has(family), `a call tells a member of ${family}`)
-  assert.match(service, /this\.once\(named\.plate \? 'view-plate' : 'view-no-plate', Turn\.Met\)/)
+  assert.match(service, /this\.meets\(named\.plate \? 'view-plate' : 'view-no-plate'\)/)
+  // Every name of what a page met leaves through one function, which holds a page load to four of
+  // them before a control was used on it: no other line of the service sends into that turn.
+  assert.deepEqual([...service.matchAll(/^.*Turn\.Met\).*$/gm)].map(([line]) => line.trim()), ["if (this.once(name, Turn.Met) && !this.pressed)"])
+  assert.match(service, /^export const MOST_UNPRESSED = 4$/m)
+  assert.match(service, /if \(this\.counted\.has\(name\) \|\| !this\.pressed && this\.unpressed >= MOST_UNPRESSED\)\n\s+return\n/)
   assert.match(read('src/app/count-families.ts'), /plate: hasPlate\(card\.id\)/, 'a card\'s plate is the pack\'s list in the bundle')
 
   // The handler of errors and the hearer of requests: of an error they read what kind of object
@@ -839,9 +851,10 @@ test('the app tells the count what is drawn and which language the site is shown
 
 // ---- the guide's tables ----
 
-// The guide has three tables of the names: the controls (what sends each, on which page, in which
-// file), the screens, and the families with their members. They are what a reader of the counter's
-// numbers goes by, so each is its list, name for name and in the list's order.
+// The guide has four tables of the names: the controls (what sends each, on which page, in which
+// file), the screens, what a page meets without a press, and the families with their members. They
+// are what a reader of the counter's numbers goes by, so each is its list, name for name and in the
+// list's order.
 const guide = read('CLAUDE.md')
 const guideFrom = guide.indexOf('\n### The count without cookies\n')
 const guidePart = guide.slice(guideFrom, guide.indexOf('\n### ', guideFrom + 5))
@@ -882,6 +895,14 @@ test('the guide\'s table of the screens is the list of their names, name for nam
     assert.ok(drawn.length > 10 && reached.length > 10, `the row of ${name} says what is drawn and how it is reached`)
 })
 
+test('the guide\'s table of what a page meets is the list of those names, name for name', () => {
+  const rows = tableOf('State')
+  assert.deepEqual(rows.map(([name]) => plain(name)), STATES)
+  for (const [name, met, when] of rows)
+    assert.ok(met.length > 10 && when.length > 10, `the row of ${name} says what the page met and when it is told`)
+  assert.match(guidePart, new RegExp(`\\b${STATES.length} names of what a page meets\\b`))
+})
+
 // A row of the table of families: the names as a pattern (`filter-food-<food>`), how many members
 // and, where they are few, each written out, where the members come from, and the fixed name that
 // is the family's total. The numbers and the members are the data's.
@@ -896,22 +917,24 @@ test('the guide\'s table of the families has each family\'s members as the data 
     if (values.length <= 12) assert.deepEqual(written, membersOf(family), `${family}: the members the guide writes out, against the data`)
     else assert.deepEqual(written, [], `${family}: its members are too many to write out`)
     assert.equal(from, where.replace(/^./, first => first.toUpperCase()), `${family}: where the members come from`)
-    assert.equal(plain(total).split(/[ ,]/)[0], family === SHOWN_IN ? '/' : family, `${family}: the total of a family is its fixed name`)
+    // A family of what a page met has no fixed name before its members, and so no total: its row says none.
+    assert.equal(plain(total).split(/[ ,]/)[0], family === SHOWN_IN ? '/' : MET.includes(family) ? 'none' : family,
+      `${family}: the total of a family is its fixed name`)
   }
 })
 
-// Every name the site can send for a use, made here from the two lists and from the data, stands
-// in exactly one row of the guide's three tables: a fixed name in its own row, a member's name in
+// Every name the site can send for a use, made here from the three lists and from the data, stands
+// in exactly one row of the guide's four tables: a fixed name in its own row, a member's name in
 // its family's row, where the row writes the member out or says that it is a card's number.
 test('every name the site can send for a use stands in exactly one row of the guide\'s tables', () => {
-  const fixed = [...tableOf('Name'), ...tableOf('Screen')].map(([name]) => plain(name))
+  const fixed = [...tableOf('Name'), ...tableOf('Screen'), ...tableOf('State')].map(([name]) => plain(name))
   const families = tableOf('Names').map(([names, members]) => {
     const family = /^`([a-z-]+)-</.exec(names)[1]
     const written = [...members.matchAll(/`([^`]+)`/g)].map(([, member]) => member)
     // A row that writes its members out holds exactly those; a row of cards holds a number the card data has.
     return written.length ? written.map(member => `${family}-${member}`) : membersOf(family).map(member => `${family}-${member}`)
   })
-  const all = [...CONTROLS, ...VIEW_NAMES, ...EVERY_MEMBER]
+  const all = [...CONTROLS, ...VIEW_NAMES, ...STATES, ...EVERY_MEMBER]
   assert.ok(all.length > 900, `${all.length} names were made`)
   for (const name of all) {
     const rows = fixed.filter(row => row === name).length + families.filter(row => row.includes(name)).length
