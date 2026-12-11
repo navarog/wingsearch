@@ -34237,7 +34237,7 @@
     "Wildlife Gardener":null,
     "id":171,
     "Native name":null,
-    "Note":null,
+    "Note":"The birds with these powers are known for caching extra food and saving it for later. As noted on these cards, you can cache exactly 1 food token when their power is activated by placing it on a bird card. Once a food token is cached on a bird card, you cannot spend it. Each token on the card at the end of the game is worth 1 point. If the same dice are showing in the birdfeeder, you may reroll to see if you meet the condition of the bird. If you run out of food tokens, you can cache cards instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -34395,7 +34395,7 @@
     "Wildlife Gardener":null,
     "id":172,
     "Native name":null,
-    "Note":"The birds with these powers are known for caching extra food and saving it for later. As noted on these cards, you can cache exactly 1 food token when their power is activated by placing it on a bird card. Once a food token is cached on a bird card, you cannot spend it. Each token on the card at the end of the game is worth 1 point. If the same dice are showing in the birdfeeder, you may reroll to see if you meet the condition of the bird. If you run out of food tokens, you can cache cards instead.",
+    "Note":null,
     "CardType":"Bird",
     "rulings":[
       {
