@@ -8367,6 +8367,15 @@
     },
     "The plate names this bird {name}.": {
       "Translated": null
+    },
+    "A machine translated these texts about the bird. They may be wrong. Names, quoted words and figures are the sources' own.": {
+      "Translated": null
+    },
+    "Texts not yet translated are shown in English.": {
+      "Translated": null
+    },
+    "The English texts were checked against their sources; the translation was checked against the English only, by machines.": {
+      "Translated": null
     }
   },
   "parameters": {
