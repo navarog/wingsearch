@@ -588,6 +588,7 @@ const SEVERAL_OF_ONE_NAME = [
   ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
   ['src/app/search/search.component.html', 'bonus-filter', 2, 'a bonus card that is picked as a filter says which, by its number', 'e2e/count-usage.spec.ts'],
+  ['src/app/search/search.component.html', 'filter-reset', 2, 'each Reset says the name after a load of its own'],
   ['src/app/stats/stats.component.html', 'filter-card-kinds', 3, 'the handles of the sliders, the count chips and the sets'],
   ['src/app/stats/stats.component.html', 'filter-habitats', 3, 'the handles of the sliders, the count chips and the sets'],
 ]

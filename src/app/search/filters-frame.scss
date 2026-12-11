@@ -279,6 +279,15 @@
     }
 }
 
+// On the narrowest phones the page keeps less room at its sides, so that the form inside the
+// filters is as wide as the six counts with the widest numbers they can show.
+@media (max-width: 359.98px) {
+    .wrap {
+        padding-left: var(--ws-s2);
+        padding-right: var(--ws-s2);
+    }
+}
+
 @media (min-width: 700px) {
     .fieldrow {
         padding: 2px 20px var(--ws-s2);

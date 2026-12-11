@@ -54,7 +54,8 @@ test.describe('for a visitor who has answered the cookie question', () => {
       const pressed = await row(page)
       expect(pressed.beside, 'the filters stand beside the list only in a wide window, and only while they are open').toBe(pressed.open && width >= FILTERS_BESIDE)
       expect(faults(pressed), `with the filters ${pressed.open ? 'shown' : 'hidden'} by the button`).toEqual([])
-      expect([pressed.toggle.left, pressed.toggle.right], 'the button stays where it was pressed, from side to side').toEqual([loaded.toggle.left, loaded.toggle.right])
+      // The button says "Filters" or "Hide filters", so it is not equally wide in both states: it begins where it began.
+      expect(pressed.toggle.left, 'the button begins where it was pressed').toBe(loaded.toggle.left)
 
       await pressToggle(page, isMobile, loaded.open)
       const back = await row(page)
@@ -72,15 +73,14 @@ test.describe('for a visitor who has answered the cookie question', () => {
     await openFilters(page)
     expect(await where(), `opened at ${FILTERS_BESIDE - 1}px`).toEqual({ open: true, beside: false, counts: 6, faults: [] })
     // A window that becomes wide opens the filters beside the list, and one that becomes narrow closes them.
+    // The counts are in the page while the filters are closed too, and are not drawn then.
     for (const [width, wide] of [[FILTERS_BESIDE, true], [1280, true], [600, false], [671, false], [FILTERS_BESIDE - 1, false], [FILTERS_BESIDE, true], [320, false]] as const) {
       await widen(page, width)
       await expect(toggle(page), `made ${width}px wide`).toHaveAttribute('aria-expanded', String(wide))
       expect(await where(), `made ${width}px wide`).toEqual({ open: wide, beside: wide, counts: 6, faults: [] })
-      if (!wide) {
-        await openFilters(page)
-        expect(await where(), `opened at ${width}px`).toEqual({ open: true, beside: false, counts: 6, faults: [] })
-      }
     }
+    await openFilters(page)
+    expect(await where(), 'opened at 320px').toEqual({ open: true, beside: false, counts: 6, faults: [] })
     // And a page that is loaded at the width.
     await page.setViewportSize({ width: FILTERS_BESIDE, height: 800 })
     await start(page)

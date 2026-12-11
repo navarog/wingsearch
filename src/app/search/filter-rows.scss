@@ -66,13 +66,14 @@
     }
 }
 
-// Up to this width a row can be as wide as the room it has (five powers on a phone, the nests
-// beside the right-hand column on a small tablet), and there is no empty space after it. The
-// button's place then takes 14px from the row's buttons, and the button's other 18px lie in the
-// panel's 24px of padding.
+// Up to this width of the form a row can be as wide as the room it has (five powers on a phone
+// and beside the list, the nests beside the right-hand column on a small tablet), and there is no
+// empty space after it. The button's place then takes 18px from the row's buttons, and the
+// button's other 14px lie in the 14px that the filters keep free beside the form: a pixel more,
+// and the filters would scroll sideways.
 @container filters (max-width: 572px) {
     .row-clear {
-        width: 14px;
+        width: 18px;
     }
 }
 
