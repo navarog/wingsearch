@@ -2547,16 +2547,16 @@ two at a time:
 it gets shorter with more shards,
 as the cuts fall,
 and cut plainly it comes to 10 minutes by that most with a hundred and thirty shards and under 10 with a hundred and thirty-six.
-The list of 11 Dec 2026 has 5,788 tests:
-other changes brought 136,
+The list of 11 Dec 2026 has 6,014 tests,
+where the list without the pages of the 176 birds has 4,894:
+the pages bring 828,
 and a cut of tests of `e2e/bird-side.spec.ts` brought 292,
 most of them tests of the maps at the phone's size,
 which hold four maps a test.
 By one machine's times of runs of 10 and 11 Dec 2026 the slowest of a hundred and forty shards,
 by the runner's own cut,
-takes 6.6 minutes of tests on that machine,
-and the slowest by that most 9.0,
-with two more shards over 8 and sixty-nine under 3,
+takes 6.7 minutes of tests on that machine and 8.7 by that most,
+with two more shards over 8 and sixty-six under 3,
 which no run of the workflow has timed either.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
@@ -2608,7 +2608,7 @@ By the same times and a minute's set-up a shard,
 with twenty machines at once the last of a hundred and forty shards would end about 31 minutes after the build job and the last of thirty-eight about 34;
 with a machine for each,
 about 10 and a half minutes after it and about 26.
-By the times of the list of 11 Dec 2026 those are about 33 minutes and 37, and about 10 and 26.
+By the times of the list of 11 Dec 2026 those are about 34 minutes and 35, and about 10 and 22.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
 Every run also uploads the built site as a downloadable artifact for local inspection.

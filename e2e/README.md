@@ -3777,25 +3777,24 @@ With twenty machines at once the last of a hundred and forty would end about 31 
 with a machine for each,
 about 10 and a half minutes after it and about 26.
 Whether GitHub gives the repository that many machines at once was not checked.
-The list of 11 Dec 2026 has 5,788 tests:
-136 came with other changes,
-and 292 when tests of `bird-side.spec.ts` were cut (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
-The tests of `bird-side.spec.ts` are 1,471 in the list of each screen,
+The list of 11 Dec 2026 has 6,014 tests,
+where the list without the pages of the 176 birds has 4,894:
+the pages bring 828,
+and 292 came when tests of `bird-side.spec.ts` were cut (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
+The tests of `bird-side.spec.ts` are 1,494 in the list of each screen,
 of which the 142 of the maps at the phone's size are skipped on the desktop and the 114 of the maps at the desktop's size on the phone.
-One machine's times of runs of 10 and 11 Dec 2026 (four at a time, on a busy machine) come to 492 minutes of tests in all, 116 of them this file's on the desktop and 173 on the phone.
+One machine's times of runs of 10 and 11 Dec 2026 (four at a time, on a busy machine) come to 503 minutes of tests in all, 117 of them this file's on the desktop and 175 on the phone.
 Laid on the runner's own cut into a hundred and forty and played two at a time,
-they make the slowest shard on that machine 6.6 minutes of tests,
-a shard of this file's tests on the phone,
-and the slowest by that most 9.0,
-the desktop tests of `plate-frame.spec.ts` and `plate-large.spec.ts`:
-a shard has 41 to 44 tests,
-two more shards are over 8 by that most (both of this file's tests on the phone, with 8.6 and 8.0),
-and sixty-nine are under 3.
-Cut plainly, the same times make the slowest of thirty-eight about 25 minutes by that most, of a hundred 12, of a hundred and twenty 11 and of a hundred and thirty 9.
+they make the slowest shard 6.7 minutes of tests on that machine and 8.7 by that most,
+a shard of this file's tests on the phone:
+a shard has 42 to 46 tests,
+two more shards are over 8 by that most (one more of this file's tests on the phone, with 8.4, and one of `every-card.spec.ts` on the desktop, just over 8),
+and sixty-six are under 3.
+Cut plainly, the same times make the slowest of thirty-eight about 21 minutes by that most, of a hundred 12, of a hundred and twenty 10 and of a hundred and thirty 9.
 No run of the workflow has timed that list either.
-By those times a hundred and forty shards take about 585 minutes of machines by that most and thirty-eight 478;
-with twenty machines at once the last of a hundred and forty would end about 33 minutes after the build job and the last of thirty-eight about 37,
-and with a machine for each about 10 minutes after it and about 26.
+By those times a hundred and forty shards take about 596 minutes of machines by that most and thirty-eight 487;
+with twenty machines at once the last of a hundred and forty would end about 34 minutes after the build job and the last of thirty-eight about 35,
+and with a machine for each about 10 minutes after it and about 22.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,
