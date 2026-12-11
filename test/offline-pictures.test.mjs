@@ -28,8 +28,6 @@ const HOW = `add it to the ${GROUP} group of ngsw-config.json`;
 // Pictures the site draws that the worker does not fetch by itself, and why. Each is kept the
 // first time a page shows it (src/app/offline-files.ts hands it to the worker).
 const LEFT_TO_THE_VISIT = new Map([
-  ['/media/consent-background.webp', 'the cookie question: only a visitor who has not answered it sees it'],
-  ['/media/falcon.webp', 'the cookie question: only a visitor who has not answered it sees it'],
   // Not a picture of a page: src/index.html names it for iOS, which takes it for the Home Screen.
   // When Safari asks for the file, on a visit or when the site is added, is in no document that
   // was read. In the list, every visitor's worker would download an icon that no page of the site

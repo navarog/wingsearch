@@ -4242,9 +4242,6 @@
     "\u00d7": {
       "Translated": null
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": null
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": null
     },
@@ -5080,6 +5077,15 @@
       "Translated": null
     },
     "The painted birds are plates from old bird books, not the game's art.": {
+      "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": null
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": null
+    },
+    "What is counted": {
       "Translated": null
     },
     "A machine translated these texts about the bird. They may be wrong. Names, quoted words and figures are the sources' own.": {
