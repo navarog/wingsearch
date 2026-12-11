@@ -499,6 +499,9 @@ The bar of a bird's page must draw none: its cross is a character of a font the 
 
 [logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws: it is the tab's icon and the icons of the installed app.
 Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `scripts/images/logo.svg`, and that script reads the drawing's shapes and draws them itself.
+The picture that a shared link shows holds the logo's mark as well and is no subject of this spec:
+`tools/card-pages/share-picture.test.mjs` holds it on the build,
+to a new run of the script that makes it.
 So the test takes each file of the build as this browser decodes it (each icon, and each of the three pictures of `favicon.ico` as a file of its own) and the drawing as this browser draws it,
 and compares the two pixel for pixel.
 A browser smooths an edge in coarse steps, so it draws the drawing eight times as wide and a pixel is the average of its finer pixels; no channel of any pixel may then be more than 24 of 255 away.
