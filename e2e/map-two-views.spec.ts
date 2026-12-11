@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page, Route } from '@playwright/test'
-import { test, expect, expectPath } from './fixtures'
+import { test, expect, expectPath, drawsCard } from './fixtures'
 import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand } from './made-up-sightings'
 
 // The frame that the two maps of a bird's page share: the map of recorded sightings and the range map of
@@ -55,6 +55,8 @@ async function visitor(context: BrowserContext, baseURL: string, more: Record<st
 async function open(page: Page, id: number) {
   await page.goto(`card/${id}`)
   await expect(page.locator('.card-page .sheet')).toBeVisible()
+  // The sheet is there before it is drawn: the pass that draws the card marks the page as held back.
+  await drawsCard(page, id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
@@ -67,6 +69,7 @@ async function openFromList(page: Page, id: number) {
     dispatchEvent(new PopStateEvent('popstate', { state: null }))
   }, `card/${id}`)
   await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await drawsCard(page, id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 }
 
