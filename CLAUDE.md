@@ -819,8 +819,10 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
-`test/retired-lines.test.mjs` holds the tool that takes the lines of a retired sentence about the count out of a translation memory (`scripts/count/retired-lines.mjs`;
+`test/retired-lines.test.mjs` holds the tool that takes the lines of a retired sentence out of a translation memory (`scripts/count/retired-lines.mjs`;
 see "The translation memory, and the files built from it"):
+the retired sentences are the count's and the rows the bird display's script took out of the sheets,
+read from the script as it writes them,
 no memory of the repository holds such a line,
 and on a memory made for the test the tool names the line with `--check` and writes nothing,
 takes out that line and no other,
@@ -4207,6 +4209,7 @@ and the first line of its memory names the English the run was made against (`en
 whoever wrote them,
 because the importer takes such a line out only where it was made from a workbook,
 and `test/count.test.mjs` fails on a memory that holds one.
+The same tool takes out the lines of a row that the bird display's script took out of the sheets (`GONE` in `scripts/bird-display/strings.py`), on which `test/bird-display.test.mjs` fails.
 
 - **The workbook stays the way in for printed text, and the memory follows it.**
   The importer makes a line of every cell that holds a text and puts those lines in the place of every line the memory had from a workbook (a line's `source` names the workbook it is from).
