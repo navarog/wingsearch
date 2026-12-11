@@ -5541,24 +5541,6 @@
       "Common name": "Kea",
       "Power text": "Pesca 1 carta bonus. Puoi scartare un numero qualsiasi di [wild] per pescare altrettante carte bonus aggiuntive. Tieni 1 delle carte che hai pescato e scarta le altre.",
       "Flavor text": "Questi pappagalli in pericolo sono stati osservati mentre costruiscono e usano strumenti.",
-      "Note": null,
-      "Anatomist": null,
-      "Cartographer": null,
-      "Historian": null,
-      "Photographer": null,
-      "c": {
-        "Common name": "Wikidata"
-      },
-      "m": [
-        "Power text",
-        "Flavor text"
-      ]
-    },
-    "299": {
-      "English name": "Kelp Gull",
-      "Common name": "Mugnaiaccio australe",
-      "Power text": "Scarta un numero qualsiasi di [wild] per pescare altrettante [card].",
-      "Flavor text": "Il nome latino di questo gabbiano meridionale fa riferimento ai monaci domenicani, che indossano tuniche nere e bianche.",
       "Note": "Prima peschi 1 carta bonus, poi decidi quante carte aggiuntive vuoi pescare e scarta la quantit\u00e0 corrispondente di cibo. Questa \u00e8 una decisione una tantum.",
       "Anatomist": null,
       "Cartographer": null,
@@ -5571,6 +5553,24 @@
         "Power text",
         "Flavor text",
         "Note"
+      ]
+    },
+    "299": {
+      "English name": "Kelp Gull",
+      "Common name": "Mugnaiaccio australe",
+      "Power text": "Scarta un numero qualsiasi di [wild] per pescare altrettante [card].",
+      "Flavor text": "Il nome latino di questo gabbiano meridionale fa riferimento ai monaci domenicani, che indossano tuniche nere e bianche.",
+      "Note": null,
+      "Anatomist": null,
+      "Cartographer": null,
+      "Historian": null,
+      "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
+      "m": [
+        "Power text",
+        "Flavor text"
       ]
     },
     "300": {
