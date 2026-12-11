@@ -454,6 +454,18 @@ new row into every workbook and regenerates the language JSON. It works by the f
 writes no translation. `--check` writes nothing.
 `test/bird-display.test.mjs` fails while the footer's line lacks a row or the row that went is back.
 
+## [look/](look/) — the words of the new look
+
+`strings.json` lists the texts the site's new look says that the site had no row for, each with
+a note for its translator, and `add-strings.py` puts the ones a workbook lacks into the `Other`
+sheet of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every
+language's workbook and regenerates the language JSON; `--check` writes nothing and says what is
+missing. The work is `plates/add-strings.py`'s, which it loads. It only adds rows and writes no
+translation, so on a newer `master` take the workbooks, `i18n/tm/*.jsonl` and
+`src/assets/data/i18n/*.json` from `master` again and run it once more. The rows are there
+before the pages that show them, so that the changes that draw the new look add none of their
+own. `test/look-words.test.mjs` fails while a string has no row.
+
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 
 `add-strings.py` puts the strings of the "Fan art" part of a bird's page into the `Other` sheet

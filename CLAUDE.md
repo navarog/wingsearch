@@ -655,6 +655,21 @@ and the font files of the tree are under 5 MB together.
 `test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else,
 under a `unicode-range` of only those six,
 and to saying in their own name table that they are a changed Jost and what was changed.
+`test/look-tokens.test.mjs` holds the list of the new look's tokens,
+`src/_tokens.scss` (see "The tokens and the words of the new look"):
+the list is one `:root` rule and nothing else,
+with no word of a colour scheme and no query,
+every name begins with `--ws-` and is declared once,
+the two lists of faces name the script's property before the generic family,
+`src/styles.scss` loads the fonts first and the list second and no other stylesheet loads it,
+no other file under `src` declares or sets a property whose name begins with `--ws-`,
+in a stylesheet,
+a template or code,
+and every `var(--ws-…)` under `src` names a token the list declares;
+it plants a fault of each kind in memory,
+one at a time,
+and fails on one that is not found,
+and holds a comment that names a token to being no use of it.
 `test/offline-pictures.test.mjs` does the same for the pictures the service worker fetches by itself (the `first-screen-pictures` group of `ngsw-config.json`):
 every picture a template,
 a component or a stylesheet can draw is in the group,
@@ -952,6 +967,16 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/look-words.test.mjs` holds the words of the new look,
+`scripts/look/strings.json` (see "The tokens and the words of the new look"):
+the file lists each string once,
+by a reading of the file's own text,
+which the test tries on a string that stands twice and on two that differ only in the kind of space,
+each with a note for its translator;
+every string is a row of the `Other` sheet of the template and of every language's workbook,
+once,
+and a key of every language file;
+and none is also the English name of a row of another sheet.
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
 and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
 and the appendix entry about caching food to Mountain Chickadee,
@@ -1952,6 +1977,17 @@ a condition longer than any language has and a table taller than any card's,
 each with its ground first,
 and the first of them at one size on a first visit,
 after a reload and from the list.
+`e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
+for each number of eggs from three to six,
+the first two birds of the build's card data that hold that many,
+by their card numbers,
+each in its tile of the list and on its own page:
+the card draws as many eggs as the bird holds,
+no row holds more than two (eggs whose tops are within 2px of each other are a row),
+no egg lies over another and none reaches out of the card;
+and its reading is held to made-up boxes with a third egg in a row,
+an egg over another,
+an egg out of the card and an egg too few.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -9629,6 +9665,75 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   Every `.txt` in that folder is served, which is why the icon list beside the icon font is `material-icons.list`.
 - **Adding or updating a font**: put the file in `src/assets/fonts` with its licence text, add its README row (with its SHA-256, which the test compares with the file), and declare it in `_fonts.scss`.
   Never point a stylesheet at another host, and never let a script fetch font files from one; take them from a package.
+
+### The tokens and the words of the new look
+
+The site's new look is built part by part, and its parts take what they share from one list, [src/_tokens.scss](src/_tokens.scss).
+The list is one `:root` rule of 54 custom properties.
+They are the colours of the band, of the page and of the cards' print, two lists of faces, seven sizes of text, seven steps of space, three corners, two shadows and two measures.
+`src/styles.scss` loads it second, directly under the fonts (`@use 'tokens';`), so the fonts' rules still open the built stylesheet and the list follows them, each token once.
+**No rule of the site uses a token yet, and no page looks different for the list.**
+It is there first, so that each change that draws a part of the new look brings rules and none brings a list of its own.
+
+- **Every name begins with `--ws-`**, so that it meets no custom property a part of the site has already.
+  `--ink`, `--line`, `--text` and `--soft` are the part about the bird's own, and Material's begin with `--mat-`.
+  A search for `--ws-` finds the list and every rule that takes from it.
+- **A rule of the new look takes its colours, its sizes of text, its faces, its corners and its shadows from the list, and writes no colour out.**
+  It says `color: var(--ws-ink)` and never `#462c08`.
+  A value the list lacks is added to the list, in the change that needs it, and is not written into a part's stylesheet.
+  A rule from before the new look keeps what it has until its part is drawn anew.
+- **Only the list declares a token.**
+  No stylesheet of a part, no template and no file of code declares or sets a property whose name begins with `--ws-`, so a token has one value wherever it is read.
+  A part that needs a value of its own in one place gives its property a name of its own.
+- **Only light values exist.**
+  The list has one value for a token and asks for no colour scheme: the site has one theme, a light one.
+  A dark value would be a change of the whole site, and is not a part's to bring.
+- **The two lists of faces are written the site's way**, with the script's property before the generic family (`--ws-f-text`, `--ws-f-head`).
+  So a text that a token sets is drawn by its script's font like every other (see the next section).
+- **What a colour is for.**
+  By the list's own values, each of the page's five text colours is 4.5 to 1 or more on each of the page's three grounds.
+  The five are `--ws-ink`, `--ws-ink-2`, `--ws-ink-3`, `--ws-accent` and `--ws-warm-ink`, and the grounds `--ws-ground`, `--ws-surface` and `--ws-sunken`.
+  So is each `on-` colour on the colour it is named for, and the accent and the warm ink on their soft colours.
+  The least are `--ws-warm-ink` on `--ws-sunken` (4.55) and on `--ws-warm-soft` (4.72), and `--ws-ink-3` and `--ws-accent` on `--ws-sunken` (4.79 each).
+  Three colours are for no text and for no edge of a control: `--ws-line` (1.40 on `--ws-ground`), `--ws-warm` (1.84) and `--ws-band` (1.77).
+  The five power colours and the print's paper and ink are the cards' own.
+  The print's ink on the brown power is 2.79 to 1, which is a card's face and no text of a page.
+  **A colour that is added to the list has its pairs reckoned in the change that adds it.**
+- `test/look-tokens.test.mjs` holds the list, where it is loaded and every use of a token under `src` (see "Tests").
+
+**The words of the new look are rows already.**
+[scripts/look/strings.json](scripts/look/strings.json) lists every text the new look says that the site had no row for, each with a note for its translator.
+`scripts/look/add-strings.py` adds the ones a workbook lacks to the `Other` sheet of the template and of every language's workbook and makes the language files again.
+It is the plates' script with the strings of its own folder, as the count's is, and can be run again.
+On a newer `master`, take the workbooks, the memories and the language files as `master` has them and run it once more.
+No page shows any of these texts yet and none is translated.
+So each note begins by saying that no page shows its text at present, and the change that first shows a text takes that sentence off its note.
+
+- **A part of the new look says its texts by these keys, letter for letter, and adds no row where the list has one.**
+  A workbook cannot be merged, so two changes that each add rows collide; with the rows there first, a part's change touches no workbook.
+  A text the list lacks is added to `strings.json`, and the script is run.
+- **Where the site had a row for a thing, the new look says that row**, and the list holds no second wording of it.
+  `Beak direction`, `Clear`, `Reset` and the names of the foods, the habitats and the nests are such rows.
+  A row that the sheets write in small letters (`birds`, `food cost`) is shown with a capital by the style that draws it, not by a second row.
+- **One against many is two rows**, as the daily puzzle has it: `{n} cards` and `1 card`, `{n} eggs` and `1 egg`.
+  The places (`{n}`, `{m}`, `{lo}`, `{hi}`, `{name}` and others) are filled after the lookup.
+- **A row that the site once took out does not come back under its old name.**
+  The fold under a card that opens its plate's credit is `Credit of the plate`.
+  `Plate credit` was the name of a button the plates once had, and `test/plates.test.mjs` keeps that row out of every language file.
+- `test/look-words.test.mjs` holds the list to the workbooks and the language files (see "Tests").
+
+**A card lays its eggs two to a row, and the new look keeps that.**
+A bird's card draws one egg for each egg the bird can hold, under its nest (`.eggs .egg` in `bird-card.component.scss`).
+An egg takes up to 30% of the column's width and keeps 5% free on either side.
+So an egg with its margins is two fifths of a row, two eggs fill four fifths, and a third has no room: six eggs are three rows of two, and five are two rows of two and one egg.
+A third egg fits a row once an egg with its margins takes a third of the column or less.
+Measured on the built site on 11 Dec 2026, an egg with its margins took 39.9 to 40.0% of its column, and no row held three.
+That was in the list and on a card's page, at 1280×800, 390×844, 360×640, 844×390 and 1920×1080, for the first two birds with six, five, four and three eggs.
+`e2e/egg-rows.spec.ts` holds the card to it where a browser draws it (see "Tests"), and a rule that gives an egg a smaller share turns it red.
+**No other place lays eggs side by side.**
+Birdle's tile shows one egg over the number (`.eggs .icons img` in `daily-tile.component.scss`).
+The tile of the egg limit under the fold of a card's page shows the number and one egg, and the filter panel one egg beside the eggs slider.
+Birdle's reveal and a link's preview picture draw the card itself, and so its eggs by the card's rule.
 
 ### A script that the text families do not hold has a font of its own
 
