@@ -32,7 +32,7 @@ app imports. This is the only path by which card data changes.
 | | |
 |---|---|
 | `wingspan-card-list.xlsx` | sheets `Birds`, `Hummingbirds`, `Goals` |
-| `wingspan-note-list.xlsx` | sheets `Bonus`, `Birds` (native names, notes), `Parameters` |
+| `wingspan-note-list.xlsx` | sheets `Bonus`, `Birds` (native names, notes), `Parameters`. `Birds` is taken **by position**: row N is the bird with id N, so its rows stand in the order of the sorted birds, and the notebook stops at a row that does not carry its bird's name |
 | `wingspan-bonuscard-list.xlsx` | **read by nothing.** Superseded by the `Bonus` sheet above; kept because it is the older source of record |
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json`, by running the two tools of [i18n/](i18n/) (below); it reads no workbook itself any more and needs `node` |
