@@ -473,7 +473,11 @@ const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546
 const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
-const CUT_ON_10_DECEMBER = ['32', '256', '273', '448', '514', '603', '641', '706', '2032']
+// After them, in the list's second line: nine more files found by the bird's name, whose plain cut could not enter the
+// pack as it was. Their pictures were cut on that day too, and what the table has of them that is not of 4 Dec is
+// their file pages, of 9 Dec, and two renditions, of 10 Dec.
+const CUT_ON_10_DECEMBER = ['32', '256', '273', '448', '514', '603', '641', '706', '2032',
+    '219', '332', '470', '606', '623', '626', '635', '651', '682']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
