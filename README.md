@@ -39,6 +39,7 @@ A bird's page can also show a map of recorded sightings since 2000, in one frame
 
 ## Fonts
 The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&lang=en) by Nils Cordes (CC BY 4.0), [Amatic SC](https://github.com/googlefonts/AmaticSC) by Vernon Adams, Ben Nathan and Thomas Jockin (SIL Open Font License 1.1), [Yellowtail](https://github.com/google/fonts/tree/main/apache/yellowtail) by Astigmatic (Apache License 2.0), [Jost](https://indestructibletype.com/Jost.html) by Owen Earl, [Open Sans](https://github.com/googlefonts/opensans) by Steve Matteson and [Pangolin](https://github.com/googlefonts/pangolin) by Kevin Burke (SIL Open Font License 1.1, all three) and [Material Icons](https://github.com/google/material-design-icons) by Google (Apache License 2.0) are in [src/assets/fonts](src/assets/fonts/README.md), with their licences. The site serves all of them itself: no page asks another host for a font.
+Japanese text is set in [Noto Sans JP](https://github.com/google/fonts) (SIL Open Font License 1.1; copyright Adobe, by the font's own notice), in a file that holds the characters the site's Japanese texts use and every kana, for what a visitor types. Only a page in Japanese asks for it.
 
 ## What is counted
 The site's footer says "Visits are counted with GoatCounter, no cookies." and a first visit is asked "May Google Analytics count your visit?". This part says what the two mean.

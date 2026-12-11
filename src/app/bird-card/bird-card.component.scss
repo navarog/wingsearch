@@ -38,13 +38,13 @@
 }
 
 .title {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 4.2cqh;
     line-height: 4.2cqh;
 }
 
 .native {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     color: #c0c0c0;
     font-size: 4.5cqh;
     line-height: 4.5cqh;
@@ -110,7 +110,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 4cqh;
     line-height: 4cqh;
 }
@@ -213,7 +213,7 @@
         justify-content: flex-end;
 
             .wingspan-value {
-                font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+                font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
                 color: #666666;
                 font-size: 3.4cqh;
                 line-height: 3.4cqh;
@@ -228,7 +228,7 @@
 }
 
 .points {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     color: #4a4139;
     font-size: 6.4cqh;
     line-height: 6.4cqh;
@@ -265,7 +265,7 @@
     line-height: calc(var(--power-font-size) + 1px);
 
     ::ng-deep .intro {
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         text-transform: uppercase;
     }
 
@@ -286,7 +286,7 @@
         }
 
         .text {
-            font-family: "Open Sans", sans-serif;
+            font-family: "Open Sans", var(--script-face, sans-serif), sans-serif;
             font-optical-sizing: auto;
             font-weight: 400;
             font-style: normal;
@@ -354,7 +354,7 @@
 }
 
 .footer-flavor {
-    font-family: "Open Sans", sans-serif;
+    font-family: "Open Sans", var(--script-face, sans-serif), sans-serif;
     font-optical-sizing: auto;
     font-style: italic;
     font-size: var(--flavor-font-size);

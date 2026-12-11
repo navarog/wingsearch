@@ -37,7 +37,7 @@
     font: inherit;
     letter-spacing: inherit;
     cursor: inherit;
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     text-transform: uppercase;
     font-size: 28px;
     // Not the #666666 of the other counts on the page: in a window wide enough these stand in the
