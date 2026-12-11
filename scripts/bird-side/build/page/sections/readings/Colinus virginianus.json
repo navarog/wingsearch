@@ -1,0 +1,1201 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Colinus virginianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is named for a sound it makes: “bobwhite” copies its whistling call.",
+   "key_sha256": "87867b21c028fd5e23f755f43549722e7dcb15e6db65a29f2bd5191888541db5",
+   "note": "The grounds say \"an onomatopoeic derivation […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whistle is slow, with wide gaps between its syllables. From start to finish its pitch climbs a whole octave.",
+   "key_sha256": "5d599c1e6db352415508e7aa5df04c346c7547068226017a31a25316178e0497",
+   "note": "The grounds say \"slow and widely […]\", and the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls this bird the Common American Partridge. Sportsmen and farmers knew its call, the book says, for seeming to say “Bob White”; but one more note always comes first.",
+   "key_sha256": "09899b289fd5422156a7b70391156c01fd57bc9b6f61d39fd748793339b35d53",
+   "note": "Audubon's Birds of America, vol. 5, 1840–44, heads it \"THE COMMON AMERICAN PARTRIDGE\". It says \"A fancied similarity to the words Bob White renders this call familiar to the sportsman and farmer; but these notes are always preceded by another\", which the line carries.",
+   "rests_on": [
+    "H:s",
+    "voice8"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 24–28 cm",
+   "key_sha256": "d9bd44e8d1c57e027bfaba1fdad2bc1ecc6f9330c9f2eecd367bc262908fbae4",
+   "note": "The sentence gives \"24 to 28 cm ... in length\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 33–38 cm",
+   "key_sha256": "fe52a7d01eaeb6499a8f64b76a9060f76bbe180618c24067b7be37191e4ce2c1",
+   "note": "The sentence gives \"a 33 to […]\", and the line names it as the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "booksize",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book gives its measures in inches: “Length 10 inches, extent of wings 15”. That length is 25.4 cm.",
+   "key_sha256": "8f1962b013655dbaef08173851422921ab0f6734ecf05c74f60008bc49316d74",
+   "note": "The 1840–44 book prints \"Length 10 inches, extent of wings 15\"; 10 inches is 25.4 cm.",
+   "rests_on": [
+    "size5",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "w-mex",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in Mexico: 129–159 g",
+   "key_sha256": "e341b60bfb1fccbeb3b6eef0d89c8f72b3c4a7e699b2e30e424bc4e28df3b33d",
+   "note": "The sentence says \"In Mexico, northern […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "w-north",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average in the north: 170–173 g",
+   "key_sha256": "5625803c29aee92d01208bcd0230b510bafb3f44522979c83fbd214e2a2f27d9",
+   "note": "The sentence says \"in the north […]\", and the line keeps \"average\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large male: up to 255 g",
+   "key_sha256": "fa019cfcc837604d47636ca689bedf94f55e3e3d55cfbf3eb6a9619177d85a43",
+   "note": "The sentence says \"large males can […]\"; \"up to\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has the chunky, round shape of a quail and a short, curved bill of brownish black. Its plumage is rufous, a reddish brown, overall, and its tail is grey. Males wear white on the throat and in a stripe over the eye, with black borders.",
+   "key_sha256": "9621c32a58cda67ddfb445580e10502d8dc2c788a87292902bc7c7e377d1c636",
+   "note": "Each part matches the grounds: \"typical chunky, rounded […]\", \"overall rufous plumage\", \"The tail is gray\" and \"white throat and […]\". Glossing rufous as reddish brown is only a plainer word.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole year it can be found at the edges of woods and roads, in open woodland, in grassland and in farm fields.",
+   "key_sha256": "81930ed642b1e1170d38aeb03938c4fe5be4a3e32f3a9894ffe6847b7e42714f",
+   "note": "The line matches \"can be found […]\", only reordered and put in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1840s book found it all over the pine barrens of “the Floridas”. In Texas, he says, it keeps mainly to the prairies.",
+   "key_sha256": "065f077a86674a9222abd3b561c98bc9fbaebcdbdb4f950cca5e7d074931eec8",
+   "note": "The book is Audubon's, dated 1840–44, and says \"In the Floridas I found it all over the pine barrens\". The Texas part rests on \"principally keeps on the prairies\", which \"mainly\" renders faithfully.",
+   "rests_on": [
+    "habitat10",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night it rests on the ground, an 1840s book says: amongst the grass, or under a bent log.",
+   "key_sha256": "c9aad54785f0e8ee728419dc3a61f6fd6da7fd3c7999d53c8632fcabf2d2c427",
+   "note": "The line follows \"rests at night on the ground, either amongst the grass or under a bent log\" closely; the book is dated 1840–44.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and small animals without a backbone, such as spiders, snails, ticks, leafhoppers, beetles, crickets and grasshoppers.",
+   "key_sha256": "1d1ba2a3d2a4e389bd147dee93b6217d613835bc0db779b9d11e85b76f9381c5",
+   "note": "\"plant material and […]\": the same list, with \"invertebrates\" put in plain words.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on the ground. The places it picks are open, with a few spots where the plants stand taller.",
+   "key_sha256": "9d879bf8e610d0d227980345bcc0bd08ac04e7444f0ab8e8fd2a73c7f57304ef",
+   "note": "The line matches \"forages on the […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its seeds and berries, an 1840s book adds, it picks up a quantity of sand or gravel.",
+   "key_sha256": "ee3e74d200fbd40ca5489441ec8e15750f34aae0344d22f6747e5febba6f232a",
+   "note": "The book says its food is \"seeds of various kinds, and such berries…, along with which they pick up a quantity of sand or gravel\"; the book is dated 1840–44.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–25 eggs",
+   "key_sha256": "5ceeb835851c4461fd4f85aa3a0562f66af8f5fece11ebaa90d62141182de896",
+   "note": "The sentence gives \"8–25 eggs […]\", so the number, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding_2/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 23 days",
+   "key_sha256": "df799e08461f464246ea9bbd8d670073ab402a5710a7674d4235d48e563be127",
+   "note": "The sentence says \"may incubate a […]\"; the \"may\" refers to which parent sits, not to the length of time.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the female makes the nest of grasses, laid in a circle, and leaves an entrance “not unlike that of a common oven”.",
+   "key_sha256": "9c90f3f8d4aefce58e8d2ac1cf242266b58e409b7868c70de663883885cf4f02",
+   "note": "The line follows \"The female prepares a nest composed of grasses, arranged in a circular form, leaving an entrance not unlike that of a common oven\"; the book is dated 1840–44.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soon after hatching, the young leave the nest.",
+   "key_sha256": "060567cda796781ed77095bdead4f4780a9a0727bef4b5793fb98481ccce2403",
+   "note": "The line matches \"the precocial young […]\"; leaving out \"precocial\" is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is 3 cm long and 2.5 cm wide.",
+   "key_sha256": "51b65b4a84de240a4cc683664814b353bbbb2eaa411e2a534c78f22f4cd7e57a",
+   "note": "The ground says \"The eggs measure […] … in width\"; the line gives the same figures, units and dimensions.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls the eggs pure white, and rather sharp at the smaller end.",
+   "key_sha256": "6157fcef73d4ed7b75bc1ea5cc0bf58fb9c1fdaea2d6284c33129126d6760188",
+   "note": "Audubon's vol. 5 (1840–44) says the eggs are \"rather sharp at the smaller end, and of a pure white\"; \"an 1840s book\" fits that span.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A threatened bobwhite crouches and keeps still, trusting its camouflage to hide it. Disturbed from close by, it bursts up and flies off low.",
+   "key_sha256": "287ab666d6e692828d0d5de69c286504c5df16b5aae272f4453539dd40acd936",
+   "note": "The ground says \"crouch and freeze […]\"; \"bursts up and flies off low\" is a plain rendering of \"flush into low flight\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the year it generally lives alone or as one of a pair. By late summer groups of a family are a common sight, and a winter roost may hold two dozen birds or more, all in one covey.",
+   "key_sha256": "4771cff7fc2679adcfc61f85c5f49205aea737e42a4b6ac0794bb2dcd9a3e9a4",
+   "note": "The ground says \"generally solitary or […]\"; the hedges \"generally\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the male perches on a fence-stake or on a low branch of a tree, keeps nearly the same position for hours, and calls “Ah Bob White” every few minutes.",
+   "key_sha256": "3bc9001697119c8424d1a4084749d5641424bd2c42ee162d5c57cdd1a3f2dfee",
+   "note": "The book's words \"perched on a fence-stake, or on the low branch of a tree, standing nearly in the same position for hours together, and calling Ah Bob White at every interval of a few minutes\" match the line, and 1840–44 fits \"1840s\".",
+   "rests_on": [
+    "voice11"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii; Texas and Florida, which the book also names, lie inside it. Not drawn: the Missouri, a river; the Keys, where the book saw no bird; and the “various parts of Europe” into which the bird had been brought, which the book does not name.",
+   "key_sha256": "c28672300ed1b4345da8f3e3c96d1e202d5609b23e4f2e6c971e580fbcefc5ea",
+   "note": "The line matches the legend: \"all parts of the United States\" goes on the main part of the United States, with Texas and Florida (\"the Floridas\") inside it. The Missouri, the Keys (\"none were seen on any of the Keys\") and the unnamed \"various parts of Europe\" are listed as not drawn, as the grounds show.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the United States, in Cuba and in the east of Mexico.",
+   "key_sha256": "098524c69b5f67ce3d54718c2966c0b0467e5e94177ead18628d3ebf7491772b",
+   "note": "The ground says it is \"native to … the United States\" and \"occurs in eastern […]\"; the line leaves out Canada, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within the United States its range is the south-eastern quarter. It runs from the Great Lakes eastward to the State of New York, and west as far as Colorado’s foothills and all of Texas but the far west of it.",
+   "key_sha256": "1b4af09643c68e040ef377bcf1fc8a4cd26e63f854c9fd30abd7e47987e6f073",
+   "note": "The ground says \"southeastern quadrant of […] … west to … Colorado front-range foothills … and all but […]\"; the line only leaves things out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From some places it has gone. Pennsylvania has no population left that keeps itself going, and the bird is counted as gone from New Hampshire and Connecticut. It is almost gone from Ontario too, and from Canada as a whole.",
+   "key_sha256": "78f1e60a205b75d8e15bad14f08a656d13734ae0222d8fc550c7daa1a1947936",
+   "note": "The grounds say \"no self-sustaining […] … regionally extinct\", \"extirpated in … New Hampshire and Connecticut\" and \"almost extirpated from […])\"; the line keeps \"almost\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have brought it to other lands: to other islands of the Caribbean, to France, Italy and Portugal, to China and to New Zealand.",
+   "key_sha256": "2e970b27df68597c9e509c226fdb393b1a5fda2db2e8696813da92bccf04c6c5",
+   "note": "The grounds give introductions \"elsewhere in the Caribbean\" and to \"France, China, Portugal […]\", and say it \"has also been […]\"; the line adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fewer bobwhites in the east of North America, 1966–2014: about 85%",
+   "key_sha256": "eec68155982c9b3c31e49bacb194cc1609dd8a84ad1a5b1e1826bd285b6523e1",
+   "note": "The grounds say the population in eastern […] declined \"by roughly 85 […]\". The number, span, hedge and subject all match.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fall in numbers seems to reach across the whole range, and to be going on. Habitat is being lost and spoiled: land is used in new ways and fires follow new patterns, so that what was prime habitat once no longer suits the bird.",
+   "key_sha256": "787f89eb9225b6f8a2cda6457818cf0721e84830a764c751d0fe8913a24306a1",
+   "note": "\"Seems to\" keeps the hedge of \"apparently range-wide […]\". The habitat loss, \"changing land use patterns\", \"changing fire regimes\" and \"once prime habitat […]\" are all in the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the U.S. one of its subspecies, the masked bobwhite, is listed as endangered. Arizona saw it declared gone twice during the past century.",
+   "key_sha256": "2413da3854a8e4568a1e1dc113d6c1fef891fe0d79e33e4ed70231fd8eac8fbd",
+   "note": "The grounds say C. v. ridgwayi […] was \"twice declared extirpated […]\".",
+   "rests_on": [
+    "wp:Masked_bobwhite/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book tells how the birds of a flock form a ring: moving backwards, they come closer until their bodies nearly touch.",
+   "key_sha256": "953c52dfb6a989e4c3882d754e4539c49d8a43274826e1ab9231d6c1c7741f62",
+   "note": "This matches Audubon's words \"form a ring, and moving backwards, approach each other until their bodies are nearly in contact\". The source is a book of 1840–44.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen in an open aviary that is given no nesting place and no privacy will lay anywhere. Such a hen may lay 80 eggs or more in one season.",
+   "key_sha256": "15fdb218afb0d7f39401f91c1fd826d302702abcf1455501fe0c522e38e7f3da",
+   "note": "The grounds say \"If a nesting […]\" and such hens \"may, in a […]\". The hedge \"may\" and \"upwards of\" are kept.",
+   "rests_on": [
+    "wp:Breeding_2/p1/s1",
+    "wp:Breeding_2/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says the bird had been brought into various parts of Europe, but was not much liked there: it was so quarrelsome that it drove off the common Grey Partridge, thought the better bird for the table.",
+   "key_sha256": "bd0e00b0b999bc42a3329d31d50192e059ee42ed6e1f65e9d9adf4e699077ef4",
+   "note": "This follows the 1840–44 book: \"introduced into various parts of Europe, but is not much liked there, being of such pugnacious habits as to drive off the common Grey Partridge, which is considered a better bird for the table\".",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Virginia quail is another name for it. Where it is at home, people call it the bobwhite quail.",
+   "key_sha256": "99719f0641199f708f448955bbbf2d9afc7c0dfee4af4a635d7bffe6b9681f96",
+   "note": "The grounds say the bird is \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Tetrao virginianus.",
+   "key_sha256": "f16eb2844d2786ddd815b365a48d89aa84274b6b1d2c30b9a846fa1371b56fd9",
+   "note": "The grounds say it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book heads its account “The Common American Partridge” and prints the scientific name as Ortix virginiana. In the Eastern and Middle Districts of the country, it says, the bird was commonly called Quail; in the Western and Southern States, Partridge, which the book finds the more fitting name.",
+   "key_sha256": "f217f597982f044b79fe59d26633a3fc3082faa34abab06b7e6b8ebf44738e35",
+   "note": "The book's heading reads \"THE COMMON AMERICAN PARTRIDGE. ORTIX VIRGINIANA\". The line's names for the Eastern and Middle Districts and the Western and Southern States match the book, as does \"the more appropriate appellation of Partridge\".",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the New World quails. At first these were put into the pheasant family, together with the quails of the Old World; the two groups are not particularly close relatives.",
+   "key_sha256": "2e54f808840fb93cbb59089a4fa1e8db59c7ef62b989605ec7368d20af1d9889",
+   "note": "The grounds say it is a […] \"New World quail (Odontophoridae)\", and that these were \"initially placed […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of the north are heavier than those of Mexico.",
+   "key_sha256": "145154c3d0203fd0554dbecba5ed430228750231fe381e9415999b1b45a08a0b",
+   "note": "The grounds give 129 to 159 g in Mexico and an average of 170 to 173 g in the north, so the northern birds are heavier.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1840s book’s.",
+   "key_sha256": "de0d518b73a8797017e02d708a0d507a852e7f4c92c3c63bb5e83bf12fea7e39",
+   "note": "Both \"seeds\" and \"berries\" come from Audubon's The Birds of America, vol. 5, 1840–44, which is a book of the 1840s.",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “far up the Missouri”, and the map does not draw it: a river, and a limit along it (“far up”); the book does not name the State.",
+   "key_sha256": "dca0b6e3cb61f9771741cb10a268de58ea34ec1618cf66e958336daf004f9450",
+   "note": "\"Occurs far up the Missouri\" names a river with a limit along it (\"far up\"). It does not name the State of Missouri, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “none were seen on any of the Keys”, and the map does not draw it: the book says the bird was missing there, and no area of the map’s set has that name.",
+   "key_sha256": "6073a59c5c2dcc789dd9a70edf9037e229be3b9cced7abb87b0ec647c6aadb71",
+   "note": "\"None were seen on any of the Keys\" says the bird was missing there, so it does not fill. The grounds name no area called the Keys.",
+   "rests_on": [
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “introduced into various parts of Europe”, and the map does not draw it: unnamed parts of a continent, into which people had brought the bird; the book names no land of Europe, and no area of the map’s set is “various parts” of it.",
+   "key_sha256": "34161640a026cdff51b4cc5e20373fbb4f0ed716331a8cefab2ec498599b5773",
+   "note": "\"Has been introduced into various parts of Europe\" names no land of Europe, only unnamed parts where people brought the bird.",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of the 1840s, though the first lines below give the bird only its south-eastern quarter. Sentences of Wikipedia’s add Mexico (filled whole; the sentence names its east), Cuba and, of Canada, only Ontario, where the bird is almost gone; they leave Pennsylvania, New Hampshire and Connecticut plain. Not filled: the lands people brought the bird to (the other Caribbean islands, France, Italy, Portugal, China and New Zealand, and the book’s “various parts of Europe”).",
+   "key_sha256": "fe4359e4b3b4f374141b6e0389d444d09efe14e4e03e5f1282752ec120e11149",
+   "note": "The note matches the map's own words: \"Lives: United States (main part), Texas, Florida, Mexico, Cuba, Ontario\" and \"Not here: Pennsylvania, New Hampshire, Connecticut\". It also matches the sentences: \"occurs in eastern […]\", \"almost extirpated from Ontario\", the south-eastern quadrant, and the introductions to France, China, Portugal, Italy and New Zealand.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundantly met with in all parts of the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "520896170c2699c32ad0987cc96dfd57d7c9becb90c582067ab80e2b175fd8ef",
+   "note": "\"It is abundantly met with in all parts of the United States\" names the area and says the bird is there. The United States of 1840–44 was smaller than today's, but under the rule the book meaning only a part of the area is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extremely abundant in Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3769900217ed286ece2c00d727ee34e01d05c4c8aaf8e4b28785a44d5c83007d",
+   "note": "\"Is extremely abundant in Texas\" names Texas and says the bird is found there.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Floridas I found it”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62b3f9a7c3f97aaead48b0a020add867d342445711138c58f2bfb91b14b2bb25",
+   "note": "\"The Floridas\" is an older name for the land, and \"I found it all over the pine barrens\" says the bird lives there. The book sets the Keys apart (\"none were seen\"), but under the rule a part filling the whole area is no fault.",
+   "rests_on": [
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d0404956f8df10d1968e206f09d8222364f8ed504db37380cf4d98d75a9d9a84",
+   "note": "The sentence says the bird \"occurs in eastern Mexico\", which is a part of Mexico. Under the page's stated clause, a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dc01a49f9dcff1355464f8a5fd02d00cf48f848aa91e51bfc4ce6e34afc1d07c",
+   "note": "The sentence says the bird \"occurs in eastern […]\", with no hedge, and sets Cuba apart from the introduced places. That carries \"Lives\" for Cuba.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ontario”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "65fa1d66468098e466ba710ed8426c20198e5cda70c917a305346ba3ffea6ca8",
+   "note": "The sentence says the bird \"is […]\" on Walpole Island. That is a cut-off remnant and a strong qualifier, so it does not carry filling all of Ontario as \"Lives\" under a clause of \"no hedge and no cut-off population\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pennsylvania” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Pennsylvania”.",
+   "key_sha256": "f52099407ba1809348740fec41a027c7a4f614806bfc1fd9caba2ed7b066bbc4",
+   "note": "\"There is no […]\" says the bird is missing there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “New Hampshire” and “Connecticut” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “New Hampshire and Connecticut”.",
+   "key_sha256": "598c3f4d1125880a4de854d438e95c526ac99d966be972dddda132f2bb4533c2",
+   "note": "\"it is also […]\" says the bird is missing from both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d30ba4f0975704e45190b2c69d39418d7e5305cdfd2b9d77d869b969e9380754",
+   "note": "\"rated as a […]\" is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "07a209d2b1f1b042292cb147776966bd7189ee66487c1a08695d76a95eaef88b",
+   "note": "\"listed as critically endangered\" is said of one subspecies, the […], alone, not of the bird.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a78a09c0bbb001e076da7055d6210a32da8a68c1f201946f6e3d9a8e70ff44b9",
+   "note": "\"considered regionally extinct\" in Pennsylvania and \"extirpated\" in New Hampshire and Connecticut are regional statements, not a Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2949f5bcb9107c9a238eb1ee2451a83f553c14e7b40cce2690495d9fccfbb3a8",
+   "note": "\"considered declining or […]\" is a regional statement, not a Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "10aa83fdd71aadda2aa28309bb12a7ce3d5f7926ed6275a744528dfe6d613950",
+   "note": "\"almost extirpated from […])\" is a regional statement, not a Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "69cf8809ae31d5dfe1283926b8e037ba1df6bee65ab924c3f93760deb17f326f",
+   "note": "\"listed as endangered […].\" is a national listing, and it is said of the subspecies C. v. ridgwayi alone. It is not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Masked_bobwhite/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "status-read-7",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "60079286524e0bd9af09fca3308ef677134caf0681b3f3e0693b700d99914382",
+   "note": "The sentence speaks only of the masked bobwhite subspecies on a USPS stamp in an 'Endangered Species set'. That is neither a Red List status nor a status of the whole bird.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whistle, in Wikipedia’s words",
+   "key_sha256": "9b184cbe197606a007bf57689c0e6b55ceb8c893fe00734f1d4d5057a4375d4a",
+   "note": "Under the title stands Wikipedia's sentence 'The clear whistle […]', so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for its whistle",
+   "key_sha256": "685d8c6cadfcd74ecf3058bc529e6aa16684d45fc6e1647ce34ae5c90306db77",
+   "note": "'The name \"bobwhite […]' carries 'Named for its whistle'. The rest under the title is about that whistle.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "H:s",
+    "voice8",
+    "voice9"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "721b2c5d4daeef5be4f4154cf512d9ffe90799214cd1645e6622ceec0223ebef",
+   "note": "Under the title stand length, wingspan, weights and the plumage and shape sentences ('chunky, rounded shape', 'bill is short', 'tail is gray'). 'Size and look' claims no more than these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "size5",
+    "number1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For a hen that has nesting cover; she lays an egg a day.",
+   "key_sha256": "032fe31627d0cf19d311ae00697ff56ad36727245c40eb0300049dae9f886eac",
+   "note": "The source says 'Hens with nesting […])'. The line keeps only 'a hen that has nesting cover' and drops the condition that she does make a nest, though 'eggs being laid daily' is carried.",
+   "rests_on": [
+    "wp:Breeding_2/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says:",
+   "key_sha256": "9e4ae72fb27cf50988b85f5cf61259774e7e188f113297bd3143fc35e90a0e99",
+   "note": "The quotation is from Audubon's The Birds of America, vol. 5, 1840–44, a book, so 'An 1840s book' is right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Either parent may do the sitting.",
+   "key_sha256": "5f3130a5236a504438209e4af3bf659e8cd1f2d4bf885073b4e80d2da24c48e1",
+   "note": "'Either parent may […]' carries the line, with its 'may' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what stands under the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Damage to its habitat played a part.",
+   "key_sha256": "dbc7bccbe36499a37bb175775bb16d3fa98102bcb57c686728a4137b09424b41",
+   "note": "'Habitat degradation has […] … declining' carries 'Damage to its habitat played a part'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii; Texas and Florida, which the book also names, lie inside it. Not drawn: the Missouri, a river; the Keys, where the book saw no bird; and the “various parts of Europe” into which the bird had been brought, which the book does not name.",
+   "key_sha256": "a4238c0382332eccda8d5d5e21a2caa57941ed31a3d5a544ff36318cbc18f47b",
+   "note": "The book's words \"abundantly met with in all parts of the United States\" carry the fill of the main part, and Texas and Florida lie inside it. \"Far up the Missouri\", \"none were seen on any of the Keys\" and \"introduced into various parts of Europe\" are rightly set aside as a river, a place with no bird, and lands the book does not name.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of the 1840s, though the first lines below give the bird only its south-eastern quarter. Sentences of Wikipedia’s add Mexico (filled whole; the sentence names its east) and Cuba, and leave Pennsylvania, New Hampshire and Connecticut plain. Not filled: Canada, where the bird is almost gone (the part a sentence names is Ontario), and the lands people brought the bird to (the other Caribbean islands, France, Italy, Portugal, China and New Zealand, and the book’s “various parts of Europe”).",
+   "key_sha256": "d8ee0c4ba4c11297218bbf7080c636562c23bb23b07685bbab6db5e5d81974d0",
+   "note": "Each part matches its ground: \"southeastern quadrant of […]\" against the book's \"all parts\", \"occurs in eastern […] the regionally extinct or extirpated sentence for Pennsylvania, New Hampshire and Connecticut. The lines \"almost extirpated from […])\" and the introduced list with Hispaniola, the Bahamas, France, China, Portugal, Italy and New Zealand also carry the note.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Said of a hen that has nesting cover and builds a ground nest; she lays an egg a day.",
+   "key_sha256": "b234cca79c8f2bb6596590bc707d58a5a63be96046caada638f35791022d9ba7",
+   "note": "The grounds say \"Hens with nesting […]\". The line keeps the condition, and \"an egg a day\" is a plain reading of \"laid daily\".",
+   "rests_on": [
+    "wp:Breeding_2/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii; Texas and Florida, which the book also names, lie inside it. Not drawn: the Missouri, a river; the Keys, where the book saw no bird; and the “various parts of Europe” into which the bird had been brought, which the book does not name.",
+   "key_sha256": "c30efafbf809c4a2d5af3a5960d61133422788724dc0b2d4ae6a821343cd43b5",
+   "note": "The line matches the map as its grounds give it: \"all parts of the United States\" is filled as the main part, and Texas and Florida lie inside it. The Missouri (\"far up the Missouri\"), the Keys (\"none were seen on any of the Keys\") and the unnamed \"various parts of Europe\" are rightly listed as not drawn.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "People have brought it to other islands of the Caribbean, such as Hispaniola and Puerto Rico, and to lands far away: France, Italy, Portugal, China and New Zealand.",
+   "key_sha256": "a2d8c1caea22ffe005de2834e92f5e2b66c0c811ac05326ae4fd1da3e263a6fe",
+   "note": "\"has been introduced […]\" and \"has also been […]\" carry every land named. \"Other islands of the Caribbean\" fits \"introduced populations elsewhere […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of the 1840s, though the first lines below give the bird only its south-eastern quarter. Sentences of Wikipedia’s add Mexico (filled whole; the sentence names its east), Cuba and the Caribbean islands people brought the bird to (the Bahamas; Puerto Rico; the Turks and Caicos group; Haiti and the Dominican Republic, which share Hispaniola), and leave Pennsylvania, New Hampshire and Connecticut plain. Not filled: Canada, where the bird is almost gone (the part a sentence names is Ontario), and the far lands people brought it to (France, Italy, Portugal, China and New Zealand, and the book’s “various parts of Europe”).",
+   "key_sha256": "10765ea8d5c65cd0fa60f590a8de1a3338d9a3f7f89540dff2f362e3f8e39258",
+   "note": "The south-eastern quarter matches \"southeastern quadrant of […]\", and Mexico's east matches \"eastern Mexico\". The introduced islands, the plain Pennsylvania, New Hampshire and Connecticut, the Ontario/Canada words (\"almost extirpated from […])\") and the far introduced lands all match the sentences and the map.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the areas “Dominican Republic”, “Haiti”, “The Bahamas” and “Turks and Caicos Islands” are filled and listed under “Lives”, for these words of Wikipedia’s: “Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "228d1b82ce7b87d9d7768158f4ee0b0a732777e0425c26f1a6a259a2cbb742d0",
+   "note": "\"has been introduced […]\" names these lands as places of the bird with no hedge. Only the U.S […] carry \"(formerly)\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Puerto Rico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Puerto Rico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c8786b4cb70b31063f4a53dce0a665fbba83e1f30e9cfb3fe8242eae5859d79c",
+   "note": "\"has been introduced to … Puerto Rico\" names it as a place of the bird, unhedged. \"(formerly)\" is said only of the U.S […].",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The main part of the United States is filled whole from a book of the 1840s, though the first lines below give the bird only its south-eastern quarter. Sentences of Wikipedia’s add Mexico (filled whole; the sentence names its east), Cuba and the Caribbean lands people brought the bird to, and leave Pennsylvania, New Hampshire and Connecticut plain. Not filled: Canada, where the bird is almost gone (the part a sentence names is Ontario), and the far lands people brought it to (France, Italy, Portugal, China and New Zealand, and the book’s “various parts of Europe”).",
+   "key_sha256": "b45826ca246fab38e96d8c95181adc9d7f505abe2b74f978fd4910d1d30bb47e",
+   "note": "Most of the note matches the grounds: Audubon (1840–44) gives 'all parts of the United States'; the map fills Mexico, Cuba, the Dominican Republic, Haiti, the Bahamas […] and Puerto Rico; it lists Pennsylvania, New Hampshire and Connecticut as 'Not here'; and it leaves Canada, Ontario and the far introduced lands unfilled. But 'the Caribbean lands people brought the bird to' reads as all of them, while the sentence also names 'the U.S […])', which the map does not fill.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii; Texas and Florida, which the book also names, lie inside it. Not drawn: the Missouri, a river; the Keys, where the book saw no bird; and the “various parts of Europe” into which the bird had been brought, which the book does not name.",
+   "key_sha256": "f6e9dfccb48a0a4bd433a931e37329d0b54bd9062728f11988486da4f7dd4e97",
+   "note": "The book says \"abundantly met with in all parts of the United States\", and Texas and Florida are named inside it. \"Far up the Missouri\" names a river, \"none were seen on any of the Keys\" means it saw no bird there, and \"various parts of Europe\" names no land, so all three are rightly left undrawn.",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of the 1840s, though the first lines below give the bird only its south-eastern quarter. Sentences of Wikipedia’s add Mexico (filled whole; the sentence names its east), Cuba and the Caribbean islands people brought the bird to (the Bahamas; Puerto Rico; the Turks and Caicos group; Haiti and the Dominican Republic, which share Hispaniola), and leave Pennsylvania, New Hampshire and Connecticut plain. Not filled: Canada, where the bird is almost gone (the part a sentence names is Ontario), and the far lands people brought it to (France, Italy, Portugal, China and New Zealand, and the book’s “various parts of Europe”).",
+   "key_sha256": "aee0b7f0520b724c9cffcd27ca8b71e49504f23b82b8198e065a45fd8791868c",
+   "note": "Each part has its grounds: the 1840–44 book's \"all parts of the United States\", Wikipedia's \"southeastern quadrant\", \"occurs in eastern […]\" with the islands it \"has been introduced to\", Pennsylvania, New Hampshire and Connecticut as regionally extinct or extirpated, and \"almost extirpated from […])\". France, Italy, Portugal, China and New Zealand lie outside the drawn frame (128° W to 64° W).",
+   "rests_on": [
+    "range2",
+    "habitat9",
+    "habitat10",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "607",
+   "verdict": "true",
+   "line": "On the map the areas “Dominican Republic”, “Haiti”, “The Bahamas” and “Turks and Caicos Islands” are filled and listed under “Lives”, for these words of Wikipedia’s: “Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands, the U.S. Virgin Islands (formerly)”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f8000b10dc6b3b2bf9acd25ef1af7c1f27062651d0ef1c1bee4c33ce52d00549",
+   "note": "The sentence says the bird \"has been introduced […]\" with no hedge, which carries Lives for each. The U.S […], marked \"(formerly)\", are rightly not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colinus virginianus",
+   "fact": "clutchb",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "The article gives the clutch of 8 to 25 eggs among its sentences on kept birds: the two before it are about hens in an open aviary.",
+   "key_sha256": "eb4d63a9a840b2a4142f48a3a15b0c9f66cb9c30eeb59e844a78d38b2f395181",
+   "note": "The two sentences before the clutch are 'hens will lay […]' and 'Hens that do […]', so both are about aviary hens. The clutch sentence, 'Hens with nesting cover… will build up […]', follows them in that same passage on kept birds.",
+   "rests_on": [
+    "wp:Breeding_2/p1/s1",
+    "wp:Breeding_2/p1/s2",
+    "wp:Breeding_2/p1/s3"
+   ]
+  }
+ ]
+}

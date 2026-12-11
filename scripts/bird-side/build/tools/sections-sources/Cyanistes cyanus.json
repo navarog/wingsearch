@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanistes cyanus",
+ "files": {
+  "sections/wikipedia/Azure_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Azure_tit",
+   "fetched": "2026-12-08T00:09:38Z",
+   "bytes": 173539,
+   "sha256": "e6e5405749053aa7f735e92887eccb7633be631d3ad1fa6a94a8a519a7715c99",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q499283.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q499283.json",
+   "fetched": "2026-12-05T03:14:17Z",
+   "bytes": 146326,
+   "sha256": "28cf8dacf3595107c2849268a8ae99dfaac8a88ac3e2d1fd002ecd6f94eb242f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q499283.html": {
+   "url": "https://www.wikidata.org/wiki/Q499283",
+   "fetched": "2026-12-08T00:09:48Z",
+   "bytes": 511910,
+   "sha256": "15953340d7abb1245b84f921f44d1d95550f5e206187385410c45d916db9d31c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

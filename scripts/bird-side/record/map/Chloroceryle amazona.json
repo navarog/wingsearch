@@ -1,0 +1,47 @@
+{
+ "bird": "Chloroceryle amazona",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1",
+   "why": "“C. amazona is also found as far south as Buenos Ayres”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "southern Mexico",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far south as Buenos Ayres",
+   "why": "a limit (“as far south as”): the book says how far south the bird is found",
+   "fact": "nd1"
+  },
+  {
+   "words": "found by White at Cosquin",
+   "why": "a place where a collector found the bird, not a land; the map marks no single place of that kind",
+   "fact": "nd2"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "CHL",
+   "words": "Chile",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ]
+}

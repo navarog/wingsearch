@@ -1,0 +1,547 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Piaya cayana",
+ "common": "Squirrel Cuckoo",
+ "card": {
+  "id": 686,
+  "common": "Squirrel Cuckoo",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 63,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird is said to move like a squirrel, running and jumping between branches.",
+  "power": "Cache 1 [wild] from your supply on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 66,
+   "page": "36",
+   "lines": [
+    [
+     66,
+     26
+    ],
+    [
+     66,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "36",
+     "text_layer": "270, PIAYA CAYANA (Linn.). (CHESTNUT CUCKOO.)",
+     "text": "270. PIAYA CAYANA (Linn.). (CHESTNUT CUCKOO.)",
+     "differences": [
+      {
+       "text_layer": "270, PIAYA",
+       "scan": "270. PIAYA"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Chestnut Cuckoo”, Piaya cayana: the card’s Squirrel Cuckoo",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 66,
+   "page": "36",
+   "lines": [
+    [
+     66,
+     30
+    ],
+    [
+     66,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "36",
+     "text_layer": "Description. — Above deep chestnut-red: beneath pale grey, passing into blackish on the crissum; throat and neck pale chestnut-brown; tail-feathers beneath brown, more or less blackish, and, except the middle pair which are like the back, broadly tipped with white: whole length 16-0 inches, wing 5-5, tail 10'5.",
+     "text": "Description.—Above deep chestnut-red: beneath pale grey, passing into blackish on the crissum; throat and neck pale chestnut-brown; tail-feathers beneath brown, more or less blackish, and, except the middle pair which are like the back, broadly tipped with white: whole length 16·0 inches, wing 5·5, tail 10·5.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "length 16-0 inches",
+       "scan": "length 16·0 inches"
+      },
+      {
+       "text_layer": "wing 5-5",
+       "scan": "wing 5·5"
+      },
+      {
+       "text_layer": "tail 10'5",
+       "scan": "tail 10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 66,
+   "page": "36",
+   "lines": [
+    [
+     66,
+     33
+    ],
+    [
+     66,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "36",
+     "text_layer": "length 16-0 inches",
+     "text": "length 16·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 16-0 inches",
+       "scan": "length 16·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 66,
+   "page": "36",
+   "lines": [
+    [
+     66,
+     35
+    ],
+    [
+     66,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "36",
+     "text_layer": "Central and South America.",
+     "text": "Central and South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 66,
+   "page": "36",
+   "lines": [
+    [
+     66,
+     36
+    ],
+    [
+     66,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "36",
+     "text_layer": "This is a widely- spread form of Cuckoo in Central and South America, and reaches the northern territories of the Argentine Republic, having been obtained by Durnford near Tucuman, and by White in Misiones.",
+     "text": "This is a widely-spread form of Cuckoo in Central and South America, and reaches the northern territories of the Argentine Republic, having been obtained by Durnford near Tucuman, and by White in Misiones.",
+     "differences": [
+      {
+       "text_layer": "widely- spread",
+       "scan": "widely-spread"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 66,
+   "page": "36",
+   "lines": [
+    [
+     66,
+     39
+    ],
+    [
+     67,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "36",
+     "text_layer": "The whole bird is about 18 inches long, and the tail very",
+     "text": "The whole bird is about 18 inches long, and the tail very",
+     "differences": []
+    },
+    {
+     "leaf": 67,
+     "page": "37",
+     "text_layer": "long in proportion, about 11 inches.",
+     "text": "long in proportion, about 11 inches.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n65/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 67,
+   "page": "37",
+   "lines": [
+    [
+     67,
+     5
+    ],
+    [
+     67,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "37",
+     "text_layer": "In Colombia this Cuckoo is said to be called Pajaro ardilla (Squirrelbird), from its chestnut tint.",
+     "text": "In Colombia this Cuckoo is said to be called Pajaro ardilla (Squirrel-bird), from its chestnut tint.",
+     "differences": [
+      {
+       "text_layer": "(Squirrelbird)",
+       "scan": "(Squirrel-bird)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 67,
+   "page": "37",
+   "lines": [
+    [
+     67,
+     6
+    ],
+    [
+     67,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "37",
+     "text_layer": "It seems to feed chiefly, if not altogether, on the ground, and when perched always appears awkward and ill-atease.",
+     "text": "It seems to feed chiefly, if not altogether, on the ground, and when perched always appears awkward and ill-at-ease.",
+     "differences": [
+      {
+       "text_layer": "ill-atease",
+       "scan": "ill-at-ease"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 67,
+   "page": "37",
+   "lines": [
+    [
+     67,
+     10
+    ],
+    [
+     67,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "37",
+     "text_layer": "Its language is a loud screaming cry, on account of which the Brazilians call it Alma do gato, implying that it possesses the soul of a cat.",
+     "text": "Its language is a loud screaming cry, on account of which the Brazilians call it Alma do gato, implying that it possesses the soul of a cat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 67,
+   "page": "37",
+   "lines": [
+    [
+     67,
+     12
+    ],
+    [
+     67,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "37",
+     "text_layer": "It is a very shy retiring bird, and in this respect is more like a Coccyzus than a Guira.",
+     "text": "It is a very shy retiring bird, and in this respect is more like a Coccyzus than a Guira.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n66/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "range2",
+     "size2",
+     "voice1",
+     "food1",
+     "voice2",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 66,
+   "parts": [
+    [
+     "Nomencl. p. 108;",
+     "619 (Misiones)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 67,
+   "parts": [
+    "This, however, is a habit common to most Cuckoos."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 67,
+   "parts": [
+    [
+     "For these facts",
+     "bird's habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "range2",
+  "size2",
+  "voice1",
+  "food1",
+  "voice2",
+  "habits2"
+ ]
+}

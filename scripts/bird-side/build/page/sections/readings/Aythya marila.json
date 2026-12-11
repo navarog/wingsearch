@@ -1,0 +1,1641 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aythya marila",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Greater Scaup is a duck that dives. It goes under water to fetch its food, and eats it once it is back on top.",
+   "key_sha256": "948244f10bdd9c6bce9d64749e53e82df3495545c0d83fe2047f47812ea40b8b",
+   "note": "Grounds say it is a 'mid […]' and that it dives 'to obtain food […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it dives: 0.5–6 m",
+   "key_sha256": "8eeb6323176aafe7494483b1d7339ab13f55c0bcc4530fe430fd0c7b8d911367",
+   "note": "The sentence gives 'depths of 0.5 […]'. The line keeps the number, the unit and the span, and leaves out the exceptional 10 m.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "deep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An exceptional dive: 10 m",
+   "key_sha256": "a501409e2a7fe952ad1c59cb53caadb952de23151be427e61f6b7c020d8c182b",
+   "note": "The sentence says 'exceptionally 10 m', and the line names it as an exceptional dive.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its webbed feet and its weight are what let it dive so far down. One dive may last as long as a minute.",
+   "key_sha256": "8a0933a0bae4bf3a0edac2abf4fb83398d587f255403e22fbe477fe8bf7642ef",
+   "note": "The ground reads 'Owing to the […]'. The line keeps the cause and the 'up to' hedge ('as long as a minute').",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Greater scaup gather in big groups known as “rafts”. One raft can hold thousands of birds.",
+   "key_sha256": "5db5fcc97118648001d5965da4409b247288cd7589b2130c5611476bc8ad6c22",
+   "note": "The ground reads 'They form large […]', and the line keeps 'can'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 39–56 cm",
+   "key_sha256": "dfeb6e03ee96943a831821aa740a646601a0cf09cc3a8fb50f1f45dba13549b4",
+   "note": "The ground gives the adult as '39–56 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 71–84 cm",
+   "key_sha256": "0d3f1631966eaa31deecef71770a7961a3c6718e07aefcfc89d79f5c320492ba",
+   "note": "The ground gives 'a 71–84 […] the line names it as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 726–1,360 g",
+   "key_sha256": "7f16417a63989f81809863942bd73035e5d3fcc2ee4d468859a30b589cf682b9",
+   "note": "The ground gives 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s head is dark and shines green or purple as the light falls on it; his breast is black, his back pale grey, his belly white. A female is brown for the most part and has a white patch on her face.",
+   "key_sha256": "69d037b57e5af14235bc3fc734c3929f97bf92a9add1d8b576a85dd808955d7e",
+   "note": "The male's colours come from 'dark head with […] … white underside' and 'gloss (depending on light angle)'. The female's come from 'The females are […]' and 'They have … a white patch […]', where 'They' follows the sentence on females.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it lives on low, marshy tundra and on islands in lakes of fresh water.",
+   "key_sha256": "650ebbdb1d7add33375c49a50be8fcc56a7affe2afd8c2e968682b303a056812",
+   "note": "The ground reads 'The summer habitat […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found in bays and estuaries on the coast, and sometimes on lakes inland.",
+   "key_sha256": "c5053b4118211424a851e62b3dffc4e7c19b98f2658499b70f0497e4ff55a8ba",
+   "note": "The grounds say \"During the winter […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are molluscs, water plants and insects that live in water.",
+   "key_sha256": "fa5014f4be651d8d9345e6d2c4b2d8230c2ab23d8983ada30547113f02f8cbbd",
+   "note": "The grounds say \"They mainly eat […]\". The line's \"main foods\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the summer months it also eats small water crustaceans. On fresh water it takes roots, stems, leaves and seeds, and plants such as pondweeds and sedges.",
+   "key_sha256": "d658b81d215c13cd6a75e4693a38bcd2d00d0f6cbee18cc910c0a31760da7c64",
+   "note": "The grounds say \"During the summer months... small aquatic crustaceans\" and \"In freshwater ecosystems... seeds, leaves, stems […]\". The line's \"such as\" rightly marks the plants as a partial list.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 6–9 eggs",
+   "key_sha256": "0511d550f7508bc1bc360711c4317564181cfbc17156549f20918199e6f7ead4",
+   "note": "The grounds say \"The female lays […] ... eggs\", which matches 6–9 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 24–28 days",
+   "key_sha256": "f120d07cc461e3d29a005aec56fcc155a0e1c1c2dc8d4fefd1449944fd5ddf4f",
+   "note": "The grounds say \"which she incubates […]\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow hollow. The female makes it and lines it with her own down.",
+   "key_sha256": "b1f9c2f63942e78837f23f4a3dbfe1b6f1211a0fc21d20cc26f5108855f8a086",
+   "note": "The grounds say \"a shallow depression […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, of Iceland: a slight nest of a few grass stems, thickly lined with down, set among thick plants or on bare stones by a freshwater lake.",
+   "key_sha256": "9d9baf165deccc63981cb09a02108c4cf53566f1caf5a451ec640f0eed85b6f7",
+   "note": "Gould's The Birds of Great Britain, vol. 5, 1873, reports from Iceland \"sometimes... among the thick herbage and at others upon the bare stones by the edge of the freshwater lochs\" and \"a slight nest of a few stems of grass, but thickly lined with down\". The source year and kind are right, and \"or\" fairly renders \"sometimes... at others\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are olive-buff in colour. An egg is 6.2–6.9 cm long and 4.1–4.5 cm wide.",
+   "key_sha256": "888f558eddeedbc71dffd92ad70279cb8c17a1a92c50d093a44b2a00511d9b31",
+   "note": "The grounds say \"olive-buff-coloured eggs\" and \"6.2–6.9 cm ... in length and […] ... in width\". The figures and units match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ducklings hatch covered in down. They can soon walk, swim and find their own food, but flying has to wait until they are 40 to 45 days old.",
+   "key_sha256": "b2c9c776df0f0585f87c3c9bea1235d4daf7e7b5f0806aaebb3e401364f7b45d",
+   "note": "The grounds say \"covered with down […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds court between late winter and early spring, while they travel back north to breed. A drake whistles, softly and quickly, to make the hens notice him.",
+   "key_sha256": "d402d52a4fa877c6a8f72e003c415ae1ec36d04bfbced98031e9b350814ad843",
+   "note": "The grounds say \"a soft, quick […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the eggs are laid, the drake leaves the female. Together with other drakes he moves to a big, out-of-the-way lake and moults there.",
+   "key_sha256": "13f0a70ca7f4ce5ec66554f6aac48716cb3e7015dae269af1fd8278df328f7b1",
+   "note": "Matches \"the drake abandons […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it can fly: up to 121 […]",
+   "key_sha256": "8f7cd3c27aad365c31faa07b134213f4b384b2afdac19ce6de710bac0ef255cf",
+   "note": "The figure, unit and hedge match \"they can fly […]\", and the name fits flight speed.",
+   "rests_on": [
+    "wp:Human_interactions/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Whole lands are filled where the book means less: the United Kingdom for Britain’s coasts, Canada and the United States for “the northern regions of America”, and Austria, Hungary and Turkey for their river parts. With Southern Europe the map’s set fills the Canary Islands, Madeira and the Azores too, which the book does not name.",
+   "key_sha256": "3ea1daba081e5eef4fc6abc82c99dec7516495aa8f458446a18c216b299857c6",
+   "note": "The UK, Canada/US and Austria/Hungary/Turkey parts match the legend and the book's words (\"maritime portion of Britain\", \"northern regions of America\", \"fluviatile portions\"). The grounds never say which lands the map's \"Southern Europe\" area holds, so the claim about the Canary Islands, Madeira and the Azores is not carried.",
+   "rests_on": [
+    "habitat1",
+    "habits1",
+    "habitat2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests right round the top of the world, within the Arctic Circle. Its breeding lands in summer are Iceland, Scandinavia, Siberia and the north of Russia, northern Canada and Alaska.",
+   "key_sha256": "c711894ab3e12e7f06e432a741eeb44bd53f6f4042c97d53657b1d572c423edd",
+   "note": "\"Circumpolar distribution, breeding […]\" and the list \"Iceland, ... Scandinavia, northern Russia […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn it sets off south. It winters on the Atlantic and Pacific coasts of North America, on the coasts of north-west Europe, on the Black and Caspian Seas, and along the coast of Japan.",
+   "key_sha256": "21f4ff06366359f67a63460f1a1c930d8aa660c11535c0002a46f6216833d322",
+   "note": "\"Start their migration south\" in autumn, and the wintering list (Pacific and Atlantic coasts, northwest Europe, Caspian, Black Sea, Japan) matches. Leaving out the Yellow Sea and […] is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: in Britain it is strictly a winter visitor. It arrives from the north in autumn and spreads along the coast, into bays, estuaries and the mouths of the great rivers.",
+   "key_sha256": "2dabbceaa1bfb87fdef89d74d9cf9c73a3ab114bc05e069803a7c165815a788d",
+   "note": "The grounds show Gould's 1873 book. \"With us is strictly a winter visitant\" and \"arrive from the north in autumn ... enter bays, estuaries, and the mouths of all the great rivers\" match.",
+   "rests_on": [
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have been going down since the 1980s. Some of the main causes are loss of habitat, contaminants, changes in the places where it breeds, and fewer females surviving.",
+   "key_sha256": "cb9a0d949dfd6b7d1468321fc31c2f9e20f0f9951d0bde633883f543b7dbef8b",
+   "note": "\"Declining since the […]\" and \"Some of the […]\" match, with the hedge kept.",
+   "rests_on": [
+    "wp:lead/p4/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2018, the number of mature greater scaup in the whole world was estimated at 4.9 to 5.2 million.",
+   "key_sha256": "bfb538fd2717af24ae15ed9e454d7cb62387ad253e6748b3c20237e3cc266ef6",
+   "note": "\"Global population estimated […]\": the figure, the hedge and the year match.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Greater scaup often get caught in fishing nets, and every year large numbers drown there.",
+   "key_sha256": "6b74d6ff3977b7e4c08334aded4882b26c528233b225156155c4efa70baeed23",
+   "note": "\"Often become entangled […]\": the hedge is kept.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One April, four greater scaup were reported to have swallowed leopard frogs. The frogs, a kind about 5 centimetres long, were hibernating in a roadside pond until the ducks dredged them out.",
+   "key_sha256": "93ab9b010396105eb78e032fa90b3b16265b7b29887f2d40ff69be0d9b2584e7",
+   "note": "\"A report of […] ... swallowing hibernating leopard frogs (... about 5 centimetres) ... dredged out of […]\". Leaving out Chicago is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Distilleries once pumped used grain out to sea, and huge flocks often came to feed on it in winter, notably in Scotland’s Firth of Forth. Pollution control has ended the supply.",
+   "key_sha256": "ac27608b20921152a1531b6b604a903acf04f92b6789520361b7c710aec0338d",
+   "note": "Matches \"In the past […])\" and \"with modern pollution […]\". The hedges \"often\" and \"notably\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: no lover of good food would think of buying a scaup for the table. Beside ducks that eat grass, the flesh of this mollusc-eating bird is strong, fishy and tough.",
+   "key_sha256": "69400e7d0af2dc2a281ddbac2725e017a87317f1f920e0f85bcb2d963070fba3",
+   "note": "Gould 1873 says \"no epicure, however, would think of purchasing a Scaup for the table\" and \"the flesh of this molluscous-feeding bird being strong, fishy, tough… when compared with that of the delicate grass-eating Pintail, Teal, Widgeon, and Mallard\". The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Scotland and the north of England, “scaup” or “scalp” means a bed of shellfish, a place where these birds typically feed during the winter. The name most likely comes from that word; it could also copy “scaup scaup”, the call the duck makes when mating.",
+   "key_sha256": "78171c8af91c68f8241200d7aebce136f1e7ae2fe09f5d186ecefa4a2de41071",
+   "note": "The grounds give \"most likely comes […]\" and \"could also be […]'\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe people call it just “scaup”. In North America it is informally called “bluebill”.",
+   "key_sha256": "12a2dc0606df7237024d8bb3f8ca51db44a3beaee1f573edc0c0eea680a1d72c",
+   "note": "The grounds give \"just scaup in […]\". \"Informally\" is a fair plainer word for \"colloquially\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Scaup Duck”, a name first found in 1678, and gives the scientific name Fuligula marila.",
+   "key_sha256": "1b3bffd12dba8e9c035f3323f75ca872d10874fbc746b77e818c670df8012f81",
+   "note": "The book's heading is \"FULIGULA MARILA. Scaup Duck.\" (Gould 1873). The 1678 date rests on Wikipedia's \"first attested as […]\", and the line does not credit that date to the book.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "1411addba5fd0883dfa483f1bf0a2f1342125d4ddd8c279c54649386147b3f72",
+   "note": "\"insects\" stands in \"aquatic insects\" and \"seeds\" stands in \"will eat seeds […]\", both Wikipedia sentences. The picture under \"insects\" is a scarab beetle, judged a stand-in for the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Sutherlandshire”, and the map does not draw it: one report of a female with her young, from June 1834, which the book itself thinks may be a mistake.",
+   "key_sha256": "7562fabdfd0292ecd5c5aa4431986585441c2a839aa4016ec8bcb9aa67f4691c",
+   "note": "The book gives \"shot a female attended by her young… in Sutherlandshire, in the month of June 1834\", \"the only instance\", and \"it is just possible that he may have been mistaken as to the young bird\". The line fairly reflects that the book doubts the record.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Lapland”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "51a52aac804ef55bd383642407c2f4fd30ef8c6d9cd756081763c33efd87d514",
+   "note": "Lapland is a region, not a land name of the kind the map fills. The grounds do not list the map's set, so the claim that no area has that name is judged only on what is shown.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Norway to Siberia, China, and Japan”, and the map does not draw it: a span (“from … to …”) that tells how far the range runs, not places named for themselves.",
+   "key_sha256": "eb4e7b4331d5d1af81e0c5ed96443e53d6c69e277fcaca4f885b294764cbb8e6",
+   "note": "The words are \"from Norway to Siberia, China, and Japan\", given as the extent of \"all the countries in the same latitude in the Old World\". That is a span, as the line says.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “as far south as Amoy, in China”, and the map does not draw it: a limit (“as far south as”), and Amoy is one place in China, for which the map’s set has no area.",
+   "key_sha256": "659707ffefa0fb835749d1faaf9d9de028c79c9b9b3f7d01b08be1cda213067c",
+   "note": "\"in the cold season it goes as far south as Amoy, in China\" is indeed a limit. But \"for which the map's set has no area\" can be read as saying the set has no area for China, and the grounds do not show the set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in Algeria and in most of the other provinces of Africa north of the line”, and the map does not draw it: Africa is another continent, and a far land that only this old book names is left plain, by a ruling of 7 Dec 2026.",
+   "key_sha256": "2f5153ebe8b78059020b16c69a270176e32ca8d410b719e22c6ca702469a0160",
+   "note": "The book does name \"in Algeria and in most of the other provinces of Africa north of the line\". But the grounds give neither the map nor the claimed ruling of 7 Dec 2026, so I cannot check that the map leaves it plain or why.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In India it is scarce and, according to Mr. Jerdon, is only found on the northern hills”, and the map does not draw it: scarce there and found only on the northern hills, a small part of the land, so the land is left plain.",
+   "key_sha256": "e297201df1e08dbe21c826ccee5a2b5e398e75caea2f128021e5e657f1902dba",
+   "note": "The book says \"In India it is scarce and, according to Mr. Jerdon, is only found on the northern hills\". The note gives this faithfully as its reason for leaving India plain.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Left plain, though the book names them: Algeria and other parts of Africa (another continent, which no line below names), India (scarce there, and only on the northern hills), Lapland, and Amoy in China. The seas in the second line below are not lands of the map.",
+   "key_sha256": "a925bee3acf9ba4e11986c412d8f0bb7d60e7ec3aed1bf959acbea60cd62ae01",
+   "note": "The map's own description lists Lapland, Amoy in China, Algeria/Africa and India under \"Named in the book, not drawn\". The Wikipedia lines name the Black, Caspian, Yellow and East China Seas, which are not lands. Leaving out Sutherlandshire is an omission, not a fault.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "range5",
+    "habits1",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "nest6",
+    "range5",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Iceland the Scaup breeds freely”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ba72d40d861ca3d77392c75a629834cf6c35e5d2b7c109a4f54e9256a8031525",
+   "note": "\"In Iceland the Scaup breeds freely\" names the area and says it breeds there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “the maritime portion of Britain”. The legend’s word rests on: “strictly a winter visitant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8af09f455d8af400ff1bba1a068911ae7a9a6825abd86323ae1f329af371d00c",
+   "note": "The book says \"the maritime portion of Britain\" and \"strictly a winter visitant\". Britain does not cover Northern Ireland, so filling the whole United Kingdom includes a land the book's words do not cover.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Spain, Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal, San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cf931697bb4984a6a4588e08d6d6495c28374a01ce786ac16c0050f8647a12bf",
+   "note": "\"In the cold season ... it not only occurs at the same period in all parts of Southern Europe\" names the area and says the bird is there in winter.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in Greenland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "656cf2f2a0202b56d4d597303081ece0855c54ddd45396cbc6826bb7205437ea",
+   "note": "\"Professor Reinhardt states that it is also found in Greenland\" names the area and says the bird is found there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabit the whole of the northern regions of America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c0e2b835b16466127dd35d5d843691195aa0c6154baddf7f18d330d79f044fe5",
+   "note": "\"Inhabit the whole of the northern regions of America\" names a part of a continent, not Canada by name or by an older or shorter name of it. The words are a region and direction, not this area.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabit the whole of the northern regions of America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e9bff698a6fb84804977901caef0178d6fe6f2f5a24a88f14d81700200a9361a",
+   "note": "\"The northern regions of America\" here means the north of the continent, set beside Greenland and the arctic circle, not the United States. Filling the whole United States goes beyond the book's words.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2871ae8446344bc76a88945d575766b33804f4bb11455f28769a0ff1d8be59df",
+   "note": "\"Especially abundant in Holland\": Holland is an older, shorter name for the Netherlands, and the book says the bird is found there. The book may mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "21f10e477ccf1d03cac04d831a67415529f6a57f8e867ec70bafe21c8c261ce4",
+   "note": "The book says the bird \"is especially abundant in ... all the fluviatile portions of Austria\", which states it is found there. 'Fluviatile portions' means only part of the land, and in 1873 'Austria' covered more than the modern country; under the rule a part is no fault.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "20e3dea3ac662f6c3fd12ed051470455f316627f5661cdfe6ebcb98811b897c3",
+   "note": "The book says the bird is \"especially abundant in ... all the fluviatile portions of ... Hungary\", which states it is found there. It means only the river parts of a larger 1873 Hungary, and under the rule a part is no fault.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary, Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "476aea8ace154c2d03619f1bacda7e886acaee07b5e62c6213e216ee80d6e9b1",
+   "note": "The book names \"Turkey\" just after \"the southern part of the European continent\", so it may mean European Turkey, the Ottoman Balkans. If so, the words do not clearly cover the modern area, most of which is Anatolia.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f8841894bd14c8711048b87d80a4daa90ceb489f549f4bab9fc7832811dfb8d",
+   "note": "The sentence says \"breeding in ... Scandinavia\" with no hedge. Under the ruling a name holding two areas of the set fills both, Norway and Sweden.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Russia and Siberia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a3ab0d3e96006f820fd029fade13846ef3d8acabe158a40e3fa489f143788d5d",
+   "note": "The sentence says \"breeding in ... northern Russia and Siberia\". This names part of Russia as a breeding place, and the page's rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a18fa8ed5301de557218de5675376330b2646c66f3aa8528cf729643b2f20ae4",
+   "note": "The sentence says \"breeding in ... Alaska\" with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Canada (Canada)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ab7bfa883d1ff30bba4d7a56b664dbe06bee0ca1568cd66db0e01660e90c7eab",
+   "note": "The sentence says \"breeding in ... northern Canada\", which matches the area 'Northern Canada'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Winters”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "75952f061a94baa106a3a9b23b47356dc8b22f7fe592088c2661217ce8a678ea",
+   "note": "The sentence says \"They winter along ... the coast of Japan\". The coast is part of Japan, and the page's rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "71d674f4567dc3bb2775e5d14a6aab6e85475cfa852a44e557e20ab551e56155",
+   "note": "The sentence says the bird is \"still listed as […]\". The decline since the 1980s is not a status, and the sentence gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6582475c04b435e4d15a2d05bda6ca8b63b7b7b6afeb5e23117bf610167a99b4",
+   "note": "The sentence says the bird is \"rated as a […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "deff8c350734874d63678b27f44a3f55c26d01f4e3a852ed10604248b6c82192",
+   "note": "The sentence speaks only of selenium from zebra mussels making females infertile. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Threats/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The diving duck",
+   "key_sha256": "a074571c3b962fc5e486d631d1e041ea9f72a687a172aedcf80d0ba7d47658b8",
+   "note": "The grounds call it \"a mid-sized […]\" and say it dives \"to obtain food\", so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s1",
+    "wp:Feeding/p1/s6",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, of a female:",
+   "key_sha256": "2cdbdfb0140a8d18d891237bb70e584ccca56d6b63638f7435cec8c6a4e06a39",
+   "note": "The ground is Gould's The Birds of Great Britain, 1873, in its \"Female.— … weight 2lbs. 7 oz.\" passage. The year, the kind of source and the sex all match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "070416580f8fd58c30d9ad806b79c959cb6f8ad72c4fd4bc6a655988ebc2d3ed",
+   "note": "\"The adult greater […] … long\": the figure is the length. The label leaves out \"adult\", which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "946fed328a4eb2ad59fa1ccb3db4c6ccac485797b01e1fa7cb778c6294a68051",
+   "note": "\"with a 71 […] … wingspan\": the figure is the wingspan, which \"Its wings, spread\" names correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2c4965e71bbbdac64b3dd50b82553798b2f3f88a812ccd23f713b365fb068d85",
+   "note": "Everything under the title is length, wingspan, weight and plumage drawn from the grounds. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "2fe7271965274c2db33ad0b7e2b53947712e252d925491239adabb79d9809db2",
+   "note": "The ground is Gould, The Birds of Great Britain, vol. 5, 1873, \"lays from five to eight eggs\". The source is a book and the year is right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s call, in Wikipedia’s words",
+   "key_sha256": "93860347397d5419dd7b10ce3f59562ba87024f7425b5cb8f5cb847625f2c5ba",
+   "note": "The block quotes the article's own words, \"Female greater scaup […] raspy \\\"arrr…\\\" call note\". It is the female's call.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1b636941c6b506d81aeb79038a8c149250623eb8fdb5f055907060ce786e5d91",
+   "note": "Under the title stand courtship, the drake's whistle and the female's call, the drake leaving to moult, and flight speed. All are behaviour or voice from the grounds.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p2/s3",
+    "wp:Human_interactions/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "false",
+   "line": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. Southern Europe is one area of the map’s set; in that set it takes in the Canary Islands, Madeira and the Azores, which the book does not name. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "e6a49e7c3d1373f0965ea459d6fa3a41c0289f6c178b5c9e323c9a8dc0b60627",
+   "note": "The grounds support whole areas being filled for 'the maritime portion of Britain' and 'fluviatile portions of Austria, Hungary', and the 'Named in the book, not drawn' list. Nothing in the grounds says what the map's 'Southern Europe' area takes in, so the Canary Islands, Madeira and the Azores are the line's own addition.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the whole of the northern regions of America, as well as all the countries in the same latitude in the Old World, from Norway to Siberia, China, and Japan”, and the map does not draw it: parts of two continents told by a direction and a latitude, and the two ends of a span (“from … to …”): not lands named for themselves, and no area of the map’s set has such a name.",
+   "key_sha256": "cdd974a1d09cf75d920e3bac2f5a782f9c1bff8d2c85b2e3e55b1d9de141ec1e",
+   "note": "The words 'the whole of the northern regions of America' are a direction, and 'all the countries in the same latitude in the Old World, from Norway to Siberia…' is a latitude band with a 'from … to' span. The note's reading that these are not lands named for themselves holds, though Norway and Japan stand inside the phrase as ends or members of the span.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “as far south as Amoy, in China”, and the map does not draw it: a limit (“as far south as”), not a place named for itself.",
+   "key_sha256": "4d042a5380107dda74b77efefa24db521cc06e4ee0add87dcf93488ed7b11764",
+   "note": "The book's words are 'goes as far south as Amoy, in China', which is a limit as the note says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “in Algeria and in most of the other provinces of Africa north of the line”, and the map does not draw it: Africa is another continent from the rest of this map, and the page does not fill so far a land on an old book’s word alone.",
+   "key_sha256": "d77bcc0fc4fd1f4c7a5e51378c155db03c7caac06e441b07437d6b1d3e4b0cd5",
+   "note": "The book does say the bird occurs 'in Algeria and in most of the other provinces of Africa north of the line'. The reason given for not filling it ('another continent', 'does not fill so far a land on an old book's word alone') rests on a rule that the grounds do not show; the stated rule for a book says nothing of continents.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Turkey”, and the map does not draw it: named with Austria and Hungary, after “the southern part of the European continent”: the book may mean the Turkey in Europe of its day, which is not the land the map has under that name.",
+   "key_sha256": "96cc4f114ddb586d24832d53352e55ab18350aabb0de8bcd6c77d5c33964a362",
+   "note": "Turkey is named in 'Austria, Hungary, Turkey, &c.' after 'the southern part of the European continent'. The note hedges with 'may mean', which the context fairly supports.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Left plain, though the book names them: Algeria and other parts of Africa (another continent, which no line below names) and India (scarce there, and only on the northern hills). The second line below names coasts and seas, not lands of the map; for its sentence only Japan is filled.",
+   "key_sha256": "289121e01a89e98b482652e60c5eb775fdd84cdd151564bc8c90d80dbfbc1e28",
+   "note": "The book is of 1873, and the lands marked 'Wikipedia' match the legend. India is 'scarce' and 'only found on the northern hills', and no line below names Africa. The wintering sentence names coasts and seas ('Caspian Sea, the […]…'), of which only Japan is filled.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "range5",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “the maritime portion of Britain”. The legend’s word rests on: “strictly a winter visitant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c6e9c7b22204f9c8d229fc7c545d93170c167705d408d778243d9cf63e72e096",
+   "note": "Britain includes England. The book says the bird spreads 'over the maritime portion of Britain' and is 'with us … strictly a winter visitant', which carries Winters. The book means only the coasts, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “the maritime portion of Britain”. The legend’s word rests on: “strictly a winter visitant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "03c77888acba262b7f3ed2e20d7e5878ff08c56ffbff429db7823eff6a427e6c",
+   "note": "Britain includes Scotland, and 'strictly a winter visitant' carries Winters. The single doubtful June record in Sutherlandshire is set aside by the book itself. Only the coasts are meant, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “the maritime portion of Britain”. The legend’s word rests on: “strictly a winter visitant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce4a9595fdbeab5a16fe9863937e793f04f30972f0de9cf92a6dfb784a282b24",
+   "note": "Britain includes Wales, and 'maritime portion of Britain' with 'strictly a winter visitant' carries Winters. Only the coasts are meant, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "af7c86a1ba2c3a8bc32cc0fb636c2237891870d7e683f652404e197ed5dab13f",
+   "note": "'Holland' is an older or shorter name for the Netherlands, and 'especially abundant in Holland' says the bird is found there, which carries Lives. Holland is strictly only part of the land, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fbd42fc0e56bfd25c979e936ac4b834d5b5dd180f1b7dc7cc3eccdb2bc3f4ca8",
+   "note": "Gould says the Scaup \"is especially abundant ... in all the fluviatile portions of Austria\", so the book places the bird there and \"Lives\" (found there) fits. In 1873 \"Austria\" covered more than the present country and the book means only its river parts; under the rule that is no fault.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “especially abundant in Holland and in all the fluviatile portions of Austria, Hungary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ee4b9c62226ea32ec29ae94c1e65c6094dd3c90d2b5f31c3b4d45a3ee0e1db2",
+   "note": "The same words, \"in all the fluviatile portions of Austria, Hungary\", say the bird is abundant in Hungary, which carries \"Lives\". The 1873 Kingdom of Hungary was larger than the map's area and only its river parts are meant; under the rule that is no fault.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. For “Southern Europe” fifteen lands are filled, five of them (Spain, Portugal, Italy, Bosnia, Serbia) as their main parts only. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "d8f05e3da6dac8c0240bf23950856d9e5f060d2782c7bf7a37841b078b62763e",
+   "note": "The map lists England, Scotland and Wales for \"the maritime portion of Britain\", and Austria and Hungary for \"all the fluviatile portions of Austria, Hungary\". Fifteen lands stand under \"in all parts of Southern Europe\", with Bosnia, Spain, Italy, Portugal and Serbia as \"(main part)\", and a \"Named in the book, not drawn\" list exists.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “in Algeria and in most of the other provinces of Africa north of the line”, and the map does not draw it: the words sweep over a great part of a continent, for which the map’s set has no area; Algeria, the one land named in them, lies in that other continent and is left plain with the rest.",
+   "key_sha256": "79d23bd63d87a6797860ee6ef7b718ca6027b8c2cc8fea346f45ac05201038e6",
+   "note": "The book does name \"in Algeria and in most of the other provinces of Africa north of the line\", and the map leaves Algeria unfilled. But the grounds do not give the map's set, so the claim that the set has no area for these words, and the reason Algeria is left plain, cannot be checked.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Left plain, though the book names them: Algeria and other parts of Africa (another continent, which no line below names) and India (scarce there, and only on the northern hills). The second line below names coasts and seas, not lands of the map; for its sentence only Japan is filled.",
+   "key_sha256": "8dfe6a20ee89fe2784f140049168ffbb78dc6fe67e455d847df08d715599b564",
+   "note": "The book (1873) names Algeria/Africa and India (\"scarce and ... only found on the northern hills\"), and the map leaves them plain. The winter sentence names coasts and seas, with only \"the coast of Japan\" filled as Japan; leaving out other unfilled places such as Turkey and China is no fault.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "range5",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Albania” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4e26f81c69e5b455577b282f2efa4314e19e20b1eefba32527d0058e76336819",
+   "note": "\"In all parts of Southern Europe\" is a broad region, not the name of Albania or an older or shorter name for it. The book's words do not name this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Andorra” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "61cb96d68010be8ebb4a9f3527a217f85402f8ab7a5453b420775dd5ab57906e",
+   "note": "\"In all parts of Southern Europe\" does not name Andorra by its name or an older or shorter one. The book's words do not carry this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Bosnia and Herzegovina (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30df8b071c1bacc2c8d5c1e9a9dca573875ffa7d3da2da95e9088e332f5f6f49",
+   "note": "\"In all parts of Southern Europe\" does not name Bosnia and Herzegovina. A regional sweep is not the area's name under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d43b24618649d0f97b938f2a311e7097526c3524cfe0a53064e7738e22a48fca",
+   "note": "\"In all parts of Southern Europe\" does not name Spain. The book's words hold no name of this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "febdf5ad370ea59d5b9c6d1ceeece58422c124e1ad2cca8418a5b0837faa5690",
+   "note": "\"In all parts of Southern Europe\" does not name Greece. The rule needs the area's name or an older or shorter name of the same land.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Croatia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5e253fcf90c385f280c5cca1c0a939262ee5561c2f268145ae4fdde9c6a1f46e",
+   "note": "\"In all parts of Southern Europe\" does not name Croatia. The book's words do not name this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bccd2a92f34c4081903333d9046a1b1faf733d855e3c7acef331ba06f10ccdaf",
+   "note": "\"In all parts of Southern Europe\" does not name Italy. A region is not the name of the area under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “North Macedonia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "313a3d4eac963d492467daf0d81df7f8927231ac0be9ccdf35464dbc4607454c",
+   "note": "The book says only \"in all parts of Southern Europe\". That is a broad region, not the name of North Macedonia or an older or shorter name for it, so the words do not name this area as the rule requires.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Malta” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8056e7c7e453926e31e7bb59c428c690e0efa60f2ed0afbb99896b7016729c0",
+   "note": "\"In all parts of Southern Europe\" names a region, not Malta. The book does not name this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Montenegro” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "21eebc95962f204fc2866d80ce73f263deeca0b197e6303e389e101406e6b612",
+   "note": "\"In all parts of Southern Europe\" does not name Montenegro by any name. A region word does not carry the fill of a single country.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d733193566fb6afb98b99c6448bcb134253a9de54ea42dabfc49f700060d32ad",
+   "note": "\"In all parts of Southern Europe\" does not name Portugal. The book's winter-season wording fits \"Winters\", but the area itself is not named.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “San Marino” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e432ce1203138c5e8f6a9c446ad6296ef7f46e070670b3bdea27b6c01db3f7eb",
+   "note": "\"In all parts of Southern Europe\" does not name San Marino. The book does not name this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Serbia (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8d1cde3d637d7f3191185915549015673e4aac090e887be605c92c797ba2db6",
+   "note": "\"In all parts of Southern Europe\" does not name Serbia. It is also unclear whether the book's region would hold Serbia at all.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Slovenia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9fd0a7cb855a72666839f9d6e33badb15973e4be71641e3106c6f6db179a057f",
+   "note": "\"In all parts of Southern Europe\" does not name Slovenia. Whether Slovenia counts as Southern Europe is itself unclear from the words.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-19",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “Vatican City” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in all parts of Southern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "77d128e24f7ca9b3b56194ceaeefacce55ad12b3c771421f3a1786a2a62f37cd",
+   "note": "\"In all parts of Southern Europe\" does not name Vatican City. The book does not name this area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. Southern Europe is filled as one area of the map’s set. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "a6b6a19a65fe3dfaadf75908abee64494266423ee65cebe68fa83776810f9908",
+   "note": "The book's words are \"the maritime portion of Britain\" and \"all the fluviatile portions of Austria, Hungary\", and the map fills England, Scotland, Wales, Austria and Hungary whole. \"In all parts of Southern Europe\" is filled as Southern Europe, and the map lists \"Named in the book, not drawn\"; the grounds do not show that this list is headed \"About this map\", though its content matches.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “in Algeria and in most of the other provinces of Africa north of the line”, and the map does not draw it: these are lands of Africa, another continent than the Southern Europe named just before them; the map leaves that whole continent plain.",
+   "key_sha256": "f915fa4c48aa2761868651da3187b25a913b56ca6ecd94d4b7d48501f58568f5",
+   "note": "The sentence names \"Southern Europe\" and then \"Algeria and in most of the other provinces of Africa north of the line\", so these are African lands. The map as described in the 'which' item's grounds fills no African area and lists this phrase under \"Named in the book, not drawn\"; this item's own grounds do not show the map.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "false",
+   "line": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. Southern Europe is filled as one area of the map’s set, with Spain and Portugal whole: their islands in the Atlantic (the Canaries, Madeira, the Azores) are filled too, though the book does not name them. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "f21f68c4b08b488cfcd5b701f0e84c51fb1041b9f1fe819697d58a8979970714",
+   "note": "The grounds show only that the map fills 'Southern Europe' as one area. Nothing in them says that area holds Spain and Portugal whole, or the Canaries, Madeira and the Azores, so that part of the line adds what the grounds do not say. The rest is carried: England, Scotland and Wales for 'the maritime portion of Britain', Austria and Hungary for 'all the fluviatile portions', and the 'Named in the book, not drawn' list.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "618c018274dd985f762294435d81d644cb4cf6a718b20aa0aa74c5add940d291",
+   "note": "The legend fills England, Scotland and Wales for \"the maritime portion of Britain\", and Austria and Hungary for \"all the fluviatile portions of Austria, Hungary\". Both are whole lands for less than the whole. The map's \"Named in the book, not drawn\" list matches the claim about \"About this map\".",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “in all parts of Southern Europe”, and the map does not draw it: a region named as a whole; the book names no single land of it here.",
+   "key_sha256": "46002245b91665a1bdcaf9aaed34c2068b70f28c680d8989e8ccec961918f24a",
+   "note": "The sentence says \"it not only occurs at the same period in all parts of Southern Europe\". The only other places it names are Amoy in China and Algeria and Africa, so no single land of Southern Europe is named there.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Left plain, though the book names them: Southern Europe as a whole, Algeria and other parts of Africa (another continent, which no line below names), and India (scarce there, and only on the northern hills). The second line below names coasts and seas, not lands of the map; for its sentence only Japan is filled.",
+   "key_sha256": "b32a0abdc384e1613e388caa47918773d4ea76e57aa492a71e9c1b1009f1bd5c",
+   "note": "The book is dated 1873 and the legend marks the Wikipedia-sourced places. Southern Europe, Algeria and Africa, and India (\"scarce... only found on the northern hills\") are among the places named but not drawn. The wintering line names coasts and seas, and of its lands only Japan is filled.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "67f5e263f03826ddb123de5a56a80319109c386899f0dadcfd1d207179b5c261",
+   "note": "The legend fills England, Scotland and Wales for \"the maritime portion of Britain\", and Austria and Hungary for \"all the fluviatile portions of Austria, Hungary\". The map lists \"Named in the book, not drawn\", which matches \"About this map\".",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Left plain, though the book names them: Southern Europe as a whole, Algeria and other parts of Africa (another continent, which no line below names), and India (scarce there, and only on the northern hills). The second line below names coasts and seas, not lands of the map; for its sentence only Japan is filled.",
+   "key_sha256": "0d8fc1987d28a15319efd1c3f924c30b72e7e73b9f4e213644a942133e045ad3",
+   "note": "The book names \"all parts of Southern Europe\", \"Algeria and … Africa north of the line\" and \"In India it is scarce … only found on the northern hills\", and none is in the map's fills. The wintering sentence names coasts and seas, and only Japan is filled for it. The note's short list leaves out other unfilled names such as Turkey and Amoy, which is an omission and no fault.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "607",
+   "verdict": "true",
+   "line": "On the map the areas “Russia (in Europe)” and “Russia (in Asia)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Russia and Siberia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6f8936eb6998ad3e4fba6e2d69189d522e8d35a403eb9244a02f45f71697dae8",
+   "note": "\"spends the summer […] … northern Russia and Siberia\" names a part of Russia in Europe and Siberia, a part of Russia in Asia. The stated clause lets a part fill the whole land, under \"Breeds\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "608",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Left plain, though the book names them: Southern Europe as a whole, Algeria and other parts of Africa (another continent, which no line below names), and India (scarce there, and only on the northern hills). Russia is filled in Europe and in Asia for the article’s “northern Russia and Siberia”, and all Japan for its coast. The other winter places of the second line below are coasts and seas, not lands of the map.",
+   "key_sha256": "44ecb025761c2ebb7743cd128a4347b7130fa17a8bca9e9598416b62bac4c66f",
+   "note": "The note's claims hold: Gould 1873 is the right source, Russia is filled for \"northern Russia and Siberia\", Japan for \"the coast of Japan\", and Southern Europe, Algeria/Africa and India are named in the book but left plain. But its list of lands left plain reads as complete while the map also leaves plain Turkey (\"especially abundant in … Turkey\") and China (\"as far south as Amoy, in China\"), and its India line drops the source's \"according to Mr. Jerdon\".",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "609",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Among the places the book names and the map leaves plain are Southern Europe as a whole, Algeria and other parts of Africa (another continent, which no line below names) and India (scarce there and, by a Mr. Jerdon’s report, only on the northern hills). Russia is filled in Europe and in Asia for the article’s “northern Russia and Siberia”, and all Japan for its coast. The other winter places of the second line below are coasts and seas, not lands of the map.",
+   "key_sha256": "10e5b4916c03cf159be5f96dbd39efeb8f4e95025f09c1bff8ce6c4ba7e54c0a",
+   "note": "The map's list bears out each claim. Southern Europe, Algeria/Africa and India (\"scarce… according to Mr. Jerdon… only on the northern hills\") are under \"Named in the book, not drawn\", and no line on the page names Africa. Russia (in Europe and in Asia) is filled for \"northern Russia and Siberia\" and Japan is filled for \"the coast of Japan\". The remaining winter places (coasts of North America and north-west Europe, the Black and Caspian Seas) are coasts and seas, not whole lands.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aythya marila",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Among the places the book names and the map leaves plain are Southern Europe as a whole, Algeria and other parts of Africa (another continent, which no line below names) and India (scarce there and, by a Mr. Jerdon’s report, only on the northern hills). Russia is filled in Europe and in Asia for the article’s “northern Russia and Siberia”, and all Japan for its coast. Canada is filled in its north only and the United States in Alaska only, the parts the article names. The other winter places of the second line below are coasts and seas, not lands of the map.",
+   "key_sha256": "769439e5dbc3a2a0b665e5a6ca76d2338267c9aebfbc5f49b1aec86f55538950",
+   "note": "The map list bears out each claim: Southern Europe, Algeria/Africa and India are 'named in the book, not drawn'; Russia (in Europe and in Asia) and Japan are filled; Canada is filled in its north only and the United States in Alaska only. The India wording ('scarce… according to Mr. Jerdon… only found on the northern hills') matches the book. The remaining winter places of the second line ('coasts of North America… north-west Europe, the Black and Caspian Seas') are coasts and seas, as the note says.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "habits1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range5",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  }
+ ]
+}

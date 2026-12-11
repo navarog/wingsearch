@@ -1,0 +1,26 @@
+{
+ "bird": "Aegithalos caudatus",
+ "files": {
+  "sections/wikipedia/Long-tailed_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Long-tailed_tit",
+   "fetched": "2026-12-07T12:48:53Z",
+   "bytes": 311766,
+   "sha256": "20f3138cf36ec09de7a483e78460ee75ace64df768f82c8919f8178d8ba0572b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q170831.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q170831.json",
+   "fetched": "2026-12-05T02:54:55Z",
+   "bytes": 194516,
+   "sha256": "ee015d2c274fc09a0d9b396d2e6e72a31da84c5f1b157a1863882f65a7f3f21d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q170831.html": {
+   "url": "https://www.wikidata.org/wiki/Q170831",
+   "fetched": "2026-12-07T12:49:14Z",
+   "bytes": 671404,
+   "sha256": "c628b1f2357fa205dbfa02c6d1fc8fabbb1cfd712fb1ea9a028280411810d345",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,1483 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Prunella modularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a dunnock’s nest it is common to see three grown birds bring food to the chicks: one female and two males.",
+   "key_sha256": "0c49e5264084b551fa21ab9e671222c591bec002b2f7c750a996e304962b2852",
+   "note": "The grounds say \"two males and […]\"; the line keeps this. It leaves out the reason (care in proportion to mating success), which is allowed.",
+   "rests_on": [
+    "wp:Mating_systems/p1/s7"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female often breeds with two males at once, or with more. Among birds that is quite rare.",
+   "key_sha256": "d746ba42bfc54e66dfd06adfe5771c9af412df74c8ca9de3660dd0e2e5a0ef1f",
+   "note": "The grounds say \"Females are often […]\"; the line keeps \"often\" and \"quite rare\".",
+   "rests_on": [
+    "wp:Mating_systems/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks that hatch together in a nest are often the young of different fathers. DNA tests have shown it.",
+   "key_sha256": "71591d5fb3e42c85fefb24828760f4e2878761340fbb98f636317fe63a06b38d",
+   "note": "The grounds say \"DNA fingerprinting has […]\"; the line keeps \"often\" and leaves out the condition about monopolising the female, which is allowed.",
+   "rests_on": [
+    "wp:Mating_systems/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a pair, male and female care for the young at about the same rate. In a trio, the female and the top male do more for the chicks than the second male does.",
+   "key_sha256": "23209468ef48d309ff101d72786c6b40862635f210131b6b9f8b4449174b377e",
+   "note": "The grounds say \"in pairs... invest parental care […]\" and \"in trios, the […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Parental_care_and_provisioning/p1/s2",
+    "wp:Parental_care_and_provisioning/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 13–14.5 cm",
+   "key_sha256": "8fc06d61c16595eb289f8c90e51c90e2d56c09b39dc83294eb015ca7fc4b39fa",
+   "note": "The grounds say \"typically measures 13 […]... in length\"; the figure, the unit and the hedge (\"usually\" for \"typically\") match, and it is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about as big as a robin. Its back is brown with blackish streaks, its underside brownish, and its bill fine and pointed.",
+   "key_sha256": "5ea11b01a03e7585c3adc3959d4644b3e98f0e4368620d4247b720b22455a048",
+   "note": "The grounds say \"robin-sized\", \"brown back streaked blackish\", \"brownish underneath\" and \"fine pointed bill\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks somewhat like a small house sparrow. Like the sparrow, it is drab, and that plain look may be a camouflage that evolved to save it from being hunted.",
+   "key_sha256": "8b8dad505fa34d5665a2e5804a68a8dc2516d28d7403289851bee3fc8c0949c7",
+   "note": "The grounds say \"somewhat resembling a […]\" and \"Like that species... drab appearance which […]\"; the line keeps \"somewhat\" and \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s head is dull grey, and male and female are coloured alike. Young birds have browner heads, looser and fluffier feathers, and streaks that show more all over.",
+   "key_sha256": "e1134302e72885efd45040c4c515bb20e001acfd3a09851887b902d41be6eb91",
+   "note": "The grounds say \"Adults have a […], both sexes similarly coloured; juveniles browner on the […], more obviously streaked overall\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists its food: spiders, small beetles and other insects, worms and seeds. In severe weather it adds any crumbs and sweepings it can get near houses.",
+   "key_sha256": "168cd079eabe57c93c4c12c2e1a91ccb5426b2116abbb2b531b3152ce798c10e",
+   "note": "The grounds are from Saunders' 1899 Manual: \"spiders, small beetles and other insects, worms, seeds, and, in severe weather, any crumbs and sweepings obtainable in the neighbourhood of habitations\". The book, the year and the food list all match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It usually feeds on the ground. Often it seeks out detritivores, small creatures that eat dead and rotting matter; it will take seeds too, above all in winter.",
+   "key_sha256": "0bff09662d41523ae51cf9204c5e482735af0898a79ec046b0e3f594128204cb",
+   "note": "The grounds say \"typically feed on […]\". The gloss \"small creatures that eat dead and rotting matter\" adds \"small\" and an explanation the grounds do not give.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "51ef211bf620e8f6ca62ea28587932ffa1547a03195bfd83bd5eb04a23113413",
+   "note": "\"adults typically lay […]\" eggs; \"usually 3–5 eggs\" keeps the number, the span and the hedge.",
+   "rests_on": [
+    "wp:Nest/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built low down, in a bush or in a conifer. It is mostly twigs and moss, with a lining of something soft: wool, say, or feathers.",
+   "key_sha256": "bb60d78089b72e49606a73a0a498a7969b12e1c07b08fa93ac994582c419cd00",
+   "note": "\"predominantly from twigs […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Nest/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds the nest seldom far from the ground: generally in hedge-rows and tangled bushes or among heaps of dry sticks, less often in ivy. Roots and green moss go into it, the book says, with a lining of hair and wool.",
+   "key_sha256": "b422680a8cd39119384b738698453ac3e419ba5b1d6e8d69aa01d87e4fb2f5e6",
+   "note": "Saunders 1899: \"seldom placed far from the ground… generally in hedge-rows and in tangled bushes, or among heaps of dry sticks; less frequently in ivy\" and \"Roots and green moss, with hair and wool for the lining.\"",
+   "rests_on": [
+    "nest3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are blue and have no spots.",
+   "key_sha256": "ae59a23726dbe5c0a206c38640fe7fd98366ca43b81a9bf7db7eccdd6b3a5c06",
+   "note": "\"unspotted blue eggs\".",
+   "rests_on": [
+    "wp:Nest/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dunnocks flick their wings again and again, most of all in quarrels over territory or when they compete for mates. No other small brown bird of about that size in Europe does so.",
+   "key_sha256": "15d18e21e5ce616cadecf79328a8db577abec8ac5f5f2522bf3c757d902bfcba",
+   "note": "\"Unlike any similar […]\" is matched, and \"especially\" is kept as \"most of all\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The habit gave rise to an old nickname, “shufflewing”. An 1899 book writes it “Shuffle-wing” and says the name comes from the bird’s peculiar action.",
+   "key_sha256": "62e45d375344db7dc795b7ffcf9bf164514941e3ac6b7509817a3c8eb2f22344",
+   "note": "\"This gave rise […]'\" and Saunders 1899: \"'Shuffle-wing' (the last from its peculiar action)\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dunnocks hold territories, and may fight other birds that come too near their nests. Males sometimes share one territory under a strict order of rank. The top males tend to be the older birds, and birds in their first year usually rank below them.",
+   "key_sha256": "1bcdd05de314dfff2bb566cab3d0f536efb55d8a732c4fafe7eb80dbbbb748ea",
+   "note": "\"may engage in […]\" and \"older birds tend […]\" are matched with their hedges kept.",
+   "rests_on": [
+    "wp:Territoriality/p1/s1",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call is a shrill “tseep”, kept up for a long time, with a short, weak trill. The call gives the bird away; otherwise it is easy to overlook.",
+   "key_sha256": "51b02bece1786b7345533f11e772332f69227f96825be714f7a230bc71c40ffc",
+   "note": "\"shrill, persistent tseep […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a quick, sweet warble with a thin, tinkling sound. An 1899 book on British birds says the short song begins “even in our islands” as early as February, and may be heard all through the winter in the south of Europe.",
+   "key_sha256": "b27f2d8820817953068964299e938e22ea1bdf9126e17c19cf224b9b7ee5f248",
+   "note": "\"rapid, thin and […]\" and Saunders 1899: \"commenced, even in our islands, as early as February, and in the south of Europe it may be heard all through the winter\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. This page’s rule for such words is a ruling of 7 Dec 2026 for its maps: Europe is filled whole, the Faroe Islands with it, and the lines under the map say so. That is more land than the book means",
+   "key_sha256": "3206571401892d623af9c5bd5316754b20b1e47c0f297eb6c05e16a10a704e75",
+   "note": "The book does say \"Throughout Europe, south of the Baltic… down to the northern districts of Spain\", which supports \"more land than the book means\". The grounds do not show the claimed ruling of 7 Dec 2026, filling Europe whole with the Faroe Islands, nor the lines under the map, so this cannot be checked. The line also appears cut off at the end.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book has the bird there in summer south of the Baltic and down to the north of Spain, and in southern Spain as a winter visitor. The United Kingdom and Ireland are filled for “the British Islands”, the Shetlands and the bleakest of the Outer Hebrides with them, where the book says the bird is missing. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "d87eccdd1e202b12a5f094d2980fcce7cdfe5a973d6a1d743638acef68ca33ff",
+   "note": "The book's p. 94 sentence begins \"In the latter country … it is a winter-visitor\". The preceding sentence names Spain, then Portugal, then Southern Spain, so it is unclear whether \"the latter country\" means Spain; the line's \"in southern Spain as a winter visitor\" rests on that reading. The rest matches the grounds: the summer range south of the Baltic down to northern Spain, the UK and Ireland filled for \"the British Islands\" with the Shetlands and bleakest Outer Hebrides as exceptions, and the list of places named but not drawn.",
+   "rests_on": [
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dunnock is found all through temperate Europe and on into the Asian part of Russia. Its range also reaches into south-west Asia, including the Caucasus, northern Iran and Lebanon.",
+   "key_sha256": "ba3e97d2abff21e02f1587af996577576a6423f94553bb9dc31c15e47cafeb74",
+   "note": "The grounds say \"found throughout temperate […]\" and \"much of Europe […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People brought dunnocks to New Zealand on purpose in the 1800s. Today they are common there and spread widely over the country, and they live on some of its offshore islands too.",
+   "key_sha256": "eda3e884f1b9ac12b639bfb2e905e0088381d517f83df0fa3a90ebaa95c13058",
+   "note": "The grounds say \"intentionally introduced into […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it resident and generally distributed in the British Islands. From the greater part of its northern lands, Norway among them, the book has it move south in autumn, and along the northern shores of the Mediterranean it makes it a winter visitor.",
+   "key_sha256": "8bb5051db8a05a9b70746b6bbeb516ae1942a0c62f93bebb0782723580adab38",
+   "note": "The 1899 book says \"resident and generally distributed throughout the British Islands\". After naming Norway it says \"from the greater part of these northern regions it migrates southwards in autumn\", and it calls the bird a winter-visitor \"along the northern shores of the Mediterranean\".",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its favourite places are woods, shrubs, gardens and hedgerows. No other bird of the accentor family is as widespread, and it is the only one found commonly in temperate lowlands: the others live in uplands or, the Siberian accentor, in subarctic lowlands.",
+   "key_sha256": "30d9b03bcc647c0373622103796ed40f237143abc9ae42684dabb0c3e019506e",
+   "note": "The grounds say \"Favoured habitats include […]\" and \"the most widespread […]\". They also say \"the only accentor […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book found the bird generally distributed in the British Islands. In the Orkneys, it says, it had bred since 1887 and was increasing.",
+   "key_sha256": "decaef40d0fd31a533793cd1f757f6aeb9bbf19b18fe028852f8be0f20291655",
+   "note": "The 1899 book says \"generally distributed throughout the British Islands\" and \"in the Orkneys it has bred since 1887, and is increasing\". Leaving out the exceptions is an allowed omission.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of an old and popular belief, alluded to by Chaucer and, long after, by Shakespeare: that the cuckoo usually picks this bird to bring up its young. The book doubts whether the nests of the Meadow-Pipit and the Pied Wagtail are not greater favourites.",
+   "key_sha256": "c9d9e29fe938083ebedfe3f477eb9a125d732cc0acf53657b9b844cec7ce8d05",
+   "note": "The 1899 book says \"An old and popular belief, alluded to by Chaucer, and, long after, by Shakespeare … usually selected by the Cuckoo as a foster-parent\". It adds \"it may be doubted whether the nests of the Meadow-Pipit and Pied Wagtail are not greater favourites\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a male dunnock, being the boss brings no more chicks. Where males live as a group, fatherhood is usually shared equally among them.",
+   "key_sha256": "0aee4b3c01b0e247a68b0986c7f03278a3718e7d978fa285f19218750dc0639f",
+   "note": "The grounds say \"social dominance is […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Territoriality/p1/s3",
+    "wp:Territoriality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that Chaucer called this bird “Haysogge”, and that in Surrey it was known to that day as “Isaac”.",
+   "key_sha256": "6e0e85c867a0c72c6b816d3c2a26716935d86f8ef1467701822811e07ef0aa23",
+   "note": "The 1899 book says \"Chaucer called it ‘Haysogge,’ and to this day it is known in Surrey as ‘Isaac’\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Dunnock” is made of the English word “dun”, which means dingy brown or dark-coloured, and “ock”, a diminutive: a form for something little. The name first meant “little brown bird”.",
+   "key_sha256": "eccc1272aa318f2bdfeec6233694c5760658f9cece0edc7060480ef97534532a",
+   "note": "The grounds say \"from the English […]\")\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Accentor”, the name of its family, is Latin of after the classical age. It is a word for someone who sings together with another person.",
+   "key_sha256": "9c3eef6062cf11c0787d752632122115e1100d5664a5fda1f0cce5469075a041",
+   "note": "The grounds say \"accentor\" is \"from […]\" and speak of \"the accentor family\"; the line keeps both.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "English names it once had, largely out of use now: titling, hedge warbler, hedge sparrow and hedge accentor.",
+   "key_sha256": "6bb1614e63fd4f7131dc992e03db70bf3d475fbff07bce1219b649d108e17beb",
+   "note": "The grounds list \"Other, largely archaic […]\". \"Largely out of use now\" keeps the hedge \"largely\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Hedge-Sparrow” and calls the bird Accentor modularis.",
+   "key_sha256": "c29f82a7c6a8235f5ddeee1c0a516c2bfea7aad77af151f4003b119d11cbc381",
+   "note": "The 1899 Saunders passage is headed \"THE HEDGE-SPARROW. Accéntor moduláris (Linnæus).\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it is known by a variety of names, such as “Dunnock”, “Dykie”, “Smokie” and “Shuffle-wing”. Some well-meaning writers, it adds, name it the Hedge-Accentor, to show that it is no relative of the House-Sparrow.",
+   "key_sha256": "1ef6da96bec16600a0b1a733c31d5d9a313d695da45ae93c02d8a7f41ceb160e",
+   "note": "Saunders 1899 says \"known by a variety of names, such as ‘Dunnock,’ ‘Dykie,’ ‘Smokie,’ and ‘Shuffle-wing’\" and that \"some well-meaning writers name it the Hedge-Accentor, to show that it is no relative of the … House-Sparrow\". Leaving out \"obnoxious\" is no fault.",
+   "rests_on": [
+    "name1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described the dunnock in 1758 and named it Motacilla modularis. “Modularis” is Latin for “modulating” or “singing”.",
+   "key_sha256": "4691e0c77c3510ff158352547613fe34fb548631a3e798a5961b41e9493f7426",
+   "note": "The grounds say \"described by the […]\", and \"Latin modularis \\\"modulating […]\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Dunnock”, the revision of 18 November 2026: no sentence gives one, nor any list, table or caption. Wikidata, item Q26698, as it stood on 20 November 2026: no mass. Saunders, 1899, pp. 93–94: none.",
+   "key_sha256": "c0c0f38b351a5ca93249ab38193b90cc799475d2d244b17c127f758e6a3f5162",
+   "note": "No sentence, list, table, caption or box row of the article gives a weight; the article gives only length (13–14.5 cm). Wikidata has no P2067 mass, though the tool reads that property, and none of the Saunders passages (pp. 93–94) gives a weight."
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "61994a04046c8c2acfd4c9df1c9470e74de17eed81b7a963cc2627108387d65e",
+   "note": "The picture under \"insects\" is a beetle held as a stand-in, and Saunders's food passage names \"small beetles and other insects, worms, seeds\", so both words, \"insects\" and \"seeds\", are the book's.",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the bleakest of the Outer Hebrides and the Shetlands, for in the Orkneys it has bred since 1887”, and the map does not draw it: the map’s set has no area for any of these island groups; the first two are the book’s exceptions, where the bird is missing.",
+   "key_sha256": "6096b50acf048018433775d34ca75f49bd635bcf94131b2bf6e4e2f7ec7a772a",
+   "note": "The book does make \"the bleakest of the Outer Hebrides and the Shetlands\" the exceptions and says the bird has bred in the Orkneys since 1887. But the claim that \"the map's set has no area for any of these island groups\" cannot be checked, because the set's names are not among the grounds. The bird is missing only from the bleakest of the Outer Hebrides, not from all of them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains; but from the greater part of these northern regions it migrates southwards in autumn; large numbers passing by Heligoland”, and the map does not draw it: “eastward … up to” gives a direction and a limit, a line of latitude in a range of mountains; by Heligoland the birds only pass, and the map’s set has no area of that name.",
+   "key_sha256": "003fc88465baf522a956bc2362b0b2592a28e895a775ccf0b4cf7fa89e3369c3",
+   "note": "The reading is right: \"eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains\" is a direction and a limit, and the birds are only \"passing by Heligoland\". But that the map's set has no area of that name cannot be checked from the grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “down to the northern districts of Spain, and Mr. Tait found it nesting in the valley of the Douro, in Portugal; but in Southern Spain its familiar eggs have not yet been seen”, and the map does not draw it: “down to” marks a limit of the summer lands; Portugal is named for one valley only; of Southern Spain the book says that no eggs had been seen. Neither land is marked apart from the Europe that is filled.",
+   "key_sha256": "f82be31ca9cc23666c88965700d9b3c1d5c455afe74a32fabcb099937e9a561e",
+   "note": "The reading of \"down to the northern districts of Spain\", \"nesting in the valley of the Douro, in Portugal\" and \"in Southern Spain its familiar eggs have not yet been seen\" fits the book. But \"the Europe that is filled\" and how the map marks these lands are not shown by the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria”, and the map does not draw it: a coast and islands without a name, for which the map’s set has no area. Algeria, to which the book has the bird wandering in winter, lies in Africa, and only the old book names it: by a ruling of 7 Dec 2026 for this site’s maps such a far land is not filled.",
+   "key_sha256": "f8911fc33efd3ade481e6eb74ebabb3e814fafccf22a8d1d806d24c66c31bd83",
+   "note": "The book does say \"winter-visitor; wandering to the islands and to Algeria\", and the coast and islands go unnamed. But the claim that only the old book names Algeria cannot be checked against these grounds, and the 7 Dec 2026 ruling is not among them.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in winter in Arabia Petræa”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d704769a96a1161500c61e0cb7b50236d27a660e62f12864bea7477cc5a1994e",
+   "note": "The book says \"found it in winter in Arabia Petræa\". No area of the map's set given here bears that name, so leaving it undrawn matches the note.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Its south-eastern breeding limit appears to be the Caucasus”, and the map does not draw it: a limit, and a range of mountains.",
+   "key_sha256": "632c37f8a3704079b3ce008fd58469abdd30e893f15a2b32596a4279e70a0a2f",
+   "note": "\"Its south-eastern breeding limit appears to be the Caucasus\" is a limit and names a mountain range, which the rule does not fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Russia in Asia, Iran and New Zealand, which are marked for words of Wikipedia’s. Europe is filled whole, the Faroe Islands with it, which no source names. Russia in Asia is filled whole, though the first line below only has the bird’s range run into it; Iran is filled whole, though that line names its north. The Caucasus, named in the same line, is not filled: the map has no area of that name. Of south-west Asia only Lebanon and Iran are filled.",
+   "key_sha256": "a9e0981d6541ddec6dee9ef5c3ddf582b0f97a5e905c816ca76b387b1d39ad3b",
+   "note": "The map's list (Lives: Europe, Russia (in Asia), Iran, New Zealand; Breeds: Norway; All year: UK, Ireland, Lebanon) matches the note. The Wikipedia lines say \"into Asian Russia\" and \"northern Iran\", and no source names the Faroe Islands.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe, south of the Baltic, it is generally distributed in summer”. The legend’s word rests on: The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. This page’s rule for such words is a ruling of 7 Dec 2026 for its maps: Europe is filled whole, the Faroe Islands with it, and the lines under the map say so. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e8b0098d3e8343658e9b8ef7f3d04a6162d09901e1cc267aa5892ce2ecba7d9",
+   "note": "The book narrows Europe (\"south of the Baltic ... down to the northern districts of Spain\", \"in summer\"), so a whole fill covers more than it means. The item names the 7 Dec 2026 ruling that Europe is filled whole, and by that ruling the fill stands.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway the Hedge-Sparrow breeds as far north as the limit of forest growth”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6d8122fb3269e41b8572cfc5bc2589903ceaacb03a530ee9fa73a79760481ac8",
+   "note": "\"In Norway the Hedge-Sparrow breeds as far north as the limit of forest growth\" names Norway and says it breeds there. That this means only part of Norway is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "282940f65e189d0dfffe8918889b5bf910648bdcdc5bb1f4e0e9372748cb64ce",
+   "note": "\"Resident and generally distributed throughout the British Islands\" carries All year, with exceptions (bleakest Outer Hebrides, Shetlands) that make it a partial fill. But \"British Islands\" is a group name covering more than the United Kingdom, not a name of that area, and the item cites no ruling for it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a2c50e4896741530fdceb1d77bc42a5ae78a9e54ed480d54ba5a060fb0f701e",
+   "note": "\"Resident ... throughout the British Islands\" supports All year. But the book never names Ireland; \"British Islands\" is a wider group name and no ruling is cited.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Lebanon” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “it is resident in the Lebanon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "004e226e4a7d84cf5872ea486605358a91b0cb2869b2ac2217378c05ac8fabc0",
+   "note": "\"Canon Tristram says that it is resident in the Lebanon\" is reported through another observer. \"The Lebanon\" may mean the Mount Lebanon range, which the rule does not fill, rather than the country.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Asian Russia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4e98d1baa293c959401af82e128ca0c619711f688662986ed46201c110b43f53",
+   "note": "\"Found throughout temperate […]\" says the bird is found in Asian Russia, which carries Lives, though \"into\" means only part of it.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8615f5f3217f38b78753bf8e9d54ea1331c9b53939ad74b0430622cf63e9b946",
+   "note": "The sentence says dunnocks are native to and inhabit \"northern Iran\", which carries \"Lives\" for Iran. The sentence names only the north, so filling the whole land rests on the page's part-fills-whole clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "58dd1d84563851821b2c2a9be98671ff4a1d4d752d6b5116ceb0f9e3aff203e4",
+   "note": "The sentence says the bird was \"introduced into New Zealand\" and is \"now widely distributed […]\", so it lives there now, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest, two males",
+   "key_sha256": "b0b2e9242baf6ba1c44677c9f23ac86c99ef45218f8e8d110210c1f9810fc33c",
+   "note": "The grounds say \"two males and […]\" and that females breed \"with two or […]\". The title claims no more than this.",
+   "rests_on": [
+    "wp:Mating_systems/p1/s7",
+    "wp:Mating_systems/p1/s2",
+    "wp:Mating_systems/p1/s4",
+    "wp:Parental_care_and_provisioning/p1/s2",
+    "wp:Parental_care_and_provisioning/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "800ff802443f4a924bd142998cbf3c3b8b9ca0daa61635050071109fc2038a32",
+   "note": "\"Wings spread\" stands over Wikidata's \"wingspan: 0.21 metre\", and wingspan is what it names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "053d0db5606488e978e2465bf3e4d06853bbb5c4c9f4fbc06b4f9be08acd6cb0",
+   "note": "The figure 0.21 m is Wikidata's: \"Wikidata's item of the bird (Q26698) says: wingspan: 0.21 metre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "43e6288679e9d384a9362bb00f8b0a41c39a58e88ccf784ca7177239a0c98ac9",
+   "note": "\"Its length\" stands over \"typically measures 13 […] ... in length\", which is a length of the bird.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length an 1899 book gives",
+   "key_sha256": "15de7bb4d1d69b13f139cd0318141a3bfc57e7ae0e56d45998b217fc41913a7f",
+   "note": "The grounds give \"Length, 5·5 in.\" from Saunders, An Illustrated Manual of British Birds, 1899. It is a book of 1899, and 5.5 in is 14.0 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "01184c56ba0f1d39e989c62f5d6b0cbc791c8a1a73d9068078f263cc9e09dfb7",
+   "note": "Everything under the title is the bird's size (lengths, wingspan, \"robin-sized\") and its look (brown back streaked blackish, grey head, drab plumage). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "65c67d8bdca24520f40e474195c399e0a2367328d1f18bb41a0fcdcd3e6b5619",
+   "note": "The quotation \"the 4–6 blue eggs\" is from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 94, which is a book of 1899.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "c8f49e7e88664383da833ec309bf91f3b946a55284889534f71b6e511b9ca610",
+   "note": "\"Days the eggs are sat on\" stands over Wikidata's \"egg incubation period: 14 day\", and incubation is the sitting on the eggs.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d026d1889a3e842bd8479253b0fc0a7be29a06879db78ae496181aa8600fa69f",
+   "note": "Wikidata says \"egg incubation period: 14 day\" and the page shows 14 days, so calling it Wikidata's figure is right.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\" and the page shows \"bowl\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "136eacfe6551a8c453960ab322a747042d7218a6c8690e5bf8bac23a9f439b50",
+   "note": "The section covers wing flicking, territorial disputes and the dominance hierarchy (behaviour), and the \"tseep\" call and the song (voice). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "name1",
+    "wp:Territoriality/p1/s1",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a38b67d1997fc6faa4c726984f383977e4a988e9dda0159ed26c124359b64b31",
+   "note": "The section covers the range (Europe, Asian Russia, northern Iran, Lebanon, New Zealand, the British Islands) and habitats (woodlands, gardens, hedgerows). The general title \"Where it lives\" claims no more than that; the map's breadth is a matter for its own items, not this title.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat1",
+    "range2",
+    "habitat2",
+    "range2",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It usually feeds on the ground, where it often looks for the animals called detritivores. It will take seeds too, above all in winter.",
+   "key_sha256": "9924cd82acc86b77ab140b328320decc9738d72ce66ac80fea8012c2dac6c51f",
+   "note": "\"typically feed on […]\" carries usually, often and above all in winter.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. For such words this page follows a ruling of 7 Dec 2026 for its maps and fills Europe whole, the Faroe Islands too. That is more land than the book means.",
+   "key_sha256": "339504fb68d74b14af2e1743e33ea0a27158b9144baa4bdda8c498b3756d4451",
+   "note": "The book does narrow Europe at once: \"Throughout Europe, south of the Baltic ... down to the northern districts of Spain\". The line names the ruling of 7 Dec 2026 and admits that the fill takes more land than the book means. The ruling itself is not among the grounds, so I took the page at its word on it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "In 1899 “the British Islands” named one land: Great Britain, Ireland and the small islands round them. On today’s map that land is two areas, the United Kingdom and Ireland, and the book’s words fill both.",
+   "key_sha256": "c4d5ed6eb8a03fbf62f73950a1c76ab2a7715d31bf4f1276717d10f76b503bdf",
+   "note": "The grounds say only \"throughout the British Islands\" and do not say what the name covered in 1899. The line also says the book's words fill both areas without noting the book's exceptions, \"the bleakest of the Outer Hebrides and the Shetlands\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book has the bird there in summer south of the Baltic and down to the north of Spain. The United Kingdom and Ireland are filled for “the British Islands”, the Shetlands and the bleakest of the Outer Hebrides with them, where the book says the bird is missing. Lebanon is marked for a sentence of Wikipedia’s; the book too has the bird resident in “the Lebanon”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "2881db055efb119f321b6d434267a08617e9aaa66e0af13bda33325663a6c4f3",
+   "note": "The book calls the Outer Hebrides and the Shetlands \"the exceptions\" to \"resident and generally distributed\". That need not mean the bird is missing there, so \"where the book says the bird is missing\" can say more than the book. The rest matches: \"resident in the Lebanon\", the summer range south of the Baltic, and the list of places not drawn.",
+   "rests_on": [
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “the exceptions being the bleakest of the Outer Hebrides and the Shetlands”, and the map does not draw it: the book’s exceptions: islands from which it says the bird is missing.",
+   "key_sha256": "c812a6c581233fe422eb31753c43678c2b63218f8d1e282d626fce81928f62d6",
+   "note": "\"the exceptions being the bleakest of the Outer Hebrides and the Shetlands\" are exceptions to \"resident and generally distributed\". The book does not plainly say the bird is missing from them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains; but from the greater part of these northern regions it migrates southwards in autumn; large numbers passing by Heligoland”, and the map does not draw it: “eastward … up to” gives a direction and a limit, a line of latitude in a range of mountains; by Heligoland the birds are only passing.",
+   "key_sha256": "5a3a3ab16561170a580d7fe86b5ec85aa96038f32396ed4e4984496986bc7488",
+   "note": "\"eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains\" is a direction and a limit, and at Heligoland the birds are only \"passing by\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “down to the northern districts of Spain, and Mr. Tait found it nesting in the valley of the Douro, in Portugal; but in Southern Spain its familiar eggs have not yet been seen”, and the map does not draw it: “down to” marks a limit of the summer lands; Portugal is named for one valley only; of Southern Spain the book says that no eggs had been seen.",
+   "key_sha256": "be49549cef159da4655d55098e4a7c30d129646b3064bebfea26280369a8eb78",
+   "note": "\"down to the northern districts of Spain\" is a limit. Portugal is named only for \"the valley of the Douro\". Of Southern Spain the book says \"its familiar eggs have not yet been seen\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria”, and the map does not draw it: a coast, and islands that the book does not name; of Algeria the book says no more than that the bird wanders there.",
+   "key_sha256": "7d66d74121416d5f5dac6a9a1b1f6b4b14c39d67816b0ac7ec2f3bef90876681",
+   "note": "\"along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria\": a coast, islands the book leaves unnamed, and only wandering to Algeria.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Russia in Asia, Lebanon, Iran and New Zealand, which are marked for words of Wikipedia’s. Europe is filled whole, the Faroe Islands with it, which no source names. Russia in Asia is filled whole, though the first line below only has the bird’s range run into it; Iran is filled whole, though that line names its north. The Caucasus, named in the same line, is not filled: the map has no area of that name. Of south-west Asia only Lebanon and Iran are filled.",
+   "key_sha256": "edebf9e00404f0594787eeff55072141a0a18f43be9f70005f566f7185ed6889",
+   "note": "The legend credits Russia (in Asia), Lebanon, Iran and New Zealand to Wikipedia's words. No ground names the Faroe Islands. The page line has the range \"on into the Asian part of Russia\" and names \"northern Iran\" and […]. The map's lists fill no Caucasus and, of south-west Asia, only Lebanon and Iran.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe, south of the Baltic, it is generally distributed in summer”. The legend’s word rests on: The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. For such words this page follows a ruling of 7 Dec 2026 for its maps and fills Europe whole, the Faroe Islands too. That is more land than the book means.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8a47aa759cd030c227ef730e41ebe79e1721178d00da4ad860df84d0eb43a157",
+   "note": "The book's words \"south of the Baltic ... down to the northern districts of Spain\" do not cover all of Europe, for instance Iceland, the Faroe Islands and the lands north of the Baltic. The item names the ruling of 7 Dec 2026, which fills Europe whole for such words, so I judged by that ruling. \"Lives\" fits \"generally distributed\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed throughout the British Islands”. The legend’s word rests on: In 1899 “the British Islands” named one land: Great Britain, Ireland and the small islands round them. On today’s map that land is two areas, the United Kingdom and Ireland, and the book’s words fill both.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "146b4d7e636127e50dfe729b3abd1616808a2fe2566c56b1ae5b52f0845e94a6",
+   "note": "The book does make the bird resident in \"the British Islands\", which fits \"All year\". But it also names \"the exceptions being the bleakest of the Outer Hebrides and the Shetlands\", and these lie within the United Kingdom. Filling that area whole takes in land the book sets apart as missing.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed throughout the British Islands”. The legend’s word rests on: In 1899 “the British Islands” named one land: Great Britain, Ireland and the small islands round them. On today’s map that land is two areas, the United Kingdom and Ireland, and the book’s words fill both.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "80fe7a9daeba6fcf85209e0dcbb6fefcfe6f2556d222aeeea42b10a7b9f92356",
+   "note": "\"Resident and generally distributed throughout the British Islands\" covers Ireland, and the exceptions lie outside it. But \"the British Islands\" names a larger land than Ireland, not Ireland itself, and the item names no ruling that lets one name fill two book areas. So it is unclear whether the book's words carry this area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Lebanon” is filled and listed under “Lives”, for these words of Wikipedia’s: “Lebanon”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "635fea3226d7cf76f5c97f9cec0fa06d1aaf81561137d70f65646e9dc25c32ce",
+   "note": "\"Native to ... inhabiting much of […]\" names Lebanon as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "bb0599ae62578f93bdc89848b5ea4937f0c52c152121084e8a3cb64e6ca34067",
+   "note": "The title stands over range statements (\"found throughout temperate […]\", Lebanon, northern Iran, New Zealand, the book's distribution) and habitats. \"Where it lives\" claims nothing those grounds do not say.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat1",
+    "range2",
+    "range2",
+    "range2",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "“The British Islands” is a name that holds two areas of the map, the United Kingdom and Ireland. For such a name this page’s rule fills each area, and fills it whole: also the islands that the book names as exceptions.",
+   "key_sha256": "7028de48f681bc8674cd26fde4af07c1ac13339c072a94350afadaee52f77064",
+   "note": "The book says \"resident and generally distributed throughout the British Islands: the exceptions being the bleakest of the Outer Hebrides and the Shetlands\". The line reports the page's own rule and says openly that it fills even those exceptions. It claims nothing of the book that the book does not say.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book has the bird there in summer south of the Baltic and down to the north of Spain. The United Kingdom and Ireland are filled for “the British Islands”, the Shetlands and the bleakest of the Outer Hebrides with them, which the book names as exceptions. Lebanon is marked for a sentence of Wikipedia’s; the book too has the bird resident in “the Lebanon”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "c0f02bf1d63170148b18d7893ddc0171a53c86ebf83b20f3d3668b21d9e269e9",
+   "note": "The book says \"Canon Tristram says that it is resident in the Lebanon\". The line's \"the book too has the bird resident in 'the Lebanon'\" drops that this rests on Tristram. The parts on Europe and the British Islands are honestly hedged against the book's \"in summer\", \"south of the Baltic\" and \"the exceptions\".",
+   "rests_on": [
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “the exceptions being the bleakest of the Outer Hebrides and the Shetlands”, and the map does not draw it: the book names these islands only as exceptions to its “resident and generally distributed”.",
+   "key_sha256": "e625a35ec63227a1057e6b4a1393e304accca5768c38089c37077fa4198c851b",
+   "note": "It is true that the book names these islands only as exceptions to \"resident and generally distributed throughout the British Islands\". But \"the map does not draw it\" sits badly with the page's own lines: the United Kingdom is filled whole under All year, \"also the islands that the book names as exceptions\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "false",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed throughout the British Islands”. The legend’s word rests on: “The British Islands” is a name that holds two areas of the map, the United Kingdom and Ireland. For such a name this page’s rule fills each area, and fills it whole: also the islands that the book names as exceptions.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4c320b6c2c20fa138533881f97e879dcb8a60d57160cccd7115c959f97e1bd55",
+   "note": "The book sets apart \"the bleakest of the Outer Hebrides and the Shetlands\" from \"resident … throughout the British Islands\". Yet the area United Kingdom is filled whole under All year, those islands included, so the area holds land the book's words set apart. \"British Islands\" is also not a name of the United Kingdom alone, and the item names no ruling for books.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed throughout the British Islands”. The legend’s word rests on: “The British Islands” is a name that holds two areas of the map, the United Kingdom and Ireland. For such a name this page’s rule fills each area, and fills it whole: also the islands that the book names as exceptions.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4fa270ef6653338c7b8b80566ced9eba301afce6193950e7569895a6dc685a9d",
+   "note": "\"Resident and generally distributed throughout the British Islands\" covers Ireland, and none of the named exceptions lie in it. But \"the British Islands\" is not Ireland's own name or an older or shorter name of it, and the item names no ruling that lets a two-area name fill a book's area. The note's \"also the islands that the book names as exceptions\" does not apply to Ireland.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8f9477d518dbb1d83518d353e055da23eefd8384eff8a8294312014e74f1bbdd",
+   "note": "The section beneath holds where the bird is found, breeds, stays all year, winters and was introduced: Europe, Asian Russia, Lebanon, northern Iran, New Zealand and the British Islands. \"Where it lives\" is a plain title for that and claims nothing more.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat1",
+    "range2",
+    "range2",
+    "range2",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male: head and nape slate-grey with brown streaks, chin, throat and upper breast slate-grey too, belly dull white, legs and feet yellowish-brown.",
+   "key_sha256": "d00f3134e03d17a7eddf1d89aaf84630b6c2132aab5e20e4b4d78e2e293b4852",
+   "note": "Saunders 1899 gives the adult male's 'head and nape slate-grey, streaked with brown', 'chin, throat and upper breast slate-grey', 'belly dull white' and 'legs and feet yellowish-brown'. The line keeps these and leaves the rest out.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book has the bird there in summer south of the Baltic and down to the north of Spain. The British Islands, where the book calls the bird resident, the bleakest of the Outer Hebrides and the Shetlands excepted, have no fill of their own: they keep the fill of Europe. Lebanon is marked for a sentence of Wikipedia’s; the book names “the Lebanon” too, citing Canon Tristram for the bird as resident there. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9b07f7316c87beafc9365763ef7cd6f4427bc490e259a86587a8d9f8a269a3d1",
+   "note": "The legend fills 'Europe' for 'Throughout Europe, south of the Baltic, it is generally distributed in summer' and Lebanon for Wikipedia's 'Lebanon'. The book calls the bird resident in the British Islands except 'the bleakest of the Outer Hebrides and the Shetlands', and says 'Canon Tristram says that it is resident in the Lebanon'. The map lists 'Named in the book, not drawn' places.",
+   "rests_on": [
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899, but for Russia in Asia, Lebanon, Iran and New Zealand, which are marked for words of Wikipedia’s. Europe is filled whole, the Faroe Islands with it, which no source names. The British Islands, where the 1899 book’s line below has the bird resident, are not marked apart from Europe. Russia in Asia is filled whole, though the first line below only has the bird’s range run into it; Iran is filled whole, though that line names its north. The Caucasus, named in the same line, is not filled: the map has no area of that name. Of south-west Asia only Lebanon and Iran are filled.",
+   "key_sha256": "06aac9611f75a9794fb6108015cda6e82a4c8149cea7eb54bd32276833c792d5",
+   "note": "Most of the note matches the legend ('Lives: Europe, Russia (in Asia), Lebanon, Iran, New Zealand'), 'into Asian Russia' and 'northern Iran'. But the grounds given here say nothing of the Faroe Islands being filled, and do not show the map's set of areas, so 'the map has no area of that name' for the Caucasus cannot be checked.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "029adc824bb29447e5ce568a3c28917b13fb5130040575c467def533f36e8599",
+   "note": "Under the title stand the length ('13–14.5 cm', 'Length, 5·5 in.'), the wingspan '0.21 metre', and lines on plumage, bill and likeness to a house sparrow. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9ae019d5b10843308a22339cb8eca4185bc7c05cf160c0f04f9f7f8146ad3778",
+   "note": "Under the title stand the range sentences, the map legend, the 1899 book's distribution and the habitats ('woodlands, shrubs, gardens […]'). All of these speak of where the bird lives.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Russia in Asia, Lebanon, Iran and New Zealand, which are marked for words of Wikipedia’s. Europe is filled whole, the Faroe Islands with it: more land than the book means. The British Islands, where the 1899 book’s line below has the bird resident, are not marked apart from Europe. Russia in Asia is filled whole, though the first line below only has the bird’s range run into it; Iran is filled whole, though that line names its north. The Caucasus, named in the same line, is not filled: the map fills no range of mountains. Of south-west Asia only Lebanon and Iran are filled.",
+   "key_sha256": "d8ac04aa47f4531e3e1363c9830489f14844cc281b7ca19928575b4b476f843e",
+   "note": "The map lists 'Lives: Europe, Russia (in Asia), Lebanon, Iran, New Zealand. Breeds: Norway (main part)', with no separate British Islands and no Caucasus. The page says the 7 Dec 2026 ruling fills Europe whole, Faroes too, 'more land than the book means', and its line has the range only 'on into the Asian part of Russia' and names 'northern Iran', 'the Caucasus' and 'Lebanon'. Every claim of the note matches these grounds.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. Europe is one area of the map’s set and is filled whole, the Faroe Islands too. That is more land than the book means.",
+   "key_sha256": "70b3aa35fcc3e5af05ee3318222495e355c8750f2baaff86a66a690bd552edf2",
+   "note": "The book says \"Throughout Europe, south of the Baltic ... down to the northern districts of Spain\", so the narrowing the line describes is the book's own. The line fairly says that filling Europe whole, the Faroe Islands with it, is more land than the book means.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Russia in Asia, Lebanon, Iran and New Zealand, which are marked for words of Wikipedia’s. Europe is filled whole, the Faroe Islands with it: more land than the book means. The British Islands, where the 1899 book’s line below has the bird resident, are not marked apart from Europe. Russia in Asia is filled whole, though the first line below only has the bird’s range run into it; Iran is filled whole, though that line names its north. The Caucasus, named in the same line, is not filled: the map fills no range of mountains. Of south-west Asia only Lebanon and Iran are filled.",
+   "key_sha256": "132b21d5b93aa4a31066797bc28378833f00cea69d325ce42075b33b43a976ea",
+   "note": "The legend marks Russia (in Asia), Lebanon, Iran and New Zealand for Wikipedia's words; \"into Asian Russia\" and \"northern Iran\" bear out the hedges, and the book has the bird \"resident ... throughout the British Islands\". The Caucasus is named but not filled, and only Lebanon and Iran are filled in south-west Asia; the stated reason (no range of mountains is filled) comes from the page's rule rather than these grounds.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe, south of the Baltic, it is generally distributed in summer”. The legend’s word rests on: The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. Europe is one area of the map’s set and is filled whole, the Faroe Islands too. That is more land than the book means.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2cd7daa3080263d61045c54086f3137aa191c6254aa6c8826f4ab2539cddf9c4",
+   "note": "\"Throughout Europe ... it is generally distributed in summer\" names the area Europe and says the bird is found there, which carries \"Lives\". \"South of the Baltic\" and \"down to the northern districts of Spain\" limit it to a part only, which the rule allows; the Faroe Islands, Iceland and the far north are filled beyond what the book means.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Prunella modularis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "79cbd0223c2fdc40fc8b6cc0be5a99cc504352b819ec76f30b1989209b28932e",
+   "note": "The title stands over the range lines, the map and the habitat lines (\"woodlands, shrubs, gardens […]\"). All of these speak of where the bird lives, and the title claims nothing more.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "nest1",
+    "habitat2",
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cracticus torquatus",
+ "common": "Grey Butcherbird",
+ "card": {
+  "id": 291,
+  "common": "Grey Butcherbird",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 40,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "If prey is too large to eat whole, the butcherbird will store it and tear it into pieces.",
+  "power": "Look at a [card] from the deck. If its wingspan is less than 40cm, tuck it behind this bird and cache 1 [rodent] from the supply on this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 198,
+   "page": "184",
+   "lines": [
+    [
+     198,
+     21
+    ],
+    [
+     198,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 198,
+     "page": "184",
+     "text_layer": "Sp. 99. _ CRACTICUS TORQUATUS. CoLLARED Crow-Surike.",
+     "text": "Sp. 99. CRACTICUS TORQUATUS. Collared Crow-Shrike.",
+     "differences": [
+      {
+       "text_layer": "Sp. 99. _ CRACTICUS",
+       "scan": "Sp. 99. CRACTICUS"
+      },
+      {
+       "text_layer": "CoLLARED Crow-Surike.",
+       "scan": "Collared Crow-Shrike."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Collared Crow-Shrike”, Cracticus torquatus: the card's bird under the English name Gould gives it",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n197/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is. The heading is given to the end of the English name; the lines of older names under it are not part of it.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 198,
+   "page": "184",
+   "lines": [
+    [
+     198,
+     29
+    ],
+    [
+     198,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 198,
+     "page": "184",
+     "text_layer": "Butcher-Bird of the Colonists of Swan River.",
+     "text": "Butcher-Bird of the Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n197/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n197/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 198,
+   "page": "184",
+   "lines": [
+    [
+     198,
+     31
+    ],
+    [
+     199,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 198,
+     "page": "184",
+     "text_layer": "This bird is a permanent resident in New South Wales and South Australia, where it inhabits the margins of the brushy lands near the coast, the sides of hills, and the belts of trees",
+     "text": "This bird is a permanent resident in New South Wales and South Australia, where it inhabits the margins of the brushy lands near the coast, the sides of hills, and the belts of trees",
+     "differences": []
+    },
+    {
+     "leaf": 199,
+     "page": "185",
+     "text_layer": "which occur in the more open parts of the country; in fact I scarcely know of any Australian bird so generally dispersed.",
+     "text": "which occur in the more open parts of the country; in fact I scarcely know of any Australian bird so generally dispersed.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n197/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n197/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 199,
+   "page": "185",
+   "lines": [
+    [
+     199,
+     3
+    ],
+    [
+     199,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 199,
+     "page": "185",
+     "text_layer": "Its presence is at all times betrayed by its extraordinary note, a jumble of discordant sounds impossible to be described.",
+     "text": "Its presence is at all times betrayed by its extraordinary note, a jumble of discordant sounds impossible to be described.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 199,
+   "page": "185",
+   "lines": [
+    [
+     199,
+     4
+    ],
+    [
+     199,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 199,
+     "page": "185",
+     "text_layer": "It is nearly always on the trees, where it sits motionless on some dead or exposed branch whence it can survey all around, and particularly the surface of the ground beneath, to which it makes perpendicular descents to secure any large insect or lizard that may attract its sharp and penetrating eye; it usually returns to the same branch to devour what it has captured, but at times will resort to other trees and impale its victim after the manner of the true Shrikes: mice, small birds, and large Phasmie come within the list of its ordinary diet.",
+     "text": "It is nearly always on the trees, where it sits motionless on some dead or exposed branch whence it can survey all around, and particularly the surface of the ground beneath, to which it makes perpendicular descents to secure any large insect or lizard that may attract its sharp and penetrating eye; it usually returns to the same branch to devour what it has captured, but at times will resort to other trees and impale its victim after the manner of the true Shrikes: mice, small birds, and large Phasmiæ come within the list of its ordinary diet.",
+     "differences": [
+      {
+       "text_layer": "Phasmie",
+       "scan": "Phasmiæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 199,
+   "page": "185",
+   "lines": [
+    [
+     199,
+     15
+    ],
+    [
+     199,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 199,
+     "page": "185",
+     "text_layer": "The nest, which is large and cupshaped, is neatly formed of sticks, and in some instances beautifully lmed with the shoots of the Caswarina and fibrous roots.",
+     "text": "The nest, which is large and cup-shaped, is neatly formed of sticks, and in some instances beautifully lined with the shoots of the Casuarina and fibrous roots.",
+     "differences": [
+      {
+       "text_layer": "cupshaped",
+       "scan": "cup-shaped"
+      },
+      {
+       "text_layer": "beautifully lmed",
+       "scan": "beautifully lined"
+      },
+      {
+       "text_layer": "Caswarina",
+       "scan": "Casuarina"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 199,
+   "page": "185",
+   "lines": [
+    [
+     199,
+     18
+    ],
+    [
+     199,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 199,
+     "page": "185",
+     "text_layer": "Considerable difference is found to exist in the colour of the eggs, the ground colouring of some being dark yellowish brown, with obscure blotches and marks of a darker hue, and here and there a few black marks not unlike small blots of ink; while in others the ground colour is much lighter and the darker markings are more inclined to red, and to form a zone round the larger end; the eggs are generally three in number, one inch and three lines long by eleven lines broad.",
+     "text": "Considerable difference is found to exist in the colour of the eggs, the ground colouring of some being dark yellowish brown, with obscure blotches and marks of a darker hue, and here and there a few black marks not unlike small blots of ink; while in others the ground colour is much lighter and the darker markings are more inclined to red, and to form a zone round the larger end; the eggs are generally three in number, one inch and three lines long by eleven lines broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 199,
+   "page": "185",
+   "lines": [
+    [
+     199,
+     26
+    ],
+    [
+     200,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 199,
+     "page": "185",
+     "text_layer": "Under ordinary circumstances this species is very shy and retiring, but at times is altogether as bold; as an evidence of which I may mention, that having caught a young Hopsaltria and placed it in my pocket, the cries of the little captive attracted the attention of one of these birds, and it continued to follow me through the woods for more than an hour, when the little tenant, disliking its close quarters, effected its escape and flitted away before me: I immediately gave chase; but the Crow-Shrike, which had followed me, pounced down withm two yards of my face and bore off the poor bird to a",
+     "text": "Under ordinary circumstances this species is very shy and retiring, but at times is altogether as bold; as an evidence of which I may mention, that having caught a young Eöpsaltria and placed it in my pocket, the cries of the little captive attracted the attention of one of these birds, and it continued to follow me through the woods for more than an hour, when the little tenant, disliking its close quarters, effected its escape and flitted away before me: I immediately gave chase; but the Crow-Shrike, which had followed me, pounced down within two yards of my face and bore off the poor bird to a",
+     "differences": [
+      {
+       "text_layer": "Hopsaltria",
+       "scan": "Eöpsaltria"
+      },
+      {
+       "text_layer": "withm two",
+       "scan": "within two"
+      }
+     ]
+    },
+    {
+     "leaf": 200,
+     "page": "186",
+     "text_layer": "neighbouring tree, and although I ran to the rescue, it was of no avail, the prize being borne away from tree to tree until the tyrant paid the forfeit of his life by being shot for his temerity.",
+     "text": "neighbouring tree, and although I ran to the rescue, it was of no avail, the prize being borne away from tree to tree until the tyrant paid the forfeit of his life by being shot for his temerity.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n198/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n199/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range2",
+     "voice1",
+     "food1",
+     "nest1",
+     "size1",
+     "voice2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 198,
+   "parts": [
+    [
+     "W ad-do-wad-ong, Aborigines",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 198,
+   "parts": [
+    [
+     "Cracticus destructor, Gould,",
+     "ii. pl. 52."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 200,
+   "parts": [
+    [
+     "The male has",
+     "reddish brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range2",
+  "voice1",
+  "food1",
+  "nest1",
+  "size1",
+  "voice2"
+ ]
+}

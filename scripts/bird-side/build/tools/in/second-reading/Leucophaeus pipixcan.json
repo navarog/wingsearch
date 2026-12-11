@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in small capitals with larger initials: Franklin's Rosy Gull. \"Prairie Pigeon.\" The apostrophe and both quotation marks are curly in the print, as in the words; the full stop stands inside the closing mark. The stress mark after 'frank' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe. The mark is there in both; not counted as a difference.",
+   "words": "C. frank'lini. (To Sir John Franklin.) Franklin’s Rosy Gull. “Prairie Pigeon.”"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in breeding plumage:"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "Bill red (carmine, lake, or vermilion), crossed with black near end."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in breeding plumage:"
+  },
+  "look1-2": {
+   "same": true,
+   "words": "Hood deep slaty or plumbeous-black, encircling upper part of neck as well as head, and extending farther on throat than on nape."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in breeding plumage:"
+  },
+  "look2-2": {
+   "same": true,
+   "words": "Neck all around, rump, broad tips of secondaries, and whole under parts white, the latter rosy."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "Winter plumage: As in summer; hood wanting or indicated by a few slaty feathers about eyes, on auriculars and nape; no rosy tint; bill and feet duller-colored."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "Figures read 14.00, 35.00, 11.25, 4.50, 1.30, 1.75, 0.35, 1.60.",
+   "words": "Length about 14.00; extent 35.00; wing 11.25; tail about 4.50; culmen 1.30; gape 1.75; height of bill at nostril 0.35; tarsus 1.60; middle toe and claw the same."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Winters to South and Central America; in North America migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts. to the Arctic regions; abundant; has never been observed in the Atlantic States."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Breeds from southern Minnesota northward, chiefly in British America; nests on the ground about lakes and along rivers, and in marshes and sloughs where it builds of rushes and grasses among standing rushes and grass in shallow water; nest often afloat."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Eggs usually 3, averaging 2.05 × 1.45, with great variation in size, shape, and coloration, closely resembling those of the Eskimo Curlew."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Diet largely insectivorous, feeding much on grasshoppers."
+  }
+ }
+}

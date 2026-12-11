@@ -1,0 +1,739 @@
+{
+ "bird": "Onychorhynchus coronatus",
+ "slug": "tropical-royal-flycatcher",
+ "name": "Tropical Royal Flycatcher",
+ "sources": {
+  "wikipedia": "Tropical_royal_flycatcher",
+  "wikidata": "Q81901857"
+ },
+ "why": [
+  "What the article tells first of the bird’s look, and what its Latin name means, is one thing: a crest shaped like a fan, of other colours in the male than in the female. So the lead is the crest, and beside it the note that the bird itself is usually quiet and not easily seen.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Where the article gives numbers the page draws them (how high it lives, land by land; how far above the ground it feeds); the map is filled only for lands that sentences name, and the status carries a second line, because the Red List judges three birds where this page has one."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The fan-shaped crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird has a crest shaped like a fan, and the crest can be raised.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the subspecies O. c. coronatus the female’s crest is orange or yellow; the male’s is red, tipped with blue.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Apart from the crest’s colour, the plumage of male and female is alike.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The bird itself is usually quiet and not easily noticed.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5–18",
+        "unit": "cm",
+        "as": "approximately 12.5 to 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "9.7–21",
+        "unit": "g",
+        "as": "9.7 to 21 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are dark brown above, with narrow bars of black and buff on the lower back. The tail and the rump are cinnamon-rufous, and the tail turns browner near its end.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Underneath, a grown bird’s throat is whitish and its belly a plain warm buff; the breast is warm buff too, crossed by narrow black bars.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The largest of the subspecies is O. c. mexicanus.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "O. c. occidentalis is mostly a bright buffy brown. Its tail is pale tawny, and its breast has no markings.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forest in humid lowlands: in second growth as well as in primary evergreen forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Within the forest it belongs to the lower levels and the middle storey. Often it is found along streams, and in várzea forest, which floods with the seasons.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Colombia, and much of Central America: up to",
+        "stat": {
+         "id": "high-ca",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "sea level to 1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Brazil: below",
+        "stat": {
+         "id": "high-bra",
+         "fig": "1,000",
+         "unit": "m",
+         "as": "below 1,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Western Ecuador: below",
+        "stat": {
+         "id": "high-ecw",
+         "fig": "600",
+         "unit": "m",
+         "as": "below 600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Eastern Ecuador: below",
+        "stat": {
+         "id": "high-ece",
+         "fig": "400",
+         "unit": "m",
+         "as": "below 400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "How high above the sea the bird lives, land by land. The top bar starts at sea level; in Costa Rica the bird does not go as high as that bar."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It usually looks for food alone, less often as a pair. Now and then it joins flocks in which several species feed together.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To catch prey it flies out from a perch and takes it in the air, or off leaves and branches. Then it returns and eats it on the perch.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Most subspecies, at most",
+        "stat": {
+         "id": "for-low",
+         "fig": "3",
+         "unit": "m",
+         "as": "up to about 3 m",
+         "on": [
+          "wp:Feeding/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "O. c. occidentalis, often",
+        "other": true,
+        "stat": {
+         "id": "for-high",
+         "fig": "15",
+         "unit": "m",
+         "as": "as high as 15 m",
+         "on": [
+          "wp:Feeding/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "How far above the ground the bird looks for food."
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is narrow and long. It hangs from a vine or a branch, usually over water.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the eggs. She alone also broods the chicks and feeds them.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "At what time of year it breeds has not been made out.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "The species has at least three kinds of call.",
+      "on": [
+       "wp:Vocalization/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The songs are not the same in all subspecies.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In Mexico, O. c. mexicanus sings whistles that sound plaintive, usually 5 to 8 of them in a row, descending and slowing down.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "O. c. castelnaui and O. c. coronatus sing long, tuneful whistles in a row: a loud opening note on a flat pitch, then lower, mellow whistles of two syllables each.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Every land is filled whole. Colombia’s sentence has the words “much of” before its name, and Ecuador’s names the east and the west of that land.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p2/s3",
+     "wp:Distribution_and_habitat/p2/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. The map shows less than the first line below. Of Central America, of which that line says “most”, no land is filled. Of South America only Colombia, Ecuador and Brazil are filled, though the line has the bird in every country of the mainland but four. The Yucatán Peninsula of the second line has no fill of its own: it is a part of Mexico, which is filled whole.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from Mexico south over most of Central America. In South America it lives in every country of the mainland but four: Uruguay, Paraguay, Chile and Argentina.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Over most of its range it seems to stay the whole year.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In south-western Ecuador and on Mexico’s Yucatán Peninsula, some movements with the seasons have been noted.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN follows a handbook that splits the Atlantic royal flycatcher and the tropical one into four species. So it has judged the northern, the Amazonian and the Pacific royal flycatcher each by itself: the first two are of least concern, the Pacific is assessed as vulnerable.",
+      "on": [
+       "wp:Taxonomy/p3/s5",
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s5",
+       "wp:Status/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The northern royal flycatcher’s range is very large. How many of them there are is not known; the number is thought to be going down. Nothing has been found that threatens it right now.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The Amazonian royal flycatcher’s range is extremely large. Its numbers are estimated at 500,000 mature birds or more, and they are thought to be falling. Here too, nothing has been found that threatens it right now.",
+      "on": [
+       "wp:Status/p1/s5",
+       "wp:Status/p1/s6",
+       "wp:Status/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The Pacific royal flycatcher has a limited range. Estimates of its numbers run from 2,500 to 10,000 mature birds, and the numbers are thought to be falling.",
+      "on": [
+       "wp:Status/p1/s8",
+       "wp:Status/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Its main threat: forest is cleared to make room for more housing, for farming and for ranching.",
+      "on": [
+       "wp:Status/p1/s8",
+       "wp:Status/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "On the whole this is a rather uncommon bird, and O. c. occidentalis is held to be scarce to rare.",
+      "on": [
+       "wp:Status/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The zoologist who described it in 1776 went by a hand-coloured picture that François-Nicolas Martinet had engraved. It showed the bird under the name “Tyran hupé de Cayenne”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its classification is still unsettled. The American Ornithological Society’s committees count the Atlantic royal flycatcher and the tropical one as a single species, the royal flycatcher; a handbook of BirdLife International treats the two as four species.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One subspecies, O. c. occidentalis, has a song that was seldom recorded and that nobody has described.",
+      "on": [
+       "wp:Vocalization/p1/s2",
+       "wp:Vocalization/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Philipp Statius Müller, a German zoologist, described it formally in 1776. The name he gave it was Muscicapa coronata.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Coronatus is Latin and means “crowned”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it stands in the genus Onychorhynchus, together with the Atlantic royal flycatcher. Gotthelf Fischer von Waldheim, a German naturalist, introduced that genus in 1810.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Most systems of classification put it in the family Onychorhynchidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognized by the IOC",
+       "stat": {
+        "id": "subsp",
+        "fig": "5",
+        "unit": "subspecies",
+        "as": "five subspecies",
+        "on": [
+         "wp:Taxonomy/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "At times O. c. occidentalis has been counted as a species of its own, and so has O. c. mexicanus.",
+      "on": [
+       "wp:Taxonomy/p5/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A grown bird’s eye has a broken ring of buff round it, and the cheek a faint streak of the same colour.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "small marks of the face; Size and look has its four tiles, and the crest is the lead"
+  },
+  {
+   "say": "Small buff spots mark the tips of some wing feathers; the wings themselves are dark brown.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the sentence names the feathers by two words a child does not know; left out for length"
+  },
+  {
+   "say": "The eye is some shade of brown; the upper half of the bill is dark brown to blackish, the lower horn-coloured to yellowish or orange; legs and feet are dull yellow or orangish.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "a list of colours of the soft parts; left out for length"
+  },
+  {
+   "say": "How the other subspecies differ: one is slightly smaller than the first-named and less barred on the back; the largest is paler above, with a more rufous tail and a white throat; a third is a little smaller than the largest, with a paler rump and tail.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "fine shades between subspecies; the page keeps the largest and the one that looks most unlike the rest"
+  },
+  {
+   "say": "In O. c. occidentalis the male’s crest has black tips and is redder than that of the first-named subspecies.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "the sentence calls the first-named subspecies’ crest orange, where another sentence gives the male’s as red, tipped with blue; at odds, so not shown (see doubts)"
+  },
+  {
+   "say": "South of Mexico, O. c. mexicanus sings a row of rather sharp whistles that slur downwards, after a short first note.",
+   "on": [
+    "wp:Vocalization/p1/s5"
+   ],
+   "why": "two songs are told already; a third would crowd the part"
+  },
+  {
+   "say": "The article writes three calls out, each with words for how it sounds.",
+   "on": [
+    "wp:Vocalization/p1/s7"
+   ],
+   "why": "the article gives them inside quotation marks, as the words of another work; the page tells in a line that the bird has calls beside its songs and writes none out"
+  },
+  {
+   "say": "Two world lists moved it into the family Onychorhynchidae; the handbook of BirdLife International keeps it in the family Tityridae, where those lists had it earlier.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "names of families are of little worth to a child; the page says the family once, under Its names"
+  },
+  {
+   "say": "The South American committee has asked for a proposal to look at the forms again.",
+   "on": [
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "committee business; the fun fact already says that the classification is unsettled"
+  },
+  {
+   "say": "The numbers of mature birds as a ruler: 500,000 or more of the Amazonian bird beside 2,500 to 10,000 of the Pacific.",
+   "on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s9"
+   ],
+   "why": "the figures are estimates of two of the three birds the Red List counts, with “at least” and “between”; they are told in lines, and Wikipedia’s own words on the page are kept for the heights"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Tropical royal flycatcher”, the revision of 6 October 2025: no sentence, list, caption or box gives one. Wikidata, item Q81901857, as it stood on 6 September 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Whose status: Wikidata’s item carries the English label Amazonian royal flycatcher and the Red List’s taxon number of that bird, with the scientific name the card has. So the status on the page (least concern, edition 2021.3) is in truth the Red List’s for one of the three birds it counts where the card and the article have one species. The article says so in its part on the status: three assessments, two of least concern and one, the Pacific bird, vulnerable. The status tile shows Wikidata’s value, as always, and the second line tells the three; nothing is corrected silently.",
+  "The crest’s colours: one sentence has the male’s crest of the first-named subspecies red with blue tips and the female’s yellow or orange; a later sentence, on O. c. occidentalis, speaks of the first-named subspecies’ orange. The page shows the first sentence and leaves the second out.",
+  "The three birds of the Red List: no sentence says which subspecies each of them holds. The page names them as the article does (northern, Amazonian, Pacific) and does not join them to subspecies, though the last sentence of the article’s part on the status sets O. c. occidentalis beside the Pacific bird.",
+  "The numbers of birds are estimates of mature birds for two of the three; the page says “mature birds” and keeps “or more” and “from … to”. No sentence names a year for them.",
+  "The feeding height of most subspecies carries two hedges in its sentence (a limit and an “about”): the bar shows “about 3 m” and the row’s name says “at most”.",
+  "The heights by land: for Brazil and the two halves of Ecuador the sentence gives an upper limit only (“below”), kept in the rows’ names; for Colombia and much of Central America it gives a span from sea level, drawn as one bar to 1,200 m with the note under the ruler.",
+  "The map rests on sentences alone. Filled, each whole and as “Lives”: Mexico (clause “named”, the article’s second sentence); Colombia (clause “part”: the words for a large share stand before the two names Central America and Colombia, and may be meant of both); Brazil (clause “named”); Ecuador (clause “part”: its sentence names the east and the west of the land, another its south-west). Four areas.",
+  "The map, Mexico and the Yucatán Peninsula: one sentence says that some movements with the seasons were noted on that peninsula. The set has a state named Yucatán. By the guide a land of which a sentence names parts that the set has is filled in those parts and not whole. The page fills Mexico whole all the same: the sentence tells of movements seen there, not of where in Mexico the bird lives (a second reader of a place is told that a land of which the sentence says something else does not carry a fill), and the state is only a part of the peninsula. Since no land of Central America is filled, Mexico now stands apart from the other fills; it is named outright as a place of the bird, not as an end of the range, and stays filled. Put to the builder as a decision.",
+  "The map, Central America: the article’s second sentence has the bird in most of that region, going south from Mexico. The first spec drew the name as the seven lands from Belize and Guatemala to Panama, each whole, by the clause “part”, as other maps of this half draw the name. In round 601 the second reader read that place false: the sentence names none of the seven, and “most” is not all, so one of the seven may be a land without the bird. The fill was taken out. Costa Rica, which the sentence on heights names by itself, was then filled alone (clause “named”); in round 602 the reader doubted it: the sentence speaks of a height, and that the bird lives there is only implied. That fill was taken out too. So no land between Mexico and Colombia is filled, Mexico stands apart from the other fills, and the line under the map says that the map shows less. The set’s own area named Central America (which holds Mexico and the seven lands) was not used to get the same picture past the reader. Put to the builder as a decision.",
+  "The map, South America: the article’s second sentence has the bird in every country of the mainland but four. The set has the continent, but a page without a book cannot mark a land “not here”, so the continent could only be filled with the four painted, against the sentence; and the eight countries that the words leave (Bolivia, Brazil, Colombia, Ecuador, Guyana, Peru, Suriname, Venezuela) are not named by it. Only the three that other sentences name are filled; Venezuela, Guyana, Suriname, French Guiana, Peru and Bolivia stay plain, and the line under the map says that the map shows less. Put to the builder as a decision.",
+  "The map, Ecuador: filled as the whole land (ECU), which in the set holds its far islands too; the set also has the main part alone. The guide takes the whole land unless the source names the far parts by themselves, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. The page does not say that the islands are coloured: a reader of the line is not told what an area holds. Put to the builder as a decision.",
+  "The map, the list: where each subspecies lives stands in a list of the article, not in sentences (Venezuela, the Guianas, Peru, Bolivia, Panama, two provinces of Ecuador and a department of Peru are named there). A page cites sentences alone, so the list fills nothing.",
+  "The map’s kind: “Lives” everywhere. One sentence says the bird appears to stay all year over the greater part of the range; with that hedge no land is marked “All year”.",
+  "Wikidata gives a range for the taxon as a continent (South America) and a picture; neither is among the statements the reader tool hands a page, and nothing was read from them.",
+  "The card prints a wingspan of 28 cm; no source in hand gives one, and a page shows only the nest from the card.",
+  "The look: the article’s first paragraph on the look tells the crest’s colours of the first-named subspecies and then the plumage of adults; its second paragraph tells the other subspecies by how they differ from the first-named. So the plumage the page gives for grown birds may be meant of that one subspecies above all. The page says “grown birds”, as the sentences do, and shows right after it how O. c. occidentalis differs. In round 601 a reader doubted the two lines because their grounds did not show whose plumage is meant; the sentence that names the adults is now cited.",
+  "Length: 55 statements and about 1,120 words on the face, more than the guide aims at for a page with a map and rulers. The second line of the status (the three birds of the Red List) and the two lines under the map take about 150 of them; no statement was added to fill the page, and none was cut, since the page is under 60.",
+  "A request is written (one line): the words for every country of the mainland of South America but four cannot be drawn today.",
+  "The five subspecies: the sentence gives two authorities for the count, the IOC and the Clements list. The name over the figure says the IOC alone: the Clements list is today a work of the Cornell Lab, whose works a page links and does not name on its face. In round 601 a reader doubted the figure under the bare name “Subspecies”, which dropped whose count it is."
+ ],
+ "status_read": []
+}

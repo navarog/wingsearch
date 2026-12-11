@@ -1,0 +1,658 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bucephala islandica",
+ "common": "Barrow's Goldeneye",
+ "card": {
+  "id": 25,
+  "common": "Barrow's Goldeneye",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 71,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe"
+  ],
+  "fact_line": "These ducks will lay their eggs in the nest of any cavity-nesting duck.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on another bird with a [cavity] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     30
+    ],
+    [
+     409,
+     31
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "C. islan'dica. (Of Island or Iceland. Fig. 650.) B.\\rrow's Golden-eye. Rocky Mountain Garrot.",
+     "text": "C. islan'dica. (Of Island or Iceland. Fig. 650.) Barrow’s Golden-eye. Rocky Mountain Garrot.",
+     "differences": [
+      {
+       "text_layer": "B.\\rrow's",
+       "scan": "Barrow's"
+      },
+      {
+       "text_layer": "Barrow's",
+       "scan": "Barrow’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. islandica, “Barrow's Golden-eye”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     42
+    ],
+    [
+     409,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "Averaging larger than tlie last: $ length 20.00-22.50; extent 30.00 or more; wing 9.00-10.00; tarsus 1.00",
+     "text": "Averaging larger than the last: ♂ length 20.00–22.50; extent 30.00 or more; wing 9.00–10.00; tarsus 1.60",
+     "differences": [
+      {
+       "text_layer": "tlie last",
+       "scan": "the last"
+      },
+      {
+       "text_layer": "$ length",
+       "scan": "♂ length"
+      },
+      {
+       "text_layer": "tarsus 1.00",
+       "scan": "tarsus 1.60"
+      },
+      {
+       "text_layer": "20.00-22.50",
+       "scan": "20.00–22.50"
+      },
+      {
+       "text_layer": "9.00-10.00",
+       "scan": "9.00–10.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 410,
+   "page": "930",
+   "lines": [
+    [
+     410,
+     9
+    ],
+    [
+     410,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "930",
+     "text_layer": "The nest and eggs are indistinguishable.",
+     "text": "The nest and eggs are indistinguishable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 410,
+   "page": "930",
+   "lines": [
+    [
+     410,
+     9
+    ],
+    [
+     410,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "930",
+     "text_layer": "This bird belongs to North America, and is rare or only casual in Europe, even in Iceland, whence its specific name is derived.",
+     "text": "This bird belongs to North America, and is rare or only casual in Europe, even in Iceland, whence its specific name is derived.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 410,
+   "page": "930",
+   "lines": [
+    [
+     410,
+     11
+    ],
+    [
+     410,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "930",
+     "text_layer": "The greatest ornithologist of the last century, Brisson, described it nnmistakably from a specimen in the Reaumur Cabinet, though he thought it was the common Golden-eye; for he says, Orn. vi, p. 418, of the white spot before the eye, \" versiis synciput in acumen producta,\" i. e., runs up in a point on the forehead, and his pi. 37, fig. 2, shows this very plainly, as well as the black bar dividing the white alar area.",
+     "text": "The greatest ornithologist of the last century, Brisson, described it unmistakably from a specimen in the Réaumur Cabinet, though he thought it was the common Golden-eye; for he says, Orn. vi, p. 418, of the white spot before the eye, “versùs synciput in acumen producta,” i. e., runs up in a point on the forehead, and his pl. 37, fig. 2, shows this very plainly, as well as the black bar dividing the white alar area.",
+     "differences": [
+      {
+       "text_layer": "nnmistakably",
+       "scan": "unmistakably"
+      },
+      {
+       "text_layer": "Reaumur",
+       "scan": "Réaumur"
+      },
+      {
+       "text_layer": "\" versiis synciput in acumen producta,\"",
+       "scan": "“versùs synciput in acumen producta,”"
+      },
+      {
+       "text_layer": "his pi. 37",
+       "scan": "his pl. 37"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     34
+    ],
+    [
+     409,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "Gloss of head chiefly purple aud violet (pansy- purple). A large wedgeshaped, triangular or crescentic white spot before eye, running up iu a point, applied against whole side of base of bill. Wliite area on wing more or less divided by a dark bar resulting from extension of the dark bases of tlie greater coverts.",
+     "text": "Gloss of head chiefly purple and violet (pansy-purple). A large wedge-shaped, triangular or crescentic white spot before eye, running up in a point, applied against whole side of base of bill. White area on wing more or less divided by a dark bar resulting from extension of the dark bases of the greater coverts.",
+     "differences": [
+      {
+       "text_layer": "purple aud violet (pansy- purple)",
+       "scan": "purple and violet (pansy-purple)"
+      },
+      {
+       "text_layer": "wedgeshaped",
+       "scan": "wedge-shaped"
+      },
+      {
+       "text_layer": "running up iu a",
+       "scan": "running up in a"
+      },
+      {
+       "text_layer": "Wliite area",
+       "scan": "White area"
+      },
+      {
+       "text_layer": "tlie greater",
+       "scan": "the greater"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     42
+    ],
+    [
+     409,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "$ length 20.00-22.50",
+     "text": "♂ length 20.00–22.50",
+     "differences": [
+      {
+       "text_layer": "$ length",
+       "scan": "♂ length"
+      },
+      {
+       "text_layer": "20.00-22.50",
+       "scan": "20.00–22.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "20.00–22.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "50.8–57.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     42
+    ],
+    [
+     409,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "$ length 20.00-22.50; extent 30.00 or more",
+     "text": "♂ length 20.00–22.50; extent 30.00 or more",
+     "differences": [
+      {
+       "text_layer": "$ length",
+       "scan": "♂ length"
+      },
+      {
+       "text_layer": "20.00-22.50",
+       "scan": "20.00–22.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "30.00",
+   "unit": "inches",
+   "qualifier": "or more",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     50
+    ],
+    [
+     410,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "pjirope; Iceland; Greenland; North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and Sau Fraiicisco Bay; breeds from the Gulf",
+     "text": "Europe; Iceland; Greenland; North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay; breeds from the Gulf",
+     "differences": [
+      {
+       "text_layer": "pjirope",
+       "scan": "Europe"
+      },
+      {
+       "text_layer": "Sau Fraiicisco",
+       "scan": "San Francisco"
+      }
+     ]
+    },
+    {
+     "leaf": 410,
+     "page": "930",
+     "text_layer": "of St. Lawrence, mountains of Oregon, and in the Rocky Mts. from Colorado, N. to high latitudes.",
+     "text": "of St. Lawrence, mountains of Oregon, and in the Rocky Mts. from Colorado, N. to high latitudes.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "diff1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 410,
+   "page": "930",
+   "lines": [
+    [
+     410,
+     2
+    ],
+    [
+     410,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "930",
+     "text_layer": "Well distinguished from the foregoing in the full plumage of the $, but the 9 and young $ are not easily discriminated.",
+     "text": "Well distinguished from the foregoing in the full plumage of the ♂, but the ♀ and young ♂ are not easily discriminated.",
+     "differences": [
+      {
+       "text_layer": "of the $, but the 9 and young $ are",
+       "scan": "of the ♂, but the ♀ and young ♂ are"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 410,
+   "page": "930",
+   "lines": [
+    [
+     410,
+     16
+    ],
+    [
+     410,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "930",
+     "text_layer": "The best figure is Swaiuson's plate 70, in the Fn. Bor.-Am. ii, 1831, p. 456, when and where Dr. Richardson dedicated the handsome bird to Sir John Barrow, of Arctic fame.",
+     "text": "The best figure is Swainson’s plate 70, in the Fn. Bor.-Am. ii, 1831, p. 456, when and where Dr. Richardson dedicated the handsome bird to Sir John Barrow, of Arctic fame.",
+     "differences": [
+      {
+       "text_layer": "Swaiuson's",
+       "scan": "Swainson's"
+      },
+      {
+       "text_layer": "Swainson's",
+       "scan": "Swainson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "size1",
+     "lenm",
+     "extm",
+     "range2",
+     "diff1",
+     "nest1",
+     "range1",
+     "name1",
+     "name2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 410,
+   "parts": [
+    [
+     "^30 SYSTEMATIC SYNOPSIS.",
+     "high latitudes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 410,
+   "parts": [
+    [
+     "This case is",
+     "above noted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "size1",
+  "lenm",
+  "extm",
+  "range2",
+  "diff1",
+  "nest1",
+  "range1",
+  "name1",
+  "name2"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "bird": "Pulsatrix perspicillata",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

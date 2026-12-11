@@ -1,0 +1,429 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Geococcyx californianus",
+ "common": "Greater Roadrunner",
+ "card": {
+  "id": 140,
+  "common": "Greater Roadrunner",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Roadrunners rarely fly, but will jump up to snatch prey out of the air.",
+  "power": "Look at a [card] from the deck. If less than 50cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 85,
+   "page": "605",
+   "lines": [
+    [
+     85,
+     46
+    ],
+    [
+     85,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "605",
+     "text_layer": "G. califuriiia'iius. (r)f California. Figs. 4 HI, 417.) Ground Cuckoo. Chaparral Cock. Ivoad Kinnkr. Snake Killer. Lizard 1*.ii;d. Churca. Palsano.",
+     "text": "G. california'nus. (Of California. Figs. 416, 417.) Ground Cuckoo. Chaparral Cock. Road Runner. Snake Killer. Lizard Bird. Churca. Paisano.",
+     "differences": [
+      {
+       "text_layer": "califuriiia'iius",
+       "scan": "california'nus"
+      },
+      {
+       "text_layer": "(r)f California",
+       "scan": "(Of California"
+      },
+      {
+       "text_layer": "Figs. 4 HI, 417.",
+       "scan": "Figs. 416, 417."
+      },
+      {
+       "text_layer": "Ivoad Kinnkr",
+       "scan": "Road Runner"
+      },
+      {
+       "text_layer": "Lizard 1*.ii;d",
+       "scan": "Lizard Bird"
+      },
+      {
+       "text_layer": "Palsano",
+       "scan": "Paisano"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "G. californianus, “Ground Cuckoo”, “Chaparral Cock”, “Road Runner”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n84/mode/1up",
+   "note": "The heading is given to the name “Paisano.”; the last of the Key's names for the bird is divided at the line's end (“Corre-” and “camino.”), and the print does not show whether it has a hyphen.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 86,
+   "page": "606",
+   "lines": [
+    [
+     86,
+     16
+    ],
+    [
+     86,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "606",
+     "text_layer": "Nearly two feet long; tail a foot or less; wing Q-7 inches; tarsus 2.00; bill 1.66-2.00.",
+     "text": "Nearly two feet long; tail a foot or less; wing 6–7 inches; tarsus 2.00; bill 1.66–2.00.",
+     "differences": [
+      {
+       "text_layer": "Q-7",
+       "scan": "6-7"
+      },
+      {
+       "text_layer": "6-7",
+       "scan": "6–7"
+      },
+      {
+       "text_layer": "1.66-2.00.",
+       "scan": "1.66–2.00."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 86,
+   "page": "606",
+   "lines": [
+    [
+     86,
+     17
+    ],
+    [
+     86,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "606",
+     "text_layer": "Western U. S., southerly; N. in the Pacific coast region through California to Oregon, and in the interior to Nevada, Utah, Colorado, and southwestern Kansas; E. to portions of Oklahoma and western and southeastern Texas; S. through much of Mexico, including Lower California; a common resident in most of its U. S. range.",
+     "text": "Western U. S., southerly; N. in the Pacific coast region through California to Oregon, and in the interior to Nevada, Utah, Colorado, and southwestern Kansas; E. to portions of Oklahoma and western and southeastern Texas; S. through much of Mexico, including Lower California; a common resident in most of its U. S. range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 86,
+   "page": "606",
+   "lines": [
+    [
+     86,
+     20
+    ],
+    [
+     86,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "606",
+     "text_layer": "A bird of remarkable aspect, noted for its swiftness of foot; aided by its wings held as outriggers, it taxes the horse in a race; feeds on fruits, reptiles, insects, land mollusks, sometimes small mammals and birds.",
+     "text": "A bird of remarkable aspect, noted for its swiftness of foot; aided by its wings held as outriggers, it taxes the horse in a race; feeds on fruits, reptiles, insects, land mollusks, sometimes small mammals and birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 86,
+   "page": "606",
+   "lines": [
+    [
+     86,
+     22
+    ],
+    [
+     86,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "606",
+     "text_layer": "Nest in bushes or low trees; a rather slight structure of twigs, with or without lining of various finer materials, as if the birds were just learning how to build, with a diameter of about a foot, and a depth of half as much; occasionally, an old nest of some other bird is appropriated.",
+     "text": "Nest in bushes or low trees; a rather slight structure of twigs, with or without lining of various finer materials, as if the birds were just learning how to build, with a diameter of about a foot, and a depth of half as much; occasionally, an old nest of some other bird is appropriated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 86,
+   "page": "606",
+   "lines": [
+    [
+     86,
+     25
+    ],
+    [
+     86,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "606",
+     "text_layer": "Eggs indefinitely few or many, 2 to 12 in a nest, perhaps not all laid by the same 9 > ordinarily 4 to 6, 7, 8, or 9, ovate or elliptical, white in ground color with an overlying chalky film whicli may take a slight yellowish tint, ranging in length from 1.45 to 1.75, averaging L55 X 1-20.",
+     "text": "Eggs indefinitely few or many, 2 to 12 in a nest, perhaps not all laid by the same ♀, ordinarily 4 to 6, 7, 8, or 9, ovate or elliptical, white in ground color with an overlying chalky film which may take a slight yellowish tint, ranging in length from 1.45 to 1.75, averaging 1.55 × 1.20.",
+     "differences": [
+      {
+       "text_layer": "same 9 > ordinarily",
+       "scan": "same ♀, ordinarily"
+      },
+      {
+       "text_layer": "whicli",
+       "scan": "which"
+      },
+      {
+       "text_layer": "L55 X 1-20.",
+       "scan": "1.55 × 1.20."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 87,
+   "page": "607",
+   "lines": [
+    [
+     87,
+     2
+    ],
+    [
+     87,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 87,
+     "page": "607",
+     "text_layer": "The development of the chicks is rapid; perfectly fresh eggs and newly-hatched young may be found together; and by the time the last young are breaking the shell the others may be graded up to half the size of the adult.",
+     "text": "The development of the chicks is rapid; perfectly fresh eggs and newly-hatched young may be found together; and by the time the last young are breaking the shell the others may be graded up to half the size of the adult.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n86/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n86/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "food1",
+     "nest1",
+     "size3",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 86,
+   "parts": [
+    [
+     "Bill dark horncolor;",
+     "scales yellowish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 86,
+   "parts": [
+    [
+     "They are laid",
+     "deposited, and"
+    ],
+    {
+     "leaf": 87,
+     "p": [
+      "cue ULID.^ —",
+      "each egg."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 87,
+   "parts": [
+    [
+     "They are singular",
+     "a Magpie!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "food1",
+  "nest1",
+  "size3",
+  "nest3"
+ ]
+}

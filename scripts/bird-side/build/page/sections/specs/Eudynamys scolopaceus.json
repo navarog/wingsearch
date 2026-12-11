@@ -1,0 +1,938 @@
+{
+ "bird": "Eudynamys scolopaceus",
+ "slug": "asian-koel",
+ "name": "Asian Koel",
+ "sources": {
+  "wikipedia": "Asian_koel",
+  "wikidata": "Q798401"
+ },
+ "why": [
+  "The lead is the call: the article has the koel a familiar bird with loud calls and its very name an echo of a sound, and the 1880 book counts it among the noisiest birds of its island and writes the male’s note out in letters. The book’s letters and the article’s stand in the same part.",
+  "Laying in other birds’ nests fills Nesting and Behaviour, where the article gives numbers (the days to hatching and to fledging share one ruler). The book’s inches stand in its own words under the article’s centimetres. The map is the book’s for Sri Lanka and India and the article’s sentences for the other lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The loud call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The koel is a familiar bird with a loud call. Poems, myths and folk tales often speak of it.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1880 book on the birds of Ceylon (today’s Sri Lanka) counts it among the noisiest birds there: its call makes the woods and rice fields ring.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "That book has the bird under the names of its own day: the Indian Koel, Eudynamys honorata.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "The 1880 book writes the male’s note as “ku-il, ku-il” or “koyo koyo”. Each time it climbs higher and grows stronger, until it rings through the woods.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p1/s9",
+      "from": "song of the male",
+      "to": "koo-Ooo"
+     },
+     "lead_in": "The male’s song, as Wikipedia writes it"
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "39–46",
+        "unit": "cm",
+        "as": "39–46 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "190–327",
+        "unit": "g",
+        "as": "190–327 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A grown male, in an 1880 book",
+       "stat": {
+        "id": "len-m",
+        "word": "size15",
+        "from": "Length 15·0 to 15·3 inches",
+        "to": "Length 15·0 to 15·3 inches"
+       }
+      },
+      {
+       "kicker": "A grown female, in the same book",
+       "stat": {
+        "id": "len-f",
+        "word": "size16",
+        "from": "Length 15·5 to 16·5 inches",
+        "to": "Length 15·5 to 16·5 inches"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Of the form called the nominate race, the male is bluish black and glossy. His eye is crimson, his bill a pale greenish grey, and his legs and feet are grey.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female of that form has a brownish crown and reddish-brown streaks on her head. Her back is dark brown, spotted white and buff, and her underside whitish with heavy stripes.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Light woodland and farmed land are where it lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880 book finds it in groves of trees, in compounds, on wooded knolls among rice fields, and in jungle that is near water or borders open ground.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab3",
+      "say": "The same book calls it a skulking bird: it loves to hide in thick trees and tangled bushes, and in the shade of trees whose tops are matted with creepers.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p4/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits”, which is Wikipedia’s word. “Berries” is an 1880 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grown koels feed mainly on fruit. Among cuckoos that is unusual. All the same the koel is an omnivore, and also eats eggs, caterpillars, insects and small animals with backbones.",
+      "on": [
+       "wp:Behaviour/p3/s2",
+       "wp:lead/p1/s5",
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book calls it almost entirely a fruit-eater, greedy for all sorts of juicy seeds and berries, and fond of the fruit of the banyan.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Its writer once took two whole nuts of the kitool palm from the stomach of a male.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A koel’s mouth opens wide. It can swallow big fruits, hard palm fruits among them.",
+      "on": [
+       "wp:Behaviour/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Koels eat fruits known to be poisonous to mammals: those of the plant Cascabela thevetia.",
+      "on": [
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs laid in a single host nest",
+       "stat": {
+        "id": "pernest",
+        "wpw": "wp:Behaviour/p2/s10",
+        "from": "usually lay only an egg or two"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Until the eggs hatch",
+        "stat": {
+         "id": "hatch",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "12 to 14 days",
+         "on": [
+          "wp:Behaviour/p2/s12"
+         ]
+        }
+       },
+       {
+        "label": "Until the young can fly",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–28",
+         "unit": "days",
+         "as": "20 to 28 days",
+         "on": [
+          "wp:Behaviour/p2/s14"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The koel lays in the nest of another bird, such as a jungle crow or a house crow, and leaves that bird to raise its young.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book has it laying, in Ceylon’s Western Province, nearly always in the nest of the Black Crow, in May and June: not, as in India, in that of “the smaller citizen species”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "No koel is known to lay in a host’s nest that is still empty. In Pakistan a study found that the koel’s first eggs came, on average, within a day and a half of the first egg the host laid.",
+      "on": [
+       "wp:Behaviour/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young koels came out of the egg about 3 days sooner than the hosts’ own chicks.",
+      "on": [
+       "wp:Behaviour/p2/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male may keep the host birds busy while the female lays her egg in their nest. More often, though, the female comes to the nest alone.",
+      "on": [
+       "wp:Behaviour/p2/s6",
+       "wp:Behaviour/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Eggs and chicks of the hosts are not always pushed out by the young koel, and unlike some other cuckoos it does not try to kill the chicks beside it.",
+      "on": [
+       "wp:Behaviour/p2/s13",
+       "wp:Behaviour/p2/s15"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Early on, its call is like a crow’s.",
+      "on": [
+       "wp:Behaviour/p2/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Mother koels are known to have fed young koels in the hosts’ nests. Grown males have not been noted feeding young that have left the nest.",
+      "on": [
+       "wp:Behaviour/p2/s19",
+       "wp:Behaviour/p2/s20"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "one of the noisiest birds in Ceylon",
+       "to": "one of the noisiest birds in Ceylon"
+      }
+     },
+     {
+      "area": "su-INX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range7",
+       "from": "very common in most parts of the Indian peninsula",
+       "to": "very common in most parts of the Indian peninsula"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range8",
+       "from": "Ramisserum Island",
+       "to": "Ramisserum Island"
+      },
+      "why": "an island; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range8",
+       "from": "in the Palani hills",
+       "to": "in the Deccan"
+      },
+      "why": "hills and a region; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "the Jaffna peninsula",
+       "to": "the Jaffna peninsula"
+      },
+      "why": "a peninsula of the island; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Ceylon” is drawn as Sri Lanka: this site’s own match of an old name. India’s main part is filled whole, though the book says “most parts of the Indian peninsula”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "voice1",
+     "range7",
+     "range8",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IRN",
+      "PAK",
+      "BGD",
+      "MDV"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iran, Pakistan, India, Bangladesh, Maldives"
+     }
+    },
+    {
+     "area": "su-CHI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "China"
+     }
+    },
+    {
+     "area": [
+      "IDN",
+      "MYS",
+      "BRN"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "the Greater Sundas"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Singapore"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Behaviour/p2/s3",
+      "from": "Southern Thailand"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Behaviour/p2/s5",
+      "from": "the Philippines"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India’s main part are filled from a book of 1880; every other land for a sentence of Wikipedia’s. China’s main part is coloured whole, though the first line below says only its south; Thailand whole for “Southern Thailand”; Indonesia, Malaysia and Brunei whole for “the Greater Sundas”. Not coloured: lands between the two ends of the range in that line, unless another sentence names them; any land for the wide names “the Indian subcontinent” and “Southeast Asia”, which stand beside “China” in its sentence; and Australia, named in the last line below only for populations that may move very far.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is mostly a bird that stays all year and breeds where it lives, in the tropical south of Asia. That range runs from Iran, Pakistan, India, Sri Lanka, Bangladesh and the Maldives to the south of China and the Greater Sunda islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880 book found it all over the low country of Ceylon (today’s Sri Lanka), as common in the north of the island as in the south, and very common in most parts of the Indian peninsula.",
+      "on": [
+       "range2",
+       "range3",
+       "range7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Koels have great potential for settling in new places. The 1980s saw the first of them arrive in Singapore, where they grew very common.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Some populations may move very far and turn up in places such as Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By tradition people think highly of the koel for its song. It is revered in a text called the Manusmriti, which has a decree to protect koels from harm.",
+      "on": [
+       "wp:In_culture/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Koels were once very popular cage birds in India. They were hardy: fed even on boiled rice, they lived up to 14 years in captivity.",
+      "on": [
+       "wp:In_culture/p2/s1",
+       "wp:In_culture/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the Vedas, Sanskrit writings of about 2000 BC, the koel is Anya-Vapa: a name that has been translated as: raised by others.",
+      "on": [
+       "wp:In_culture/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "That has been read as the earliest written mention of a bird that leaves its young for others to raise.",
+      "on": [
+       "wp:In_culture/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book passes on a remark of a writer named Layard: poets liken the koel’s note to the voices of the women they love, voices that cannot be very soft, for the koel can be heard a mile away!",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Sri Lanka the koel is tied to the Sinhalese New Year. The belief is that the call of koels tells of the new year’s coming, in April.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “koel” began as an echo of a sound. So did the Sanskrit name “Kokila”, and so did the bird’s names in several languages of India.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Eudynamys, a name built from Ancient Greek words for “fine” and for “power” or “strength”. Scolopaceus is Modern Latin for “snipe-like”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1880 book adds that the male’s cry may often be heard at night.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the page ran over sixty statements; the lead keeps the note itself"
+  },
+  {
+   "say": "Koels are very vocal while they breed, with a range of calls; in the Indian subcontinent that season is March to August.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the lead was full; the book’s lines carry the loudness"
+  },
+  {
+   "say": "An 1880 book: both sexes are far noisier in May and June, the breeding season in Ceylon, than at other times.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the book’s months stand in its line under Nesting"
+  },
+  {
+   "say": "The female has a shrill call, which the article writes out in letters.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "a page shows one block of the article’s own words, and that is the male’s song"
+  },
+  {
+   "say": "An 1880 book passes on a third way of writing a note of the male, from Blyth; its writer had not heard that note himself.",
+   "on": [
+    "food2"
+   ],
+   "why": "hearsay in the book’s own telling; the note its writer did hear stands in the lead"
+  },
+  {
+   "say": "An 1880 book: the eye crimson, the bill a pale bluish green and dusky round the nostrils, the legs and feet leaden blue.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage does not say whose colours they are; the article’s colours of the male stand on the face (see the doubts)"
+  },
+  {
+   "say": "A young bird is more like the male above, and its beak is black.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; Size and look keeps the male and the female"
+  },
+  {
+   "say": "The other forms of the bird differ in colour and in size.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "says little without examples"
+  },
+  {
+   "say": "Its wing feathers are moulted in a pattern unlike that of other cuckoos that lay in others’ nests.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "too technical for a child of ten"
+  },
+  {
+   "say": "Fruits with big seeds are sometimes brought up again quickly, close to the tree; small-seeded ones are swallowed and their seeds probably land farther off.",
+   "on": [
+    "wp:Behaviour/p3/s5"
+   ],
+   "why": "Food has its four tiles"
+  },
+  {
+   "say": "An 1880 book has it from Blyth that the koel throws out the big seeds of a fruit by the mouth.",
+   "on": [
+    "food2"
+   ],
+   "why": "agrees with the article’s sentence on big-seeded fruits, which is not shown either: Food is full"
+  },
+  {
+   "say": "A koel will sometimes guard a fruiting tree it feeds in and drive other fruit-eaters off.",
+   "on": [
+    "wp:Behaviour/p3/s3"
+   ],
+   "why": "Food and Behaviour are full"
+  },
+  {
+   "say": "In India the koel has been noted as especially important for spreading the sandalwood tree.",
+   "on": [
+    "wp:Behaviour/p3/s4"
+   ],
+   "why": "needs the spreading of seeds explained; Food is full"
+  },
+  {
+   "say": "Now and then it has been known to take small birds’ eggs.",
+   "on": [
+    "wp:Behaviour/p3/s7"
+   ],
+   "why": "the line on its omnivory names eggs already"
+  },
+  {
+   "say": "Before 1880 the jungle crow was its only known host in Sri Lanka; later it changed to the house crow.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the 1880 book’s own line under Nesting says which crow it used then; Nesting is full (see the doubts)"
+  },
+  {
+   "say": "One study in India found koel eggs in 5% of the nests of one kind of crow and in 0.5% of another’s.",
+   "on": [
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "the sentence gives the two crows by their scientific names alone"
+  },
+  {
+   "say": "In Bangladesh it uses the nests of the long-tailed shrike, the common myna and the house crow, and the sentence gives a rate for each: the shrike’s is the highest, at about 35.7%.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "three figures in one sentence cannot stand as figures of their own; Nesting is full"
+  },
+  {
+   "say": "Koels tended to prefer host nests that were low and near fruit trees.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "In southern Thailand and on the Malay Peninsula koels changed hosts late in the twentieth century, from crows to mynas, as mynas grew commoner.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "Nesting and Behaviour are full; Thailand is on the map for this sentence"
+  },
+  {
+   "say": "Other hosts on record: a black drongo, the European magpie, possibly an oriole, and in the Philippines the coleto, which nests in holes.",
+   "on": [
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p2/s5"
+   ],
+   "why": "a list of names; the Philippines are on the map for the second sentence"
+  },
+  {
+   "say": "From some host nests seven to eleven koel eggs have been reported, at the most.",
+   "on": [
+    "wp:Behaviour/p2/s10"
+   ],
+   "why": "the same sentence gives the usual egg or two, which stands as the figure; the larger count is hedged twice over"
+  },
+  {
+   "say": "Before she lays, a female may take one of the host’s eggs away.",
+   "on": [
+    "wp:Behaviour/p2/s11"
+   ],
+   "why": "the page ran over sixty statements"
+  },
+  {
+   "say": "Why the young koel leaves the hosts’ chicks alone: some scholars think that throwing them out would cost a small chick more than it would gain.",
+   "on": [
+    "wp:Behaviour/p2/s16",
+    "wp:Behaviour/p2/s17",
+    "wp:Behaviour/p2/s18"
+   ],
+   "why": "a hypothesis, and a hard one for a child of ten"
+  },
+  {
+   "say": "Its home, told shortly: Southeast Asia, China and the Indian subcontinent.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the range line names the lands one by one; the two wide names would stand over a map that colours no land for them"
+  },
+  {
+   "say": "An 1880 book gives the average size of some eggs as 1·31 by 0·95 inch.",
+   "on": [
+    "size14"
+   ],
+   "why": "the passage does not say whose nests the eggs came from; the page was at sixty statements"
+  },
+  {
+   "say": "Koels were among the first birds to settle Krakatau, a volcanic island.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the map’s set has no area for that island; Range is full"
+  },
+  {
+   "say": "In 1747 George Edwards pictured and described a koel from a specimen of Bengal; in 1758 Linnaeus named it Cuculus scolopaceus.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page ran over sixty statements; Its names keeps the echo and the meanings"
+  },
+  {
+   "say": "Edwards’s own English name for it, a “Cuckow” that is brown, spotted and Indian.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a name of six words cannot stand in a line of this site’s without being copied"
+  },
+  {
+   "say": "It is close kin to the black-billed koel and the Pacific koel, which some count with it as one species.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs species and subspecies explained"
+  },
+  {
+   "say": "The koel is a symbol much used by poets of India, Pakistan and Nepal.",
+   "on": [
+    "wp:lead/p1/s7"
+   ],
+   "why": "the lead says that poems speak of it; the three lands are named there for poetry, not as places of the bird"
+  },
+  {
+   "say": "Puducherry, a union territory of India, has made it its state bird.",
+   "on": [
+    "wp:In_culture/p1/s7"
+   ],
+   "why": "about people more than about the bird; Fun facts has three"
+  },
+  {
+   "say": "Parasites of the koel have been described: lice, nematodes and protozoa like those of malaria.",
+   "on": [
+    "wp:Behaviour/p5/s1"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Wikidata names two habitats, each with the Red List as its source: moist broadleaf forests of the tropics and subtropics, and shrubland.",
+   "on": [
+    "wd:P2974"
+   ],
+   "why": "the article’s and the book’s words for the habitat are plainer; Habitat keeps to them"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Asian koel”, the revision of 22 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q798401, as it stood on 5 December 2026: no wingspan. Legge, 1880, pp. 251–253, in the passages this site holds: the folded wing only (“wing 7·0 to 7·4” of the male)."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch. The koel lays in other birds’ nests, and Wikipedia counts only the eggs it lays in one such nest; Nesting shows that count as what it is.",
+   "looked": "Wikipedia, “Asian koel”, the revision of 22 November 2026: its section Behaviour speaks of one egg left in the nest of another bird (the first sentence of its first paragraph) and of the eggs a koel usually leaves in one nest (the tenth sentence of its second paragraph); no sentence, list, table or caption gives a clutch of the bird’s own. Wikidata, item Q798401, as it stood on 5 December 2026: none. Legge, 1880, pp. 251–253, in the passages this site holds: the size of some eggs, and no number of them.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The book’s name for the bird: the 1880 book heads its account Eudynamys honorata, the Indian Koel. It is the card’s bird under an older name; the heading itself does not say so, the packet of this bird does. A first wording said “the same bird under an older name”, and a second reader doubted it, since the heading cannot carry that; the lead now says once that the book has the bird under the names of its own day.",
+  "Old names: the book’s “Ceylon” is told as today’s Sri Lanka wherever a line tells it. No source in hand states the match; it is this site’s own, and the line under the legend says so.",
+  "The length: the article gives 39–46 cm for the bird. The 1880 book measured males at 15·0 to 15·3 inches and females at 15·5 to 16·5 inches, which lies at the lower end of the article’s span. The book’s measures are held as quotations, not as numbers, so they stand in the book’s own words and units and are not turned into metric or set on a ruler.",
+  "The colours: the article gives the nominate male a bill of pale greenish grey, and legs and feet that are grey; the 1880 book has the bill pale bluish green and the legs and feet leaden blue, in a passage that does not say whose they are. The article’s stand on the face, the book’s among the candidates. The page keeps the article’s term “nominate race”, which it cannot explain from its sources.",
+  "The female’s look: the article’s sentences on the back and on the underside do not name the female; they follow the sentence on the female, and the page reads them as hers.",
+  "The food: the 1880 book calls the koel almost exclusively a fruit-eater; the article calls it omnivorous and says the grown birds eat mostly fruit. The article’s stands first, the book’s under it as an old book’s.",
+  "The clutch: the bird lays in other birds’ nests, and no source in hand gives a clutch of its own. A first wording set the article’s count for one host nest under the name “Eggs in a clutch”; a second reader doubted the name, since a clutch can be read as the female’s own. The count now stands under a name that says what it is, and a note in the sources says that no clutch is shown. The article’s first sentence on breeding speaks of one egg; the sentence shown says an egg or two, and names much larger counts as reported from some nests (among the candidates).",
+  "The host in Sri Lanka: the article says only the jungle crow was known as host there before 1880, and that the bird later changed to the house crow. The 1880 book has it laying nearly always in the nest of Corvus levaillanti, which it calls the Black Crow. No source in hand says that the Black Crow and the jungle crow are one bird; the page tells the book’s crow under the book’s name and keeps the article’s sentence among the candidates.",
+  "The season: the article gives March to August for the Indian subcontinent; the 1880 book gives May and June for Ceylon’s Western Province. The book’s months stand in its own line.",
+  "The voice: the article writes the male’s song one way, the 1880 book another. Both are shown, each as its source’s; nothing says they are the same sound.",
+  "The map, Sri Lanka and India: filled for the 1880 book’s words (“Ceylon”; “the Indian peninsula”). India is drawn as its main part: no source names the Andamans, the Nicobars or Lakshadweep. The article names both lands too.",
+  "The map, the range sentence: the article tells the range by its two ends, a row of six lands and then two more names. Iran, Pakistan, Bangladesh and the Maldives are filled as one place (the words shown hold India as well, which is the book’s fill); the lands between the two ends are not named and stay plain.",
+  "The map, China: the article’s opening names China alone, beside two wide regions, and the main part is filled whole for it; the range sentence says only southern China. The line under the map says so. Hainan is not filled: no sentence names it. The opening’s sentence stands behind the place in the legend and under no line of the page (among the candidates).",
+  "The map, the Greater Sundas: drawn as Indonesia, Malaysia and Brunei, each whole, though the islands so named are only a part of the first two. The line under the map says so.",
+  "The map, Thailand, the Philippines, Singapore: each is filled for a sentence that tells something else of the bird there (a change of hosts, a host, its arrival). Thailand is filled whole though the sentence says its south.",
+  "The map, not filled: Australia (the article says only that some populations may turn up there after long movements; a line of Range tells it, and the line under the map names the land as not coloured); the lands of “the Indian subcontinent” and of “Southeast Asia” that no sentence names by themselves (the line under the map gives the two wide names); Krakatau (an island for which the map’s set has no area); Bengal (one specimen of 1747), Puducherry (its state bird) and Nepal (its poetry), which the article names in passing. The last four are named in no line of the page.",
+  "The 1880 book’s sentence on the several kinds of koel east of the Bay of Bengal speaks of the bird’s relatives, not of this bird; it is neither on the map nor in the list of what is not drawn. The Western Province of the book’s line under Nesting lies in Sri Lanka, which is filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, a threat or the trend of its numbers; the other two tiles of Conservation tell how people have treated the bird.",
+  "The Vedas: the article dates them to about 2000 BC and gives two translations of the name; the page tells the first in its own words, without quotation marks, because words in quotation marks on this page are a book’s unless marked as Wikipedia’s.",
+  "Not used from Wikidata: the range map image (it names no source of its own, and a page reads nothing from a map of someone else’s) and the two habitats (among the candidates).",
+  "The card prints a wingspan of 62 cm; a page shows only the card’s nest, and no source in hand gives a wingspan.",
+  "The length of the page: 60 statements and about 1,290 words on the face, above the guides’ aim. The map takes many of both: eight places in the legend, three places not drawn, and the two lines about the map (about 125 words). Cut for length, and kept among the candidates: the cry at night, the female taking out a host’s egg, Edwards and Linnaeus, the short line of the article’s opening on the range. The line on the fruit diet and the line on omnivory stand as one statement."
+ ],
+ "status_read": []
+}

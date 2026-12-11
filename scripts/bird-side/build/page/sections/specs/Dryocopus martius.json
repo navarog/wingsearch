@@ -1,0 +1,875 @@
+{
+ "bird": "Dryocopus martius",
+ "slug": "black-woodpecker",
+ "name": "Black Woodpecker",
+ "sources": {
+  "wikipedia": "Black_woodpecker",
+  "wikidata": "Q143284"
+ },
+ "why": [
+  "The article opens with the bird’s size: no woodpecker of Europe is larger. So the lead is its size, with the bird set against its wings and its bill on one ruler, and the holes it digs for others right under it; the page has no picture, because the packet names no figure of the book.",
+  "The book is John Gould’s of 1873 on the birds of Great Britain, and its writer does not hold the bird to be British: he passes on thirty reported instances and believes that none was verified. The page tells that story as his (in Range and in a fun fact) and fills no part of Britain; the map takes from the book only the lands he gives the bird outright."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The biggest woodpecker of Europe",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No woodpecker in Europe is bigger, and none in its part of Asia. It ranks among the largest woodpeckers of the world.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "45–55",
+         "unit": "cm",
+         "as": "45 to 55 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "64–84",
+         "unit": "cm",
+         "as": "64 to 84 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "5–6.7",
+         "unit": "cm",
+         "as": "5 to 6.7 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "key1",
+      "say": "The holes it digs give homes to many other kinds of birds and mammals. So in many of the habitats it uses, it is counted a “keystone” species.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Average weight",
+       "stat": {
+        "id": "weight",
+        "fig": "250–400",
+        "unit": "g",
+        "as": "approximately 250 to 400 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is the size of a crow, and black all over but for its red crown.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in forested country and prefers wide stretches of mature woodland, whether coniferous, tropical, subtropical or boreal.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is very widespread in mountain and lowland forests, and has been seen from 100 m up to 2,400 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s5",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet is mostly carpenter ants. It hammers at dead trees with its bill to dig them out, and the grubs of wood-boring beetles too.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1873 book says it eats insects, and searches for them in the crevices of the bark of decaying trees.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–8",
+        "unit": "eggs",
+        "as": "two to eight eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Young leave after",
+       "stat": {
+        "id": "fledge",
+        "fig": "18–35",
+        "unit": "days",
+        "as": "18 to 35 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it more than likely picks a tree sick with a fungus, heart rot for one; some birds use a healthy, living tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Once it has a hole, it chips down through the trunk to make a nesting chamber, lined with nothing but the woodchips of the work.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays one clutch, on average of four to six eggs. Both parents take turns sitting on the eggs, and both feed and brood the chicks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Unlike other woodpeckers, it does not fly in dips and bounds: it beats its wings slowly, in a way that looks unsteady, and holds its head up.",
+      "on": [
+       "wp:Description/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "It has two calls. The first is a short, high note, a loud whistle written kree-kree-kree; the second is a shrill screech given in flight.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11",
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat6",
+       "from": "the pine-forests of Norway, Sweden",
+       "to": "the pine-forests of Norway, Sweden"
+      }
+     },
+     {
+      "area": [
+       "CHE",
+       "su-ITY",
+       "TUR",
+       "GRC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Switzerland, Sicily, Turkey, Greece",
+       "to": "Switzerland, Sicily, Turkey, Greece"
+      }
+     },
+     {
+      "area": [
+       "DEU",
+       "su-RUE",
+       "su-RUA",
+       "JPN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "Germany, Russia, Siberia, and Japan",
+       "to": "Germany, Russia, Siberia, and Japan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat6",
+       "from": "Finmark",
+       "to": "Finmark"
+      },
+      "why": "the passage sets this name beside Norway and Sweden and says no more of where it lies"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the Ionian Islands",
+       "to": "the Ionian Islands"
+      },
+      "why": "a group of islands, named as a whole; the passage names no single island"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "if I mistake not",
+       "to": "specimens from Northern China"
+      },
+      "why": "the book’s writer is not sure of it (“if I mistake not”), and he speaks of specimens that were shown to him"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "it had sometimes been seen in Devonshire",
+       "to": "it had sometimes been seen in Devonshire"
+      },
+      "why": "a report that the book passes on: one man informed another that the bird had sometimes been seen there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "name3",
+       "from": "thirty notices of its occurrence in various English counties",
+       "to": "thirty notices of its occurrence in various English counties"
+      },
+      "why": "notices that others recorded, and sightings that people stated to the writer: the passage tells what was reported"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "voice1",
+       "from": "thirty reported instances of this bird in Great Britain",
+       "to": "thirty reported instances of this bird in Great Britain"
+      },
+      "why": "instances that were reported, and that another man counted up: reports of the bird, not a statement of the book’s own that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "habitat5",
+       "from": "Apart from England, and even just over the North Sea",
+       "to": "Apart from England, and even just over the North Sea"
+      },
+      "why": "England is named as the land set aside (“apart from England”), and “just over the North Sea” tells a direction across a sea, not a land"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "habitat7",
+       "from": "It is not found in the Atlas range, in North Africa",
+       "to": "the limit of its range in a southern direction"
+      },
+      "why": "the book says the bird is not found in the Atlas range, in North Africa (at least a list of the birds of Algeria does not include it), and names the European shores of the Mediterranean as the limit of its range to the south"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "habitat14",
+       "from": "brought in the flesh from the Continent to the London markets",
+       "to": "brought in the flesh from the Continent to the London markets"
+      },
+      "why": "dead specimens carried to market: the passage does not give London as a home of the bird, and “the Continent” names no single land"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ITX",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Italy"
+     }
+    },
+    {
+     "area": [
+      "PRK",
+      "KOR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Korea"
+     }
+    },
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "China"
+     }
+    },
+    {
+     "area": [
+      "IRN",
+      "KAZ"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iran",
+      "to": "Kazakhstan"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Norway (its main part) and Sweden are each filled whole, though the book speaks of their pine-forests. Finmark and the Ionian Islands, which it also names, are not drawn.",
+    "on": [
+     "habitat6",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873; for sentences of Wikipedia’s it adds Italy (its main part), Korea, China, Iran and Kazakhstan. The book’s “Russia, Siberia” is drawn as Russia in Europe and in Asia. Great Britain is not filled, neither England nor Devonshire: the book tells of thirty reported instances of the bird there, and its writer believed that none was verified. Ireland, which the first line below leaves out of the range, is not filled; nor is Spain, named below as an end of the range. No other land of Europe or Asia is filled, though that first line gives the bird the whole of Europe but Great Britain, Ireland and the far north of Scandinavia; Norway (its main part) and Sweden are filled whole all the same. Finmark and the Ionian Islands, which the book also names, are not drawn; nor is North Africa, where it says the bird is not found. China is filled for Wikipedia’s sentence alone: the book names Northern China with an “if I mistake not”.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd6",
+     "nd7",
+     "nd8",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "From Spain its range spreads east over the whole of Europe, except Great Britain, Ireland and the far north of Scandinavia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Parts of Asia are home to it too, Korea, Japan and China among them; the article adds the Middle East, naming Iran and Kazakhstan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate. Its range reaches farthest south in Spain and Italy.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is noticeably missing from the British Isles. People have reported about 80 sightings in the UK, some of them disputed.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "John Gould’s 1873 book on the birds of Great Britain tells of thirty reported instances there. Gould believed that not one claimant could point to an authenticated British-killed specimen.",
+      "on": [
+       "voice1",
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is expanding. It can breed with success in most places where wide woodland is left.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It declined when forests were cleared across much of Asia and Europe. Where forest was restored, it has increased in parts of Europe.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In fairy tales across its range it plays the villain, thanks to its piercing yellow eyes and its manic, high-pitched calls.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The writer of an 1873 book suspected that some “British” specimens came from London’s markets, where they were often brought in the flesh from the Continent. He knew of one bought there and palmed off as British.",
+      "on": [
+       "habitat14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, described it formally in 1758 and gave it the name Picus martius. That was in his Systema Naturae, tenth edition.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1873 book heads its account “Great Black Woodpecker”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Among woodpeckers that are sure to exist today, only the great slaty woodpecker is bigger; the Magellanic woodpecker weighs about as much on average.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the lead already says it is among the world’s largest; left out for length"
+  },
+  {
+   "say": "Its tail measures 15.9 to 17.3 cm, its wing chord 22.7 to 26 cm and its tarsus 3.6 to 4 cm.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler keeps to length, wings and bill; three more rows a child would not miss"
+  },
+  {
+   "say": "A young bird looks much the same, only less glossy; the red of its crown is duller, and its throat and bill are a paler grey.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A male’s whole crown is red. A female is red only at the top of the hindcrown.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1873 book describes the eyes as bright king’s yellow, and the plumage as dull black with a slight tinge of green on the neck and chest.",
+   "on": [
+    "size5"
+   ],
+   "why": "a fun fact already has the yellow eyes, from the article; left out for length"
+  },
+  {
+   "say": "The 1873 book says the female has only the back part of the head scarlet.",
+   "on": [
+    "size6"
+   ],
+   "why": "the article says the same of the female; neither is shown, for length"
+  },
+  {
+   "say": "Wikidata has a mass of 11.8 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article gives no weight at hatching to set beside it; left out for length"
+  },
+  {
+   "say": "Wikidata calls its daily round diurnality: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "no sentence of the article speaks of it, and one bare word is no tile"
+  },
+  {
+   "say": "It tends to settle in forest of old growth or in large stands, and digs a big hole in a tree to live in.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "Habitat already has mature woodland, and Nesting the hole"
+  },
+  {
+   "say": "The 1873 book says it finds “a congenial home” in the pine-forests of Norway, Sweden and Finmark, where it breeds and rears its young.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "the map’s legend shows the book’s own words for Norway and Sweden; left out for length"
+  },
+  {
+   "say": "Outside the breeding season, the chance is greater of meeting it in marginal woods close to people’s homes.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "What it eats is fairly predictable: a narrow choice that stays the same.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its large bill, its size and its great strength let it reach prey fairly deep inside a tree.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "left out for length; the line on its food has the hammering"
+  },
+  {
+   "say": "It also keeps the numbers of wood-boring insects down, which helps to protect the trees.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Like every woodpecker it has a neck with very strong muscles; its legs are short and stumpy, its claws long and sharp, its tail feathers very stiff.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the first half is said of all woodpeckers; left out for length"
+  },
+  {
+   "say": "The hole is most often in a poplar or a pine that is alive.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "another sentence has the bird more than likely choosing a diseased tree; the page keeps to that one, and doubts says so"
+  },
+  {
+   "say": "Nestlings may struggle to the nest’s entrance so as to be fed first; after leaving, the young stay one more week with the adults.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "Nesting has its four tiles; left out for length"
+  },
+  {
+   "say": "Now and then people count it a nuisance, because it damages houses, power lines and communication poles; some birds die by electrocution or are culled.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It normally needs mature trees and plenty of standing dead trees to keep up a breeding population.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "left out for length; Habitat has the mature woodland"
+  },
+  {
+   "say": "Western jackdaws regularly take over its nest holes; Ural owls, eagle-owls, goshawks, common buzzards and golden eagles are recorded as preying on it.",
+   "on": [
+    "wp:Status/p1/s9",
+    "wp:Status/p1/s11"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is close kin to North America’s pileated woodpecker and South America’s lineated woodpecker, and fills their niche in Europe.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "it names two far lands that are no place of this bird; left out for length"
+  },
+  {
+   "say": "Today it stands in the genus Dryocopus, which Friedrich Boie, a German naturalist, introduced in 1826. Linnaeus gave Europe as its locality; today Sweden is taken to be meant.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names has the formal description and the book’s name; left out for length"
+  },
+  {
+   "say": "The town of Nurmijärvi in Finland has taken it as its town bird, and the local football club NJS as its logo.",
+   "on": [
+    "wp:Cultural_significance/p1/s1",
+    "wp:Cultural_significance/p1/s2"
+   ],
+   "why": "left out for length; it names Finland in passing, a land the map does not fill"
+  },
+  {
+   "say": "People think it is the woodpecker that the old Italic Iguvine Tablets call peiqu, in their rules for reading omens from birds.",
+   "on": [
+    "wp:Cultural_significance/p2/s1"
+   ],
+   "why": "hard to tell a child in one line; left out for length"
+  },
+  {
+   "say": "The 1873 book says that every ornithologist of repute from Montagu to Yarrell had counted it among Britain’s birds, and that people told its writer they had followed one from tree to tree, too shy to be shot.",
+   "on": [
+    "name3"
+   ],
+   "why": "Range and a fun fact already tell the book’s story of the British claims"
+  },
+  {
+   "say": "The 1873 book says Latham first described it as a British bird in 1785, on the word of a Mr. Tunstall that it had sometimes been seen in Devonshire.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "one more step of the same story; left out for length"
+  },
+  {
+   "say": "The 1873 book says it is not found in the Atlas range of North Africa, so that the European shores of the Mediterranean are its southern limit.",
+   "on": [
+    "habitat7"
+   ],
+   "why": "the line under the map says that North Africa is not drawn; left out for length"
+  },
+  {
+   "say": "The 1873 book calls it very shy and wary, and says its power of flight appears to be very limited.",
+   "on": [
+    "food1"
+   ],
+   "why": "left out for length; the article’s sentence on its flight stands on the page"
+  },
+  {
+   "say": "It has been recorded in Portugal too, as a vagrant.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a land where the bird is recorded as a vagrant; left out for length, and Portugal is not filled"
+  },
+  {
+   "say": "Because the British Isles lie so near its range in Western Europe, it may cross over regularly, the article says.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "a guess with a “may”; the line keeps to the sightings reported; left out for length"
+  },
+  {
+   "say": "The 1873 book pictures the bird to show how it differs from the Greater Spotted Woodpecker, the Jackdaw and the Nutcracker: its writer thought one or other of these had probably been mistaken for it.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "a third fun fact from the same story of the British claims; left out for length"
+  },
+  {
+   "say": "Nests seem to fail mainly through predation. The pine marten, its chief natural predator, eats eggs, chicks and brooding females, and often moves into the hole afterwards.",
+   "on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s7"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book (Gould, 1873, a book on the birds of Great Britain) does not hold the bird to be British: it passes on what others reported and says that none of it was verified. No line of the page says for the book that the bird lives in Britain, and no part of Britain is filled. What others claimed is told as their claim (thirty reported instances), the writer’s doubt as his.",
+  "The map, from the book: Norway (drawn as its main part, by the ruling on European lands) and Sweden for the pine-forests passage; Switzerland, Sicily, Turkey, Greece, Germany and Japan for their names; “Russia, Siberia” as Russia in Europe and Russia in Asia (Siberia by the ruled row; the fill rests on words that hold the name Russia too). All are drawn as “Lives”, though the first passage also says the bird breeds in Norway and Sweden.",
+  "The map, from the article: Italy (main part) as a southern end of the range that joins Switzerland; North and South Korea, China, Iran and Kazakhstan as named lands. Japan is named there too and is already filled for the book.",
+  "Spain is not filled. The article names it twice, both times as an end of the range (where the range starts in the west, and as a southern limit). No source names France or Portugal as a place of the bird, so Spain would stand apart from every other fill; by the rule an end that stands apart stays plain. The line under the map says so.",
+  "Europe is not filled as a whole, although the article gives the bird all of it but Great Britain, Ireland and the far north of Scandinavia: a fill of the continent would paint Britain and Ireland, and “not here” for a land with reported sightings was not tried. Only lands that a source names are filled.",
+  "Finland is not filled. One sentence, on a town that took the bird as its emblem, says the bird is fairly common in that town; the land is named in passing there, and the fact is not shown on the page.",
+  "The far north of Scandinavia: the article leaves it out of the range, while the book has the bird breeding in Finmark, and the map fills Norway’s main part and Sweden whole. The line under the map says that both are filled whole all the same.",
+  "Sicily is filled for the book alone; the article puts the southern limits of the range in Italy and Spain, and does not name the island.",
+  "Turkey is filled for the book alone. The Turkey of 1873 was a wider land than the area of that name today; the area filled lies inside it.",
+  "Northern China: the book names it with a hedge of its own and for specimens shown to its writer, so nothing is filled for the book; China is filled for the article’s sentence.",
+  "Portugal is not filled and not named on the page: the article has the bird there as a vagrant.",
+  "Why two names of the book are not drawn: no area of the map has the name Finmark, nor the name of the Ionian Islands. The reasons shown beside them keep to what the passages say (a name with no word of where it lies; a group of islands named as a whole), because the reader of such a reason is given the passage and not the list of areas.",
+  "North Africa in the line under the map stands for the book’s Atlas range, in North Africa, and its list of Algeria’s birds; the book concludes from them that the Mediterranean’s European shores are the southern limit.",
+  "The article counts Iran and Kazakhstan under the Middle East. The page says so as the article’s (“for which the article names”).",
+  "Sightings in Britain: the article has about 80 reported in the UK, some disputed; the 1873 book has thirty reported. Both are shown, each as its source’s.",
+  "The nest tree: one sentence has the bird more than likely choosing a tree that has a fungal disease, another has the hole usually in a poplar or a pine that is alive. The page shows the first; the second stands under candidates.",
+  "The clutch: the article has two to eight eggs, with four to six as the average. Wikidata’s litter size of 3.9 is no whole number and is not shown.",
+  "Wikidata’s 13 days on the eggs cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown; the article gives no such figure.",
+  "The weight is an average span in the article (approximately 250–400 g): the name over the figure says “Average weight” and the figure keeps “about”.",
+  "The wingspan: the article has 64 to 84 cm; the game card has 70 cm, which lies inside the span and is not shown.",
+  "The calls: the sentence on the first call is hard to follow (a single short note, written with three syllables, given only twice running). The page keeps the note and how it is written and leaves the count out.",
+  "Food pictures: “ants” under the ant and the book’s “insects” under the beetle (a stand-in, named under the pictures) are pairs a reader of pictures has held before. The article’s own words are “carpenter ants”; the line beside the pictures says so.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a listing; status_read is empty.",
+  "Length: 50 statements and 929 words on the face, of which the Range has 390 (the legend’s seven places, the line under the legend and the line under the map, which has to name every land left out). Thirty-two further facts stand under candidates; a reader may rule that more should go."
+ ]
+}

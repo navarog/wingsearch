@@ -1,0 +1,121 @@
+{
+ "bird": "Branta bernicla",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "England, in Scotland, and in Ireland",
+   "fact": "map1",
+   "why": "“during November and the three following months”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "winters",
+   "words": "England, in Scotland, and in Ireland",
+   "fact": "map1",
+   "why": "“during November and the three following months”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "England, in Scotland, and in Ireland",
+   "fact": "map1",
+   "why": "“during November and the three following months”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "at the Faroe Islands, and in Iceland",
+   "fact": "map2"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "at the Faroe Islands, and in Iceland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NSV",
+   "kind": "lives",
+   "words": "numerous all round Spitsbergen",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Siberia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "U.S.",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "winters",
+   "words": "Denmark",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "Japan",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In the eastern parts of America it is as numerous in winter as in our islands",
+   "why": "a part of a continent (“the eastern parts”); the book’s words hold the name of no single land",
+   "fact": "nd1"
+  },
+  {
+   "words": "has not yet been found on the Pacific side of that continent",
+   "why": "the book says, on Dr. Baird’s word, that the bird had not yet been found there",
+   "fact": "nd2"
+  },
+  {
+   "words": "it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea",
+   "why": "a bay and a sea; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "it did not remain near Felix Harbour, Boothia, to breed",
+   "why": "the book reports Captain Ross: the bird did not stay there to breed; and no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "It was found breeding on Parry’s Islands",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "the Mediterranean is the limit of its occurrence in a southern direction, since Loche states that it only occasionally appears in Algeria",
+   "why": "a sea named as a limit, and a land where, on Loche’s word, the bird appears “only occasionally”",
+   "fact": "nd7"
+  }
+ ]
+}

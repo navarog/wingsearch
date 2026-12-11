@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'THE GOSHAWK.'; the Latin name is set in small capitals with a full capital A, acute accents on the first A of Astur and on the A of palumbarius, 'Linnæus' with the ligature, in round brackets, full stop at the end.",
+   "words": "THE GOSHAWK. Ástur palumbárius (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Adult examples of the Goshawk are rarely obtained in the British Islands; but immature birds have occurred, at long intervals, in autumn and winter, and sometimes in spring."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "These visitors are, naturally, most frequent on the east coast of England and Scotland; but instances are on record from the vicinity of London, the southern, the midland, and even the western counties."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print goes on after 'later' with a comma and 'but'; that lies after the last word given and was not compared. The year is 1472.",
+   "words": "In Saxon times, and as late as 1472 (Paston letters), falconers used to turn their Goshawks into the woods in spring, in order that young might be obtained later"
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'fir-woods' is divided in the print at a line end ('fir-' / 'woods'), so the picture alone cannot tell whether the hyphen belongs to the word or only to the line break; the words give 'fir-woods'. The year is 1804.",
+   "words": "In Scotland, prior to 1804, Colonel Thornton received a nestling from the forest of Rothiemurchus, and saw some eyries in the old fir-woods in the valley of the Spey; but there is no later proof that this species has bred in any part of Great Britain."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'forest-regions' has its hyphen inside the line.",
+   "words": "The Goshawk is a rare visitor to Heligoland. It is common in the forest-regions of Scandinavia and Russia, down to the Black and Caspian Seas; it is also abundant in the wooded districts of Germany and Central Europe generally, and not rare in many parts of France, especially Normandy."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Andalucía' is printed with an acute accent on the i, as the words have it.",
+   "words": "In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucía; it even nests in Morocco; while in winter it visits Egypt and Palestine."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Eastward it ranges across Asia to the Sea of Okhotsk, Japan, and China. The young migrate from the northern districts; the adults rarely do so."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A long dash stands between 'tree' and 'generally', as in the words.",
+   "words": "Though the old nest of some other species is occasionally repaired, the bird frequently builds its own, which is a large structure of sticks, placed in a tree—generally on the outskirts of a forest or near a clearing, and used year after year."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points (2·3 and 1·8), as in the words.",
+   "words": "The 4 eggs, laid in April or early in May, are pale bluish-grey, occasionally with a few rusty markings: measurements 2·3 by 1·8 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'game-birds' is divided in the print at a line end ('game-' / 'birds'), so the picture alone cannot tell whether the hyphen belongs to the word or only to the line break; the words give 'game-birds'. 'water-fowl' has its hyphen inside the line. 'trussing' is in italics (type style, not counted).",
+   "words": "The Goshawk is a bold and rapacious species, preying upon hares and smaller mammals, water-fowl, game-birds and poultry; the shortness of its wings and the steering power given by its comparatively long tail enabling it to follow with marvellous rapidity every turn of its quarry, which it takes in a style called trussing by falconers."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The adult has a narrow white line above the eye and ear-coverts; upper parts ash-brown, with four broad dark bars on the tail; under parts white, thickly barred with dull black; cere, iris, and legs yellow."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Male: length 20 in., wing 12 in.; female: length 23 in., wing 14 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Male: length 20 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Male: length 20 in., wing 12 in."
+  },
+  "number3-1": {
+   "same": true,
+   "note": "'female' begins with a small letter in the print, after a semicolon.",
+   "words": "female: length 23 in."
+  },
+  "number4-1": {
+   "same": true,
+   "words": "female: length 23 in., wing 14 in."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Setophaga pitiayumi",
+ "files": {
+  "sections/wikipedia/Tropical_parula.html": {
+   "url": "https://en.wikipedia.org/wiki/Tropical_parula",
+   "fetched": "2026-12-07T15:09:19Z",
+   "bytes": 245372,
+   "sha256": "23a576f65ae9eaa46f7da50e2b370a07e7c6cd63ee9589440b458f0bfc46d3b1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075912.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075912.json",
+   "fetched": "2026-12-05T05:36:55Z",
+   "bytes": 121210,
+   "sha256": "db1271eae514edd2c13a823762e29f7587341c5142a4cd7f6aa93e21709d1e22",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075912.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075912",
+   "fetched": "2026-12-07T15:09:29Z",
+   "bytes": 440543,
+   "sha256": "e93cbcbe6e05c8c27d13ef34125d3faf6ef367936b1880525d7572e19e3668ee",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dicrurus bracteatus",
+ "common": "Spangled Drongo",
+ "card": {
+  "id": 343,
+  "common": "Spangled Drongo",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 27,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "nectar": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This bird makes its own distinctive calls, but also mimics other bird species.",
+  "power": "When another player gains [nectar], gain 1 [nectar] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-2",
+   "leaf": 337,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     337,
+     0
+    ],
+    [
+     337,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "unnumbered page",
+     "text_layer": "DICRURUS BRACTEATUS, Gouwia. Spangled Drongo.",
+     "text": "DICRURUS BRACTEATUS, Gould. Spangled Drongo.",
+     "differences": [
+      {
+       "text_layer": "Gouwia.",
+       "scan": "Gould."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Dicrurus bracteatus, Gould, “Spangled Drongo”: the card's bird",
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 337,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     337,
+     4
+    ],
+    [
+     337,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "unnumbered page",
+     "text_layer": "Havine carefully compared the bird here represented with the other species of the genus inhabiting Africa, the continent of India and the Indian islands, I find it to be quite distinct from the whole of them; I have therefore assigned to it a separate specific title, and selected that of Jracteatus as expressive of its beautifully spangled appearance.",
+     "text": "Having carefully compared the bird here represented with the other species of the genus inhabiting Africa, the continent of India and the Indian islands, I find it to be quite distinct from the whole of them; I have therefore assigned to it a separate specific title, and selected that of bracteatus as expressive of its beautifully spangled appearance.",
+     "differences": [
+      {
+       "text_layer": "Havine carefully",
+       "scan": "Having carefully"
+      },
+      {
+       "text_layer": "Jracteatus",
+       "scan": "bracteatus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 337,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     337,
+     7
+    ],
+    [
+     337,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "unnumbered page",
+     "text_layer": "Its range is very extensive, the bird being equally abundant in all parts of the northern and eastern portions of Australia; it was found by Captain Grey on the north-west coast, by Mr. Gilbert at Port Essington, and it has also been observed in the neighbourhood of Moreton Bay on the east coast.",
+     "text": "Its range is very extensive, the bird being equally abundant in all parts of the northern and eastern portions of Australia; it was found by Captain Grey on the north-west coast, by Mr. Gilbert at Port Essington, and it has also been observed in the neighbourhood of Moreton Bay on the east coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 337,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     337,
+     26
+    ],
+    [
+     337,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "unnumbered page",
+     "text_layer": "The head and the body both above and below are deep black, the feathers of the head with a crescent, and those of the body, particularly of the breast, with a spot of deep metallic green at the tip; wings and tail deep glossy green; under wing-coverts black tipped with white; irides brownish red; bill and feet blackish brown.",
+     "text": "The head and the body both above and below are deep black, the feathers of the head with a crescent, and those of the body, particularly of the breast, with a spot of deep metallic green at the tip; wings and tail deep glossy green; under wing-coverts black tipped with white; irides brownish red; bill and feet blackish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 337,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     337,
+     30
+    ],
+    [
+     337,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents a specimen procured at Port Essington of the natural size, and I may remark that examples obtained in that locality are somewhat smaller than those killed on the north-western and eastern coasts.",
+     "text": "The Plate represents a specimen procured at Port Essington of the natural size, and I may remark that examples obtained in that locality are somewhat smaller than those killed on the north-western and eastern coasts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits21",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 337,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     337,
+     10
+    ],
+    [
+     337,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "unnumbered page",
+     "text_layer": "I did not encounter it myself during my rambles in Australia; we are therefore indebted to Mr. Gilbert’s notes for all that is known of its history.",
+     "text": "I did not encounter it myself during my rambles in Australia; we are therefore indebted to Mr. Gilbert’s notes for all that is known of its history.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "size2",
+     "range3",
+     "habits21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 337,
+   "parts": [
+    [
+     "Trans., vol. xv.",
+     "of Zoo]."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 337,
+   "parts": [
+    [
+     "I did not encounter",
+     "than elsewhere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 337,
+   "parts": [
+    [
+     "It is at all",
+     "and Neuroptera."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 337,
+   "parts": [
+    [
+     "Its mode of flight",
+     "the egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 337,
+   "parts": [
+    [
+     "The whole of",
+     "in each.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "size2",
+  "range3",
+  "habits21"
+ ]
+}

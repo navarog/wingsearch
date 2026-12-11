@@ -1,0 +1,89 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "BURROWING OWL. Speotyto cunicularia hypogæa."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "The typical form (Speotyto cunicularia) is found in"
+  },
+  "range9-2": {
+   "same": true,
+   "words": "southern South America, inhabiting the Argentine Republic, Chile, Paraguay"
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "Not certain in one place: the ligature in the italic word 'hypogæa'. In this italic face its first half is a closed round bowl, so it can be read as æ or as œ; it looks rather like œ. The heading of the same bird (s-1), in roman type, has a clear æ. All other letters and marks agree.",
+   "words": "The North American form (Speotyto c. hypogæa) inhabits the plains region of the western part of the continent from British Columbia south to Guatemala, and east to Dakota, Nebraska, Kansas, Indian Territory, and Texas."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "An isolated race (Speotyto c. floridana) inhabits Florida and the adjacent Bahama Islands."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Several insular races inhabit the West Indies, where Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis, Speotyto c. dominicensis on Santo Domingo, and Speotyto c. amaura on Antigua."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'win-ter' is divided at the line end; one word.",
+   "words": "Except in the northern part of its range, where it is migratory in winter, the species is resident wherever found."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "This species not only appropriates the burrows of the prairie dog and ground squirrel for its home, but also feeds upon the young of the former as well as the adult and young of the latter."
+  },
+  "food27-1": {
+   "same": true,
+   "note": "'insectivor-ous' is divided at the line end; 'centipeds' is so printed.",
+   "words": "It destroys immense numbers of noxious insects, mice, ground squirrels, as well as scorpions and centipeds, and rarely molests the smaller insectivorous birds."
+  },
+  "habitat6-1": {
+   "same": true,
+   "note": "A speck stands over the i of 'is' in the first line; not an accent.",
+   "words": "The Burrowing Owl is terrestrial, inhabiting the treeless, grassy plains and deserts, dwelling in the abandoned burrows of various species of mammals as well as those of the land tortoises and larger lizards."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "Among the mammals whose deserted burrows are used by this bird may be mentioned prairie dogs, spermophiles, woodchucks, viscachas (South America), wolves, foxes, badgers, skunks, and armadillos."
+  },
+  "habits6-1": {
+   "same": true,
+   "words": "This species is strictly crepuscular and diurnal, and it possesses as keen vision and acute hearing as any of the Hawks."
+  },
+  "voice7-1": {
+   "same": true,
+   "note": "'Ben-dire' is divided at the line end; a speck stands over the y of 'closely'.",
+   "words": "The alarm note, or note of rage, is a rattling, hissing sound which, according to Capt. Bendire, closely resembles that made by the rattlesnake."
+  },
+  "habits7-1": {
+   "same": true,
+   "note": "'nod-ding' is divided at the line end.",
+   "words": "It will make a low and profound bow, so that the throat nearly touches the ground; then it stands motionless bolt upright for a moment, with head thrown forward; then come a series of side movements of the head, interspersed with bowing and nodding, with now and then a complete facing to one side or the other."
+  },
+  "nest15-1": {
+   "same": true,
+   "words": "The eggs are usually five to eight in number, though sets of eleven have been taken."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The print sets 'mm' as small raised letters close after each figure and has a space before the colon in 'Length :'; decimal points stand on the line. All figures agree.",
+   "words": "Length: 9 to 11 inches (228 to 280mm); extent, 22.50 to 23.50 inches (572 to 597mm); wing, 5.80 to 7.20 inches (147 to 183mm); tail, 3.15 to 3.50 inches (80 to 89mm)."
+  },
+  "number6-1": {
+   "same": true,
+   "words": "Length: 9 to 11 inches"
+  },
+  "number7-1": {
+   "same": true,
+   "words": "extent, 22.50 to 23.50 inches"
+  },
+  "nest30-1": {
+   "same": true,
+   "note": "A small speck stands after the full stop of 'eggs.'; not a mark of the print.",
+   "words": "The first two weeks in April, earlier or later, according to latitude, is the usual time for this species to begin to deposit its eggs. Capt. Bendire thinks that the period of incubation is about three weeks, and that both birds assist in hatching the eggs. The young Owls make their appearance at the mouth of the hole in the latter part of May."
+  }
+ }
+}

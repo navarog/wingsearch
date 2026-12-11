@@ -1,0 +1,89 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading line in capitals as given, with the hyphen and the full stop. The Latin name is set in small capitals (large P and A) with 'Linn.' in italics; type style only. A handwritten pencil cross stands before 'Plotus'; it is not print.",
+   "words": "AMERICAN ANHINGA OR SNAKE-BIRD. Plotus Anhinga, Linn."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Snake-bird is a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia. Few remain during winter in South Carolina, or in any district to the eastward of that State; but some proceed as far as North Carolina in spring, and breed along the coast. I have found it in Texas in the month of May, on the waters of Buffalo Bayou, and the St. Jacinto river, where it breeds, and where, as I was told, it spends the winter. It rarely ascends the Mississippi beyond the neighbourhood of Natchez, from which most of the individuals return to the mouths of that great stream, and the numerous lakes, ponds, and bayous in its vicinity, where I have observed the species at all seasons, as well as in the Floridas."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "The picture shows 'November.' before the first word given and more text after 'country.'; not compared.",
+   "words": "Although this bird is occasionally seen in the immediate vicinity of the sea, and at times breeds not far from it, I never met with an individual fishing in salt water. It gives a decided preference to rivers, lakes, bayous, or lagoons in the interior, always however in the lowest and most level parts of the country."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The picture runs on after 'Snake-bird.'; not compared.",
+   "words": "When it first observes an enemy, it immediately sinks its body deeper, in the manner of the birds just mentioned, and the nearer the danger approaches, the more does it sink, until at last it swims off with the head and neck only above the surface, when these parts, from their form and peculiar sinuous motion, somewhat resemble the head and part of the body of a snake. It is in fact from this circumstance that the Anhinga has received the name of Snake-bird."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "The first word given, 'When', stands at the end of the first line of the picture.",
+   "words": "When fishing in a state of security it dives precisely like a Cormorant, returns to the surface as soon as it has procured a fish or other article of food, shakes it, if it is not too large often throws it up into the air, and receiving it conveniently in the bill, swallows it at once, and recommences its search."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "'Bachman' is set in small capitals with a large B; type style only.",
+   "words": "The quantity of fish consumed by this bird is astonishing; and what I am about to relate on this subject will appear equally so. One morning Dr. Bachman and I gave to an Anhinga a Black Fish, measuring nine and a half inches, by two inches in diameter; and although the head of the fish was considerably larger than its body, and its strong and spinous fins appeared formidable, the bird, which was then about seven months old, swallowed it entire, head foremost."
+  },
+  "voice7-1": {
+   "same": true,
+   "note": "'eek, eek, eek,' is in italics; type style only.",
+   "words": "If they are courting on wing, however, in the manner of Cormorants, Hawks, and many other birds, they emit a whistling note, somewhat resembling that of some of our rapacious birds, and which may be expressed by the syllables eek, eek, eek, the first loudest, and the rest diminishing in strength. When they are on the water, their call-notes so much resemble the rough grunting cries of the Florida Cormorant, that I have often mistaken them for the latter."
+  },
+  "habits14-1": {
+   "same": true,
+   "words": "The flight of the Anhinga is swift, and at times well sustained; but like the Cormorants, it has the habit of spreading its wings and tail before it leaves its perch or the surface of the water, thus frequently affording the sportsman a good opportunity of shooting it."
+  },
+  "size10-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "is variously placed",
+     "picture_has": "is varicusly placed (fifth letter looks like c; perhaps a damaged o)",
+     "class": "letter"
+    }
+   ],
+   "note": "Uncertain reading, not a certain difference: the fifth letter of 'variously' is open on its right side in the print and looks like a 'c' rather than an 'o'. It may be a worn or broken 'o', but I cannot read it for certain as 'o'. Every other letter and mark agrees.",
+   "words": "The nest of the Snake-bird is variously placed in different localities; sometimes in low bushes, and even on the common smilax, not more than eight or ten feet above the water, if the place be secluded, or on the lower or top branches of the highest trees, but always over the water.",
+   "then": "kept: enlarged to 500 %, the fifth letter of “variously” is round and is closed on its right side by a thin, worn stroke; it has not the ball that ends the c of “placed” in the same line; it is an o, and the first reading stands"
+  },
+  "size11-1": {
+   "same": true,
+   "note": "'Myrica cerifera' is in italics; type style only.",
+   "words": "It measured fully two feet in diameter, and was of a flattened form, much resembling that of the Florida Cormorant. The first or bottom layer was made of dry sticks of different sizes, some nearly half an inch in diameter, laid crosswise, but in a circular manner. Green branches with leaves on them, of the common myrtle, Myrica cerifera, a quantity of Spanish moss, and some slender roots, formed the upper and inside layer, which was as solid and compact as that of any nest of the Heron tribe."
+  },
+  "size13-1": {
+   "same": true,
+   "words": "The eggs average two inches and five-eighths in length, by one and a quarter in diameter, and are of an elongated oval form, of a dull uniform whitish colour externally, being covered with a chalky substance, beneath which the shell, on being carefully scraped, is of a light blue, precisely resembling in this respect the eggs of the different species of American Cormorants with which I am acquainted."
+  },
+  "food12-1": {
+   "same": true,
+   "note": "'terrapins' is divided at the line end ('terra-' / 'pins.'); one word.",
+   "words": "The substances which I have found in many individuals of this species were fishes of various kinds, aquatic insects, crays, leeches, shrimps, tadpoles, eggs of frogs, water-lizards, young alligators, water-snakes, and small terrapins."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The fraction after 35 is printed as a small stacked three over four.",
+   "words": "Length to end of tail 35¾ inches"
+  },
+  "number3-1": {
+   "same": true,
+   "note": "Fractions are small stacked figures: 35 three-quarters, 30 one-quarter, 28 one-half, 17 one-half; semicolon after 17 one-half as given.",
+   "words": "Length to end of tail 35¾ inches, to end of wings 30¼, to end of claws 28½, to carpus 17½; extent of wings 44"
+  },
+  "size22-1": {
+   "same": true,
+   "words": "Adult Female."
+  },
+  "size22-2": {
+   "same": true,
+   "note": "The fractions are very small stacked figures; they read 29 one-quarter, 27 one-half, 16 one-quarter. Semicolons after 27 one-half and 16 one-quarter, full stop after 43, as given.",
+   "words": "Length to end of tail 34 inches, to end of wings 29¼, to end of claws 27½; to carpal joint 16¼; extent of wings 43. Weight 2 lbs. 15 oz."
+  }
+ }
+}

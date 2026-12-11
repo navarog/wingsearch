@@ -1,0 +1,425 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ibidorhyncha struthersii",
+ "common": "Ibisbill",
+ "card": {
+  "id": 402,
+  "common": "Ibisbill",
+  "set": "asia",
+  "points": 8.0,
+  "wingspan_cm": 74,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The ibisbill is most closely related to the oystercatchers, avocets, and stilts – not ibises.",
+  "power": "All players draw 1 [card] from the deck and gain 1 [invertebrate] from the supply. You draw 1 additional [card] from the deck.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     0
+    ],
+    [
+     253,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "IBIDORHYNCHA STRUTHERSL, vie. _Red-billed Erolia.",
+     "text": "IBIDORHYNCHA STRUTHERSI, Vig. Red-billed Erolia.",
+     "differences": [
+      {
+       "text_layer": "STRUTHERSL, vie. _Red-billed",
+       "scan": "STRUTHERSI, Vig. Red-billed"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ibidorhyncha Struthersi, Vig., “Red-billed Erolia”: the name the book gives the card's bird, the Ibisbill",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     22
+    ],
+    [
+     253,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "It is very much to be regretted that even now, after a lapse of five-and-twenty years, no account has been received of the habits and economy of this singular form.",
+     "text": "It is very much to be regretted that even now, after a lapse of five-and-twenty years, no account has been received of the habits and economy of this singular form.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     23
+    ],
+    [
+     253,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "That its habitat is somewhat restricted is rendered pretty certain from the unfrequent occurrence of specimens in Indian collections.",
+     "text": "That its habitat is somewhat restricted is rendered pretty certain from the unfrequent occurrence of specimens in Indian collections.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     24
+    ],
+    [
+     253,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "The southern slopes of the Himalayas from Nepaul to our western frontier are probably the only parts of the country it frequents; at least it is from there only that I have received examples.",
+     "text": "The southern slopes of the Himalayas from Nepaul to our western frontier are probably the only parts of the country it frequents; at least it is from there only that I have received examples.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     36
+    ],
+    [
+     253,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "Considerable difference is observable in the breadth of the black band which crosses the chest; as also in the colouring of the face, which in some specimens is greyish; the bill too, in certain individuals, is reddish horn-colour instead of bright coral-red; the examples thus characterized may probably be females or young male birds which have not yet assumed their full plumage.",
+     "text": "Considerable difference is observable in the breadth of the black band which crosses the chest; as also in the colouring of the face, which in some specimens is greyish; the bill too, in certain individuals, is reddish horn-colour instead of bright coral-red; the examples thus characterized may probably be females or young male birds which have not yet assumed their full plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     40
+    ],
+    [
+     253,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "Forehead, top of the head, lores and throat black; neck pale cinereous, separated from the black of the head and face by a conspicuous streak of white; back and wings ashy grey; across the breast, extending upwards towards the back, a band of black, between which and the grey of the neck is a narrower ee of white; under surface white; tail grey, irregularly barred with brownish black; outer feather on each side white, regularly barred with brownish black; these feathers and the next two or three are also tipped with brownish black; bill coral-red; feet red.",
+     "text": "Forehead, top of the head, lores and throat black; neck pale cinereous, separated from the black of the head and face by a conspicuous streak of white; back and wings ashy grey; across the breast, extending upwards towards the back, a band of black, between which and the grey of the neck is a narrower band of white; under surface white; tail grey, irregularly barred with brownish black; outer feather on each side white, regularly barred with brownish black; these feathers and the next two or three are also tipped with brownish black; bill coral-red; feet red.",
+     "differences": [
+      {
+       "text_layer": "narrower ee of",
+       "scan": "narrower band of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 253,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     253,
+     46
+    ],
+    [
+     253,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 253,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents the bird of the natural size, with a smaller figure in the distance.",
+     "text": "The Plate represents the bird of the natural size, with a smaller figure in the distance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habits2",
+     "range1",
+     "habits3",
+     "size3",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 253,
+   "parts": [
+    "Beng. vol. iv. p. 458. or Gorgeted Chiorhynx, Hodgs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 253,
+   "parts": [
+    [
+     "Gen. of Birds,",
+     "Birds in Mus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 253,
+   "parts": [
+    [
+     "Calcutta, p. 265.",
+     "an Jdis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 253,
+   "parts": [
+    [
+     "Its habits and",
+     "and recorded.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 253,
+   "parts": [
+    [
+     "Mr. Hodgson, writing",
+     "ten ounces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 253,
+   "parts": [
+    [
+     "The intestines are",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 253,
+   "parts": [
+    [
+     "The stomach is",
+     "and streams."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habits2",
+  "range1",
+  "habits3",
+  "size3",
+  "size4"
+ ]
+}

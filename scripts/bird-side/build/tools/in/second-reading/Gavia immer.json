@@ -1,0 +1,92 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines of heading. Line 1 in full capitals as in the words. Line 2 is set in small capitals with a large initial C (type style), then Linn. in italics. Line 3 has PLATE and the numeral CCCCLXXVI in capitals, a full stop and a long dash, then small capitals with large initials A, M, Y, M. A handwritten pencil cross stands before Colymbus; it is not print.",
+   "words": "GREAT NORTHERN DIVER OR LOON. Colymbus glacialis, Linn. PLATE CCCCLXXVI.—Adult Male and Young Male."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The Loon, as this interesting species of Diver is generally called in the United States, is a strong, active, and vigilant bird."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "I have met with the Great Diver, in winter, on all the water-courses of the United States, whence, however, it departs when the cold becomes extreme, and the surface is converted into an impenetrable sheet of ice."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "A small speck stands high after the word plumage; it is a spot on the paper, not a printed mark.",
+   "words": "I have seen it also along the whole of our Atlantic coast, from Maine to the extremity of Florida, and from thence to the mouths of the Mississippi, and the shores of Texas, about Galveston Island, where some individuals in the plumage characteristic of the second moult, were observed in the month of April 1837."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Although its wings are rather small, its flight is strong and rapid, so that it is enabled to traverse a large extent of country on wing."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "Whenever it chances to alight on the water, in the course of its long journeys, it almost immediately dives, as if to taste the water, and judge whether it contains food suited to its appetite."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "There is an absurd notion, entertained by persons unacquainted with the nature of this bird, that its plaintive cries are a sure indication of violent storms."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "The Loon breeds in various parts of the United States, from Maryland to Maine."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Some of those which breed in the State of Maine, place it on the hillocks of weeds and mud prepared by the musk-rat, on the edges of the lakes, or at some distance from them among the rushes."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "The print divides vege-table at a line end; counted as one word.",
+   "words": "The nest, wherever placed, is bulky, and formed of the vegetable substances found in the immediate vicinity, such as fresh or withered grasses and herbaceous plants."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The internal part, or the true nest, which is rarely less than a foot, and is sometimes fifteen inches, in diameter, is raised upon the external or inferior mass to the height of seven or eight inches."
+  },
+  "nest10-1": {
+   "same": true,
+   "note": "A small speck stands at the foot of the line just before European; it is a spot, not a printed point.",
+   "words": "Of the many nests which I have examined, I have found more containing three than two eggs, and I am confident that the former number is that which more frequently occurs, although many European, and some American writers, who probably never saw a nest of this bird, allege the contrary."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The eggs average three inches and three quarters in length, by two inches and a quarter in their greatest breadth, and thus are considerably elongated, being particularly narrowed from the bulge to the smaller end, which is rather pointed."
+  },
+  "nest12-1": {
+   "same": true,
+   "words": "On approaching the female while sitting on her eggs, I assured myself that she incubates with her body laid flat upon them, in the same way as the domestic Duck, and that, on perceiving the intruder, she squats close, and so remains until he is almost over her, when she springs up with great force, and makes at once for the water, in a scrambling and sliding manner, pushing herself along the ground."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "The print divides them-selves at a line end; counted as one word.",
+   "words": "They swim and dive extremely well even at this early stage of their existence, and after being fed by regurgitation for about a fortnight, receive portions of fish, aquatic insects, and small reptiles, until they are able to maintain themselves."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "When the young are well able to fly, the mother entices them to remove from the pond or lake on which they have been bred, and leads them on wing to the nearest part of the sea, after which she leaves them to shift for themselves."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "In the Fur Countries it is plentiful; and, as I have already stated, it breeds in many parts of the United States."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "It is found equally in Europe, and the northern parts of Asia."
+  },
+  "food11-1": {
+   "same": true,
+   "note": "The right-hand ends of all three lines are pale (food under the; or a crustaceous; the letters ws of swallows and it.). They are faint but every letter and mark there could still be read, and they agree with the words. awhile is printed as one word.",
+   "words": "Unlike the Cormorant, the Loon usually swallows its food under the water, unless when it happens to bring up a shell-fish or a crustaceous animal, which it munches for awhile before it swallows it."
+  },
+  "food12-1": {
+   "same": true,
+   "note": "The first two words, Fishes of, are pale at the end of the first line but readable; they agree with the words.",
+   "words": "Fishes of numerous kinds, aquatic insects, water-lizards, frogs, and leeches, have been found by me in its stomach, in which there is also generally much coarse gravel, and sometimes the roots of fresh-water plants."
+  }
+ }
+}

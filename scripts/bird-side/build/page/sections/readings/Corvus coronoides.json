@@ -1,0 +1,1210 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird of the crow family in Australia is bigger. Long feathers on its throat, called hackles, mark it off from its relatives, the Australian crow among them; on a grown bird they are easy to see.",
+   "key_sha256": "85f6fee9fd7198fbf594745692fd4ae331880b6fb24e62d89be8b0b6f6159de5",
+   "note": "The ground says \"Australia's largest species […]\" and \"long chest feathers […]\". It names the Australian crow among the related corvids.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it raises its hackles, as it does when calling, the bird looks bearded. None of Australia’s other four species of the family has hackles as long.",
+   "key_sha256": "bab97f1b683c9cf00e679e7060f42bd647a9f483ed2dc02b27a014cb35641459",
+   "note": "The ground says \"longer than those […]\" and \"when they are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 46–53 cm",
+   "key_sha256": "cace282c365ecd12bdf1044e21ef500387b3b7c0b668f1ea52356135863afd4c",
+   "note": "The ground says \"Measuring 46–53 cm ... in length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 100 cm",
+   "key_sha256": "8fabc06e517e44f2089d7b51e8dc8d714a846ef6b7e62c39a7115b201dfa3866",
+   "note": "The ground says \"a 100 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia has five species of crow and raven, three of them ravens, and they are very hard to tell apart.",
+   "key_sha256": "31039a76c420de182a6446284cfcb9830d4fc4c2f6c27a6694f63c7ca8119280",
+   "note": "The grounds say \"The five Australian […]\" and \"The three species […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p1/s7",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "John Gould, the writer of a book of 1848, counted them all as one species, his “White-eyed Crow”. So where this page gives that book’s words, they are about a wider bird than today’s Australian raven.",
+   "key_sha256": "01c153932ad3f53f00d443786123613fa335a6edcb4936ac67fffe7d2a2b5bab",
+   "note": "The single-species lumping is stated only for Gould's 1865 Handbook (\"recognised only one […] ... Corvus australis\"). The 1848 words say only that the bird inhabits every part of Australia and that regional differences are \"too trivial to be regarded as specific\", which does not clearly carry \"counted them all as one species\" for that book.",
+   "rests_on": [
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy_and_naming/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 650 g",
+   "key_sha256": "b068dadcc8bc7d24d9fc7953344283ac1b5393849e94e642aab6b9695c608b2d",
+   "note": "The ground says \"weighing around the […]\", and the line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is black all over, bill, mouth and tongue too. Its feathers are glossy, with a sheen from blue-purple to blue-green as the light changes.",
+   "key_sha256": "210e73f5da573a6580b0bc4bbd25fbaf7055a22c10d3a6734f09dfded150697b",
+   "note": "The grounds say \"an all black […] ... depending on the light\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "eyes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eye colour changes with age: blue-grey in a nestling, dark brown between 4 and 15 months, then hazel with a blue inner ring until 2 years and 10 months. A grown bird’s eyes are white.",
+   "key_sha256": "68628d564afcbd9586ceea7808bb6f76e60dec7e018bbc05a63b5e485cc3c49f",
+   "note": "The grounds say \"Nestlings up to […]\" and \"It has white irises\".",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "eyes-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 found the eyes white in some birds and brown in others.",
+   "key_sha256": "8e957d07b686231c12317bd47e60f4fa6879814a0fb7d4c9f7ceb53839a3b173",
+   "note": "The ground is Gould's Birds of Australia (1848), which says \"irides in some white, in others brown\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It must have water within reach, and trees, or else buildings, for perching and roosting.",
+   "key_sha256": "49304731635698684196685984844a71b92ff4d3e47f1dcca408d536af924a5d",
+   "note": "Matches \"It requires available […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes best eucalypt forest, and farmland with trees close by. Heath and mangroves are places where it is found too.",
+   "key_sha256": "f3f82d96a9c057c932af534ae74e419c3cc888218c13a9a7c21a55a14ba8133b",
+   "note": "\"Preferred habitats include […]\" and \"also found in […]\" carry the line. \"Likes best\" is a plain rendering of \"preferred\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some cities it has taken very well to living beside people. In Sydney, Perth and Canberra no bird of the crow family is commoner.",
+   "key_sha256": "c6cfb3b2f7310676346e12f0ab68c01b5d7a336b79178963c8435add21b89098",
+   "note": "\"Adapted very well […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s10"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals, and more meat than smaller birds of the crow family. In summer insects are a large part of its food, in autumn it eats more plants, and in winter over half is flesh.",
+   "key_sha256": "9b21747aa160f4e85678b6a9d1c9cc58b14017d2e20d92092b06743945288c5e",
+   "note": "\"Omnivorous, though eats […]\", \"high proportion of insects\" in summer, \"more plant items\" in autumn and \"Flesh makes up […]\" are all kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 tells of Western Australia in May and June: there its crow gathered in families of twenty to fifty and was very destructive to farmers’ seed crops.",
+   "key_sha256": "334e43bdff32f7c5916f494078fa7a14a0396c46dedd57212ed600f6c25d46fb",
+   "note": "Gould 1848 says that in Western Australia \"in May and June it congregates in families of from twenty to fifty, and is then very destructive to the farmer's seed crops\". The source kind and year match the grounds.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the mammals it eats are carrion, animals found dead: many kinds are too big for a raven to kill. Young rabbits, though, are prey it often takes.",
+   "key_sha256": "c6a8fe38d4122eec86e7b8aaa8cd1f449e7edb2731be5ff6f2956745869c32b2",
+   "note": "\"Most mammals are […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 6 eggs",
+   "key_sha256": "d3454e5e5f435578fad3aff230cffc55b19d00dd84ddc35feffd0903ad91a2db",
+   "note": "\"A clutch can […]\". The line keeps \"up to\" and only leaves out the usual number.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 20 days",
+   "key_sha256": "3d5c8fdb5f68c88a579389cd4ce8d985ba54694d74fcca1734c76bca19323f97",
+   "note": "\"Over roughly 20 days\" is rendered as \"about 20 days\", so the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its nest is generally big and untidy: a platform or bowl made of sticks, with a lining of grass, bark and feathers. Ravens generally nest high in tall trees and never near the ground.",
+   "key_sha256": "f973f2fbb48c669cfdcdbca34688e367f3d8d119528cbe317f4adfebac37c3b7",
+   "note": "The grounds say \"generally nest in […]\". The line's \"high in tall trees\" adds a height within the tree that the grounds do not state. The rest matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 has the nest large, made of sticks, and usually near the top of the largest gum-trees.",
+   "key_sha256": "285dfb0e50aa1e309d1898b9dc16e1d68ae6df18391e5348d562a8dc66301fc7",
+   "note": "Gould 1848: \"formed of sticks and of a large size, is usually placed near the top of the largest gum-trees.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when it leaves the nest: 40–45 days",
+   "key_sha256": "adec32a4be18d1e42912ab893d31a4dbb2862f9296ae49bf56d9a7dd9acb124c",
+   "note": "The grounds say \"They leave the […]\": same figure, unit and span.",
+   "rests_on": [
+    "wp:Breeding/p3/s14"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg measures 45 by 30 mm. Its colour is bluish-green or pale green, splotched darker in brown, olive and blackish.",
+   "key_sha256": "a0fc1a3e165ae1b60e34a03d9eecda79da29ec6257900095068dc7e95fb8fa70",
+   "note": "The grounds say \"Measuring 45 by […]\"; the line only reorders the words.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its territorial call is “ah-ah-aaaah”: slow, high, and ending on a note that is held long. It calls from a perch in plain view, body level with the ground and hackles ruffled.",
+   "key_sha256": "8555b6ca96511eb46fccc7d1c2e85619bd190b7204d3a6f4ea24870d70d88f5e",
+   "note": "The grounds say \"slow, high ah […]\" and \"ruffles its hackles\"; the line adds nothing to these.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s3",
+    "wp:Vocalisations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 likens its croak to the Carrion Crow’s, but with the last note “lengthened to a great extent”.",
+   "key_sha256": "ef5e179adabc69df0a7ecafde773e039440c401e8afbad7ed5dc5790acc137ef",
+   "note": "Gould's The Birds of Australia (1848) says \"very much resembles that of the Carrion Crow, but differs in the last note being lengthened to a great extent\"; the kind of source and the year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "call2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Listening is the easiest way to tell Australia’s five species apart. But the long last note is no sure sign: the other species have been recorded making it too.",
+   "key_sha256": "731db54d28b5c2f84d6d69f88943e0f12de4c2b085f83f120e25cad6af18d04d",
+   "note": "The grounds say \"the call being […]\" and the drawn-out final note \"has been recorded […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs generally stay together for life. A breeding pair and its brood can hold a territory as large as about 120 hectares, and stays in it the whole year.",
+   "key_sha256": "3de94c7135dc8d4da5066b8f60b44cd8c44dc64935a7a6459afad657562399e8",
+   "note": "The grounds say \"generally mate for life\", \"up to around […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of prey, foxes and even people that come in are chased, dive-bombed and, occasionally, struck on the back.",
+   "key_sha256": "0ee5482a4d05ee4fdab9ef4c9f4c2d854299808ecbdbf433326da3c5f2d8492f",
+   "note": "The grounds say \"chasing, dive-bombing […]\"; \"occasionally\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "flock-s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A smaller flock: 8–30 birds",
+   "key_sha256": "17b076e198966a99b10f56170c3121e624216919ff8eea51c0a8b31ff19ede8a",
+   "note": "The grounds say \"Smaller flocks of […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "flock-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A larger flock: up to 300 birds",
+   "key_sha256": "9313735abd312d92d7697228a592ace4e8ead28fe0932f446aa5ec31a64e508b",
+   "note": "The grounds say \"larger flocks of […]\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For the 1848 book the map fills New South Wales, Western Australia and Tasmania, the book’s “Van Diemen’s Land”, each whole. Its “Every part of Australia yet explored” is not drawn as one land: five species of crow and raven are counted in Australia today, and the crow of the north-west, once named as a form of this bird, is another of them.",
+   "key_sha256": "6af0746694bdf56ea2efb9162db3d890b10be1beb3a555df48df157f4859847b",
+   "note": "The book's \"In New South Wales and Van Diemen's Land it is also usually seen\" and \"In Western Australia… this bird is met with\" carry the Lives fill (the book may mean only part of each area, no fault under the rule). But the grounds say only \"The five Australian species\", not that they are five species of crow and raven, and they never say that the Australian crow (C. coronoides cecilae, \"north-western crow\") is one of those five.",
+   "rests_on": [
+    "habits1",
+    "food1",
+    "habitat1",
+    "wp:Vocalisations/p1/s7",
+    "wp:Taxonomy_and_naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common all over eastern Australia and in the south of Western Australia; a thin band of range that crosses the Nullarbor Plain joins the two. In the north the birds are fewer and more scattered; from Rockhampton, in central Queensland, southwards they become more common.",
+   "key_sha256": "82660c8941e32f1bb9f8ab96f34b34ccf5a378245d05a7eb411c4d70539fb06d",
+   "note": "The line matches \"common throughout eastern […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all through New South Wales, though it is uncommon in the state’s north-east, and across Victoria and the east of South Australia. In Western Australia it reaches as far north as the Wooramel River.",
+   "key_sha256": "4493d02ee935085f087404287dde74493c680b00b6059fd9510da28b16be532d",
+   "note": "The line matches \"found throughout New […]\" and \"across Victoria and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1848 has its crow in “every part of Australia yet explored”, and names Port Essington, Swan River, Van Diemen’s Land, New South Wales and Western Australia.",
+   "key_sha256": "0ff2ad7a58b857b704be4ebc249904271d6018bba483e88d0938354fd7a5ceab",
+   "note": "The year, the quotation and the place names match Gould 1848, where the places are named for slight differences between individuals. But the grounds only say \"it\" and never show that the book calls the bird a crow, so \"its crow\" is not carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The raven sometimes nests on windmills, which lets it live where tall trees are lacking. Windmills may have helped it to spread in the Northern Territory and North Queensland.",
+   "key_sha256": "708cacb9663ac4d21dfa80513efbff2307004b5680c14c7a7a463f0d37ed026e",
+   "note": "\"occasionally nest on … tall windmills which […]\" and \"Windmills may have […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large, the bird is abundant, and its numbers are rising.",
+   "key_sha256": "49951f86efae6b5d0598c27e605658e221f95c4ce6bb748fb645c386d8718171",
+   "note": "The line matches \"Its large range […]\"; leaving out the IUCN status is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s11"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "firstyear",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Died before they were a year old (studies of the 1950s and the 1960s): 64%",
+   "key_sha256": "801257c6b5d00274a07352b1f8cf853a2769bbdcd4f889aa085813e749a5d817",
+   "note": "\"Research in the […]\". The figure matches, but the plural \"studies\" is not clearly carried by \"Research\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lamb1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often gets the blame when young lambs are lost, and ravens sometimes die by shooting or poison, generally at the hands of farmers.",
+   "key_sha256": "bbef458e690f51a5435d187dcfd4cb6710282a2a8908c3e3a77f38ae879cc5ca",
+   "note": "The line matches \"frequently blamed for […]\" and \"sometimes die by […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s6",
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lamb1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Scientists who watched in the south-east of the country found that it rarely killed a healthy lamb, though sick ones were more likely to be attacked. Mostly it eats afterbirth, lambs born dead, and lambs’ droppings.",
+   "key_sha256": "36f8e2f77a7692e4237a4e4fe5f34dbd039ddfc63dd32a43e296db2181788753",
+   "note": "The ground says \"faeces (often from […])\", which is hedged with \"often\". The line's \"lambs' droppings\" drops that hedge and says more than the ground. The rest matches \"killing of healthy […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s7",
+    "wp:Relationship_with_humans/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ravens are known to have carried golf balls off fairways, possibly taking them for eggs.",
+   "key_sha256": "da8eb7f2b30c98d5aad55c01260fdbaca1308abbe6f4f46a29330e267a72f0a2",
+   "note": "The line matches \"known to take […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen dunking hard biscuits in water until they are soft and soggy, and pieces of meat too.",
+   "key_sha256": "229a589d2e30092966e68cf84384502cd1337d99936115f9ef1747902655b83f",
+   "note": "The line matches \"observed dunking pieces […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it eats a centipede, it takes off the head.",
+   "key_sha256": "390914505ee02af477ed58712903879aff2bbc1bd4bba39c0da43ea752dab7c4",
+   "note": "The grounds say \"centipedes (which ravens […])\". The line says only this.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thomas Horsfield and Nicholas Aylward Vigors first described it, in 1827. They thought it looked very like Europe’s carrion crow, and its species name, coronoides, means “crow-shaped”.",
+   "key_sha256": "8cac970ceadc322968f32c389d2e2c96ffccf333616158e6f0326d89f0729ef9",
+   "note": "The grounds say \"first described by […]\" and \"coronoides \\\"crow-shaped\\\"\". All three are matched.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2",
+    "wp:Taxonomy_and_naming/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 heads its account “White-eyed Crow”. Other names sometimes seen are Kelly, southern crow and southern raven.",
+   "key_sha256": "17b1a1bf7fdd4d3d44547ede99bf86baa727d4cf092307869ce9673f4fce7188",
+   "note": "Gould's 1848 heading reads \"CORVUS CORONOÏDES, Vig. and Horsf. White-eyed Crow.\" Wikipedia says \"Alternative names sometimes […]\", and the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy_and_naming/p4/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book’s writer found it so much in between the Carrion Crow and the Raven of his own island that he could hardly say which it was nearer to. He chose to place it among the true crows.",
+   "key_sha256": "283256ba0f2141f8d6a47c656ce246e98d6c9c12b7b1fc244b2eb7cd771f4945",
+   "note": "The book says \"so intermediate ... between the Carrion Crow and Raven of our own island, that it is difficult to say to which of those species it is most nearly allied; I prefer however placing it among the true Crows\". The line fairly renders this.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Eora and Darug people of the Sydney Basin called it wugan. For the Noongar people, in the south-west of Australia, it was Waardar, “the Watcher”.",
+   "key_sha256": "c78d6130399ee47d031d66b48532383ac0896176b4fd030ceee570054838e916",
+   "note": "The grounds say \"called wugan by […]\" and \"To the Noongar […] ... Waardar, \\\"the Watcher\\\"\". Both are matched.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p4/s5",
+    "wp:In_Indigenous_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects”, “berries” and “grain” are an 1848 book’s words; “young rabbits” is Wikipedia’s.",
+   "key_sha256": "ed889d5f29a503e0cb165fa104b52a8aac32a7999e0cf9452aa80c6e9f8c033b",
+   "note": "The beetle picture is judged a \"stand-in\" for insects. \"insects ... berries, seeds, grain\" are Gould's 1848 words, and \"young rabbits are […]\" is Wikipedia's. The line claims nothing about the unread rabbit picture.",
+   "rests_on": [
+    "food2",
+    "wp:Feeding/p1/s8",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once out of the nest, the young stay with their parents another three to four months.",
+   "key_sha256": "b820b126a6906da3b0613811b353cd54f520c3f93af1113daad6b583f1bd8632",
+   "note": "The grounds say \"They leave the […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s14"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A smaller flock stays inside some 260 square kilometres; a larger one may go hundreds of kilometres to find food.",
+   "key_sha256": "72fb9835fb94db21eba8e398ea9a448a7cd9f48bf5e92ead1c5e40574b51d431",
+   "note": "The grounds say \"stay within an […]\". The line keeps the hedges in \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Every part of Australia yet explored”, and the map does not draw it: the whole land; the book goes on to name parts of it, and the map keeps to named parts.",
+   "key_sha256": "6ab5fe870b5ca3ae1acd9815e8f06301cbd238fa32d79699d440afbd7f5f40bf",
+   "note": "The book says \"Every part of Australia yet explored has been found […] inhabited by it\". It then names \"Port Essington, Swan River, Van Diemen's Land, and New South Wales\" and \"Western Australia\", so it does go on to name parts.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Port Essington, Swan River”, and the map does not draw it: no area of the map’s set has either name, and the second is a river.",
+   "key_sha256": "84d578899abf6f35c2d2a29de13c739c5f6812757ca41b7136ebe2f36a7ef9dd",
+   "note": "The book names \"Port Essington, Swan River\", and \"Swan River\" is a river by its name. The map's set of area names is not among the grounds, so I cannot check the claim that \"no area of the map's set has either name\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1848 fills New South Wales, Western Australia and Tasmania; sentences of Wikipedia’s fill Victoria, South Australia and Queensland. Each is filled whole, though the lines below name only the south of Western Australia and the east of South Australia, and have fewer birds in the north. Tasmania, the book’s Van Diemen’s Land, rests on the book alone: no line from Wikipedia below names it. The Northern Territory is left plain: Wikipedia names it only where windmills may have helped the bird to spread. Port Essington and Swan River, which the book names, are no areas of the map’s set.",
+   "key_sha256": "cfe86b778465e654ce068594d3c653e2f2f5bc8ad3d483e831e465725304d3ac",
+   "note": "Most of the note matches its grounds: Van Diemen's Land, the Northern Territory named only for windmills, and Port Essington and Swan River not being areas. But it says the lines below 'name only the south of Western Australia', while the book's line says 'In Western Australia' with no limit, so the remark is not true of every line below.",
+   "rests_on": [
+    "habits1",
+    "food1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In New South Wales and Van Diemen’s Land it is also usually seen in pairs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bdf7a28ba6d3c6232cbcd3a7932397e06b6da8f6b9449f4e0e555746f184fd74",
+   "note": "'In New South Wales … it is also usually seen in pairs' names the state and says the bird is found there, which carries 'Lives'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In New South Wales and Van Diemen’s Land it is also usually seen in pairs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "97f3b278fffecc755fe72d689feaf0d41356bbda760a06ea038a140712029e6e",
+   "note": "'Van Diemen's Land … usually seen in pairs': the older name for Tasmania, and the book says the bird is seen there, which carries 'Lives'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Western Australia for the greater part of the year this bird is met with in pairs or singly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "55490aaa5ecf7cbe3aa3d0215dddbfb414ec8446db1757d0bdb4b92c16c88668",
+   "note": "'In Western Australia for the greater part of the year this bird is met with' names the area and says the bird is found there.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5c1e7abc21bd0dccf34f4c8ad73157e7c899350cdd04487c880285e708f48d7d",
+   "note": "'It occurs across Victoria' names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern South Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7b5f9f51402de8244fce59c6faa8f42be658c29d7645c3df520d4d5898eb7f17",
+   "note": "'It occurs across … eastern South Australia' names a part of the land as a place of the bird; under the page's rule a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “central Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e04c262ff30b41d22c9384924a7390863635664a51695bd07d78afdaddd4892b",
+   "note": "'becoming more common […]' puts the bird in a part of Queensland; under the page's rule a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1203de77a20605767cdfd537eff4b10b88f7079ed6bec35e220ffa9a21326294",
+   "note": "'classified as least […]' gives the same status and no year, so no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s11"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "90427a4fb4276851318b07d647861872cedbee46f53ecd795ba6332477beae88",
+   "note": "'Immature birds are […]' states no Red List status at all, so it states no other status or newer year.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The raven with a beard",
+   "key_sha256": "f20b6d49415c42eef27b6aa81f7b9b7f317eb5a68f00d56813299b3ae4d13e69",
+   "note": "'when they are raised … they give the […]' carries the title, which names the bird's mark plainly.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Vocalisations/p1/s7",
+    "wp:Description/p2/s6",
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy_and_naming/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eba49b0d9dd87db1abf8703e311853c4510b1932a02b09e7b13a1bd47fd7ab3b",
+   "note": "The title stands over the weight 'around the 650 g', the all-black glossy plumage and the eye colour by age. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often five; four is usual too.",
+   "key_sha256": "122574b505fc30b73785e282a3e6a5018a9f59f39eeeb8d9ab0e266169f6b18f",
+   "note": "The grounds read 'usually four or […]'. That carries 'Most often five; four is usual too.'",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "17fdd45fb1a632d5ac4cb67c2d83731c1449295abc7074776a24b4ba17207b0b",
+   "note": "The quotation is from John Gould, The Birds of Australia, vol. 4, 1848, so 'An 1848 book' names the right kind of source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits.",
+   "key_sha256": "a8ca975d52a9accf945d54781b0c58f5d365e1fc5f04ac845cbe4690b2d30aaa",
+   "note": "The grounds read 'Incubation of the […]', which carries 'Only the female sits.'",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "ea932d196ae422cc52924d0251551a2082f193a97bd0a7cd311945311542b4ea",
+   "note": "The row name 'On the eggs' stands beside 'about 20 days', which the sentence gives as the incubation time ('over roughly 20 days'). It claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which matches the words 'On the game card, the nest is:'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "633e274819d1dbbe3d644f23eeaaa9d6c34f9054db8e01202f9dc699fbc70851",
+   "note": "The title stands over the territorial call, the 1848 croak, telling species apart by call, the pairing, the territory and its defence, and the flock sizes. All of these are behaviour and voice.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s3",
+    "wp:Vocalisations/p1/s4",
+    "voice2",
+    "wp:Vocalisations/p1/s7",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A book of 1848 by John Gould has one “White-eyed Crow” in every part of Australia then explored; in 1865 he knew just one species of the crow family in all Australia. So where this page gives that book’s words, they are about a wider bird than today’s Australian raven.",
+   "key_sha256": "36cdd2eb1b3bb68b89c1c94a1af069b5a0a03a985ac3c695f44621b0d0330576",
+   "note": "The grounds carry \"Every part of Australia yet explored has been found […] inhabited by it\" and that in 1865 Gould \"recognised only […]\". The closing \"so … a wider bird than today's Australian raven\" is the line's own inference; no ground states it.",
+   "rests_on": [
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy_and_naming/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its nest is generally big and untidy: a platform or bowl made of sticks, with a lining of grass, bark and feathers. It is generally placed in a tall tree, never near the ground.",
+   "key_sha256": "fdf6ad006ae0aac2fec472c84491658c007acac865a66175506fe74bc629f797",
+   "note": "Matches \"generally large and […]\" and \"generally nest in […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the 1848 book the map fills New South Wales, Western Australia and Tasmania, the book’s “Van Diemen’s Land”, each whole. Its “Every part of Australia yet explored” is not drawn as one land: three species of raven and two of crow are told apart in Australia today, and the north-western crow, once named as a form of this bird, is now known as the Australian crow.",
+   "key_sha256": "0fe1a6cd0b087f7ea99eb6ecb5bf4a51690593332d3bd109b69065075e132c4a",
+   "note": "The book's \"In New South Wales and Van Diemen's Land it is also usually seen\" and \"In Western Australia … this bird is met with\" carry the three fills, which the legend shows whole. \"The three species […] … the two crow species\" and \"what is now […]\" carry the rest.",
+   "rests_on": [
+    "habits1",
+    "food1",
+    "habitat1",
+    "wp:Description/p2/s6",
+    "wp:Taxonomy_and_naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1848 has its White-eyed Crow in “every part of Australia yet explored”, and names Port Essington, Swan River, Van Diemen’s Land, New South Wales and Western Australia.",
+   "key_sha256": "8c5241674738dec454f29a00e6ecc3d785e0280a756d8eef1b3c2e4eaa6f721b",
+   "note": "The grounds name Port Essington, Swan River, Van Diemen's Land, New South Wales and Western Australia, and say \"Every part of Australia yet explored has been found […] inhabited by it\".",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "firstyear",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Died before they were a year old (research of the 1950s and the 1960s): 64%",
+   "key_sha256": "c021aee1211274428b037ad6bd476019adcfef82cfbfd9b54e4728b9637f5afd",
+   "note": "Matches \"Research in the […].\"",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lamb1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scientists who watched in the south-east of the country found that it rarely killed a healthy lamb, though sick ones were more likely to be attacked. Mostly it eats droppings (often straight from the lamb), afterbirth or lambs born dead.",
+   "key_sha256": "818547994142522c9980edde5cd4a74ead4cac927e6f1096064ee0c1d5cb2bbb",
+   "note": "Matches \"the killing of […]\" and \"mostly eat faeces […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s7",
+    "wp:Relationship_with_humans/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Port Essington, Swan River”, and the map does not draw it: by their names a port and a river: neither is a land that the map fills.",
+   "key_sha256": "a829df2a8063cca28dd3bb62e8b3b6afaad425420404157b418de9f75f244ec4",
+   "note": "The book names \"Port Essington, Swan River\", and the map's words list them as \"Named in the book, not drawn\". Neither is an area the map fills.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1848 fills New South Wales, Western Australia and Tasmania; sentences of Wikipedia’s fill Victoria, South Australia and Queensland. Each is filled whole, though Wikipedia’s lines below name only the south of Western Australia and the east of South Australia, and have fewer birds in the north. Tasmania, the book’s Van Diemen’s Land, rests on the book alone: no line from Wikipedia below names it. The Northern Territory is left plain: Wikipedia names it only where windmills may have helped the bird to spread. Port Essington and Swan River, which the book names, are no areas of the map’s set.",
+   "key_sha256": "28c62810471c437a970a485153fcdbc749d27e3680c66497a3f13dfafa15855a",
+   "note": "Each claim is supported. The fills match the map's words. The Wikipedia lines name \"southern Western Australia\" and \"eastern South Australia\", and say the bird is \"rarer and […]\". None of them names Tasmania. The Northern Territory appears only in \"Windmills may have […]\".",
+   "rests_on": [
+    "habits1",
+    "food1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "H:s",
+    "habitat1",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The raven with a beard",
+   "key_sha256": "df5a573c2d98fe4c5d65e170513ca75fe40956c9191328d9a5f68ba662b0e1bd",
+   "note": "The title is carried by the hackles which, \"when they are raised … give the bird […]\", and by their being what distinguishes the bird from the other corvids.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Vocalisations/p1/s7",
+    "wp:Description/p2/s6",
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy_and_naming/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1848 by John Gould has its “White-eyed Crow” living in every part of Australia then explored. In 1865 he knew just one species of the crow family in Australia; today there are five.",
+   "key_sha256": "af6a399bd50567daa0162856c435dd4d75b56c5158d9971ff203d276b77677bf",
+   "note": "The grounds carry each part. Gould's 1848 The Birds of Australia names \"White-eyed Crow\" and says \"Every part of Australia yet explored has been found […] inhabited by it\". The 1865 Handbook \"recognised only one […]\", and the article speaks of \"The five Australian species\".",
+   "rests_on": [
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy_and_naming/p1/s7",
+    "wp:Vocalisations/p1/s7",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The raven with a beard",
+   "key_sha256": "ac75993fa2416b12d7e6186db60c7af267d650cfe01e4bc160a15ebd9579f8bd",
+   "note": "The title rests on \"when they are […].\" As a name for the part it claims no more than that the bird looks bearded, which the line beneath it states with its condition.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Vocalisations/p1/s7",
+    "wp:Description/p2/s6",
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy_and_naming/p1/s7",
+    "wp:Vocalisations/p1/s7",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects”, “berries” and “grain” are an 1848 book’s words; “young rabbits” is Wikipedia’s.",
+   "key_sha256": "a68de9134bd904b7fb82c19319fa590bce7afe18e07934cb10fb50eceb3bfe13",
+   "note": "Gould 1848 lists \"insects ... berries, seeds, grain\", and Wikipedia says \"young rabbits are […]\". The beetle picture is judged a stand-in, which the note's \"stands for\" honestly conveys.",
+   "rests_on": [
+    "food2",
+    "wp:Feeding/p1/s8",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "look1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "A grown bird is black all over, bill, mouth and tongue too. Its feathers are glossy, though not on the underparts, with a sheen from blue-purple to blue-green as the light changes.",
+   "key_sha256": "f34d9ed05c7edc86eb42aa900df15e2f3f820706c8d8be908c8087431f456203",
+   "note": "The grounds say 'all black-bird […] … depending on the light' and 'The underparts are […]'. The line matches them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "firstyear",
+   "kind": "fig",
+   "round": "630",
+   "verdict": "true",
+   "line": "Ravens that died before they were a year old (research of the 1950s and the 1960s): 64%",
+   "key_sha256": "f4d9b624a45630b59df570f1348a370b53b2af906607e1b3af8edde3eb27c4e3",
+   "note": "The grounds say 'Research in the […]'. The name and figure match.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "lamb1b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Scientists who watched in the south-east of the country found that it rarely killed a healthy lamb, though sick ones were more likely to be attacked. Among the lambs it mostly eats droppings (often straight from the lamb), afterbirth or lambs born dead.",
+   "key_sha256": "c3cc0b10d344879b98f8e678fa9f0ac92f3ee6f6012d2a2c35c2948919dd3e6a",
+   "note": "The grounds say 'killing of healthy […]' and 'mostly eat faeces […]'. The hedges 'mostly' and 'often' are kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s7",
+    "wp:Relationship_with_humans/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus coronoides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c627b2c5c9d6fe46f46b6c39671863ee0dca908490d4d069a7d717a65ebc637a",
+   "note": "The title stands over the weight ('around the 650 g'), the plumage and the eye colour. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  }
+ ]
+}

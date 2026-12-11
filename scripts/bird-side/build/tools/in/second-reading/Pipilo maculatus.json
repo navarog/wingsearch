@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines: 'ARCTIC GROUND-FINCH.' in capitals; 'Pipilo arcticus,' in small capitals with a larger P, 'Swains.' in italics; 'PLATE CXCIV.—' in capitals, 'Male and Female.' in small capitals with larger M and F. A faint grey cross (+), lighter than the type and looking like a pencil mark, stands just before 'Pipilo'; it is not in the words.",
+   "words": "ARCTIC GROUND-FINCH. Pipilo arcticus, Swains. PLATE CXCIV.—Male and Female."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Swainson' and 'Richardson' are in small capitals with a larger initial (type style).",
+   "words": "This handsome species was first described by Mr. Swainson in the Fauna Boreali-Americana. Dr. Richardson in the same work states, that it was observed only on the plains of the Saskatchewan, where he supposes it breeds, as one specimen was obtained late in July."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It arrives there in the end of May, and frequents shady and moist clumps of wood, being generally seen on the ground."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It feeds on grubs, and is solitary and retired."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'Townsend' in small capitals (type style). The print has curly double quotation marks round 'Chlawa-th’l' and a curly apostrophe before the l, as the words have.",
+   "words": "Mr. Townsend informs me, that it is called “Chlawa-th’l” by the Chinook Indians, and is abundant on the banks of the Columbia, where it is found mostly on the ground, or on bushes near the ground, rarely ascending trees."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The eggs of this bird in my possession measure an inch and an eighth in length, and seven-eighths in breadth."
+  },
+  "habitat6-1": {
+   "same": true,
+   "note": "'Mi-gratory.' is divided at a line end.",
+   "words": "Columbia river, and northward to the Fur Countries. Abundant. Migratory."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "They are broadly rounded at the larger end, and fall off rather abruptly at the other extremity. The spots and markings are vermilion, intermixed with larger spots of neutral tint, on a pure white ground."
+  },
+  "looks1-1": {
+   "same": true,
+   "words": "Bill brownish-black. Iris red. Feet and claws reddish-brown."
+  },
+  "looks2-1": {
+   "same": true,
+   "note": "'tibiæ' is printed with the ligature, as in the words.",
+   "words": "The general colour of the plumage is black, that colour extending over part of the breast, the sides and lower tail-coverts orange-red, the central part of the breast and abdomen white, the feathers of the tibiæ dusky, margined with whitish."
+  },
+  "looks3-1": {
+   "same": true,
+   "note": "'Adult Female.' stands on a line of its own. 'black-ish-grey' is divided at a line end after 'black'. 'reddish-' ends a line and 'brown.' begins the next, so that hyphen cannot be told from a line-end division in this cut-out alone; 'reddish-brown' is printed with a hyphen within a line in the cut-out looks1-1.",
+   "words": "Adult Female. The female is smaller. The parts which are black in the male, are blackish-grey, which on the fore part and sides of the neck is tinged with reddish-brown."
+  }
+ }
+}

@@ -1,0 +1,865 @@
+{
+ "bird": "Eurylaimus ochromalus",
+ "slug": "black-and-yellow-broadbill",
+ "name": "Black-and-Yellow Broadbill",
+ "sources": {
+  "wikipedia": "Black-and-yellow_broadbill",
+  "wikidata": "Q1060483"
+ },
+ "why": [
+  "The lead is the bill that gives the broadbills their name: Wikipedia has it wide and bright blue, and a book of 1850–83 guessed the bird’s food from its shape, where the article says nearly the opposite. The colours behind the rest of the name stand under Size and look.",
+  "Where the sources give numbers they are drawn: the three greatest heights on one ruler, and the bird against the one nest that was measured. The page has no picture, for the book’s account has no figure among its text. The map is filled from sentences of the article; of the four lands the old book names, only Java is a name the map’s set can fill."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The broad blue bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The bill is big and wide. Its colour is a bright blue; the edges are black, and the upper half ends in a green tip.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "This wide bill is thought to go back to the ancestor all broadbills share, where it first arose to suit a diet of insects.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1850–83 supposed from the bill’s shape that the bird feeds on berries and fruits, and doubtless on insects and their larvae too.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "By Wikipedia’s account it is mainly an insect eater, and fruit is taken incidentally.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13.5–15",
+        "unit": "cm",
+        "as": "13.5–15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "31–39",
+        "unit": "g",
+        "as": "31–39 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small bird: black on the head and upper side, with a black breast band, a white collar and yellow streaks on back and wings. Underneath it is wine-pink, turning yellow near the belly.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A book of 1850–83 says its colours must make it a most conspicuous sight in its native woods.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Male and female differ a little: the female’s black breast band has a gap in the middle.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "sex1b",
+      "say": "A book of 1850–83 says the female lacks the black breast band and has less yellow above.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest: swamp forest by fresh water or on the coast, heath forest, evergreen forest and the forest’s edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It also lives in secondary forest and in plantations, cocoa or rubber for example, but only where large trees remain.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest, Malay Peninsula",
+        "stat": {
+         "id": "elev-malay",
+         "fig": "700",
+         "unit": "m",
+         "as": "up to 700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s5"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Highest on Sumatra",
+        "stat": {
+         "id": "elev-sumatra",
+         "fig": "900",
+         "unit": "m",
+         "as": "900 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Highest on Borneo",
+        "other": true,
+        "stat": {
+         "id": "elev-borneo",
+         "fig": "1,220",
+         "unit": "m",
+         "as": "1,220 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The bird lives mostly in the lowlands; each bar shows the highest it is found there."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "The three words are Wikipedia’s: three kinds of insects that it eats."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly on insects. Winged termites, beetles, mantises, wasps, bees, locusts, crickets and grasshoppers are among them.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Molluscs are on record as food too, and fruit is eaten incidentally.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To find food it mostly watches from a perch, then darts out on a short flight and snatches the prey off a leaf.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Sometimes it also catches flying insects in mid-air, and it has been seen clinging to tree trunks as a woodpecker does.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s2",
+        "from": "two or three eggs",
+        "to": "fourth runt egg"
+       }
+      },
+      {
+       "kicker": "How high nests generally hang",
+       "stat": {
+        "id": "nestht",
+        "fig": "5–18",
+        "unit": "m",
+        "as": "5–18 m",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "label": "One nest, its largest measure",
+        "other": true,
+        "stat": {
+         "id": "nest-len",
+         "fig": "17",
+         "unit": "cm",
+         "as": "17 cm",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The hanging nest is big, untidy and pear-shaped. It is built of moss, leaves and fungal threads (mycelia).",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both sexes build it, typically at the edge of a clearing or above a stream.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs range from off-white to a fawn pink, with brown or purplish-brown flecks that are thickest in a belt round the wider end.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents sit on the eggs; how long they take to hatch is not known.",
+      "on": [
+       "wp:Breeding/p3/s6",
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is a bubbling trill like a cicada’s. It opens with a few sharp notes, then rises in pitch and gradually gets faster, into a low, quivering trill that lasts 8 to 12 seconds.",
+      "on": [
+       "wp:Vocalisations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A pair gives the song together, often by turns.",
+      "on": [
+       "wp:Vocalisations/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "It has been recorded lifting its wings, generally a little above the back, and slowly opening and closing the flight feathers: a wing display.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "It looks for food in scattered flocks, ten to fifteen strong, in the upper and middle levels of the forest.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "ID-BT",
+       "ID-JK",
+       "ID-JB",
+       "ID-JT",
+       "ID-YO",
+       "ID-JI"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Java",
+       "to": "Java"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Tenasserim",
+       "to": "Tenasserim"
+      },
+      "why": "a name of the book’s, left in the book’s own words; the page fills no area for it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Malacca",
+       "to": "Malacca"
+      },
+      "why": "a name of the book’s, left in the book’s own words; the page fills no area for it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "Borneo",
+       "to": "Borneo"
+      },
+      "why": "a name of the book’s, left in the book’s own words; the page fills no area for it"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Java is filled whole for the book’s one word; every other fill is for Wikipedia’s words. Beyond Java, Indonesia is filled only in the parts that Wikipedia’s sentence names. “About this map” lists the book’s places that are not drawn.",
+    "on": [
+     "range1",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MYS",
+      "THA",
+      "MMR",
+      "SGP",
+      "BRN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Malaysia, Thailand, Myanmar, Singapore, and Brunei"
+     }
+    },
+    {
+     "area": "ID-KR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Riau Islands"
+     }
+    },
+    {
+     "area": [
+      "ID-KB",
+      "ID-KT",
+      "ID-KS",
+      "ID-KI"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Borneo"
+     }
+    },
+    {
+     "area": [
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-SS",
+      "ID-BE",
+      "ID-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Sumatra"
+     }
+    },
+    {
+     "area": "ID-BB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Bangka Island, Belitung"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Java is filled from the book of 1850–83 alone: Wikipedia’s sentence on Indonesia does not name it. The book’s Tenasserim and Malacca are not drawn, for no area of the map has those names.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Brunei, Singapore, Malaysia, Thailand and Myanmar, and in Indonesia on Sumatra, Borneo and several other islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1850–83 gives its countries as Tenasserim, Malacca, Java and Borneo.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are thought to be falling fairly fast, as wildfires, logging and the conversion of land take away its habitat.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Over the long term its survival is likely only in forests on higher ground and in protected areas.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It “chews”: a large, fleshy tongue helps it move things about in the bill and mash food against the bill’s inner side.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On Borneo, nests are sometimes built close to a beehive. The hive may protect the nest, or may be a source of food.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1850–83, trusting a drawing, supposed that the bill is green in the living bird and turns reddish in a preserved skin.",
+      "on": [
+       "bill1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Stamford Raffles, a British naturalist, described the bird in 1822 from specimens from Singapore.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Eurylaimus is built from Ancient Greek words that mean “broad” and “throat”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Ochromalus may go back to Greek words for pale yellow and for black, or to one word that means jaundiced.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1850–83 calls it the Hooded Eurylaime.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "Its Malay name is takau kasturi.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young bird has no clear breast band; it has a pale yellow stripe over the eye and greyish-white underparts.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "the page ran long; Size and look keeps the adults"
+  },
+  {
+   "say": "Spots mark the black tail, yellow in the middle and whiter on the outer feathers; the legs are reddish.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ],
+   "why": "details of the look; the line on the colours is long already"
+  },
+  {
+   "say": "Two pigments with long chemical names make the reddish and the yellow of its feathers.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the names of the pigments are no words for a child of ten"
+  },
+  {
+   "say": "Nesting males call kor kor kor, and there is a squeaky call too.",
+   "on": [
+    "wp:Vocalisations/p1/s4"
+   ],
+   "why": "the song has its line; a second line of written-out calls would make the part long"
+  },
+  {
+   "say": "Now and then the display is done with one wing only, followed by wags of the tail, or with the bill opening and closing.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "the page ran long; the wing display has one line"
+  },
+  {
+   "say": "Both sexes have been seen doing the wing display before mating.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Chasing is seldom seen, though pairs often sing against each other; yet pairs have been seen bowing, calling and then attacking each other over a territory.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ],
+   "why": "the page ran long; Behaviour and voice has three tiles"
+  },
+  {
+   "say": "It also flies into swarms of termites as a drongo does, and now and then joins flocks of mixed species.",
+   "on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "a child may not know a drongo; Food has two lines on how it hunts"
+  },
+  {
+   "say": "A bird feeding on an open perch in the treetops may be keeping watch for a bigger, more spread-out flock.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "the page ran long (the map’s legend alone lists 25 areas); read true in round 601 and then taken out for length"
+  },
+  {
+   "say": "Breeding begins as the dry season comes, and the months differ: on the Malay Peninsula February to October, on Sumatra January to July, on Borneo March to August.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a list of months; Nesting is full"
+  },
+  {
+   "say": "The nest is lined with leaf stalks, grass roots and bamboo leaves, and hangs by loops of twigs, grass or cane grass.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long; the line on the nest keeps its shape and what it is built of"
+  },
+  {
+   "say": "An egg is about 23 to 24 mm one way and 17 to 20 mm the other.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "the sentence does not say which measure is the length; the ruler of the nest is the better picture"
+  },
+  {
+   "say": "The Indian cuckoo is on record as laying in this bird’s nests, and on Borneo the birds have been seen defending a nest against squirrels.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "weighed as fun facts; the beehives and the tongue were kept, and a brood parasite needs explaining"
+  },
+  {
+   "say": "It puts up with secondary forest, which may have softened what the loss of habitat does to it.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "the page ran long; Habitat says that it lives in secondary forest"
+  },
+  {
+   "say": "Once common all through its range, it remains common where the habitat suits it.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "the page ran long; Conservation keeps the decline and its causes"
+  },
+  {
+   "say": "A study of 2017 found the banded broadbill to be its nearest relative.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "the page ran long; Its names keeps the names"
+  },
+  {
+   "say": "No subspecies is recognised today; birds of the Banyak Islands and of West Borneo were sometimes named as two.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "A book of 1850–83 found adults with and without a black band on the chest; those without were marked as females in the writer’s collection, so he thought the band pretty certainly the male’s mark.",
+   "on": [
+    "range2"
+   ],
+   "why": "the same book’s plain line on the female is shown; this is how the writer came to it"
+  },
+  {
+   "say": "A book of 1850–83 says the spots on the female’s tail feathers are smaller and yellow.",
+   "on": [
+    "look2"
+   ],
+   "why": "the page ran long; the line keeps the band and the yellow above"
+  },
+  {
+   "say": "A book of 1850–83 says its figures are of the size of life.",
+   "on": [
+    "plate1"
+   ],
+   "why": "it speaks of the book’s plate, and this page has no picture"
+  },
+  {
+   "say": "A book of 1850–83 describes the male feather by feather, the breast as vinaceous lilac growing deeper on the abdomen.",
+   "on": [
+    "look1"
+   ],
+   "why": "a long list of feathers; the article’s line on the colours is plainer"
+  },
+  {
+   "say": "Wikidata gives an adult weight of 33 gram, from a work on the birds of North Borneo.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside Wikipedia’s span, which stands on the face"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black-and-yellow broadbill”, the revision of 4 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1060483, as it stood on 29 September 2026: no wingspan. Gould, 1850–83, the passages of the bird’s account: no measure of the bird at all."
+  }
+ ],
+ "doubts": [
+  "The food: the book of 1850–83 guesses from the bill that the bird eats berries and fruits, with insects added; the article has insects as the main food and fruit as incidental. Both are shown in the lead, the book’s as a guess.",
+  "The female’s breast band: the article gives the female a band with a gap in its middle, the book of 1850–83 no band at all. Both are shown, each with its source.",
+  "The bill’s colour: the article’s bill is bright blue, green at the tip of its upper half and black at the edges. The book of 1850–83 describes the upper half as very dark green passing into blue at the base, the lower half as blue, takes this from a drawing, and supposes that the green turns reddish in a skin. The article’s colours stand in the lead; the book’s supposition is a fun fact, told as one.",
+  "The book’s year: the citation gives 1850–83 (the work came out in parts), and the lines say “a book of 1850–83”; the build’s own name for the work is of 1883.",
+  "The map, Java: the book of 1850–83 names Java as a country of the bird; the article’s list of the Indonesian islands with the bird does not name Java, and says nowhere that the bird is missing there. Java is no area of the map’s set by that name, but it holds six areas (Banten, Jakarta Raya, Jawa Barat, Jawa Tengah, Yogyakarta, Jawa Timur), and a name that holds several areas fills each. Java lies beside Sumatra and inside Indonesia, both named by the article, so the ruling on a far land that only an old book names does not keep it out. It is filled for the book, and the line under the map says that the article does not name it.",
+  "The map, Tenasserim and Malacca: old names that no area of the map’s set has; not drawn. Myanmar and Malaysia are filled for the article’s sentence.",
+  "The map, Borneo: an island that three lands share, so the book’s word fills nothing. Brunei and Malaysia are filled whole for the article’s first sentence on the range, and Indonesia’s part of the island (four provinces of the set) for its second.",
+  "The map, Indonesia: the article’s sentence names islands, so Indonesia is filled in parts only: the eight provinces of Sumatra, the four of Indonesian Borneo, Kepulauan Riau for the Riau Islands, Bangka-Belitung for Bangka and Belitung. The Lingga and the Natuna Islands, which the same sentence names, have no area of their own in the set; the line of the page says “several other islands”.",
+  "The map, the five countries: Brunei, Singapore, Myanmar, Thailand and Malaysia are each filled whole, as the sentence names each land alone; the article names the Malay Peninsula elsewhere, which suggests that the bird does not live all over Thailand and Myanmar.",
+  "The clutch: the article has two or three eggs, and a fourth runt egg in some clutches. It stands under “Eggs in a clutch” in Wikipedia’s own words: a second reader doubted the plain figure 2–3 eggs, which leaves out the runt egg and that the sentence speaks of a full clutch. Wikidata’s “litter size” is 2.4, a number with a fraction, which a page does not show.",
+  "The reasons in “About this map”: a second reader twice doubted that no area of the map’s set has the names Tenasserim, Malacca and Borneo (the set is not among that reader’s grounds), and read false that three lands share Borneo (the book does not say so). The three reasons now say only that the name is left in the book’s words. Why Tenasserim and Malacca are not drawn stands in the line under the map; why the book’s Borneo is not drawn stands in the note on Borneo above.",
+  "The weight: Wikipedia’s span stands on the face; Wikidata’s 33 gram (an adult weight, from a work on the birds of North Borneo) lies inside it and is not shown.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3; the article says the same in two sentences and names no year.",
+  "The song’s length, 8 to 12 seconds, is said in a line: the build has no unit word for seconds. A request is written.",
+  "The heights: the article’s opening gives the greatest height once, as that of the whole range; the ruler shows the three figures of the sentence under Distribution and habitat, of which Borneo’s is that same figure.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card prints a wingspan; a page shows only the card’s nest. No source in hand gives a wingspan."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

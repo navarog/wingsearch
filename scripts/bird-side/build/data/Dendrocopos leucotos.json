@@ -1,0 +1,721 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dendrocopos leucotos",
+ "common": "White-Backed Woodpecker",
+ "card": {
+  "id": 244,
+  "common": "White-Backed Woodpecker",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 39,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This bird likes large forests with many dead trees, and will follow forest fires and insect infestations.",
+  "power": "Gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     0
+    ],
+    [
+     283,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "PICUS LEUCONOTUS, Beease. White-backed Woodpecker.",
+     "text": "PICUS LEUCONOTUS, Bechst. White-backed Woodpecker.",
+     "differences": [
+      {
+       "text_layer": "Beease.",
+       "scan": "Bechst."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“White-backed Woodpecker”, Picus leuconotus: the card’s bird under the book’s English name and an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     11
+    ],
+    [
+     283,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "It is doubtless one of the specimens killed from among the great flight of Woodpeckers which visited and dispersed themselves on two recent occasions over the Hebrides (see the ‘ Zoologist’ for 1862, p. 7932; the same periodical, second series, 1869, p. 1761, and the extract from it in my account of Picus major).",
+     "text": "It is doubtless one of the specimens killed from among the great flight of Woodpeckers which visited and dispersed themselves on two recent occasions over the Hebrides (see the ‘Zoologist’ for 1862, p. 7932; the same periodical, second series, 1869, p. 1761, and the extract from it in my account of Picus major).",
+     "differences": [
+      {
+       "text_layer": "‘ Zoologist’",
+       "scan": "‘Zoologist’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     26
+    ],
+    [
+     283,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "The opinion I have myself formed, after a careful comparison, is that, contrary to Messrs. Sharpe and Dresser’s statement, it really is a young specimen of P. /euconotus.",
+     "text": "The opinion I have myself formed, after a careful comparison, is that, contrary to Messrs. Sharpe and Dresser’s statement, it really is a young specimen of P. leuconotus.",
+     "differences": [
+      {
+       "text_layer": "P. /euconotus",
+       "scan": "P. leuconotus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     27
+    ],
+    [
+     283,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "I have not the least doubt that most (if not all) other ornithologists will agree with me, and that in all probability the greater number of the individuals that visited the bleak and almost treeless islands above mentioned were of the same species. I have therefore no hesitation in figuring the bird as one of our accidental visitors, as by so doing further information on the subject may be elicited from those who have been so fortunate as to procure other examples, which, if made known, will enable ils to come to a definite conclusion.",
+     "text": "I have not the least doubt that most (if not all) other ornithologists will agree with me, and that in all probability the greater number of the individuals that visited the bleak and almost treeless islands above mentioned were of the same species. I have therefore no hesitation in figuring the bird as one of our accidental visitors, as by so doing further information on the subject may be elicited from those who have been so fortunate as to procure other examples, which, if made known, will enable us to come to a definite conclusion.",
+     "differences": [
+      {
+       "text_layer": "enable ils to",
+       "scan": "enable us to"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     32
+    ],
+    [
+     283,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "It is true that the white rump, so conspicuous a character in the adult P. /ewconotus, is absent from Mr. Gurney’s specimen; but if the long black feathers of the back be lifted, a large amount of white will be found beneath.",
+     "text": "It is true that the white rump, so conspicuous a character in the adult P. leuconotus, is absent from Mr. Gurney’s specimen; but if the long black feathers of the back be lifted, a large amount of white will be found beneath.",
+     "differences": [
+      {
+       "text_layer": "P. /ewconotus",
+       "scan": "P. leuconotus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     34
+    ],
+    [
+     283,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "The P. leuconotus is a larger bird than P. major; and the male of each may be readily discriminated by the difference which exists in the extent and colouring of the red on the head—the former having the crown and upper part of the nape of a scarlet hue, while the nape only of the latter is crimson.",
+     "text": "The P. leuconotus is a larger bird than P. major; and the male of each may be readily discriminated by the difference which exists in the extent and colouring of the red on the head—the former having the crown and upper part of the nape of a scarlet hue, while the nape only of the latter is crimson.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     37
+    ],
+    [
+     283,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "Characteristic differences are also to be seen in the young of both species, that of P. deuconotus being decorated with somewhat obscure lengthened strize on the flanks, which are well seen in Mr. Gurney’s specimen, but which do not exist in that of P. major.",
+     "text": "Characteristic differences are also to be seen in the young of both species, that of P. leuconotus being decorated with somewhat obscure lengthened striæ on the flanks, which are well seen in Mr. Gurney’s specimen, but which do not exist in that of P. major.",
+     "differences": [
+      {
+       "text_layer": "P. deuconotus",
+       "scan": "P. leuconotus"
+      },
+      {
+       "text_layer": "lengthened strize on",
+       "scan": "lengthened striæ on"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     41
+    ],
+    [
+     283,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "The native home of the P. Jeuconotus is Sweden, Norway, Finland, and other parts of Scandinavia; it appears to be quite unknown in Denmark, the Low Countries, the greater part of France, Spain, and Italy.",
+     "text": "The native home of the P. leuconotus is Sweden, Norway, Finland, and other parts of Scandinavia; it appears to be quite unknown in Denmark, the Low Countries, the greater part of France, Spain, and Italy.",
+     "differences": [
+      {
+       "text_layer": "P. Jeuconotus",
+       "scan": "P. leuconotus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 283,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     283,
+     43
+    ],
+    [
+     283,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "unnumbered page",
+     "text_layer": "According to Meyer it is not uncommon in Livonia, where it visits gardens and places in the neighbourhood of houses; it has been taken in the neighbourhood of Moscow, is tolerably common in Poland, rare in Eastern Germany, has been captured in Bohemia and in Southern Austria, and it is said to breed in the Hautes-Pyrénées.",
+     "text": "According to Meyer it is not uncommon in Livonia, where it visits gardens and places in the neighbourhood of houses; it has been taken in the neighbourhood of Moscow, is tolerably common in Poland, rare in Eastern Germany, has been captured in Bohemia and in Southern Austria, and it is said to breed in the Hautes-Pyrénées.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name5",
+     "name6",
+     "range3",
+     "size2",
+     "size3",
+     "size4",
+     "range4",
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 283,
+   "parts": [
+    "Deutschl., tom. 1. p. 034."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 283,
+   "parts": [
+    "Rosso-Asiat., tom. i. p. 410."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 283,
+   "parts": [
+    "Zyg., p. 8. leuconotus, Bonap. ib., p. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 283,
+   "parts": [
+    [
+     "Pic., tom. i.",
+     "Dr. Saxby.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 283,
+   "parts": [
+    [
+     "Sharpe and Dresser’s",
+     "Picus maor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 283,
+   "parts": [
+    [
+     "The following interesting",
+     "to Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 283,
+   "parts": [
+    [
+     "Sharpe and Dresser,",
+     "P. medius."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 283,
+   "parts": [
+    [
+     "It inhabits the",
+     "oak, and elm"
+    ],
+    {
+     "leaf": 284,
+     "p": "trees, but is not found in conifer woods.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 284,
+   "parts": [
+    [
+     "It is the least",
+     "the others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 284,
+   "parts": [
+    [
+     "It will remain",
+     "for insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 284,
+   "parts": [
+    [
+     "Although its beak",
+     "the bark."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 284,
+   "parts": [
+    [
+     "In winter it",
+     "its congeners."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 284,
+   "parts": [
+    [
+     "During the breeding-season",
+     "any distance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 284,
+   "parts": [
+    "It feeds exclusively on insects."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 284,
+   "parts": [
+    [
+     "In nidification it",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 284,
+   "parts": [
+    [
+     "It makes its",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 284,
+   "parts": [
+    [
+     "The nest of this",
+     "the bottom."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 284,
+   "parts": [
+    [
+     "The interior is",
+     "Green Woodpecker."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 284,
+   "parts": [
+    [
+     "The debris of",
+     "its nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 284,
+   "parts": [
+    [
+     "Two or three",
+     "the others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 284,
+   "parts": [
+    [
+     "The eggs are",
+     "very short.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 284,
+   "parts": [
+    [
+     "Forehead buff;. crown",
+     "with blackish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 284,
+   "parts": [
+    [
+     "Total length 9-7",
+     "tarsus 0°95.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 284,
+   "parts": [
+    "Total length 9-7 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name5",
+  "name6",
+  "range3",
+  "size2",
+  "size3",
+  "size4",
+  "range4",
+  "range1"
+ ]
+}

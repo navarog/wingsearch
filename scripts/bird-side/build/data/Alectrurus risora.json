@@ -1,0 +1,645 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Alectrurus risora",
+ "common": "Strange-Tailed Tyrant",
+ "card": {
+  "id": 687,
+  "common": "Strange-Tailed Tyrant",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "In this species, the outer two feathers of the male’s tail are longer than his body.",
+  "power": "Tuck 1 [card] from your hand behind this bird to return the hummingbird from this row.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     15
+    ],
+    [
+     167,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "123. ALECTRURUS RISORIUS (VieilL). (STRANGE-TAILED TYRANT.)",
+     "text": "123. ALECTRURUS RISORIUS (Vieill.). (STRANGE-TAILED TYRANT.)",
+     "differences": [
+      {
+       "text_layer": "(VieilL).",
+       "scan": "(Vieill.)."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Strange-tailed Tyrant”, Alectrurus risorius: the card’s bird, under the card’s English name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     21
+    ],
+    [
+     167,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "Description. — Above black, rump grey; front varied with white; wings black, scapularies, outer margins of wing-feathers and coverts white; tail black, two outer rectrices much elongated, denuded at the base, with a broad inner and no outer vane; below white, broad band across the breast black; throat in the breeding-season bare of feathers arid of a bright orange; bill yellowish; feet black: whole length 11-0 inches, wing 3-0; tail, outer rectrices 8'0, middle 2'0.",
+     "text": "Description. — Above black, rump grey; front varied with white; wings black, scapularies, outer margins of wing-feathers and coverts white; tail black, two outer rectrices much elongated, denuded at the base, with a broad inner and no outer vane; below white, broad band across the breast black; throat in the breeding-season bare of feathers and of a bright orange; bill yellowish; feet black: whole length 11·0 inches, wing 3·0; tail, outer rectrices 8·0, middle 2·0.",
+     "differences": [
+      {
+       "text_layer": "arid of",
+       "scan": "and of"
+      },
+      {
+       "text_layer": "11-0 inches",
+       "scan": "11·0 inches"
+      },
+      {
+       "text_layer": "wing 3-0",
+       "scan": "wing 3·0"
+      },
+      {
+       "text_layer": "rectrices 8'0",
+       "scan": "rectrices 8·0"
+      },
+      {
+       "text_layer": "middle 2'0",
+       "scan": "middle 2·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     26
+    ],
+    [
+     167,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "whole length 11-0 inches",
+     "text": "whole length 11·0 inches",
+     "differences": [
+      {
+       "text_layer": "11-0 inches",
+       "scan": "11·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "11·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     31
+    ],
+    [
+     167,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "Azara named this species Cola estrana (Strange-tail), but mentions incidentally that its Guarani name is ( guira-yetapa ' (Scissor- tail), a term which the Indians apply indiscriminately to several species having the same sort of tail.",
+     "text": "Azara named this species Cola estraña (Strange-tail), but mentions incidentally that its Guarani name is ‘guira-yetapá’ (Scissor-tail), a term which the Indians apply indiscriminately to several species having the same sort of tail.",
+     "differences": [
+      {
+       "text_layer": "estrana",
+       "scan": "estraña"
+      },
+      {
+       "text_layer": "( guira-yetapa '",
+       "scan": "‘guira-yetapá’"
+      },
+      {
+       "text_layer": "(Scissor- tail)",
+       "scan": "(Scissor-tail)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     35
+    ],
+    [
+     167,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "The Guira-yetapa is a very curious little bird, with a black, white, and grey plumage and the beak of a true Tyrant; but it differs from all its congeners in having the skin of the chin, throat, and sides of the head bare of feathers, and these parts in the breeding-season are a bright orange colour.",
+     "text": "The Guira-yetapá is a very curious little bird, with a black, white, and grey plumage and the beak of a true Tyrant; but it differs from all its congeners in having the skin of the chin, throat, and sides of the head bare of feathers, and these parts in the breeding-season are a bright orange colour.",
+     "differences": [
+      {
+       "text_layer": "Guira-yetapa is",
+       "scan": "Guira-yetapá is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 168,
+   "page": "124",
+   "lines": [
+    [
+     168,
+     13
+    ],
+    [
+     168,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "124",
+     "text_layer": "Mr. Gibson gives a different account, and says the flight is singularly feeble, resembling the fluttering passage of a butterfly through the air, while the tail streams out behind.",
+     "text": "Mr. Gibson gives a different account, and says the flight is singularly feeble, resembling the fluttering passage of a butterfly through the air, while the tail streams out behind.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 168,
+   "page": "124",
+   "lines": [
+    [
+     168,
+     16
+    ],
+    [
+     168,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "124",
+     "text_layer": "It inhabits Paraguay, Uruguay, and the eastern portion of the Argentine Republic, ranging as far south as the pampas in the neighbourhood of Patagonia.",
+     "text": "It inhabits Paraguay, Uruguay, and the eastern portion of the Argentine Republic, ranging as far south as the pampas in the neighbourhood of Patagonia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 168,
+   "page": "124",
+   "lines": [
+    [
+     168,
+     18
+    ],
+    [
+     168,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "124",
+     "text_layer": "It is usually seen singly or in pairs; Azara says he saw a flock of thirty individuals, but as they were all females, it may be that in this species, as in Lichenops perspicillata, the females are sometimes gregarious, and the males always solitary.",
+     "text": "It is usually seen singly or in pairs; Azara says he saw a flock of thirty individuals, but as they were all females, it may be that in this species, as in Lichenops perspicillata, the females are sometimes gregarious, and the males always solitary.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 168,
+   "page": "124",
+   "lines": [
+    [
+     168,
+     21
+    ],
+    [
+     168,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "124",
+     "text_layer": "It frequents open places, such as the borders of marshes, or plains covered with tall grasses, and perches in a conspicuous place, from which it darts at passing insects like a Flycatcher.",
+     "text": "It frequents open places, such as the borders of marshes, or plains covered with tall grasses, and perches in a conspicuous place, from which it darts at passing insects like a Flycatcher.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 168,
+   "page": "124",
+   "lines": [
+    [
+     168,
+     25
+    ],
+    [
+     168,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "124",
+     "text_layer": "Mr. Gibson found its nest on the ground amongst herbage, and describes it as a neat structure of dried grass, containing three white eggs with a faint cream-coloured tinge.",
+     "text": "Mr. Gibson found its nest on the ground amongst herbage, and describes it as a neat structure of dried grass, containing three white eggs with a faint cream-coloured tinge.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     30
+    ],
+    [
+     167,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "Hob. S. Brazil, Paraguay, Uruguay, and Argentine Republic.",
+     "text": "Hab. S. Brazil, Paraguay, Uruguay, and Argentine Republic.",
+     "differences": [
+      {
+       "text_layer": "Hob.",
+       "scan": "Hab."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 167,
+   "page": "123",
+   "lines": [
+    [
+     167,
+     39
+    ],
+    [
+     167,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "123",
+     "text_layer": "It is a feeble flier, its wings being very short, while the two outer tail-feathers are abnormally long and peculiar in form.",
+     "text": "It is a feeble flier, its wings being very short, while the two outer tail-feathers are abnormally long and peculiar in form.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "name2",
+     "nest1",
+     "voice1",
+     "range1",
+     "voice2",
+     "food1",
+     "nest2",
+     "range2",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 167,
+   "parts": [
+    "Nom&ncl p. 43 j Durnford, Ibis, 1878, p. 60 (Buenos Ayres)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 168,
+   "parts": [
+    [
+     "In the male these",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 168,
+   "parts": [
+    [
+     "The vane on the",
+     "gradually narrows."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 168,
+   "parts": [
+    [
+     "The vane on the outer",
+     "quite inconspicuous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "name2",
+  "nest1",
+  "voice1",
+  "range1",
+  "voice2",
+  "food1",
+  "nest2",
+  "range2",
+  "habits1"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "bird": "Actitis macularius",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "North America at large",
+   "fact": "map1"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "winters",
+   "words": "winters in the Southern States",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the Caribbean",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "breeding throughout the country",
+   "why": "“the country” is no name of a land: the words can be read of North America or of a part of it, so no land is marked as breeding land for them",
+   "fact": "nd3"
+  },
+  {
+   "words": "and beyond to Brazil",
+   "why": "the far end of the winter range (“beyond to”), not a place of its own",
+   "fact": "nd1"
+  },
+  {
+   "words": "casual in Europe",
+   "why": "named with “casual”, a straggler’s word; a land where the book has the bird only as a straggler is not filled",
+   "fact": "nd2"
+  }
+ ]
+}

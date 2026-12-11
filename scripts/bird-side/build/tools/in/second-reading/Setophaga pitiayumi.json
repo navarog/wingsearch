@@ -1,0 +1,36 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in two lines of capitals, as given.",
+   "words": "17. PARULA PITIAYUMI (Vieill.). (PITIAYUMI WOOD-SINGER.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 4·0, 2·05 and 1·55. The print sets the dash after 'Description.' without spaces (width of spaces not counted).",
+   "words": "Description. — Above clear blue; mantle and upper back olive-yellow; central tail-feathers blue, all the others, also the quills, blackish; cheeks and under surface of body bright yellow; lower abdomen and under tail-coverts white; upper mandible black, lower yellow; eye brown: total length 4·0 inches, wing 2·05, tail 1·55."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This is a southern representative of a small group of Wood-warblers, which is extensively diffused in the New World."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "I have never heard it sing or utter any note beyond a very feeble chirp as it hops about through the foliage in quest of small caterpillars."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Its migration extends south to Buenos Ayres, where it is seen in woods and thickets in pairs or singly; but it is a rare bird, and I have been unable to find out anything about its nesting-habits."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Hab. South America."
+  },
+  "name3-1": {
+   "same": true,
+   "note": "Double curly quotation marks, comma inside the closing mark, as given; 'cerulean' is printed with a plain e, no ligature.",
+   "words": "The upper plumage of this small bird is mostly cerulean-blue, the breast and belly yellow. Its Guarani name, according to Azara, is “Pitiayume,” which means little yellow-breast."
+  }
+ }
+}

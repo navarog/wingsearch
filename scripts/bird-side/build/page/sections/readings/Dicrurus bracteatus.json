@@ -1,0 +1,667 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other drongo lives in Australia. There you can tell it by its black, shimmering feathers and by the fork in its tail.",
+   "key_sha256": "b6c1f598617a60dd7a53c9f73507c7f65935aad64685e23dc4228f8d5bcf6318",
+   "note": "The line matches \"the only drongo […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is what stands out most in its look. Morcombe describes it as long, forked and curving outwards; at first sight its feathers seem to cross, the way you cross your fingers.",
+   "key_sha256": "60b051eca37a52fad38ffeb6469f76afc85b4fc549725276cad44115d735b587",
+   "note": "The line follows \"most remarkable characteristic […]\", Morcombe's \"long, outcurved and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1848 book the head and body are deep black. The feathers of the head each have a crescent, and those of the body a spot, most of all on the breast, of deep metallic green at the tip.",
+   "key_sha256": "50e670f9da1b5384cd0d1e9f3871361b17ab8b3e2a8ee8ec39dc4d9452bfe911",
+   "note": "The ground is Gould, The Birds of Australia, 1848: \"deep black, the feathers of the head with a crescent, and those of the body, particularly of the breast, with a spot of deep metallic green at the tip\". Book and year are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue and purple glints play over the black feathers. Its red eyes are striking.",
+   "key_sha256": "dc8beee8735c719bd99a48e6292ab55c9a56eb1b496e5ccf1e3dc4660542ac03",
+   "note": "The line matches \"iridescent with blue […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has neither the glints nor the spots, and its eyes are dark brown.",
+   "key_sha256": "b55407e100ce3a3f4a54f85e48d244625f257540a8f8d8e9555d1eafd6c1c88b",
+   "note": "The line matches \"Young drongos lack […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book gives the wings and tail as deep glossy green, the iris of the eye as brownish red, and the bill and feet as blackish brown.",
+   "key_sha256": "62aaa2a1436f2fd47ee2bb27cb0a183da80310081c0415ccc1c7aac929f763b2",
+   "note": "The line matches Gould 1848: \"wings and tail deep glossy green; ... irides brownish red; bill and feet blackish brown\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds got at Port Essington are somewhat smaller than those killed on the north-western and eastern coasts, the writer of the 1848 book remarks.",
+   "key_sha256": "2d05c2d1098fdd28186c09d094beb1ac7cd5861d25113a27ec848e566170540b",
+   "note": "The line matches Gould 1848: \"examples obtained in that locality are somewhat smaller than those killed on the north-western and eastern coasts\". The hedge \"somewhat\" is kept.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects and small vertebrates too. Small birds are among its prey and, occasionally, small skinks.",
+   "key_sha256": "db28cc772ea806270e2906df59da82cf588ece132a2897eb07026aeb46f0df1d",
+   "note": "The line rests on \"feeds on insects […]\" and \"prey such as […]\". The hedge \"occasionally\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from a perch: a branch or, in towns, a telephone wire. When prey appears, down it swoops.",
+   "key_sha256": "07fbdc19574d558cd983dc0de9c5d26233117d9c259da3836d0aec4c48e8ffb6",
+   "note": "The line matches \"hunts by perching […] ... appears\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches the prey in the air and flies back to the perch before it eats.",
+   "key_sha256": "d0e83d5ea50a735e1096a3997f575d052855119d7afaf9ec2e60c4e643f781bb",
+   "note": "The line matches \"catch its prey […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the nest, drongos may set upon other birds and chase them, so as to steal their food.",
+   "key_sha256": "7a6f93d31d1fb86b6433776977cae40b11c1155af26e62935520e8cddb28a231",
+   "note": "The line matches \"Outside of the […]\" and keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "fb30f177612c5c0d55a7350352fba418600c1588debe9a9dc447f1f3218ac770",
+   "note": "\"one clutch of […]\" gives the figure 3–5 as the eggs of a clutch.",
+   "rests_on": [
+    "wp:Behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "young",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in a year: 3–5 young",
+   "key_sha256": "44fc0f9ae23871aa0bcd46198b5efed857c4d228a97c06ce1fee6912ca18b872",
+   "note": "\"producing three to […]\" matches \"Young in a year: 3–5 young\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There is only one clutch of eggs in a season. Both parents care for them.",
+   "key_sha256": "e3fdcb913263378b7bda4b7f724f64d216e6472f91e5b0dd9ba41616a5c2552b",
+   "note": "The line matches \"only one clutch ... per season, which […]\".",
+   "rests_on": [
+    "wp:Behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the nest together: a cup of twigs, grass and vine tendrils, held together with spider web.",
+   "key_sha256": "3e9eb8c203f1680160bc6a1a4401622597331cb4fd504a81cf61e96ff08360b8",
+   "note": "The line matches \"Males and females […]\".",
+   "rests_on": [
+    "wp:Behaviour/p5/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest hangs in a level fork of a tree’s outer branches.",
+   "key_sha256": "2f86be1d99244a6b425a23e741c41356fbd326a718595bc7212f3aa479ed909a",
+   "note": "\"suspend the nest […]\" carries the line; the singular \"a level fork\" says no more than the grounds.",
+   "rests_on": [
+    "wp:Behaviour/p5/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds high up, in a tree that stands by itself.",
+   "key_sha256": "d35cd75ce64e2f7c7223f0dd55d785d98ce788ce4b1f49bab676907b4e1c1405",
+   "note": "\"breeds high in […]\" carries the line; leaving out Queensland is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is commonly silent. But it mimics skilfully: it may copy sounds it hears, such as other birds’ calls and things around it.",
+   "key_sha256": "2885f414cf4a7604cd3c23d7f2cef47aea1ced4ac8fb7771f2b942b2eedadbdc",
+   "note": "The line rests on \"commonly silent\", \"a skilled mimic […]\" and \"a mimic of […]\", and keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the birds turn particularly aggressive. A predator or another bird that comes near the nest is swooped at and attacked.",
+   "key_sha256": "6be1ada88ad5720a721d39335de12ba1b64ba7883004f28755ca74bd219bebaf",
+   "note": "The line matches \"During breeding season ... particularly aggressive, swooping […]\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People do not frighten them much.",
+   "key_sha256": "21caa4ec3c36ab78c19c1bfbdf124add79bc9dd650ea798c036aae1f32fff9df",
+   "note": "\"They also have […]\" is faithfully put as \"People do not frighten them much\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of Australia is filled whole, though the book speaks of its northern and eastern portions. The book also names a coast and two single places where the bird was found or seen; they are not drawn, and “About this map” lists them.",
+   "key_sha256": "108f6250ab5f6ed873f163278e0e769fa20e094cdab13e0f24a42d6012cb04e0",
+   "note": "The map legend fills 'Australia (main part)' for the book's 'northern and eastern portions of Australia'. The 'not drawn' list holds 'the north-west coast; Port Essington; the neighbourhood of Moreton Bay', where the book says the bird was found or observed.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates, between high and low ground and between north and south. To the high country around Brisbane, in Queensland, the birds come in late spring; in midsummer they leave again, with that year’s young.",
+   "key_sha256": "292b695357e7ade5d2e4cf10cc4e19fcd161962770bb670a6f210021593c33dd",
+   "note": "'altitudinal and latitudinal migrants … in the high […]' carries every part of the line.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls its range very extensive. It says Captain Grey found the bird on the north-west coast and Mr. Gilbert at Port Essington, and that it had also been seen near Moreton Bay, on the east coast.",
+   "key_sha256": "4e9921b72e90082168046af5db09c34dded2a6d1acadc3a51274dcfa3d384a9d",
+   "note": "'Its range is very extensive … found by Captain Grey on the north-west coast, by Mr. Gilbert at Port Essington, and … observed in the neighbourhood of Moreton Bay on the east coast'. The source is Gould's book, 1848.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 calls the bird equally abundant in all parts of the north and the east of Australia.",
+   "key_sha256": "5c5ceebc21ea966d08e0adb5411478630cb93a61105a6bdc8d95a9944e6dd5aa",
+   "note": "'equally abundant in all parts of the northern and eastern portions of Australia', from Gould's 1848 book.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australian slang, “drongo” is an insult that means “idiot”. The word goes back to an unsuccessful racehorse called Drongo, which got its name from this bird.",
+   "key_sha256": "0a6ecc8dcf2e03bf60e61ba9d965041bd84a5a9c5596b70da1f0c2f0435f4beb",
+   "note": "'The unsuccessful racehorse […]\".'",
+   "rests_on": [
+    "wp:Trivia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it gives calls that are astonishingly loud and complex. A sneeze is what they may sound like.",
+   "key_sha256": "e0aeb691feda7de2780c99a809beff3d6a96d9f642146d25681c4ebcb7dd86ec",
+   "note": "'occasionally makes astonishingly […]\"'. The line keeps both 'occasionally' (as 'now and then') and 'may'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book gave this bird the name bracteatus, yet he did not meet it himself on his rambles in Australia.",
+   "key_sha256": "bd1ca6fb607006041287b68e1e9b41a82718d82ec7b53e29374f1ea5e45ef6c3",
+   "note": "'selected that of bracteatus' and 'I did not encounter it myself during my rambles in Australia', both from Gould 1848.",
+   "rests_on": [
+    "range1",
+    "habits21"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He owed all that was known of its history, he says, to Mr. Gilbert’s notes.",
+   "key_sha256": "7faee468ecc6f808c5c80574ae2ab660e905a66005b723cb272f397a9d96dec9",
+   "note": "'we are therefore indebted to Mr. Gilbert’s notes for all that is known of its history'. The line turns 'we' into 'he' and keeps 'he says', which is a fair plain rendering.",
+   "rests_on": [
+    "habits21"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family is the Dicruridae.",
+   "key_sha256": "9b3212478c3c93442dfe298508592cf68b0b491d7af5c65375a4865782877e1d",
+   "note": "'a bird of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book compared it carefully with the other species of the genus, which live in Africa, India and the Indian islands. He found it quite distinct from all of them, and so gave it a species name of its own.",
+   "key_sha256": "86e7103c4966bc417b244b141f331ca5c3a4784e428e9abc654f190fb630f266",
+   "note": "'carefully compared … with the other species of the genus inhabiting Africa, the continent of India and the Indian islands … quite distinct from the whole of them; I have therefore assigned to it a separate specific title'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He chose bracteatus, he writes, “as expressive of its beautifully spangled appearance”.",
+   "key_sha256": "4a7c2db36eb44a68fea0f65f549fe009e837bfedd47e028ae5c56bf1398f996e",
+   "note": "Gould writes he \"selected that of bracteatus as expressive of its beautifully spangled appearance\". The line quotes this exactly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The account in that 1848 book is headed with the scientific name Dicrurus bracteatus, with “Gould” after it, and the English name “Spangled Drongo”.",
+   "key_sha256": "a6d64b743957b21cf5fffc402b3e7a201616e8277a0c73917c08ec0e04051737",
+   "note": "The heading reads \"DICRURUS BRACTEATUS, Gould. Spangled Drongo.\" in the 1848 book, as the line says.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spangled drongo”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. John Gould, The Birds of Australia, vol. 2, 1848: none in the heading and the five passages held. Wikidata, item Q1002070, as it stood on 2 November 2026: none.",
+   "key_sha256": "77b8f2fe6024f1ed5aa584bdf79dc2523496e212eda2ca7a120dd23dc75434e0",
+   "note": "No sentence, box row, caption or list item of the article gives a wingspan. Wikidata has no P2050 statement, though the tool reads that property. The book's heading and its five passages (range1, range2, size2, range3, habits21) give none."
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Spangled drongo”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q1002070, as it stood on 2 November 2026: the status alone. John Gould, The Birds of Australia, vol. 2, 1848: that the bird was abundant, and nothing on either, in the heading and the five passages held.",
+   "key_sha256": "ae0572da9564e4492701db2549213893d6a02dc34064fb8955fa77cbab2d0cd2",
+   "note": "The article speaks of no threat and no rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only P141. The book says \"equally abundant\" and nothing on threats or trend, as the line says."
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "2eedd029ca99a38591aa24c7647326fef013e7fade56a81f25364f5f5feefedb",
+   "note": "The page word is \"insects\", from \"It feeds on […]\". The picture is a scarab beetle, judged a stand-in, so a beetle standing for insects is fair.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the north-west coast”, and the map does not draw it: a stretch of coast named by its direction, not a land.",
+   "key_sha256": "3077cb2812c02fca5a81af059ae4cc21b535bb723dfcb9ddeae3f9c276ef437a",
+   "note": "\"found by Captain Grey on the north-west coast\" names a coast by its direction, not a land of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Port Essington”, and the map does not draw it: a single place where one man found the bird, not a land.",
+   "key_sha256": "2e45c45a20fed223b80005cfdaf9d91c3a9f9db9346525c5cbac311932585148",
+   "note": "\"found ... by Mr. Gilbert at Port Essington\" names one locality where one man found the bird.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the neighbourhood of Moreton Bay on the east coast”, and the map does not draw it: the country round a bay, not a land.",
+   "key_sha256": "be64ffeb0c2b42761afff4e8132d77f16287f33b932834b4f5742e3a181c2f4e",
+   "note": "\"observed in the neighbourhood of Moreton Bay on the east coast\" names the country round a bay, not a land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Africa, the continent of India and the Indian islands”, and the map does not draw it: the homes of the other species of the genus, with which the writer compared this bird; the book does not place this bird there.",
+   "key_sha256": "77c7fc3f2f87a33a6af29e3df4af96e997e6c0bddf57bd81db2a96fe5432e8fc",
+   "note": "\"the other species of the genus inhabiting Africa, the continent of India and the Indian islands\" are compared with this bird; the book does not place this bird there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of Australia is filled from a book of 1848, which speaks of “the northern and eastern portions of Australia”. Queensland is marked “Breeds” for a sentence of Wikipedia’s. Port Essington, Moreton Bay and “the north-west coast” are not drawn: two single places and a coast, not lands. Africa and India are not filled: the book names them for other species.",
+   "key_sha256": "350d1adc3306a68010d0da31661f105d28ac8c6d4fed68b6e0b38457193409b9",
+   "note": "The book says \"equally abundant in all parts of the northern and eastern portions of Australia\", and a part of the area is no fault under the rule. \"It arrives in […]\" carries Breeds. The other places are a coast, single places, and the homes of other species, as the note says.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s5",
+    "range2",
+    "range2",
+    "range2",
+    "range1",
+    "wp:Behaviour/p3/s2",
+    "wp:lead/p1/s5",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “equally abundant in all parts of the northern and eastern portions of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "849caad85c78f791321491e4ff03c55625ca31be142bf7880766980f9a2d5be8",
+   "note": "Gould says the bird is \"equally abundant in all parts of the northern and eastern portions of Australia\", so it names Australia as a place where the bird is found, which matches \"Lives\". He means only the north and east, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9f76dd9658cf8d0f47edfc93649f095f5ed3ebfed2725e49f5157a0f4c3eb82",
+   "note": "\"It arrives in […]\" names Queensland as where the bird comes to breed, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s only drongo",
+   "key_sha256": "5550d80235db199d1138a93650b674976ea06f69f8d2d1c72841e8f3fd19d059",
+   "note": "\"The spangled drongo […]\" carries the title directly.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p3/s1",
+    "wp:Description/p1/s2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight, on Wikidata",
+   "key_sha256": "662adb6d5e62ae18eadfeabd4b2c91a2f0ff06b2b7ef315bd00a0acce874b590",
+   "note": "Wikidata gives \"mass: 96.5 gram\" with the role \"adult weight\", so \"a grown bird's weight, on Wikidata\" is accurate.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "797a95365e0f0dff5c12dd54ddfb02c268e4ed2f7535d292ccfa40fa4500aa23",
+   "note": "Under the title stand a weight (96.5 g), the remark on the size of the Port Essington birds, and descriptions of plumage, eyes, bill and feet, so both size and look are covered.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "size2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It hangs in a level fork of a tree’s outer branches. The bird breeds high up, in a tree that stands by itself.",
+   "key_sha256": "030c31309af843bc9dc48caf4842cf51c9da89c45712c5b1c004fba9abab2c4f",
+   "note": "The line follows \"suspend the nest […]\". Saying one fork for the plural, and leaving out the Queensland arrival, adds nothing to the grounds.",
+   "rests_on": [
+    "wp:Behaviour/p5/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in one clutch",
+   "key_sha256": "0faa4786945004ce0d1c88c254f8c4d9d943bdb4f7961f2f37f0467454e93b5c",
+   "note": "\"one clutch of […]\" carries the label \"Eggs in one clutch\" over \"3–5 eggs\"; the span and the unit match.",
+   "rests_on": [
+    "wp:Behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus bracteatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The main part of Australia is filled from a book of 1848, which speaks of “the northern and eastern portions of Australia”. Queensland is marked “Breeds” for a sentence of Wikipedia’s. Port Essington, Moreton Bay and “the north-west coast” are not drawn: two single places and a coast, not lands. Africa, India and “the Indian islands” are not filled: the book names them for other species.",
+   "key_sha256": "537e810bc09e566c3230f57effe7c9e584744479b5d65e325773bd72c9c67d5b",
+   "note": "The 1848 Gould text gives \"equally abundant in all parts of the northern and eastern portions of Australia\"; the rule allows the book to mean only part of the area. The Wikipedia sentence \"It arrives in Queensland ... and breeds high […]\" carries Breeds for Queensland. Port Essington, Moreton Bay and the north-west coast are single places and a coast, and Africa, India and the Indian islands are named only for \"the other species of the genus\", so each is described rightly.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s5",
+    "range2",
+    "range2",
+    "range2",
+    "range1",
+    "wp:Behaviour/p3/s2",
+    "wp:lead/p1/s5",
+    "range2"
+   ]
+  }
+ ]
+}

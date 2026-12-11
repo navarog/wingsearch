@@ -1,0 +1,26 @@
+{
+ "bird": "Bubo bubo",
+ "files": {
+  "sections/wikipedia/Eurasian_eagle-owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_eagle-owl",
+   "fetched": "2026-12-07T16:34:27Z",
+   "bytes": 861308,
+   "sha256": "e03266559d03dfbab4098ee58d59ca24c2d6bc4219c948b4a69c112b43f52118",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q130933.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q130933.json",
+   "fetched": "2026-12-05T05:24:03Z",
+   "bytes": 273530,
+   "sha256": "da77775babc75604b98e0eb089e03b00a42bb4f37e6448ffc8ae33ca14432fb4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q130933.html": {
+   "url": "https://www.wikidata.org/wiki/Q130933",
+   "fetched": "2026-12-07T16:34:37Z",
+   "bytes": 991854,
+   "sha256": "ce141c3dcaa5b7c54657c419270ac2b7bf9743cbb844447a29f38e2ceeebed02",
+   "licence": "CC0 1.0"
+  }
+ }
+}

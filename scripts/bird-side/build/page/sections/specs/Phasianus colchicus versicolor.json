@@ -1,0 +1,564 @@
+{
+ "bird": "Phasianus colchicus versicolor",
+ "slug": "green-pheasant",
+ "name": "Green Pheasant",
+ "sources": {
+  "wikipedia": "Green_pheasant",
+  "wikidata": "Q425900"
+ },
+ "why": [
+  "The article’s opening ends on what this bird is known for: it is Japan’s national bird. So the lead is that, with the reason the article gives for the choice and the islands the bird belongs to.",
+  "The article gives no measure of the bird, so the part on size is a part on its look, with an old book’s colours beside the article’s. That book, whose account of the bird speaks of 1857 as its present, gives the page its best story: the one male behind the green pheasants of the British Islands. The map is filled for sentences of the article alone, Japan in the three islands one of them names; the book’s words on Japan, China and the British Islands are told in the line beside the map, with why they are not drawn. The numbers the article has (the eggs, the days of sitting) stand under Nesting."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Japan’s national bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This pheasant is Japan’s national bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Why this bird? A hen walking along with her chicks is taken as a sign of harmony.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "By nature it lives on the islands of Japan and nowhere else.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A cock of the southern form is dark green on his flanks, mantle, neck and breast.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "He also has red wattles, a hood of bluish purple, clear tufts at the ears, and a long tail banded with pale grey.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The hen is smaller, and her tail is shorter. Her feathers are brownish black; the dark brown ones have pale brown edges.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An old book: beside the Common Pheasant’s hen, this hen has much stronger markings and is darker altogether.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "There are three subspecies. Southern males are the darkest, and mainly green. Pacific males are lighter, with more purple and blue; northern males are the lightest, with more bronze on crown and mantle.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "An old book sets down the male’s colours in its own words:",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "bk1q",
+      "quote": "size3",
+      "from": "breast, and under surface",
+      "to": "deep shining grass-green"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in woods and along forest edges, in brush, on grassland and in parkland.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "All through its home range it is common and widespread.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Often it comes to farmland and to places where people have settled.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In its home range the green pheasant outdoes common pheasants that people brought in. The two are close relatives, but the common one is less well fitted to these lands.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grains"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both animals and plants. Wild birds take small animals, insects and worms for example, and also grains and plants.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s3",
+        "from": "between six and fifteen"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Sitting on the eggs takes 23 to 25 days.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A green pheasant can nest for the first time when it is about one year old.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "From March or April until June is the season for breeding.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An old book likens it, in form, habits and temper, to the Common Pheasant, and counts it much in its favour that it has none of the Ring-necks’ urge to wander.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Crosses with the copper pheasant or with the common pheasant are known, in some cases.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An old book says that this bird and two other pheasants breed readily with each other, and that their young, against the usual course of nature, can breed in turn.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Of Japan only Honshu, Shikoku and Kyushu are filled; Hokkaido and the smaller islands are left plain. The book’s “the Island of Japan” is not drawn whole. China, where the book only says the bird would seem to occur, and the British Islands, where its birds were bred from one male, are not drawn.",
+    "on": [
+     "wp:Habitat_and_distribution/p1/s1",
+     "range2",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-JPH",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Honshu"
+     }
+    },
+    {
+     "area": "su-JPS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Shikoku"
+     }
+    },
+    {
+     "area": "su-JPY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Kyushu"
+     }
+    },
+    {
+     "area": "US-HI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p2/s3",
+      "from": "Hawaii"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled for sentences of Wikipedia’s alone. Japan is filled in its parts only: the three islands named in the first line below. That line’s smaller islands are not named and have no fill of their own; Hokkaido stays plain. An old book says “the Island of Japan”; Japan is not drawn whole for that. Not drawn: North America, where the bird did not take hold; Western Europe, where no pure green pheasants are left; the British Islands, where the old book’s birds all sprang from one male.",
+    "of": [
+     "which",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In Japan it lives all over Honshu, Shikoku and Kyushu, and on some smaller islands too.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People took it to Hawaii as a game bird, and the birds there are holding steady. The same was tried in North America, without success.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:Habitat_and_distribution/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "No pure green pheasants are left in Western Europe: for years, perhaps, they have bred with common pheasants.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down, but the population is not badly broken up.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People eat green pheasants, hunt them for sport, collect specimens and keep them as pets or for show: locally and within the country, not between countries.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Japan it is one of 29 species named as game. No other species may be hunted by law, and a hunter needs a licence.",
+      "on": [
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p1/s5",
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Many people in Japan say that green pheasants take fright at earthquakes and scream.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The back of Japan’s 10,000 yen note, in the series of 1984, showed a green pheasant.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An old book says that all the green pheasants then in the British Islands sprang from a single male, mated with a hen of the common pheasant.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "About 1840 the Earl of Derby bought a male and a female, brought from Japan, at a very high price. The female died before she reached his menagerie, and by the book’s day no other bird had been brought over.",
+      "on": [
+       "range4",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are Japanese green pheasant and kiji.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An old book calls it the Japanese Pheasant.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Each of its three subspecies has an English name: the southern, the Pacific and the northern green pheasant. The southern one is called kiji too.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A dark form of the common pheasant, found among England’s birds, goes back to crosses of green and common pheasants.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ],
+   "why": "about a form of another bird; the page tells the British story from the old book, and the line under the map would have one more land to name"
+  },
+  {
+   "say": "The living birds of about 1840 came from Japan to Amsterdam, and the Earl’s menagerie was at Knowsley.",
+   "on": [
+    "range4"
+   ],
+   "why": "two place names that add little to the story of the single male"
+  },
+  {
+   "say": "In 1857 the old book had no sure proof of the bird anywhere but Japan; two informants made it seem to its writer that it lives in China too.",
+   "on": [
+    "range2"
+   ],
+   "why": "a guess that the article does not bear out; the line beside the map says that China is not drawn for it"
+  },
+  {
+   "say": "The old book has the forehead, crown and back of the head of the male purplish oil-green, and his ear tufts glossy green.",
+   "on": [
+    "size3"
+   ],
+   "why": "the quotation shows the breast and under side; more of the passage would be a list of hard words"
+  },
+  {
+   "say": "The hens of the three look much more alike. Still, southern hens are normally the darkest and northern hens the lightest.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long; the line on the three forms keeps to the males, where the forms differ most"
+  },
+  {
+   "say": "Kept birds are sometimes fed live food, plants, seeds and pellets.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "about birds that people keep, not about the wild bird; the page ran long"
+  },
+  {
+   "say": "Some game farms of North America have bred it with common pheasants and set the crosses free.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s5"
+   ],
+   "why": "the page ran long; the line above it already tells of crossing with common pheasants"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight that this page may show.",
+   "looked": "Wikipedia, “Green pheasant”, the revision of 5 December 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q425900 (revision 2569161320): two weights, whose only source is a work that this site links and never copies; they are not shown. Gould, 1850–83, vol. 7, the passages this page was given: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Green pheasant”, the revision of 5 December 2026: no sentence, list, table, caption or box gives one; the article gives no measure of the bird at all. Wikidata, item Q425900 (revision 2569161320): no wingspan among the statements read. Gould, 1850–83, vol. 7, the passages this page was given: none."
+  }
+ ],
+ "doubts": [
+  "No measure of the bird: the article has no length, weight or wingspan. Wikidata’s two weights, its 25 days on the eggs and its litter size of 8 all cite one work that this site links and never copies, and are not shown. The card prints a wingspan of 80 cm; only the card’s nest is shown on a page.",
+  "The clutch: the article writes the span in words, and the higher number is beyond those a figure can be read from. So the span stands under “Eggs in a clutch” as Wikipedia’s own words, and the page has no figure with a unit and therefore no ruler. The days of sitting are told in a line.",
+  "The nest: no sentence of the article and no passage of the book describes the nest. The card alone names its kind (ground). The line of Nesting that has the word “nest” tells at what age the bird can first breed; it takes “nest” as a plain word for breeding.",
+  "The book’s year: the citation gives 1850–83, the years over which the whole work came out; the passage on the range says of itself that it was written in 1857. Lines call it an old book. The line under the map first said that the book was written in 1857; in round 606 a second reader doubted that the year of one passage is the year of the book, and that line now says an old book too.",
+  "The map, Japan: the article names three of the main islands and some smaller ones, and the set has those three as areas. By the ruling of 6 Dec 2026 on parts and whole lands they are filled, each as a place of Wikipedia’s (clause “named”), and Japan is not filled whole. The book’s “the Island of Japan” names the land alone; by the rule of names it would fill Japan whole, Hokkaido and the far southern islands with it, which no source names for the bird. So the map has no fill of the book’s. At first the page drew Japan whole for the book; the builder asked for this mend. The book’s three places (Japan as one island, China, the British Islands) were then listed in the box of the map as named and not drawn; the checker refuses a box that speaks of a book on a map that no book fills, so the list was taken out. The book’s words now stand in the line beside the map and in the line under it, with why each is not drawn. The smaller islands of the sentence are not named and have no fill of their own.",
+  "The map, Hawaii: filled as “Lives” (clause “named”) for the sentence that calls the populations brought there stable. People took the bird there; the article says it lives there now, so the land is not taken for a cut-off flock. With Hawaii filled the map takes the frame of the whole Pacific, and Japan is small on it.",
+  "The map, not drawn: China (the book’s guess, hedged, and the article calls the bird’s home the Japanese islands alone); the British Islands (the book’s birds there were bred from one male and a hen of the common pheasant, and the article has no pure green pheasants left in Western Europe; a far land that only the old book names is not filled, by the ruling of 7 Dec 2026); North America (the attempt failed; only crosses were released there); Western Europe (hedged, and no pure birds). England, Amsterdam and Knowsley, to which captive birds were taken, are named by the book and by no line of the page.",
+  "The old book’s comparison with the Common Pheasant can be read two ways (nearer to it than the Ring-neck is, or nearer to it than to the Ring-neck); the line says only that the book likens the bird to the Common Pheasant.",
+  "The old book says the crosses of the three pheasants can breed, against the usual course of nature; that is told as the book’s. The article says only that some hybrids are known, and that in Western Europe the birds have perhaps bred with common pheasants.",
+  "Food pictures: the build has no picture for worms or for plants; both are said in a line. The two pictures shown were read with their words before.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. The article says the population is going down and names no status.",
+  "Length: 46 statements and about 900 words on the face. The status with the fixed words under it and the map with its legend and two lines take about a third of them. Three lines were moved to the candidates for length before the readings: the hens of the three forms, the food of kept birds, the game farms of North America."
+ ],
+ "status_read": []
+}

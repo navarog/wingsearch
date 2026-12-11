@@ -1,0 +1,987 @@
+{
+ "bird": "Colinus virginianus",
+ "slug": "northern-bobwhite",
+ "name": "Northern Bobwhite",
+ "sources": {
+  "wikipedia": "Northern_bobwhite",
+  "wikidata": "Q142651"
+ },
+ "why": [
+  "The bird is named for its call, and both sources tell of it: the article says the name copies the whistle and writes the call out, and the 1840s book hears “Ah Bob White”. So the lead is the whistle, with the article’s spelling of the call in a marked block and the book’s in a quotation. The packet names no figure of the book, so the page has no picture.",
+  "Where the sources give numbers the page draws them: the bird against its wings, and its weight from Mexico to the north. The old book is used for what its writer saw himself (the nest like an oven, the ring of birds, the male on a fence-stake) and for the map’s United States; sentences of the article add Mexico, Cuba and five more lands of the Caribbean to the map and take three States out of it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for its whistle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is named for a sound it makes: “bobwhite” copies its whistling call.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s1",
+      "from": "clear whistle",
+      "to": "\"bob-bob-WHITE\" call"
+     },
+     "lead_in": "The whistle, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The whistle is slow, with wide gaps between its syllables. From start to finish its pitch climbs a whole octave.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1840s book calls this bird the Common American Partridge. Sportsmen and farmers knew its call, the book says, for seeming to say “Bob White”; but one more note always comes first.",
+      "on": [
+       "H:s",
+       "voice8"
+      ]
+     },
+     "more": {
+      "id": "lead4q",
+      "quote": "voice9"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "24–28",
+         "unit": "cm",
+         "as": "24 to 28 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "33–38",
+         "unit": "cm",
+         "as": "33 to 38 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "booksize",
+      "say": "An 1840s book gives its measures in inches: “Length 10 inches, extent of wings 15”. That length is 25.4 cm.",
+      "on": [
+       "size5",
+       "number1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight in Mexico",
+        "stat": {
+         "id": "w-mex",
+         "fig": "129–159",
+         "unit": "g",
+         "as": "129 to 159 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Average in the north",
+        "stat": {
+         "id": "w-north",
+         "fig": "170–173",
+         "unit": "g",
+         "as": "170 to 173 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "A large male",
+        "other": true,
+        "stat": {
+         "id": "w-max",
+         "fig": "255",
+         "unit": "g",
+         "as": "as much as 255 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "The birds of the north are heavier than those of Mexico."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It has the chunky, round shape of a quail and a short, curved bill of brownish black. Its plumage is rufous, a reddish brown, overall, and its tail is grey. Males wear white on the throat and in a stripe over the eye, with black borders.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The whole year it can be found at the edges of woods and roads, in open woodland, in grassland and in farm fields.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The writer of an 1840s book found it all over the pine barrens of “the Floridas”. In Texas, he says, it keeps mainly to the prairies.",
+      "on": [
+       "habitat10",
+       "habitat9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "At night it rests on the ground, an 1840s book says: amongst the grass, or under a bent log.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1840s book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and small animals without a backbone, such as spiders, snails, ticks, leafhoppers, beetles, crickets and grasshoppers.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds on the ground. The places it picks are open, with a few spots where the plants stand taller.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "With its seeds and berries, an 1840s book adds, it picks up a quantity of sand or gravel.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–25",
+        "unit": "eggs",
+        "as": "8–25 eggs",
+        "on": [
+         "wp:Breeding_2/p1/s3"
+        ]
+       },
+       "whose": "Said of a hen that has nesting cover and builds a ground nest; she lays an egg a day.",
+       "also": {
+        "label": "An 1840s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "from ten to eighteen",
+         "to": "from ten to eighteen"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "23",
+        "unit": "days",
+        "as": "23 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "whose": "Either parent may do the sitting."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "clutchb",
+      "say": "The article gives the clutch of 8 to 25 eggs among its sentences on kept birds: the two before it are about hens in an open aviary.",
+      "on": [
+       "wp:Breeding_2/p1/s1",
+       "wp:Breeding_2/p1/s2",
+       "wp:Breeding_2/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1840s book: the female makes the nest of grasses, laid in a circle, and leaves an entrance “not unlike that of a common oven”.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Soon after hatching, the young leave the nest.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg is 3 cm long and 2.5 cm wide.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1840s book calls the eggs pure white, and rather sharp at the smaller end.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A threatened bobwhite crouches and keeps still, trusting its camouflage to hide it. Disturbed from close by, it bursts up and flies off low.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Early in the year it generally lives alone or as one of a pair. By late summer groups of a family are a common sight, and a winter roost may hold two dozen birds or more, all in one covey.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1840s book: the male perches on a fence-stake or on a low branch of a tree, keeps nearly the same position for hours, and calls “Ah Bob White” every few minutes.",
+      "on": [
+       "voice11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "abundantly met with in all parts of the United States",
+       "to": "abundantly met with in all parts of the United States"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat9",
+       "from": "extremely abundant in Texas",
+       "to": "extremely abundant in Texas"
+      }
+     },
+     {
+      "area": "US-FL",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat10",
+       "from": "In the Floridas I found it",
+       "to": "In the Floridas I found it"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat9",
+       "from": "far up the Missouri",
+       "to": "far up the Missouri"
+      },
+      "why": "a river, and a limit along it (“far up”); the book does not name the State"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat10",
+       "from": "none were seen on any of the Keys",
+       "to": "none were seen on any of the Keys"
+      },
+      "why": "the book says the bird was missing there, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits5",
+       "from": "introduced into various parts of Europe",
+       "to": "introduced into various parts of Europe"
+      },
+      "why": "unnamed parts of a continent, into which people had brought the bird; the book names no land of Europe, and no area of the map’s set is “various parts” of it"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii; Texas and Florida, which the book also names, lie inside it. Not drawn: the Missouri, a river; the Keys, where the book saw no bird; and the “various parts of Europe” into which the bird had been brought, which the book does not name.",
+    "on": [
+     "range2",
+     "habitat9",
+     "habitat10",
+     "habits5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "eastern Mexico"
+     }
+    },
+    {
+     "area": "CUB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Cuba"
+     }
+    },
+    {
+     "area": [
+      "DOM",
+      "HTI",
+      "BHS",
+      "TCA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Hispaniola (both the Dominican Republic and Haiti), the Bahamas, the Turks and Caicos Islands, the U.S. Virgin Islands (formerly)"
+     }
+    },
+    {
+     "area": "PRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Puerto Rico"
+     }
+    },
+    {
+     "area": "US-PA",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Pennsylvania"
+     }
+    },
+    {
+     "area": [
+      "US-NH",
+      "US-CT"
+     ],
+     "kind": "not-here",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "New Hampshire and Connecticut"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled whole from a book of the 1840s, though the first lines below give the bird only its south-eastern quarter. Sentences of Wikipedia’s add Mexico (filled whole; the sentence names its east), Cuba and the Caribbean islands people brought the bird to (the Bahamas; Puerto Rico; the Turks and Caicos group; Haiti and the Dominican Republic, which share Hispaniola), and leave Pennsylvania, New Hampshire and Connecticut plain. Not filled: Canada, where the bird is almost gone (the part a sentence names is Ontario), and the far lands people brought it to (France, Italy, Portugal, China and New Zealand, and the book’s “various parts of Europe”).",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the United States, in Cuba and in the east of Mexico.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Within the United States its range is the south-eastern quarter. It runs from the Great Lakes eastward to the State of New York, and west as far as Colorado’s foothills and all of Texas but the far west of it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "From some places it has gone. Pennsylvania has no population left that keeps itself going, and the bird is counted as gone from New Hampshire and Connecticut. It is almost gone from Ontario too, and from Canada as a whole.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have brought it to other islands of the Caribbean, such as Hispaniola and Puerto Rico, and to lands far away: France, Italy, Portugal, China and New Zealand.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fewer bobwhites in the east of North America, 1966–2014",
+       "stat": {
+        "id": "fall",
+        "fig": "85",
+        "unit": "%",
+        "as": "roughly 85%",
+        "on": [
+         "wp:lead/p1/s6"
+        ],
+        "q": "about"
+       },
+       "whose": "Damage to its habitat played a part."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The fall in numbers seems to reach across the whole range, and to be going on. Habitat is being lost and spoiled: land is used in new ways and fires follow new patterns, so that what was prime habitat once no longer suits the bird.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the U.S. one of its subspecies, the masked bobwhite, is listed as endangered. Arizona saw it declared gone twice during the past century.",
+      "on": [
+       "wp:Masked_bobwhite/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1840s book tells how the birds of a flock form a ring: moving backwards, they come closer until their bodies nearly touch.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A hen in an open aviary that is given no nesting place and no privacy will lay anywhere. Such a hen may lay 80 eggs or more in one season.",
+      "on": [
+       "wp:Breeding_2/p1/s1",
+       "wp:Breeding_2/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1840s book says the bird had been brought into various parts of Europe, but was not much liked there: it was so quarrelsome that it drove off the common Grey Partridge, thought the better bird for the table.",
+      "on": [
+       "habits5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Virginia quail is another name for it. Where it is at home, people call it the bobwhite quail.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Tetrao virginianus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1840s book heads its account “The Common American Partridge” and prints the scientific name as Ortix virginiana. In the Eastern and Middle Districts of the country, it says, the bird was commonly called Quail; in the Western and Southern States, Partridge, which the book finds the more fitting name.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It is one of the New World quails. At first these were put into the pheasant family, together with the quails of the Old World; the two groups are not particularly close relatives.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p2/s2",
+   "why": "a listing of the masked bobwhite, which is one subspecies; the sentence does not say whose list it is: not a Red List status of the species, and no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s1",
+   "why": "speaks of three States (no population that keeps itself going in one, the bird counted as gone from two more): where the bird is missing, not a Red List status of the species, and no year; the second line of Range tells it"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s3",
+   "why": "says the bird is going down or gone over much of the north-east of the United States: about its numbers in one region, not a Red List status, and no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s4",
+   "why": "says the bird is nearly gone from one province and from Canada: about its numbers there, not a Red List status, and no year; the second line of Range tells it"
+  },
+  {
+   "on": "wp:Masked_bobwhite/p1/s1",
+   "why": "a listing of one subspecies in one country, the United States, and what was declared of it in one State: not a Red List status of the species, and no year; a line of Conservation tells it as that country’s"
+  },
+  {
+   "on": "wp:In_popular_culture/p1/s1",
+   "why": "the name of a set of postage stamps of 2023, one of which showed the masked bobwhite: no status of the species"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a weight of 8.9 g, marked as a birth weight, and one of 171 g, marked as an adult’s.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "the adult’s lies inside the article’s figures, which stand on the ruler; no other source gives a chick’s weight to set beside the first, and “birth weight” is an odd word for a bird that hatches"
+  },
+  {
+   "say": "Wikidata has a clutch of 8.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it is the low end of the article’s span and lies under the book’s; two figures under one name are enough"
+  },
+  {
+   "say": "On average 28% of nests succeed across the range, and predators are the main reason a nest fails.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the sentence after it says the average takes in populations that are going down, and that stable ones do much better: a figure that cannot stand without that, and the page was long"
+  },
+  {
+   "say": "An 1840s book: only one brood is raised in the year, unless the eggs or the small young have been destroyed. The article: a hen may build a new nest as many as four times before one succeeds, and hatching more than two nests in one season is extremely rare.",
+   "on": [
+    "nest4",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length; the two sources do not quite agree (see the doubts)"
+  },
+  {
+   "say": "It has other calls as well: lisps, peeps, and warning whistles that come faster.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length; the lead is the call"
+  },
+  {
+   "say": "Shy as it is, it is among the most familiar quails of eastern North America: often no other quail lives where it does.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its plant food includes grain that people grow, partridge peas, wild berries and seeds.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "the two food pictures show seeds and berries, in the old book’s words; left out for length"
+  },
+  {
+   "say": "In the wild it eats many kinds of seeds of weeds and grasses, and insects too; most are gathered at ground level or off low leaves.",
+   "on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "says again what the lines of Food say"
+  },
+  {
+   "say": "Parents with chicks roost on the ground in a circle, their heads pointing outwards.",
+   "on": [
+    "wp:Housing/p1/s10"
+   ],
+   "why": "it stands in the article’s part on birds kept in aviaries; the ring is told as the old book’s, which saw it in the wild"
+  },
+  {
+   "say": "Linnaeus went by the “American partridge” that Mark Catesby, an English naturalist, had described and pictured in a book.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length; Its names has four tiles"
+  },
+  {
+   "say": "It has 20 subspecies. One of them, the Key West bobwhite, is extinct.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "People tried many times to settle it in Great Britain, first in 1820, and failed every time; the cold, wet weather of winter and spring is blamed.",
+   "on": [
+    "wp:Europe/p1/s3"
+   ],
+   "why": "a fourth fun fact; the old book’s line on Europe is kept, and Great Britain would be one more land for the line under the map to name as left out"
+  },
+  {
+   "say": "Between 1898 and 1902 some 1,300 birds went by ship from America to New Zealand, to be set free in many parts of both main islands.",
+   "on": [
+    "wp:New_Zealand/p1/s1"
+   ],
+   "why": "left out for length; Range names New Zealand among the lands people brought it to"
+  },
+  {
+   "say": "In Italy, where it was brought in 1927 to be hunted, and in France its populations are small and last only because birds bred in captivity keep being released.",
+   "on": [
+    "wp:Europe/p1/s1",
+    "wp:Europe/p1/s2"
+   ],
+   "why": "left out for length; it is one reason why these lands are not filled on the map (see the doubts)"
+  },
+  {
+   "say": "The bobwhites of Cuba are said to come from birds that people brought there: early on from the south-east of Mexico, later from the south-east of the United States.",
+   "on": [
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "the sentence is no whole sentence, and it stands against the opening, which counts Cuba among the bird’s native lands; too tangled for a child’s page (see the doubts)"
+  },
+  {
+   "say": "The only population in Canada known to keep itself going was recorded on Walpole Island.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "left out for length; the line of Range says the bird is almost gone from Ontario and from Canada"
+  },
+  {
+   "say": "In New York it is found only in two counties of Long Island, with perhaps a few pockets further north.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "a detail of one State; left out for length"
+  },
+  {
+   "say": "It is missing from Florida’s southern tip and from the highest parts of the Appalachian Mountains.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "parts of lands that the map cannot leave plain; left out for length"
+  },
+  {
+   "say": "Birds found further north weigh more.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler of weights and the line under it say so; the sentence names a rule of biology that would need explaining"
+  },
+  {
+   "say": "The article gives four more measurements: of the folded wing, the tail, the bill and the leg.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a list of standard measurements; the length and the spread wings are enough for a child"
+  },
+  {
+   "say": "On the wings the plumage is mottled with grey; the flanks have white scalloped stripes, and the whitish underside has black scallops.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "left out for length; the line on its look keeps the overall colour"
+  },
+  {
+   "say": "An 1840s book: the usual cry is a clear whistle of three notes, the first and the last nearly equal in length.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the lead already tells the call in the book’s words; the book’s count of the notes is not easy to follow (see the doubts)"
+  },
+  {
+   "say": "An 1840s book praises the flesh of the young birds in autumn and says it was much sought.",
+   "on": [
+    "food2"
+   ],
+   "why": "about eating the bird, not about the bird"
+  },
+  {
+   "say": "Many of its subspecies are hunted a great deal as game birds.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The masked bobwhite has gone down ever since it was found in 1884; a study of 2017 recorded no wild bird in Sonora.",
+   "on": [
+    "wp:Masked_bobwhite/p2/s1",
+    "wp:Masked_bobwhite/p3/s2"
+   ],
+   "why": "the long story of one subspecies; Conservation keeps its listing"
+  },
+  {
+   "say": "The masked bobwhite is being brought back to a wildlife refuge in the south of Arizona. In 2019 biologists took 1,000 chicks there by road.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Masked_bobwhite/p4/s2",
+    "wp:Masked_bobwhite/p4/s3"
+   ],
+   "why": "left out for length: the page stood above 60 statements"
+  },
+  {
+   "say": "A shy bird, and hard to find, as game birds mostly are.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ],
+   "why": "left out for length; the line on how it hides says as much"
+  },
+  {
+   "say": "A United States postage stamp of 2023 showed the masked bobwhite.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "about a stamp, not about the bird"
+  },
+  {
+   "say": "It was once thought to keep one mate; radio tracking showed otherwise.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the article’s term for how it mates is too hard for a child of ten"
+  },
+  {
+   "say": "A laying hen needs food with more protein (23%) than a male does (16%).",
+   "on": [
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "a figure for those who keep the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book’s year: the packet’s citation gives 1840–44 for the volume, so the page says “an 1840s book” and never a single year.",
+  "The older names: the book’s heading calls the bird the Common American Partridge, and prints the scientific name as “ORTIX VIRGINIANA”. The lead says the English name once, where the book is first quoted; Its names gives the scientific name as the heading prints it.",
+  "The call in the book: one passage gives the usual cry three notes, another says that the notes heard as “Bob White” are always preceded by one more, and a third that “the three together” sound like “Ah Bob White”. The page quotes the third whole and tells the second; it does not count the notes itself.",
+  "The map, the United States: the book’s “all parts of the United States” fills the main part of the land (the area without Alaska and Hawaii), as on the Indigo Bunting’s page for the same book; the whole land would paint Alaska and Hawaii. The United States of the 1840s were smaller than that area: Texas, which the book names by itself, and the far West were not part of them. Texas and Florida (“the Floridas”) are fills of their own inside it, by the rule of names; they show in the legend and change nothing on the map.",
+  "The map, today’s range: the article gives the bird the south-eastern quarter of the United States, so the book’s fill shows more land in the West than the article’s range. The line under the map says so. No State is filled or left plain for the ends of that range (the Great Lakes, Minnesota, New York State, Massachusetts, Nebraska, Kansas, Oklahoma, Colorado, Texas): they are ends, and each lies inside the fill.",
+  "The map, three States taken out: one sentence has no population that keeps itself going in Pennsylvania and counts the bird as gone from New Hampshire and Connecticut. The three are left plain (“not here”) inside the book’s fill: here the article says less than the old book’s map. Florida’s southern tip, also named as a place without the bird, is a part the map’s set does not have, and Florida stays filled.",
+  "The map, Mexico: filled whole for the sentence that has the bird in the east of Mexico (clause “part”; the set has no area for the east). The opening names Mexico as a native land without a part. Sonora, a State the set has, is named only for the masked bobwhite, a subspecies whose wild birds may be gone there: a cut-off population, not filled by itself, and it lies inside the filled Mexico.",
+  "The map, Cuba: filled for the sentence that has the bird there (clause “named”). The opening counts Cuba among the native lands, while the part on subspecies has the Cuban birds come from birds that people brought. The page says “lives” of Cuba and not “native”.",
+  "The map, Canada: the opening names Canada as a native land; another sentence has the bird almost gone from Ontario and from the whole of Canada; one population that keeps itself going is known, on an island of that province. By the ruling on parts (6 Dec 2026) Canada would be filled in the part a sentence names, Ontario, and not whole, and a first spec filled Ontario as “Lives” (clause “named”), taking almost gone for not gone, by the sense of the ruled row “rare is not a straggler”. The second reader read that place false in round 601: a cut-off remnant under a strong qualifier. So nothing of Canada is filled, and the line under the map says that the bird is almost gone there and that Ontario is the part named.",
+  "The map, lands people brought the bird to: one sentence lists Hispaniola (both of its countries), the Bahamas, Puerto Rico, the Turks and Caicos group and, across the sea, France, Italy, Portugal and China, with the United States Virgin Islands as a former one; another names New Zealand, another Oregon and Washington as isolated populations. The Caribbean lands are filled as “Lives” (clause “named”): they are named outright, the opening speaks of populations there, and they join Cuba and Florida; the second reader passed them. The Virgin Islands (a former place) are not filled. The far lands are not filled: each is a population set down by people an ocean away from the bird’s own range, a cut-off population, and for France, Italy and New Zealand the article itself tells of small populations in one district, in Italy and France kept up only by new releases. The line under the map names them. Filling Portugal (as its main part, ruling 1 of 7 Dec 2026) and China for their names in the list would be the other reading of the rule; it is a question for the builder.",
+  "The map, Europe in the book: the book says the bird had been introduced into “various parts of Europe”. The continent is not filled for it: the book names no land, the birds were brought by people, and the article names for Europe only small populations in Italy and France and failed attempts in Great Britain. The words stay in the legend’s box as not drawn, in the line under the map and in a fun fact. Ruling 2 of 7 Dec 2026 (a far land only an old book names) does not fit exactly, because the article names Europe too; ruling B was followed (a map may show less than the words say).",
+  "The map, names: the book’s line on what the bird is called in the Eastern and Middle Districts and in the Western and Southern States gives names, not places; it is used under Its names only. “Far up the Missouri” is read as the river.",
+  "The clutch: the article’s 8–25 eggs stands in its part on birds kept in aviaries; its sentence speaks of a hen that has nesting cover and nests on the ground, and the small line under the figure says so. That small line is read against the figure’s one sentence, which does not name the aviary; so a line of its own under the figures (clutchb, added after the second reader’s review) says that the article gives this clutch among its sentences on kept birds. The 1840s book has ten to eighteen, shown under it. Wikidata’s “litter size” of 8 is not shown.",
+  "Broods: the book has one brood in the year unless eggs or small young are destroyed; the article has a hen nest again as many as four times until a nest succeeds and calls more than two hatched nests in a season extremely rare. Neither is shown; both are among the candidates.",
+  "The wingspan: the article has 33 to 38 cm; the book’s “extent of wings 15” is in inches by the line it stands in (about 38 cm), but the passage gives the 15 no unit, so the page quotes it and does not convert it. Wikidata’s 34.5 could not be shown: the item page has no words for its unit, and the generator refuses it. The card prints 33 cm; a page shows only the card’s nest.",
+  "The length: the article has 24 to 28 cm, the book 10 inches, which is 25.4 cm and lies inside the article’s span.",
+  "Weights: the article’s three figures stand on a ruler (Mexico, the average in the north, a large male). Wikidata’s 171 g for an adult lies inside them and its 8.9 g “birth weight” is not shown.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3; the article says the same and names no year, so the status tile has no second line. Two sentences speak of a listing of the masked bobwhite, a subspecies: the opening calls it critically endangered without saying whose list, the body endangered in the United States. The page tells the second in a line of Conservation, as that country’s and of the subspecies; neither is a status of the species. A further sentence gives the subspecies a rank by NatureServe; the generator’s search does not find it, and the page does not use it.",
+  "The article’s last parts (Housing, Feeding, a second Breeding) are about birds kept in aviaries. The page takes two things from them: the clutch, with its condition, and the fun fact on a hen that lays anywhere, told as of an aviary.",
+  "Food pictures: “seeds” under the sack of grain and “berries” under the raspberry are the 1840s book’s words; both pairs had been read before this page. The insects the article names are said in a line.",
+  "The map, the row of islands in the legend: the place for Hispaniola, the Bahamas and the Turks and Caicos group shows the sentence’s row of lands as far as the Virgin Islands with their “(formerly)”, twenty words, though the Virgin Islands are not filled. A first wording ended the row one land earlier. The record of its reading (round 604) then held one word more of the sentence than the page showed: the fixed line of a map item goes on with “The page fills …” where the sentence goes on with “the”, and the checker was red for it. A reading is never changed by hand, so the row was made longer, until the page shows every word the record holds; the place was read again (round 607, true).",
+  "Length: 59 statements and about 1,350 words on the face, above what the guides name for a page of this size; the map’s legend, with nine places in the sources’ own words, and its two lines take about a quarter of them. The facts cut for length stand among the candidates.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number."
+ ]
+}

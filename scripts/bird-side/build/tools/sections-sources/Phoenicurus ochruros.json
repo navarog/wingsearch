@@ -1,0 +1,26 @@
+{
+ "bird": "Phoenicurus ochruros",
+ "files": {
+  "sections/wikipedia/Black_redstart.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_redstart",
+   "fetched": "2026-12-07T15:16:28Z",
+   "bytes": 238050,
+   "sha256": "17d7881e9b84706b6b68ca9524c128de010fae59c054cdd296798a44705994dd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26755.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26755.json",
+   "fetched": "2026-12-05T02:49:38Z",
+   "bytes": 198522,
+   "sha256": "b4c382aa47dc91155ed8e1b4d23dbd6f298a2f115f20e31c3359ddd8e46cfb79",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26755.html": {
+   "url": "https://www.wikidata.org/wiki/Q26755",
+   "fetched": "2026-12-07T15:16:34Z",
+   "bytes": 701654,
+   "sha256": "2a7c75350384470aa544351de011221c3dcd9a6db5ee2cc9494d6c07880e3dc1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

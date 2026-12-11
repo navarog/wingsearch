@@ -1,0 +1,895 @@
+{
+ "bird": "Tympanuchus cupido",
+ "slug": "greater-prairie-chicken",
+ "name": "Greater Prairie-Chicken",
+ "sources": {
+  "wikipedia": "Greater_prairie-chicken",
+  "wikidata": "Q19630"
+ },
+ "why": [
+  "The lead is the booming ground: the article calls booming one of the things the bird is most famous for, and the 1903 book tells of the same courtship. Two figures stand with it, the months the males keep at it and the share of matings the top males can win. What the sources say of behaviour is all about this display, so Behaviour has no part of its own.",
+  "The article is strongest on how few birds are left, so Conservation carries a ruler of then and now for Wisconsin and Nesting one of nests that succeed with and without the egg predators. The packet names no figure of the book: the page has no picture. The map is the 1903 book’s list of states, and its line says that it shows that day’s range."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The booming ground",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Booming, its mating ritual, is among the things this bird is most famous for.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The males display on booming grounds, hoping to draw females; the birds often defend these grounds. Such a ground usually has very short plants or none.",
+      "on": [
+       "wp:Sexual_behavior/p1/s2",
+       "wp:Sexual_behavior/p1/s3",
+       "wp:Sexual_behavior/p1/s5",
+       "wp:Sexual_behavior/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A displaying bird blows up the air sacs on the side of its neck and snaps its tail.",
+      "on": [
+       "wp:Sexual_behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The round, bare patch on a grown male’s neck, which he can blow up, is orange.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Time the males spend displaying there",
+       "stat": {
+        "id": "stay",
+        "fig": "2",
+        "unit": "months",
+        "as": "almost two months",
+        "on": [
+         "wp:Sexual_behavior/p1/s6"
+        ],
+        "q": "nearly"
+       }
+      },
+      {
+       "kicker": "Chances to mate that the top one or two males can win",
+       "stat": {
+        "id": "top",
+        "fig": "90",
+        "unit": "%",
+        "as": "90%",
+        "on": [
+         "wp:Sexual_behavior/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says the winter packs usually break up in March. Then comes a time of courtship, with strange antics and much booming noise, before the birds quietly pair off.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "43",
+        "unit": "cm",
+        "as": "about 43 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "69.5–72.5",
+        "unit": "cm",
+        "as": "69.5–72.5 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "700–1,200",
+        "unit": "g",
+        "as": "between 700–1,200 g",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Both sexes are stocky birds shaped like a chicken, medium to large, with round wings. The tail is short and typically rounded.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male has orange feathers like a comb above his eyes, and long dark head feathers he can raise or lay along his neck.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A grown female has shorter head feathers, and she has neither the male’s comb nor his orange neck patch.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes prairie best where it has been left undisturbed. Originally it lived in tallgrass prairie.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can put up with farmland where prairie is mixed in. Where there is more farming, the birds are spread more thinly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Tallgrass prairie of the United States turned into cropland",
+       "stat": {
+        "id": "prairie",
+        "fig": "95",
+        "unit": "%",
+        "as": "More than 95%",
+        "on": [
+         "wp:Threats/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Seeds” is Wikipedia’s word; “berries” and “insects” are a 1903 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and fruit are its main food. Summer adds insects (beetles, crickets and grasshoppers, for example) and green plants.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A 1903 book says its food was largely cultivated grain.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–17",
+        "unit": "eggs",
+        "as": "between 5 and 17 eggs",
+        "on": [
+         "wp:Sexual_behavior/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "averaging over a dozen",
+         "to": "found in one nest"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "23–24",
+        "unit": "days",
+        "as": "between 23 and 24 days",
+        "on": [
+         "wp:Sexual_behavior/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A mated hen leaves the booming ground. About one mile away she begins building her nest.",
+      "on": [
+       "wp:Sexual_behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female raises the young. They fledge at one to four weeks and are on their own by week ten to twelve.",
+      "on": [
+       "wp:Sexual_behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs as pale greenish-gray, usually unmarked, sometimes very finely dotted with brown.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nesting success before",
+        "stat": {
+         "id": "nests-before",
+         "fig": "33",
+         "unit": "%",
+         "as": "33%",
+         "on": [
+          "wp:Threats/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "With the egg predators removed",
+        "other": true,
+        "stat": {
+         "id": "nests-after",
+         "fig": "82",
+         "unit": "%",
+         "as": "82%",
+         "on": [
+          "wp:Threats/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "From an experiment that removed predators such as opossums, raccoons and striped skunks."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-KY",
+       "US-OH",
+       "US-IN",
+       "US-IL",
+       "US-MI",
+       "US-WI",
+       "US-MN",
+       "US-ND",
+       "US-SD",
+       "US-IA",
+       "US-KS",
+       "US-NE",
+       "US-MO",
+       "US-AR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Kentucky, Ohio",
+       "to": "Missouri, Arkansas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "formerly ranged across much of the U. S.",
+       "to": "in some latitudes"
+      },
+      "why": "a range of former days: the book says where the bird once ranged, not where it is found; and a coast is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "a bird of the Mississippi Valley at large",
+       "to": "a bird of the Mississippi Valley at large"
+      },
+      "why": "the valley of a river: no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "S. to some portions of Texas and Louisiana",
+       "to": "S. to some portions of Texas and Louisiana"
+      },
+      "why": "a limit (“S. to”): the book says how far south the range reaches, and only in some portions of the two states"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "in the other direction extending in the Great Lake region into Ontario",
+       "to": "in the other direction extending in the Great Lake region into Ontario",
+       "also": [
+        "range2"
+       ]
+      },
+      "why": "a direction: the book says how far the range extends the other way, as “S. to” says for the south; its own list of the states of the usual range, which the map fills, does not name Ontario"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "the Indian Territory",
+       "to": "the Indian Territory"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each state is filled whole; the book says its usual range takes them in “wholly or in part”. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a 1903 book’s list of the usual range in its day: fourteen states, and of the United States only these. Today the bird is extremely rare, or gone, in much of its range; no line below says in which states. North America as a whole is not filled, nor is Canada, where the bird is listed as gone from Alberta, Saskatchewan, Manitoba and Ontario.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng1b",
+     "rng3",
+     "status-wp"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a North American bird. Once plentiful, it is now extremely rare, or gone, in much of its range.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book says it formerly ranged across much of the United States.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate. A 1903 book calls it a resident for the most part, wherever found.",
+      "on": [
+       "wp:Sexual_behavior/p1/s1",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its Canadian range was Alberta, Saskatchewan, Manitoba and Ontario. Birds are still sighted in the south-central parts of the first two and in southern Ontario, where a sighting is extremely rare.",
+      "on": [
+       "wp:Conservation/p2/s6",
+       "wp:Conservation/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Under Canada’s Species at Risk Act the bird was listed in May 2000 as extirpated, meaning gone, from its range in Canada. A Canadian committee confirmed this in November 2009.",
+      "on": [
+       "wp:Conservation/p2/s6",
+       "wp:Conservation/p2/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds thought to be left in North America, 2020",
+       "stat": {
+        "id": "pop",
+        "fig": "360,000",
+        "unit": "birds",
+        "as": "approximately 360,000 individuals",
+        "on": [
+         "wp:Conservation/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wisconsin’s first estimate, 1929",
+        "stat": {
+         "id": "wis-1929",
+         "fig": "55,000",
+         "unit": "birds",
+         "as": "prairie-chickens, down from 55,000",
+         "on": [
+          "wp:Conservation/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "Booming males, central Wisconsin, 1998",
+        "other": true,
+        "stat": {
+         "id": "wis-1998",
+         "fig": "649",
+         "unit": "birds",
+         "as": "649 birds",
+         "on": [
+          "wp:Conservation/p4/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The 1998 census counted booming males only, so the two rows are not the same kind of count."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Through history, loss of habitat has been the greatest threat to prairie-chickens. In the 1930s the bird was almost extinct, because of that loss and of hunting.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In the 1800s Illinois alone had millions of them. In 2019 it had around 200 wild birds.",
+      "on": [
+       "wp:Conservation/p2/s2",
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Ring-necked pheasants put eggs of their own into prairie-chicken nests. Those eggs hatch sooner, and the prairie-chickens then leave the nest, as if their own young had hatched.",
+      "on": [
+       "wp:Sexual_behavior/p2/s7",
+       "wp:Sexual_behavior/p2/s8",
+       "wp:Sexual_behavior/p2/s9"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The prairie-chicken eggs stay unhatched. With nobody sitting on them, the young usually die.",
+      "on": [
+       "wp:Sexual_behavior/p2/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The heath hen, one subspecies of this bird, is extinct. By late 1928 a single male was left, known as Booming Ben. March 1932 was the last time he was seen.",
+      "on": [
+       "wp:Conservation_of_subspecies/p2/s1",
+       "wp:Conservation_of_subspecies/p2/s2",
+       "wp:Conservation_of_subspecies/p2/s6",
+       "wp:Conservation_of_subspecies/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1840 a steamboat captain saw huge flocks of prairie chickens. Birds by the millions, quail or partridges as he called them, ran up and down the rivers until paths and roads were made.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the pinnated grouse, and sometimes a boomer.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book calls it the Common Pinnated Grouse, and the Prairie Hen or Chicken.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Cupido, the second half of its scientific name, recalls Cupid: people thought the neck feathers, which can be raised, looked like his wings.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Kansas a study found that hens survive outside the breeding season at a rate 1.6 to 2.0 times as high as in it, because predators take so many at nesting and brood-rearing time.",
+   "on": [
+    "wp:Sexual_behavior/p2/s6"
+   ],
+   "why": "a rate of rates is hard for a child of ten; the ruler of nesting success says the same danger more plainly"
+  },
+  {
+   "say": "A radio-tracking study by Kansas State University found that most hens kept their nests and broods away from power lines and improved roads.",
+   "on": [
+    "wp:Threats/p1/s4"
+   ],
+   "why": "the page ran long, and the distances stand there in miles only"
+  },
+  {
+   "say": "A brood has between five and ten young.",
+   "on": [
+    "wp:Sexual_behavior/p2/s4"
+   ],
+   "why": "the page ran long; the clutch and the days to hatching are the two figures kept"
+  },
+  {
+   "say": "A 1903 book finds the eggs from the latter part of March through the summer, but mostly from April to June.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the article’s line on when breeding starts stands under Behaviour"
+  },
+  {
+   "say": "An egg is 4.1 to 4.4 cm long and 3.1 to 3.2 cm wide; the 1903 book’s average is 1.75 by 1.30, in the inches of its day.",
+   "on": [
+    "wp:Sexual_behavior/p2/s3",
+    "size3"
+   ],
+   "why": "Nesting is full with four tiles; the book’s measure names no unit in the passage"
+  },
+  {
+   "say": "In Iowa and Missouri, where there were once hundreds of thousands by estimate, about 500 are left; Missouri brings in birds from Kansas and Nebraska and hopes to reach 3,000.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "Conservation is full; Illinois and Wisconsin tell the same fall with firmer numbers"
+  },
+  {
+   "say": "In 2025 the count on central Wisconsin’s booming grounds reached as many as 307 males, the most since 2007.",
+   "on": [
+    "wp:Conservation/p4/s5"
+   ],
+   "why": "the sentence counts cocks, a word the build has no unit for, so it cannot stand as a row of the ruler; Conservation is full"
+  },
+  {
+   "say": "Aldo Leopold, who lived at the time of the 1929 estimate for Wisconsin, felt it was too hopeful.",
+   "on": [
+    "wp:Conservation/p4/s2"
+   ],
+   "why": "a doubt about one figure; it is told in the doubts of this spec, and the ruler’s row is named an estimate"
+  },
+  {
+   "say": "Wisconsin banned prairie-chicken hunting in 1955, and people come from around the world each April to a festival for the bird.",
+   "on": [
+    "wp:Conservation/p4/s3",
+    "wp:Conservation/p4/s10"
+   ],
+   "why": "about people more than about the bird; Conservation is full"
+  },
+  {
+   "say": "The heath hen had left the mainland of North America by 1870; 300 birds remained on Martha’s Vineyard.",
+   "on": [
+    "wp:Conservation_of_subspecies/p2/s4"
+   ],
+   "why": "the fun fact keeps to the last bird; the island is no area of the map’s set and would need a word under the map"
+  },
+  {
+   "say": "A project hopes to bring the heath hen back by editing genes.",
+   "on": [
+    "wp:Conservation_of_subspecies/p3/s1"
+   ],
+   "why": "a plan, hedged in the article, not a fact about the bird"
+  },
+  {
+   "say": "The Attwater’s prairie chicken, another subspecies, is bred in captivity at several zoos and at NASA.",
+   "on": [
+    "wp:Conservation_of_subspecies/p1/s2"
+   ],
+   "why": "the page ran long; the article does not say where this subspecies lives"
+  },
+  {
+   "say": "Its genus, Tympanuchus, holds two more birds today: the lesser prairie-chicken and the sharp-tailed grouse.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "needs “genus” explained; Its names keeps to the names a child can use"
+  },
+  {
+   "say": "Linnaeus gave Virginia as the place the first birds came from; it has since been changed to Pennsylvania.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a detail for specialists, and two states the map would have to speak of"
+  },
+  {
+   "say": "Small, cut-off flocks in the east of the range lost genetic variety; Illinois brought in birds from elsewhere to mend it.",
+   "on": [
+    "wp:Threats/p3/s1",
+    "wp:Threats/p3/s2"
+   ],
+   "why": "hard for a child of ten; Conservation is full"
+  },
+  {
+   "say": "Where mountain lions, wolves and bears are gone, the smaller egg predators grow in number.",
+   "on": [
+    "wp:Threats/p2/s2"
+   ],
+   "why": "the page ran long; the ruler under Nesting shows what those smaller predators do"
+  },
+  {
+   "say": "In the United States the breeding season usually starts late in March and goes on through April.",
+   "on": [
+    "wp:Sexual_behavior/p1/s7"
+   ],
+   "why": "the page ran long; the 1903 book’s March, in the lead, says much the same"
+  },
+  {
+   "say": "Once it was found far and wide over the lands of tall grass prairie and oak savanna.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; Range says that it was once plentiful"
+  },
+  {
+   "say": "A 1903 book: some movement north and south with the season had been seen locally in Minnesota, Iowa and Missouri.",
+   "on": [
+    "range3"
+   ],
+   "why": "the page ran long; the line keeps the book’s “for the most part”, and the doubts tell the rest"
+  },
+  {
+   "say": "A 1903 book adds a great variety of seeds and berries, and insects too, to the bird’s food.",
+   "on": [
+    "food2"
+   ],
+   "why": "the book’s words for two of them stand under the food pictures; the line keeps its chief food"
+  },
+  {
+   "say": "Carl Linnaeus described the bird for science in 1758 as Tetrao cupido, from the account of Mark Catesby, a naturalist from England, who had seen such birds in 1743 at an earl’s house in Chiswick, a village west of London in those days; the Earl thought they were from North America and could not say from which part.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a good story, but long: three sentences of history for one fact, and a city the map would have to speak of; the page ran long"
+  },
+  {
+   "say": "In 1840 the flocks were seen at a place called Bird’s Point.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the place’s name says nothing to a child and is no area of the map’s set; the fun fact keeps the year"
+  },
+  {
+   "say": "A 1903 book says that by its day the bird had long been one of the Mississippi Valley at large.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the valley is no area of the map’s set; the map shows the states the book lists for that range"
+  },
+  {
+   "say": "Studies have found that predators such as opossums, raccoons and striped skunks raise the loss of eggs by much.",
+   "on": [
+    "wp:Threats/p2/s1"
+   ],
+   "why": "the ruler of nesting success shows it in numbers, and its second row names them the egg predators"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The comb: the article’s Description gives the male orange feathers like a comb, and two sentences later speaks of his yellow comb. The page says orange of the male, as the sentence about him does, and names no colour in the line on the female.",
+  "The clutch: Wikipedia has 5 to 17 eggs; the 1903 book has them averaging over a dozen, with more than 20 found in one nest. Both are shown. Wikidata’s “litter size” is 10.2, by its look a mean: a count with a fraction is not shown.",
+  "The egg’s measure: the article gives centimetres, the 1903 book 1.75 by 1.30 without a unit in the passage (inches, by the book’s custom). Neither is shown; both are among the candidates.",
+  "The wingspan: Wikipedia’s 69.5–72.5 cm stands alone; the card prints 71, which lies inside it.",
+  "Migration: the article says flatly that the bird does not migrate; the 1903 book calls it resident for the most part and tells of some movement with the season in three states. One line gives both, with the book’s hedge; the three states are among the candidates.",
+  "The map shows the 1903 book’s usual range, fourteen states, as “Lives”. The article says the bird is now very rare or gone in much of its range but names no state it has left (it gives counts for Illinois, Iowa, Missouri and Wisconsin, where birds remain), so no fill is taken out; the line under the map says that the map is of that day.",
+  "The map, Ontario: the book has the range reach into Ontario “in the other direction”, after its southern end in parts of Texas and Louisiana. The page reads both as ends of the range and fills neither; the book’s own list of the states of the usual range names none of the three. A second reader would not take “an end, not a place of its own” for Ontario (the words can be read as the bird being found in a part of it), so the reason now rests on the direction and on the book’s list. For Ontario the article agrees with leaving it plain: Canada lists the bird as gone from its four provinces there.",
+  "The map, the Indian Territory: the book’s last name in its list. No area of the map’s set has that name; the land lay in what is Oklahoma today, which no source in hand says, so Oklahoma is not filled.",
+  "The map, the United States: the book’s words on the former range (“much of the U. S.”) are of the past and are not drawn; the land is filled in its fourteen states only. The Mississippi Valley, the book’s word for where the bird had long been, is a river’s valley and no area; it is listed in “About this map” and no line of the page names it.",
+  "The species: the book’s account is headed T. americanus, and the data file notes that the Key counts the Heath Hen of the east apart, under the name the card’s bird bears today. No passage in hand says so, and the page does not say it. The article counts the heath hen as a subspecies of this bird; the fun fact on it rests on the article alone.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. No sentence of the article names a Red List status. Canada’s own listing (gone from Canada, May 2000, confirmed November 2009) stands beside it.",
+  "The article’s sentence on the small pieces of prairie under management follows the one on Illinois and may be meant of that state alone; the page does not use it.",
+  "The 360,000 birds of 2020 are what is thought, as the article has it; the name over the figure says so.",
+  "The Wisconsin ruler sets an estimate of all birds (1929) beside a count of booming males (1998); its note says the rows are not the same kind of count. The article adds that Aldo Leopold thought the 1929 estimate too hopeful; that is among the candidates.",
+  "The steamboat captain’s own words, as the article quotes them, call the birds on the banks quail or partridges; the article introduces them as his memory of prairie chickens. A second reader doubted a line that gave the millions to prairie chickens outright, so the fun fact now says what he called them.",
+  "The distance from the booming ground to the nest stands in the article as about one mile, with no metric figure; the line keeps the mile.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "says the bird has grown extremely rare or is gone in much of its range, and gives the causes: it names no Red List status and no year"
+  },
+  {
+   "on": "wp:Conservation_of_subspecies/p2/s4",
+   "why": "about the heath hen, a subspecies that was gone from the mainland by 1870: no Red List status of the bird and no year of one"
+  },
+  {
+   "on": "wp:Conservation_of_subspecies/p1/s1",
+   "why": "calls the Attwater’s prairie chicken, a subspecies, among the most endangered of its country’s own species, in plain words: not a Red List status of the bird, and no year"
+  }
+ ]
+}

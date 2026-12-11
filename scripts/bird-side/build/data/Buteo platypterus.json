@@ -1,0 +1,1186 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Buteo platypterus",
+ "common": "Broad-Winged Hawk",
+ "card": {
+  "id": 51,
+  "common": "Broad-Winged Hawk",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 85,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This hawk is seen more during migration than when it's in the forest interior.",
+  "power": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     40
+    ],
+    [
+     125,
+     41
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "BROAD-WINGED HAWK. aie latissimus.",
+     "text": "BROAD-WINGED HAWK. Buteo latissimus.",
+     "differences": [
+      {
+       "text_layer": "aie latissimus.",
+       "scan": "Buteo latissimus."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Broad-winged Hawk”, Buteo latissimus: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     43
+    ],
+    [
+     125,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "The Broad-winged Hawk inhabits eastern North America from New Brunswick and the Saskatchewan River, ranging south through the United States, east of the Great Plains, to Middle America, West Indies, and northern South America.",
+     "text": "The Broad-winged Hawk inhabits eastern North America from New Brunswick and the Saskatchewan River, ranging south through the United States, east of the Great Plains, to Middle America, West Indies, and northern South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     46
+    ],
+    [
+     125,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "It migrates in September and October ‘from the region north of latitude 40° and winters from this point southward.",
+     "text": "It migrates in September and October from the region north of latitude 40° and winters from this point southward.",
+     "differences": [
+      {
+       "text_layer": "October ‘from",
+       "scan": "October from"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     48
+    ],
+    [
+     125,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "In March and early April it again passes north, often in considerable flocks.",
+     "text": "In March and early April it again passes north, often in considerable flocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     49
+    ],
+    [
+     125,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "It breeds throughout the eastern United States as far north as the limit of its range.",
+     "text": "It breeds throughout the eastern United States as far north as the limit of its range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     51
+    ],
+    [
+     125,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "The food of this Hawk consists principally of insects, small mammals, reptiles, and batrachians, and occasionally of young or disabled birds.",
+     "text": "The food of this Hawk consists principally of insects, small mammals, reptiles, and batrachians, and occasionally of young or disabled birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 125,
+   "page": "79",
+   "lines": [
+    [
+     125,
+     53
+    ],
+    [
+     125,
+     54
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "79",
+     "text_layer": "A specimen secured by the writer in May, just after a shower, was gorged with large earth worms.",
+     "text": "A specimen secured by the writer in May, just after a shower, was gorged with large earth worms.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food10",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 126,
+   "page": "80",
+   "lines": [
+    [
+     126,
+     13
+    ],
+    [
+     126,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "80",
+     "text_layer": "Among mammals the smaller squirrels and wood mice are most frequently taken, though field mice and shrews also are found in the stomach contents.",
+     "text": "Among mammals the smaller squirrels and wood mice are most frequently taken, though field mice and shrews also are found in the stomach contents.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food11",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 126,
+   "page": "80",
+   "lines": [
+    [
+     126,
+     16
+    ],
+    [
+     126,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "80",
+     "text_layer": "During August and September a considerable portion of the food consists of the larvee of certain large moths which are common at this season, notably those of the elm sphinx (Ceratomia amyntor), of the Cecropian moth (A ttacus cecropia), and of the Polyphemus moth ( Telea polyphemus), and it is the exception not to find their remains in the stomachs examined.",
+     "text": "During August and September a considerable portion of the food consists of the larvæ of certain large moths which are common at this season, notably those of the elm sphinx (Ceratomia amyntor), of the Cecropian moth (Attacus cecropia), and of the Polyphemus moth (Telea polyphemus), and it is the exception not to find their remains in the stomachs examined.",
+     "differences": [
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      },
+      {
+       "text_layer": "(A ttacus",
+       "scan": "(Attacus"
+      },
+      {
+       "text_layer": "( Telea",
+       "scan": "(Telea"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     12
+    ],
+    [
+     127,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "The nest, which is placed in a fork of either an evergreen or deciduous tree, usually is not over 25 feet from the ground, though occasionally it is situated in the tops of the highest trees.",
+     "text": "The nest, which is placed in a fork of either an evergreen or deciduous tree, usually is not over 25 feet from the ground, though occasionally it is situated in the tops of the highest trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     19
+    ],
+    [
+     127,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "The eggs, of which the complement is usually two or three, are deposited from the middle to the latter part of May, consequently this species is among the latest of the hawks to breed.",
+     "text": "The eggs, of which the complement is usually two or three, are deposited from the middle to the latter part of May, consequently this species is among the latest of the hawks to breed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     24
+    ],
+    [
+     127,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "Of all our Hawks this species seems to be the most unsuspicious, often allowing a person to approach within a few yards of it, and when started flies but a short distance before it alights again.",
+     "text": "Of all our Hawks this species seems to be the most unsuspicious, often allowing a person to approach within a few yards of it, and when started flies but a short distance before it alights again.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     26
+    ],
+    [
+     127,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "During the early summer the Broad-winged Hawk often may be seen sitting for hours on the dead top of some high tree. At other times it is found on the smaller trees in the deep woods, along streams, or on the ground, where its food is more often procured.",
+     "text": "During the early summer the Broad-winged Hawk often may be seen sitting for hours on the dead top of some high tree. At other times it is found on the smaller trees in the deep woods, along streams, or on the ground, where its food is more often procured.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     32
+    ],
+    [
+     127,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "One of its notes resembles quite closely that of the wood pewee.",
+     "text": "One of its notes resembles quite closely that of the wood pewee.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     44
+    ],
+    [
+     127,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "Length: 13.25 to 18 inches (336 to 457\"); extent, 33 to 36 inches (838 to 915™™); wing, 9.75 to 11.40 inches (247 to 290™™); tail, 6.50 to 8 inches (165 to 203™™),",
+     "text": "Length: 13.25 to 18 inches (336 to 457mm); extent, 33 to 36 inches (838 to 915mm); wing, 9.75 to 11.40 inches (247 to 290mm); tail, 6.50 to 8 inches (165 to 203mm).",
+     "differences": [
+      {
+       "text_layer": "457\")",
+       "scan": "457mm)"
+      },
+      {
+       "text_layer": "915™™",
+       "scan": "915mm"
+      },
+      {
+       "text_layer": "290™™",
+       "scan": "290mm"
+      },
+      {
+       "text_layer": "203™™),",
+       "scan": "203mm)."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     44
+    ],
+    [
+     127,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "Length: 13.25 to 18 inches",
+     "text": "Length: 13.25 to 18 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "label": "Length",
+   "value": "13.25 to 18",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.7–45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 127,
+   "page": "81",
+   "lines": [
+    [
+     127,
+     44
+    ],
+    [
+     127,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "81",
+     "text_layer": "extent, 33 to 36 inches",
+     "text": "extent, 33 to 36 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n106/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "33 to 36",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "83.8–91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range4",
+     "range1",
+     "habits1",
+     "range2",
+     "food7",
+     "food8",
+     "food10",
+     "food11",
+     "nest6",
+     "nest4",
+     "habits2",
+     "habitat7",
+     "voice2",
+     "size5",
+     "number4",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 125,
+   "parts": [
+    [
+     "Table showing the",
+     "| Locality."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 125,
+   "parts": [
+    [
+     "Cedar eputy, ING",
+     "58 insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 125,
+   "parts": [
+    [
+     "Sarpy County, Nebr.",
+     "65 insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 125,
+   "parts": [
+    [
+     "Salt Lake C ity,",
+     "jeeeeeneansorcboose Grasshoppers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 125,
+   "parts": [
+    [
+     "Walker Basin, Cal...",
+     "50 grasshoppers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 125,
+   "parts": [
+    [
+     "SumMAry.—Of 18 Simache",
+     "wee empty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 125,
+   "parts": [
+    [
+     "Buteo cooperi. -",
+     "this day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 125,
+   "parts": [
+    [
+     "Absolutely nothing is",
+     "food habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 125,
+   "parts": [
+    [
+     "Its size and",
+     "to theirs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 125,
+   "parts": [
+    [
+     "BROAD-WINGED HAWK. aie",
+     "South America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 125,
+   "parts": [
+    "In the spring, when toads frequent",
+    {
+     "leaf": 126,
+     "p": [
+      "80 THE HAWKS",
+      "its talons."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 126,
+   "parts": [
+    [
+     "The writer considers",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 126,
+   "parts": [
+    [
+     "In the woods",
+     "inits presence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 126,
+   "parts": [
+    [
+     "Mr. James W.",
+     "New Brunswick."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 126,
+   "parts": [
+    "(Auk, vol. 1, 1884, p. 96.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 126,
+   "parts": [
+    [
+     "Grasshoppers, crickets, and",
+     "greedily devoured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 126,
+   "parts": [
+    [
+     "The following quotations",
+     "of quadrupeds.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 126,
+   "parts": [
+    "Biography, vol. 1, p. 463.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 126,
+   "parts": [
+    [
+     "Mr. J. W. Preston",
+     "easily captured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 126,
+   "parts": [
+    [
+     "Mr. J. G. Wells,",
+     "poultry yard.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 126,
+   "parts": [
+    [
+     "Ix, 1886, p.",
+     "the same.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 126,
+   "parts": [
+    [
+     "H. Warren gives",
+     "coleopterous insects.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 126,
+   "parts": [
+    [
+     "The only act",
+     "largely so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 127,
+   "parts": [
+    [
+     "The following species",
+     "stomach contents."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 127,
+   "parts": [
+    [
+     "Blarina brevicauda. —",
+     "highest trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 127,
+   "parts": [
+    [
+     "Sometimes this hawk",
+     "the squirrel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 127,
+   "parts": [
+    [
+     "The nest, which averages",
+     "green leaves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 127,
+   "parts": [
+    [
+     "The male assists",
+     "the young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 127,
+   "parts": [
+    [
+     "At other times",
+     "often procured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 127,
+   "parts": [
+    [
+     "Although sluggish and",
+     "the air."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 127,
+   "parts": [
+    [
+     "One of its notes",
+     "> DESCRIPTION."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 127,
+   "parts": [
+    [
+     "Wing less than",
+     "in front."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 127,
+   "parts": [
+    [
+     "Length: 13.25 to",
+     "7626—No, 3——-6"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 127,
+   "parts": [
+    "wing, 9.75 to 11.40 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 127,
+   "parts": [
+    "tail, 6.50 to 8 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range4",
+  "range1",
+  "habits1",
+  "range2",
+  "food7",
+  "food8",
+  "food10",
+  "food11",
+  "nest6",
+  "nest4",
+  "habits2",
+  "habitat7",
+  "voice2",
+  "size5",
+  "number4",
+  "number1"
+ ]
+}

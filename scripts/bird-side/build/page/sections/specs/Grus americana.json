@@ -1,0 +1,874 @@
+{
+ "bird": "Grus americana",
+ "slug": "whooping-crane",
+ "name": "Whooping Crane",
+ "sources": {
+  "wikipedia": "Whooping_crane",
+  "wikidata": "Q457477"
+ },
+ "why": [
+  "The lead is the narrow escape: the article opens with a bird hunted and crowded down to 21 wild cranes by 1941 and brought part of the way back, and most of its text tells how. The way back is drawn as a ruler of counts; where the cranes are today is a second ruler under Conservation.",
+  "The bird has no picture. Its book of 1840–44 is told for the cries, the strong legs and the measures of one grown bird; three of its passages speak of the book’s own Whooping Crane, which may be more than today’s bird, and each is told as the book’s. The map is filled for sentences of the article alone: the book names its lands only as the ends of a stretch."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Down to 21 wild birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "By 1941 only 21 whooping cranes were left in the wild, and two in captivity. Hunting that no rules held back, and the loss of its habitat, had pushed the bird to the edge of extinction.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wild birds, 1976",
+        "stat": {
+         "id": "pop-1976",
+         "fig": "60",
+         "unit": "birds",
+         "as": "only 60 birds",
+         "on": [
+          "wp:Conservation_efforts/p7/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wild birds, estimated, 2020",
+        "stat": {
+         "id": "pop-2020",
+         "fig": "677",
+         "unit": "birds",
+         "as": "an estimated 677 birds",
+         "on": [
+          "wp:Conservation_efforts/p16/s2"
+         ]
+        }
+       },
+       {
+        "label": "All birds, captive ones too, 2025",
+        "other": true,
+        "stat": {
+         "id": "pop-2025",
+         "fig": "830",
+         "unit": "birds",
+         "as": "just over 830 birds",
+         "on": [
+          "wp:lead/p1/s4"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Conservation work has since brought it part of the way back.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Before Europeans settled the continent there were, by an estimate, 10,000 or more of these cranes. By 1870 there were 1,300 to 1,400.",
+      "on": [
+       "wp:Conservation_efforts/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "tall1",
+      "say": "Among the birds native to North America, none stands taller.",
+      "on": [
+       "wp:Size/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "tall1b",
+      "say": "Its body, bill tip to tail tip, averages about 132 cm long. A book of 1840–44 measured one grown bird at 4 feet 6 inches to the tail’s end, and at 7 feet 8 inches across the wings.",
+      "on": [
+       "wp:Size/p1/s8",
+       "size9",
+       "size13"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Standing height, as reported",
+        "stat": {
+         "id": "tall",
+         "fig": "1.24–1.6",
+         "unit": "m",
+         "as": "from 1.24 to 1.6 m",
+         "on": [
+          "wp:Size/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "2–2.3",
+         "unit": "m",
+         "as": "typically, is from 2 to 2.3 m",
+         "on": [
+          "wp:Size/p1/s4"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s weight, on average",
+       "stat": {
+        "id": "w-m",
+        "fig": "7.3",
+        "unit": "kg",
+        "as": "7.3 kg",
+        "on": [
+         "wp:Size/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s weight, on average",
+       "stat": {
+        "id": "w-f",
+        "fig": "6.2",
+        "unit": "kg",
+        "as": "6.2 kg",
+        "on": [
+         "wp:Size/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is white. Its crown is red and its bill long, dark and pointed; when it flies, the black tips of its wings show. A young bird is cinnamon brown.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "By the middle of the 1900s its old nesting grounds had shrunk to one last place: the muskeg in and round Wood Buffalo, a national park that lies in Alberta and the Northwest Territories of Canada.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The wild cranes spend the winter in marshy places of the Gulf Coast: in the Aransas refuge and round it.",
+      "on": [
+       "wp:Conservation_efforts/p11/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A book of 1840–44 says the extraordinary strength of its Whooping Crane’s thighs, legs and feet does much to make it more a bird of the ground than the herons are.",
+      "on": [
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "The same book has it stalk “over the withering grasses with all the majesty of a gallant chief”.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s6",
+        "from": "blue crabs"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "wheat"
+       }
+      }
+     ],
+     "tiles_note": "Blue crabs and acorns are foods of the winter; wheat is waste grain that migrating cranes eat."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals, but tends to lean toward animal food more than most other cranes do.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A book of 1840–44 has its Whooping Crane feed mainly on roots and other plant matter, for which it searches in the ground or mud.",
+      "on": [
+       "food9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Blue crabs’ share of the energy that cranes wintering at Aransas took in, over two winters",
+       "stat": {
+        "id": "crabshare",
+        "fig": "90",
+        "unit": "%",
+        "as": "up to 90 percent",
+        "on": [
+         "wp:Diet/p1/s6"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on foot, in fields or where water is shallow; sometimes it probes with its bill.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "1 or 2 eggs",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "29–31",
+        "unit": "days",
+        "as": "29–31 days",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is made on the ground. Usually it is at a raised spot in a marsh.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blotchy and olive in colour, and usually laid between late April and the middle of May. On average an egg is 100 mm long and 60 mm across, and weighs about 190 g.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Father and mother both brood the young, though the mother is the more likely to tend them directly. Usually one young bird at the most survives a season.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5",
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "Parents often go on feeding their young for 6 to 8 months. After about a year the tie between them ends.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls loudly. The sound can carry for several kilometres.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A book of 1840–44 says the cries of its Whooping Cranes were heard three miles away, and that they may be written, more or less, as “kewrr, kewrr, kewrooh”.",
+      "on": [
+       "voice5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "A pair gives a “unison call”, the two calling together in rhythm. They do it early in the morning after waking, after courtship, and to defend their territory.",
+      "on": [
+       "wp:Vocalizations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "A “guard call” apparently warns the partner that there may be danger.",
+      "on": [
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "When it flies it holds its long neck straight out, and its legs, long and dark, trail behind it.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "A book of 1840–44 tells of hearing, from high overhead, the notes of “the swiftly travelling but unseen Whooping Crane”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole, though its sentence names only the state’s coast on the Gulf. The Northwest Territories, Wisconsin and Louisiana are filled whole too.",
+    "on": [
+     "wp:Distribution_and_habitat/p3/s1",
+     "wp:lead/p1/s5",
+     "wp:lead/p1/s6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-NT",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Northwest Territories"
+     }
+    },
+    {
+     "area": [
+      "US-WI",
+      "US-LA"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s6",
+      "from": "Wisconsin and Louisiana"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Texas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled only for sentences of Wikipedia’s. Of the United States and Canada it fills only these four parts. Alberta is not filled, though the national park of the old nesting grounds lies in it as well as in the Northwest Territories: the map fills the one of the two that the article names as the land where the flock breeds. Not filled either: North Carolina and the Rocky Mountains, which only a book of 1840–44 names, as ends of the range it gives its Whooping Crane; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range.",
+    "of": [
+     "mapw1",
+     "mapw3",
+     "mapw4",
+     "hab1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The wild flock that survived travels every year between the coast of Texas, where it winters, and the Northwest Territories of Canada, where it breeds.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "On migration, 60 to 75% of all whooping cranes stop each year at one refuge in Oklahoma, the Salt Plains.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Two more flocks, which people brought back, breed in Wisconsin and Louisiana.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Cranes were brought back to Florida too, and nested there; but that try has been stopped and is counted a failure.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Once its range took in all of midwestern North America and reached south to Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A book of 1840–44 gives its Whooping Crane a range “From Texas to North Carolina during autumn and winter, and across to the Rocky Mountains”. North America has a second crane, the sandhill crane, which the article counts as a species of its own.",
+      "on": [
+       "habitat15",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "in 1967 the bird was declared endangered. Another sentence says that the loss of its habitat and overhunting made it critically endangered, and names no year.",
+      "on": [
+       "wp:Conservation_efforts/p2/s5",
+       "wp:Conservation_efforts/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The surviving wild flock",
+        "stat": {
+         "id": "pop-old",
+         "fig": "560",
+         "unit": "birds",
+         "as": "about 560 individuals",
+         "on": [
+          "wp:lead/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Two reintroduced flocks",
+        "stat": {
+         "id": "pop-new",
+         "fig": "140",
+         "unit": "birds",
+         "as": "about 140 individuals",
+         "on": [
+          "wp:lead/p1/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Besides these, the article counts an additional 130 birds in captivity."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Hunting it is banned, yet illegal hunting has gone on, though a hunter may face a heavy fine and perhaps prison.",
+      "on": [
+       "wp:Conservation_efforts/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Among the cranes reintroduced in the east, nearly 20% of all deaths come from shootings, on an estimate by the International Crane Foundation.",
+      "on": [
+       "wp:Reintroduction/p2/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many pairs lay two eggs, yet both chicks almost never live long enough to fly. So one egg was taken from nests with two, to raise cranes in captivity. Done every other year, this did not make the wild cranes breed any worse.",
+      "on": [
+       "wp:Conservation_efforts/p5/s1",
+       "wp:Conservation_efforts/p5/s2",
+       "wp:Conservation_efforts/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A man played the part of a male crane for three years. George Archibald walked, called and danced with Tex, a female hatched in a zoo, to get her ready to breed.",
+      "on": [
+       "wp:Conservation_efforts/p7/s1",
+       "wp:Conservation_efforts/p8/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "He pioneered several ways of rearing cranes in captivity. In one, the human handlers wear crane costumes.",
+      "on": [
+       "wp:Conservation_efforts/p7/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Cranes can be told apart by their voices: recordings of their calls are turned into a “voiceprint”. A male known as “Lobstick” lost his band, was recognised by his voice, and was then confirmed as more than 26 years old.",
+      "on": [
+       "wp:Individual_recognition,_territorial_and_partnership_fidelity/p2/s1",
+       "wp:Individual_recognition,_territorial_and_partnership_fidelity/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One male, Canus, was a wild chick, hurt and rescued, in 1964. When he died in 2003 he was father, grandfather or great-grandfather to 186 whooping cranes bred in captivity.",
+      "on": [
+       "wp:Conservation_efforts/p9/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name comes from its “whooping” calls.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. He set it among the herons and cranes and gave it the name Ardea america.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "North America’s other crane, the sandhill crane, is gray; its largest birds can match a grown whooping crane in size.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Size/p2/s5"
+   ],
+   "why": "the sandhill crane is named once on the page, beside the book’s range, where the page needs it"
+  },
+  {
+   "say": "Grain left on fields matters to migrating cranes; they swallow no gizzard stones and digest grain less well than sandhill cranes.",
+   "on": [
+    "wp:Diet/p2/s1"
+   ],
+   "why": "the page ran long; the wheat under the food pictures stands for the grain"
+  },
+  {
+   "say": "A book of 1840–44 heads its account “The Whooping Crane” and gives the scientific name Grus americana.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading gives the two names the bird has today: nothing new for a reader"
+  },
+  {
+   "say": "Today its genus is Grus, which holds eight species.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In summer, breeding birds may also take frogs, snakes, small rodents and more.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the sentence calls them possible foods only; the pictures keep to what the article says the cranes eat"
+  },
+  {
+   "say": "In the wild it is thought to live 22 to 30 years or more.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "an estimate with an open end, which cannot stand as a figure; the male of over 26 years among the fun facts says as much"
+  },
+  {
+   "say": "By weight it ranks from third to fifth among the continent’s birds, depending on whose figures are used.",
+   "on": [
+    "wp:Size/p1/s2"
+   ],
+   "why": "a rank that the sentence itself leaves open; the height is the plain fact"
+  },
+  {
+   "say": "Grown birds seem to weigh from 4.5 to 8.5 kg as a rule.",
+   "on": [
+    "wp:Size/p1/s7"
+   ],
+   "why": "the two averages are shown; a third weight would crowd the figures"
+  },
+  {
+   "say": "Wikidata gives a grown bird’s mass as 7.497 kg.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it names no sex and lies between the article’s two averages"
+  },
+  {
+   "say": "In Florida, bobcats caused most of the natural deaths among the released cranes.",
+   "on": [
+    "wp:Predators/p1/s5"
+   ],
+   "why": "about a reintroduction that was given up"
+  },
+  {
+   "say": "Raising one crane and setting it free could cost as much as $100,000, a prosecutor reckoned.",
+   "on": [
+    "wp:Reintroduction/p2/s9"
+   ],
+   "why": "a lawyer’s estimate in a court case: about people more than about the bird"
+  },
+  {
+   "say": "A try to have sandhill cranes hatch and raise whooping crane eggs did not succeed.",
+   "on": [
+    "wp:Conservation_efforts/p6/s3"
+   ],
+   "why": "the page ran long, and the story needs more room than a line"
+  },
+  {
+   "say": "A hurricane in 1940 scattered the last cranes that stayed in Louisiana all year, and killed half of them.",
+   "on": [
+    "wp:Conservation_efforts/p1/s4"
+   ],
+   "why": "the page ran long; Range tells of today’s flocks"
+  },
+  {
+   "say": "The first unison call recorded in the wild dates from December 1999.",
+   "on": [
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "the date of a recording, of little use to a child"
+  },
+  {
+   "say": "Some pairs are stable and hold to their territory; a big share of the cranes change partners and territories.",
+   "on": [
+    "wp:Individual_recognition,_territorial_and_partnership_fidelity/p2/s3"
+   ],
+   "why": "the page ran long; Behaviour keeps the voice and the flight"
+  },
+  {
+   "say": "A book of 1840–44 on its walk: “With long and measured steps he moves along, his head erect”.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A book of 1840–44 describes the grown bird: the plumage pure white but for brownish-black feathers of the wing, the bare part of the head carmine, the feet black.",
+   "on": [
+    "plumage1"
+   ],
+   "why": "agrees with the article’s line on the look; the page ran long"
+  },
+  {
+   "say": "A book of 1840–44: “Gradually they descend, dress their extended lines, and prepare to alight on the earth.”",
+   "on": [
+    "habits10"
+   ],
+   "why": "the passage does not say by itself which birds are meant"
+  },
+  {
+   "say": "In 2007 a count in the national park found 266 birds; early in 2017 an estimated 505 reached the winter refuge.",
+   "on": [
+    "wp:Conservation_efforts/p10/s1",
+    "wp:Conservation_efforts/p16/s1"
+   ],
+   "why": "counts of one place in one season; the lead’s ruler keeps three counts a child can set side by side"
+  },
+  {
+   "say": "Linnaeus went by what two naturalists from England had written; one of them, in 1750, had a preserved bird that had come to London from the country by Hudson Bay.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: the sheet this page was written by says that Audubon took the brown Sandhill Crane for the young of the white Whooping Crane, so that his “Whooping Crane” is two birds of today. No passage kept for this page and no sentence of the article says so; the page therefore does not state the mix-up. It tells three passages (the cries, the strong legs with the food of roots, the range) as said of the book’s own Whooping Crane, and says once, beside the book’s range, that the article counts the sandhill crane as a second species.",
+  "Food: the book has its bird feed mainly on roots and other plant matter; the article has the bird lean toward animal food more than most cranes, with blue crabs as up to nine tenths of the energy taken in during two winters. The article’s stands on the face, the book’s as a small line under it, named as the book’s.",
+  "The wingspan: the article’s 2 to 2.3 m comes with a hedge (at least typically); the page shows it with “usually”. The book’s one grown bird measured 7 feet 8 inches (92 inches in another passage), a little over the article’s span. The card prints 221 cm. Wikidata’s 215 cm cites the Handbook of the Birds of the World, a work this site links and never copies: not shown.",
+  "The weight: the article gives averages of 7.3 kg for males and 6.2 kg for females, one small sample of 5.82 kg, and a typical span of 4.5 to 8.5 kg. The page shows the two averages. Wikidata’s 7.497 kg (adult weight, with a reference of its own) is not shown: it names no sex and lies between the two. The female’s weight first stood as a second figure under the male’s; a second reader found the joined name unclear, so the two weights are two figures, and the height and the wings share a ruler.",
+  "The length: about 132 cm in the article; the book’s bird was 4 feet 6 inches to the tail’s end, some 137 cm. Both stand in one line, each as its source gives it. The book’s measures are quotations, so they are not turned into metric and stand on no ruler; those with a fraction sign (the tarsus, the toe, the wing from flexure) are left out.",
+  "The height is hedged in the article (reportedly); the name of its row says “as reported”.",
+  "The counts: the lead’s ruler sets three counts side by side that are not of the same birds (the wild population in 1976, an estimate of all wild birds in 2020, all birds with the captive ones in 2025); each row says what it counts. The 21 of 1941 cannot stand as a figure (its sentence gives the two captive birds in the same breath, in a word) and is told in the first line; the title says “wild”, since a reader noted that 23 birds lived then. The 130 captive birds of today stand in a line under the second ruler, in the sentence’s own form: a second reader would not take the bare figure as a row, since the sentence’s “about” before the 140 may reach it. The article’s opening counts three reintroduced flocks in the total and names two that breed; the third is not named there.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article calls the bird endangered in its first sentence, says that in 1967 it was declared endangered, without naming who declared it, and says in passing that its decline made it critically endangered. The last two stand beside Wikidata’s status as what the article says.",
+  "The map, Texas: first drawn as “Winters” for the book’s “From Texas” with its “during autumn and winter” (the ruling’s row for a land that a book gives the bird as a visitor of a season). Two second readers in round 601 would not take it: Texas is one end of a stretch there, which the rule of names reads as a limit. So the book fills nothing, and Texas is filled as “Winters” for the article’s sentence on the winter along its Gulf coast (clause “part”; ruling 6: the coast is no area of the set). The book’s places were first listed under “About this map” as named and not drawn; the checker does not pass a box that speaks of a book on a map which no book fills, so the Range has no list of the book’s places: the book’s words stand in the last small line of the Range, and the line under the map names North Carolina and the Rocky Mountains.",
+  "The map, North Carolina and the Rocky Mountains: not drawn. North Carolina is the far end of the book’s stretch, and no sentence of the article gives the bird a place there. The article does not itself say that the cranes of that land are counted apart today; so, beside the rule of limits, what keeps it plain is the ruling that a map may show less than the page’s words (B), with its line, and not the ruling on a book’s wider species (C). The Rocky Mountains are a limit and a range of mountains.",
+  "The map, the breeding grounds: the Northwest Territories are filled for the opening’s sentence that names them as the flock’s breeding end (clause “named”). Alberta was first filled too, for the sentence that sets the national park of the nesting grounds in both lands (clause “part”); a second reader in round 601 doubted that the sentence has cranes nest in the Alberta part, and that it speaks of today. Ruling 6 lets a land stay plain where the part named is small beside it: Alberta is not filled, and the line under the map says which part the article names. A reader of that line, in round 603, took the same sentence to name Alberta for nesting: left to the builder as a decision.",
+  "The map, Wisconsin and Louisiana: filled as “Breeds” for the sentence that has two reintroduced populations breeding there (clause “named”). These are flocks that people set up, apart from the old flock, and the rule keeps a land plain that is named for a cut-off population. They are filled because the article gives them as today’s breeding places, with about a sixth of all birds, and an earlier page (the Tree Sparrow’s) fills lands of an introduced population. Left to the builder as a decision.",
+  "The map, Oklahoma: the article has 60 to 75% of the species stop each year at one refuge there. It was drawn as “Lives” in round 603 (clause “part”; the legend has no word for a land of passage), and the second reader doubted that a stop on migration is “Lives”. Not filled; the line under the map says so. The refuge is small beside the state (ruling 6). Left to the builder as a decision.",
+  "The map, not filled from the article besides: Florida (the reintroduction was halted and is called a failure; the article does not say whether cranes are left there: left to the builder as a decision); Mexico (the southern end of a range of the past); North America, named as the bird’s home and, for the old range, by its middle west. By the ruling’s row for a region of North America such words are drawn as the United States and Canada; but other sentences name both lands by their parts, the parts are filled, and that range is of the past. The states of captive flocks (Maryland, Nebraska and others) and Indiana (a court case) are named in passing.",
+  "The line under the map was read five times (rounds 602 to 606) as the map changed. Round 602 passed it; then three readings in a row ended in a doubt, each about another clause (603: that Alberta is named “only” for the park; 604: that every filled land is used only in part; 605: two pointers to “the lines below”). The map cannot be built without the line, so each doubted clause was cut or narrowed and the rest kept; read true in round 606.",
+  "The lead: the narrow escape is taken as what the bird is known for; that it is the tallest bird of North America opens Size and look.",
+  "The article keeps its sentences on nest, eggs and young under its heading on distribution; they are cited where they stand.",
+  "No sentence of the article was found to be a quotation of a work of the Cornell Lab: the words it sets in quotation marks are names (of calls, of a population, of single birds). No sentence was left unused for that.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own) and the wingspan.",
+  "The food pictures: the crab under “blue crabs” and the wheat under “wheat” are new pairs that a reader of pictures has yet to hold against their words; the acorn under “acorns” is a pair already read. Fish, snakes, mice and frogs have no picture here.",
+  "Length: 60 statements and about 1,350 words on the face; the map with its legend and its two lines takes a good part of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Predators/p1/s8",
+   "why": "not about this bird: the status words are said of a panther and of a wolf"
+  },
+  {
+   "on": "wp:Conservation_efforts/p11/s2",
+   "why": "the name of a law of the United States in a lawsuit over water; no status of the bird and no year"
+  }
+ ]
+}

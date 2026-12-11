@@ -1,0 +1,714 @@
+{
+ "bird": "Nothura maculosa",
+ "slug": "spotted-nothura",
+ "name": "Spotted Nothura",
+ "sources": {
+  "wikipedia": "Spotted_nothura",
+  "wikidata": "Q847190"
+ },
+ "why": [
+  "The lead is the bird’s quick breeding: the article gives it as the reason why a bird that people hunt eagerly keeps the mildest rating, and it gives two figures for it. What the 1888–89 book says of the bird’s numbers on the pampas stands beside them. The packet names no figure of the book, so the page opens without a picture.",
+  "The article is short (28 sentences), so the account in the 1888–89 book carries Behaviour and voice, the nest, two of the three fun facts and the old names. Of Wikipedia’s own words the page may show 20: they go to the length, the clutch, the two figures of the lead, one food word and four names in the map’s legend. The map is the book’s Argentina, with four lands from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A fast breeder",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird can multiply fast. A female is mature within two months.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Broods a female can have in a year",
+       "stat": {
+        "id": "broods",
+        "fig": "5–6",
+        "unit": "broods",
+        "as": "five to six broods",
+        "on": [
+         "wp:Reproduction/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A female matures within",
+       "stat": {
+        "id": "mature",
+        "fig": "2",
+        "unit": "months",
+        "as": "2 months",
+        "on": [
+         "wp:Reproduction/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male takes longer to mature than a female does.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1888–89 found it abundant everywhere on the pampas.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, in Wikipedia",
+        "stat": {
+         "id": "len",
+         "fig": "24–25.5",
+         "unit": "cm",
+         "as": "approximately 24 to 25.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The length in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The two do not agree: the book’s figure, 11 inches in its own measure, lies above the article’s span."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, the bird is brown with buff streaks. Its crown is black with buff streaks too, and its throat is white.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Below it is buff. The breast is streaked black and brown, and the flanks are barred.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The legs are brown, or a dull grey with a yellowish tinge.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "A book of 1888–89 describes it as pale yellowish brown above, barred with black and brown, and a rich yellowish brown beneath, with a white throat and with breast and flanks spotted and banded.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look5",
+      "say": "The book adds a slender curved beak and bare legs, and says the bird is much smaller than the one it calls “Perdiz grande”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is grassy country: temperate grassland and dry savanna, and pasture land as well.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In dry savanna it is found up to a height of 2,300 m.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on plants, usually their seeds, and on animal matter as well.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In Argentina the birds appear to take more animal food than in other places.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "4-6 eggs",
+        "on": [
+         "wp:Reproduction/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "five to eight",
+         "to": "five to eight"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A book of 1888–89 describes the nest as a slight hollow scratched in the ground, under a thistle or in the grass, with a lining of a few dry leaves.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The shell of its eggs is strikingly glossy, like porcelain. Its colour is a rich maroon, or else chocolate brown.",
+      "on": [
+       "wp:Reproduction/p1/s4",
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "The 1888–89 book calls the eggs elliptical, with polished shells: as a rule wine-purple, though some have a reddish tinge and others are a deep liver-colour.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It is the male that sits on the eggs, and he rears the chicks.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 calls the bird solitary, but adds that a number of them are usually found near one another.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "beh2",
+      "say": "On the ground it moves in a leisurely way, that book says, and gives a run of low whistling notes as it walks or runs.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "When it calls, it gives short notes, high in pitch, one after another.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "call2",
+      "say": "The 1888–89 book gives it two distinct songs or calls, heard all the year round but more often in spring.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call3",
+      "say": "One of the two, in that book’s account: twenty or thirty short whistling notes, then half a dozen quick ones that begin loud and sink lower until they stop.",
+      "on": [
+       "voice4"
+      ]
+     },
+     "more": {
+      "id": "call4",
+      "say": "The other is a soft, continuous trill lasting several seconds. It seems to swell on the air and then to die away in the distance, and a listener cannot tell where it comes from.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "The writer of the 1888–89 book believed it uses its power of flight chiefly, if not only, to escape from danger.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "fly2",
+      "say": "The book describes a flight: the bird goes on rising for fifty or sixty yards, then nears the earth, and at two or three hundred yards its wings stop beating; it glides on close to the ground, then drops down or flies again.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Argentine Republic",
+       "to": "Argentine Republic"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "is abundant everywhere on the pampas",
+       "to": "is abundant everywhere on the pampas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "everywhere on the pampas",
+       "to": "everywhere on the pampas"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "as far south as the valley of the Rio Negro in Patagonia",
+       "to": "as far south as the valley of the Rio Negro in Patagonia"
+      },
+      "why": "a limit (“as far south as”), and the limit is the valley of a river; no area of the map’s set is named Patagonia"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole for the book’s “Argentine Republic”. The book’s account speaks of the pampas, and of the country as far south as the valley of the Rio Negro in Patagonia; neither is drawn by itself. “About this map” lists them.",
+    "on": [
+     "range2",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Uruguay"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Argentina is filled from a book of 1888–89; Bolivia, Brazil, Paraguay and Uruguay are filled for sentences of Wikipedia’s. Brazil and Argentina are painted whole, though the first line below names only the east and south of Brazil and the east and north of Argentina; in Brazil the map also paints the lands that the second line leaves out. Not filled by themselves: the book’s pampas, a name the map has no area for, and the valley of the Rio Negro in Patagonia, which the book gives as a limit. South America as a whole is not filled either: the book names its southern part only as a place where the name Tinamou was unknown.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng2",
+     "nam1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to grassy places in five lands: Bolivia, Paraguay and Uruguay, the east and south of Brazil, and the east and north of Argentina.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Brazil the range leaves out the Mata Atlântica and the uplands of the planalto along the coast.",
+      "on": [
+       "wp:Range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 calls it abundant as far south as the valley of the Rio Negro, in Patagonia.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People hunt this bird eagerly. It is rated Least Concern all the same, and the reason given is how fast it breeds.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A book of 1888–89 already knew places where the birds were scarce and much persecuted. There, it says, their calls were heard in spring only.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The writer of a book of 1888–89 saw three or four of these birds meet in lonely places on the pampas and play like kittens.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "One darts out from a hiding place at another. The chased bird always escapes: it turns off at a right angle, or crouches suddenly and lets the chaser spring over it.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1888–89 says the bird starts its flight with such amazing energy that it cannot govern it until the glide comes: no more than a driver could govern a brakeless engine rushing along at full speed.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The bird’s overall colour differs greatly from place to place, and the soil of each place is part of the cause.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and its family",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 heads its account with the name “Spotted Tinamou”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "People always called it the “Perdiz comun”, or Common Partridge of the pampas, the book says; the name Tinamou was utterly unknown in the southern part of South America.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was first identified in 1815 by Coenraad Jacob Temminck, from a specimen that came from Paraguay.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Nine subspecies are counted at present. They are not well marked off from one another.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is a tinamou. Every tinamou belongs to the family Tinamidae and, on a larger scale, counts as a ratite too.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Tinamous can fly, which no other ratite can; but in general their flight is not strong.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among the nothuras, only this bird and the Chaco nothura have primaries barred on both of their webs.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "needs “webs” and “primaries” explained, and no ground explains them; the article’s list of subspecies also counts the Chaco nothura among this bird’s nine, where the sentence calls it a close relative"
+  },
+  {
+   "say": "Of living birds, tinamous stand closest to the flying birds of long ago from which every ratite evolved.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "said of the whole family, not of this bird; Its names and its family has three tiles of two lines each"
+  },
+  {
+   "say": "The article gives the size of the bird’s range as 3,900,000 km.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the sentence writes a unit of length for an area; the page shows no figure that it would have to correct"
+  },
+  {
+   "say": "Wikidata calls it active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of most birds; nothing a reader would repeat"
+  },
+  {
+   "say": "The 1888–89 book: whole length 11·0 inches, wing 5·5, tail 1·6.",
+   "on": [
+    "size1"
+   ],
+   "why": "the length stands on the ruler; the wing and the tail are printed without a unit, and say little to a child"
+  },
+  {
+   "say": "The subspecies nearly form a cline from north to south, after Gloger’s and Bergmann’s rules.",
+   "on": [
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "three terms a child of ten does not know, and no ground explains them"
+  },
+  {
+   "say": "In dry savanna it lives up to 2,300 m: as a large figure.",
+   "on": [
+    "wp:Habitat/p1/s1"
+   ],
+   "why": "the page may show 20 of Wikipedia’s own words; the height is said in a line of Habitat instead"
+  },
+  {
+   "say": "A book of 1888–89 places it in open grassy country.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the article’s line says grassy country, and the lead has the book’s word on the pampas"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Spotted nothura”, the revision of 15 November 2026: no sentence gives one, and neither do its lists, captions or box. Wikidata, item Q847190: no mass. Sclater & Hudson, 1888–89, vol. 2, pp. 211–213: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spotted nothura”, the revision of 15 November 2026: no sentence gives one, and neither do its lists, captions or box. Wikidata, item Q847190: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 211: the length of one wing only (“wing 5·5”); no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives about 24 to 25.5 cm, the 1888–89 book 11·0 inches, which is 27.9 cm and lies above Wikipedia’s span. Both stand on one ruler, and the line under it says that they do not agree.",
+  "The clutch: Wikipedia has 4 to 6 eggs, the 1888–89 book five to eight. Wikipedia’s stands as the figure, the book’s words under it. Wikidata’s “litter size” is 4.9, a number with a fraction (by its look a mean): not shown.",
+  "The eggs’ colour: the article says maroon or a chocolate brown, the book wine-purple as a rule, with reddish and liver-coloured eggs among them. Both are shown, each as its source’s.",
+  "The voice: the article knows one call, a row of short high notes; the book describes two songs or calls and, besides, low whistles given while walking. Each is shown as its source’s; the page does not say which of the book’s calls the article means.",
+  "The lands: the article’s opening names Bolivia and only the east and north of Argentina; its Range section leaves Bolivia out and names Argentina without a part. The page’s line follows the opening. The map fills Bolivia for the opening’s sentence (a land named alone as a place of the bird) and Argentina whole for the book’s “Argentine Republic”.",
+  "The map, Brazil: filled whole by the clause “part” for the article’s east and south of Brazil; the set has Brazil’s states but no area for its east or its south, and the two together are no small part of the land. The coast’s forest and uplands, which the sentence leaves out, are painted too; the line under the map says so.",
+  "The map, Argentina: the book’s range line is the two words “Argentine Republic”; its account speaks of the pampas and of the country as far south as the valley of the Rio Negro. The whole land is painted, the far south with it. The ruling on a far land that only an old book names does not bite: the article names Argentina too. A first second reader doubted that the two bare words say by themselves that the bird is found there; the legend’s word now rests on the account’s words that the bird is abundant everywhere on the pampas, which stand in brackets in the legend, and the next reader passed the fill.",
+  "The map, not drawn: “the pampas” (no area of the set has the name) and the valley of the Rio Negro in Patagonia (a limit, a river’s valley). “The southern part of South America” stands in the book only where it says what the bird is called; it is not listed in “About this map”, and the line under the map says why South America is not filled.",
+  "“The pampas”, “Perdiz comun” and “Perdiz grande” are said as the book says them. No ground in the packet says what the pampas are or which bird the “Perdiz grande” is, so the page does not explain them.",
+  "The page says “the writer” of the 1888–89 book where the passage speaks as “I”; the passages name no writer, and the book has two authors.",
+  "“Mature within two months” is the article’s word; the page does not say what mature means there (grown, or able to breed).",
+  "The article’s figure for the size of the range is written with a unit of length; it is among the candidates and not shown.",
+  "The height of 2,300 m is said in a line and not as a figure, to keep Wikipedia’s own words on the page within 20.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: the days on the eggs (17, whose source is a work this site links and never copies), the range map image (no source), the “litter size” (a fraction) and “diel cycle: diurnality” (among the candidates).",
+  "The card prints a wingspan of 40 cm; a page shows only the card’s nest. No source in hand gives a wingspan or a weight.",
+  "The lead: fast breeding is taken as what the bird is known for. The glossy eggs, which the game card’s own line tells of, stand under Nesting."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

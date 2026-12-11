@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Hyphen in YELLOW-BILLED is printed bold and clear. A pale cross (+) stands just before COCCYZUS; it looks pencilled by hand, not type, the words leave it out, and it is not counted.",
+   "words": "THE YELLOW-BILLED CUCKOO. COCCYZUS AMERICANUS, Linn."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The flight of the bird now before you is rapid, silent, and horizontal, as it moves from one tree to another, or across a field or river, and is generally continued amongst the branches of the trees in our woods."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "'cow, cow,' is in italics (type style only).",
+   "words": "These notes may be represented by the word cow, cow, repeated eight or ten times with increasing rapidity."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "'Cow-bird' (italics) is divided at a line end ('Cow-' / 'bird'), so the picture alone cannot show whether the hyphen belongs to the word.",
+   "words": "In fact, from the resemblance of its notes to that word, this Cuckoo is named Cow-bird in nearly every part of the Union."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Pennsylvania' is divided at a line end ('Pennsyl-' / 'vania'). 'Rain Crow' and 'Coucou' are in italics (type style only); 'Rain Crow' is two words without a hyphen.",
+   "words": "The Dutch farmers of Pennsylvania know it better by the name of Rain Crow, and in Louisiana the French settlers call it Coucou."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A small speck above 'to' in the third line is dirt.",
+   "words": "It prefers the Southern States for its residence, and when very mild winters occur in Louisiana, some individuals remain there, not finding it necessary to go farther south."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Arkansas' is divided at a line end ('Arkan-' / 'sas'). 'state' has a small s in the print, as in the words.",
+   "words": "I have met with it in all the low grounds and damp places in Massachusetts, along the line of Upper Canada, pretty high on the Mississippi and Arkansas, and in every state between these boundary lines."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "They feed on insects, such as caterpillars and butterflies, as well as on berries of many kinds, evincing a special predilection for the mulberry."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print has 'an horizontal', as the words have.",
+   "words": "The nest is simple, flat, composed of a few dry sticks and grass, formed much like that of the Common Dove, and, like it, fastened to an horizontal branch, often within the reach of man, who seldom disturbs it."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are four or five, of a rather elongated oval form, and bright green colour."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "They rear only one brood in a season, unless the eggs are removed or destroyed."
+  },
+  "habitat8-1": {
+   "same": true,
+   "note": "The print has 'eastern bar of the Rocky Mountains', as the words have.",
+   "words": "Breeds from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Many spend the winter in the Floridas."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Fractions are small piece fractions: 12 with 1 over 2, and at the end 1 with 1 over 3; the lower figure of the last one is small but reads as 3. Comma after 'inches', semicolon after 16, comma after 'ridge 1', full stop at the end.",
+   "words": "Length 12½ inches, extent of wings 16; bill along the ridge 1, along the gap 1⅓."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Fraction read as 1 over 2.",
+   "words": "Length 12½ inches"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "bird": "Bucephala islandica",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf409-fig650",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 929, in the lower part of the page. The caption names L. A. Fuertes, and the picture is signed “LAF”.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 929, and the figure stands at the lower left of that page, wholly in its lower half, so page and place are right. The printed caption under it on the page reads ‘Fig. 650. — Barrow’s Golden-eye. (L. A. Fuertes.)’, so the caption does name L. A. Fuertes. On the figure itself, at the lower edge on the front of the white neck (lower-left corner of quarter 4), there is a very faint pale-grey mark of three joined capitals that I read as LAF, the middle bar of the F not being clear; the other three quarters carry no lettering. That the book is by Coues and of 1903 cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "coues1903-2-leaf409-fig650",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a duck’s head and neck, seen from the side and facing left. The head is dark and puffy, with a small pale eye and a short dark bill; a white patch between the bill and the eye runs up to a point, and the neck below is white.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white halftone of a duck's head and neck in profile facing left: a dark, puffy head, a small pale ringed eye with a dark pupil, a short dark bill, a white wedge at the base of the bill in front of the eye that rises to a point, and a white neck below. Every statement of the description can be seen and it says nothing that is not there. It leaves out the fringe of loose feathers standing out along the back of the head (a slight crest), the dark wedge at the lower right where the back begins, and a faint unreadable mark at the lower edge of the neck.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "coues1903-2-leaf409-fig650",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 929, in the lower part of the page. The caption names L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The top of the page prints 929 beside the running head 'ANATIDÆ — FULIGULINÆ: SEA DUCKS.', and the figure with the wedge-shaped white patch stands in the lower part of the page, at the left margin (the figure in the upper part, at the right, is a different head with a round white spot). The printed caption beneath it reads 'Fig. 650. — Barrow's Golden-eye. (L. A. Fuertes.)', so the caption does name L. A. Fuertes as spelled; the print is small on the page scan but legible. On the figure itself I found only a faint scratchy mark at the lower edge of the neck, perhaps a monogram, which I could not read as letters; the credit claims no signature on the figure, so this does not contradict it. The author Coues and the year 1903 cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

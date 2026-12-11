@@ -1,0 +1,1030 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tomtit comes in five forms, called subspecies. Each one is found on just one island, or one group of islands, of New Zealand.",
+   "key_sha256": "0a017cd68439c255d2b5342b51f018756ccc4cfdb8152f73767823bce54fd716",
+   "note": "Grounds: \"Five subspecies are recognised\", \"Each subspecies is […]\" and \"endemic to the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "w-main",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, main islands: about 11 g",
+   "key_sha256": "f21b7753c11bcce7340b854be1ae972040e5ed3c0d5048740c50d71684bec5c9",
+   "note": "\"Birds from the […]\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "w-snares",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, Snares Island: 20 g",
+   "key_sha256": "793d7562d31afe5c8eb208f86c5e2dae94b035b29b00f420fcec435aa5a714d1",
+   "note": "\"birds from Snares […]\". The source has no hedge here.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the North Island the male has a black head, back and wings, a white bar on the wings, and a white belly. Tomtits of the Auckland Islands, the Chatham Islands and the South Island are similar, but they wear a band of yellow on the breast, where the black head ends and the white belly begins.",
+   "key_sha256": "352ef742f7596d41cae901862eff76ac2315327b831490bc32851d7da9117a45",
+   "note": "This follows the male North Island description (\"black head, back […]\") and the \"yellow band across […]\" of the other three subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tomtit of Snares Island is black all over, and people call it the black tit.",
+   "key_sha256": "943a7298f964d3dbd2723755682eb0c0960b19fd36a087b85106796a1ca445ad",
+   "note": "\"The Snares Island […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The island forms of the tomtit are considerably bigger in body than their relatives on the mainland. This tendency is known as the island effect, or Foster’s rule.",
+   "key_sha256": "618e8cada0e695b0ea94cca603e84a6a865c2737d9b52690896a981b60f16d90",
+   "note": "\"considerably larger than […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How long: 13 cm",
+   "key_sha256": "61cd7576ee8ff8b4a2bb40c8ac15f2156aba061575459abddda9f30c10df522b",
+   "note": "The sentence gives \"small (13 cm […])\" but never says that 13 cm is the bird's length. The name \"How long\" is likely right but is not stated by the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is small, and its head is large and its bill short.",
+   "key_sha256": "e9a0453dea7d2435eb80f6fe11c40b30b4f886bf3c07c14aabb48fc5eca1f1f4",
+   "note": "\"a small ... bird with a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the male is black, the female is brown.",
+   "key_sha256": "de9ee1947e93a8e4da7017f6b911d38c1d65b9f4ce7233da0b0769d0b0814131",
+   "note": "\"The females are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book describes the male of its South-Island Tomtit: pale lemon-yellow underneath where its northern ally is white, the yellow deepening to orange where it meets the black of the fore neck.",
+   "key_sha256": "2ca27940671ba7dcba67f40cf1566930bd662b22bd4264e64da7da3df0caf7a1",
+   "note": "Buller's 1888 second edition (SOUTH-ISLAND TOMTIT) gives the male's under surface as \"pale lemon-yellow instead of being white, deepening to orange where it meets the black of the fore neck\". It calls M. toitoi \"its northern ally\".",
+   "rests_on": [
+    "look1",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "measb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book’s measures of its South-Island Tomtit; the second is the spread of the wings.",
+   "key_sha256": "908a0df16716c259bb225e5a541e37e89dcf94866b9bc101cfdf4221cce2d24a",
+   "note": "The book lists 'Total length 5·4 inches; extent of wings 8·5', so the second measure is the spread of the wings. The heading 'SOUTH-ISLAND TOMTIT' and the 1888 second edition match.",
+   "rests_on": [
+    "size2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tomtit mostly eats insects and other small animals without a backbone, among them wētā, moths, spiders, flies, earthworms, caterpillars and beetles.",
+   "key_sha256": "d01e5f667723e9d026ff2de24ca6b705736a1dbb912ec3b801612a503d071bb7",
+   "note": "'Mostly an insectivore […]' matches: the hedge 'mostly' is kept and all the listed items are in the source.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn and winter it takes fruit.",
+   "key_sha256": "f34efe87e036491671fd598cc4b25421aa4790d5f4773608b5b12415845f7a08",
+   "note": "'Fruit is taken […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book on the South-Island Tomtit reports that the stomachs of all the birds its author opened were crammed with small flies, beetles and caterpillars; to him that showed a strictly insect-eating bird.",
+   "key_sha256": "64882ed9d488da2ad8dd10d680e457f3db61c1ac36b31e90f74d04913e2fea82",
+   "note": "'The stomachs of all those I opened were crammed with small diptera, coleoptera, and caterpillars, showing the strictly insectivorous character'. Diptera are flies and coleoptera are beetles; the book is the 1888 edition.",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most forms feed in the vegetation: the bird waits on a perch and watches for prey. It also picks insects off leaves and branches.",
+   "key_sha256": "b2c0e22f62b3de9ed83f8cad691dfc05b941297ef00d67266999cccc039cf1db",
+   "note": "'Most subspecies feed […]' and 'Insects are also […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Snares tomtit feeds on the ground too, much as the robins of the North and South Islands do.",
+   "key_sha256": "86591c2b80c60c4f1b1500d499d39edee5e80bc7da88a6f9101b7c7f31b64caf",
+   "note": "'The Snares subspecies […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "050952d5d419b4e65bc1077015c85f1ca686afbc08fcc4223c43c02ad61390a6",
+   "note": "'The clutch usually […]': the figure and the hedge 'usually' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods a season, often: 2–3 broods",
+   "key_sha256": "39acad22af7ef5bbcb48030b7faa56201f941809ea66ea14c7e1f7344b172680",
+   "note": "'Pairs often raise […]': the hedge 'often' and the span 2–3 are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is bulky. It is tucked into a tree hole or into tangled vines; sometimes it sits on a sheltered bank or ledge.",
+   "key_sha256": "f99203c51d4a18e9c3be4b7c34aabf5a0086aa7d9c12ebf32c1d01978476d55e",
+   "note": "'The bulky nest' and 'placed in a […]': the hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says the nest of its South-Island Tomtit was a common thing to find, often in exposed places; a favourite spot was under the head of the ti (Cordyline australis).",
+   "key_sha256": "e405b5d83a61b35969996c7a7cc4d06f0d0a39a4b12e19931008cd22a3d5c0f4",
+   "note": "'It is a common thing to find its somewhat elaborate nest, and often in exposed situations, a favourite location being under the head of the ti (Cordyline australis)', from the 1888 book under 'SOUTH-ISLAND TOMTIT'.",
+   "rests_on": [
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nestqb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book, whose tomtit is the South Island’s, on a nest it calls very typical. It was built of moss, dry leaves, roots and tiny bits of bark bound tightly together, and its cup was thickly lined with soft tree-moss.",
+   "key_sha256": "6cb1115d9cf827f142df295dae14481523bb91e620f62a5a5d140e907e65728f",
+   "note": "The book calls it 'a very typical example in my collection', 'composed of moss, dry leaves, roots of umbelliferous plants, minute fragments of bark … compactly bound together' with a cup 'thickly lined with soft tree-moss', under the title 'SOUTH-ISLAND TOMTIT', 1888. Leaving out parts of the list is no fault.",
+   "rests_on": [
+    "size5",
+    "size6",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are creamy white, covered with spots of light brown or grey. Each is around 18.2 mm by 14.9 mm in size.",
+   "key_sha256": "fca81c4ce92a119e361c8ccc80df9f1bd82428e3721987ec315eddbb3b0613eb",
+   "note": "The article says 'creamy white eggs […]'. The hedge 'around' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book describes the eggs of its South-Island Tomtit as white, with a broad freckled band of purplish brown at the larger end and paler brown dusted over the whole shell; sometimes the band is missing.",
+   "key_sha256": "c7f8ebc73f17d93367a948679199306e7428e969a30c571190f3feabde5ff659",
+   "note": "The book says 'white, with a broad freckled zone of purplish brown at the larger end … whole surface dusted or minutely freckled with paler brown; sometimes without the zone', 1888, of the 'SOUTH-ISLAND TOMTIT'.",
+   "rests_on": [
+    "size8",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, though sometimes the male brings her material. She sits on the eggs, and she broods the chicks, which at first are almost naked.",
+   "key_sha256": "7204586a95836faeba30987822d629f581dc9bb19f9f32a099bf187e54f2195f",
+   "note": "The article says 'built by the […] the chicks 'are initially […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 15–17 days",
+   "key_sha256": "8fea25a8a7cf075876bd70269d5c44a9ac0f6fb3301a9a1cbe4265892206c150",
+   "note": "The article says 'incubated by the […]'. The number, the unit and the span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks fledge at: 17–20 days",
+   "key_sha256": "71afa431f3b257e16c0a6325569b706b2cfcf8396103425572a716247aec11ab",
+   "note": "The article says 'The chicks fledge […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both feed the young, and they clear away the chicks’ droppings (the faecal sacs).",
+   "key_sha256": "d43424995a765b23c2ed445daf808510de1e9193ff4ef58270137a0e7fad8fca",
+   "note": "The article says 'Both parents feed […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the chicks have fledged, both parents keep on feeding them for ten more days. Should the female nest again, the male feeds them by himself.",
+   "key_sha256": "ec9a07b7333667f941dc16c213d43f9a8c7575b6196943c54e0902236a11f65d",
+   "note": "The article says 'Both parents continue […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Chatham Islands, the Auckland Islands and the South Island are each filled whole for the book’s words. For the two island groups the book’s ground is that specimens came from them. Its words on the land north of Cook’s Strait are said of another species and are not drawn: “About this map” lists them.",
+   "key_sha256": "6b7ced910830a6d68ef890f0753ec28f9c3b93a3bbea1ceb4cbfccf772338bd4",
+   "note": "The legend fills South Island, Chatham Islands and […] as Lives from the book's words ('South-Island representative', 'obtained specimens at the Chatham Islands', 'brought some from the Auckland Islands'). The map's text lists 'only found north of Cook's Strait' as 'Named in the book, not drawn', and the book says those words of 'the preceding species'. The grounds do not show a section headed 'About this map', but they do show the listing.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tomtit is found nowhere but New Zealand: on the main islands and on several of the outlying ones. The article names tomtits of the North Island, the South Island, the Auckland Islands, the Chatham Islands and Snares Island.",
+   "key_sha256": "6556bedb6ded78325081a1a3e3e338979bf0601984d162d45dbba766356d6ded",
+   "note": "The article says 'endemic to the […]'. It names North Island, South Island, Chatham Islands, Auckland Islands and Snares Island subspecies.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Tomtit of an 1888 book is the bird of the South Island; its author also got specimens at the Chatham Islands, and an expedition brought some from the Auckland Islands. The book treats its counterpart, found only north of Cook’s Strait, as another species.",
+   "key_sha256": "79c67f38e0a94fffa2b634b13f184d2f7b6c6582989958508fdcebf8bda673e2",
+   "note": "The 1888 Buller book has 'South-Island representative of the preceding species, which is only found north of Cook's Strait'. It also says 'I obtained specimens at the Chatham Islands, and the Antarctic Expedition brought some from the Auckland Islands'. The heading MYIOMOIRA MACROCEPHALA sets this apart from the preceding species.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the article all tomtits are one species, with five subspecies. Four of the five have at some time been ranked as species of their own, but studies of their genes found that the subspecies parted relatively recently.",
+   "key_sha256": "f8114f7014978579a833f52fb5a55705292a4abdd30d4278650e1ca7825592f3",
+   "note": "The grounds say 'Five subspecies are recognised' and 'Four of these […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1",
+    "wp:Taxonomy/p5/s3"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article says the tomtit is not threatened, and that it has adapted as New Zealand’s variety of living things was changed.",
+   "key_sha256": "6a75148c38ea96dc176020d9b95b80128a7f3ed88267920376916ed3deaa39bd",
+   "note": "The line matches 'The species is […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tomtit lays one egg a day, soon after sunrise.",
+   "key_sha256": "af72c9a8897e322381bc333479734e826ddc685e3905f79d7b129f56db97dcf3",
+   "note": "'The eggs are […]' carries 'one egg a day, soon after sunrise'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the second of James Cook’s voyages to the Pacific Ocean, the tomtit was sighted at Queen Charlotte Sound, a place on the South Island’s north coast. Georg Forster, who sailed with Cook, painted the bird.",
+   "key_sha256": "49c9f15469b37a16450f51b2558c282a9c234f243f7a602e3af67268298c3384",
+   "note": "The grounds say the bird 'was […]'. They also name 'a painting of […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The painting is kept in London now, at the Natural History Museum.",
+   "key_sha256": "9385c2aa96069abdd41a60a7446336cb398cbe5b35168cbf4bdbf9303ff4b6e6",
+   "note": "The line matches 'This picture is […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a tradition of Te Arawa, Te Rongorere had a pet miromiro, a North Island tomtit, and with its help he searched for his mother, who had been carried off.",
+   "key_sha256": "98bf9809ec2e992985bee690f6ddc5ca15a13ec1ad688a35e9bf7110c2a61027",
+   "note": "The grounds say 'Te Rongorere used […]'. They also give miromiro as the Māori name of the North Island tomtit.",
+   "rests_on": [
+    "wp:Cultural_depictions/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Māori the tomtit of the North Island is called miromiro, and that of the South Island ngirungiru.",
+   "key_sha256": "3341696e36844e46a8d782f446d8ebfaf91c9fe7c02299f6ff82eb4691c45d91",
+   "note": "The line matches 'the North Island […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Tomtit” began as a short form of “Tom titmouse”. In England the name tomtit was most commonly given to the blue tit.",
+   "key_sha256": "e5ac8f30ee1b071b38c0f9ba0436e7f2bd48de9ec1118fd254acf675a3b55882",
+   "note": "The grounds say 'originally a shortened […]' and 'in England tomtit […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Tit” at first meant any small thing, animal or object.",
+   "key_sha256": "27fc85e9739e67729ca0ec99cf40e6a428080f83a6bbc603cbe14fca33b119df",
+   "note": "The grounds say 'Originally, it was […]', and 'it' there stands for the word tit.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s5",
+    "wp:Taxonomy/p4/s4"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Macrocephala, in its scientific name, is from an Ancient Greek word meaning “great-headed”. Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1789; he put it with the tits and named it Parus macrocephalus.",
+   "key_sha256": "6a267904a375e41177ae6d3e77c48395e9cfa62567c128ed9c02c92d37169753",
+   "note": "Every part is in the grounds: \"macrocephala is from […]\", and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book heads its account “Myiomoira macrocephala” and “South-Island Tomtit”.",
+   "key_sha256": "6548766afeef1c74829a71a0c31aee389f50e6bad8e2b3fccb0f8ead199a437b",
+   "note": "The heading reads \"MYIOMOIRA MACROCEPHALA. (SOUTH-ISLAND TOMTIT.)\" in Buller's book, second edition, 1888.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the tomtit stands in the genus Petroica with 13 other species. Four of the genus are found in New Zealand; their ancestors came over from Australia.",
+   "key_sha256": "4aaf1a73e0237f012bd01bf159624ca561beea9159f6bf91061c1088ac149526",
+   "note": "The grounds say it is \"placed with 13 […]\" and is \"one of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Tomtit”, the revision of 13 September 2026: its opening calls the species not threatened; no sentence names a threat or says how its numbers change. Wikidata, item Q139526, as it stood on 6 December 2026: nothing on either beside the status. Buller, 1888, vol. 1, the passages proved for this page: nothing on either.",
+   "key_sha256": "96af6dc37684b50b72ace1a8c3063381c48cbc2348a10dc17905f78e18b2ab55",
+   "note": "The lead says only \"The species is […]\", and the box gives only Least Concern. The external link to a Chatham Island tomtit \"recovery plan\" names no threat and no trend, and Wikidata and the book passages have neither."
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”, cherries for “Fruit”.",
+   "key_sha256": "ffe877242c572eabcce5c6d4069c97d8f1d83aaffa7c2d6b3487d96157c094ec",
+   "note": "The words \"beetles\", \"caterpillars\", \"flies\" and \"Fruit\" are the article's. The readers saw an Egyptian-scarab-like beetle and \"three round cherries\", both judged \"stand-in\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only found north of Cook’s Strait”, and the map does not draw it: the book says this of the species before this one in its pages, not of this Tomtit; and it is a direction from a strait, not the name of a land.",
+   "key_sha256": "f986d31184372ffa8af9758e7afda1a7ef6e5377781b22dc51b4b69ee7b8b80c",
+   "note": "The book says \"the preceding species, which is only found north of Cook's Strait\". That is said of the other species, and it is a direction from a strait, not a land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Three of the four fills are from a book of 1888: the South Island, the Auckland Islands and the Chatham Islands. The North Island is filled for a sentence of Wikipedia’s. So New Zealand is filled in these four parts only. Snares Island, named in the first line below, is not drawn: the map has no area for it.",
+   "key_sha256": "439fb93229179f92c793a564ce0ee1bef51b1fc21e9c2b2ecbf622d48e3f5b22",
+   "note": "The map lists Lives for South Island, Chatham Islands and […] from the book, and North Island from \"The male North […]...\", so the account of the fills holds. But the grounds do not show the map's set, so \"the map has no area for\" Snares Island cannot be checked; they show only that it is not drawn.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "wp:Description/p1/s2",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "H:s",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “This Tomtit is the South-Island representative”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c6af5375639d7fe5d1ecc49b5a9b82204099777cc3d7013a9b67ae3c0da0c07",
+   "note": "\"This Tomtit is the South-Island representative\" names the South Island as the land where this bird is found, which fits Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I obtained specimens at the Chatham Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f2799dfb1b80853607268fee3d9bb8631d319b12c37d8e16591b6493204f424",
+   "note": "\"I obtained specimens at the Chatham Islands\" names the area and says the bird was found there, which fits Lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Auckland Islands” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “brought some from the Auckland Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0242bc20950a8ee8c4a5c3388baf2bea0d3b4f373c7d0a702c70b93cd7d6f3dc",
+   "note": "\"the Antarctic Expedition brought some from the Auckland Islands\" names the area and says the bird was found there, which fits Lives. The line's calling the area \"a state\" of the map's set is odd but does not touch the fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “North Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0913782f280feeb70a64ae203c67f4422c6c74f6fc7ee4c94da019859b0ec41b",
+   "note": "The sentence 'The male North […]…' speaks of plumage. It names North Island only in passing, as the name of a subspecies, and does not state that the bird lives there.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b34492ef463fb556a6ff8f517eca861df5004e1ccb848bd36ddcf2c4a4cb60ed",
+   "note": "'The species is […]' names no Red List category or year that differs from least concern, so no other Red List status is stated.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An island bird in five forms",
+   "key_sha256": "590fa33580f92d49034b621e316c4f50981f11089ddf31540dffd7687d66d931",
+   "note": "'Five subspecies are recognised', 'Each subspecies is […]' and 'endemic to the […]' carry the title.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e02acc684775a18459961f99575ae0482f30d57892126fc86286c9e28ec9b0ac",
+   "note": "What stands under it is size ('13 cm, 11 g', the 1888 measures) and look ('females are brown', the male's colours), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "look1",
+    "nest1",
+    "H:s",
+    "size2",
+    "size2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book, of its South-Island Tomtit:",
+   "key_sha256": "85ee9db47fce871b977cfebb356909e4a56349bd73e7e64263585f1d9a507a2d",
+   "note": "The quotation is from Buller, A History of the Birds of New Zealand, 2nd ed., 1888, under 'MYIOMOIRA MACROCEPHALA. (SOUTH-ISLAND TOMTIT.)'.",
+   "rests_on": [
+    "size8",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Raising the young",
+   "key_sha256": "677d5173abf3ecb942a0bf26065d470c6b0140ae3907f477b9a2da0a603e224b",
+   "note": "Nest building, incubation, brooding, fledging and parental feeding stand under it, so 'Raising the young' claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A small bird: 13 cm",
+   "key_sha256": "a7b44807db6f2bf66400bd7a66cb1c72ed69dfd59404405b0fedc3e5b8f40f1b",
+   "note": "The sentence reads \"a small (13 […]\". The figure, its unit and the name \"small\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Chatham Islands, the Auckland Islands and the South Island are each filled whole for the book’s words. For the two island groups the book’s ground is that specimens came from them. Its words on the land north of Cook’s Strait are said of another species and are not drawn: “About this map” lists them.",
+   "key_sha256": "8a1eaa982ca90d307278eeab7a24dd96aac1c53b0c998eb7aaaeca37fa695c4f",
+   "note": "The book says \"the South-Island representative\" and \"I obtained specimens at the Chatham Islands, and the Antarctic Expedition brought some from the Auckland Islands\". The \"only found north of Cook’s Strait\" clause is said of \"the preceding species\", and the map lists it as not drawn. That the book may mean only part of each area is no fault under the rule.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Three of the four fills are from a book of 1888: the South Island, the Auckland Islands and the Chatham Islands. The North Island is filled for a sentence of Wikipedia’s, which has the bird on “the main islands”; the South Island is filled for the book already. So New Zealand is filled in these four parts only. Snares Island, named in the first line below, is not drawn: it is not one of the areas this map can fill.",
+   "key_sha256": "98efe3a0b565837449c33c24b1c5ed10ee8e35d9d20c3bc167975fc8027be363",
+   "note": "The book fills and the \"main islands\" fill for the North Island match the grounds. The grounds do not give the map's fixed set of areas, so the claim that Snares Island \"is not one of the areas this map can fill\" cannot be checked. The North Island fill also rests only on \"main islands\", which does not name it.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "H:s",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “North Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “main islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "817db59f168b3f5c8a2e8f4510d5a1831fab2e1b37db97ea4273ad72918b9795",
+   "note": "The sentence says only \"ranging across the […]\" and never names the North Island. Reading it to include the North Island is likely but not stated, so it is unclear that the sentence \"names the land\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The Chatham Islands, the Auckland Islands and the South Island are each filled whole for the book’s words. For the two island groups the book’s ground is that specimens came from them. Its words on the land north of Cook’s Strait are said of another species and fill nothing: “About this map” lists them.",
+   "key_sha256": "08c9b07c31b753674df468e612599f85b2787e61a9c3a4244cbc3e06c420a96e",
+   "note": "The book calls this bird \"the South-Island representative\", says \"I obtained specimens at the Chatham Islands\" and that the expedition \"brought some from the Auckland Islands\". It gives \"only found north of Cook's Strait\" of \"the preceding species\", and the map lists that as \"Named in the book, not drawn\". The heading \"About this map\" is not itself shown in the grounds.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "New Zealand is filled whole for a sentence of Wikipedia’s; that sentence has the bird on the main islands and on several of the outlying ones, not on every island. Three places inside it are filled for a book of 1888 as well: the South Island, the Auckland Islands and the Chatham Islands. The book’s fills leave out the land north of Cook’s Strait, where the book has another species.",
+   "key_sha256": "2f3728d11385d336518809072044207bd7b2c73323a9df4518d3bfe4f7725a33",
+   "note": "Wikipedia's \"endemic to the […]\" carries the New Zealand fill and the caveat. The 1888 book's words fill the South Island, the […] the Auckland Islands, and it gives \"only found north of Cook's Strait\" of \"the preceding species\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "H:s",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "facb3eb023ce83d3fc388316c5e899de3d05ef8e02e41d2036de0bc086e8c53e",
+   "note": "\"It is endemic […]\" names New Zealand, without hedge, as the place where the bird lives, so the \"Lives\" fill is carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "New Zealand is filled whole for a sentence of Wikipedia’s; that sentence has the bird on the main islands and on several of the outlying ones, not on every island. Three places inside it are filled for a book of 1888 as well: the South Island, the Auckland Islands and the Chatham Islands. The book’s fills leave out the land north of Cook’s Strait, where the book has another species. Snares Island, named in the first line below, has no fill of its own: it counts as a part of New Zealand.",
+   "key_sha256": "79cb5f9de3ef88e7e2f66889acceba2197bedc73479f37a5e0a9a33d1372aee9",
+   "note": "Wikipedia says the bird is \"endemic to […]\", which carries the whole fill of New Zealand and the \"not on every island\" reading. The book carries the three fills: the bird is \"the South-Island representative\", the author \"obtained specimens at the Chatham Islands\", and an expedition \"brought some from the Auckland Islands\"; it also puts \"the preceding species\" \"only found north of Cook's Strait\". The grounds name Snares Island only through \"The Snares Island subspecies\" of this endemic New Zealand bird, so treating it as part of New Zealand is implied rather than stated outright.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "H:s",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Tomtits of the outlying islands are considerably bigger in body than their relatives on the mainland, that is, on New Zealand’s main islands. This tendency is known as the island effect, or Foster’s rule.",
+   "key_sha256": "90dac205e9847f345e20ecf2ea2656c96935d48d6a711759e7faa5d542f32b22",
+   "note": "The grounds say \"The island subspecies ... being considerably larger […].\" Reading \"mainland\" as the main islands fits the grounds' contrast of \"birds from the […]\" (11 g) with Snares Island birds (20 g).",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Where the male is black, the female is brown; the Snares Island form is entirely black.",
+   "key_sha256": "a55a91ac7331040687eeedb5b847d06e62d4e0d952c21302b88baefb3d3bec0b",
+   "note": "The grounds say \"The females are […]\" and \"The Snares Island […]\"; the line adds nothing to these.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "An island bird in five forms",
+   "key_sha256": "b743af8f0caff747c52ebed82cc3cf094d5c8f873f86c6d726116b47d71f5d6a",
+   "note": "The grounds say \"Five subspecies are recognised\" and the bird is \"endemic to […]\", with each subspecies \"restricted to one […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica macrocephala",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "982d89174b6068f74d03d97099a35c450e727d33fe2a4f9bffb4afefb715594e",
+   "note": "The part holds size (13 cm, Buller's 1888 measures) and plumage descriptions, so \"Size and look\" claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "look1",
+    "nest1",
+    "H:s",
+    "size2",
+    "size2",
+    "H:s"
+   ]
+  }
+ ]
+}

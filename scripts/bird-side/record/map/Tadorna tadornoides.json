@@ -1,0 +1,40 @@
+{
+ "bird": "Tadorna tadornoides",
+ "fills": [
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Van Diemen’s Land",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "Western Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "breeds",
+   "words": "In South Australia it breeds annually at Gawler",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "never received this species from New South Wales",
+   "why": "the writer says he never got the bird from there; these words place no bird in that land",
+   "fact": "nd1"
+  },
+  {
+   "words": "at Gawler, on all the alluvial flats that abound in that district",
+   "why": "a district of South Australia; no area of the map’s set has its name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the rivers, heads of the bays, and inlets of the sea near Hobart Town",
+   "why": "waters near a town, to which the book says the bird came formerly; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

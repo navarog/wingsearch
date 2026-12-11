@@ -1,0 +1,26 @@
+{
+ "bird": "Phoenicurus fuliginosus",
+ "files": {
+  "sections/wikipedia/Plumbeous_water_redstart.html": {
+   "url": "https://en.wikipedia.org/wiki/Plumbeous_water_redstart",
+   "fetched": "2026-12-07T16:36:16Z",
+   "bytes": 178359,
+   "sha256": "d8cef6059ac708f73bcf5df54155161aeddf57696e25c7da4f7f140f6c78cb08",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075686.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075686.json",
+   "fetched": "2026-12-05T05:26:32Z",
+   "bytes": 131368,
+   "sha256": "415e3b90077858d24d0d3503898e4e7f28d233ad8954e2b563ceb7622014d3fb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075686.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075686",
+   "fetched": "2026-12-07T16:36:21Z",
+   "bytes": 470262,
+   "sha256": "1fb0c208278e30383bd1534f8dcf0944ecc3f15af4c2673364adc0726133f1b1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

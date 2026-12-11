@@ -1,0 +1,26 @@
+{
+ "bird": "Rhea americana",
+ "files": {
+  "sections/wikipedia/Greater_rhea.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_rhea",
+   "fetched": "2026-12-07T14:43:59Z",
+   "bytes": 348228,
+   "sha256": "c7bbc716f5a5f4c1c54e56efa465f2031e24d71a71f8b62ab58693b47784b85e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q192044.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q192044.json",
+   "fetched": "2026-12-05T05:32:07Z",
+   "bytes": 203489,
+   "sha256": "f811a4366bd7586b3e5c9bdeab162cbb62422313106480d3f7bfd1e5b29bc752",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q192044.html": {
+   "url": "https://www.wikidata.org/wiki/Q192044",
+   "fetched": "2026-12-07T14:44:04Z",
+   "bytes": 730248,
+   "sha256": "df3c4b7f3d6b3471079297d5ba0e202bb85b62e55381f03da673fdb305ae0de5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

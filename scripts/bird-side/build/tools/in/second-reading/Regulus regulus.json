@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "A very small cut-out of one line in small type; all letters, the hyphen, the brackets and the full stop can be read.",
+   "words": "The Gold-crest (Regulus regulus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Gold-crest is a common enough bird in Great Britain, and I have often seen it in a wild state, but certainly I never realized what a beautiful little creature it really was, until I had the opportunity of examining it in captivity."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Two long dashes without spaces, as in the words; curly apostrophe in being’s.",
+   "words": "Then again arose the thought of the incidence of its capture—in the middle of a big city in the darkness—and the remembrance of this tiny being’s migration; for, of course, it was proceeding south by night, when the fatal glare of the electric light at a great elevation lured it to its capture."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The year 1876 in old-style figures; the print has 'Baltic Sea', as the words have.",
+   "words": "Heligoland is an isolated rock standing out in the Baltic Sea, off the mouth of the Elbe, and in 1876 possessed but a single tree of any size, which was growing half-way down the staircase which connects the upland with the shore."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'daytime' as one word, 'shooting-ground' and 'Gold-crests' with hyphens, as in the words.",
+   "words": "In this tree, during the daytime, settled many little weary birds after their long journey across the sea, and as we went down each day to the shooting-ground on Sandy Island, several Gold-crests would be laid out for purchase by the small boys of the island, who shot them with catapults."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Truly wonderful little travellers, if only their migration to Heligoland is considered; but we know that on the east coast of England also, the Gold-crests arrive during the autumn in vast numbers, travelling across the North Sea to our shores."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "The year 1897 in old-style figures.",
+   "words": "I well remember a gentleman calling on me at the Natural History Museum in October 1897, bringing with him a small bird in a cage. It was a little Gold-crest (Regulus regulus), which had flown into the topmost car of"
+  },
+  "habits4-2": {
+   "same": true,
+   "note": "Curly apostrophe in Earl’s; '10 p.m.' with two full stops.",
+   "words": "the Gigantic Wheel at the Earl’s Court Exhibition on the preceding night, about 10 p.m."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "As it hopped backwards and forwards in its cage, it carried its brilliant orange crest in a manner not depicted in any drawing of the species with which I am acquainted, and, instead of displaying the crest as an ornament of the male sex, as most people imagine, the brilliant crown was overshadowed by the raised feathers on the sides of the head, and was by no means in evidence as one would have expected it to be."
+  }
+ }
+}

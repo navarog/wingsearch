@@ -1,0 +1,789 @@
+{
+ "bird": "Dicaeum hirundinaceum",
+ "slug": "mistletoebird",
+ "name": "Mistletoebird",
+ "sources": {
+  "wikipedia": "Mistletoebird",
+  "wikidata": "Q538383"
+ },
+ "why": [
+  "The article is about one thing above all: a small bird that lives on mistletoe berries and carries the plant’s seeds from tree to tree. So the lead is the mistletoe, with the shares of its food on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book of 1865 stands beside the article where its writer watched the bird himself: he could not find out whether it ate the berries at all, he heard its song from under the tree, and he found its nest and eggs. The map is the book’s: the Australian mainland."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that spreads mistletoe",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Mistletoe berries are its main food. The seeds pass through the bird, and so it spreads them.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A mistletoe gets its water and nutrients from the tree it is joined to.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mistletoe fruit, of feeding watched",
+        "stat": {
+         "id": "eat-mis",
+         "fig": "85",
+         "unit": "%",
+         "as": "85%",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Creatures the article calls arthropods",
+        "other": true,
+        "stat": {
+         "id": "eat-art",
+         "fig": "13",
+         "unit": "%",
+         "as": "13%",
+         "on": [
+          "wp:Feeding/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of the feeding that was watched. The small rest: other berries, insects and nectar."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A mistletoe seed is through the bird in 4 to 25 minutes.",
+      "on": [
+       "wp:Feeding_adaptations/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Sometimes it perches along a branch and leaves a string of seeds on it. They are stickier than other birds’ droppings, which helps them bond strongly with the branch.",
+      "on": [
+       "wp:Feeding_adaptations/p3/s2",
+       "wp:Feeding_adaptations/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book calls this bird the Swallow Dicæum. Its writer could not find out whether it came to a mistletoe-like plant for the “sweet and juicy berries”, and gave insects as its chief food.",
+      "on": [
+       "H:s",
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–10",
+        "unit": "cm",
+        "as": "9–10 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "w",
+        "fig": "7.5–11",
+        "unit": "g",
+        "as": "7.5–11 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has, for a grown bird:",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s chest is red, with a little more red under the tail. Above he is glossy blue-black, and a black stripe runs down the middle of his white belly.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is dark grey on top and light grey underneath. Her throat is white, and under her tail is a faint tinge of pinkish red.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its black bill measures just over a centimetre. It is thin, sharp at the tip and bent a little downward.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It mostly lives where eucalypts of any kind are the main trees, in forest and woodland, from the dry inland to the rain forests of the coast.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The 1865 book says it keeps almost wholly to the topmost branches of the loftiest trees, and is “extremely partial” to tall Casuarinas, above all those on the banks of creeks and rivers.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/elderberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A mistletoe fruit is about 12 mm long and 7 mm across: large for so tiny a bird. But its mouth opens wide, compared with its head and its whole body, so it can grasp the fruit and swallow it.",
+      "on": [
+       "wp:Feeding_adaptations/p2/s1",
+       "wp:Feeding_adaptations/p2/s2",
+       "wp:Feeding_adaptations/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its stomach is small and its gut short. The fruit is ground and digested as little as can be, and the seeds get through quickly. An insect-eater of about the same weight, the inland thornbill, has a longer small intestine.",
+      "on": [
+       "wp:Feeding_adaptations/p1/s1",
+       "wp:Feeding_adaptations/p1/s2",
+       "wp:Feeding_adaptations/p1/s8",
+       "wp:Feeding_adaptations/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "In one study, seeds needed 2.3 times as long to get through a spiny-cheeked honeyeater. Five months on, 43% more seedlings had come up from the mistletoebird’s seeds than from the honeyeater’s.",
+      "on": [
+       "wp:Feeding_adaptations/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its small intestine, mean length",
+        "stat": {
+         "id": "gut-m",
+         "fig": "55",
+         "unit": "mm",
+         "as": "55 mm",
+         "on": [
+          "wp:Feeding_adaptations/p1/s10"
+         ]
+        }
+       },
+       {
+        "label": "An inland thornbill’s, mean length",
+        "other": true,
+        "stat": {
+         "id": "gut-t",
+         "fig": "88",
+         "unit": "mm",
+         "as": "88 mm",
+         "on": [
+          "wp:Feeding_adaptations/p1/s10"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four white eggs",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–12",
+        "unit": "days",
+        "as": "between 10 and 12 days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and oval, 17 mm by 11 mm. The female sits on them; males have been recorded on the nest while she is away.",
+      "on": [
+       "wp:Breeding/p1/s11",
+       "wp:Breeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The 1865 book has the eggs dull white with very minute spots of brown, and “nine lines long by five and a half lines broad”.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest has the shape of a pear, with a slit in the side as the door. It hangs hidden among leaves, from a thin level branch or an outer twig. Spider webs, wool, plant down and spiders’ egg sacs usually go into it.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The 1865 book calls it a beautiful, purse-like nest, made of a white cotton-like stuff from the seed-vessels of many plants.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed the young, mainly the female.",
+      "on": [
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s13"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Chicks get arthropods first, then little by little the pulp of mistletoe berries. Once ready to leave the nest, at about two weeks, they get 80% of their food as pulp.",
+      "on": [
+       "wp:Breeding/p1/s14",
+       "wp:Breeding/p1/s15",
+       "wp:Breeding/p1/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is usually alone or in twos, occasionally in a small family group or a flock. It flies fast, and is usually seen flying, high in the treetops or over them.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s5",
+      "from": "a short, sharp, high-pitched",
+      "to": "mainly on the wing"
+     },
+     "lead_in": "Its most familiar call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Perched, it also sings. One song is a whistle, “wissweet wissweet”, given over and over.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "The 1865 book calls its song very animated and long, but uttered so inwardly that one almost has to stand beneath the bird’s tree to hear it.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "In courtship the male holds his body level and sways from one side to the other, fluttering his wings, flicking his tail and showing flashes of red.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "court1b",
+      "say": "A pair nests by itself and may bring up as many as 3 broods in a season. Breeding falls between August and April, usually when the mistletoe is in fruit.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice2",
+       "from": "all parts of the Australian continent",
+       "to": "all parts of the Australian continent"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "the Lower Namoi",
+       "to": "the Lower Namoi"
+      },
+      "why": "a single place in the interior of the country, where the writer found the bird breeding; the book’s words name no land with it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "either of the colonies",
+       "to": "either of the colonies"
+      },
+      "why": "the book’s words here do not say which colonies are meant"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, for the book’s words on the Australian continent. The Lower Namoi and the colonies, which the book also speaks of, are not drawn.",
+    "on": [
+     "voice2",
+     "nest2",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865 and shows the whole Australian mainland, the driest deserts too. Tasmania stays plain. The first line below has the bird missing from both. Indonesia’s Maluku Islands are not drawn: the book does not name them, and that line names only the eastern ones.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of Australia is its home, but not Tasmania and not the driest deserts. It also lives on Indonesia’s eastern Maluku Islands, in the Arafura Sea.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Tasmania has no mistletoes, though they are common on Australia’s mainland.",
+      "on": [
+       "wp:Habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is a wanderer. Its moves are generally short ones, and go with the fruiting of the mistletoe.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Too much mistletoe badly harms its host trees or kills them. So people tried to wipe out the bird, which they saw as spreading it.",
+      "on": [
+       "wp:Threats_and_human_interaction/p1/s5",
+       "wp:Threats_and_human_interaction/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "By his own claim, one Australian farmer of the 1930s destroyed more than 1,200 mistletoebirds in six years. People no longer actively go after the birds.",
+      "on": [
+       "wp:Threats_and_human_interaction/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It imitates other birds’ voices. The mulga parrot has been recorded, and more than 25 species of the group called passerines.",
+      "on": [
+       "wp:Other_characteristics/p1/s2",
+       "wp:Other_characteristics/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The bird cannot do without the mistletoe. The mistletoe could do without the bird.",
+      "on": [
+       "wp:Taxonomy_and_evolution/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Australia has had mistletoe for a long time. This bird is a newcomer from South-East Asia, thought to have begun settling Australia some two million years ago.",
+      "on": [
+       "wp:Taxonomy_and_evolution/p2/s4",
+       "wp:Taxonomy_and_evolution/p1/s5",
+       "wp:Taxonomy_and_evolution/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1865 a writer believed that by far most Australians did not know this “beautiful little bird”, though there was scarcely an estate in the colonies where it might not be found.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second word of its scientific name, hirundinaceum, comes from Hirundo, the swallow’s name. It points to the bird’s wings, long and pointed like a swallow’s.",
+      "on": [
+       "wp:Taxonomy_and_evolution/p4/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Another name for it is the mistletoe flowerpecker. Its family, the flowerpeckers, has 54 species.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_evolution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Three subspecies are recognised. They live in different places and differ in details of their feathers, mainly the males’.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "In winter it stays out of high country, because cold puts it into a torpid state.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "left out for length; “torpid” would need a plain word that the sentence does not give"
+  },
+  {
+   "say": "It is more likely to be found in old stands of big trees than in regrowth: larger trees are more likely to carry mistletoe.",
+   "on": [
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "left out for length; the lead and the Range say how the bird goes with the mistletoe"
+  },
+  {
+   "say": "Young birds resemble the female, with a bill that is orange-pink; grown birds are smaller in the north, where the females are also paler below.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "One study in the south of Australia had 217 kinds of tree-living birds nesting in mistletoe, this bird among them.",
+   "on": [
+    "wp:Habitat/p3/s4"
+   ],
+   "why": "it tells more of the plant than of the bird"
+  },
+  {
+   "say": "In winter 29% of its day goes to looking for food; in summer, 25%.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "one ruler more; the lead already shows the shares of its food"
+  },
+  {
+   "say": "To get enough protein, which matters most for breeding and moulting, it has to eat a great deal of the fruit.",
+   "on": [
+    "wp:Feeding/p1/s9",
+    "wp:Feeding/p1/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Only one other fruit-eater is known to be about as specialised: Pesquet’s parrot of New Guinea, with its strangler figs.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "a fourth fun fact, and half of it is about another bird"
+  },
+  {
+   "say": "Its gizzard has a mean length of 4.3 mm, an inland thornbill’s 13.5 mm.",
+   "on": [
+    "wp:Feeding_adaptations/p1/s9"
+   ],
+   "why": "the ruler of Food shows the small intestine of the two birds; a second pair would need “gizzard” told in plain words, which no sentence does"
+  },
+  {
+   "say": "The chicks keep to the nest some 15 days.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "Nesting has its four tiles; the line on the chicks’ food says “about two weeks”"
+  },
+  {
+   "say": "A grown male with a ring was caught again nine years later, near the place of ringing in southern Queensland.",
+   "on": [
+    "wp:Other_characteristics/p1/s1"
+   ],
+   "why": "one record by itself is no fun fact"
+  },
+  {
+   "say": "Four birds are known to take its nestlings, among them the pied currawong and the Australian raven, and several cuckoos lay in its nest.",
+   "on": [
+    "wp:Other_characteristics/p1/s4",
+    "wp:Other_characteristics/p1/s5"
+   ],
+   "why": "left out for length; Nesting and Behaviour are full"
+  },
+  {
+   "say": "Wikidata has a weight of 1.16 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it, and the item does not say what “birth” means for a bird (the egg, or the chick)"
+  },
+  {
+   "say": "The 1865 book has the male’s throat and breast scarlet, and his head and upper side black, glossed with steel-blue.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line on the male says the same colours; left out for length"
+  },
+  {
+   "say": "So small a bird is most difficult to detect among thick leaves, the 1865 book’s writer found; its song told him it was there more often than its movements did.",
+   "on": [
+    "voice1"
+   ],
+   "why": "left out for length; the book’s words on the song stand under Behaviour"
+  },
+  {
+   "say": "The 1865 book speaks of its quick darting flight, and says it pries, clings and creeps among the leaves less than the honey-eaters do.",
+   "on": [
+    "food3"
+   ],
+   "why": "left out for length; the article’s line on its flight says the same in fewer words"
+  },
+  {
+   "say": "The 1865 book’s writer had specimens from every place explored by then, so the bird appeared to him to range over all parts of the Australian continent. He found it breeding on the Lower Namoi: proof, he wrote, that it lives in the interior as well as between the ranges and the coast.",
+   "on": [
+    "voice2",
+    "nest2"
+   ],
+   "why": "the map’s legend already shows the book’s own words for the continent, and the line under it tells of the Lower Namoi; said once more it only made the part longer"
+  },
+  {
+   "say": "The 1865 book has the nest sometimes hung on a small branch of a Casuarina or an Acacia pendula.",
+   "on": [
+    "food4"
+   ],
+   "why": "left out for length; the article’s line names where the nest hangs"
+  },
+  {
+   "say": "Clearing too much forest upset the balance of mistletoe and its host trees: some areas got far too much mistletoe, others none at all. Forest that is still whole typically has fewer than 10 of the plants to the hectare; badly damaged eucalypt forest can have more than 100.",
+   "on": [
+    "wp:Threats_and_human_interaction/p1/s1",
+    "wp:Threats_and_human_interaction/p1/s2",
+    "wp:Threats_and_human_interaction/p1/s3",
+    "wp:Threats_and_human_interaction/p1/s4"
+   ],
+   "why": "about the plant and the forest, not the bird; Conservation keeps to what people did to the bird"
+  },
+  {
+   "say": "A study of genes found the red-capped flowerpecker to be its nearest relative; the pink-breasted flowerpecker used to be counted as one of its subspecies.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p3/s4",
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "left out for length; Its names keeps to the name itself, the family and the subspecies"
+  },
+  {
+   "say": "Perched, it usually sits upright; alarmed, it leans more level and sways.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Mistletoebird”, the revision of 20 June 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q538383, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 581–583: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "Food: the article has mistletoe fruit at 85% of the feeding that was watched; the 1865 book gives insects as the chief food, and its writer could not find out whether the bird ate the berries of the mistletoe-like plant at all. Both stand in the lead, each named. The passage of the book says “this misseltoe-like plant” and does not name the plant.",
+  "One sentence of the article gives arthropods 13% and counts insects among the small rest beside them. The row of the ruler is named with the article’s word, and the page does not say what arthropods are: no sentence does.",
+  "The eggs: the article calls them white, the 1865 book dull white with very minute brown spots. Both are shown. The article measures them in millimetres, the book in lines; the book’s measure stands in its own words, since the packet gives it as a quotation and no number.",
+  "The clutch: the article’s three or four is the figure. Wikidata’s 3.5 (P7725) is no whole number, by its look a mean, and is not shown.",
+  "Weights: the article has 7.5–11 g in its Description and roughly 7 g where it sets the bird beside the inland thornbill; Wikidata has 8.5 g for a grown bird, shown under the article’s span as Wikidata’s. Wikidata’s 1.16 g is marked a birth weight and is not shown.",
+  "Wikidata’s 11 days on the eggs cites the Handbook of the Birds of the World, a work this site links and never copies; it is not shown. The article’s 10 to 12 days is.",
+  "The map is the book’s alone (Gould, 1865): his words on all parts of the Australian continent fill the area “Australia (main part)”, the mainland without Tasmania. The set also has Australia whole, which holds Tasmania and far islands; the book speaks of the continent and names no island, so the smaller area was taken. A question for the builder: the guide names the main part for a book that names the far parts by themselves, and the whole land otherwise.",
+  "Tasmania: the article’s opening says the bird is missing there. With the mainland alone filled, Tasmania is plain already, and a place “not here” cannot stand (the generator takes one only out of a fill). The line under the map says it.",
+  "The Maluku Islands: the opening names only the eastern islands of that group, in the Arafura Sea. The set has the group as two provinces, Maluku and Maluku Utara, and no area for the eastern part; which of the two the part lies in, the sentence does not say. By the answer of 7 Dec 2026 on a part the set does not have, and the builder’s note on two clauses that meet, the narrower one was drawn: nothing is filled, and the line under the map says which part the sentence names. The other readings: the province Maluku alone by the clause “part”, or both provinces as for the Moluccas on the Blyth’s Hornbill’s map. A question for the builder.",
+  "The driest deserts, where the opening has the bird missing, are filled with the rest of the mainland: the set has no area for them. The line under the map says so.",
+  "Not drawn from the book: the Lower Namoi (no area of that name; the passage does not say what it is), the colonies (not named in the passage), and the interior of the country (a part told by where it lies; it has no entry of its own in the list of what is not drawn).",
+  "The old name: the book’s heading has the scientific name as today, in the spelling Dicæum, and the English name Swallow Dicæum. The lead says so where the page first rests on the book.",
+  "S3: no sentence of the article names a status, the IUCN or a list; nothing is added to the status tile.",
+  "The article says the pink-breasted flowerpecker was once counted as a subspecies, and does not say where that bird lives; the book names no land but Australia. So ruling C of 7 Dec 2026 decides nothing on this map.",
+  "The game card has a wingspan of 18 cm; no source in hand gives one, and the page says so under “Looked for, and not found”.",
+  "Length: 55 statements and 1,209 words on the face, above the 900 to 1,000 the guide names for a page with a map and rulers. Twenty further lines of facts were weighed and stand under candidates; a reader may rule that more should go.",
+  "The time a seed takes through the bird (4 to 25 minutes) stands in a line of the lead: the build has no unit word for minutes, so it cannot be a large figure. One line asks for the unit (requests).",
+  "“Arthropods” and “passerines” stand on the page as the article’s words (a row of the lead’s ruler, the chicks’ first food, the first fun fact); no source in hand says what either is, so the page calls the first “creatures” and the second a “group” and says no more."
+ ]
+}

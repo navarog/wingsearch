@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: SCARDAFELLA INCA. and LITTLE DOVE., each closed by a full stop.",
+   "words": "SCARDAFELLA INCA. LITTLE DOVE."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is printed THIS, a capital T followed by small capitals; taken as type style. The type is small in this cut-out; all letters and marks could be read.",
+   "words": "This pretty little dove is a native of Mexico, Guatemala, and other parts of Central America, but has lately been procured at Laredo, Texas, by Dr. H. B. Butcher, who sent many specimens to the Smithsonian Institution, and it is from some of these that my plate was drawn."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print goes on after 'Pigeon' with a comma and a bracketed name, beyond the words given and not compared.",
+   "words": "This species is a diminutive representative of the Wild Pigeon"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "I am happy to have been able to give the first figures of the S. Inca, from specimens obtained within our limits."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print itself has 'No accounts ... has been recorded', as the words do.",
+   "words": "No accounts of its economy or habits has been recorded by any of the naturalists who have obtained it in its native country."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The male has the head light gray, each feather edged with dark brown. Entire upper part, rufous brown, all the feathers edged with black."
+  },
+  "look3-1": {
+   "same": true,
+   "words": "Middle tail feathers like the back, the next three black, two following tipped with white, outer one white, black at the base. Bill, blackish brown. Feet, red."
+  },
+  "look4-1": {
+   "same": true,
+   "words": "Female like the male, wanting the red of the breast."
+  }
+ }
+}

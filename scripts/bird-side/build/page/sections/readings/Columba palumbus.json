@@ -1,0 +1,969 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Columba palumbus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wood pigeon has a call all its own: a droning coo of five syllables, usually given several times in a row.",
+   "key_sha256": "24bde1c78489418d8bf652c3b53a8703add1c143e9fd5e34b5513a8db6acc4d8",
+   "note": "\"monotonous five-syllable […] ... usually repeated several times\" carries the droning five-syllable coo, the call all its own, and the kept \"usually\".",
+   "rests_on": [
+    "wp:Calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the UK and Ireland the coo is traditionally remembered by a phrase that people hear in it: “Take two cows, Teddy”. Some say “Taffy” in place of “Teddy”.",
+   "key_sha256": "b0e46b4d11be58f3d2f6fe3bc038f91e9c8c91f42343e88e93534ba40c76ec87",
+   "note": "\"In Ireland and […]\"\" carries both phrases and the tradition.",
+   "rests_on": [
+    "wp:Calls/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other people make out quite different words in the same coo: “My toe bleeds, Betty”, for one, and also “I am a pigeon”.",
+   "key_sha256": "e3a5750293157a4deb6c94b3d79a583ddcf8919e72e347ac16dd021bba9425d0",
+   "note": "\"Other interpretations include […]\"\": the line names two of the three and leaves one out, which is allowed.",
+   "rests_on": [
+    "wp:Calls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How long: 38–44.5 cm",
+   "key_sha256": "2fd64357054921b84ec7a479e3f4df3c294cb547f61eb009ac93ff261539c0ad",
+   "note": "The sentence gives 38–44.5 cm as the bird's \"larger size\", not explicitly as its length, so the name \"How long\" is not plainly what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 300–615 g",
+   "key_sha256": "53872392c0858c16029ca6640066ba2cac7dc3bf0c98089c63434d6ddf9efc37",
+   "note": "\"weight 300–615 g\" matches the number, the unit and the span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 68–80 cm",
+   "key_sha256": "70faf44f5d4e74e2ec026b3e42fd2ea93d7932513e6af58c9a5eb5302347f694",
+   "note": "\"The wingspan can […]\" matches the figure and the name; it is the wingspan, not the wing chord.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a grey bird on the whole, with a pinkish breast. Its neck and its wing show white, and an adult has patches of green and white on the neck.",
+   "key_sha256": "cef02e9d5c46db9d72a1c16b5c6576c6e5460eca888d9317f2c208dd660a445b",
+   "note": "\"basically grey bird […]\" and \"Adult birds bear […]\" carry each part.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has no white at the sides of its neck at first. Small white patches come when it is around six months old, and they are fully formed at about 6–8 months.",
+   "key_sha256": "d03988dd2d7a5e7ce3d574a1d536d6691be839deb42460c9994340cc7028c565",
+   "note": "\"Juveniles lack the […]\", \"around six months old ... develop small white patches\" and \"fully formed when […]\" are kept with their hedges.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes woodland best and often perches in trees. In that it differs from the rock dove, a close relative.",
+   "key_sha256": "7c1af967ecaa18c2e588a853cd923635b00dfc14ac7516029128c0d4b26023b6",
+   "note": "\"closely related species […]\" carries the line; \"often\" renders \"commonly\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Great Britain it is a common sight in gardens and parks, and more and more often it turns up in cities and towns too.",
+   "key_sha256": "716386ad500ed2bac46e8fa2eca74cb64fec1980ed82f2518f9457f6611bd0df",
+   "note": "\"In Great Britain […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that by then it frequented every park in London, and nearly every square.",
+   "key_sha256": "cd65bacc720d88bb8f18a096f93d65e7eb00ebebdc8d66a2e4af2ca05afef14f",
+   "note": "The book says \"In London every park, and nearly every square, is now frequented by this species\" (Saunders, 1899). \"By then\" fairly renders \"now\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is plants: round, fleshy leaves that it takes in open fields, gardens or lawns. It is fond of seedlings and young shoots, and also eats grain, pine nuts and some fruits and berries.",
+   "key_sha256": "b940b67fb6b7994131536bdaef75576144bed7d4ad8137eb8b1a46142d3597f1",
+   "note": "The grounds say \"Most of its […]\" and that shoots and seedlings […]\". Dropping the plant families is an omission, and \"some\" keeps the sense of \"certain\".",
+   "rests_on": [
+    "wp:Biology/p3/s1",
+    "wp:Biology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Autumn adds figs and acorns, and winter the buds of bushes and trees. It will eat small worms, ants and larvae as well.",
+   "key_sha256": "a93f397ea18858bd02ad8897ecfa7ea607904572ae0dddf74579a66b7e23cf69",
+   "note": "The grounds say \"In the autumn […]\" and \"They will also […].\"",
+   "rests_on": [
+    "wp:Biology/p3/s3",
+    "wp:Biology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "foodbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names as its chief foods grain of all sorts, peas, young clover, the leaves and bulbs of turnips, beech-nuts, berries and the seeds of a good many plants.",
+   "key_sha256": "9e726c333ff70d430d3df8d40cd5e6fb5872c9438fb49bacfe636ad5a2b7b33a",
+   "note": "The line matches \"Grain of all sorts, peas, young clover, the leaves and bulbs of turnips, beech-nuts and berries, with seeds of a good many plants, form the chief articles of diet\" (Saunders, 1899).",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "2b4ea11361f4a2a5325fbd835b439f8e2d76bb04a89ae5c28e78af1879ed7d6d",
+   "note": "The sentence says \"laying two white […]\", which carries the figure of 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 17–19 days",
+   "key_sha256": "a36ac487fddf3269340ab6236aaaa8169f1252abc8c688f936843420a57481c4",
+   "note": "The sentence says \"The eggs hatch […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at which the young fly: usually 33–34 days",
+   "key_sha256": "faf8d5517bd78aaffc7c15d2e74497aef86d7f9455ab432df35c6d994c502dbb",
+   "note": "The sentence says \"The young usually […]\", and the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a tree, in a wood, a park or a garden. The nest is simple and made of sticks.",
+   "key_sha256": "c02ae05593f16f44ede07291fc3303f90b3925b776ec3e7218838956b34f880e",
+   "note": "The sentence says \"It breeds in […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest slightly built, of twigs laid cross-wise. It finds it in almost any kind of tree, frequently in thick ivy on cliffs and old walls, commonly in bushes or hedge-rows, and sometimes on an old home of other birds or of squirrels.",
+   "key_sha256": "00895f0ef60ecefcfaa7b495d3de18ca20b9226b209796c68f8c940d69301b47",
+   "note": "The line follows \"slightly built of twigs laid cross-wise, is placed in almost any kind of tree; frequently in thick ivy on cliffs and old walls, commonly in bushes or hedge-rows, and sometimes on former habitations of other birds or squirrels\" (Saunders, 1899). The hedges \"almost\", \"frequently\", \"commonly\" and \"sometimes\" are all kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs oval and pure glossy white. It says they are laid two or three days apart and sat on for about seventeen days, and that as a rule the male sits in the day-time.",
+   "key_sha256": "931ebda45b9324ae7b2a0a33adf45b0123b8376f2537a576a95b6c7c8de76da8",
+   "note": "The book says the eggs are \"oval and pure glossy white\" and \"laid at intervals of two or three days, and incubation lasts about seventeen; the male, as a rule, sitting in the day-time\" (Saunders, 1899). The line keeps \"about\" and \"as a rule\".",
+   "rests_on": [
+    "nest4",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parents feed their young on crop milk. This fluid, made in the crops of grown birds in the breeding season, is extremely rich, and on it the young quickly grow fat.",
+   "key_sha256": "3691762870a8580da6b992e4ba5577a2e11042ba7deb0a3791e48e213cfaa647",
+   "note": "Grounds: 'Young common wood […]' and 'an extremely rich […].'",
+   "rests_on": [
+    "wp:Biology/p3/s5",
+    "wp:Biology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are blind and helpless till about the ninth day. It has them fed at first on a curd-like food from the parents’ crops, and afterwards on food that the parents bring back up.",
+   "key_sha256": "e6a461e443a7d891c60a71a76b59619fd5a0db0173f71b61e8c5f66f6227b0f6",
+   "note": "Saunders 1899: 'blind and helpless till about the ninth day … fed at first with a curd-like secretion from the crops of their parents, and afterwards by regurgitated food.' The hedge 'about' is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is quick and regular, with a sharp flick of the wings now and then, as is typical of pigeons. A loud clatter marks its take-off.",
+   "key_sha256": "dcf6ebe659b3fa42a24ff7eb32e4844d355bb320113bee0219e6cc0e185f84af",
+   "note": "'fast and regular […]' and 'takes off with […]'. The line only uses plainer words.",
+   "rests_on": [
+    "wp:Biology/p1/s2",
+    "wp:Biology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its courtship display it spreads its tail, lowers its wings, swells its neck and walks along a level branch like that.",
+   "key_sha256": "f9859abbd14516bc69c70408f4dce4d6d926481c43c384d627933d27ae4c0df1",
+   "note": "'during its nuptial […].'",
+   "rests_on": [
+    "wp:Biology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes company. Outside the breeding season it often gathers in very large flocks.",
+   "key_sha256": "ec0665ac8333a129add96c8cb0c54fe2d4a07611812766d94556e150fb02ea59",
+   "note": "'gregarious, often forming […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Biology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "flock1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it keeps strictly to one mate. In summer it is generally seen in pairs; in cold weather it takes to living in flocks.",
+   "key_sha256": "cea74aae96a881c1ae54bf95ec4842701950c0db7bf03b4e9841da22d4a65418",
+   "note": "Saunders 1899: 'strictly monogamous, and in summer is generally seen in pairs, but in cold weather it becomes gregarious.'",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book has the bird only in its wooded districts, up to 65° or 66° north. The Faroe Islands are filled with it, though the book says the bird only wanders there occasionally. Northern Africa is filled whole. The Azores and Madeira, which seem to the book to mark the western limit, have no fill from the book: they lie in the Southern Europe that is filled for Wikipedia’s words. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "33794ec71029b96b24b690f98e7f05f82a8d7a5f5bc2f24f53486dfffda91587",
+   "note": "The grounds do not show that the Azores and Madeira lie in the filled 'Southern Europe'. The map's 'Named in the book, not drawn' list gives only the 65°–66° N latitude and the 60° E meridian, not the Azores, Madeira or the Faroes. So the claim that 'About this map' lists the places the book names that are not drawn says more than the grounds show.",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south and west of Europe it stays all year, and is widespread and often plentiful there. In the colder north and east of its range it is a migrant.",
+   "key_sha256": "6e292b14729cb39b0287a3f16c05d1d1d16559a84d05ab4d133a7a1b14583083",
+   "note": "'In the colder […]'. The bird is native to the […], so 'its range' fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it in summer over the wooded districts of Europe, up to 65° or 66° north. In winter, it says, the northern birds leave the colder regions and join those that stay all year in the central and southern districts and in Northern Africa.",
+   "key_sha256": "9aaaa663d3bf9869c1242a4d13ed8e4f2ef9911834dc6a64979a554b182b602c",
+   "note": "Saunders 1899: 'found in summer over the wooded districts of Europe up to lat. 65°–66° N.; but the northern birds migrate from the colder regions in winter, and join those which are resident in the central and southern districts as well as in Northern Africa.'",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says the nearer islands of the Azores and Madeira seem to mark the western limit. Eastward it could not trace the range with certainty beyond 60° east, a line that skirts the Ural Mountains and the Persian Gulf.",
+   "key_sha256": "cb8677d38a27fdbfd52daf2e008368808600ea19a3060040afcfc71ad937a86f",
+   "note": "Saunders 1899: 'The nearer islands of the Azores and Madeira seem to mark the western limit, while eastward the range cannot be traced with certainty beyond long. 60° E., a meridian which skirts the Ural Mountains and the Persian Gulf.'",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In May 2019 one wood pigeon was seen at La Romaine in Quebec, Canada. It is the only one known to have been recorded in the Americas.",
+   "key_sha256": "71b6f965a7b86442f016c590463480d50fc6de0d48c1adc1c00f3a7419783d00",
+   "note": "Matches \"In May 2019 […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be a pest on farms, for it attacks crops, cereals above all. In much of its range it is hunted a great deal, and millions are shot every year. The hunting does not appear to change its numbers in any major way.",
+   "key_sha256": "45e44f55b737b0ef2b70e02435ec96e5f93ea6d98cfe87c2eb189f4f19dff3da",
+   "note": "Rests on \"can be an […]\" and \"does not appear […]\". The hedges \"can\" and \"does not appear\" are kept.",
+   "rests_on": [
+    "wp:Hunting/p1/s1",
+    "wp:Hunting/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "surv1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study worked with ringed birds that were found again. By its count, 52 in every 100 young birds lived through their first year, and 61 in every 100 adults lived through any one year.",
+   "key_sha256": "b1a78cd66f3facc5aead6e0c09e96f89ca965f4051961b600e578072de58c286",
+   "note": "Matches \"ring-recovery data […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that gets through its first year typically lives only three years. The oldest on record reached 19 years plus 8.5 months; it was ringed and found again in Cambridgeshire.",
+   "key_sha256": "0c439b3226cc15673484be113371e97c9d2dd9086878907945e2752cc51060c9",
+   "note": "Matches \"For birds that […]\" and \"maximum recorded age […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a display flight the wood pigeon climbs, then glides down with its wings held stiff. As it comes down, its wings crack like a whip.",
+   "key_sha256": "5567d625c02b66fdd0d571db709ec9d3aab9f505f9f2a936d0eedc825931a70d",
+   "note": "Matches \"the bird climbs […]\".",
+   "rests_on": [
+    "wp:Biology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Virgil, a poet of ancient Rome, brings the wood pigeon into his Eclogues several times. In the first one, with the bird’s husky call in mind, he has hoarse wood pigeons moaning without end from tall elms.",
+   "key_sha256": "e7921f360db32a023ef0c7568eb0ae97e3de4ae22fb429f7b78667a00cb0cc96",
+   "note": "Rests on \"mentioned several times […]… Eclogue 1\" and \"hoarse wood […] / Make endless moan\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p2/s2",
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns a wood pigeon can become exceptionally tame, tamer even than the feral pigeons. It lets people it has learnt to trust come close, and stroke and pet it, and it takes this well.",
+   "key_sha256": "1679e36d86fabddfa872e44213e763f81e471a2fa66da1eae46b67779ca7c348",
+   "note": "Matches \"in urban areas […]\" and \"allow and respond […]\".",
+   "rests_on": [
+    "wp:Relation_to_humans/p1/s1",
+    "wp:Relation_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 and named it Columba palumbus. The name is still the one in use.",
+   "key_sha256": "3161db1bac90855205fde14735c5f3702ccc0cdab10215606cd673b709cae3ad",
+   "note": "Matches \"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin a wood pigeon was palumbes; palumbus is another form of that word.",
+   "key_sha256": "f9523e67165e2c87cf100f02d2f9f991ec4e3536244a8c2e543f4fa787c42ff6",
+   "note": "Matches \"palumbus is an […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Ring-Dove or Wood-Pigeon”. It says the name Ring-Dove comes from the white feathers on the adult’s neck, and that in the North the bird is known as the Cushat or Queest.",
+   "key_sha256": "7507b314a69d14c31e9b4510083f03836c1cb0c4218ab5d5021025e4599bdd30",
+   "note": "The grounds show an 1899 book (Saunders, An Illustrated Manual of British Birds) with the heading \"THE RING-DOVE OR WOOD-PIGEON\". The book says \"so called from the white feathers on the neck of the adult\" and \"in the North as the Cushat or Queest\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “berries” is an 1899 book’s; “grain”, “acorns” and “ants” are Wikipedia’s words.",
+   "key_sha256": "ab744aa613eef5356c31ad8140555ee9b35690e5b93458a2d2a7ead4a1fb6d39",
+   "note": "On the page \"berries\" is grounded in Saunders 1899 (\"beech-nuts and berries\"). \"grain\", \"acorns\" and \"ants\" are grounded in Wikipedia sentences (\"as well as grain\", \"figs and acorns\", \"eat ants\"). Wikipedia also has \"berries\", but the line only says whose word the page uses.",
+   "rests_on": [
+    "wp:Biology/p3/s2",
+    "food3",
+    "wp:Biology/p3/s3",
+    "wp:Biology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to lat. 65°–66° N.”, and the map does not draw it: a limit (“up to”): a line of latitude that tells how far north in Europe the book has the bird in summer, and the map’s set has no area for it.",
+   "key_sha256": "36cc7c0c64da377b321d9b57c27bf1e71ec28807f31d1223fa9fc058ea058bac",
+   "note": "\"is found in summer over the wooded districts of Europe up to lat. 65°–66° N.\" is a northern limit of latitude for summer in Europe, which no area of the map can hold.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “eastward the range cannot be traced with certainty beyond long. 60° E., a meridian which skirts the Ural Mountains and the Persian Gulf”, and the map does not draw it: a direction and a limit: the book names a line of longitude, a range of mountains and a gulf to say how far east the bird could be traced.",
+   "key_sha256": "cccc8aebd449556e4d9a8c11e7e16a35a2561616cb22a0d7a8ce0fb0a31217a6",
+   "note": "\"eastward the range cannot be traced with certainty beyond long. 60° E., a meridian which skirts the Ural Mountains and the Persian Gulf\" is a direction and a limit, given by a meridian, a range of mountains and a gulf.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe and Northern Africa are filled from a book of 1899; Southern Europe and Western Europe are marked “All year” for words of Wikipedia’s. As the map has it, Southern Europe takes in the Canary Islands, which no source names, with Madeira and the Azores. Great Britain and Ireland are not part of the map’s Western Europe: they keep the fill of Europe. Northern Africa is filled as far south as Sudan. Canada, where the last line below tells of a single bird, is not filled.",
+   "key_sha256": "cf24723fba40167f0cf716d3205215b0724d16df74c970d452225caf0ec85ed6",
+   "note": "The fills match the map line (\"Lives: Europe. All year: Northern Africa, Southern Europe, Western Europe\"), and Canada is not filled. But nothing in these grounds shows that the map's Southern Europe takes in the Canary Islands, Madeira and the Azores, or that Great Britain and Ireland lie outside its Western Europe. Those claims are not carried.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “is found in summer over the wooded districts of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "09abae98cad1a2fc11799cd80047566ad4417b628f1c011b399bbeaa8184e845",
+   "note": "The area as given holds the Faroe Islands, which the book sets apart: \"The Ring-Dove occasionally wanders to the Færoes\" makes it only a straggler there. Filling all of Europe under \"Lives\" therefore fills a land the book's words exclude.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “All year”, for these words of the book: “resident in the central and southern districts as well as in Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "945a28fbe1d42f402a661896b698c7f1fd5b21ffae8aac40ab0f68b494916983",
+   "note": "\"resident in ... Northern Africa\" names the area and says the bird stays there, which fits \"All year\". The book likely means only part of the area (e.g. not all of Sudan), which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Southern Europe” and “Western Europe” are filled and listed under “All year”, for these words of Wikipedia’s: “southern and western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cc7009806958851b5ae97a0e5adc7eb380fccccbab971c013c3b92406916384f",
+   "note": "\"in southern and […]\": \"resident\" carries \"All year\" for both areas. The \"often\" hedges only how abundant it is.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call, written out in letters",
+   "key_sha256": "575d370d3eae9866b4df8b4218ecc7a2c5e38fd01e4c6b34ab331e6ef1bdd969",
+   "note": "It stands over \"oooh, oooh, ooh […]\", which Wikipedia gives as the call phrase.",
+   "rests_on": [
+    "wp:Calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The five-syllable coo",
+   "key_sha256": "4c3f39e9996725d1627ad17345898a2fa07cd16e11e98e59818dfe2a5f58d07e",
+   "note": "\"a monotonous five […]\" carries the title over this part on the call and its mnemonics.",
+   "rests_on": [
+    "wp:Calls/p1/s1",
+    "voice2",
+    "wp:Calls/p1/s1",
+    "wp:Calls/p1/s2",
+    "wp:Calls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "98c7939362a67b2c0b41b25f4bf07dceaa6e512421a36e44704b69c9afe79485",
+   "note": "It stands over \"from 17–26 ozs.\", which is from Saunders, An Illustrated Manual of British Birds, 1899, so a book of 1899 is correct.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its length",
+   "key_sha256": "e31cd81259c7d7d4b7249cde350023d26599f768beac7f47748b6e938f389c68",
+   "note": "The sentence gives 38–44.5 cm as the bird's 'larger size' and never says it is a length; reading it as body length is likely but not stated.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f22518685c928e6e9cc2e44d4574626a7dd505da5785cc87bbcf85f38e632504",
+   "note": "'The wingspan can […]' carries 'Its wings, spread'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4456c5eda7967be66dc2c12391438290fe1469be65fe18b78f217358a089600a",
+   "note": "Under the title stand size (38–44.5 cm), weight (300–615 g; 17–26 ozs.), wingspan, and plumage: grey with a pinkish breast, white and green neck patches, and the juvenile's missing neck patches. These are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "look1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "82b2a31322a76cf05935310a7ad4589631c55d1741e37a84fab516f0a286586c",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 480, which is a book of 1899.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "'The game card: nest: platform.' is what the label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "8afde7eb6789d6f84a770180020cb7c59fa652f582562bf66f41de3ec3840724",
+   "note": "Under the title stand the IUCN status 'least concern', the hunting and pest lines (conservation), and the survival rates and the 'typical lifespan … maximum recorded age 19 years and […]' (life span).",
+   "rests_on": [
+    "wd:P141",
+    "wp:Hunting/p1/s1",
+    "wp:Hunting/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How big: 38–44.5 cm",
+   "key_sha256": "64aafb892993a622e93bf8690aa79aa8c3a550da3c19f0efc8b743cc0c0b6436",
+   "note": "The sentence gives the bird's \"larger size at […]\". The number, unit and span match, and \"How big\" names it as size, as the sentence does.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Europe is filled whole, the Faroe Islands with it, and the lines under the map name them. That is more land than the book means",
+   "key_sha256": "b7f35fcf30f781c9e252357f4b6f54579ccf766141688a8869482091b8b79d9e",
+   "note": "The book names \"Europe\" and separately says the bird \"occasionally wanders to the Færoes\". The line reports the 7 Dec 2026 ruling and admits this fills more land than the book means.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book has the bird only in its wooded districts, up to 65° or 66° north. The Faroe Islands are filled with it, though the book says the bird only wanders there occasionally. Northern Africa is filled whole. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "d970f5bcad0d32cc93dc259a96da690df2708679fb359b0dc565d1f709c2b8af",
+   "note": "The book has the bird \"over the wooded districts of Europe up to lat. 65°–66° N.\", \"occasionally wanders to the Færoes\" and is \"resident … in Northern Africa\". The map lists the latitude limit, the Azores/Madeira limit and the 60° E line as named but not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “The nearer islands of the Azores and Madeira seem to mark the western limit”, and the map does not draw it: the book names the islands only as what seems to mark the western limit of the range, and a limit is not filled.",
+   "key_sha256": "473401dfc20a169e1b8f47cf8686af2152c8ff6e9ed5b4934632a3b35b830907",
+   "note": "The book says \"The nearer islands of the Azores and Madeira seem to mark the western limit\". That is a limit, and the note keeps the hedge \"seem\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899. Europe is filled whole as “Lives”, also north of the book’s line at 65° or 66° north, and with the Faroe Islands, where the book has the bird only as an occasional wanderer. The south and west of Europe, where the first line below has the bird all year, are not marked apart. The Azores and Madeira are not filled: the book names them only as what seems to mark the western limit. Canada, where the last line below tells of a single bird, is not filled.",
+   "key_sha256": "48a88c8948bb40120d341b21cfd54830c7fe428773aae688a000926650cc452d",
+   "note": "The map fills \"Lives: Europe\" from a book of 1899, and the book says the bird \"occasionally wanders to the Færoes\". The Wikipedia line gives \"southern and western Europe … resident\", and the Canada line tells of \"a single wood pigeon … La Romaine, Quebec\". None of these is filled or marked apart, so the note matches the map's listing.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “is found in summer over the wooded districts of Europe”. The legend’s word rests on: The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Europe is filled whole, the Faroe Islands with it, and the lines under the map name them. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "79f59fd9480d1dc0b493ab3a23dcabea354c08756dc566ac09af02bd2365b2a2",
+   "note": "The book says the bird \"is found in summer over the wooded districts of Europe\", which carries \"Lives\" for Europe; the book means only part of the area, which the rule allows. The Faroe Islands, where the bird only \"occasionally wanders\", are filled by the named ruling of 7 Dec 2026, and I judged that by the ruling.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its size",
+   "key_sha256": "81efe5e103b6483ebe225523a00edb59f3c9a3c1afb671fbc76979d95b3e1e3b",
+   "note": "\"Its size\" stands over 38–44.5 cm, which the sentence calls \"its larger size […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its length in an 1899 book",
+   "key_sha256": "b50258e34d18dbf8459f3bc3441bd60604c017ab3dbed5337e465602ac095220",
+   "note": "The 1899 book says \"Length 17 in.\", which is 43.2 cm. The book is shown as of 1899, and the figure is a length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3525ada93e7b72bf63932095ec92484e2a82cf86d6ab553269e49c2fbf5b7897",
+   "note": "The part holds the size (38–44.5 cm), the weights, the wingspan (68–80 cm), the 1899 length, and plumage lines on the grey body, the white neck and wing marks, and the juvenile neck patches. \"Size and look\" claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p1/s3",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "look1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. Europe is one area of the map’s set and is filled whole, the Faroe Islands with it; the lines under the map name them. That is more land than the book means",
+   "key_sha256": "96ae4aab2c04ebf0834189ebee963a3d945ed308ed746c04ea18a4052e9997fe",
+   "note": "The book says \"occasionally wanders to the Færoes\" and \"is found in summer over the wooded districts of Europe\". The line rightly says the Faroes are set apart as a place of occasional wandering, and that filling Europe whole takes in more land than the book means.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “is found in summer over the wooded districts of Europe”. The legend’s word rests on: The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. Europe is one area of the map’s set and is filled whole, the Faroe Islands with it; the lines under the map name them. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "842b9097c9dfc9303aca342a8e6fdcf8f3703a4ba8be8d475ec67f7c46fce1fb",
+   "note": "\"Is found in summer over the wooded districts of Europe\" does carry \"Lives\" for Europe. But the book sets the Faroe Islands apart (\"occasionally wanders to the Færoes\", a straggler), and the area as filled holds them, so it covers a land the book sets apart.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. On this page a continent that a book names is filled as one area, whole: the Faroe Islands lie in it and are coloured with it, and the lines under the map name them. That is more land than the book means",
+   "key_sha256": "cf745ed9409674437c8bf80a63a8a0a0d26c85474c1fac93c14651b88181191b",
+   "note": "The book says \"occasionally wanders to the Færoes\" and \"is found in summer over the wooded districts of Europe\", so it names Europe and treats the Faroes apart, as a place of wandering only. The line rightly says that filling Europe whole, Faroes included, is more land than the book means.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba palumbus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “is found in summer over the wooded districts of Europe”. The legend’s word rests on: The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. On this page a continent that a book names is filled as one area, whole: the Faroe Islands lie in it and are coloured with it, and the lines under the map name them. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ece2f013c9b1a94b487579f5b02ac32a1794136db793f420068ea9c8e9ae31d",
+   "note": "The area as given holds the Faroe Islands, which the book sets apart (\"occasionally wanders to the Færoes\"). The rule makes a fill false when the area holds a land the book sets apart, and the page's own rule does not fill a place where the bird is only a straggler. The book's \"up to lat. 65°–66° N.\" also leaves it unclear that lands such as Iceland are covered.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is named for its call, which sounds like a cat’s. That mew is its signature sound.",
+   "key_sha256": "48733e4d5b924425bd8954f29adf1668589b54c580806fc748d449b4bab15d30",
+   "note": "The grounds say it is 'named for […]' and, separately, that it makes 'signature mew sounds' when responding to predators. They never say the cat-like call is that mew, so 'That mew' joins two sentences the grounds keep apart.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Predation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a mimic too: it imitates other birds’ songs, those of tree frogs, even the sounds of machines.",
+   "key_sha256": "8f034c98327882803990b32b09441434520e3b914c0d19c06751a86bbe2dc81d",
+   "note": "Matches 'mimics the songs […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When alarmed, it gives a call like a male mallard’s quiet ones.",
+   "key_sha256": "e7d0d316fcc4c2ad991382d7f665c57d756ed3d2f7b9c261ecb23c987bc6d1d5",
+   "note": "Matches 'The alarm call […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the name it bears has helped bring it “into some degree of contempt”.",
+   "key_sha256": "ff1cf223e9708f87b21259dd2e928393fbafc1d96863db41d60ada81110c6fc0",
+   "note": "The ground is Audubon's Birds of America, vol. 2, 1840–44: the name 'has also served to bring it into some degree of contempt'. The line drops 'with persons not the best judges', which is an allowed omission, and keeps the hedge 'some degree'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length: 20.5–24 cm",
+   "key_sha256": "e2618c4846ed56d4657bd029286871afa94b743cd34ddd84000ffe09fda4f4f6",
+   "note": "Matches 'They range in […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, spread: 22–30 cm",
+   "key_sha256": "ea25b044fe10cc3df61a12a37f18ebba3b08a792276bd95ac4ce8277a39547a6",
+   "note": "Matches 'span 22 to […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of an adult: 23.2–56.5 g",
+   "key_sha256": "66fd614d81ed5df707cc165bda71b36e18e919b02627b1110f5cde7e9413c4a9",
+   "note": "Matches 'Adults weigh from […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "w-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, on average: 35–40 g",
+   "key_sha256": "e834598e62fb6ed7a7d433e0f6a48f17bf57a035503549a5052f42f1ec36f2b1",
+   "note": "Matches 'with an average […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a plain lead gray nearly all over. The top of its head is darker, and the feathers under its tail are rust-coloured.",
+   "key_sha256": "ae62d8b5932692af46a35a8869d3beb0c4fa477a9359149c10d217ca59d6bdee",
+   "note": "Matches 'plain lead gray […]' and 'The undertail coverts […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same; usually the only clue is how they behave in the breeding season.",
+   "key_sha256": "75de80818457633bcf9bc4ace0b739b85333325dda922b923722b88416f96cbe",
+   "note": "Matches 'cannot be distinguished […]', with the hedge 'usually' kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers dense plant growth, above all where there are thorny plants. Scrub, wood edges, overgrown farmland and orchards people have given up are generally among its favourite places.",
+   "key_sha256": "a2eb2a3d8a852d1e4c66c4477afa8a38405ba584234230205b9fcf2e5419f359",
+   "note": "The line keeps 'prefer', 'especially if thorny […]' and 'generally among the […]' for scrublands, woodland edges […].",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to avoid dense woods without a break, and it does not live in coniferous pine woodland.",
+   "key_sha256": "7716177fd29d0368e1722ed1fd30c8f3c7bba861650594096e909889aedfc4ae",
+   "note": "The line matches 'tends to avoid […]', and the hedge 'tends to' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in cities, suburbs and the countryside, and in winter it seems to keep company with people even more.",
+   "key_sha256": "6ee78ee1ba9a93536c4057a38dd928e517d3f42ef4545010587a5959462177df",
+   "note": "The line matches 'also found in […]' and 'In the winter […]', and the hedge 'seem' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "fruit",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit and berries in its diet: about 50%",
+   "key_sha256": "aeb31ee098330c586c04fe422bce0c647447ce2d5a722c51e27beac4c5cb66a0",
+   "note": "The ground says 'approximately 50% of […]'; 'about' keeps the hedge and the name of the figure is right.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore: arthropods and berries are what it mainly eats.",
+   "key_sha256": "3f39ac9fac71a9b09f5e203de5ba8cbc3bea4ee70bd1d9cbb0e33c3317d716cb",
+   "note": "The line matches 'Gray catbirds are […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moths, caterpillars, grasshoppers, beetles and ants make up most of its food in summer.",
+   "key_sha256": "a7881cc15565c1a5dec4635f3b47d4bce29582f48a55bb9db608a459bd019b33",
+   "note": "'In summer, gray […]' carries 'make up most of its food in summer'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a bulky cup, set in a tree or shrub not far above the ground.",
+   "key_sha256": "cd5a5af35378cc29755eba82fe8225c5431280958e9a29d0bad62ee06789153d",
+   "note": "The line matches 'a bulky cup […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls the nest large, built of dry twigs and briars and lined with black fibrous roots.",
+   "key_sha256": "ff8c4f9b2a24e8166989ea1e1d0746620d96b969dd19c2861d796ae310dfac64",
+   "note": "Audubon's The Birds of America, vol. 2, 1840–44 is a book of that span, and it says the nest is 'large, composed externally of dry twigs and briars ... lined with black fibrous roots'; the line only leaves things out.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are a light blue.",
+   "key_sha256": "94968a575618dc9a851bdeb17e52fbcb253061a4a3a4f33ae418a24462a10024",
+   "note": "The ground says 'Eggs are light […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives “from four to six” eggs, “of a plain glossy greenish-blue, without spots”.",
+   "key_sha256": "9b4925542115c8004048821ea7cc2ad65057ae73f70289cc6aa38bd00a76a139",
+   "note": "The Audubon book of 1840–44 says 'The eggs are from four to six, of a plain glossy greenish-blue, without spots', and the line quotes it exactly.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings most of its phrases only once. A brown thrasher usually sings each twice, a northern mockingbird three to four times.",
+   "key_sha256": "908ee31bb8601bb7ae9558e3c8bcb98fdf4264ef3a6b47aa671c245702dcee1f",
+   "note": "The ground says 'the mockingbird repeats […]'. The hedges 'usually' and 'most' are kept.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many songbirds sing from a perch in plain view. A catbird often sings from within a small tree or bush, hidden by the leaves.",
+   "key_sha256": "4a71a88af06c1a7a042648532be875dc99af10d3a088a1ff5dd55a01074df9aa",
+   "note": "The ground says 'many songbirds that […]', while the catbird 'often […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 hears in its song “many of the gentler trills and sweeter modulations of our various woodland choristers”.",
+   "key_sha256": "93539e0cd06f218b2ba944c54c65b4fa9cdf43be2bd578ceb9e69458a982b75e",
+   "note": "The quotation matches the book's words exactly, and the ground shows Audubon's Birds of America, vol. 2, 1840–44.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It meets predators aggressively: it flashes its wings and tail at them and mews, and is even known to attack and peck one that gets too near its nest.",
+   "key_sha256": "0bd772545e9d55979a5f8c4e20ade78e1c6d8750c0c38515015d1a12a8c3bbab",
+   "note": "The grounds say the birds 'respond to them […]' and are 'known to even […]'.",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s2",
+    "wp:Predation_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida is filled whole, as a winter land, though the book speaks only of the southern portions of East Florida. Louisiana is filled, though the bird was very rarely seen there.",
+   "key_sha256": "4b42d66dbccf0094df9fa50bcf0ae892740fa635f0c38c56ded5d73c9a812bd5",
+   "note": "The map fills Florida under Winters while the book says only 'southern portions of East Florida'. It fills Louisiana under Lives on the words 'very rarely seen in the State of Louisiana'. The line reports both facts correctly.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of North America’s temperate part east of the Rockies is its home. For the winter it migrates to the Caribbean, Central America, Mexico and the south-east of the United States.",
+   "key_sha256": "1ab8b4475d8a7e09ce2744eb2a3a26fcd7b3dac01451ceb81b64cc07c43d9e6a",
+   "note": "The ground says 'Native to most […]' and that they 'migrate to the […]'. The line keeps 'most'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1840–44 found some wintering in the south of East Florida. He saw none east of the middle of Massachusetts, and calls the bird unknown in Maine and “the British provinces”.",
+   "key_sha256": "37eafc2e65cfccf1cc538f10cfa6202101f77ee7c111e6f08f8bd6b2b7a39dc1",
+   "note": "The book says 'Some individuals ... spend the winter in the southern portions of East Florida' and gives the bird 'to the middle portions of Massachusetts, beyond which, proceeding eastward, I saw none'. It says the bird is 'unknown in the State of Maine, as well as in the British provinces', and its year is shown as 1840–44.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Widespread and plentiful in general, it often seems scarcer than it is, because it keeps hidden. Its range and its numbers are large.",
+   "key_sha256": "fef7230d52d4eec6404adc8dc5700d4959bfa9e16a5b189fd979ca6a526585f3",
+   "note": "The grounds say 'widespread and generally […]' and give 'its large range […]'.",
+   "rests_on": [
+    "wp:Predation_and_threats/p2/s1",
+    "wp:Predation_and_threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Bermuda it was once very common. In recent years forest loss and introduced species that rob its nests have greatly reduced its numbers there.",
+   "key_sha256": "33f7a61cabe9f334dec70aaec957d31165805f32c74c64a9fc7144d9f0e93c60",
+   "note": "The ground says the birds 'were once very […]'. 'Rob its nests' is a plain wording of nest predation.",
+   "rests_on": [
+    "wp:Predation_and_threats/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "United States law gives this bird special protection, through its 1918 Migratory Bird Treaty Act.",
+   "key_sha256": "8a88464372f6f5f2749551122339d790bce0cd0d10c6baedb6d8c04f5793052d",
+   "note": "The ground says 'In the United […]'.",
+   "rests_on": [
+    "wp:Predation_and_threats/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can produce two sounds at once, because its songbird syrinx is well developed.",
+   "key_sha256": "d7e1e14eb76fd81b8c7a8503fb0fc6f8df831f2e2230b7fbf5fee1e02c24ace4",
+   "note": "The ground says \"Because of its […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to peck at more fruit than it manages to eat.",
+   "key_sha256": "8107fd6363437703626b3aee9852c2c4813e7c81b45b2206758743aef278317c",
+   "note": "The ground says \"They tend to […]\". The line keeps the hedge \"tends to\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says that in early spring it rids fruit trees of thousands of larvae and insects, which in one day would destroy far more fruit than it eats in a whole season.",
+   "key_sha256": "39b46031ac902738da044d94261ddc2b93eba97f27828ea7236c3b5f0f8454f5",
+   "note": "Audubon 1840–44 says that \"in early spring\" it \"cleanses his fruit-trees of thousands of larvæ and insects, which, in a single day, would destroy... far more of his fruit than the Cat-bird would eat in a whole season\". Leaving out \"while yet in the bud\" is no fault.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs that a brown-headed cowbird, a brood parasite, lays in its nest it will destroy by pecking them.",
+   "key_sha256": "7fa07903d4547d1b3ebeb1a86121589d8f10fb3ab063495bf206efb15f0d8052",
+   "note": "The ground says \"will destroy eggs […]\".",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the one bird in the genus Dumetella. That name is built on dūmus, a Latin word for “thorny thicket”, and means roughly “small thornbush-dweller”.",
+   "key_sha256": "d91f3ec42735fe083ff30fabf23cb359b90c6862d411dc33dbbf923c8f4e3e9f",
+   "note": "The grounds say \"only member of […]\" and \"based upon the […]')... approximately 'small thornbush-dweller'\". The line keeps the hedge as \"roughly\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it first, in 1766, as Muscicapa carolinensis. People then widely believed it was an Old World flycatcher of some sort.",
+   "key_sha256": "d99f6341bd69aa100753a121e5a17bd94928bc778feaed25dad2ed8e163a03e7",
+   "note": "The grounds say \"first described by […]\" and that the name Muscicapa carolinensis […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot called it felivox, “cat voice”: a name made from two Latin words, vox (“voice”) and felis (“cat”).",
+   "key_sha256": "d046ff4aa14172d27e53e7d3f8eea4f2941bbb3158d15845688deb9e62460a91",
+   "note": "The grounds speak of \"Louis Pierre Vieillot's […]\", meaning \"cat voice\", \"a […]')\".",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “Cat-bird” and names the bird Orpheus carolinensis.",
+   "key_sha256": "4c5e2144f4841314b5dae399590787cb3ad62c3fc9a8c33964371e2b2bc47798",
+   "note": "Audubon 1840–44, p. 195, has the heading \"CAT-BIRD. Orpheus carolinensis, Linn.\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the greater number retire beyond the limits of the United States”, and the map does not draw it: the book says here that most of the birds leave this land for the winter, and names no land they go to.",
+   "key_sha256": "86ffa182ab580d4e6ccebd57456e970bc9d09c062721cf0869328ccf7736bb44",
+   "note": "The book says some \"spend the winter in the southern portions of East Florida\" but \"the greater number retire beyond the limits of the United States about the middle of October\". That is a leaving for the winter, and no land of arrival is named.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the whole of the western country, and are plentifully dispersed from Virginia to the middle portions of Massachusetts”, and the map does not draw it: “the western country” is a region and names no single land; “from Virginia to the middle portions of Massachusetts” gives the two ends of a stretch: limits, with no land named between them.",
+   "key_sha256": "cacad9ebca19b39e3bdcf995a1ed2585f8286a8e897077eb0da4b9146eb4eb92",
+   "note": "\"the whole of the western country\" is a vague region. \"from Virginia to the middle portions of Massachusetts\" gives only the two ends of a stretch, so as limits these words do not carry a fill.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “unknown in the State of Maine, as well as in the British provinces”, and the map does not draw it: the book says the bird is missing from these lands: “unknown”.",
+   "key_sha256": "bfab6488d03b8bfa7f81b5316dbf5f413661f7c15430fac00fea7b7d71c3d40b",
+   "note": "The book says \"They are in fact unknown in the State of Maine, as well as in the British provinces\", and the map lists these words as named but not drawn.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The states in the legend are filled from a book of 1840–44. Sentences of Wikipedia’s fill Canada, whole, for North America’s temperate part east of the Rockies, and Mexico, Central America, the Caribbean and Bermuda. The rest of the United States is not filled: the article names no state of it, and a fill of the whole land would cover the book’s states. Virginia and Massachusetts are not filled: the book names them as the ends of a stretch. Maine is not filled: the book calls the bird unknown there. The book’s “western country” is not drawn: it names no land.",
+   "key_sha256": "306f3307a39ea998a57b75d6206ec3fe74197a7ada25562a210d81dc1f48c55c",
+   "note": "The note describes the map's fills, but it presents Canada as filled whole from \"most of temperate […]\". That sentence never names Canada, and the book calls the bird \"unknown … in the British provinces\". It also says the legend's states come from the book without noting that Louisiana is filled from \"very rarely seen\".",
+   "rests_on": [
+    "range1",
+    "food1",
+    "voice1",
+    "range2",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “spend the winter in the southern portions of East Florida”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "60a98e981285c916a9ba7f32beeda789934f4af9dbdfcbf499225b6b7ee07bd5",
+   "note": "\"Some individuals of this species spend the winter in the southern portions of East Florida\": East Florida is an older name for part of Florida, and the bird spends the winter there. The book means only the south of it, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “pass in abundance through Georgia and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9d013f2511016a1ecce33796f313ef203d25b76f278e279c6a8409cd931947fe",
+   "note": "\"They pass in abundance through Georgia\": the book says the bird is found there, in passage in September.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “pass in abundance through Georgia and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f3bdef68c54fffac9df53eabf5cc92a6ec0bc1ee9fcf89e9d83c28f5aa2328f",
+   "note": "\"pass in abundance through Georgia and the Carolinas\": \"the Carolinas\" names North Carolina, and the bird is found there in passage.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “pass in abundance through Georgia and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ed0788c3f0e08c6d8c73797322966bb039bf5e8364544e2c2b4de2bb6450f6d",
+   "note": "\"pass in abundance through Georgia and the Carolinas\": \"the Carolinas\" names South Carolina, and the bird is found there in passage.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pennsylvania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Pennsylvania is particularly favoured by them”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a241175390e09b5fecaf7e2556e002c403587e4a89cc3d60cc7e66a76edad05e",
+   "note": "\"Pennsylvania is particularly favoured by them\": the book says the bird is found there, and commonly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very rarely seen in the State of Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f6ab3639c9f39f973d358d5637043f0eeff915954bbc7558b39ec4a901e9549",
+   "note": "\"They are very rarely seen in the State of Louisiana, nor have I known any to breed\": the bird is only a rarity there, which the page's own rule leaves unfilled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “temperate North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6de5c320db670687034de2d71bef2ae2c481131e1df595ff613a7d6a138511db",
+   "note": "\"Native to most […]\" names a region, not Canada. The sentence does not say the bird lives in Canada, still less in the whole of it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Mexico” and “Central America” are filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico, Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a93408bbf165cc2c7bd72d6ead9b39d9b828827e004d4cd91b844d53d533e34d",
+   "note": "\"gray catbirds migrate […]\": the sentence names both lands as winter places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3a4859f9e9f13b15b7dded5202751a86ea9df6ec24b0ed783409a4b3bd2e5283",
+   "note": "The sentence says gray catbirds \"migrate […] Caribbean in winter\", with no hedge. That carries a fill under Winters.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bermuda” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bermuda”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2ba5e758bb61be28fd5c4390f60ce7390e6a11b6a99e719f34b52443fb17c534",
+   "note": "\"In Bermuda, its […]\" names Bermuda as a place where the bird lives, without a hedge. That carries Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ade47834f9c0c07f73680eeeea3b87e5c2f3efe5085b6fc1fd1b01c903b04bdd",
+   "note": "\"It is not […]\" states no Red List status other than least concern and gives no year.",
+   "rests_on": [
+    "wp:Predation_and_threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that mews",
+   "key_sha256": "58532d3bd827a09d159e83beb437c8fae1e8c2cb04f6666dceefb4e5726dee58",
+   "note": "The grounds say it is \"named for […]\" and makes \"signature mew sounds\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Predation_and_threats/p1/s2",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s4",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a90b5432584e1739e5bb052352849c83e466c61d29ba027b3013becc4440d56c",
+   "note": "The part holds the length, wingspan, weight, colouring (\"plain lead gray […]\") and the likeness of male and female. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "dde8c767fa089e462616d17fee065bb003358b5963d4a9a14cfaf580333ce7dc",
+   "note": "\"clutch size ranges […]\" is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its name comes from its call, which is like a cat’s. Its signature sound is a mew.",
+   "key_sha256": "c3d41f2469cfed9e811017c03fc9b9c4c6b02371a320289694f073a8568d3517",
+   "note": "\"named for its […]\" carries the first sentence. \"their signature mew sounds\" carries the second; the source says it of the bird's response to predators, and the line plainly leaves that out.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Predation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida is filled whole, as a winter land, though the book speaks only of the southern portions of East Florida. Louisiana, where the book has the bird very rarely seen, is not drawn.",
+   "key_sha256": "302b1e81de6313b9ea152aac0691ed133270a4f53438bfbc7bad147c7160b489",
+   "note": "The legend fills Florida as Winters for \"spend the winter in the southern portions of East Florida\", which is only part of Florida, as the line says. The map lists \"very rarely seen in the State of Louisiana\" under named in the book, not drawn.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “very rarely seen in the State of Louisiana”, and the map does not draw it: the book’s hedge: the bird is “very rarely seen” there, and its writer has known none to breed there.",
+   "key_sha256": "3fe465be172d10a9569428b9f68bf3910021212383f37633fee46fa8a7f1c7c3",
+   "note": "This matches the book: \"They are very rarely seen in the State of Louisiana, nor have I known any to breed in that portion of the country\". The map lists Louisiana as not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44: the states in the legend. Filled for sentences of Wikipedia’s: Mexico, Central America, the Caribbean and Bermuda. North America’s temperate part east of the Rockies, the bird’s home in the first line below, is not filled: the sentence names no land of it. The United States is not filled for its south-east, a winter land in that line: the sentence names only that part, and a fill of the whole land would cover the book’s states. Louisiana is not filled: the book has the bird very rarely seen there. Virginia and Massachusetts are not filled: the book names them as the ends of a stretch. Maine is not filled: the book calls the bird unknown there. The book’s “western country” is not drawn: it names no land.",
+   "key_sha256": "34dc8e9d406ae4f375f1a28bf2e2e0be423c194d05ad2554524b85ea9969d22d",
+   "note": "Each claim matches the grounds. The legend fills the book's states and the Wikipedia lands. The Wikipedia sentence names only \"temperate North America […]\" and \"southeastern United States\". The book calls the bird \"very rarely seen\" in Louisiana and \"unknown in the State of Maine\", uses Virginia and Massachusetts as ends of a stretch, and calls the western country only \"the whole of the western country\".",
+   "rests_on": [
+    "range1",
+    "food1",
+    "voice1",
+    "range3",
+    "range4",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bird that mews",
+   "key_sha256": "328b0768ec3ce0d1674dda92f86325a186ba0b75c026e8a7aefcc2e261cd0e74",
+   "note": "The title fits \"named for its […]\" and \"their signature mew sounds\" in the part it stands over. It claims nothing beyond what those lines say.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Predation_and_threats/p1/s2",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s4",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Florida is filled whole, as a winter land, though the book speaks only of the southern portions of East Florida.",
+   "key_sha256": "ff7511be4014a8e09358fa62c6175ecfa035f9fb0b5ce7181f27107d3e251a27",
+   "note": "The legend fills Florida under Winters for the book's words \"spend the winter in the southern portions of East Florida\". The line rightly says the fill is of the whole state while the book speaks only of a part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dumetella carolinensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44: the states in the legend. Filled for sentences of Wikipedia’s: Mexico, Central America, the Caribbean and Bermuda. North America’s temperate part east of the Rockies, the bird’s home in the first line below, is not filled: the sentence names no land of it. The United States is not filled for its south-east, a winter land in that line: a fill of the whole land would cover the book’s states. Louisiana is not filled: the book has the bird very rarely seen there. Virginia and Massachusetts are not filled: the book names them as the ends of a stretch. Maine and “the British provinces” are not filled: the book calls the bird unknown there. The book’s “western country” is not drawn: it names no land.",
+   "key_sha256": "0c44a624b343a08545b4fd2c084a3922381b67ce4bfc0035b8dc419a3bc25ea0",
+   "note": "Each claim matches the grounds. The legend's book lands are Florida, Georgia, the Carolinas and Pennsylvania; Wikipedia's are Mexico, Central America, the Caribbean and Bermuda. Louisiana is \"very rarely seen\", Virginia and Massachusetts bound \"from Virginia to the middle portions of Massachusetts\", Maine and the provinces are \"unknown\", and none of these, nor the United States, stands on the map.",
+   "rests_on": [
+    "range1",
+    "food1",
+    "voice1",
+    "range3",
+    "range4",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range3",
+    "range4"
+   ]
+  }
+ ]
+}

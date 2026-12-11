@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the ligature Æ, then 'Wattled Honey-eater.' with a hyphen and a full stop; agrees.",
+   "words": "ANTHOCHÆRA CARUNCULATA. Wattled Honey-eater."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Djung-gung, Aborigines of Western Australia."
+  },
+  "name8-1": {
+   "same": true,
+   "words": "Wattle Bird of the Colonists."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THIS); taken as type style, not counted. Semicolons after 'Wales' and 'ascertained', apostrophe in 'Diemen's' is a curly one in print.",
+   "words": "This, the true Merops carunculatus of the older writers, enjoys an unusually wide range of habitat, extending as it does over the whole of the southern portion of the continent, being equally as abundant in Southern and Western Australia as in New South Wales; how far it may extend to the northward has not yet been ascertained; it does not inhabit Van Diemen’s Land."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "I observed it to be very numerous in all the high gum-trees around Adelaide, in most parts of the interior, and in all the apple-tree flats and forests of Eucalypti of New South Wales."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It is a showy active bird, constantly engaged in flying from tree to tree and searching among the flowers for its food, which consists of honey, insects, and occasionally berries."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Colon after 'bold' as in the words.",
+   "words": "In disposition it is generally shy and wary, but at times is confident and bold: it is usually seen in pairs, and the males are very pugnacious."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its habits and manners, in fact, closely resemble those of the A. inauris, and like that bird, it utters with distended throat a harsh disagreeable note."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Its flight is slow and uneven, and rarely extends to any great distance."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It breeds in September and October."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Angophoræ' is in italic with a ligature at the end; in this italic face the ligature has a round first half, so æ and œ are hard to tell apart at this size. It reads as æ to me, but I cannot rule out œ from the cut-out alone.",
+   "words": "The nests observed by myself in the Upper Hunter district were placed on the horizontal branches of the Angophoræ, and were of a large rounded form, composed of small sticks and lined with fine grasses; those found by Mr. Gilbert in Western Australia were formed of dried sticks, without any kind of lining, and were placed in the open bushes."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Semicolon after 'broad', colon after 'shell', commas as in the words.",
+   "words": "The eggs are two or three in number, one inch and three lines long by ten lines and a half broad; their ground colour is reddish buff, very thickly dotted with distinct markings of deep chestnut and umber and reddish brown, interspersed with a number of indistinct marks of blackish grey, which appear as if beneath the surface of the shell: eggs taken in New South Wales are somewhat larger than those from Western Australia, and have markings of a blotched rather than of a dotted form, and principally at the larger end."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The sexes are only distinguishable by the smaller size of the female."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "All eleven semicolons, the hyphens (ear-coverts, flesh-coloured, blood-red, tail-coverts, tail-feathers, hazel-red, flesh-colour) and the commas agree.",
+   "words": "Crown of the head, a line running from the base of the bill beneath the eye and the ear-coverts blackish brown; space under the eye silvery white, bounded behind by an oblong naked flesh-coloured spot, below which is a short pendulous wattle of a pinky blood-red colour; back of the neck and all the upper surface greyish brown, each feather having a stripe of white down the centre; upper tail-coverts greyish brown, broadly margined with grey; primaries and secondaries deep blackish brown, the former slightly and the latter broadly edged with grey; all the primaries tipped with white; two middle tail-feathers greyish brown, the remainder deep blackish brown, the whole largely tipped with white; throat, breast and flanks grey, the centre of each feather being lighter; middle of the abdomen yellow; irides bright hazel-red; legs brownish flesh-colour; inside of the mouth yellow."
+  }
+ }
+}

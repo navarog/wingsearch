@@ -1,0 +1,616 @@
+{
+ "bird": "Falco berigora",
+ "slug": "brown-falcon",
+ "name": "Brown Falcon",
+ "sources": {
+  "wikipedia": "Brown_falcon",
+  "wikidata": "Q605547"
+ },
+ "why": [
+  "The article gives its whole section on behaviour to one story: this falcon, with other firehawks, is said to carry burning sticks and so to spread fire. That is the thing a reader repeats, so it is the lead, told as a thing said, with what the article reports of the evidence; the cackle of the breeding season, which the article’s opening calls distinctive, stands beside it. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (22 sentences): each of them is used, and few of its own words can be shown (the length, the clutch, three food words, one land’s name). The 1848 book counts the birds of the west and north-west of Australia as another species, so every line that rests on it speaks of the birds it knew, those of Van Diemen’s Land and New South Wales. The weights are Wikidata’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The falcon said to spread fire",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People have said that this falcon, like other firehawks of Australia, picks up burning sticks and drops them, to spread the fire and prey on the animals that flee.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "According to Audubon, the evidence is anecdotal: 14 first-hand accounts, from Aboriginal people, Australian firefighters and historical writings.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the breeding season one habit marks it out: it gives a loud, high cackle, like a hen that is laying, and screeches, as it flies.",
+      "on": [
+       "wp:lead/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A grown bird’s length",
+       "stat": {
+        "id": "len",
+        "fig": "40–50",
+        "unit": "cm",
+        "as": "usually 40 to 50 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male, on Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Some of these falcons are pale, some dark, with various kinds in between. Either way, the upper parts and the wing’s covering feathers are usually dark brown.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Below, a dark bird is mostly dark, though some light streaks are common; a pale bird is white with brown streaks, sometimes heavy, and may show strikingly white feathers under the tail.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4",
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Typically the head is red-brown with thin black streaks, the crown light and the chin off-white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The wings are red-brown with spots, their quills dark brown. The beak is light blue-grey, the eyes brown.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a flying beetle for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats small mammals, house mice among them, and young rabbits in summer.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also takes small birds, lizards and snakes, and all sorts of animals without a backbone: above all beetles, crickets, grasshoppers and caterpillars.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1848 book, which has this bird spread over Van Diemen’s Land and New South Wales, says its principal food is carrion, reptiles and insects, though it sometimes catches birds and small four-footed animals.",
+      "on": [
+       "food1",
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Its writer cut several open and found their crops crammed with insects.",
+      "on": [
+       "food1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "between two and five eggs",
+        "on": [
+         "wp:Breeding_and_habitat/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "two, and sometimes three in number",
+         "to": "two, and sometimes three in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds from June to November. Its nest is usually an old one, a larger passerine’s or another kind of hawk’s; now and then it nests in a hollow limb of a tree.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of an 1848 book found it breeding in October and November in Van Diemen’s Land and New South Wales, with the nests on the highest branches of lofty eucalypts.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The book calls those nests about the size of a crow’s, of sticks outside, lined with strips of stringy bark, leaves and the like.",
+      "on": [
+       "size1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are spotted and blotched with red and brown.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In the 1848 book the prevailing colour of those nests’ eggs is a buffy white ground, covered nearly all over with reddish brown.",
+      "on": [
+       "size1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often gives a loud, cackling call.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1848 book finds the birds of Van Diemen’s Land and New South Wales neither so bold nor so daring as the typical falcons.",
+      "on": [
+       "habits1",
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Those birds, it says, hover much as true kestrels do, and often soar and skulk about like harriers.",
+      "on": [
+       "habits1",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The same book says its birds are generally met with in pairs, and perch after the morning meal on dead branches of nearby eucalypts until hungry again.",
+      "on": [
+       "food2",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-TAS",
+       "AU-NSW"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "universally distributed over Van Diemen’s Land and New South Wales",
+       "to": "universally distributed over Van Diemen’s Land and New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "name1",
+       "from": "represented in western and north-western Australia by a nearly allied species",
+       "to": "represented in western and north-western Australia by a nearly allied species"
+      },
+      "why": "the book says another species, as it counts them, lives there in the place of the bird of its account"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food2",
+       "from": "the downs near Yarrundi, on the Upper Hunter",
+       "to": "the downs near Yarrundi, on the Upper Hunter"
+      },
+      "why": "downs near one place, where the writer saw the flocks in one spring: a district, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Tasmania, for the book’s “Van Diemen’s Land”, and New South Wales are filled. The book’s western and north-western Australia and its downs near Yarrundi are not drawn.",
+    "on": [
+     "range3",
+     "name1",
+     "food2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Guinea"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Tasmania and New South Wales are filled from a book of 1848; New Guinea for a sentence of Wikipedia’s. Australia is not filled as a whole: that fill would cover the book’s two lands. The west and north-west of Australia are not drawn: the book has “a nearly allied species” there. The downs near Yarrundi, “on the Upper Hunter”, are not drawn: a district, not a land.",
+    "of": [
+     "map1",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Australia and New Guinea are the home of this fairly large falcon.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In western and north-western Australia, an 1848 book says, a nearly allied species represents this bird; its writer named it occidentalis.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "To show its numbers, the writer of an 1848 book says he had frequently seen from ten to forty on a single tree.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In winter this falcon eats mostly insects, and it often chases them on the ground.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When hordes of caterpillars infest the newly sprung herbage, says an 1848 book, the birds it knew gather in flocks of many hundreds.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Its writer saw this himself in the spring of 1840, on the downs near Yarrundi, on the Upper Hunter.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The eggs the 1848 book knew differ so much in colour that they are seldom found alike, even in one nest.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Berigora, the second word of its scientific name, has Aboriginal origins.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1848 book gives “Berigora” as a name used by Aborigines of New South Wales.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The 1848 book heads its account “Ieracidea berigora. Brown Hawk.” and gives “Brown Hawk” as the name among the colonists of Van Diemen’s Land.",
+      "on": [
+       "H:s",
+       "name22"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It also gives the name “Orange-speckled Hawk of the Colonists”.",
+      "on": [
+       "name21"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata gives a “litter size” of 2.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; the article’s span stands as the figure and the book’s count under it"
+  },
+  {
+   "say": "Wikidata gives 33 days for the time on the eggs, and a wingspan of 101.5.",
+   "on": [
+    "wd:P7770",
+    "wd:P2050"
+   ],
+   "why": "the only source Wikidata names for either is the Handbook of the Birds of the World, a work this site links and never copies"
+  },
+  {
+   "say": "The caterpillars of 1840 were, in the 1848 book’s words, a noxious insect that spread destruction through the whole district.",
+   "on": [
+    "food2"
+   ],
+   "why": "left out for length; the flocks are the fun fact"
+  },
+  {
+   "say": "The article’s opening counts several plumage morphs, of which pale and dark are the chief two.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the first line of Size and look says it with the sentence on the forms in between; said twice it would only make the part longer"
+  },
+  {
+   "say": "The 1848 book gives the medium length of the eggs as two inches and two lines, and their breadth as one inch and six lines.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; the measure would stand in the book’s own words and units, as a line"
+  },
+  {
+   "say": "Wikidata has a weight of 45 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "left out for length; the two grown weights stand on the ruler"
+  },
+  {
+   "say": "The birds its writer saw gathered on one tree were so sluggish and unwilling to fly, the 1848 book adds, that any number might have been secured as specimens.",
+   "on": [
+    "voice1"
+   ],
+   "why": "left out for length; the count on one tree stands under Conservation"
+  },
+  {
+   "say": "The 1848 book calls the eggs longer, or more oval, than those of most falcons.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; the colour of the eggs and how they differ stand on the page"
+  },
+  {
+   "say": "Pale birds may have strikingly white feathers under the tail, and the article says these may be diagnostic.",
+   "on": [
+    "wp:lead/p2/s5"
+   ],
+   "why": "the white feathers stand in the second line of Size and look; that they may be diagnostic is left out, since the sentence does not say of what"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan that this page may show.",
+   "looked": "Wikipedia, “Brown falcon”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. Gould, The Birds of Australia, vol. 1, 1848: none in the heading and the eleven passages held. Wikidata, item Q605547, as it stood on 14 November 2026: one wingspan, 101.5, whose only source is a handbook that this site links and never copies; so this page does not show it."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Brown falcon”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q605547, as it stood on 14 November 2026: the status alone. Gould, The Birds of Australia, vol. 1, 1848: how many its writer saw at one time, and nothing on either, in the heading and the eleven passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead is a thing said, not a thing shown: the article itself words the fire story with a hedge and reports that the evidence is anecdotal. The page keeps both, and the title says “said to”. The article names Audubon as the source of that report without saying who or what Audubon is; the page does the same.",
+  "The book and the bird. Gould’s account of 1848 is headed Ieracidea berigora, Brown Hawk: the card’s bird under an older genus name. It has the bird in Van Diemen’s Land and New South Wales and says that in the west and north-west of Australia a nearly allied species, which Gould named occidentalis, represents it. The article gives Australia as a whole and does not speak of a western species. So every line that rests on the book speaks of the birds the book knew, and the page tells the western species as the book’s, in Range.",
+  "The map, the book’s side. One passage (range3) fills Tasmania, for the older name Van Diemen’s Land, and New South Wales; the legend’s word is “Lives”, for the book’s words on where the bird is spread. Another passage (nest1) has the bird breeding in both lands; the legend’s word was not changed to “Breeds” for it. The passage on the western species (name1) fills nothing: the book places another species there, not its bird; its words stand under “not drawn” with that reason. This is the reverse of the ruling on an old species that took in birds counted apart today: here the old book divides what the article has as one bird. The names that the book gives as used by people of New South Wales and of Van Diemen’s Land (range2, name22) are names, not places; both lands are filled anyway. Yarrundi on the Upper Hunter (food2) is no area of the set.",
+  "The map, the article’s side. One sentence (wp:lead/p1/s1) gives the bird two homelands. A fill of Australia, whole or as its main part, would lie over the whole of the book’s fills, and the generator refuses it; the states the book does not name are not filled one by one from a list of the writer’s own, since the sentence names none of them. So Australia stays unfilled but for the book’s two lands, and the line under the map says so. New Guinea is filled as the three areas of the set that lie on the island: the main part of Papua New Guinea and the Indonesian provinces Papua and Papua Barat, one place with three areas, as a name that holds several areas of the set (the page of the Great Argus fills Borneo so). Not sure, and said in the hand-back: the guide’s rule of names for a book says that an island two lands share is not filled; here the island is filled for a sentence, not for the book. The main part of Papua New Guinea also holds islands east of New Guinea.",
+  "Nest: by the article the bird mostly takes over a nest that some other bird built before; the 1848 book describes a nest of sticks with a lining of bark and leaves and does not say who built it. Both are on the page, and no line says the falcon builds.",
+  "Breeding months: the article has June to November; the book’s writer found it breeding in October and November. Both are on the page.",
+  "The clutch: the article has two to five; the 1848 book two, and sometimes three; Wikidata 2.4, which is not shown (a fraction). The article’s span is the figure, the book’s words stand under it.",
+  "Weights: the article gives none. Wikidata has 506 g for a grown male, 681.4 g for a grown female and 45 g as a birth weight, all from one paper; the three stand on one ruler, named as Wikidata’s.",
+  "The wingspan: the article gives none; Wikidata’s 101.5 cites the Handbook of the Birds of the World and is not shown; the game card has 102 cm, and a page shows only the nest of the card. Said under “Looked for, and not found”.",
+  "The call: the article’s opening has the cackle and a screeching, and ends on words about flight that can be read of both or of the screeching alone; the line keeps that order and does not decide. A second sentence says the cackle is uttered often; it stands under Behaviour.",
+  "The white feathers under the tail of pale birds: the article adds that they may be diagnostic and does not say of what. The line gives the feathers and leaves that out; it is kept under candidates.",
+  "Food pictures: “small mammals” under the rat, “caterpillars” under the caterpillar and “beetles” under the flying beetle are pairs a reader of pictures has held before (two of them stand-ins, named under the pictures). The book’s carrion and reptiles are said in a line; no picture stands for them.",
+  "S3: no sentence of the article names a status, the IUCN or a list; nothing is added to the status tile, and status_read is empty.",
+  "Habitat is left out: the article has no sentence on it, and the book’s eucalypts and downs stand under Behaviour, Nesting and Fun facts.",
+  "Insects in winter: one sentence of the article has insects as most of the winter food and the birds often chasing them on the ground. A first wording gave the chase alone, as a fun fact, and a second reader doubted it (the sentence speaks of winter); the two now stand together as the first fun fact, and Food no longer has a line of its own on winter.",
+  "The note on the wingspan first named the handbook that Wikidata cites; the checker allows the names of the works this site only links nowhere on a page but in its links, so the note now says “a handbook that this site links and never copies”, and it was read again.",
+  "Round 601 brought three doubts, each reworded once and read “true”: the line on the book’s foods could be read as if the book were about the birds of two lands only (it now says the book has the bird spread over them); “most often” for the book’s “prevailing colour” of the eggs (the book’s word now stands); and the chase on the ground without the sentence’s winter (above)."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "bird": "Nyctidromus albicollis",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "into Texas, where common",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "N. E. Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "central and southern Brazil",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "adjacent parts of Bolivia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the valley of the Lower Rio Grande",
+   "why": "a river’s valley, for which the map’s set has no area; Texas, where the book places it, is filled",
+   "fact": "nd1"
+  }
+ ]
+}

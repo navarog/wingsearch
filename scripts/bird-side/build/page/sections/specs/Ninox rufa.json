@@ -1,0 +1,688 @@
+{
+ "bird": "Ninox rufa",
+ "slug": "rufous-owl",
+ "name": "Rufous Owl",
+ "sources": {
+  "wikipedia": "Rufous_owl",
+  "wikidata": "Q373033"
+ },
+ "why": [
+  "The article tells most about how big this owl is and how it hunts, and it measures the bird against the powerful owl; the 1848 book does the same, in its own name for that owl. So the lead is the size, with a ruler that sets the bird’s length against its spread wings. The page has no picture, because the packet names no figure of the book.",
+  "The book’s four kept passages all tell of one specimen, shot at Port Essington: they stand as that book’s where they belong (the look, the thicket, the range) and fill nothing on the map, which rests on one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A big rufous owl of the tropics",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This is a large owl, named for the rufous feathers that cover a grown bird. No other owl in Australia lives only in the tropics.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, often",
+        "stat": {
+         "id": "len",
+         "fig": "46–57",
+         "unit": "cm",
+         "as": "often growing to 46–57 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wingspan, often",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "100–120",
+         "unit": "cm",
+         "as": "100 to 120 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Australia’s largest owl, Ninox strenua, is called the powerful owl. The rufous owl is just a little smaller.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A book of 1848 calls it “a most powerful species”, fully as big as the owl it names Athene strenua.",
+      "on": [
+       "size21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a female",
+        "stat": {
+         "id": "w-f",
+         "fig": "700–1,050",
+         "unit": "g",
+         "as": "typically weigh 700–1,050 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Weight of a male",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "1,050–1,300",
+         "unit": "g",
+         "as": "typically weigh 1,050–1,300 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-w",
+      "say": "By these typical weights the male is the heavier.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, from forehead to upper wings, a grown bird is usually dark reddish-brown, sprinkled with light brown bars.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its face is dark brown. The rufous underparts and breast carry thin bars of cream; the eyes are golden-yellow.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A book of 1848 has it dark brown above, crossed by narrow bars of reddish brown, and “sandy red” below.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in rainforest and along rainforest edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1848 tells of a single specimen, which Mr. Gilbert shot “in a thicket amidst the swamps” near the settlement at Port Essington.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a strong, skilled hunter with a very mixed diet: small mammals, insects, and birds.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Birds on its list include the orange-footed scrubfowl and the eclectus parrot.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its mammal prey on record runs from small rodents that weigh 5 to 15 g up to the northern brushtail possum, at 1,100 to 2,000 g. Of such large prey it typically hunts the young.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "one or two eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "37",
+        "unit": "days",
+        "as": "37 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is typically in the trunk or a limb of a tree. The male picks it.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays her eggs there, in a regular breeding season between June and September, depending on how warm the bird’s home is.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick",
+      "say": "At birth the young are usually 49–54 mm long and covered in white down.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active almost only at night. By day it stays in its nest or at its roost.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is rather shy and hard to find, but known to turn aggressive when threatened.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It generally calls little, except in the breeding season. Then male and female call to each other at various pitches; her voice is the higher.",
+      "on": [
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4",
+       "wp:Behaviour/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "To start breeding, the male gives a double call that draws a female; flying to him, she answers with excited trills.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It has been seen to hunt in several ways: it may take prey from a perch, snatch it from a tree’s leaves or chase it in flight, or swoop to catch it on the ground or on water.",
+      "on": [
+       "wp:Feeding/p2/s4",
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "ID-PA",
+      "ID-PB",
+      "su-PNX"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "eastern Queensland"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Queensland is filled whole, though only its east is named. New Guinea is drawn as the areas listed above.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s. The rest of Australia is not filled: for Arnhem Land and the Kimberleys the sentence names no state. The Aru Islands are not drawn: it names no land for them. Port Essington is not filled: it is a settlement (“the settlement”, in the 1848 book’s words), not a land.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is at home in New Guinea, on the Aru Islands and in northern Australia. In Australia it is found in the Mackay Region in Queensland’s east, the east of the Cape York Peninsula, Arnhem Land and the northern Kimberleys.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "No other specimen was procured while Mr. Gilbert lived in the colony, the 1848 book says, and collections sent from that place after he left held no more.",
+      "on": [
+       "habitat1",
+       "range21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Its latest classing, least concern, dates from 2016.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers do seem to be falling, but not fast enough for it to count as vulnerable: by less than 30% in the past ten years, or in three generations.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunting, forest clearing and, in the dry season, forest fires all threaten it.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It eats flying foxes: the little red and the black flying fox are both among the mammals it is known to feed on.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Young owls need their parents for a long time: many months, often right up to the next breeding season.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Some nests are as high as thirty metres up, to keep them safe from predators on the ground.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Rufous boobook is another name for it.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1846 the English ornithologist John Gould described the species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "John Gould’s book of 1848 heads its account “ATHENE RUFA, Gould. Rufous Owl.” The article’s name for the bird is Ninox rufa.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "it says that the Red List does not list the bird as vulnerable: no other status than Wikidata’s, and no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "it tells why the bird is not put in the vulnerable category (a fall in numbers that is not fast enough): no other status than Wikidata’s, and no year; a line of the part tells the fall"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The underside of its wings is light brown, with thick bars of cream.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length; the upper side and the underparts are told"
+  },
+  {
+   "say": "The mammals it is known to eat also include the brush-tailed phascogale, the sugar glider, the black-footed tree-rat, the brush-tailed rabbit rat, the northern brown bandicoot and two field rats.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "a long list of names; the two flying foxes of the same list stand as a fun fact, and the possum in Food"
+  },
+  {
+   "say": "What it picks also depends largely on which animals are about in each season.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the line on the one study in Australia already tells the change with the seasons"
+  },
+  {
+   "say": "It lives on land.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "too plain to be worth a line; the kinds of country are told"
+  },
+  {
+   "say": "The article calls it a generalist predator of the night.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "Food tells the mixed diet and Behaviour the night; the same sentence’s word on living alone stands in Behaviour"
+  },
+  {
+   "say": "Wikidata has a wingspan of 115 centimetres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s own span, 100–120 cm, stands on the ruler"
+  },
+  {
+   "say": "An 1848 book gives the feet as yellow and slightly clothed with feathers, the cere and eyelash yellow, and the irides light yellow.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; the book’s colours of the body and of the bill are told"
+  },
+  {
+   "say": "In male and female alike the head is rather small beside the body and the tail. His is the broader and flatter one.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikipedia’s article has a hooked bill of light grey, ringed with black bristles at the base; the book’s word for the bill is “horn-colour”.",
+   "on": [
+    "wp:Description/p1/s8",
+    "size1"
+   ],
+   "why": "left out for length; the two sources’ words for the bill stand in the doubts"
+  },
+  {
+   "say": "In one study in Australia its prey changed with the seasons: in the wet season, when plants on the ground are denser, it seems to catch other birds more often than mammals that live on the ground.",
+   "on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "left out for length: one study’s finding, and the page was over 900 words"
+  },
+  {
+   "say": "Towards people it is seldom aggressive, unless it feels that its nest or its young are under threat. Male and female alike aggressively defend a nest with young in it.",
+   "on": [
+    "wp:lead/p2/s4",
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "left out for length; the line above already tells that it turns aggressive when threatened"
+  },
+  {
+   "say": "Papua New Guinea, Indonesia and Australia all have a share of its wide range, yet the bird is uncommon.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "left out for length; the first Range line gives the homes more closely (New Guinea, the Aru Islands, northern Australia), and with this line gone no line of the page names Indonesia or Papua New Guinea as a whole land"
+  },
+  {
+   "say": "Nobody has yet worked out how many there are in the world. The species is thought uncommon to rare.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Five subspecies are told apart; in colour and in size they differ slightly.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "left out for length; the article names none of the five"
+  },
+  {
+   "say": "It generally lives alone.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Over all, by sex and age, weights lie between 700 and 1,700 g.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "left out for length; the typical weights of female and male stand on the ruler, and the doubts say how the two statements of the article differ"
+  },
+  {
+   "say": "It belongs to the owl family Strigidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Inland wetlands, moist savannas and other forests may be home to it too.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length; the main habitat is told, and the book’s swamps stand beside it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book is John Gould’s The Birds of Australia, vol. 1, 1848, as the packet’s credit gives it; its account is headed Athene rufa, the card’s bird under another genus name. The lines say “a book of 1848” and tell its single specimen as one specimen and one man’s shot: the passages say that a single specimen was got at Port Essington and that no other came from that place, not that the book’s writer knew of no other anywhere.",
+  "The book’s Athene strenua and the article’s powerful owl (Ninox strenua): both sources measure this bird against an owl of that species name, and no source in hand says that the two are one bird. The lead gives each name as its source’s and does not say they are the same.",
+  "The map, the book’s side. The book names one place, Port Essington, which its own words call a settlement and a colony; it is a place inside a land and not a name of one, and no area of the map’s set has that name. So no place is filled for the book and the spec has no map of the book’s (the checker refuses a list of the book’s places on a map that no book fills); the line under the map names Port Essington, with the book’s words, as not filled.",
+  "The map, the article’s side. One sentence (wp:Distribution_and_habitat/p1/s2) gives the homes: New Guinea, the Aru Islands and the north of Australia, and in Australia four regions, of which only the last is given with a state (Queensland, for its east). By the guide’s rule of parts (where a sentence names parts, fill the parts) Queensland is filled whole by the clause “part”, and Australia is not filled whole, though the opening’s sentence (wp:lead/p1/s4) names Australia alone and ruling 4 of 7 Dec 2026 would let “northern Australia” fill the whole land: the sentence names a part that the set has, and a fill of the whole land would paint the temperate south for an owl that the article calls exclusively tropical. Arnhem Land and the Kimberleys are named without a state and are no areas of the set: not drawn, and the Northern Territory and Western Australia stay plain though the bird lives in both by the article’s regions.",
+  "New Guinea is filled as the two Indonesian provinces of the set that lie on the island (Papua, Papua Barat) and the main part of Papua New Guinea (the set’s smallest area that holds the island’s eastern half; it holds that land’s other islands too, without Bougainville), as one name that holds several areas. The opening’s sentence (wp:lead/p1/s4) names Australia and the two lands that share New Guinea, each alone; by the rule of parts they are filled in these parts only, not whole: a fill of Indonesia whole would paint Sumatra, Java and Borneo for a bird of New Guinea and one small island group. No line of the page rests on that sentence (the line that did is a candidate), so the line under the map does not speak of the two lands. The Aru Islands are no area of the set (they lie in the province Maluku, which no sentence names) and are not drawn. Not sure, and said in the hand-back: the guide’s rule of names for a book says an island that two lands share is not filled; here the fill rests on a sentence and the set has the island’s parts.",
+  "The Cape York Peninsula, one of the four regions of the first Range line, lies inside Queensland, which is filled; the sentence itself does not say so, and so the line under the map does not speak of it.",
+  "The reasons in the line under the map are worded as what the sentence and the book’s words carry (no state named, no land named, a settlement), not as what the map’s set lacks: a reader of that line is not given the set.",
+  "Weights: the opening gives 700 to 1,700 g by sex and age; the description gives typical weights of 700–1,050 g for females and 1,050–1,300 g for males, so its heaviest typical bird is 400 g lighter than the opening’s. The two typical spans stand on the ruler; the opening’s span is a candidate. By the description’s figures the male is the heavier bird; the line says so only as what the figures give.",
+  "The length and the wingspan stand in one sentence under one “often”; both rows of the lead’s ruler carry the word.",
+  "The bill and the eyes: the article has the bill light grey and the eyes golden-yellow; the 1848 book has the bill horn-colour and the irides light yellow. Neither the bill nor the book’s eye colour is on the face (both are candidates); the article’s eye colour is.",
+  "Wingspan: the article has 100–120 cm; the game card has 115 cm; Wikidata’s 115 cm cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown.",
+  "The clutch: the article’s one or two eggs is the figure; Wikidata’s 2 (its source is a work on clutch size) stands under it.",
+  "The nest: the article puts it in a tree’s trunk or limbs, some as high as thirty metres (a height written in words, so it is told in a line and not as a figure); the game card’s nest type is cavity, shown as the card’s.",
+  "The young at birth: the sentence speaks of juveniles that are 49–54 mm long at birth; the line says “the young” and keeps “usually”.",
+  "S3: three sentences speak of a status. wp:Conservation/p1/s2 (classed least concern, most recently in 2016) stands beside Wikidata’s status under “also”: the status is the same as Wikidata’s, the year is older than the Red List edition of 2021 that Wikidata names. /s1 (the Red List does not have the bird as vulnerable) and /s3 (why the fall in numbers does not make it vulnerable) are named in status_read; a line of the part tells the fall.",
+  "Food pictures: “small mammals” under the rat and “insects” under the beetle are pairs read before (both stand-ins, named under the pictures). Birds have no picture that was read for the word, so they are said in a line.",
+  "Length: the first build had 54 statements and 1,250 words on the face; nine statements were moved to candidates before the first round (the head, the bill, the seasons’ study, the wide range, the count of birds, the subspecies, the other habitats, living alone, and the defence of the nest), and two half-lines with them (the family, the opening’s span of weights).",
+  "Unexplained words: rufous (the line on the look gives the colour as dark reddish-brown), savanna and marsupial are not glossed, which would add what the sentences do not say; cere and irides are not used on the face."
+ ]
+}

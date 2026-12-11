@@ -1,0 +1,919 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Overall, no oropendola is commoner than this one, and none is spread more widely.",
+   "key_sha256": "ebd91dfb4164dcbe1e105025f3cde236aa438c54057070cb8af62a441e18fa9f",
+   "note": "The grounds say \"[u]ndoubtedly overall […]\". The line keeps \"overall\" and adds no hedge or claim beyond that.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Colombia it is common and easy to notice, in Peru fairly common, and in Ecuador widespread.",
+   "key_sha256": "fad3319648832c11c57f2c8ca35a8127e31b1c4b2f91928e0a42fbcb3d3484fc",
+   "note": "The grounds give \"common and conspicuous\" for Colombia, \"widespread\" for Ecuador and \"fairly common\" for Peru. The line matches these, and leaving out Venezuela is no fault.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least five million grown birds are thought to be alive. That figure is an estimate.",
+   "key_sha256": "e95e5d6cffae4ee73a4dcf1a44f3f1fb0688664a17be015b745ea263826fefe5",
+   "note": "The grounds say \"estimated population of […]\". The line keeps \"at least\" and says the figure is an estimate.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the most ecologically tolerant oropendola, too: it seems able to bear a forest being partly cut down better than the other birds of its genus can.",
+   "key_sha256": "27a47b8362d8f374d66a0f45cf321bf1ad47e06afa41712130875737c445eed6",
+   "note": "The grounds say \"most widespread and […]\". The line keeps the hedge as \"seems\" and renders congeners as other birds of its genus.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males of one subspecies, average: 47 cm",
+   "key_sha256": "c21ba1231883efc19d1507e5e72d458a76a2d90c7b3325bec0fade2691f6ba88",
+   "note": "The grounds say \"Male crested oropendolas […]\". The figure, the unit, \"average\" and the subspecies limit all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females of one subspecies, average: 37 cm",
+   "key_sha256": "1c7b6c54925aa0d33a92fbecfa35de7601c5b7e78c60e5d8f7f4b0161808181f",
+   "note": "The grounds say \"females 37 cm […])\", said of the nominate subspecies and as an average. The line keeps both.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: about 285 g",
+   "key_sha256": "c3181f3ac28f2886832143ac79c14a272fd5f15b3b726a647ddebd63e0e454b3",
+   "note": "The grounds say \"Males weigh about […]\". The line keeps the figure, the unit and the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: about 160 g",
+   "key_sha256": "3f1c7ffc678b77d8e42f0ca039628554550c738873047731c64426c7401ffc6a",
+   "note": "The grounds say \"females about 160 […])\". The line keeps the figure, the unit and the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is mostly black with a slight gloss, and long feathers on his nape make a crest. His rump is chestnut, and so are the covert feathers above and below his tail.",
+   "key_sha256": "b502d8290ee21f26938d36f1743d773afeed7b1b8e74dc894fcd742ce484bfd7",
+   "note": "The grounds say \"long feathers on […]\" and \"mostly a slightly […]\". The line matches these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The middle pair of his tail feathers is black; all the others are yellow.",
+   "key_sha256": "51e3bf5d22ea1f417b80b5da9061acbb90b739832b9de4c1a1f2150acf44a316",
+   "note": "The grounds say \"Their central pair […]\", said of adult males. The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is duller than a male on the whole: tinged brownish, not pure black, with hardly any crest.",
+   "key_sha256": "4f52346717a150f4fa68b5157f8f6862b060621c7770bbd8e310a25f01268e59",
+   "note": "The grounds say 'Adult females are […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have a big bill of ivory to pale yellow. The bill has a swollen casque. The eyes are blue; the legs and feet, black.",
+   "key_sha256": "4a2f3e9aee71a7fe1dc0488e119fb548e46d96736fb017091a5f4ec669b1a9bc",
+   "note": "The grounds say 'Both sexes have […].' Every part of the line is carried.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of landscape. Wide stretches of primary forest are not where it is regularly found.",
+   "key_sha256": "73f342c39e35b25f895b38158075013f08d96e1750e7ef6f7b47af28c6c2a1a6",
+   "note": "The grounds say 'inhabits a variety […].' The line keeps the 'regularly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it favours: clearings and edges of primary forest, gallery forest, savanna, and plantations of cacao and coffee where large trees stand.",
+   "key_sha256": "1a7e05f26f605497844c0bdcf2f346e782dc0b810fab05e092f4148fdde75773",
+   "note": "The grounds say 'favors the edges […] ... gallery forest ... savanna, and coffee […].' The line leaves out the zones and the Pantanal, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "h-col",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high in Colombia: up to 2,600 m",
+   "key_sha256": "8748e7380f482efa0b7a4d2c0229c24a892f819398631bc90352cbc664b06aec",
+   "note": "The grounds say 'It reaches 2,600 […].' 'Up to' renders 'reaches' faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "h-per",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high: Peru, Brazil: 1,200 m",
+   "key_sha256": "9316c7db7bd167ad66b85966e3b8c8732b3806b5bf5038825b555d4d3f2369b9",
+   "note": "The grounds say '1,200 m (3,900 […].' The number and both lands match, and 'How high' fairly names how high it reaches, though the line lacks the 'up to' the other lines use.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "h-ecu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high in Ecuador: 1,000 m",
+   "key_sha256": "fb91b25f5565f2014cf2d0ccf88d8a60229dc9bec4ac24b0f7066d58c19300ce",
+   "note": "The grounds say '1,000 m (3,300 […].' The figure matches, and 'How high' names the height it reaches, though without the 'up to' used elsewhere.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "h-pan",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high in Panama: up to 1,000 m",
+   "key_sha256": "1bef5dbfcea4674ba653875862233b80c0207afd4419df6584b01431a74b2d76",
+   "note": "The grounds say 'In Panama it […]).' 'Up to 1,000 m' matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are fruit, wild or grown by people, and insects and spiders.",
+   "key_sha256": "d7532cfd69c11d1055ec84ec22b8257fbf7fbf9b69e40c8763d01a7e0676172b",
+   "note": "The grounds say 'feeds primarily on […].' 'Main foods' keeps the 'primarily', and it covers all three.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar from flowers and small vertebrates (tree-frogs, for one) are a smaller part of what it eats.",
+   "key_sha256": "de821e07ff9696047919b45ed7e2d86b6f5f4ac945bab202aea3a150b4fa2a1d",
+   "note": "The grounds say 'Small vertebrates such […].' The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it feeds high up in the forest, in flocks made up of its own species.",
+   "key_sha256": "d71892e31ea16240010fff11f6a97949410c1652f9d49a16bd2fd36bda1854de",
+   "note": "The grounds say \"feeds mostly in […]\". The line keeps the hedge \"mostly\", and \"high up\" is a plain rendering of \"upper levels\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it joins mixed flocks that include jays and other birds of its own family.",
+   "key_sha256": "0002f8d6cd6fd1fc0efb4d574c742a4a0bf338e3b65bf4c737f2205e766e27ee",
+   "note": "The grounds say it \"sometimes joins mixed […]\", and that it is in the family Icteridae. So \"other birds of its own family\" is carried.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually: 2 eggs",
+   "key_sha256": "7ad90327182cb8403b87911de53488a929e2a8acc673416a797ee0a3f5f68362",
+   "note": "The grounds say \"The usual clutch […]\". The number and the hedge \"usually\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 17–19 days",
+   "key_sha256": "796273022a2aaa3c8a32de744e8bffb1f8f702eb2fb0a5e344373b02b96c5903",
+   "note": "The grounds say \"Females incubate for […]\". The span and unit match, and \"days on the eggs\" names incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 28–34 days",
+   "key_sha256": "b32f052ff3d0d85a9262a97547af3eddf30cf60f48ad0d886aaabe6ad5339099",
+   "note": "The grounds say \"fledging occurs 28 […]\". The span, unit and name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female weaves the nest out of plant fibres: a bag or purse, open at the top, which she lines with leaves.",
+   "key_sha256": "5128e02b904335e1ef2d5bb5c6cd1c198d8bf1bf2c50797592ce13ed4cba22a6",
+   "note": "The grounds say \"a bag or […]\". The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest hangs from the tip of a branch of a tree. That tree usually stands alone; where it grows in gallery forest, it is often over water.",
+   "key_sha256": "f27048decc9b51eb549475684def288dcdd044c59d4caab7dd160e08d5b92d9a",
+   "note": "The grounds say \"hung from a […]\". The line keeps both \"usually\" and \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is bluish white, or pale grey, or buff with blackish marks on it.",
+   "key_sha256": "b7003dc4276a830aca4ddcd296b03dbe1116d91344fc128b11191e46893adcd5",
+   "note": "The grounds say the eggs are \"bluish white […]\". The line keeps the same colours and the same structure.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For most of its range, nobody has worked out when its breeding season is. In Venezuela it lasts from January to June; in north-western Argentina, from October to December.",
+   "key_sha256": "fb0c242d8aa8cd1b90ac1e54796c31c4ef56a58927f564a1507e52d57962b4d5",
+   "note": "The grounds say the season \"has not […]\", and that it \"spans January to […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male sings from a perch while he displays: he tips forward as if bowing, lifts his tail and flaps his wings.",
+   "key_sha256": "a9506f942f5c3d616e476aa84b58b26cb466e511f829ee46d2328af531d3fc40",
+   "note": "The grounds say \"Males sing while […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His display song usually begins with low, liquid notes, speeds up into a complex rattle that swells, and ends with two to three seconds of wing-flaps in rhythm.",
+   "key_sha256": "02a54b5a9008740f3915e034e522a9803d9c7c8cfd3d91da96cf5e8bb3b0aedc",
+   "note": "The grounds say the song \"usually starts […]\". The line keeps the hedge \"usually\" and the 2–3 seconds; leaving out \"variable\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies. One on Trinidad may hold over 40 nests; a mainland colony seldom has more than 10.",
+   "key_sha256": "5df9176481700f1a1cef3cebb66cc2e2f358840c9ad6c2a6c3f0b0660bf6f41f",
+   "note": "\"In Trinidad these […]\" is rendered faithfully, with both \"may\" and \"seldom\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females bring food to the nestlings. The males’ one share in the care is to defend the colony.",
+   "key_sha256": "38a788f9807ca4a9e07f54ad9e734d6bbdc89e9f1a9adc5e25d5c109dde9f8f8",
+   "note": "\"Females provision nestlings […]\" carries both sentences, including the \"only\" behind \"one share\".",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often roosts on islands in rivers. Usually only its own species is there; sometimes it roosts with other oropendolas.",
+   "key_sha256": "af14eca7dc924928c1ec2e2163a479b1db5a9d18c7051367e5d5854644a9cd53",
+   "note": "\"often roosts on […]\" keeps all three hedges in the line.",
+   "rests_on": [
+    "wp:Other/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though its sentence speaks of much of Brazil. Costa Rica is filled whole too, though another sentence calls the bird’s range there tiny.",
+   "key_sha256": "2ed12b30d0c9dccb66f0b8a57b86985434e4c5c07db77af107674add9b64e887",
+   "note": "The legend shows Brazil filled whole for the words \"much of Brazil\", and Costa Rica is filled from the list sentence, while another sentence says \"In its tiny […]\". The line describes both accurately.",
+   "rests_on": [
+    "wp:Status/p1/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its lands are Trinidad and Tobago, Panama, Costa Rica, and all the countries of mainland South America but two: Uruguay and Chile.",
+   "key_sha256": "64d0ac5c4fcb870f236cf53282602a238d1b0e8edc0a5649438da8becd242be2",
+   "note": "\"Costa Rica, Panama […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As far as is known, it does not migrate: it is a resident that stays the whole year.",
+   "key_sha256": "4f194c090d8b9a46c1aec08a5af5785e89ae45f2d0281540b35cf23d905ae5f5",
+   "note": "\"As best is known ... a sedentary year […]\": the hedge is kept, and \"does not migrate\" is a plain rendering of \"sedentary\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Venezuela, just where one of its subspecies lives is uncertain: in the middle of the country it is probably present, but it is not known from there.",
+   "key_sha256": "24b38281dcfd9d38522533ce98ce74460ac0040f24ce27c1c7d6951233a8c970",
+   "note": "\"The range of […]\" and \"probably present but […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are believed to be going down, yet nobody has named a threat that presses on it right now.",
+   "key_sha256": "8331041c1615ec22792f58b7f9628b5bdee64efcd77766e99f5dc14f8fe70661",
+   "note": "\"believed to be decreasing\" and \"No immediate threats […]\" are rendered without loss of hedge.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large, and it lives in many protected areas.",
+   "key_sha256": "72b8fe2e0f2d173f73cc7d228436cb810ec505ec3df4e42df448761669ea4516",
+   "note": "\"It has an […]\" and \"It occurs in […]\" carry the line.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Trinidad, in Venezuela and in some other areas, people persecute it as a pest of farming.",
+   "key_sha256": "1169094945613b82d467a6b7249a259b7532f332719e8c64ffe476010cfadc15",
+   "note": "Matches \"persecuted as an […]\", and the hedge \"some other areas\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range the giant cowbird is often its brood parasite: a bird that leaves its eggs for others to raise.",
+   "key_sha256": "cf9f578829d834c26570b8635b32bf68ac57f8ea7f7764a43ce496ad9f702cb1",
+   "note": "\"frequent brood parasite […]\" carries \"often\" and \"over most of its range\". The gloss of \"brood parasite\" only explains the term.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one subspecies the birds often have pale yellow feathers dotted all over the body. Some birds of another subspecies show the same.",
+   "key_sha256": "ee054ed8499537d3219ba47a3f1953ea0904213b3e71d9335c69faa11491d9de",
+   "note": "\"often has pale […]\" is said of maculosus, and \"Some individuals of […].\" Both hedges are kept.",
+   "rests_on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a newcomer to Costa Rica: it got there in 1999. Its range there is tiny but growing, and it is still uncommon.",
+   "key_sha256": "91c31d5d966130383dd7bb0e84a35f82386dd016774dfca4e74b7e050048198d",
+   "note": "\"reached Costa Rica […]\" and \"its tiny Costa […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the cornbird.",
+   "key_sha256": "eae84f74fcbe8649196ae1927c6353e45a98a47e4d2e72011307909956aab099",
+   "note": "\"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family, the Icteridae, also holds the orioles and the blackbirds of the New World.",
+   "key_sha256": "b9fcb688a0620367f2f200a2745bbb8c451579ff545a83450e92c74de55b4f5c",
+   "note": "\"family Icteridae, the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was given its formal description in 1769, with the scientific name Xanthornis decumanus.",
+   "key_sha256": "c06d85fce9fded2586fc3ad0800d3a9771377c31c1f48a907ec3a5a0b42adb5a",
+   "note": "\"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it came to its present genus, Psarocolius, some authors had it in one named Ostinops.",
+   "key_sha256": "14bc01d63c4981b87cc3cc02905c41fda733ad5e28f57bc727250ccb855f6bcc",
+   "note": "\"Some authors placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How to divide it further is not settled. Three authorities count four subspecies; one handbook does not recognise one of the four, and puts it inside another.",
+   "key_sha256": "79a312460f91a2989ae27a128aef16846f5a4e2673fb5f2ee394436e44d25ed1",
+   "note": "\"further taxonomy is unsettled\"; the IOC, Clements and AviList \"assign […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Crested oropendola”, the revision of 16 October 2026: no sentence gives one, and neither does a list, a caption or the box. Wikidata, item Q906518, as it stood on 5 December 2026: no wingspan.",
+   "key_sha256": "afee277249ff7ab4fce3d1e1ba1428dd9955d0ccf91fb32ffeb70c5848bff8bb",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050 (wingspan); its only mass is a birth weight."
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the birds are. The subspecies measured is P. d. decumanus.",
+   "key_sha256": "80b83b45f42542b8d0ce0ba195eb2ce57af1fcbfc4eadad70f3f45430e566e89",
+   "note": "The ground reads \"Male crested oropendolas […]\". So the figures are lengths and the subspecies measured is P. d. decumanus.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, and a beetle for “insects”.",
+   "key_sha256": "7b9be0019fdea4cc68e9072de7a8f6979894277b4d55732e9198e078ff45a655",
+   "note": "The readers saw \"Three round cherries\" and \"a scarab beetle\", and both pictures are held as a stand-in for \"fruits\" and \"insects\" in \"feeds primarily on […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, each of which names its land. The first line below counts in every country of mainland South America but Chile and Uruguay; of those countries the map fills the five that a sentence names: Venezuela, Colombia, Ecuador, Peru and Brazil. Argentina is not filled; a line under Nesting names its north-west. Venezuela is filled whole, though the last line below calls the range of one subspecies there uncertain.",
+   "key_sha256": "41d40d92fcf5b9faf75b5425fb2e07a79f59ed113d76dc6bb08ae68f4f3c9bb5",
+   "note": "\"every mainland South […]\" stands as the first line, and the five filled lands are each named in a sentence (Brazil as \"much of Brazil\"). \"northwestern Argentina\" appears in the breeding-season line, and \"The range of […]\" bears out the last clause.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Trinidad and Tobago”, “Panama” and “Costa Rica” are filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica, Panama, Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fd09b1d74c1ac27bec34cbf069bcd04ed408a84d891ba111facf5a0301775154",
+   "note": "\"It is found […]\" names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f124fc3f80eaa47d0b75a3b1fe7d0f4be04c572119d2a135528eb0bed82d7c17",
+   "note": "\"It is 'uncommon […]\" states that the bird is present there. That is an abundance word, not a hedge on presence.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8028d18e329aaddc341f3c497e5fb1fdee7d9fc450f79afc94cd8593e10d141c",
+   "note": "\"'common and conspicuous […]\" states that the bird lives there.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "104d189d9a04df75e13eaaa85c8f8895edb96b1d42d0b8d01d43d729941a7fca",
+   "note": "\"'widespread' in Ecuador\" states that the bird lives there.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "68ee56d47f6191198379481560957ffbf07f7b9b5c82301d489b01918773810b",
+   "note": "\"'fairly common' in Peru\" states that the bird lives there.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “much of Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c57cdbb46ae81bab1887705e689d29ce62ff80e48844d33a110db2c0f0f3c022",
+   "note": "\"In much of […]'\" says the bird lives in Brazil. The words cover only part of the land, which the stated rule allows to fill it whole.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1d5ca86c523aac7f088bd44b8067a72d6d49d4dbd3cdae6dd7ddef93f9a082bf",
+   "note": "\"The IUCN has […]\" gives the same status as Wikidata and no year, so no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The commonest oropendola",
+   "key_sha256": "3101c7323e00ba1549b88b4a5b27b89565d544cd68a551ddb3e666637598dadc",
+   "note": "The source calls it \"[u]ndoubtedly overall […]\", which carries the title. The local wording (\"uncommon to fairly […]) does not go against an overall claim.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0b4b4d196498e922a0849c509d31ed981cbe2035e73bb2fe638812757c2e5107",
+   "note": "Everything under the title is length, weight and plumage, bill, eye and leg colours, so \"Size and look\" claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The card prints \"nest: wild\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and family",
+   "key_sha256": "feca4411bb3f1cc660bdda568caaf17f41e2d508f850ac88c215fe548f4d73cf",
+   "note": "Under it stand the other name \"cornbird\", the binomial Xanthornis decumanus, the genera Ostinops and Psarocolius, the family Icteridae and the subspecies question. These are names and family placement, so the title claims no more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Nectar from flowers and small animals with a backbone (tree-frogs, for one) are a smaller part of what it eats.",
+   "key_sha256": "8594486f3525399e8bd13b30ae9cdc05a9e9b33ea6373cd1bfdd65010acc5a4a",
+   "note": "The ground says \"Small vertebrates such […]\"; the line says the same in plainer words, with \"for one\" keeping the force of \"such as\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "h-per",
+   "kind": "fig",
+   "round": "630",
+   "verdict": "true",
+   "line": "How high it reaches: Peru, Brazil: 1,200 m",
+   "key_sha256": "e56570a9c8dc2a0a7be2e32a53a52fd80f328f0a3c9d74c352237d83910f48ea",
+   "note": "The sentence says \"1,200 m (3,900 […]\"; the line gives the same figure, unit and lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Psarocolius decumanus",
+   "fact": "h-ecu",
+   "kind": "fig",
+   "round": "630",
+   "verdict": "true",
+   "line": "How high it reaches in Ecuador: 1,000 m",
+   "key_sha256": "1f3b01664bccc0983067a5eab1942962870690e5311b6e349ab765348f28a278",
+   "note": "The sentence says \"1,000 m (3,300 […]\"; the line gives the same figure and unit for Ecuador.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  }
+ ]
+}

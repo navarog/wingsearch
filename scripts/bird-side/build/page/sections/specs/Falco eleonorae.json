@@ -1,0 +1,626 @@
+{
+ "bird": "Falco eleonorae",
+ "slug": "eleonoras-falcon",
+ "name": "Eleonora's Falcon",
+ "sources": {
+  "wikipedia": "Eleonora%27s_falcon",
+  "wikidata": "Q212243"
+ },
+ "why": [
+  "What the article tells of this falcon before all else is when it breeds: late, at the end of summer and into autumn, because it hunts the small birds that travel then. So the lead is the late nest, with the watch along the cliffs beside it; the live prey it keeps, which the article calls unique, leads the fun facts.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status, wingspan and two weights, and on the card’s nest. The article has no part on conservation, so that part holds the status and the counts of one island; the map is filled only for sentences that name a land of the map’s set, each with its clause."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The late nester",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This falcon breeds late, in late summer, and for a reason: it is a specialist at hunting migrating birds, and that is when they pass through the islands of the Mediterranean.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Only a few species breed in early autumn, and this falcon is one. It feeds its chicks on other migrating birds, which are plentiful at that time.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Much of the time the birds cruise along the cliffs of the coast, beating their wings steadily, on the watch for migrants that arrive tired.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "36–42",
+        "unit": "cm",
+        "as": "36–42 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "87–104",
+        "unit": "cm",
+        "as": "87–104 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male weighs",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female weighs",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s. The female is the heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "With long pointed wings, a long tail and a slim body, it has the shape of a big Eurasian hobby, or of a small and slender peregrine falcon.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird also looks like a big young hobby, but its pale underparts stand out against darker wingtips.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It comes in two colour forms, called morphs. In the dark morph a grown bird is sooty brown all over.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The light morph looks more like a young Eurasian hobby, though its underparts are buff.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on islands, and nests on cliffs along the coast.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:Feeding_and_breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Mozambique and Madagascar, too, it is a bird of the coast.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding_and_breeding/p1/s1",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Big insects such as dragonflies are eaten on the wing: the falcon passes them from its claws up to its beak as it flies.",
+      "on": [
+       "wp:Feeding_and_breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It catches small birds in the air, by speed and by acrobatic flying.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Now and then it has been seen feeding on bats.",
+      "on": [
+       "wp:Feeding_and_breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "up to four eggs",
+        "on": [
+         "wp:Feeding_and_breeding/p2/s7"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is on a cliff on the coast.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Few kinds of falcon nest in colonies; this one does.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It lays four eggs at the most.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its call is kek-kek-kek, typical of a falcon.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "One journey, one way",
+       "stat": {
+        "id": "trip",
+        "fig": "9,000",
+        "unit": "km",
+        "as": "up to 9,000 km",
+        "on": [
+         "wp:Migration_route/p1/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its route was found only recently, by tracking birds by satellite. It runs inland across Africa: over the Sahara Desert and the rainforests at the equator.",
+      "on": [
+       "wp:Migration_route/p1/s2",
+       "wp:Migration_route/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Before that, the route was thought to follow the coast: birds of the western Mediterranean were supposed to fly to Suez, then southward along the Red Sea and over the Horn of Africa.",
+      "on": [
+       "wp:Migration_route/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "GRC",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Greece"
+     }
+    },
+    {
+     "area": "CYP",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Cyprus"
+     }
+    },
+    {
+     "area": "su-ESC",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Canary Islands"
+     }
+    },
+    {
+     "area": "su-ESI",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Ibiza"
+     }
+    },
+    {
+     "area": "MDG",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Migration_route/p1/s1",
+      "from": "Madagascar"
+     }
+    },
+    {
+     "area": "MOZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Habitat_and_distribution/p1/s5",
+      "from": "Mozambique"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Greece and Mozambique are filled whole, though the sentences say less: the birds breed on islands off Greece, and in Mozambique they live on the coast. The Balearic Islands are filled for Ibiza alone.",
+    "on": [
+     "wp:Habitat_and_distribution/p1/s1",
+     "wp:Habitat_and_distribution/p1/s5"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for sentences of Wikipedia’s. Algeria, Morocco, Croatia, Italy and mainland Spain, named in the second line below, are left plain: the sentence speaks only of islands off them. Madagascar is drawn as a winter land.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds on Mediterranean islands, above all on those off Greece: two-thirds of all Eleonora’s falcons breed there.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It also breeds in Cyprus, on Ibiza and in the Canary Islands, and on islands off Algeria, Morocco, Croatia, Italy and Spain.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It migrates a long way: it spends the winter in Madagascar.",
+      "on": [
+       "wp:Migration_route/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "North of its range it is a rare stray.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of the world’s birds that breed on Tilos",
+       "stat": {
+        "id": "tilos",
+        "fig": "10",
+        "unit": "%",
+        "as": "10%",
+        "on": [
+         "wp:Habitat_and_distribution/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "On Tilos, an island in the Dodecanese, 650 pairs breed. So says research by a nature programme of the European Union and the Hellenic Ornithological Society.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2",
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has recently been seen keeping small birds as living prisoners. It catches them, pulls out their flight feathers, and feeds them to its young, sometimes days later.",
+      "on": [
+       "wp:Feeding_and_breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Of all the kinds of birds, it is the only one that does this.",
+      "on": [
+       "wp:Feeding_and_breeding/p1/s2",
+       "wp:Feeding_and_breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On Mogador Island in Morocco, researchers found these falcons shutting live prey into cracks in the rock, to eat later.",
+      "on": [
+       "wp:Feeding_and_breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1392 Eleanor of Arborea gave the nests of hawks and falcons protection from illegal hunters. No ruler in history had done so before her.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and relatives",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Eleanor of Arborea, the national heroine of Sardinia, lives on in the bird’s English name and in eleonorae, its species name.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Falco, the first word of its scientific name, is the name of its genus. It comes from falx, a Late Latin word for a sickle, and refers to the bird’s claws.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The hobbies are a rather close-knit group of falcons that resemble each other, and this bird belongs to them.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "At times the sooty falcon is called its nearest relative. The two surely come from the same line of descent, but it seems they are not such close relatives.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The birds tracked by satellite went on as far as Kenya and Mozambique.",
+   "on": [
+    "wp:Migration_route/p1/s4"
+   ],
+   "why": "the two lands are named there as where the tracked flight led, not as homes; the line on the route keeps to the desert and the forests, and the map’s line need not speak of Kenya"
+  },
+  {
+   "say": "Researchers from Spain and Germany did the tracking.",
+   "on": [
+    "wp:Migration_route/p1/s4"
+   ],
+   "why": "who tracked the birds matters less to a child than where they flew"
+  },
+  {
+   "say": "Under the wing, both morphs have black covering feathers; in the light morph they stand out against the paler base of the flight feathers.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the article’s word for those feathers is one a child does not know, and a plain word for it would add what the sentence does not say"
+  },
+  {
+   "say": "Among falcons it is of middle size, and it is a hunter.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ],
+   "why": "the figures of Size and look say it better"
+  },
+  {
+   "say": "The hobbies are often counted as a subgenus of their own.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "a word of the trade that needs more telling than it is worth here"
+  },
+  {
+   "say": "Off Greece breed two in three of all these falcons.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ],
+   "why": "weighed as a tile of Conservation beside the share of Tilos; it stands in the first line of Range, and is not said twice"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird today, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Eleonora's falcon”, the revision of 16 November 2026: no sentence speaks of either; one tells of a ruler who shielded the nests of hawks and falcons from hunters in 1392. Wikidata, item Q212243, as it stood on 7 December 2026: the status alone."
+  }
+ ],
+ "doubts": [
+  "The season: one sentence of the article puts the breeding in late summer, another in early autumn. The lead says both, each with its own sentence.",
+  "The nest: the card prints “ground”; the article has the bird nest on cliffs of the coast. Both are shown, the card’s named as the card’s.",
+  "The wingspan: the article has 87–104 cm, Wikidata 0.95 m (shown behind the “i” as another source), the card 95 cm (not shown). They agree.",
+  "The weight: the article gives none. Wikidata’s two weights of grown birds (280.5 g for a male, 388 g for a female) are shown as Wikidata’s; the paper Wikidata cites was not read, and the half gram looks like a mean, which the item does not say. Its third weight, 26 g, is marked as a weight at birth and is not shown.",
+  "Wikidata’s “litter size” of 2.4 is no whole number and is not shown; its 30 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown. The clutch is the article’s, with its hedge.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article speaks of a status; the box of the species in the article names the same one, and a box is not cited.",
+  "The article has nothing on threats or on whether the numbers rise or fall: Conservation holds the status and the counts of one island, and a note in the sources says what was looked for. The one sentence on hunters of nests is of the year 1392 and is told as a fun fact.",
+  "The counts: a tenth of the world’s birds and 650 pairs on Tilos would make some 6,500 pairs in the world; the article does not say so, and the page does no sum. No sentence names a year for either count.",
+  "That no other bird keeps live prey is the article’s claim, in one short sentence without a year; the page tells it under the fun fact with that sentence behind its “i”. The article tells of the live prey twice (once in general, once for a study on Mogador Island); each is a fun fact of its own.",
+  "The card’s own line on Eleanor of Arborea (the first ruler of Europe to outlaw the hunting of birds’ nests) and the article’s (the first in all history, and of the nests of hawks and falcons) differ a little; the page tells the article’s.",
+  "The map rests on sentences alone. Filled: Greece (breeds, clause “named”: the sentence has the birds on islands off it, and says in brackets that two in three of all these falcons breed there; first written with the clause “part”, which a second reader of round 601 would not pass, since the sentence does not say whose the islands are); Cyprus (breeds, named; drawn as the area of that name, which is the whole island: the set counts it to Asia, so the ruling on a European land’s main part was not applied); the Canary Islands (breeds, named: a far part of Spain that the sentence names by itself); the Balearic Islands (breeds, clause “part”, for Ibiza, one of those islands); Madagascar (winters, named, from the sentence on its migration); Mozambique (lives, clause “part”: the sentence names its coast). Six areas.",
+  "Not filled: Spain’s main part, Algeria, Morocco, Croatia and Italy. The sentence has the bird on islands off them; such islands are a small part beside each land, and by the answer of 7 Dec 2026 a small part may be left unfilled with the line under the map saying which. Greece is named with the same word “off” and is filled all the same, because the sentence itself puts most of the world’s birds there: the two cases were weighed apart, and the builder may want to ask. A line under the map that gave this as the reason for Greece was doubted in round 602 (the reason rests on reading the brackets as said of Greece itself) and was taken out again; the line under the legend says that Greece is filled whole for islands off it. Morocco is also the land of the island of the study in the second fun fact: one small island, not filled. Kenya is named only as a land the tracked flight reached, and is in no line of the page. Sardinia is named for the lady, not for the bird. Tilos and the Dodecanese are no areas of the set; they lie inside Greece.",
+  "Madagascar is named twice: as the winter land (named outright) and, with Mozambique, as a land on whose coast the bird lives (a part). It is drawn once, as a winter land; the line under the map says so.",
+  "Food pictures: the build has no picture of a small bird that a reader of pictures has passed, none of a dragonfly and none of a bat; these are said in lines. The beetle under “large insects” is a pair a reader has already held (a stand-in)."
+ ],
+ "status_read": []
+}

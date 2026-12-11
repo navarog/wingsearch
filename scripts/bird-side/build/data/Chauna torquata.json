@@ -1,0 +1,1281 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chauna torquata",
+ "common": "Southern Screamer",
+ "card": {
+  "id": 682,
+  "common": "Southern Screamer",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 170,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "These birds fight over mates with sharp spurs but form large flocks when breeding is done.",
+  "power": "Tuck 1 [card] from your hand behind this bird, or discard 1 tucked [card] from behind this bird to draw 3 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 159,
+   "page": "119",
+   "lines": [
+    [
+     159,
+     29
+    ],
+    [
+     159,
+     30
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 159,
+     "page": "119",
+     "text_layer": "334. CHAUNA CHAVARIA (Linn.). (CRESTED SCREAMER.)",
+     "text": "334. CHAUNA CHAVARIA (Linn.). (CRESTED SCREAMER.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Chauna chavaria (Linn.)”, “(Crested Screamer.)”: the screamer of southern Brazil, Paraguay and La Plata, which is the card’s bird, the Southern Screamer; the book’s scientific name is today the name of the other screamer, of Colombia and Venezuela, which the book calls C. derbiana",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n158/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     3
+    ],
+    [
+     160,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "length 32-0 inches",
+     "text": "length 32·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 32-0 inches",
+       "scan": "length 32·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "label": "Length",
+   "value": "32·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "81.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     4
+    ],
+    [
+     160,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "Southern Brazil, Paraguay, and La Plata.",
+     "text": "Southern Brazil, Paraguay, and La Plata.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     5
+    ],
+    [
+     160,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "This majestic bird, called Chajd in the vernacular,, is common throughout the Plata district, in marshes and on the open level country abounding in water and succulent grasses, and ranges south to the neighbourhood of Bahia Blanca.",
+     "text": "This majestic bird, called Chajá in the vernacular, is common throughout the Plata district, in marshes and on the open level country abounding in water and succulent grasses, and ranges south to the neighbourhood of Bahia Blanca.",
+     "differences": [
+      {
+       "text_layer": "called Chajd in",
+       "scan": "called Chajá in"
+      },
+      {
+       "text_layer": "vernacular,, is",
+       "scan": "vernacular, is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     8
+    ],
+    [
+     160,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "It is most abundant on the pampas south of Buenos Ayres city, and on that vast expanse of perfectly level, green country the bird is seen at its best; it is there an important feature in the landscape; its vocal performances are doubly impressive on account of the profound silence of nature, and its singularity — the contrast between its aerial habit and ponderous structure — strikes one more forcibly where the view is so unobstructed and the atmosphere so pure.",
+     "text": "It is most abundant on the pampas south of Buenos Ayres city, and on that vast expanse of perfectly level, green country the bird is seen at its best; it is there an important feature in the landscape; its vocal performances are doubly impressive on account of the profound silence of nature, and its singularity—the contrast between its aerial habit and ponderous structure—strikes one more forcibly where the view is so unobstructed and the atmosphere so pure.",
+     "differences": [
+      {
+       "text_layer": "singularity — the",
+       "scan": "singularity—the"
+      },
+      {
+       "text_layer": "structure — strikes",
+       "scan": "structure—strikes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     16
+    ],
+    [
+     160,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "The Crested Screamer, like most of the larger birds and mammals in every part of the globe to which European emigration is attracted, is probably doomed to rapid extermination.",
+     "text": "The Crested Screamer, like most of the larger birds and mammals in every part of the globe to which European emigration is attracted, is probably doomed to rapid extermination.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     22
+    ],
+    [
+     160,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "It is partially aquatic in its habits; and in desert places is usually found in marshes, wading iu the shallow water, and occasionally swimming to feed on the seeds and succulent leaves of water-loving plants.",
+     "text": "It is partially aquatic in its habits; and in desert places is usually found in marshes, wading in the shallow water, and occasionally swimming to feed on the seeds and succulent leaves of water-loving plants.",
+     "differences": [
+      {
+       "text_layer": "wading iu the",
+       "scan": "wading in the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     25
+    ],
+    [
+     160,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "After the old giant grasses of the pampas had been eaten up by the cattle, and the sweet grasses of Europe had taken their place, the Screamers took kindly to that new food, preferring the clovers, and seemed as terrestrial in their feedinghabits as Upland Geese.",
+     "text": "After the old giant grasses of the pampas had been eaten up by the cattle, and the sweet grasses of Europe had taken their place, the Screamers took kindly to that new food, preferring the clovers, and seemed as terrestrial in their feeding-habits as Upland Geese.",
+     "differences": [
+      {
+       "text_layer": "their feedinghabits as",
+       "scan": "their feeding-habits as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     34
+    ],
+    [
+     160,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "It was a common thing a few years ago in the dry season to see them congregated in thousands: and so little afraid of man were they that I have often ridden through large scattered flocks without making the birds take wing.",
+     "text": "It was a common thing a few years ago in the dry season to see them congregated in thousands; and so little afraid of man were they that I have often ridden through large scattered flocks without making the birds take wing.",
+     "differences": [
+      {
+       "text_layer": "in thousands: and",
+       "scan": "in thousands; and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     39
+    ],
+    [
+     160,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "A curious thing about the Screamer is that it pairs for life, and yet is one of the most social of birds.",
+     "text": "A curious thing about the Screamer is that it pairs for life, and yet is one of the most social of birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     40
+    ],
+    [
+     160,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "But if a large flock is closely looked at, the birds are invariably seen methodically ranged in pairs.",
+     "text": "But if a large flock is closely looked at, the birds are invariably seen methodically ranged in pairs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 160,
+   "page": "120",
+   "lines": [
+    [
+     160,
+     41
+    ],
+    [
+     161,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 160,
+     "page": "120",
+     "text_layer": "Another",
+     "text": "Another",
+     "differences": []
+    },
+    {
+     "leaf": 161,
+     "page": "120",
+     "text_layer": "curious thing is that, notwithstanding the formidable weapons they possess (each wing being armed with two large spurs), they are extremely pacific in temper.",
+     "text": "curious thing is that, notwithstanding the formidable weapons they possess (each wing being armed with two large spurs), they are extremely pacific in temper.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n159/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     8
+    ],
+    [
+     161,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "They are very easily tamed, and in that state seem to show greater docility and intelligence than any of our domestic birds; and become so attached to their home that it is quite safe to allow them to fly about at will.",
+     "text": "They are very easily tamed, and in that state seem to show greater docility and intelligence than any of our domestic birds; and become so attached to their home that it is quite safe to allow them to fly about at will.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     14
+    ],
+    [
+     161,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "Towards dogs and cats they are often unfriendly; and when breeding it is dangerous for a strange person to approach the nest, as they will sometimes attack him with the greatest fury.",
+     "text": "Towards dogs and cats they are often unfriendly; and when breeding it is dangerous for a strange person to approach the nest, as they will sometimes attack him with the greatest fury.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     18
+    ],
+    [
+     161,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "The Screamer is a very heavy bird, and rises from the ground laboriously, the wings, as in the case of the Swan, making a loud noise.",
+     "text": "The Screamer is a very heavy bird, and rises from the ground laboriously, the wings, as in the case of the Swan, making a loud noise.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the left strip of the page was cut again with its margin and enlarged to 150 %: the line under “labori-” begins “ously,” with its o whole, at the full left margin; the cut-out of the second reading ended inside that o, so that only “usly” showed; the word is “laboriously”, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "the ground laboriously, the wings",
+        "picture_has": "the ground laboriusly, the wings",
+        "class": "letter"
+       }
+      ],
+      "note": "The print divides the word at the line end as labori- and the next line begins usly, at the full left margin; no o is printed between i and u. The line start is not cut off by the edge of the picture. All else agrees.",
+      "words": "The Screamer is a very heavy bird, and rises from the ground laboriously, the wings, as in the case of the Swan, making a loud noise.",
+      "then": "kept: the left strip of the page was cut again with its margin and enlarged to 150 %: the line under “labori-” begins “ously,” with its o whole, at the full left margin; the cut-out of the second reading ended inside that o, so that only “usly” showed; the word is “laboriously”, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     23
+    ],
+    [
+     161,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "On sunny windless days, especially in winter and spring, they often spend hours at a time in these sublime aerial exercises, slowly floating round and round in vast circles, and singing at intervals.",
+     "text": "On sunny windless days, especially in winter and spring, they often spend hours at a time in these sublime aerial exercises, slowly floating round and round in vast circles, and singing at intervals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     29
+    ],
+    [
+     161,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "The voice is very powerful.",
+     "text": "The voice is very powerful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     29
+    ],
+    [
+     161,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "When disturbed, or when the nest is approached, both birds utter at intervals a loud alarm-cry, resembling in sound the anger-cry of the Peacock, but twice as loud.",
+     "text": "When disturbed, or when the nest is approached, both birds utter at intervals a loud alarm-cry, resembling in sound the anger-cry of the Peacock, but twice as loud.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice8",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     31
+    ],
+    [
+     161,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "At other times its voice is exercised in a kind of singing performance, in which male and female join, and which produces the effect of harmony.",
+     "text": "At other times its voice is exercised in a kind of singing performance, in which male and female join, and which produces the effect of harmony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice9",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     40
+    ],
+    [
+     162,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "The Screamers sing all the year round, at all hours, both on the ground and when soaring; when in pairs the two birds invariably sing",
+     "text": "The Screamers sing all the year round, at all hours, both on the ground and when soaring; when in pairs the two birds invariably sing",
+     "differences": []
+    },
+    {
+     "leaf": 162,
+     "page": "121",
+     "text_layer": "together, and when in flocks they sing in concert.",
+     "text": "together, and when in flocks they sing in concert.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 162,
+   "page": "122",
+   "lines": [
+    [
+     162,
+     4
+    ],
+    [
+     162,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 162,
+     "page": "122",
+     "text_layer": "The nest is a large fabric placed among the low rushes and waterlilies, and is sometimes seen floating on the water, away from its moorings.",
+     "text": "The nest is a large fabric placed among the low rushes and water-lilies, and is sometimes seen floating on the water, away from its moorings.",
+     "differences": [
+      {
+       "text_layer": "and waterlilies,",
+       "scan": "and water-lilies,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 162,
+   "page": "122",
+   "lines": [
+    [
+     162,
+     6
+    ],
+    [
+     162,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 162,
+     "page": "122",
+     "text_layer": "The eggs are five, pointed at one end, pure white, and in size like the eggs of the domestic goose.",
+     "text": "The eggs are five, pointed at one end, pure white, and in size like the eggs of the domestic goose.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 162,
+   "page": "122",
+   "lines": [
+    [
+     162,
+     7
+    ],
+    [
+     162,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 162,
+     "page": "122",
+     "text_layer": "The young are clothed in yellow down like goslings, and follow the parents about from the date of hatching.",
+     "text": "The young are clothed in yellow down like goslings, and follow the parents about from the date of hatching.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n161/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     20
+    ],
+    [
+     161,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "Nevertheless, it loves soaring, and will rise in an immense spiral until it wholly disappears from sight in the zenith, even in the brightest weather; and considering its great bulk arid dark colour, the height it ultimately attains must be very great.",
+     "text": "Nevertheless, it loves soaring, and will rise in an immense spiral until it wholly disappears from sight in the zenith, even in the brightest weather; and considering its great bulk and dark colour, the height it ultimately attains must be very great.",
+     "differences": [
+      {
+       "text_layer": "bulk arid dark",
+       "scan": "bulk and dark"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice11",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 161,
+   "page": "121",
+   "lines": [
+    [
+     161,
+     33
+    ],
+    [
+     161,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 161,
+     "page": "121",
+     "text_layer": "The male begins, the female takes up her part, and then with marvellous strength and spirit they pour forth a torrent of strangely-contrasted sounds — some bassoon-like in their depth and volume, some like drumbeats, and others long, clear, and ringing. It is the loudest animalsound of the pampas, and its jubilant martial character strongly affects the mind in that silent melancholy wilderness.",
+     "text": "The male begins, the female takes up her part, and then with marvellous strength and spirit they pour forth a torrent of strangely-contrasted sounds—some bassoon-like in their depth and volume, some like drum-beats, and others long, clear, and ringing. It is the loudest animal-sound of the pampas, and its jubilant martial character strongly affects the mind in that silent melancholy wilderness.",
+     "differences": [
+      {
+       "text_layer": "sounds — some",
+       "scan": "sounds—some"
+      },
+      {
+       "text_layer": "like drumbeats,",
+       "scan": "like drum-beats,"
+      },
+      {
+       "text_layer": "loudest animalsound of",
+       "scan": "loudest animal-sound of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n160/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "range1",
+     "voice1",
+     "voice2",
+     "voice3",
+     "food1",
+     "food2",
+     "habits1",
+     "voice4",
+     "habits2",
+     "range3",
+     "habits3",
+     "nest1",
+     "voice5",
+     "voice6",
+     "voice7",
+     "nest2",
+     "voice8",
+     "voice9",
+     "nest3",
+     "nest4",
+     "nest5",
+     "habits4",
+     "voice11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 159,
+   "parts": [
+    [
+     "P. Z. S. 1868,",
+     "(Entrerios). * Cf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 160,
+   "parts": [
+    [
+     "Description. — Slaty",
+     "tail 8-0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 160,
+   "parts": [
+    [
+     "My observations of",
+     "of bird-life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 160,
+   "parts": [
+    [
+     "Their food was",
+     "the natives."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 160,
+   "parts": [
+    [
+     "Their flesh is",
+     "of a Swan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 162,
+   "parts": [
+    [
+     "It is not unusual,",
+     "other hours."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "range1",
+  "voice1",
+  "voice2",
+  "voice3",
+  "food1",
+  "food2",
+  "habits1",
+  "voice4",
+  "habits2",
+  "range3",
+  "habits3",
+  "nest1",
+  "voice5",
+  "voice6",
+  "voice7",
+  "nest2",
+  "voice8",
+  "voice9",
+  "nest3",
+  "nest4",
+  "nest5",
+  "habits4",
+  "voice11"
+ ]
+}

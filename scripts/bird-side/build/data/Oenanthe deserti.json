@@ -1,0 +1,658 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oenanthe deserti",
+ "common": "Desert Wheatear",
+ "card": {
+  "id": 380,
+  "common": "Desert Wheatear",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 27,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The desert wheatears that breed in the arid areas of Central Asia overwinter in northeast Africa.",
+  "power": "For each bird in your [grassland] with an [egg] on it, roll any 1 [die]. Choose 1 type of food you rolled, and gain 1 of that food from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 137,
+   "page": "25",
+   "lines": [
+    [
+     137,
+     2
+    ],
+    [
+     137,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "25",
+     "text_layer": "THE DESERT-WHEATEAR. SaxIcola deserti, Riippell.",
+     "text": "THE DESERT-WHEATEAR. Saxícola desérti, Rüppell.",
+     "differences": [
+      {
+       "text_layer": "SaxIcola deserti, Riippell",
+       "scan": "Saxícola desérti, Rüppell"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Desert-Wheatear”, Saxicola deserti, Rüppell: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n136/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 137,
+   "page": "25",
+   "lines": [
+    [
+     137,
+     4
+    ],
+    [
+     137,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "25",
+     "text_layer": "Although the Desert-Wheatear has a still more southern habitat than the preceding species, it has undoubtedly been obtained on three occasions in Great Britain.",
+     "text": "Although the Desert-Wheatear has a still more southern habitat than the preceding species, it has undoubtedly been obtained on three occasions in Great Britain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     2
+    ],
+    [
+     138,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "The above appear to be the only notices of the occurrence of the Desert-Wheatear in Europe.",
+     "text": "The above appear to be the only notices of the occurrence of the Desert-Wheatear in Europe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     4
+    ],
+    [
+     138,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "As the name implies, this species is to be found in dry, sandy regions, such as North Africa, Egypt, Nubia, Arabia, Palestine, Persia, Afghanistan, the plains of Turkestan up to an elevation of over 12,000 feet, and the mountain ranges to the north of Kashmir.",
+     "text": "As the name implies, this species is to be found in dry, sandy regions, such as North Africa, Egypt, Nubia, Arabia, Palestine, Persia, Afghanistan, the plains of Turkestan up to an elevation of over 12,000 feet, and the mountain ranges to the north of Kashmir.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     8
+    ],
+    [
+     138,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "In winter the bird occurs in North-western India, Scind, Baluchistan, Southern Persia, Somali-land and Abyssinia.",
+     "text": "In winter the bird occurs in North-western India, Scind, Baluchistan, Southern Persia, Somali-land and Abyssinia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     12
+    ],
+    [
+     138,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "The nest of the Desert-Wheatear is placed in crevices of rocks, walls of wells, in burrows, or under bushes.",
+     "text": "The nest of the Desert-Wheatear is placed in crevices of rocks, walls of wells, in burrows, or under bushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     13
+    ],
+    [
+     138,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "The eggs are of a greenish-blue, paler than those of the Black-throated Wheatear, with liver-coloured spots round the larger end: measurements 75 by •5 in.",
+     "text": "The eggs are of a greenish-blue, paler than those of the Black-throated Wheatear, with liver-coloured spots round the larger end: measurements ·75 by ·5 in.",
+     "differences": [
+      {
+       "text_layer": "75 by •5 in",
+       "scan": "·75 by ·5 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     16
+    ],
+    [
+     138,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "The food appears to be ants and other insects; the stomach of the bird shot at Alloa contained small flies.",
+     "text": "The food appears to be ants and other insects; the stomach of the bird shot at Alloa contained small flies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     17
+    ],
+    [
+     138,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "In its movements this species is even more restless than the Common Wheatear; and its song is said to be short and pleasing.",
+     "text": "In its movements this species is even more restless than the Common Wheatear; and its song is said to be short and pleasing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     22
+    ],
+    [
+     138,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "The male in spring has the crown sandy-grey, shading into buff on the back and lower wing-coverts; secondaries, brown in the centre, with pale margins; primaries blackish, with light margins to the inner webs, very conspicuous on the underside; under wing-coverts and axillaries black tipped with white; tail-coverts white; tail black, almost to the base; under parts white, washed with buff on the breast; throat and sides of neck to the shoulders black; a whitish streak above and behind the eye.",
+     "text": "The male in spring has the crown sandy-grey, shading into buff on the back and lower wing-coverts; secondaries, brown in the centre, with pale margins; primaries blackish, with light margins to the inner webs, very conspicuous on the underside; under wing-coverts and axillaries black tipped with white; tail-coverts white; tail black, almost to the base; under parts white, washed with buff on the breast; throat and sides of neck to the shoulders black; a whitish streak above and behind the eye.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     29
+    ],
+    [
+     138,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "Bill, legs and feet black; the latter small for the size of the bird.",
+     "text": "Bill, legs and feet black; the latter small for the size of the bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     30
+    ],
+    [
+     138,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "Length 5*6 in.; wing to the tip of 3rd and longest quill 3 \"6 in.",
+     "text": "Length 5·6 in.; wing to the tip of 3rd and longest quill 3·6 in.",
+     "differences": [
+      {
+       "text_layer": "5*6 in.",
+       "scan": "5·6 in."
+      },
+      {
+       "text_layer": "3 \"6 in.",
+       "scan": "3·6 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 138,
+   "page": "26",
+   "lines": [
+    [
+     138,
+     30
+    ],
+    [
+     138,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "26",
+     "text_layer": "Length 5*6 in.",
+     "text": "Length 5·6 in.",
+     "differences": [
+      {
+       "text_layer": "5*6",
+       "scan": "5·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n137/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "range2",
+     "size1",
+     "range3",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice1",
+     "look1",
+     "size2",
+     "size3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 137,
+   "parts": [
+    [
+     "The second, a",
+     "H. Gurney."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 137,
+   "parts": [
+    [
+     "Three wanderers of",
+     "^. siapa-"
+    ],
+    {
+     "leaf": 138,
+     "p": [
+      "ziun); and an",
+      "23rd 1880."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 138,
+   "parts": [
+    [
+     "The members of",
+     "genus Pratincola."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "range2",
+  "size1",
+  "range3",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice1",
+  "look1",
+  "size2",
+  "size3",
+  "number1"
+ ]
+}

@@ -1,0 +1,625 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dicaeum hirundinaceum",
+ "common": "Mistletoebird",
+ "card": {
+  "id": 314,
+  "common": "Mistletoebird",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 18,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Mistletoe fruits make up about 85 percent of this bird’s diet.",
+  "power": "Gain 1 [fruit] from the supply, or discard 1 [fruit] to gain 1 [nectar] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 595,
+   "page": "581",
+   "lines": [
+    [
+     595,
+     17
+    ],
+    [
+     595,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 595,
+     "page": "581",
+     "text_layer": "Sp. 358. DICAUM HIRUNDINACEUM. SwaLLow Dicaum.",
+     "text": "Sp. 358. DICÆUM HIRUNDINACEUM. Swallow Dicæum.",
+     "differences": [
+      {
+       "text_layer": "DICAUM HIRUNDINACEUM",
+       "scan": "DICÆUM HIRUNDINACEUM"
+      },
+      {
+       "text_layer": "SwaLLow Dicaum.",
+       "scan": "Swallow Dicæum."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Swallow Dicæum”, Dicæum hirundinaceum: the card's bird, the Mistletoebird",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n594/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 595,
+   "page": "581",
+   "lines": [
+    [
+     595,
+     31
+    ],
+    [
+     596,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 595,
+     "page": "581",
+     "text_layer": "By far the greater number of the Australians are, | believe, unacquainted with this beautiful little bird, yet",
+     "text": "By far the greater number of the Australians are, I believe, unacquainted with this beautiful little bird, yet",
+     "differences": [
+      {
+       "text_layer": "are, | believe",
+       "scan": "are, I believe"
+      }
+     ]
+    },
+    {
+     "leaf": 596,
+     "page": "582",
+     "text_layer": "there is scarcely an estate in either of the colonies in which it may not be found either as a permanent resident or an occasional visitor.",
+     "text": "there is scarcely an estate in either of the colonies in which it may not be found either as a permanent resident or an occasional visitor.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n594/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n594/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 596,
+   "page": "582",
+   "lines": [
+    [
+     596,
+     4
+    ],
+    [
+     596,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 596,
+     "page": "582",
+     "text_layer": "Its natural disposition, leading it to confine itself almost exclusively to the topmost branches of the loftiest trees, is doubtless the cause of its not being more generally known than it is; its rich scarlet breast, not even attracting notice at the distance from the ground at which it generally keeps; and, in obtaining specimens, I was more frequently made aware of its presence by its pretty warbling song than by its movements among the branches; so small an object, in fact, is most difficult of detection among the thick foliage of the lofty Casuarine, to which trees it is extremely partial, particularly to those growing on the banks of creeks and rivers.",
+     "text": "Its natural disposition, leading it to confine itself almost exclusively to the topmost branches of the loftiest trees, is doubtless the cause of its not being more generally known than it is; its rich scarlet breast, not even attracting notice at the distance from the ground at which it generally keeps; and, in obtaining specimens, I was more frequently made aware of its presence by its pretty warbling song than by its movements among the branches; so small an object, in fact, is most difficult of detection among the thick foliage of the lofty Casuarinæ, to which trees it is extremely partial, particularly to those growing on the banks of creeks and rivers.",
+     "differences": [
+      {
+       "text_layer": "Casuarine",
+       "scan": "Casuarinæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 596,
+   "page": "582",
+   "lines": [
+    [
+     596,
+     18
+    ],
+    [
+     596,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 596,
+     "page": "582",
+     "text_layer": "Whether the bird is attracted to this misseltoe-hke plant for the purpose of feeding upon its sweet and juicy berries I could not ascertain; its chief food is insects, but in all probability it may occasionally vary its food.",
+     "text": "Whether the bird is attracted to this misseltoe-like plant for the purpose of feeding upon its sweet and juicy berries I could not ascertain; its chief food is insects, but in all probability it may occasionally vary its food.",
+     "differences": [
+      {
+       "text_layer": "misseltoe-hke",
+       "scan": "misseltoe-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 596,
+   "page": "582",
+   "lines": [
+    [
+     596,
+     22
+    ],
+    [
+     596,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 596,
+     "page": "582",
+     "text_layer": "The Swallow Diczeum has neither the actions of the Pardalotes nor of the Honey-eaters; it differs from the former in its quick darting flight, and from the latter in its less prying, clinging, and creeping actions among the leaves, &e.",
+     "text": "The Swallow Dicæum has neither the actions of the Pardalotes nor of the Honey-eaters; it differs from the former in its quick darting flight, and from the latter in its less prying, clinging, and creeping actions among the leaves, &c.",
+     "differences": [
+      {
+       "text_layer": "Diczeum",
+       "scan": "Dicæum"
+      },
+      {
+       "text_layer": "&e.",
+       "scan": "&c."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 596,
+   "page": "582",
+   "lines": [
+    [
+     596,
+     30
+    ],
+    [
+     597,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 596,
+     "page": "582",
+     "text_layer": "Its song is a very animated and long-continued strain, but is uttered so mwardly, that it is almost necessary to stand beneath the tree upon which the bird is perched, before its notes can be heard. i It would appear that the range of this species extends to all parts of the Australian continent, since L have received",
+     "text": "Its song is a very animated and long-continued strain, but is uttered so inwardly, that it is almost necessary to stand beneath the tree upon which the bird is perched, before its notes can be heard. It would appear that the range of this species extends to all parts of the Australian continent, since I have received",
+     "differences": [
+      {
+       "text_layer": "so mwardly",
+       "scan": "so inwardly"
+      },
+      {
+       "text_layer": "heard. i It",
+       "scan": "heard. It"
+      },
+      {
+       "text_layer": "since L have",
+       "scan": "since I have"
+      }
+     ]
+    },
+    {
+     "leaf": 597,
+     "page": "583",
+     "text_layer": "specimens from every locality yet explored.",
+     "text": "specimens from every locality yet explored.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n595/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 597,
+   "page": "583",
+   "lines": [
+    [
+     597,
+     1
+    ],
+    [
+     597,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 597,
+     "page": "583",
+     "text_layer": "I found it breeding on the Lower Namoi, which proves that the interior of the country is inhabited by it as well as those portions between the ranges and the coast.",
+     "text": "I found it breeding on the Lower Namoi, which proves that the interior of the country is inhabited by it as well as those portions between the ranges and the coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 597,
+   "page": "583",
+   "lines": [
+    [
+     597,
+     13
+    ],
+    [
+     597,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 597,
+     "page": "583",
+     "text_layer": "Its beautiful purse-hke nest is composed of the white cotton-like substance found in the seed-vessels of many plants, and among other trees is sometimes suspended on a small branch of a Casuarina or an Acacia pendula.",
+     "text": "Its beautiful purse-like nest is composed of the white cotton-like substance found in the seed-vessels of many plants, and among other trees is sometimes suspended on a small branch of a Casuarina or an Acacia pendula.",
+     "differences": [
+      {
+       "text_layer": "purse-hke",
+       "scan": "purse-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 597,
+   "page": "583",
+   "lines": [
+    [
+     597,
+     16
+    ],
+    [
+     597,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 597,
+     "page": "583",
+     "text_layer": "The groundcolour of the eggs is dull white, with very minute spots of brown scattered over the surface; they are nine lines long by five and a half lines broad.",
+     "text": "The ground-colour of the eggs is dull white, with very minute spots of brown scattered over the surface; they are nine lines long by five and a half lines broad.",
+     "differences": [
+      {
+       "text_layer": "groundcolour",
+       "scan": "ground-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 597,
+   "page": "583",
+   "lines": [
+    [
+     597,
+     20
+    ],
+    [
+     597,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 597,
+     "page": "583",
+     "text_layer": "The male has the head, all the upper surface, wings, and tail black, glossed with steel-blue; primaries black; throat, breast, and under tail-coverts scarlet; flanks dusky; abdomen white, with a broad patch of black down the centre; irides dark brown; bill blackish brown; feet dark brown.",
+     "text": "The male has the head, all the upper surface, wings, and tail black, glossed with steel-blue; primaries black; throat, breast, and under tail-coverts scarlet; flanks dusky; abdomen white, with a broad patch of black down the centre; irides dark brown; bill blackish brown; feet dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "voice1",
+     "food2",
+     "food3",
+     "voice2",
+     "nest2",
+     "food4",
+     "nest3",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 595,
+   "parts": [
+    "Syn., Supp. vol. u. p. 250."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 595,
+   "parts": [
+    "Misc., vol. 1. p. 94. pl. 41."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 595,
+   "parts": [
+    [
+     "Crimson-throated Honey-sucker, Lewin,",
+     "Holl., pl. 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 595,
+   "parts": [
+    [
+     "Moo-ne-je-tang, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 595,
+   "parts": [
+    [
+     "Diceum hirundinaceum, Gould,",
+     "i. pl. 34."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 596,
+   "parts": [
+    [
+     "When perched on",
+     "very dissimilar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 597,
+   "parts": [
+    [
+     "Mr. White, of",
+     "numerous here."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 597,
+   "parts": [
+    [
+     "It appears to",
+     "passes whole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 597,
+   "parts": [
+    "I have met with it very far north.”"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "voice1",
+  "food2",
+  "food3",
+  "voice2",
+  "nest2",
+  "food4",
+  "nest3",
+  "size2"
+ ]
+}

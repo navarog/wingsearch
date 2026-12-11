@@ -1,0 +1,26 @@
+{
+ "bird": "Dendrocopos leucotos",
+ "files": {
+  "sections/wikipedia/White-backed_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/White-backed_woodpecker",
+   "fetched": "2026-12-07T15:12:50Z",
+   "bytes": 157787,
+   "sha256": "01e82fbdea3c943fc36c142c470498dc81dc47b24c81e8821adbedd63ee5cca4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q207290.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q207290.json",
+   "fetched": "2026-12-05T02:57:57Z",
+   "bytes": 175715,
+   "sha256": "130d4938b7f134396417a75447a5ad01e43f938813ffa05d0674450174538f4e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q207290.html": {
+   "url": "https://www.wikidata.org/wiki/Q207290",
+   "fetched": "2026-12-07T15:13:01Z",
+   "bytes": 612820,
+   "sha256": "f20bdbba0d9ee8d6ba9f027721c746805848aa0ad9b16cbc236ed807a1a09bbd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

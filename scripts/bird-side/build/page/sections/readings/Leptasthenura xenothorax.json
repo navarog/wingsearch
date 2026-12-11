@@ -1,0 +1,854 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird lives high in the Andes of Peru, and nowhere else.",
+   "key_sha256": "b410debe904adcd7885937980305c48e2f2e0ee79f79e53463a68fb5e48b52e2",
+   "note": "\"found only in […]\" carries \"nowhere else\". \"between 3,700 and […]\" carries \"high\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it lives: 3,700–4,550 m",
+   "key_sha256": "dc60c88ab7cb222b308f314f22bd4657369c018d078862d1ff60c5c46f96fd32",
+   "note": "\"occurs between 3,700 […]\". The figure, unit and span match, and leaving out \"most common in […]\" adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only a few places are known to have it.",
+   "key_sha256": "dadcf1c61c1ac1d41db5a2fb812cda0ebd05af732e2ac4f1de3e0f758197de1b",
+   "note": "\"only known from […]\". The line drops the departments' names, which is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–18 cm",
+   "key_sha256": "c3f57585b8ec409961321dfcd8918c13b1ebee139feb2421ecbc5c5bfbeb43e9",
+   "note": "\"16 to 18 cm ... long\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 13 g",
+   "key_sha256": "693867e2aac7014e4c5efd27314490f4eb36e274a7d82f39384c5dc3af765ac1",
+   "note": "\"weighs about 13 g\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is small, its tail long and its bill short.",
+   "key_sha256": "8c1ba8b6c992136f244b5249f156d3be4fe3193eba8262c82b2f48f2277def09",
+   "note": "\"small-bodied, long […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females are feathered alike.",
+   "key_sha256": "77b4b704586c9414c6de20e4f9b125873504b42b7605ee92612f44edb230ab05",
+   "note": "\"The sexes have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a white eyebrow stripe with a thin black edge on top. The rest of its face is streaked blackish and whitish.",
+   "key_sha256": "3b65df279ffd8e372cfafdcba15d3a4e72eee98aa86288df4a3792d6770c3ed8",
+   "note": "\"Adults have a […]\". \"Grown bird\" means adults, and the eyebrow stripe is the supercilium.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The top of its head is bright rufous.",
+   "key_sha256": "1554eaf4753e7e89ddcdd3b8b70fd6cb684126e1e447818d59fe6326fba8c251",
+   "note": "\"Their crown is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is a dull greyish brown, marked with narrow white streaks that are outlined in black.",
+   "key_sha256": "840d1bd27688a1ce063344feeed045788fe174b888069459ac13e5e8730ad068",
+   "note": "\"upperparts are dull […]\". The line leaves out how the streaks vary from the back to the rump, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coarse black mottling marks its whitish throat and upper breast; the rest of its underside is a plain pale grey-brown.",
+   "key_sha256": "6be1151911fd7106a424cb86845a7ffd7dd83e39208f62c491fbe588400dc3ff",
+   "note": "Matches 'throat and upper […].'",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main home is woodland of Polylepis trees. Now and then it turns up in mountain scrub.",
+   "key_sha256": "8a3cf22261b65e4512fc2e42ab5f6d37c50026ac187e0ff58c234eb49fab7132",
+   "note": "'primarily inhabits Polylepis […]' keeps both hedges as 'main home' and 'now and then'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it favours is primary forest in large stretches, though it will look for food in smaller patches too.",
+   "key_sha256": "1990a537244ff85901111dcb53306a8a9e5ed184fff73e50dd30478cf896e534",
+   "note": "Restates 'favors large areas […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In detail, what it eats is not known.",
+   "key_sha256": "7a4c8737466ae5fb82da011f04789ba659b79f7ec9efff3a2e099d7cfc571efc",
+   "note": "'its diet is […]' is carried exactly.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it works through thick leaves on the outermost branches and near the top of Polylepis trees, picking prey off the leaves.",
+   "key_sha256": "94a091995b041c2e2befeaf307840bd5a36454f8ae1bd15bcbe45d447c2e5f60",
+   "note": "'typically forages ... in dense foliage […]'. The hedge 'typically' is kept, and 'acrobatically' is only left out.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food as a pair or in a small family group.",
+   "key_sha256": "8d6c52a10cd181dcf0a380f5e48b4f25f5e059799b9dcbce3901f503477d93bb",
+   "note": "'It forages in […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It regularly joins flocks in which several species feed together.",
+   "key_sha256": "c011fb4444d1a3ebecf0823da855ade31c59382b94e4143c729e155407cc4b1e",
+   "note": "'regularly joins mixed […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "41e6e8cf67836773df666cd89568954d2cecc05c916df5fac36ffd904ca044ae",
+   "note": "The grounds say 'Only one nest […]' and that it 'contained two eggs'. The name 'Eggs in a clutch' can be read as the species' usual clutch size, which a single nest does not carry.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People know of one nest only: a cup made of bark fibres, lichen and moss, set in a natural hole of a tree, a Polylepis racemosa.",
+   "key_sha256": "2ec242f18d085945b77ab4c6cad3eb80a300f53d81675124cf2c712e1780a8b5",
+   "note": "'Only one nest […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs take to hatch, and the chicks to fledge, is not known.",
+   "key_sha256": "cae281fd8a7fb610682043da4349538468b7d27069fc50dd50b30d9c0c0fe222",
+   "note": "'The incubation period […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the nest is a job for both parents, and so is feeding the chicks.",
+   "key_sha256": "ccd31d8dbcf1e6e918cc6e05238afa18aa8b8eee1aea93596ed97d291c7629b9",
+   "note": "The grounds say \"Both parents build […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is monogamous: one male pairs with one female.",
+   "key_sha256": "d2a5132a8dd561f82726c6968334381bf6fb9cd074b7c9824ffee42e093f5384",
+   "note": "The grounds say \"It is monogamous.\" The line only explains the word in plainer terms.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding season is not fully known. October and November are part of it.",
+   "key_sha256": "dbe59e1899acf08e92c8dd62221e68740bf2612e04bd3b1be69bd824b3b18ceb",
+   "note": "The grounds say the season \"has not […]\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very vocal bird.",
+   "key_sha256": "a5fee59ed45da06b5ccd0ee0277ac2745a8b2d966ec49679199119e4ac0db38a",
+   "note": "The grounds say \"is very vocal\"; the line leaves out the part about singing while foraging.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a fast, dry trill that descends. Sometimes one to four shorter notes lead into it.",
+   "key_sha256": "3d25addea7786e010e284619f46b80da5179a2f8b9c05bae01306d3bd0304f14",
+   "note": "The grounds say \"a rapid, dry […]\"; \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song lasts two seconds.",
+   "key_sha256": "913a93c08e804d4f6dfd330d5a4295e1a415db249116f50a92334d58e30e0558",
+   "note": "The quoted description ends \"and lasting two seconds\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call it keeps contact with is a single note, written check or tjit.",
+   "key_sha256": "9b29d492d3d06969dfcadd7ce77c294a1af493f7fd267ca7a69228cdcde033da",
+   "note": "The grounds say \"Its contact call […]'\", which is a single note.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another sound is a string of notes written tleet.",
+   "key_sha256": "39101abb7cc05beccb28d8c9fde25410b660fd18087cc50480a3961b91f6153f",
+   "note": "The grounds say \"it also makes […]'\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru is filled whole. The sentences place the bird only in the Andes there, at a few spots in two departments, Cuzco and Apurímac; the map has no area of its own for these.",
+   "key_sha256": "58de450ef259f8e8e85155499f03b5fd9bf931880aa4c275ace3df7fa77faeb4",
+   "note": "The grounds say \"endemic to Peru\", \"found only in […]\" and \"a few locations […]\". The map's set has Peru as its only area here.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The places where it is known lie in two departments of Peru: Cuzco and Apurímac.",
+   "key_sha256": "f50330cbd4eae31b7b3c027860ee9756c476cfd2caac8e42caf54149c4845cd9",
+   "note": "The grounds say \"only known from […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a resident: it stays the whole year, all over its range.",
+   "key_sha256": "cd68a0f8a3c04ae7d80580872fcf4b12f487b75dfcb89f5afd2cc7b2c7aabb2d",
+   "note": "The ground says \"a year-round […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2024 its listing is Near Threatened. Before that the IUCN counted it as Endangered from 2000 to 2024, as Critically Endangered in 1994, and as Threatened in 1988, its first assessment.",
+   "key_sha256": "23ec7a63c3bded2aa5021a0303f44d735e8acc0a7cfb7182939f96224da352a4",
+   "note": "The ground gives \"originally in 1988 … Threatened\", \"1994 as Critically Endangered\", \"2000 – 2024 as Endangered\" and \"As of 2024 … Near Threatened\". \"Originally\" carries \"its first assessment\".",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fires and grazing damage the places where it lives; they are among the main threats to it.",
+   "key_sha256": "41644c7383895717f130cf2ca0c4d64f630d4673d701fd46878bc760c27fbb9f",
+   "note": "The ground says \"Primary threats … include habitat degradation […]\". \"Among the main threats\" keeps the hedge of \"include\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article quotes a source that calls the Polylepis forests of the high Andes one of the world’s most threatened kinds of woodland, still declining in amount and in quality.",
+   "key_sha256": "ddc0c5cbc2554e56423ec575d11871708d14424350a55a23d05ae3a09347b459",
+   "note": "The quote says \"one of the […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Cordillera Vilcanota, work based in the local communities is restoring woodland at three places: Cancha-Cancha, Hulloc and Abra Malaga.",
+   "key_sha256": "24ed972313320ae19abcf6db26d3cca12a2f2a4c73872b88c5e63db3510876a4",
+   "note": "The quote says \"Community-based woodland habitat […])\". The line gives the same three places in another order.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Peruvian non-governmental organisation, ECOAN (Asociación Ecosistemas Andinos), guides the work.",
+   "key_sha256": "03f70c4cb8cfca4023c259febd3203dbe2c020926e3ee3930e58f3679e2c7860",
+   "note": "The quote says the work is \"under the guidance […])\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tips of its tail feathers are bare shafts, which makes the tail look spiny.",
+   "key_sha256": "ea3ce0b17d97703d1808cdcb88f7750c4933b89a79a0eea524b518db0038964b",
+   "note": "The ground says \"the feathers have […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often sings while it is looking for food.",
+   "key_sha256": "cd69177653ab199a3554bcc149c789f4a4b6e374e131ef5683ccd02d66853d27",
+   "note": "The ground says \"often sings while foraging\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it is an acrobat when it looks for food.",
+   "key_sha256": "3db273327219d1906f02ca768ebd4ec60a474b811fa630015cc612774dc530f9",
+   "note": "The ground says \"It typically forages acrobatically\", and the line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Leptasthenura xenothorax.",
+   "key_sha256": "da46fc44e7833704f39fb694728721fefa369a1f13dfbd27a4f06892037abf49",
+   "note": "The ground names the bird as \"The white-browed […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the ovenbirds, the family Furnariidae, and there to the subfamily Furnariinae.",
+   "key_sha256": "33b49766ca635868f581910b9ccaf8e9eb9aef44100a8a133a2d16d4012444e2",
+   "note": "The ground says \"in the Furnariinae […]\", which is exactly what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species is monotypic: it is not divided into subspecies.",
+   "key_sha256": "4d5370c78316cacee3e32859f520a39c1cb480b7aa2776a65decc94be12aba82",
+   "note": "The ground says \"The white-browed […].\" The line's gloss \"not divided into subspecies\" only restates that word.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-browed tit-spinetail”, the revision of 11 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1270671, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "1fa7a54d7d1993101cfb23aca8597c59416cbaa63bbc39e46d8969942d414afd",
+   "note": "The article's only figures are length (16 to 18 cm), weight (about 13 g) and elevation. No sentence or box row gives a wingspan, and the Wikidata statements read (P141, P183, P181) hold no P2050."
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower heights of this belt are where it is commonest.",
+   "key_sha256": "d48b2458171610c5a6db6bf427ef21cc3d17664221e71dfa76121588a5a13c3a",
+   "note": "The ground says \"between 3,700 and […]\", and the line keeps that sense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “arthropods”: beetles are one kind of them.",
+   "key_sha256": "6efb5ed9b7617526e4d78c2ad9f898dcf32a860f5445510c2b89a5d05a1f007c",
+   "note": "The ground gives only \"feeds on arthropods\" and the picture's name, flying-beetle. That beetles are a kind of arthropod is not stated in any ground, and the reader check of the picture is marked \"unread\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru is filled for a sentence of Wikipedia’s that names the country alone. The first line below names two departments, which the map cannot draw by themselves: so all of Peru is filled, though the bird is known from only a few places.",
+   "key_sha256": "23e74301e2c2d63583fcc4f40434bae94d102fc453bb97d7d4e72645843601ba",
+   "note": "The ground \"It is endemic […]\" names the country alone. The page's line names \"Cuzco and Apurímac\", and \"only known from […]\" carries \"known from only a few places\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9537cfc613ee827950f47669430913164c00e5d017149a4a8ba9c2fd111f1390",
+   "note": "\"It is endemic […]\" names Peru without a hedge as the land where the bird lives, so it carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5f3341c94307323207eec80871d3e1829219f434c04011d61e6e2077632236b8",
+   "note": "The lead sentence says only \"a Near Threatened species\", with no year, so it states no other Red List status and no newer year than Wikidata's.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "62dc3c92399ed235ff9cc79aa0cf24dcbb6f4b3e05ad95d23ad094ee983067cb",
+   "note": "The quoted sentence speaks of Polylepis forest ecosystems being threatened. It states no Red List status of the bird and no year.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "High in the Andes of Peru",
+   "key_sha256": "0c26057e628457c4551414cccba2b4bc66a6e7a08bfb27aa5adcf2863f5771db",
+   "note": "\"found only in […]\" and \"between 3,700 and […]\" carry \"High in the Andes of Peru\"; the title claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c3eae611c3937a3d4ddb29c66f16e2992259aa8954ddebe2eb1f672f7f402063",
+   "note": "Every line under 'Size and look' is about length, weight, shape or plumage, and each is carried by the sentences given ('16 to 18 cm', 'about 13 g', 'sexes have the […]', crown, upperparts, underparts).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the one known nest.",
+   "key_sha256": "ced9c1425e640ad27542a5a05905ddceb45acfa5b72f1bcdd67c3ac8ae3f000d",
+   "note": "'Only one nest […]… contained two eggs' carries 'In the one known nest' over '2 eggs'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song, as Wikipedia writes it",
+   "key_sha256": "74d08e82aa6bebf6b4bc75bdbebf8dfe407537603ef0ad4d8af76f3dd2db8d71",
+   "note": "The block 'tjit tjit trrrrrrreeeeeeeeuuu' stands in Wikipedia's sentence on the song, inside its quotation, so 'as Wikipedia writes it' holds.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9e7fcd99702790c2fd06ba22a8c2758f352cf85d763612e2daf3f3c9b06ff892",
+   "note": "The lines rest on 'very vocal', the quoted song ('rapid, dry descending trill… 1-4 shorter […]… lasting two seconds') and the calls ('a check or […]'). Being vocal is behaviour, so the title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Name and family",
+   "key_sha256": "0b29fe336a8a97e4c09dfbcbb2f20803e37aff362a5e42b25ecb2d61322380c5",
+   "note": "The scientific name, 'Furnariinae subfamily of […]' and 'monotypic' carry everything under 'Name and family'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, in the one known nest: 2 eggs",
+   "key_sha256": "d0212dad1aa4d573d7a605a1bd3040e628cb79568416d4bdeb967a5c12962f0d",
+   "note": "The grounds say \"Only one nest […]\" and that it \"contained two eggs\". The line keeps this to the one known nest and gives 2 eggs, though the grounds do not say two eggs was the full clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “arthropods”.",
+   "key_sha256": "a876c5e044eb8e8e50650b323af009acbf570e765085079ad63028526c608126",
+   "note": "The page shows the beetle picture (flying-beetle) under the word \"arthropods\", which the grounds give as the bird's food (\"feeds on arthropods\"). The note says only what the picture stands for. The reader test of the picture is blank, but that does not make the note's claim untrue.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “arthropods”.",
+   "key_sha256": "aefaeca155bd7da1410657e969cddb71c750271185b49de58a0b32c3f4b4493b",
+   "note": "The picture is described as \"a beetle seen from above\" and the reader found it fits \"arthropods\". The line only says the beetle stands for the word, which is on the page and rests on \"feeds on arthropods\", and it does not claim that the bird eats beetles.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "call1",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "The call it keeps contact with is a single note.",
+   "key_sha256": "e5455f5c6dde50a95a216726a2750d4a98e05870900035883565faaabd38a926",
+   "note": "The grounds say the contact call is […]\", which is one note. The line keeps that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "Another sound is a string of notes.",
+   "key_sha256": "c5199c66e636e4287def7c4e74371075fa08c3f0c2aa5f8c745b3e8098dd597d",
+   "note": "\"it also makes […]\" carries \"a string of notes\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "950",
+   "verdict": "doubt",
+   "line": "Behaviour and voice",
+   "key_sha256": "b4a05ad8be7ba69c7181ed3f7c962dbe67484ae171120ddbc33f22d37f6915d8",
+   "note": "Every line under the title is about voice: \"very vocal\", the song and the calls. The part of the source about foraging is not shown, so \"Behaviour\" may claim more than stands under it, unless being very vocal counts as behaviour.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptasthenura xenothorax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "951",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "f9d063242149f4cc739a7becd1157fe07849b60acf913a9d19cee6e44bcf5d74",
+   "note": "Every line under the title speaks of the bird's sounds: \"very vocal\", its song (\"a rapid, dry […]\"), its \"contact call\" and \"a series of […]\". So \"Its voice\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1300 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coccyzus americanus",
+ "common": "Yellow-Billed Cuckoo",
+ "card": {
+  "id": 258,
+  "common": "Yellow-Billed Cuckoo",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 46,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Yellow-billed cuckoos lay their eggs in other birds' nests when food is abundant.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on a bird with a [bowl] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-4",
+   "leaf": 559,
+   "page": "293",
+   "lines": [
+    [
+     559,
+     15
+    ],
+    [
+     559,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "293",
+     "text_layer": "THE YELLOW-BILLED CUCKOO. +Coccyzus AMERICANUs, Linn.",
+     "text": "THE YELLOW-BILLED CUCKOO. COCCYZUS AMERICANUS, Linn.",
+     "differences": [
+      {
+       "text_layer": "+Coccyzus AMERICANUs, Linn.",
+       "scan": "COCCYZUS AMERICANUS, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Yellow-billed Cuckoo”, “Coccyzus americanus, Linn.”: the card’s bird, under the name it has today",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n428/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 560,
+   "page": "294",
+   "lines": [
+    [
+     560,
+     8
+    ],
+    [
+     560,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "294",
+     "text_layer": "The flight of the bird now before you is rapid, silent, and horizontal, as it moves from one tree to another, or across a field or river, and is generally continued amongst the branches of the trees in our woods.",
+     "text": "The flight of the bird now before you is rapid, silent, and horizontal, as it moves from one tree to another, or across a field or river, and is generally continued amongst the branches of the trees in our woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 560,
+   "page": "294",
+   "lines": [
+    [
+     560,
+     23
+    ],
+    [
+     560,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "294",
+     "text_layer": "These notes may be represented by the word cow, cow, repeated eight or ten times with increasing rapidity.",
+     "text": "These notes may be represented by the word cow, cow, repeated eight or ten times with increasing rapidity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 560,
+   "page": "294",
+   "lines": [
+    [
+     560,
+     24
+    ],
+    [
+     560,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "294",
+     "text_layer": "In fact, from the resemblance of its notes to that word, this Cuckoo is named Covwbird in nearly every part of the Union.",
+     "text": "In fact, from the resemblance of its notes to that word, this Cuckoo is named Cow-bird in nearly every part of the Union.",
+     "differences": [
+      {
+       "text_layer": "named Covwbird in",
+       "scan": "named Cow-bird in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 560,
+   "page": "294",
+   "lines": [
+    [
+     560,
+     26
+    ],
+    [
+     560,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "294",
+     "text_layer": "The Dutch farmers of Pennsylvania know it better by the name of Rain Crow, and in Louisiana the French settlers call it Coucow.",
+     "text": "The Dutch farmers of Pennsylvania know it better by the name of Rain Crow, and in Louisiana the French settlers call it Coucou.",
+     "differences": [
+      {
+       "text_layer": "call it Coucow.",
+       "scan": "call it Coucou."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 560,
+   "page": "294",
+   "lines": [
+    [
+     560,
+     32
+    ],
+    [
+     560,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "294",
+     "text_layer": "It prefers the Southern States for its residence, and when very mild winters occur in Louisiana, some individuals remain there, not finding it necessary to go farther south.",
+     "text": "It prefers the Southern States for its residence, and when very mild winters occur in Louisiana, some individuals remain there, not finding it necessary to go farther south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 560,
+   "page": "294",
+   "lines": [
+    [
+     560,
+     36
+    ],
+    [
+     560,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "294",
+     "text_layer": "I have met with it in all the low grounds and damp places in Massachusetts, along the line of Upper Canada, pretty high on the Mississippi and Arkansas, and in every state between these boundary lines.",
+     "text": "I have met with it in all the low grounds and damp places in Massachusetts, along the line of Upper Canada, pretty high on the Mississippi and Arkansas, and in every state between these boundary lines.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 561,
+   "page": "295",
+   "lines": [
+    [
+     561,
+     2
+    ],
+    [
+     561,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "295",
+     "text_layer": "They feed on insects, such as caterpillars and butterflies, as well as on berries of many kinds, evincing a special predilection for the mulberry.",
+     "text": "They feed on insects, such as caterpillars and butterflies, as well as on berries of many kinds, evincing a special predilection for the mulberry.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 561,
+   "page": "295",
+   "lines": [
+    [
+     561,
+     14
+    ],
+    [
+     561,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "295",
+     "text_layer": "The nest is simple, flat, composed of a few dry sticks and grass, formed much like that of the Common Dove, and, like it, fastened to an horizontal branch, often within the reach of man, who seldom disturbs it.",
+     "text": "The nest is simple, flat, composed of a few dry sticks and grass, formed much like that of the Common Dove, and, like it, fastened to an horizontal branch, often within the reach of man, who seldom disturbs it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 561,
+   "page": "295",
+   "lines": [
+    [
+     561,
+     18
+    ],
+    [
+     561,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "295",
+     "text_layer": "The eggs are four or five, of a rather elongated oval form, and bright green colour.",
+     "text": "The eggs are four or five, of a rather elongated oval form, and bright green colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 561,
+   "page": "295",
+   "lines": [
+    [
+     561,
+     19
+    ],
+    [
+     561,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "295",
+     "text_layer": "They rear only one brood in a season, unless the eggs are removed or destroyed.",
+     "text": "They rear only one brood in a season, unless the eggs are removed or destroyed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat8",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 563,
+   "page": "297",
+   "lines": [
+    [
+     563,
+     30
+    ],
+    [
+     563,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "297",
+     "text_layer": "Breeds from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains.",
+     "text": "Breeds from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n432/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n432/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 563,
+   "page": "297",
+   "lines": [
+    [
+     563,
+     31
+    ],
+    [
+     563,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "297",
+     "text_layer": "Many spend the winter in the Floridas.",
+     "text": "Many spend the winter in the Floridas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n432/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n432/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 564,
+   "page": "298",
+   "lines": [
+    [
+     564,
+     10
+    ],
+    [
+     564,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 564,
+     "page": "298",
+     "text_layer": "Length 124 inches, extent of wings 16; bill along the ridge 1, along the gap 14.",
+     "text": "Length 12½ inches, extent of wings 16; bill along the ridge 1, along the gap 1⅓.",
+     "differences": [
+      {
+       "text_layer": "Length 124 inches",
+       "scan": "Length 12½ inches"
+      },
+      {
+       "text_layer": "the gap 14.",
+       "scan": "the gap 1⅓."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n433/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 564,
+   "page": "298",
+   "lines": [
+    [
+     564,
+     10
+    ],
+    [
+     564,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 564,
+     "page": "298",
+     "text_layer": "Length 124 inches",
+     "text": "Length 12½ inches",
+     "differences": [
+      {
+       "text_layer": "Length 124 inches",
+       "scan": "Length 12½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n433/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n433/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "voice3",
+     "voice4",
+     "nest1",
+     "range2",
+     "range4",
+     "food2",
+     "nest2",
+     "nest3",
+     "nest4",
+     "habitat8",
+     "range7",
+     "size7",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 559,
+   "parts": [
+    [
+     "Were I inclined,",
+     "from nature."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 560,
+   "parts": [
+    [
+     "But I am deviating",
+     "and depicted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 560,
+   "parts": [
+    [
+     "During its southward",
+     "company together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 560,
+   "parts": [
+    [
+     "On the other",
+     "weeks after."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 560,
+   "parts": [
+    [
+     "They do not fly",
+     "same day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 560,
+   "parts": [
+    [
+     "At this season,",
+     "young bull-frog."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 560,
+   "parts": [
+    [
+     "On this latter",
+     "dangerous enemy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 560,
+   "parts": [
+    [
+     "This bird is",
+     "far north."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 560,
+   "parts": [
+    [
+     "Its appearance in",
+     "there seem"
+    ],
+    {
+     "leaf": 561,
+     "p": [
+      "to appropriate certain",
+      "and plenty."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 561,
+   "parts": [
+    [
+     "In autumn they",
+     "until satiated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 561,
+   "parts": [
+    [
+     "They now and",
+     "a beetle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 561,
+   "parts": [
+    [
+     "They are seldom",
+     "discontinue them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 561,
+   "parts": [
+    [
+     "The young are",
+     "first weeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 561,
+   "parts": [
+    [
+     "Towards autumn they",
+     "the table."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 561,
+   "parts": [
+    [
+     "Whilst at Charleston",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 561,
+   "parts": [
+    [
+     "This I did in",
+     "we were."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 561,
+   "parts": [
+    [
+     "One of the old",
+     "after awhile."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 561,
+   "parts": [
+    "The nest was taken, and carefully handed to me."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 561,
+   "parts": [
+    [
+     "It still contained",
+     "about a week."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 561,
+   "parts": [
+    [
+     "There were also",
+     "lately laid."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 561,
+   "parts": [
+    "The two young birds which escaped from the nest, clung so",
+    {
+     "leaf": 562,
+     "p": [
+      "firmly to the",
+      "the hand."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 562,
+   "parts": [
+    [
+     "Mr. Ruerr assured",
+     "shewed to us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 562,
+   "parts": [
+    [
+     "He stated that",
+     "in succession."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 562,
+   "parts": [
+    [
+     "On thinking since",
+     "one season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 562,
+   "parts": [
+    [
+     "If it, as I suspect,",
+     "be allied."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 562,
+   "parts": [
+    [
+     "And if our Cow-pen-bird",
+     "usually produces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 562,
+   "parts": [
+    [
+     "Having mentioned the",
+     "following note."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 562,
+   "parts": [
+    [
+     "The female evidently",
+     "first egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 562,
+   "parts": [
+    [
+     "Thus I have found",
+     "about to fly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 562,
+   "parts": [
+    [
+     "These species are",
+     "saw afew."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 562,
+   "parts": [
+    "It has been observed on the Columbia river by Mr. TownsEND."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 562,
+   "parts": [
+    [
+     "Many spend the",
+     "the Floridas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 562,
+   "parts": [
+    [
+     "The eggs measure",
+     "greenish-blue colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 563,
+   "parts": [
+    [
+     "I must not omit",
+     "downy couch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 563,
+   "parts": [
+    [
+     "I have often",
+     "spent there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 563,
+   "parts": [
+    [
+     "The branch, among",
+     "seven inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 563,
+   "parts": [
+    [
+     "It is found growing",
+     "and Mississippi."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 563,
+   "parts": [
+    [
+     "The fruit, which",
+     "glossy seeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 563,
+   "parts": [
+    "The wood is light, soft, brittle, and almost useless."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 563,
+   "parts": [
+    [
+     "The numerous islands",
+     "this tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 563,
+   "parts": [
+    "Biog., vol. i. p. 18; vol. v. p. 520."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 563,
+   "parts": [
+    [
+     "Feet short; tarsus",
+     "compressed, arched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 564,
+   "parts": [
+    [
+     "In a female of",
+     "tail 574."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 564,
+   "parts": [
+    [
+     "The tongue isvery",
+     "7 twelfths"
+    ],
+    {
+     "leaf": 565,
+     "p": [
+      "long, at its",
+      "in breadth."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 565,
+   "parts": [
+    [
+     "The stomach, cde,",
+     "small fasciculi."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 565,
+   "parts": [
+    [
+     "It is turgid",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 565,
+   "parts": [
+    [
+     "The intestine, e/g",
+     "24 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 565,
+   "parts": [
+    [
+     "The ceca, 7 7,",
+     "extremity obtuse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 565,
+   "parts": [
+    [
+     "Trachea 24 inches",
+     "dimidiate rings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 565,
+   "parts": [
+    "Amer., vol. ii. p. 383.—ANoNA TRILOBA, Willd., Sp."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 565,
+   "parts": [
+    [
+     "Sept., vol. iii.",
+     "Linn.—ANona, Juss."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 565,
+   "parts": [
+    [
+     "The leaves are",
+     "dark purple."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "voice3",
+  "voice4",
+  "nest1",
+  "range2",
+  "range4",
+  "food2",
+  "nest2",
+  "nest3",
+  "nest4",
+  "habitat8",
+  "range7",
+  "size7",
+  "number1"
+ ]
+}

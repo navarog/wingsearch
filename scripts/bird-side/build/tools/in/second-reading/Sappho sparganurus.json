@@ -1,0 +1,38 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: number, name in bold capitals, '(Lesson).' in capital and small letters, then the English name in capitals inside brackets with the stop before the closing bracket.",
+   "words": "232. SPARGANURA SAPPHO (Lesson). (SAPPHO HUMMING-BIRD.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised decimal points in the print (6·2, 2·5, 4·1), as in the words. 'tail-coverts' stands across a line end (tail- / coverts); the same compound is hyphened within a line just above.",
+   "words": "Description.—Head, upper back, wing-coverts, and under surface shining bronze-green; lower back and upper tail-coverts shining crimson; tail dark brown at base, remaining part fiery orange, tipped with black; basal half of outer web of external rectrices pale brown; wings purplish brown; under tail-coverts light brown with purplish centres; bill and feet black: whole length 6·2 inches, wing 2·5, tail 4·1."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 6·2.",
+   "words": "length 6·2 inches"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Female: crown and back greenish brown; throat and sides of face buffy white, spotted with green; rest of under surface whitish, with large spots of green on the flanks; rump and upper tail-coverts shining crimson; central rectrices crimson, lateral rectrices brownish glossed with crimson; outer web of external rectrix white; bill and feet black."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before 'Bolivia', outside the words given.",
+   "words": "Bolivia and North-western Argentina."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Dr. Burmeister tells us that the Sappho Humming-bird is not uncommon in Mendoza, Catamarca, and Tucuman, but keeps to the mountains, and does not descend on to the plains."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'neighbourhood' is divided at a line end. The D of the second 'Dr.' has a small dark stroke across its stem (a blemish in the print); it still reads D.",
+   "words": "In the neighbourhood of Mendoza it specially affects the flowers of Loranthus cuneifolius; at Tucuman Dr. Burmeister found it also on the orange-blossoms."
+  }
+ }
+}

@@ -1,0 +1,965 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is famous for its call.",
+   "key_sha256": "24b72b8ff161f15da0512a338b9fa9a7a617ffae1eceb9b178b3dc9c3a9f1599",
+   "note": "The ground says \"[The] Screaming Piha […]\"; the line keeps this and leaves out details.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "call-far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far the call carries: up to 400 m",
+   "key_sha256": "47e2edc8e889543e244436773fe6d63b6064787016ec8e59438ee25add583504",
+   "note": "The ground says the call is \"audible through […]\"; the hedge \"up to\" and the figure are kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One metre from the bird, the song is louder than 110 decibels.",
+   "key_sha256": "171fc430d295823b6f3f4612139f8090554af06769d7e22e7f42362e065cf87d",
+   "note": "The ground says \"The song exceeds […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To a human ear, that loudness lies between uncomfortable and painful.",
+   "key_sha256": "b7737ddae0c5faf29f394168be4df9887826d42845968bf54c93a03ef721a652",
+   "note": "The ground says \"translated for human […]'\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People think that only the white bellbird, of all birds, is louder.",
+   "key_sha256": "f3f6c5b6a1b4eb8be4d32a636284d2234ab63726c5f444a54cbec6d672766cb7",
+   "note": "The ground says the loudness \"is thought […]\"; the line keeps the hedge as \"People think\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 24–26 cm",
+   "key_sha256": "46b0ae99b349915ff2b16f1a6668ee8388493dc0702fe214f354305d7907504b",
+   "note": "The ground says the bird \"is 24 to […] ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 68–87 g",
+   "key_sha256": "06b9dba81f74810b28ed44de90880ddbfc7c46bc63b695eeca002e149101d39c",
+   "note": "The ground says it \"weighs 68 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females wear the same colours. A grown bird is medium grey on top and a paler grey underneath, palest of all on the throat.",
+   "key_sha256": "1a945dd1e71c3cf4f99062f5c6b9a338549d3746dcf87391768272e51771eb97",
+   "note": "The grounds say \"The sexes have […]\" and \"underparts are a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is browner or duskier, and so are the flight feathers of its wings.",
+   "key_sha256": "c28f1e9fb74c3ca75eae4608305513a42f205a391d43affe2ffc007750b9c370",
+   "note": "The ground says \"Their tail and […]\"; the line leaves out the greater coverts, which is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like grown ones, except that their wing coverts and the tips of their tail feathers are cinnamon rufous.",
+   "key_sha256": "904395ec6e9e12eb13740a076362a59f520b81b7bd5127a505c600164c6d96ab",
+   "note": "The ground says \"Juveniles resemble adults […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is evergreen forest in the lowlands.",
+   "key_sha256": "64d1939d787fc66f151c53243ef990eab93f6609dbceb85ef4130335579abdfd",
+   "note": "The grounds say \"inhabits lowland evergreen forest\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly that is the kind of forest called terra firme. In places it also lives in flooded forest, of the kinds called igapó and várzea.",
+   "key_sha256": "9c324cdac393453c2b25c09aea8dbd60792be6f5329f2a69921090e6f195591c",
+   "note": "The grounds say \"primarily terra firme […]\". \"Mostly\" keeps \"primarily\" and \"in places\" keeps \"locally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "high-ven",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Venezuela: up to 1,400 m",
+   "key_sha256": "a94fb14364c26a830f4adc98ece55cf4342339be31d335521391a5a8b3c5fec7",
+   "note": "The grounds say \"It reaches 1,400 […]\". Leaving out that most records there […] is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "high-per",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Peru: 1,150 m",
+   "key_sha256": "5918437d7c1890e19fce9e2ee386d63702de4f7b85610d2912c58586314fda4e",
+   "note": "The grounds say \"1,150 m (3,800 […]\" as the height it reaches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "high-col",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Colombia: up to 600 m",
+   "key_sha256": "231ccfcc9e84f2c55a116dd5fa42205d75b193f4522b98ed6fe58843415d2443",
+   "note": "The grounds say \"It reaches 600 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "high-ecu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Ecuador: 500 m",
+   "key_sha256": "c4a4bcad1d3eb4601822b9129cb88e88c078d880a60fd0e01bda6f12f78c24f7",
+   "note": "The grounds say \"500 m (1,600 […]\" as the height it reaches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "high-bra",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Brazil: 500 m",
+   "key_sha256": "eab7c39d675a0b110a4382a9f8a481f352c61ac2e6cedc14032af8e9caa3799e",
+   "note": "The grounds say \"ranges from sea […]\", so 500 m is the highest figure there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats fruit and insects. How much of each is thought to change with the seasons.",
+   "key_sha256": "caa0f13cf828ca384d4c412cede1bd0e07c643235b223f237575197cd33c3e95",
+   "note": "The grounds say \"fruit and insects […]\". The hedge \"thought to\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Little is known about what it eats, even though the bird is plentiful and found over a very large area.",
+   "key_sha256": "ca3af13bdada875f513e9174863c1b4e060420eb7b4f3f5c9d05e282766568d3",
+   "note": "The grounds say \"Despite its abundance […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "People have watched it eat the figs of many kinds of fig tree, fruit from several other plant families, caterpillars and other insects.",
+   "key_sha256": "9388d13f696b0d0e15ba588bb6816fb4e1e3fb7a23b121bb0322fc095bb26dce",
+   "note": "The grounds say only \"on members of […]\" and do not say that what it ate from them was fruit. The figs, the caterpillars (\"Lepidoptera caterpillars\") and the \"other insects\" are carried.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It brings the large seeds of fruit back up.",
+   "key_sha256": "278da2385b03974688e68f829cce48762d2d5c044436cdee1b1cd31e7620eb5e",
+   "note": "\"It regurgitates large […]\" is said plainly as bringing the large seeds back up.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for food alone, in the middle layer of the forest, and flies out from a perch to take fruit.",
+   "key_sha256": "bac5c61495607d609701661e02779e34acde08deaa4bf2a76b46a86ff2ab43dd",
+   "note": "\"typically forages singly […]\": the hedge \"typically\" is kept as \"usually\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it joins flocks of several kinds of birds that feed together.",
+   "key_sha256": "3266f91303be9624ee837a62e1474b6d7ceaa6d8a2a9ace1de7adf8c8e8eed71",
+   "note": "\"occasionally joins mixed […]\": \"now and then\" keeps the hedge, and \"flocks of several kinds of birds\" means mixed-species flocks.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a messy bundle of thin twigs, vine or tendrils.",
+   "key_sha256": "d36614c52738987f861cc7d0793801c1e773427e3d8ec104e3917f761100dbdc",
+   "note": "\"untidy collections of […]\": nothing is added; leaving out the height is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually found some 7 or 8 m off the ground.",
+   "key_sha256": "b10395b3b672020a67e411eadb16cc6c6c218f2975133ad4a142f887fd47585f",
+   "note": "\"typically found about […] ... above the ground\": \"usually\" and \"some\" keep both hedges, and \"It\" refers to the nest of the line before.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At what time of year it breeds has not been worked out.",
+   "key_sha256": "70787cdac9fdd79a6833a18eaa8d76e8342a9acd6ce0ca8553b36b06357ba0ae",
+   "note": "\"breeding season has […]\" is the same as the time of year not having been worked out.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lek1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To attract females, the males gather at what are called leks.",
+   "key_sha256": "b816ab26c30120713ac1ab878eca95874be560c46918538d91e70994d0a9b0a5",
+   "note": "\"Males gather at […]\" says just what the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lek1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically a lek has about 10 males at most, though leks of 30 have been seen.",
+   "key_sha256": "3bc6189cb212969e865d7bfd4743311f1af43c6bca45d3e95c64683b0bcc1b3b",
+   "note": "\"typically up to […]\": \"typically\", \"about\" and \"up to\" are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "lek2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems they woo females with their voices alone: nobody has seen them put on any show with their bodies.",
+   "key_sha256": "97c5807da2efa53a94cbc7cbacf0bae9cb81f9dc49c3210a9886ba41129f18c4",
+   "note": "\"apparently court females […]\": \"It seems\" keeps \"apparently\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year long it calls, and it usually does so from a perch low down or halfway up in the forest.",
+   "key_sha256": "83a8508592d92d215074c7dc8b2748838a231f05b56ccc8fea979bf131a9a996",
+   "note": "\"vocalizes year-round […]\": \"usually\" is kept, and \"low down or halfway up\" covers the understory to mid-story.",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between bouts of calling it often moves to a new perch.",
+   "key_sha256": "b8612f12598b914a1ef2da9dffa685568a28cb83dee5d500fdb4cbcf86551a2a",
+   "note": "The ground says \"often shifts perches […]\", and the line keeps the \"often\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As he sings, a male tilts forward and back with great energy.",
+   "key_sha256": "2fcb7a280a8464cc0d93ba3aaf7a0e4293bbbac846bcbaeb2c077137f6659416",
+   "note": "The ground says \"During the song […]\", and \"great energy\" is a plainer way of saying \"vigorously\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two or three softer notes come before the famous call.",
+   "key_sha256": "d99f4f690580dbf0a257f39d667844aa289c987a643901d555a9035acf476955",
+   "note": "The ground says the famous qui, qui, yo call \"is preceded by […]\", and \"softer\" stands for \"fainter\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has other sounds too: loud mewing notes, often several in a row, and piercing moans, whistles and squeaks.",
+   "key_sha256": "1f6f0923026a16d94eeb6626b5ef4926655e86c3969ce7e36d776c6536216716",
+   "note": "The ground gives \"loud mewing TOWW […]\". The line keeps the \"often\" and only leaves out \"various random\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the five lands is filled whole, though its sentence places the bird only up to a certain height there: 500 m in Brazil and in Ecuador, 600 m in Colombia, 1,150 m in Peru and 1,400 m in Venezuela.",
+   "key_sha256": "e752c27180439ed6561b379ddc5248326ceb87f9c343762547c4de00c26587fc",
+   "note": "The heights match the grounds: \"sea level to […]\" in Brazil, \"reaches 1,400 m\" in Venezuela, and 600 m in Colombia, 500 m in Ecuador and […] in Peru. The legend fills all five lands as Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all over the mainland of South America, except in Uruguay, Paraguay, Chile and Argentina.",
+   "key_sha256": "e89f1ca3533464bf757cab0a3805d3262b0ec1010224d897a215c8ea460bd765",
+   "note": "The ground says \"found throughout mainland […]\", and the line names the same four lands.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is in two pieces that do not touch. It is widespread all through the Amazon rainforest, and it also lives in the Atlantic Forest, in the coastal forests of Bahia and Pernambuco.",
+   "key_sha256": "1adddc051d1b9f2aa8c4f5840411a63290de3eb475a7fb73989b9a5122a550db",
+   "note": "\"Two pieces that do not touch\" says the same as \"disjunct distribution\". The Amazon rainforest and the \"Atlantic Forest […])\" are as in the ground.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays in its range the whole year.",
+   "key_sha256": "cc660318b7c65de9f1d041968d3fbf8872a5999e73b8f06eae69851dcf4904f6",
+   "note": "The ground says \"a year-round resident\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many there are, but their number is believed to be shrinking.",
+   "key_sha256": "9543ba885582fb29866109bc9705667dc9f18868e7757b6dd4b09bc51f60df63",
+   "note": "The ground says \"population size is […]\", and the line keeps the \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No immediate threat to it has been pointed out.",
+   "key_sha256": "74ee0599c0f1a450d8838652fdf2ce7d2c6543b6d6980cbf3c9bbdda478577d1",
+   "note": "The ground says \"No immediate threats […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet it is held to suffer badly when people disturb it, and the Atlantic Forest birds may be in more danger than the ones in Amazonia.",
+   "key_sha256": "59e1ff7d580e4200669327450f40f30a0189c139512a724284bf6035e9934827",
+   "note": "\"considered highly vulnerable […]; the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once, a bird of this kind was seen eating a small lizard.",
+   "key_sha256": "6d90739d316592bc2bf7d51747e1ad3112841baf412228e0e18b3dbe5fe3ba43",
+   "note": "\"has been observed feeding ... and once on […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus Lipaugus was set up for this bird in 1828. At first its name was spelled Lipangus, because the Greek root of the name had been misread.",
+   "key_sha256": "6fd1bb178169cd3c992ff2068a723765232b33ec4bfb312da9c430640c39150c",
+   "note": "\"moved to genus […])\"; \"its name\" refers to the genus.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs and feet vary a great deal in colour: dark shades of black, grey, brown and green are among them.",
+   "key_sha256": "bfe88e08de109fb2d12cd52c1e04ba7dc92b842aa73f0cb46271d247d3c15f52",
+   "note": "\"Their legs and […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the cotingas, the family Cotingidae, and is a passerine bird.",
+   "key_sha256": "952d8796218ca6d5299c67f99ed68209f9f49ee39014c1787a6fd3f7aae3d6e2",
+   "note": "\"a species of […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first described under the name Ampelis cinerea. But the pompadour cotinga already had that name.",
+   "key_sha256": "1f229b45901f79b807319564f20db8ac750e1db603ae99e2eb469370814dd190",
+   "note": "\"originally described as […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest name that could be used for it was Muscicapa vociferans. With that name it was wrongly put in the family of the Old World flycatchers.",
+   "key_sha256": "2d6b50c4a562e0d456f279d9ed8382c914a9aa2a487050d9eb4e45443379fc61",
+   "note": "\"The oldest available […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Screaming piha”, the revision of 15 November 2026: no sentence, list, table or caption speaks of eggs. Wikidata, item Q1067401, as it stood on 21 August 2026: no statement on a clutch.",
+   "key_sha256": "33d9b41d6b6d15dc218adb7ad7cb065a09fb78e3501e45e549bd5411abfbd5b1",
+   "note": "The article speaks of nests (Breeding/p1/s4) but nowhere of eggs or a clutch, in its sentences, box or caption. Wikidata has no litter-size (P7725) statement."
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Screaming piha”, the revision of 15 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1067401, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "f198035c7b02dd2f9ec5b2999fbfaad8e026ca799183ebb17e398c85db018e7e",
+   "note": "The article gives only length and weight (Description/p1/s1) and no wingspan in any part. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up the bird lives, land by land. In Brazil the sentence starts at sea level; in Venezuela most records are from below 900 m.",
+   "key_sha256": "115ec7bd04f03a714f65348c246c45ed004892ec2ee4d00036df8040af2613e1",
+   "note": "\"from sea level […]\" and \"reaches 1,400 m ... in Venezuela though […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for fruit, and a beetle for insects.",
+   "key_sha256": "6cb1fdcaff7412976c07d8e260120c0dca49c918171ce329fca729fe41035b4b",
+   "note": "The grounds say 'It feeds on […]'. The pictures are delapouite/cherry and a flying beetle, read as 'a scarab beetle'. The cherry picture went unread by the reader, so only its file name shows that it is a cherry.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, and only for the five lands that a sentence names one by one. The first line below says more: the whole mainland of South America but four countries. No other land of that mainland is filled. Bahia and Pernambuco, in the second line, have no fill of their own: their coastal forests hold the part of the range that is cut off from the rest.",
+   "key_sha256": "27a5a45f00e2ac194c81581a1d1f13c27cce534fc14116ffce8565dedfae42c5",
+   "note": "The map fills only Brazil, Venezuela, Colombia, Ecuador and Peru, each named in its own sentence. 'found throughout mainland […]' and 'disjunct distribution … Atlantic Forest (Pernambuco […])' carry the rest of the note.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d06b2022eb594d4994fadc7fb6340c8d236e203b40e0eb1e99116966b5e5d8e",
+   "note": "'In elevation it […] … in Brazil' gives the bird's range within Brazil, so it says the bird lives there, without hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1294372e56888a65e8e9f4b80ba3a917377465f6a0337a92bdf7973c8c81fa3f",
+   "note": "'It reaches 1,400 m … in Venezuela though […]' says the bird is present in Venezuela. The hedge is on the elevation, not on its presence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cbcd9512e87732ad02f39a957aedd532a8d53c99ab3e0ccc2f9a61e37ecc32d5",
+   "note": "'It reaches 600 […]' gives the bird's elevation range there, so it says the bird lives in Colombia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d29cd2d38bc8e8b5250b1771a59e1c98e0076654442aadf5e9818babffbd599",
+   "note": "'500 m (1,600 […]' gives the bird's elevation range there, so it says the bird lives in Ecuador.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "09c53734fc214be42b7166d888b2972b47a1e98d5abf4df70b5b2589585ea9e2",
+   "note": "'1,150 m (3,800 […]' gives the bird's elevation range there, so it says the bird lives in Peru.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "868019ec54d0be7b2d3f325aa70594afbffcb2bb239c76b1a63b8680d7d1d59d",
+   "note": "'The IUCN has […]' states the same status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "11fd72c6b9629a6aa44c067c467ac2ef4eaac85cce6b6b4580c509df557e5640",
+   "note": "'highly vulnerable to […]' state no Red List status of the bird.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through rainforest.",
+   "key_sha256": "06873f6b68cc81f5e8b252e91bbd19486618312beffc0dd031afa5ef3cc3d835",
+   "note": "'audible through up […]' carries 'Through rainforest' under the figure 'up to 400 m'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The famous call",
+   "key_sha256": "9ed692623d0251d4a26018c399796b267876f92a88f309cb7e7f53d2ead8b282",
+   "note": "The grounds say \"Screaming Piha is […]\". The lines under the title all speak of that call and its loudness, so \"The famous call\" claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, for an adult:",
+   "key_sha256": "0adfba03e390643a0b7bb6bc23b1d85c7e673d7cc26c0f3b4fa7a84180a66e4b",
+   "note": "Wikidata gives \"mass: 81 gram\" with the role \"adult weight\", which matches \"for an adult\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f1eadf464704746e5c960c79529d6b33eabc5d6e1aa1920fc2e3eea27261300a",
+   "note": "The lines under this title give the length (24 to 26 cm), the weight (68 to 87 g, and Wikidata's 81 g) and the plumage of adults and juveniles. \"Size and look\" fits them and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is what this label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "People have watched it feed on the figs of many kinds of fig tree, on plants of several other families, on caterpillars and on other insects.",
+   "key_sha256": "9ae2648ec5be0aff390ac0b74f7b450054c20e2b290ef7cd4385b3cc83fae978",
+   "note": "The grounds say \"observed feeding on […]\". The line puts these in plainer words and leaves out the Orthoptera and the one small lizard, which is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Yet it is thought to suffer badly when people disturb it, and the Atlantic Forest birds may be in more danger than the ones in Amazonia.",
+   "key_sha256": "df8539e25e42cacec6494090087ec6d8840704300ed62d7c4bcd9b3e1bd68a1b",
+   "note": "\"Considered highly vulnerable […]\" is carried by \"thought to suffer badly when people disturb it\", keeping the hedge. \"Atlantic Forest subpopulations […] Amazonia keeps the \"may\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "How high up the bird lives, land by land. In Brazil it is found from sea level up; in Venezuela most records are from below 900 m.",
+   "key_sha256": "6f785242090f83a1f972289dda27fe19b089e2c4e318f82300a13fca718993f1",
+   "note": "\"Ranges from sea […] in Brazil\" carries \"from sea level up\". \"Most records there […]\" in Venezuela is given as said.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, and only for the five lands that a sentence names one by one. The first line below says more: the whole mainland of South America but four countries. No other land of that mainland is filled. The two forests in the second line have no fill of their own; neither have Bahia and Pernambuco, whose coastal forests hold the part of the range that is cut off from the rest.",
+   "key_sha256": "83b3a826533ed5c3f85a008df227e44da0b6ea9eeea974a5a06d77a84ada3630",
+   "note": "The map's rule lists Lives: Brazil, Venezuela, Colombia, Ecuador, Peru, each named in the elevation sentences, so no other mainland land is filled. The disjunct distribution of Amazon plus Atlantic Forest (\"Pernambuco […]\") carries the separate part held by those coastal forests.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A cherry stands for fruit, and a beetle for insects.",
+   "key_sha256": "42dd958e98581bfc6347864edaf9e51d2efbd6c0fdbe55a3bdd20e8d77884a8f",
+   "note": "The grounds show the cherry picture under “fruit” and the flying-beetle picture under “insects”, marked as a stand-in. “Stands for” fits that, and leaving out the caterpillar picture is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "far1",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "In the rainforest, the call can be heard as far as 400 m away.",
+   "key_sha256": "62bfb348a959a26e694c9d5ce511ff1a6f82cf21d873763142e64e3fd15464e8",
+   "note": "The source says the call \"is audible through […]\". \"Can be heard as far as 400 m away\" keeps the \"up to\" limit and the rainforest setting.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lipaugus vociferans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "The famous call",
+   "key_sha256": "55db60c83731fc7713e695bd30072d95939d9292087dd1482ec9b7564fcaf17c",
+   "note": "The source says the bird \"is famous for […] carries \"The famous call\". The lines beneath it keep \"song\" for the 110-decibel figure, as the source does, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ]
+  }
+ ]
+}

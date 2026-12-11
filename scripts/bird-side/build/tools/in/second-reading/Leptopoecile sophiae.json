@@ -1,0 +1,25 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: LEPTOPŒCILE SOPHIÆ, in full capitals with the ligatures Œ and Æ, then Severtz. in small italics; Yarkand Tit. in bold upper and lower case. A small dot stands at mid height in the space between LEPTOPŒCILE and SOPHIÆ; it looks like a speck on the paper, not a point of the type.",
+   "words": "LEPTOPŒCILE SOPHIÆ, Severtz. Yarkand Tit."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set THIS, capital T and small capitals, as the opening word of the text (type style); the words give This.",
+   "words": "This very curious little bird appears to be the representative of a genus peculiar to Central Asia, as it is at present known to occur only in Turkestan and Yarkand."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Severtzoff with the ff ligature of the type, the two letters ff; four commas as in the words.",
+   "words": "In the former country it was discovered by Dr. Severtzoff, whose original essay having been for the most part translated into English by Mr. Dresser, to the great advantage of students, I do not think I can do better than reproduce the remarks of the celebrated Russian traveller, especially as full details of the species are given therein."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "acknowledgments is so spelt (no e after g) and Plate has a capital P in the print, as in the words.",
+   "words": "I have only to add my acknowledgments to Captain Biddulph for lending me the male specimen from which the figures in the Plate are drawn, these being of the size of life."
+  }
+ }
+}

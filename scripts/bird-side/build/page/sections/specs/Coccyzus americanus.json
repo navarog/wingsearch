@@ -1,0 +1,796 @@
+{
+ "bird": "Coccyzus americanus",
+ "slug": "yellow-billed-cuckoo",
+ "name": "Yellow-Billed Cuckoo",
+ "sources": {
+  "wikipedia": "Yellow-billed_cuckoo",
+  "wikidata": "Q852265"
+ },
+ "why": [
+  "The lead is the rain crow: the article opens with the two folk names and the reason given for them, and the book of 1840–44 has the same name from Pennsylvania and writes the call out. No picture is set for this bird, so the page opens with its lead alone.",
+  "The article has its sizes only in a list, so the length is the book’s. Where the article gives numbers in sentences they are drawn: the days of nesting on one ruler, and the two figures of the move in mid-season under Behaviour. Habitat was thin and stands with Range under “Where it lives”. The map is the book’s for the United States and Florida and rests on sentences for the other lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rain crow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People in the south of the United States call this cuckoo the rain crow, or the storm crow.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The names probably come from when it calls: on hot, humid days, when its call often foretells rain showers or thunderstorms.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Birds can pick up a drop in air pressure, and the very low sounds of weather on its way, long before people do.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1840–44 says the Dutch farmers of Pennsylvania know it better as the Rain Crow, and the French settlers of Louisiana call it Coucou.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "The same book says its notes may be written as the word “cow, cow”, repeated eight or ten times, faster and faster.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "A book of 1840–44 gives the bird’s length as 12½ inches.",
+      "on": [
+       "number1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "The same book measures its spread wings at 16 inches.",
+      "on": [
+       "size7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is brown on the head and the upper side, and white below. Its long tail is brown on top and black and white underneath.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The curved bill is black, with yellow above all on its lower half. A yellow ring runs round the eye.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "In flight its wings show cinnamon. Males and females have the same plumage and cannot be told apart by it.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "Both words are from a book of 1840–44."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food, tent caterpillars and cicadas above all. Some lizards, berries and the eggs of other birds are eaten too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food among trees and thick shrubs, and may also catch insects in the air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1840–44 adds butterflies, and says that among berries of many kinds it is fondest of the mulberry.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "3–4 eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "four or five",
+         "to": "four or five"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on, at most",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "14 days or less",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs, at most"
+       },
+       {
+        "label": "A chick’s age when it climbs about nimbly",
+        "stat": {
+         "id": "climb",
+         "fig": "7–9",
+         "unit": "days",
+         "as": "7–9 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "From laid egg to fledged chick, possibly only",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "17",
+         "unit": "days",
+         "as": "as little as 17 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a frail platform of short twigs, set on a level branch of a shrub or tree. The article puts it usually up to 1–4 metres above the ground.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of 1840–44 describes the eggs as bright green, in the shape of a rather long oval.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The same book says a pair rears only one brood in a season, unless its eggs are taken away or destroyed.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Midway through the breeding season these cuckoos make big moves. They are among the only birds that do.",
+      "on": [
+       "wp:Migration/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Cuckoos that move from one site to another within a breeding season",
+       "stat": {
+        "id": "movers",
+        "fig": "75",
+        "unit": "%",
+        "as": "Around 75%",
+        "on": [
+         "wp:Migration/p2/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Average distance of such a move",
+       "stat": {
+        "id": "movedist",
+        "fig": "965",
+        "unit": "km",
+        "as": "965 km",
+        "on": [
+         "wp:Migration/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "They probably move to make the most of what each site has to offer as that changes, and to raise two broods of eggs, one after the other.",
+      "on": [
+       "wp:Migration/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A book of 1840–44 describes its flight as rapid, silent and level, from one tree to another or across a field or a river.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the Southern States",
+       "to": "the Southern States"
+      }
+     },
+     {
+      "area": "US-FL",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range7",
+       "from": "Many spend the winter in the Floridas",
+       "to": "Many spend the winter in the Floridas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "in Massachusetts",
+       "to": "on the Mississippi and Arkansas"
+      },
+      "why": "Massachusetts lies inside the United States, which is filled, and has no mark of its own; the line of Upper Canada is a border, and the Mississippi and the Arkansas are rivers here: they say how far the writer met the bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat8",
+       "from": "from Texas to Nova Scotia",
+       "to": "Rocky Mountains"
+      },
+      "why": "limits of the breeding range: its two ends (“from … to …”) and a range of mountains; “the interior” is no area’s name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "when very mild winters occur in Louisiana",
+       "to": "remain there"
+      },
+      "why": "only some birds, and only in very mild winters; Louisiana lies inside the filled United States"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s words are “the Southern States”: for them the United States is filled whole, without Alaska and Hawaii, which is more land than the words cover. Florida is a winter land for the book’s “the Floridas”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "range7",
+     "range4",
+     "habitat8"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Migration/p2/s3",
+      "from": "northwestern Mexican"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Migration/p1/s1",
+      "from": "the Caribbean"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Migration/p1/s1",
+      "from": "South America"
+     }
+    },
+    {
+     "area": [
+      "US-WA",
+      "US-OR"
+     ],
+     "kind": "not-here",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Conservation_status/p1/s4",
+      "from": "British Columbia",
+      "to": "Oregon"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and Florida are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. Three lands are filled whole for words that name a part: the United States for the book’s “the Southern States”, Canada for its south, and Mexico for a breeding population in its north-west. The United States is “Lives”: the book tells where it breeds only by limits, which the map does not draw; the first line below has it breed from the south of Canada to the Caribbean and Mexico. Florida is “Winters” for the book alone: Wikipedia’s article names South America for the winter. South America is filled whole, though the second line below ends the journey in the north of Argentina. Central America is “Lives”: its sentence has the birds migrate there and names no season. Oregon and Washington are left plain, since the bird disappeared from them. It disappeared from British Columbia too, which lies inside the whole fill of Canada and is not set apart there. Western Europe, where it is a rare vagrant, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in deciduous woods, from the south of Canada to the Caribbean and Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a long-distance migrant: its yearly journey takes it to Central America and south as far as the north of Argentina. It spends the winter in South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Birds that breed in the east of North America travel by way of the Caribbean. Western birds follow Mexico’s and Central America’s western slope.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the west of Europe it counts as a rare vagrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "in 2014 the Fish and Wildlife Service of the United States listed the western cuckoos as threatened, under that country’s Endangered Species Act; in September 2020 it judged the listing warranted.",
+      "on": [
+       "wp:Conservation_status/p1/s6",
+       "wp:Conservation_status/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the west of North America its numbers are falling steeply: only a tiny part is left there of what lived a century ago. In the east they have fallen too, though less sharply.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3",
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It vanished from Oregon, Washington and British Columbia in the twentieth century’s first half.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "People still argue over whether the western birds are a race of their own, apart from the birds of the east. The question matters for the conservation of the bird in the west.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Now and then a Yellow-billed Cuckoo lays an egg in another bird’s nest, most often that of its close relative, the Black-billed Cuckoo. Unlike Eurasia’s Common Cuckoo, it does not depend on other birds to raise its young.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One idea is that every cuckoo breeding in the north-west of Mexico is a bird that already bred earlier that year in the east of the United States.",
+      "on": [
+       "wp:Migration/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Around the age of 7 to 9 days the feathers of a chick burst from their sheaths. The young bird can then fly.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Coccyzus, the first half of its scientific name, is made from an Ancient Greek word, kokkuzo: to call as a common cuckoo does. The second half, americanus, means “of America”.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Cuculus americanus: for him every cuckoo belonged in the one genus Cuculus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it shares the genus Coccyzus with 12 other species. Louis Pierre Vieillot, a French ornithologist, introduced that genus in 1816.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1840–44 says this cuckoo is named Cow-bird in nearly every part of the United States, because its notes sound like the word “cow”.",
+      "on": [
+       "voice4",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Where insects break out or emerge in great numbers the cuckoos sometimes gather; outbreaks of spongy moth caterpillars are one case.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps the main foods and the book’s mulberry"
+  },
+  {
+   "say": "A book of 1840–44: the nest is simple and flat, of a few dry sticks and grass, much like a dove’s, and often within a person’s reach.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line on the nest says much the same, and Nesting is full"
+  },
+  {
+   "say": "The writer of the book of 1840–44 met with it in all the low grounds and damp places of Massachusetts.",
+   "on": [
+    "range4"
+   ],
+   "why": "one writer’s note on one state; the page ran long, and the passage is told with the map as a place that has no mark of its own"
+  },
+  {
+   "say": "A book of 1840–44 says some stay in Louisiana through very mild winters.",
+   "on": [
+    "range2"
+   ],
+   "why": "against the article, which has the bird winter in South America; the passage stands in “About this map” as a place not drawn"
+  },
+  {
+   "say": "A young bird looks like its parents, but is grey where they are black under the tail.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; Size and look has its four tiles"
+  },
+  {
+   "say": "Nine states of the west hold 546,335 acres marked out as habitat critical to the western cuckoos.",
+   "on": [
+    "wp:Conservation_status/p1/s6"
+   ],
+   "why": "a figure in acres, which a page shows in metric only; the listing itself stands beside the status"
+  },
+  {
+   "say": "An earlier government of the United States tried to end the protection of the western cuckoos, and the listing was looked at again.",
+   "on": [
+    "wp:Conservation_status/p1/s7"
+   ],
+   "why": "the politics of one country; what the review found stands beside the status"
+  },
+  {
+   "say": "Linnaeus went by the “Cuckow of Carolina” of Mark Catesby, an English naturalist, who had described and pictured it in 1729–1732.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "Scientists recognise no subspecies of it.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs a word explained, and Conservation tells of the argument over a western race, which a child would set against it"
+  },
+  {
+   "say": "The book of 1840–44 gives the bill as 1 along its ridge and 1⅓ along the gap, after a length in inches.",
+   "on": [
+    "size7"
+   ],
+   "why": "a detail of one measured bird, and no number of the proved data"
+  },
+  {
+   "say": "The same book says its flight generally goes on among the branches of the trees in the woods.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; Behaviour keeps the passage’s opening half"
+  },
+  {
+   "say": "It belongs to the cuckoo family.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "its name says as much"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Yellow-billed cuckoo”, the revision of 4 December 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 4, pp. 293–298: none. Wikidata, item Q852265, as it stood on 14 November 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "the wingspan that Wikipedia gives. It stands only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Yellow-billed cuckoo”, the revision of 4 December 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 4, p. 298: “extent of wings 16”, which the page tells in a line under Size and look. Wikidata, item Q852265, as it stood on 14 November 2026: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: the article has one only in its list of measurements (26–30 cm), which a page does not cite. The face tells the book’s 12½ inches in a line (about 31.8 cm, a little above that span); it is one measured bird of 1840–44. The figure does not stand as a number with its centimetres, because the checker of the build cannot work out a figure with a fraction sign.",
+  "The spread wings: the book’s 16 inches stand in a line, in the book’s unit (the passage is no number of the proved data; the unit is read from the length before it). The article’s list has 38–43 cm and the card prints 46 cm; neither is shown.",
+  "The clutch: the article has 3–4 eggs, the book four or five. Both are shown, the article’s as the figure.",
+  "The broods: the book says one brood in a season unless the eggs are lost; the article gives raising two broods as the likely reason for the move in mid-season. Both stand on the page, each as its source’s (Nesting, Behaviour).",
+  "The winter: the book has many birds spend the winter in the Floridas and some stay in Louisiana in very mild winters; the article names South America for the winter and says nothing of Florida. On the map Florida is “Winters” as the book’s (the ruling on a land that a book gives the bird as a visitor of a season), and the line under the map says that the article names South America. Louisiana’s mild winters are hedged and not drawn. Left to the builder as a decision.",
+  "The map, the United States: the book’s “the Southern States” is drawn as the United States, main part (the ruling for “Western U. S.”: a region of the United States named as a whole), not as the set’s group of southern states. It was first drawn as “Breeds”, on the book’s line of breeding from Texas to Nova Scotia and through the interior; a second reader in round 601 would not take limits for the ground of that word, so the land is “Lives”, which is what the book says of the Southern States. The limits are not drawn by themselves.",
+  "The map, Canada and Mexico: Canada is filled whole for the article’s sentence on the breeding habitat, by the clause “part” (the sentence gives its south only). Mexico was first filled for the same sentence, as an end of the range that joins the United States; a second reader in round 601 doubted that an end says the bird breeds inside the land, so Mexico now rests on the sentence that speaks of a breeding population in its north-west (clause “part”). Oregon and Washington are taken out for the sentence that says the bird disappeared from them. British Columbia, named in the same sentence, is not taken out: the checker of the build does not pass a state left plain inside a country that is filled as one path, so the line under the map names it.",
+  "The map, North America: one sentence names the whole continent as the breeding land. The continent is not filled whole: other words name its parts (Canada, Mexico, the Caribbean, and the book’s United States), and by the rule of parts those are filled. Greenland and Alaska, which no source names, stay plain. The United States is filled for the book, as “Lives”, and a sentence does not paint over a book’s fill; so the heart of the range where it breeds does not carry the word “Breeds”, and the line under the map says so. Left to the builder as a decision.",
+  "The map, Central America: filled as “Lives” in its seven lands (the set’s own group of that name also holds Mexico): the sentence has the birds migrate there and names no season, so “Winters” was not drawn. Another sentence has western birds pass down its western slope.",
+  "The map, South America: filled whole as “Winters” for the sentence that names the continent alone, though another sentence ends the journey in the north of Argentina. Argentina has no fill of its own.",
+  "The genus name: the article explains it twice, in slightly different words and spellings (the opening, and Taxonomy). The page follows the opening.",
+  "The western birds: the article says under Taxonomy that no subspecies are recognised, and under Conservation that a western race is argued over. The page tells the argument and leaves the first among the candidates.",
+  "The status is Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article states a Red List status; its box of the species has the same one. The listing of the western birds in the United States stands beside it as the article’s: the day is written there in figures whose order of day and month is not sure, so the page gives the year alone.",
+  "“Cuckoos” in two sentences of the article (the gathering at outbreaks; the 75%) is read as this species.",
+  "The opening’s reason for the names is hedged, and its second half is said of birds in general; the page keeps “probably” and says “birds”.",
+  "Nest height: the sentence has two hedges before a span in feet and metres, so it is said in a line and not as a figure.",
+  "The book’s “the Union” is told as the United States, and the “eastern bar” of the Rocky Mountains stands as the proved text has it.",
+  "Not used from Wikidata: the range map image (a file, and without a source) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The card’s own fact line (eggs laid in other birds’ nests when food is plentiful) is the game’s and is not shown; a page shows only the card’s nest.",
+  "Length: 59 statements and about 1,250 words on the face, above the guide’s aim. The map takes nearly 300 of them: seven lines of legend, the line under the legend and a long line under the map, which the rulings on the map ask for. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "it speaks of the bird’s standing in the west and of its fall there; it names no Red List status and no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s7",
+   "why": "it tells of an attempt to end the protection in the United States and of a review; no Red List status, no year"
+  }
+ ]
+}

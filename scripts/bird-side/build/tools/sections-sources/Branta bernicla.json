@@ -1,0 +1,26 @@
+{
+ "bird": "Branta bernicla",
+ "files": {
+  "sections/wikipedia/Brant_(goose).html": {
+   "url": "https://en.wikipedia.org/wiki/Brant_(goose)",
+   "fetched": "2026-12-07T16:35:08Z",
+   "bytes": 246881,
+   "sha256": "0f5769ec501237934e0b788e21c0a598a8a033a6852f282e13bc03c2d6d9db96",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27050.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27050.json",
+   "fetched": "2026-12-05T02:38:17Z",
+   "bytes": 184539,
+   "sha256": "224bddd6f50f6a17f0e24fe2cc81085626711e67ce0a99050b6f3e6b78937f07",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27050.html": {
+   "url": "https://www.wikidata.org/wiki/Q27050",
+   "fetched": "2026-12-07T16:35:19Z",
+   "bytes": 672475,
+   "sha256": "69d83f2f9b21102ac7b2c813b19bd72e98eca9313ddaac450a15bf4ba6d213c3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,903 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lophophorus impejanus",
+ "common": "Himalayan Monal",
+ "card": {
+  "id": 400,
+  "common": "Himalayan Monal",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This is the national bird of Nepal and the state bird of Uttarakhand, India.",
+  "power": "All players gain 1 [seed] from the supply. You also lay 1 [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 221,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     221,
+     0
+    ],
+    [
+     221,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 221,
+     "page": "unnumbered page",
+     "text_layer": "LOPHOPHORUS IMPEYANUS. Monaul.",
+     "text": "LOPHOPHORUS IMPEYANUS. Monaul.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Monaul”, Lophophorus impeyanus: the card’s bird under an older spelling of its scientific name (impejanus today) and the book’s English name",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n220/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 221,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     221,
+     13
+    ],
+    [
+     221,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 221,
+     "page": "unnumbered page",
+     "text_layer": "Tux native habitat of this fine bird is the hilly regions of Upper India generally; but chiefly in those portions of the Himalayas which range between seven and ten thousand feet above the level of the sea.",
+     "text": "The native habitat of this fine bird is the hilly regions of Upper India generally; but chiefly in those portions of the Himalayas which range between seven and ten thousand feet above the level of the sea.",
+     "differences": [
+      {
+       "text_layer": "Tux native",
+       "scan": "The native"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n220/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n220/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 222,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     222,
+     29
+    ],
+    [
+     222,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "unnumbered page",
+     "text_layer": "It is somewhat singular that this gorgeously plumaged gallinaceous bird should not, like the Common Pheasant, have long since been naturalized in Europe: Lady Impey endeavoured to introduce living examples into this country in the latter part of the last century, but unfortunately the attempt was unsuccessful; had it been otherwise, it is highly probable that by this time it might have become an ornament of our woods and an object of pursuit to the sportsman: what Lady Impey failed to do, has, however, been accomplished by others; Lord Hardinge, late Governor-General of India, brought many living examples of both sexes to England, some of which are in the possession of His Royal Highness Prince Albert, and a pair grace the fine collection of birds at the Zoological Gardens in the Regent’s Park; and at this time, June 1850, both native- and English-bred individuals may be seen in the aviary of the Earl of Derby at Knowsley; a circumstance which tends to prove that were its introduction attempted on a large scale, it would be successful.",
+     "text": "It is somewhat singular that this gorgeously plumaged gallinaceous bird should not, like the Common Pheasant, have long since been naturalized in Europe: Lady Impey endeavoured to introduce living examples into this country in the latter part of the last century, but unfortunately the attempt was unsuccessful; had it been otherwise, it is highly probable that by this time it might have become an ornament of our woods and an object of pursuit to the sportsman: what Lady Impey failed to do, has, however, been accomplished by others; Lord Hardinge, late Governor-General of India, brought many living examples of both sexes to England, some of which are in the possession of His Royal Highness Prince Albert, and a pair grace the fine collection of birds at the Zoological Gardens in the Regent’s Park; and at this time, June 1850, both native- and English-bred individuals may be seen in the aviary of the Earl of Derby at Knowsley; a circumstance which tends to prove that were its introduction attempted on a large scale, it would be successful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 222,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     222,
+     40
+    ],
+    [
+     222,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "unnumbered page",
+     "text_layer": "I am indebted to the Earl of Derby for the following interesting account of the success which has attended the rearing of one or two broods of Monauls in his Lordship’s menagerie, and at the moment of going to press with this paper, I hear that a batch of young from seven eggs is daily expected.",
+     "text": "I am indebted to the Earl of Derby for the following interesting account of the success which has attended the rearing of one or two broods of Monauls in his Lordship’s menagerie, and at the moment of going to press with this paper, I hear that a batch of young from seven eggs is daily expected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 222,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     222,
+     62
+    ],
+    [
+     222,
+     64
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "unnumbered page",
+     "text_layer": "A broken egg, kindly transmitted to me by his Lordship’s direction, is of a pale buff with small spots of reddish brown or chestnut, about two inches and three-quarters in length by about one inch and seven-eighths in breadth, and, as his Lordship observes, is very similar in appearance to the egg of the Capercailzie.",
+     "text": "A broken egg, kindly transmitted to me by his Lordship’s direction, is of a pale buff with small spots of reddish brown or chestnut, about two inches and three-quarters in length by about one inch and seven-eighths in breadth, and, as his Lordship observes, is very similar in appearance to the egg of the Capercailzie.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 222,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     222,
+     65
+    ],
+    [
+     222,
+     69
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "unnumbered page",
+     "text_layer": "The male has the crest, head and throat metallic bronzy green; middle of the neck purple, glossed with a coppery hue becoming paler or yellowish on the lower part, and all exceedingly brilliant and iridescent; back- and wing-coverts rich purple, each feather tipped with bronzy green; across the lower part of the back a broad band of pure white; primaries black; under surface and thighs dull black glossed with green; tail cinnamon-brown; irides brown; bill dark horn-colour; orbits blue; legs and feet greenish ash.",
+     "text": "The male has the crest, head and throat metallic bronzy green; middle of the neck purple, glossed with a coppery hue becoming paler or yellowish on the lower part, and all exceedingly brilliant and iridescent; back- and wing-coverts rich purple, each feather tipped with bronzy green; across the lower part of the back a broad band of pure white; primaries black; under surface and thighs dull black glossed with green; tail cinnamon-brown; irides brown; bill dark horn-colour; orbits blue; legs and feet greenish ash.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 222,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     222,
+     70
+    ],
+    [
+     222,
+     71
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "unnumbered page",
+     "text_layer": "The female buffy brown, each feather striped and spotted with deep brown; chin white; quills black; secondaries alternately barred with black and red; bill, orbits, irides and feet as in the male.",
+     "text": "The female buffy brown, each feather striped and spotted with deep brown; chin white; quills black; secondaries alternately barred with black and red; bill, orbits, irides and feet as in the male.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 222,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     222,
+     72
+    ],
+    [
+     222,
+     73
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents the two sexes about two-thirds of the natural size, from a spirited sketch in oil, taken by Mr. Wolf from the living birds in the Gardens of the Zoological Society.",
+     "text": "The Plate represents the two sexes about two-thirds of the natural size, from a spirited sketch in oil, taken by Mr. Wolf from the living birds in the Gardens of the Zoological Society.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "voice7",
+     "nest4",
+     "size2",
+     "size3",
+     "size4",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 221,
+   "parts": [
+    "Orn., vol. ii. p. 632. curvirostris, Shaw, Mus."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 221,
+   "parts": [
+    "Zool., vol. xi. p. 249. pl. 15."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 221,
+   "parts": [
+    "Syn., Supp., p. 208. pl. 114.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 221,
+   "parts": [
+    "Hist., vol. viii. p. 210. pl. exxy."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 221,
+   "parts": [
+    "Orn., Part I. p. 186. pl. 88. fig. 1."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 221,
+   "parts": [
+    "Gall. des Ois., tom. ii. pl. 208."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 221,
+   "parts": [
+    "Traité d’Orn., p. 488; Atlas to ditto, pl. 85."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 221,
+   "parts": [
+    [
+     "“The Monaul is",
+     "game birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 221,
+   "parts": [
+    [
+     "In summer, when",
+     "slopes above."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 221,
+   "parts": [
+    [
+     "At that time",
+     "day’s walk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 221,
+   "parts": [
+    [
+     "In summer the",
+     "distance above."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 221,
+   "parts": [
+    [
+     "In autumn they",
+     "with snow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 221,
+   "parts": [
+    [
+     "If the season",
+     "sheltered places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 221,
+   "parts": [
+    [
+     "Many, particularly females",
+     "the fields."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 221,
+   "parts": [
+    [
+     "Still in the",
+     "old birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 221,
+   "parts": [
+    [
+     "“In the autumnal",
+     "be alone."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 221,
+   "parts": [
+    [
+     "Sometimes you may",
+     "for miles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 221,
+   "parts": [
+    [
+     "The females keep",
+     "of winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 221,
+   "parts": [
+    [
+     "On the lower",
+     "be found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 221,
+   "parts": [
+    [
+     "In summer they",
+     "found together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 221,
+   "parts": [
+    [
+     "It may be questioned",
+     "with them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 221,
+   "parts": [
+    [
+     "The call of the",
+     "the day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 221,
+   "parts": [
+    [
+     "In severe weather",
+     "to roost."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 221,
+   "parts": [
+    [
+     "The call has",
+     "appear so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 221,
+   "parts": [
+    [
+     "“From April to",
+     "and timid."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 221,
+   "parts": [
+    [
+     "In spring it",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 221,
+   "parts": [
+    [
+     "It gets up with",
+     "some time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 221,
+   "parts": [
+    [
+     "In winter when",
+     "have risen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 221,
+   "parts": [
+    [
+     "In the chestnut",
+     "walked up to"
+    ],
+    {
+     "leaf": 222,
+     "p": [
+      "the different trees",
+      "each report."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 222,
+   "parts": [
+    [
+     "When they alight",
+     "long one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 222,
+   "parts": [
+    [
+     "When repeatedly disturbed",
+     "first instance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 222,
+   "parts": [
+    [
+     "The seasons also",
+     "or wildness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 222,
+   "parts": [
+    [
+     "In spring, when",
+     "appearance of man."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 222,
+   "parts": [
+    "The females appear at all times much tamer than the males."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 222,
+   "parts": [
+    [
+     "The latter have",
+     "and berries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 222,
+   "parts": [
+    [
+     "In winter it",
+     "amongst it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 222,
+   "parts": [
+    [
+     "In the higher",
+     "rocky spot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 222,
+   "parts": [
+    [
+     "The female makes",
+     "end of May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 222,
+   "parts": [
+    [
+     "In autumn and",
+     "the reverse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 222,
+   "parts": [
+    [
+     "They are easily",
+     "glossy appearance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 222,
+   "parts": [
+    [
+     "My first pair",
+     "a second."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 222,
+   "parts": [
+    [
+     "For the reason",
+     "for nothing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 222,
+   "parts": [
+    [
+     "The two chicks",
+     "next year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 222,
+   "parts": [
+    [
+     "The old pair",
+     "them herself."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 222,
+   "parts": [
+    [
+     "Contrary to the",
+     "were fertile."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 222,
+   "parts": [
+    [
+     "I believe the",
+     "very fresh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 222,
+   "parts": [
+    [
+     "As to the egg,",
+     "15, 1849."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 221,
+   "parts": [
+    [
+     "Although it has",
+     "of transcribing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "voice7",
+  "nest4",
+  "size2",
+  "size3",
+  "size4",
+  "size5"
+ ]
+}

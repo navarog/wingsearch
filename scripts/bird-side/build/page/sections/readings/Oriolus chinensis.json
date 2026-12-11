@@ -1,0 +1,932 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This golden bird wears a broad black mask. The stripe through its eye gets wider and joins up on the back of its neck: the nape is black as well.",
+   "key_sha256": "e41d18b7dfb860631883e682d507b4b2baf16d64b70850dfad76ab062334cb52",
+   "note": "The grounds say 'overall golden with ... a broad black […]' and 'the stripe broadening […]', which is all the line says.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By contrast, the eye-stripe of the Indian golden oriole is only a short and narrow one.",
+   "key_sha256": "01cc99c70ab9547279572fd9b10f150ffe5f4fcf9b55f7b14d16d4700639fef0",
+   "note": "The grounds say 'the Indian golden […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is pink and strong, and stouter than the bill of the golden oriole.",
+   "key_sha256": "b2089de4c3e99d6baae82fbb6b8d17807d24f645e8f3fa48159d35ded90a5546",
+   "note": "The grounds say 'a strong pinkish […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look very much alike, but the lining of the female’s wings is more greenish.",
+   "key_sha256": "5deda63eb9f0e21e4e314c8028a76cbab42ef4dba7d4c965ba6862c39aa30223",
+   "note": "The grounds say 'Males and females […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has streaks on its underside.",
+   "key_sha256": "5a08fd2f20205f176a1d388e06f8b9b0119a8ced1e04508d1cfd6f5aba4d05e1",
+   "note": "The grounds say 'The juvenile has […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in forests, in plantations and in gardens.",
+   "key_sha256": "1039b8b92276dc247ed73845cad8b92d48a0c9443cb68bc96aa3efc87dee3e39",
+   "note": "The grounds say 'found in forests […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds in the canopy of the trees.",
+   "key_sha256": "5ea476e264155ae42155332132e83f7de688151ef3b8dff05776b711f1d2fa28",
+   "note": "The grounds say 'It feeds on […]'. The line leaves out the food but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been recorded eating a range of berries, those of Trema orientalis and of Ficus among them, as well as insects.",
+   "key_sha256": "9c79174dd091b2e614d3bba90d049f67d6639b434de9625075a9286b8158eaed",
+   "note": "The grounds say 'recorded to feed […]'. The line keeps 'recorded' and 'among them'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been noted in India taking nectar from big flowers, those of Erythrina and Salmalia for example.",
+   "key_sha256": "5800079ba4c0f7fc9e269ce0a5cf15580cb7f1130b282ec5d78223b427f57983",
+   "note": "The grounds say 'In India it […]'. 'Big' is a plainer word for 'large', and 'for example' keeps 'such as'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then these orioles can prey on the nests of smaller birds.",
+   "key_sha256": "21868da150e770a7025604ff273961d300d3d89e2a335de8ca4d12fd641a7ffd",
+   "note": "The grounds say 'They can sometimes […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "9c65d2176ddc2e307a77b82b77b38343766d95bb55c765a80cfb60e4c767c29f",
+   "note": "\"The eggs, two […]\" matches 2–3 eggs, and the figure is the clutch.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 14–16 days",
+   "key_sha256": "942aef9017549e11083016cf5b743d011895fcc126689bccb877de4004434d3d",
+   "note": "\"the eggs hatch […]\" matches 14–16 days to hatching.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks more to fledge: 2 weeks",
+   "key_sha256": "b6cf711cf8135cfd2eab99e2e4c8ee5f5bfcf576c516d961ffdea15cd473685b",
+   "note": "\"the chicks fledge […]\" matches 2 more weeks to fledge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest, a deep cup, sits where a tree forks.",
+   "key_sha256": "74f2a4555e4e69c99edc17977b53cff2ba5f0f096218365ca20ba03e5574ffc9",
+   "note": "\"the nest is […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often builds close to a black drongo’s nest.",
+   "key_sha256": "9073e594f8b4f09918855e4e7c6868a92fd57567d7acf2bb602e9790ac1e4dff",
+   "note": "\"The nests are […]\"; the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: salmon pink. The spots are reddish and the blotches darker.",
+   "key_sha256": "7e381b92d2842756968a97ce79e67239ea89385f310e0991abf8ef83c7ab638a",
+   "note": "\"salmon pink with […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from April to June; on the Nicobars, from January to March.",
+   "key_sha256": "a433bd969e20f6c67936b5866e1f9a3cf1534e872e4d2190ca75fa1234676662",
+   "note": "\"The breeding season […])\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "song",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song of the subspecies diffusus is fluty.",
+   "key_sha256": "3e568311681f24ea0ce09b4f828129a5a840175411b09b29d4ad21128dbca302",
+   "note": "\"the song (diffusus […]\". The second ground names diffusus as a subspecies.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is a dipping one.",
+   "key_sha256": "561d3a8044a09ab3f958175d40cb0bc509747687cbea1e6524c5175f0936748b",
+   "note": "\"They have a […].\"",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female stays closer to the nest. She takes part in keeping it clean (carrying off the chicks’ droppings), in driving predators away and in feeding the young.",
+   "key_sha256": "01f6992d7a66311e619826bfd76c9a0d363a0a9913e4d6324851222f2708d6cb",
+   "note": "\"Females stay closer […]\". The line restates this plainly and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it comes to feeding and guarding, the males are more active.",
+   "key_sha256": "fafb4e3099e48a23e9a188053596e08f57ae4791a6b084754a15fd388af0cb74",
+   "note": "The grounds say \"The males take […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s11"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Philippines are filled whole; the book of 1850–83 names Luzon, Guimaras, Negros, Zebu, Mindanao and Balabac, and the map’s set has no area for these. Nothing in China is filled for the book: it says its bird never occurs there.",
+   "key_sha256": "fa18938de3d63919f2138ccca332ed172e3c810b2911a81f71d98ec6be4be1ad",
+   "note": "The book names Luzon, Guimaras, Negros, Zebu (Meyer) and Mindanao, Balabac (Steere), and says \"never to occur in China\". The map lists Philippines as Lives and Mindanao and Balabac as \"not drawn\", and its only China fill (Northeast China, Breeds) comes from Wikipedia's words, not the book, so \"for the book\" holds.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies diffusus breeds in Japan, Korea, north-eastern China and northern Vietnam, and in Ussuriland and eastern Siberia.",
+   "key_sha256": "72de0fc36c98e987f80d5559396d42c17221b3299ce77a5488300b565afee394",
+   "note": "The grounds say \"diffusus breeds in […]\". The line names the same places in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Orioles that breed in eastern Asia pass the winter in tropical parts of Southeast Asia, Myanmar and Thailand for example.",
+   "key_sha256": "e6ee8ae4120035641104d14448362ccb8d6434d2c4015e3bd554820518e9a0bb",
+   "note": "The grounds say \"populations breeding in […]\". The line's \"for example\" keeps \"such as\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter diffusus is widespread across India, mainly in its north-east and on the peninsula. It is found in Bangladesh too.",
+   "key_sha256": "4b62da3514b703352d2bae38e2828a439520f10bf60dfc824fe7f320d5dca1a2",
+   "note": "The grounds say \"widespread across India […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Andamans and the Nicobars the orioles are resident: they stay all year.",
+   "key_sha256": "d4e19df134ca5688a4d42de31835a577f6e608495df893b1bf8fbfb46a30f4fb",
+   "note": "The grounds say \"The population in […]\". The line's \"they stay all year\" only explains \"resident\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People trap these orioles for the bird trade, and sell them, in many places across Southeast Asia.",
+   "key_sha256": "a540e76add93705e2f996af0685fa79de29da8b5e485cf9d5a5ebd650d5368fe",
+   "note": "The grounds say \"In many parts […]\". The hedge \"many\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s14"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One suggestion is that these orioles may have helped Ficus plants spread to Krakatoa, an island where the orioles too were among the early pioneers.",
+   "key_sha256": "91be724080da5e10dbe99649d0bedc8fd652b2c1b3b846c076475244cef43fde",
+   "note": "The grounds say \"It has been […]\". Both \"suggested\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female may build two or three nests; in the end one of them is chosen for the eggs.",
+   "key_sha256": "0242b80c46c8c44ad58207cc786a5704d2a61236eb22459c62d70abc85f948a0",
+   "note": "The grounds say \"Two or three […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a male may sit next to one of the nests left unused.",
+   "key_sha256": "52ae7a2fcfc3963cef44c24fbec54c36274acf1a2940c0a26dff6f3c59ef2f1b",
+   "note": "The grounds say \"Males may sometimes […]\". The line's \"now and then\" and \"may\" keep both hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today these orioles are common in Singapore, even in gardens inside the city. Yet it is believed that they settled there as breeding birds not before the 1920s.",
+   "key_sha256": "a9b1e0331b1e813d90ce2f1c2f80e5260f4fd855cc77219d1c2e8c3e90e97350",
+   "note": "Grounds: \"believed to have […]\". The hedge \"believed\" is kept, and \"not before the 1920s\" says no more than \"only in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The French zoologist Brisson described the bird in 1760. He wrongly believed that his specimen had been collected in Cochinchina, once a French colony, in the south of today’s Vietnam.",
+   "key_sha256": "4847d1820282fb5af92f2eaa87e36684a0f236de2aaa1790c4877d0add3cd607",
+   "note": "Grounds: \"In 1760 the […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls it one of the first Orioles known to science, and yet by no means common in collections.",
+   "key_sha256": "4a22b15d0f07e35c62a85affcbdf37c8674ba444cf3af9c8e9b6bb91d77ce4be",
+   "note": "Grounds: \"by no means a common species in collections; and yet it is one of the first Orioles known to science\". The source is Gould's book, dated 1850–83, as the line says.",
+   "rests_on": [
+    "known1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1766 Linnaeus gave it the scientific name it still has, Oriolus chinensis: “Chinese oriole”.",
+   "key_sha256": "8bb40b0c19e327444e6ac6abbfce448fa7c378d620466fa885f7252958e77d30",
+   "note": "Grounds: \"in 1766 … Linnaeus … coined the current […]\\\")\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later the “type location” of the species, the place it was first described from, was corrected: it is Manila, in the Philippines.",
+   "key_sha256": "fee7aa284be93eed5788a81de5424f6885a400073aef897f398987621bd3934e",
+   "note": "Grounds: \"The type location […]\". The plain gloss of \"type location\" adds no new claim.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls the bird the Philippine Oriole. Its writer says he gives it the name chinensis with regret, for the bird, he says, is known never to occur in China.",
+   "key_sha256": "b1b21cbfc981acc5657979438933274bf1c0ba3dfb3662b8836b498ade027c5d",
+   "note": "Grounds: \"(Philippine Oriole.)\" and \"I attach with regret the name chinensis to a bird which we now know positively never to occur in China\". The line matches.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that China does have an Oriole of the same black-naped group.",
+   "key_sha256": "a233bad43d596fad075a305527736535af8e5202a6fe675a43cceadcf211b7d8",
+   "note": "Grounds: \"there actually exists in China an Oriole belonging to the same black-naped section of the genus\". The line matches.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article recognises twenty subspecies. One of them, diffusus, breeds in north-eastern China, among other lands.",
+   "key_sha256": "9a856a2d741e52ab8990029f8bf3fa79a7c24c087b011997ff70cecfef5b5fb8",
+   "note": "Grounds: \"Twenty subspecies are recognized\" and \"Subspecies diffusus breeds in … northeastern China …\". The list under Subspecies also holds twenty names.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black-naped oriole”, the revision of 7 December 2026: no sentence gives one, and nothing else in the article does. Wikidata, item Q74092, revision 2568886892: no wingspan. Gould, The Birds of Asia, vol. 2, 1850–83, the passages of the bird’s account that this page holds: a total length and no wingspan.",
+   "key_sha256": "232ade33d201a7b926d35ab9714b96d721d2452b4cc660b088bb20d5d5236324",
+   "note": "No wingspan stands in the article's sentences, lists, captions or box. Wikidata has no P2050 statement, and Gould gives only \"Total length 11·5 inches\"."
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "0a9ba436cc5ba779beeee7ae39ac54cfdf2f05f6b4fee684e5bfe79c4a3a0acc",
+   "note": "Both \"berries\" and \"insects\" come from \"It feeds on […]\". The beetle picture is marked as a stand-in for \"insects\", as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “never to occur in China”, and the map does not draw it: the book says its bird is missing there.",
+   "key_sha256": "cdf5c7b85d580ff4f03d05e2fb305cd76ff1f11515576e14cfa48578e63f727d",
+   "note": "The book says the bird is one \"we now know positively never to occur in China\", so it marks China as a place where the bird is missing, and the map's legend lists these words as not drawn.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Mindanao and Balabac”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "1995b430ec6f1c7b27480f6b3316b4763dc837a61dd06c826ff71504bd71f181",
+   "note": "The book says \"Dr. Steere, further, procured it in Mindanao and Balabac\". These are island names, not names of the map's areas, and the legend lists them as named but not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Philippines are filled from a book of 1850–83, every other land for a sentence of Wikipedia’s. Russia in Asia is filled whole for eastern Siberia, and Vietnam whole for its north; of China only the north-east is filled. India’s main part is filled whole, though the line below says mainly its north-east and the peninsula. Sri Lanka is filled, though the bird is called a very rare migrant there. Of eastern Asia and Southeast Asia only the lands in the legend are filled. Ussuriland and Krakatoa, named on this page, are not drawn.",
+   "key_sha256": "5d517f573d8eb814b01c5c2d77c1f45259d75fcc15e87551f6b5b26456f3da38",
+   "note": "Each claim matches the legend and the sentences: Philippines from the book, eastern Siberia, northern Vietnam, northeastern China, India \"mainly in the […] Sri Lanka as \"very rare migrant\". Ussuriland lies within the filled Russia (in Asia) and is not drawn on its own; Krakatoa is not drawn.",
+   "rests_on": [
+    "range1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s14",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Philippine archipelago, the species was known to occur in the islands of Luzon, Guimaras, Negros, and Zebu”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "761b2f8cd5d9e9f8bc684fd9c5773566dcb50319163710e10ff492b4b8aaaf9c",
+   "note": "The book says \"the Philippine archipelago, the species was known to occur in the islands of Luzon, Guimaras, Negros, and Zebu\", which names the Philippines and says the bird is found there (Lives). Under the rule, the book meaning only some islands is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Siberia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2e3c89d98e406305855b632041b1c7c18c3e6bcdf1e2aef8ec4f20bf363b7266",
+   "note": "\"Subspecies diffusus breeds […]\" says the bird breeds in a part of Russia in Asia, and the stated rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northeast China (People's Republic of China)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northeastern China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d45fd3d30ca7b4aff8e6a17533a781cc2b7c80979a4e2bec60f28910bf0140ac",
+   "note": "\"breeds in ... northeastern China\" names the area as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “South Korea”, “North Korea” and “Japan” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Korea, Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "14f01b6db193cbe36df3906dff646b4ff2e44e4562a96a91a60387f1e0ccbf67",
+   "note": "\"breeds in ... Korea, Japan\" names breeding lands. By the ruling of 6 Dec 2026, \"Korea\" fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Vietnam” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Vietnam”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2ebbf8384b864dd03084afb0ded5cd46929defb961685412130ab694d0d9e728",
+   "note": "\"breeds in ... northern Vietnam\" names a part of Vietnam as a breeding place, and the rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "62a353c4a0705f0d0f2da4a9e056be34d438ae058503af9de0f6277b1dc6ffc3",
+   "note": "The sentence says the bird \"is widespread across […]\", which is a wintering place for India.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Thailand” and “Myanmar” are filled and listed under “Winters”, for these words of Wikipedia’s: “Thailand and Myanmar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "81b67dc08f842d8a1a3e70378cf23c2bf93a5129d80a0fde0072584949258f53",
+   "note": "\"spend the winter […]\" names both lands as wintering places. \"Such as\" only gives examples and is not a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman and Nicobar” is filled and listed under “All year”, for these words of Wikipedia’s: “Andaman and Nicobar Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6cfd9903cd3d8928ef2a610972d432275299e55aaddb19858d0f4c581bfc240f",
+   "note": "\"The population in […]\" says the bird stays there the whole year, which carries \"All year\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e04b2f5edebfe2a823395a50c70d024ed01713cd39f11a12b7e7b5765f9b1736",
+   "note": "The sentence says subspecies diffusus is \"also found in Bangladesh\", with no hedge. That carries the plain \"Lives\" fill, though the words come in a clause about winter.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "584a09a67884ac3d15c578795e6dc4e33bacd452dc275e76ea535179a27ab75c",
+   "note": "The sentence calls diffusus only a \"very rare migrant […]\". That is a stray bird, not a land where the bird lives, so it does not carry the fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "769e37c1cdac04d1ab7675db52f56f74d3eb9e17b69208ae3c036ed878881946",
+   "note": "\"established as breeders […]\" says the bird lives in Singapore.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black mask, black nape",
+   "key_sha256": "73ce801ea6831ca06f2842efb14708a18ea350c79660b33e38ba1d74294464a4",
+   "note": "The grounds say \"a broad black […]\", which is exactly what the title claims.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "1af38188faf7de1ea6e5c8b20b858069372f5f9d8648e70cc00642d0ac24f71e",
+   "note": "The figure is Gould's \"Total length 11·5 inches\", which is 29.2 cm, so \"How long\" names it rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 gives the total length as 11·5 inches.",
+   "key_sha256": "3d979df446825fc33cb02ff2bed1ebd19c83af8724c9fe51246a44abe9d97289",
+   "note": "The ground is John Gould, The Birds of Asia, vol. 2, 1850–83, which gives \"Total length 11·5 inches\". The line names the kind of source, the years and the figure rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "21ad428214c1109c5478ed3620eedad8d358adf3281ab304aee7c7062d117ee3",
+   "note": "Wikidata gives \"mass: 82 gram\", so \"How heavy\" is a right name for the figure.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, marked as an adult’s weight.",
+   "key_sha256": "06b406604b74b379ccd55b4e1410faad874a3bf8dc9f754021bc6d3a0044cf85",
+   "note": "Wikidata marks the 82 gram with the role \"adult weight\", as the line says.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4a9880345e83d8e7c53cd5f14ece17c98667cd4242689865c179a70b3142663d",
+   "note": "What stands under the title is the length, the weight, and the looks of the sexes and the juvenile, all from the grounds. The title claims nothing more.",
+   "rests_on": [
+    "number1",
+    "wd:P2067",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label stands over \"bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call, in Wikipedia’s words",
+   "key_sha256": "9639c60b7fb6d813c0a73133585411b048cafdda696214ce3740f7551f884bee",
+   "note": "Wikipedia says \"The usual call […] quoted block is those words.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d69e77fba9071839518687845acebe78910a8c5de6c42338cd0f844748483355",
+   "note": "Everything under the title is voice (the call, and the song of diffusus as \"fluty\") or behaviour (\"a dipping flight\", the female's roles at the nest, the males' \"more active role […]\"). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p3/s2",
+    "wp:Behaviour_and_ecology/p1/s10",
+    "wp:Behaviour_and_ecology/p1/s11"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Philippines are filled whole; the book of 1850–83 names Luzon, Guimaras, Negros, Zebu, Mindanao and Balabac, and the map’s set has no area for these. Nothing in China is filled for the book: it says its bird never occurs there.",
+   "key_sha256": "eb52f32af64e907549cfd5ee19f197fd073d8fefe9bd8f7fb40e0ec42003e733",
+   "note": "The legend fills the Philippines under Lives from Gould's 1850–83 book naming \"Luzon, Guimaras, Negros, and Zebu\", and Mindanao and Balabac appear under \"Named in the book, not drawn\". The book says the bird is \"never to occur in China\", and no area is filled for the book there.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Diffusus is a migrant to South India, uncommon there in many parts, and a very rare one to Sri Lanka.",
+   "key_sha256": "767b5af41b8f1db183382f973615100a4616a8887e7e25ca87bca3de1cf69aa9",
+   "note": "The source says \"an uncommon migrant […]\". The line keeps both the \"uncommon\" and the \"many parts\" hedges and the \"very rare\" for Sri Lanka.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Philippines are filled from a book of 1850–83, every other land for a sentence of Wikipedia’s. Russia in Asia is filled whole for eastern Siberia, and Vietnam whole for its north; of China only the north-east is filled. India’s main part is filled whole, though the lines below say mainly its north-east and the peninsula. Sri Lanka, where a line below has the bird as a very rare migrant, is not drawn. Of eastern Asia and Southeast Asia only the lands in the legend are filled. Ussuriland and Krakatoa, named on this page, are not drawn.",
+   "key_sha256": "e477ffb8988332fd805df6f6730b16bf09d88f0fd776f6c6c604e7879d33cbe2",
+   "note": "The map and legend fill Russia (in Asia) for \"eastern Siberia\", all of Vietnam for \"northern Vietnam\", only Northeast China in China, and India (main part) though the text says \"mainly in the […]\". Sri Lanka (\"very rare migrant\"), Ussuriland and Krakatoa are not drawn, and only the Philippines rests on Gould's 1850–83 book.",
+   "rests_on": [
+    "range1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s14",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus chinensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7955aaf5c7b21636d6e04b4de17e6693e93fb758ab4dc3726e9f838e4ccac5ae",
+   "note": "Gould's 'Total length 11·5 inches' is about 29.2 cm, so 'Its length' names the figure correctly. The row title claims nothing beyond a length.",
+   "rests_on": [
+    "number1"
+   ]
+  }
+ ]
+}

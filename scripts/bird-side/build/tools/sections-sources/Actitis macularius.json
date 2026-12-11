@@ -1,0 +1,26 @@
+{
+ "bird": "Actitis macularius",
+ "files": {
+  "sections/wikipedia/Spotted_sandpiper.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_sandpiper",
+   "fetched": "2026-12-07T14:42:09Z",
+   "bytes": 227184,
+   "sha256": "8c225b924dfd3d92cfafe115b4cb26911641878b5c565e7b0ac4ed0361a3d28d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q389691.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q389691.json",
+   "fetched": "2026-12-05T02:47:14Z",
+   "bytes": 171995,
+   "sha256": "5f585ea3405f5d074ca0d086649566a32d16e3ae669a91202be815a90edb972b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q389691.html": {
+   "url": "https://www.wikidata.org/wiki/Q389691",
+   "fetched": "2026-12-07T14:42:14Z",
+   "bytes": 625541,
+   "sha256": "1da9348a6a09f40f784df65a236d8bca449570f07918162caab635c17d516a8f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

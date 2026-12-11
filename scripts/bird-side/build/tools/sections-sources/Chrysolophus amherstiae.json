@@ -1,0 +1,26 @@
+{
+ "bird": "Chrysolophus amherstiae",
+ "files": {
+  "sections/wikipedia/Lady_Amherst%27s_pheasant.html": {
+   "url": "https://en.wikipedia.org/wiki/Lady_Amherst%27s_pheasant",
+   "fetched": "2026-12-07T15:16:13Z",
+   "bytes": 208460,
+   "sha256": "f717dbd831a1bdc83f165e2080ce9f11fbe56627cae572a42e20dd04b008abd2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q385750.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q385750.json",
+   "fetched": "2026-12-05T05:43:37Z",
+   "bytes": 143546,
+   "sha256": "90362d1126979d58d2bcb7529f5a820c3ffce46a37e04c2e74b8968cfc8e4eee",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q385750.html": {
+   "url": "https://www.wikidata.org/wiki/Q385750",
+   "fetched": "2026-12-07T15:16:23Z",
+   "bytes": 511466,
+   "sha256": "7e2874f199d3bf2027548ace02e97a94b556e827f9d909c929cd8d62beb953a6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

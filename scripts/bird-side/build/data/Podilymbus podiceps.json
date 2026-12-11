@@ -1,0 +1,994 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Podilymbus podiceps",
+ "common": "Pied-Billed Grebe",
+ "card": {
+  "id": 187,
+  "common": "Pied-Billed Grebe",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 41,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Pied-billed grebes create a floating platform nest with plant material.",
+  "power": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-7",
+   "leaf": 578,
+   "page": "324",
+   "lines": [
+    [
+     578,
+     1
+    ],
+    [
+     578,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "324",
+     "text_layer": "THE PIED-BILLED DOBCHICK.",
+     "text": "THE PIED-BILLED DOBCHICK.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Pied-billed Dobchick”, Podiceps carolinensis: the card’s Pied-billed Grebe under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 578,
+   "page": "324",
+   "lines": [
+    [
+     578,
+     4
+    ],
+    [
+     578,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "324",
+     "text_layer": "There go the little Dobchicks, among the tall rushes and aquatic grasses that border the marsh.",
+     "text": "There go the little Dobchicks, among the tall rushes and aquatic grasses that border the marsh.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 578,
+   "page": "324",
+   "lines": [
+    [
+     578,
+     7
+    ],
+    [
+     578,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "324",
+     "text_layer": "Cunning things! ‘Water-witches,”’ as they call you, I clearly see your bills, although you have withdrawn all of you save those parts, and sneak off towards yon great bunch of bulrushes.",
+     "text": "Cunning things! “Water-witches,” as they call you, I clearly see your bills, although you have withdrawn all of you save those parts, and sneak off towards yon great bunch of bulrushes.",
+     "differences": [
+      {
+       "text_layer": "‘Water-witches,”’ as",
+       "scan": "“Water-witches,” as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 583,
+   "page": "325",
+   "lines": [
+    [
+     583,
+     4
+    ],
+    [
+     583,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "325",
+     "text_layer": "It is found in New Brunswick ‘and Nova Scotia, but I did not meet with it in Labrador or Newfoundland.",
+     "text": "It is found in New Brunswick and Nova Scotia, but I did not meet with it in Labrador or Newfoundland.",
+     "differences": [
+      {
+       "text_layer": "Brunswick ‘and",
+       "scan": "Brunswick and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 583,
+   "page": "325",
+   "lines": [
+    [
+     583,
+     7
+    ],
+    [
+     583,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "325",
+     "text_layer": "I had the good fortune, on the 28th of June, to stumble upon a nest of this bird near the banks of the Wabash river, above Vincennes.",
+     "text": "I had the good fortune, on the 28th of June, to stumble upon a nest of this bird near the banks of the Wabash river, above Vincennes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 583,
+   "page": "325",
+   "lines": [
+    [
+     583,
+     8
+    ],
+    [
+     583,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "325",
+     "text_layer": "It was large for the bird, raised several inches above the muddy and reedy shores of a pond, only a few feet from the water, and composed of decayed weeds, rushes, and earth.",
+     "text": "It was large for the bird, raised several inches above the muddy and reedy shores of a pond, only a few feet from the water, and composed of decayed weeds, rushes, and earth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 583,
+   "page": "325",
+   "lines": [
+    [
+     583,
+     13
+    ],
+    [
+     583,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "325",
+     "text_layer": "The eggs, which were five, measured an inch and a quarter, by seven and a half-eighths, were smooth, rather rounded, and of a light greenish-white colour.",
+     "text": "The eggs, which were five, measured an inch and a quarter, by seven and a half-eighths, were smooth, rather rounded, and of a light greenish-white colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 583,
+   "page": "325",
+   "lines": [
+    [
+     583,
+     29
+    ],
+    [
+     583,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "325",
+     "text_layer": "The curious habit which they have of sinking gradually backward in the water, at the sight of an enemy, is very pleasing to observe.",
+     "text": "The curious habit which they have of sinking gradually backward in the water, at the sight of an enemy, is very pleasing to observe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 584,
+   "page": "326",
+   "lines": [
+    [
+     584,
+     15
+    ],
+    [
+     584,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "326",
+     "text_layer": "This bird retires to rest on the floating beds of rushes met with in ponds, or on the edges of the shores; and in such places you may see it sitting upright, and dressing its plumage in the sunshine.",
+     "text": "This bird retires to rest on the floating beds of rushes met with in ponds, or on the edges of the shores; and in such places you may see it sitting upright, and dressing its plumage in the sunshine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 584,
+   "page": "326",
+   "lines": [
+    [
+     584,
+     32
+    ],
+    [
+     584,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "326",
+     "text_layer": "The food of the Pied-billed Dobchick consists of small fry, plants, seeds, aquatic insects, and snails; along with which they swallow gravel.",
+     "text": "The food of the Pied-billed Dobchick consists of small fry, plants, seeds, aquatic insects, and snails; along with which they swallow gravel.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 584,
+   "page": "326",
+   "lines": [
+    [
+     584,
+     34
+    ],
+    [
+     584,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "326",
+     "text_layer": "They seem to form particular attachments to certain ponds or small lakes, where, until they are closed by ice, you may always observe a pair or a family.",
+     "text": "They seem to form particular attachments to certain ponds or small lakes, where, until they are closed by ice, you may always observe a pair or a family.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 584,
+   "page": "326",
+   "lines": [
+    [
+     584,
+     38
+    ],
+    [
+     584,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 584,
+     "page": "326",
+     "text_layer": "They seem to have a dislike to swift-running streams, and when on them keep to the eddies along the shores.",
+     "text": "They seem to have a dislike to swift-running streams, and when on them keep to the eddies along the shores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n463/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 578,
+   "page": "324",
+   "lines": [
+    [
+     578,
+     33
+    ],
+    [
+     578,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "324",
+     "text_layer": "The Pied-billed Dobchick may be met with in almost every part of the United States, at one season or other",
+     "text": "The Pied-billed Dobchick may be met with in almost every part of the United States, at one season or other",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n459/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 583,
+   "page": "325",
+   "lines": [
+    [
+     583,
+     1
+    ],
+    [
+     583,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 583,
+     "page": "325",
+     "text_layer": "in the east and north-west in spring and summer, mostly on fresh waters of all descriptions, yet when these are covered with ice, on bays and estuaries, where it searches for shrimps and fry, although under other circumstances such haunts are not congenial to it.",
+     "text": "in the east and north-west in spring and summer, mostly on fresh waters of all descriptions, yet when these are covered with ice, on bays and estuaries, where it searches for shrimps and fry, although under other circumstances such haunts are not congenial to it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n462/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "voice1",
+     "range3",
+     "nest3",
+     "size2",
+     "size3",
+     "habits1",
+     "habitat4",
+     "food4",
+     "habitat5",
+     "habitat6",
+     "range8",
+     "range9"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 578,
+   "parts": [
+    [
+     "How happy must",
+     "say you do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 578,
+   "parts": [
+    [
+     "Ah! you have",
+     "pearly eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 578,
+   "parts": [
+    [
+     "Isee that among",
+     "pure white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 578,
+   "parts": [
+    [
+     "So, you snatch",
+     "and herbage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 578,
+   "parts": [
+    [
+     "On winglets they",
+     "bright sunbeams."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 578,
+   "parts": [
+    [
+     "The Pied-billed Dobchick",
+     "during autumn"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 583,
+   "parts": [
+    [
+     "and winter, in",
+     "congenial to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 583,
+   "parts": [
+    [
+     "The nest was",
+     "of them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 583,
+   "parts": [
+    [
+     "In the month",
+     "all pursuit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 583,
+   "parts": [
+    [
+     "My friend Tuomas",
+     "on shore."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 584,
+   "parts": [
+    [
+     "They swam round",
+     "astonishing celerity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 584,
+   "parts": [
+    [
+     "When placed on",
+     "their wings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 584,
+   "parts": [
+    [
+     "Nothing could induce",
+     "at liberty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 584,
+   "parts": [
+    [
+     "While travelling, elevation,",
+     "or seven."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 584,
+   "parts": [
+    [
+     "Yet it is well",
+     "in October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 584,
+   "parts": [
+    [
+     "Opposite Henderson I",
+     "from Charleston."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 585,
+   "parts": [
+    "Biog., vol. iii. p. 359; vol. v. p. 624."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 585,
+   "parts": [
+    [
+     "Extremely common in",
+     "Atlantic Districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 585,
+   "parts": [
+    "In winter in the Southern States, as far as Texas."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 585,
+   "parts": [
+    [
+     "Feet placed far",
+     "small scales."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 586,
+   "parts": [
+    [
+     "Length to end",
+     "claw +4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 586,
+   "parts": [
+    "tail 14 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 586,
+   "parts": [
+    "Qsophagus 8 inches long, $ inch in width along the neck."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 586,
+   "parts": [
+    [
+     "The proventriculus, 5",
+     "true gizzard."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 586,
+   "parts": [
+    [
+     "It is of an irregularly",
+     "oblong tendons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 586,
+   "parts": [
+    [
+     "The proventricular glands",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 586,
+   "parts": [
+    [
+     "The intestine forms",
+     "3 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 587,
+   "parts": [
+    [
+     "The trachea is",
+     "rings 150."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 587,
+   "parts": [
+    [
+     "In another individual,",
+     "in depth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 587,
+   "parts": [
+    [
+     "It is very remarkable,",
+     "with feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 587,
+   "parts": [
+    [
+     "These bodies being",
+     "easily determinable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 587,
+   "parts": [
+    [
+     "They may keep",
+     "of food?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "voice1",
+  "range3",
+  "nest3",
+  "size2",
+  "size3",
+  "habits1",
+  "habitat4",
+  "food4",
+  "habitat5",
+  "habitat6",
+  "range8",
+  "range9"
+ ]
+}

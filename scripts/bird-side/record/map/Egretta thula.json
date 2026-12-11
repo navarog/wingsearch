@@ -1,0 +1,106 @@
+{
+ "bird": "Egretta thula",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "North and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "North and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "all-year",
+   "words": "West Indies",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "Florida",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MS",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-UT",
+   "kind": "breeds",
+   "words": "California, Nevada, Utah, Colorado, Arizona, New Mexico, Texas, Louisiana and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "common on the pampas",
+   "why": "plains, which the map cannot fill by themselves: no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "does not range so far south as Ardea egretta",
+   "why": "a limit, told by how far south another bird ranges; the words name no land",
+   "fact": "nd2"
+  }
+ ]
+}
