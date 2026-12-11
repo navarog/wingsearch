@@ -9669,11 +9669,12 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 ### The tokens and the words of the new look
 
 The site's new look is built part by part, and its parts take what they share from one list, [src/_tokens.scss](src/_tokens.scss).
-The list is one `:root` rule of 54 custom properties.
-They are the colours of the band, of the page and of the cards' print, two lists of faces, seven sizes of text, seven steps of space, three corners, two shadows and two measures.
+The list is one `:root` rule of custom properties.
+They are the colours of the band, of the page and of the cards' print, two lists of faces, the sizes of text, the steps of space, the corners, the shadows and two measures.
 `src/styles.scss` loads it second, directly under the fonts (`@use 'tokens';`), so the fonts' rules still open the built stylesheet and the list follows them, each token once.
 The build also writes the list's rule into the styles it puts into each page's own file.
-So the stylesheet is 1,320 bytes larger for the list and every page of the build 1,266 bytes (about 0.5 kB gzipped), and a token that is added is paid for once in each page.
+With the 54 tokens the list began with, the stylesheet was 1,320 bytes larger for it and every page of the build 1,266 bytes (about 0.5 kB gzipped).
+A token that is added is paid for once in each page.
 **No rule of the site uses a token yet, and no page looks different for the list.**
 It is there first, so that each change that draws a part of the new look brings rules and none brings a list of its own.
 
