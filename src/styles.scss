@@ -98,7 +98,7 @@ $wingsearch-warn: mat.m2-define-palette(mat.$m2-red-palette);
 //   buttons); v9's was `normal` at every level. That is what loosened the field labels, the select
 //   options and the buttons.
 $wingsearch-typography: mat.m2-define-typography-config(
-    $font-family: 'Roboto, "Helvetica Neue", sans-serif',
+    $font-family: 'Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif',
 );
 
 @each $level, $level-config in $wingsearch-typography {
@@ -132,7 +132,7 @@ html, body, .flycatcher { height: 100%; }
 
 body { 
     margin: 0; 
-    font-family: Roboto, "Helvetica Neue", sans-serif;
+    font-family: Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif;
     background-image: url('assets/background.webp');
     background-size: cover;
 }
@@ -157,7 +157,7 @@ body {
 
     .wingsearch-title {
         display: unset;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         color: #f5f6f1;
         font-size: 140px;
         line-height: 140px;

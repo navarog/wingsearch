@@ -21,7 +21,7 @@
 
     h2 {
         margin: 0;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         font-size: 34px;
         line-height: 40px;
         color: #666666;
@@ -142,7 +142,7 @@
 .ruling {
     padding: 12px 0 14px;
     border-top: 1px solid rgba(0, 0, 0, .14);
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     font-size: 18px;
     // The card dialog sets these paragraphs on the page's 20px lines. Here they are read one after
@@ -160,7 +160,7 @@
 
     h3 {
         margin: 0;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         font-size: 20px;
         line-height: 26px;
     }
@@ -252,7 +252,7 @@
 
     button {
         padding: 6px 0;
-        font-family: Jost, sans-serif;
+        font-family: Jost, var(--script-face, sans-serif), sans-serif;
         font-size: 17px;
     }
 }

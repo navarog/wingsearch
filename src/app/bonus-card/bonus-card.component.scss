@@ -27,7 +27,7 @@
 }
 
 .title {
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     color: #666666;
     margin: 4%;
     padding: 1%;
@@ -59,7 +59,7 @@
     min-height: 14%;
     margin: 7%;
     margin-bottom: 2%;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     text-align: center;
     font-size: var(--description-font-size);
@@ -90,7 +90,7 @@
         }
 
         th {
-            font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+            font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
             font-size: 80%;
         }
         
@@ -112,7 +112,7 @@
     margin: 0 10%;
     display: flex;
     justify-content: space-around;
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     color: #666666;
     flex-wrap: wrap;
 
@@ -158,7 +158,7 @@
 }
 
 .explanation {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     font-style: italic;
     margin: 4%;
@@ -169,7 +169,7 @@
 }
 
 .percentage {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     margin-top: auto;
     margin-bottom: 2%;
