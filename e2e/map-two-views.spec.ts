@@ -654,8 +654,11 @@ for (const bird of [BOTH[0], ALONE]) {
   }) => {
     await visitor(context, baseURL)
     await serveMadeUp(context)
+    // The card that is tried for the sightings alone has the part since: it is shown as a card without the part is.
+    const without = bird === ALONE ? await shownWithoutItsPart(context) : null
     await open(page, bird.id)
     await expect(frame(page)).toBeAttached()
+    await without?.alone(page)
     const both = await frame(page).locator('.mf-chip').count() === 2
     expect(both).toBe(bird !== ALONE)
     expect(await scrollBesideThePage(page), 'as the page opens').toEqual([])
