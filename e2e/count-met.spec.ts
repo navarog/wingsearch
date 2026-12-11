@@ -8,7 +8,7 @@ import { FAMILIES_NOT_ON_THE_SITE, MORE_CONTROLS, MORE_FAMILIES, NOT_ON_THE_SITE
 import {
   CONTROL_NAMES, FAMILIES, MET_FAMILIES, STATE_NAMES, cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, member, membersOf, metBy,
 } from './count-names'
-import { Counted, VIEWS, VISITS, counted, leave } from './count-stand-in'
+import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
@@ -489,6 +489,17 @@ for (const [consent, who] of WHO) {
       await expect.poll(() => met(told), soon).toEqual(['error-app'])
       expect(told.errors).toEqual([`${WORD} thrown`, `${WORD} refused`, `${WORD} again`, `${WORD} refused alone`])
       told.errors.length = 0
+      // An error thrown in the app's own code, inside Angular's zone, which Angular's handler of errors is told: the
+      // same name. The search field asks the browser a media query at Enter; here the browser's answer is an error.
+      await loaded(told, './')
+      await page.evaluate(word => { window.matchMedia = () => { throw new Error(`${word} thrown in the app`) } }, WORD)
+      await searchBox(page).press('Enter')
+      await expect.poll(() => met(told), soon).toEqual(['error-app'])
+      await searchBox(page).press('Enter')
+      await page.waitForTimeout(1500)
+      expect(met(told), 'once for a page load').toEqual(['error-app'])
+      expect(told.consoleErrors.join(' '), 'Angular\'s handler writes the error to the console, as before').toContain(`${WORD} thrown in the app`)
+      told.consoleErrors.length = 0
       // Known, and held to what it is: a promise of zone.js's making that is refused outside Angular's zone is counted
       // by nothing. `Promise` is zone.js's on this site; such a refusal is written to the console by zone.js, which then
       // fails to tell the window's listeners (it makes the event without its promise, which the browser refuses). Inside
@@ -891,6 +902,24 @@ test.describe('what a page meets is told only where a visit is, and not before i
       told.errors.length = 0
       await leave(told)
     })
+
+  test('inside a frame of another site: no request to the counter, whatever the framed page meets', async ({ browser, baseURL }) => {
+    const frame = `<!doctype html><title>A page that frames the site</title><iframe src="${LIVE}card/${AVOCET}" style="width:900px;height:700px"></iframe>`
+    const told = await counted(browser, baseURL, { views: VIEWS, pages: { 'https://frames.example/page': frame } })
+    await told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))
+    await told.page.goto('https://frames.example/page')
+    const inner = told.page.frameLocator('iframe')
+    await expect(inner.getByRole('dialog').locator('.sheet')).toBeVisible()
+    // An error that nothing caught, inside the frame, and the browser's word that the site was installed.
+    const framed = told.page.frames().find(each => each.url().startsWith(LIVE))
+    await framed.evaluate(word => { setTimeout(() => { throw new Error(word) }) }, WORD)
+    await framed.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
+    await told.page.waitForTimeout(2500)
+    expect(told.arrived, 'counted from a frame').toEqual([])
+    expect(told.errors).toEqual([WORD])
+    told.errors.length = 0
+    await leave(told)
+  })
 })
 
 // The rules question page, while the site has it (src/app/store/rules-page.ts): a question that

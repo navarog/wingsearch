@@ -8502,6 +8502,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `src/app/count.service.spec.ts` holds what the service sends for each and when,
   with the limit of four,
   and `src/app/count-part.spec.ts` which site a link of the part leads to and which maps a page has.
+  `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page to handing the count one name for a card that is opened over it,
+  whichever card and from wherever,
+  and after a share the way the result went out.
   `e2e/count-met.spec.ts` holds all of it under the published name with the count's stand-in,
   on both screens,
   for a visitor who has not answered,
@@ -8606,6 +8609,37 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   three names of screens,
   35 of the cards' own names and the control's.
   The scripts of the first load are 5.1 kB larger, 1.4 kB gzipped.
+  **What the names since 11 Dec 2026 cost** was measured on that day in the same way,
+  on the site without the rules question page,
+  on a build of the commit before them and on one with them,
+  on both screens.
+  With the views address the site has,
+  a page that is loaded sends what it sent on the list,
+  on a bonus card's address and on Birdle (four, five and four requests),
+  eight on a bird's address where it sent six (a plate or none, and its maps),
+  and five where it sent four on a list that shows no card and at an address the site has no page for.
+  A bird whose "Fan art" part draws a picture says one name more, and a page in the installed app one more: neither was among the pages of the measure.
+  One walk through every screen with the controls of each pressed sent 108 requests,
+  41.2 kB,
+  where it sent 95,
+  36.2 kB (on the phone's screen 106, 40.5 kB, where it sent 98, 37.4 kB):
+  the second names of the links and of Birdle's sheets,
+  and of what the walk's seven pages met one name.
+  What a page met leaves last, and the walk goes on to its next page within seconds, so most of it was still waiting when its page was left.
+  Fifty cards opened in about six seconds sent 61 where they sent 55 (on the phone 60 where they sent 57).
+  Without a views address a page that is loaded sends one fewer,
+  the walk sent 103 requests,
+  39.3 kB,
+  where it sent 84,
+  31.9 kB (on the phone 101, 38.5 kB, where it sent 85, 32.3 kB),
+  with four names of what its pages met (three on the phone),
+  and the fifty cards 43 where they sent 40 (on the phone 41 where they sent 40).
+  Across two page loads more than four requests can leave in a second,
+  because the limit is one page's (below):
+  in the walk the most in any one second was six before,
+  and seven or eight now,
+  where a page that still had names waiting was left for the next.
+  The scripts of the first load are 7.6 kB larger, 2.4 kB gzipped.
 - **A click is heard before anything else on the control hears it.**
   `CountDirective` listens for a click and for a typed letter from the moment it is made, which is before Angular adds the element's other listeners.
   A link to a card on the rules question page closes the page it stands on at the click, and a listener of an element that is gone is not called.

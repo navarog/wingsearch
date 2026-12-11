@@ -529,7 +529,7 @@ a bird's two maps,
 with made-up maps (made-up-sightings.ts);
 a page that was never in sight,
 which says nothing;
-the build under another host's name,
+the build under another host's name and inside a frame of another site,
 which says nothing;
 and,
 while the site has the rules question page,

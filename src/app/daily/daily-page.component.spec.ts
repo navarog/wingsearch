@@ -54,6 +54,8 @@ describe('DailyPageComponent', () => {
   let games: unknown[][]
   /** The names of the controls the count was handed: one for each press of a button of the page that is counted. */
   let controls: string[]
+  /** Everything the count was handed with a control's name: the name, and after it which one where the page says so. */
+  let uses: unknown[][]
   /** A guess as the count is told it, by its number and whether it solved the puzzle, and an end. */
   const tried = (number: number, solved = false) => ['guessed', number, solved]
   const solvedAt = (number: number) => tried(number, true)
@@ -139,7 +141,7 @@ describe('DailyPageComponent', () => {
           countsVisits: countsGames, countsViews: false,
           guessed: (...told: unknown[]) => games.push(['guessed', ...told]),
           ended: (...told: unknown[]) => games.push(['ended', ...told]),
-          used: (control: string) => controls.push(control),
+          used: (...told: unknown[]) => { controls.push(told[0] as string); uses.push(told) },
         } },
       ],
     })
@@ -176,6 +178,7 @@ describe('DailyPageComponent', () => {
     sent = []
     games = []
     controls = []
+    uses = []
     entriesOfTheTab = null
   })
 
@@ -1156,6 +1159,67 @@ describe('DailyPageComponent', () => {
           expect(games).toEqual([...upTo(3), solvedAt(4)])
         })
       })
+
+    // A card opened over the puzzle is one fixed name, whichever card it is and wherever it was opened
+    // from: the card's number would say a guessed bird, or the day's. A bird the page does not show
+    // opens nothing and says nothing.
+    it('is handed one name for a card opened from a guess\'s row, and never the card', () => {
+      open({ accepted: false })
+      const [first, stranger] = wrong(2)
+      guess(first)
+      uses.length = 0
+      page.showCard(stranger.id)
+      page.showCard(answer().id, true)
+      expect(uses).withContext('a bird that was not guessed, and the day\'s bird before the game is over').toEqual([])
+      page.showCard(first.id)
+      // A second wish while the card is open opens nothing and says nothing.
+      page.showCard(first.id)
+      expect(uses).toEqual([['birdle-card']])
+    })
+
+    it('is handed the same one name for the card of the reveal, and never the day\'s bird', () => {
+      open({ accepted: false })
+      guess(answer())
+      uses.length = 0
+      page.showCard(answer().id, true)
+      expect(uses).toEqual([['birdle-card']])
+    })
+
+    // The press on "Share" is counted by the button itself (daily-reveal.component.html). After it
+    // the page says how the result went out, by one of three words of the code, and nothing of the
+    // result. A share sheet that the visitor closes shared nothing, and says nothing.
+    it('is handed how a result went out: copied, by the device\'s sheet, or neither; and nothing for a sheet that is closed', async () => {
+      open({ accepted: false })
+      guess(answer())
+      uses.length = 0
+      const browser = navigator as unknown as { share?: unknown, canShare?: unknown }
+      try {
+        // This browser has no share sheet, and the clipboard takes the text.
+        browser.share = undefined
+        const write = spyOn(navigator.clipboard, 'writeText').and.resolveTo()
+        await page.share()
+        expect(uses).toEqual([['birdle-share', 'copied']])
+        // The clipboard refuses: the page shows the text to be copied by hand.
+        uses.length = 0
+        write.and.rejectWith(new Error('refused'))
+        await page.share()
+        expect(uses).toEqual([['birdle-share', 'failed']])
+        // A device with a share sheet of its own.
+        uses.length = 0
+        browser.canShare = undefined
+        browser.share = () => Promise.resolve()
+        await page.share()
+        expect(uses).toEqual([['birdle-share', 'sheet']])
+        // The sheet closed by the visitor.
+        uses.length = 0
+        browser.share = () => Promise.reject(new DOMException('closed', 'AbortError'))
+        await page.share()
+        expect(uses).toEqual([])
+      } finally {
+        delete browser.share
+        delete browser.canShare
+      }
+    })
 
     it('is handed a guess\'s number, whether it solved the puzzle and one of two ends: nothing of the bird, the puzzle or the day', () => {
       const plays = [

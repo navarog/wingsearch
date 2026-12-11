@@ -3,7 +3,7 @@ import { Injectable, InjectionToken, inject } from '@angular/core'
 import { Family, Members, MetFamily, SHOWN_IN, cardNumber, cardOf, isFamily, memberName } from './count-families'
 import { GUESS_LIMIT } from './daily/daily-limit'
 import { DAILY_NAME, isDailyUrl } from './daily/daily-route'
-import { RULINGS_PATH, isRulingsUrl } from './store/router'
+import { isRulingsAddress, isRulingsUrl } from './store/router'
 
 /** The published site's host. Under any other name (a local build, a preview, a copy somebody else publishes) nothing is sent. */
 export const LIVE_HOST = 'navarog.github.io'
@@ -39,7 +39,7 @@ const HOME = ['', '/', '/index', '/index.html']
  */
 export const knownAddress = (url: string): boolean => {
   const path = (url || '').replace(/[?#].*$/s, '')
-  return HOME.includes(path) || isDailyUrl(path) || path === `/${RULINGS_PATH}`
+  return HOME.includes(path) || isDailyUrl(path) || isRulingsAddress(path)
     || (pageKind(path) === 'card' && !!cardOf(cardNumber(path)))
 }
 

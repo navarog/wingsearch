@@ -308,7 +308,7 @@ export const speciesSite = (name: string | null | undefined): SpeciesSite | unde
 const FILES: readonly (readonly [string, FileKind])[] = [
   ['assets/data/i18n/', 'language'],
   ['assets/data/bird-side/', 'bird-part'],
-  ['assets/bird-side/', 'bird-part'],
+  ['assets/bird-side/map-base.svg', 'bird-part'],
   ['assets/data/bird-sightings/', 'sightings'],
   ['assets/data/plates.json', 'plates'],
   ['assets/data/plate-boxes.json', 'plates'],
