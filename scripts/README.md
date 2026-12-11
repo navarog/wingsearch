@@ -395,10 +395,25 @@ while it waits for its pictures and fonts) to the `Other` sheet of `i18n/templat
 row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
 page has one control, its cross, and nothing reads that row any more), has
 `transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
-JSON. It is the one script here that takes a row out: the others only add, and the sync never
+JSON. It was the first script here that takes a row out (`bird-display/strings.py` is the
+second, by this one's function): the others only add, and the sync never
 removes, so a row the site no longer shows would otherwise be asked of every translator for good.
 It stops at a row somebody has translated. `--check` writes nothing.
 `test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
+
+## [bird-display/](bird-display/) — the words of the bird display
+
+`strings.py` is the one change that the display a visitor starts with, the historical plates,
+makes to the translation workbooks, as a script that can be run again on a newer `master`: it
+adds the row `The painted birds are plates from old bird books, not the game's art.` (the line
+at the foot of every page, before the footer's "Plate credits" button) to the `Other` sheet of
+`i18n/template.xlsx`, takes the row `You just selected a hidden asset pack! 🥚` out of the
+template and of every language's workbook (the note about a picture pack is headed by the
+pack's name, and nothing reads that row any more), has `transform/sync-i18n-sheets.py` copy the
+new row into every workbook and regenerates the language JSON. It works by the functions of
+`card-page/strings.py` and `daily/add-strings.py`, stops at a row somebody has translated, and
+writes no translation. `--check` writes nothing.
+`test/bird-display.test.mjs` fails while the footer's line lacks a row or the row that went is back.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 

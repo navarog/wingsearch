@@ -35,16 +35,20 @@ const PLATES: Record<string, { page: string, large?: string }> =
 /** The page and what it is made of, as paths under the site's folder. */
 const path = (url: string, baseURL: string) => url.slice(baseURL.length).replace(/\?.*$/, '')
 
-/** The files in the service worker's store, as paths under the site's folder. */
-const keptFiles = (page: Page, baseURL: string) => page.evaluate(async base => {
+/**
+ * The files in the service worker's store, as paths under the site's folder: those of its groups of
+ * files, or with `everyGroup` those of its groups of data as well. A historical plate, which a
+ * visitor who has chosen no "Bird display" is shown on the cards, is kept in a group of data.
+ */
+const keptFiles = (page: Page, baseURL: string, everyGroup = false) => page.evaluate(async ({ base, groups }) => {
   const kept: string[] = []
   for (const name of await caches.keys()) {
-    // The worker keeps the files of each group in a cache of its own, named "…:assets:<group>:cache".
-    if (!/:assets:[^:]+:cache$/.test(name)) continue
+    // The worker keeps the files of each group in a cache of its own, named "…:assets:<group>:cache" or "…:data:<group>:cache".
+    if (!new RegExp(`:(?:${groups}):[^:]+:cache$`).test(name)) continue
     for (const request of await (await caches.open(name)).keys()) kept.push(request.url.slice(base.length))
   }
   return kept.sort()
-}, baseURL)
+}, { base: baseURL, groups: everyGroup ? 'assets|data' : 'assets' })
 
 /** The files the build's worker manifest tells the worker to fetch by itself. */
 async function fetchedUpFront(page: Page, baseURL: string): Promise<string[]> {
@@ -116,7 +120,7 @@ async function scrollToTile(page: Page, tile: Locator) {
 }
 
 /**
- * The address of a bird's own picture, when the visit with a connection did not load it
+ * The address of a bird's silhouette, when the visit with a connection did not load it
  * (`shown` are the pictures it did load).
  *
  * The list takes its next 18 cards once it has been scrolled 70% of the way down, and on the
@@ -124,18 +128,32 @@ async function scrollToTile(page: Page, tile: Locator) {
  * cards are rows below the screen, made ready ahead of the visitor. No visit has shown them, so
  * the worker cannot have their birds, and such a card is drawn without its bird and with nothing
  * broken in its place: the bird is a background of the card (the second test looks at that). A
- * request for one of these birds may fail. A request for a bird the visit showed may not, and
- * neither may a request for anything else.
+ * card of the list also asks for its picture only when it comes near the screen, so a scroll
+ * brings cards near that the visit with a connection never was near. A request for one of these
+ * birds may fail. A request for a bird the visit showed may not, and neither may a request for
+ * anything else.
+ *
+ * A historical plate is another matter, and is not read here: for a plate the worker asks the
+ * network before it looks at what it keeps, so its own request fails for a plate it keeps as well.
  */
-const notShown = (shown: string[]) =>
-  new RegExp(`/assets/cards/birds/(?!(?:${shown.map(bird => bird.match(/(\d+)\.webp$/)[1]).join('|')})\\.webp$)\\d+\\.webp$`)
+const notShown = (shown: string[]) => {
+  const silhouettes = shown.filter(bird => /\/birds\/\d+\.webp$/.test(bird)).map(bird => bird.match(/(\d+)\.webp$/)[1])
+  return new RegExp(`/assets/cards/birds/(?!(?:${silhouettes.join('|')})\\.webp$)\\d+\\.webp$`)
+}
+/** A card's own picture of the two kinds a visitor who has chosen nothing is shown: the silhouette, or the plate of a bird that has one. */
+const CARD_PICTURE = /\/assets\/cards\/birds(?:-plates)?\/\d+\.webp$/
 
 /**
  * The id of each tile's card, in the list's order: a bird's tile names it in the address of its
- * picture. Nothing for another kind of tile.
+ * picture, once the card is near the screen and painted. Nothing for a card that still waits for
+ * its picture, and nothing for another kind of tile.
  */
 const cardsOfTiles = (page: Page) => tiles(page).evaluateAll(all => all.map(tile =>
   Number(tile.querySelector<HTMLElement>('.content-wrapper')?.style.backgroundImage.match(/\/(\d+)\.webp/)?.[1] ?? 0)))
+
+/** The pictures the cards of the list are painted with, as paths under the site's folder. */
+const paintedWith = (page: Page) => page.locator('.card-grid .card-tile .content-wrapper').evaluateAll(all => all
+  .map(card => /assets\/cards\/birds(?:-plates)?\/\d+\.webp/.exec((card as HTMLElement).style.backgroundImage)?.[0]).filter(Boolean))
 
 /** The first screen, the filter panel and a card opened from the list, all with every picture. */
 async function expectWholeFirstScreen(page: Page, lost: string[]) {
@@ -178,14 +196,18 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   await page.waitForLoadState('networkidle')
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
   const missing = async (files: Iterable<string>) => {
-    const kept = await keptFiles(page, baseURL)
+    const kept = await keptFiles(page, baseURL, true)
     return [...files].filter(file => !kept.includes(file))
   }
   await expect.poll(() => missing(upFront), { message: 'files the worker has yet to fetch by itself', timeout: 60_000 }).toEqual([])
   // What the page loaded before the worker was there is handed to the worker. This waits for
   // that and does not insist: the visit without a connection is the test, and says more.
-  const birds = [...loaded].filter(file => /^assets\/cards\/birds\/\d+\.webp$/.test(file))
-  expect(birds.length, 'bird pictures the first screen loaded').toBeGreaterThanOrEqual(12)
+  // The birds it loaded are those of the cards near the first screen, which is what the list is
+  // painted with: the plate of a bird that has one, and the silhouette of every other.
+  const birds = [...loaded].filter(file => /^assets\/cards\/birds(?:-plates)?\/\d+\.webp$/.test(file))
+  expect(birds.length, 'bird pictures the first screen loaded').toBeGreaterThanOrEqual(8)
+  expect((await paintedWith(page)).filter(file => !birds.includes(file)), 'pictures of painted cards that the visit did not load').toEqual([])
+  expect(birds.filter(file => /birds-plates/.test(file)).length, 'historical plates among them').toBeGreaterThan(0)
   await expect.poll(() => missing(loaded), { timeout: 20_000 }).toEqual([]).catch(() => undefined)
 
   await goOffline(page, context, guard)
@@ -200,6 +222,10 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   guard.mayFail.push(/\/assets\/data\/bird-sightings\/index\.json$/)
   // The birds of the cards the list makes ready below the screen, which no visit has shown.
   guard.mayFail.push(notShown(birds))
+  // For a plate's picture the worker asks the network before it looks at what it keeps, and that
+  // request of its own fails, for a plate it keeps as well. What the page is answered for the
+  // plates of the first screen is read below: each of them, from the worker's store.
+  guard.mayFail.push(PLATE_PICTURE)
   // The birds of the first screen are there as well: the worker has them from the visit.
   const answered = new Set<string>()
   page.on('response', response => {
@@ -238,19 +264,24 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
 
   await goOffline(page, context, guard)
   const lost = lostRequests(context, guard, baseURL)
-  // Nobody has seen a card yet, so no bird's own picture is kept. A card is then drawn without
-  // its bird, and without a broken picture in its place: the bird is a background of the card.
-  guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/, /\/assets\/data\/species\/en\.json$/)
+  // Nobody has seen a card yet, so no bird's own picture is kept, silhouette or plate. A card is then
+  // drawn without its bird, and without a broken picture in its place: the bird is a background of the card.
+  guard.mayFail.push(CARD_PICTURE, /\/assets\/data\/species\/en\.json$/)
   // Nor has anybody opened a bird's page, which is what fetches the file of the players' pictures
   // and the list of the birds that have a map of recorded sightings.
   guard.mayFail.push(/\/assets\/data\/community-art\.json$/, /\/assets\/data\/bird-sightings\/index\.json$/)
   const birds: string[] = []
   context.on('requestfailed', request => {
-    if (/\/assets\/cards\/birds\/\d+\.webp$/.test(request.url())) birds.push(request.url())
+    if (CARD_PICTURE.test(request.url())) birds.push(path(request.url(), baseURL))
   })
   await page.goto('./')
   await expectWholeFirstScreen(page, lost)
-  expect(birds.length, 'bird pictures that could not be loaded').toBeGreaterThanOrEqual(12)
+  // Every card that came near the screen asked for its bird, plates among them, and none arrived.
+  const painted = await paintedWith(page)
+  expect(painted.length, 'cards of the list that asked for their bird').toBeGreaterThanOrEqual(8)
+  expect(painted.filter(file => /birds-plates/.test(file)).length, 'cards that asked for a historical plate').toBeGreaterThan(0)
+  await expect.poll(() => painted.filter(file => !birds.includes(file)), 'bird pictures that were asked for and are not known to have failed')
+    .toEqual([])
   expect(guard.blockedAnalytics).toEqual([])
 })
 
@@ -261,17 +292,25 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
 // place comes into view. The worker fetches none of them by itself: the two files are files of its
 // lazy group, kept once a visit has asked for them, and the pictures are a group of their own that
 // asks the network first and keeps what a visit was shown. So without a connection there are three
-// such pages, and each is held here for a visitor who chose nothing for the cards:
+// such pages:
 // with neither file kept, the page of a bird without a plate;
 // with the files and the bird's picture kept, the page as with a connection;
 // with the files kept and not the picture, the plate's frame, empty, over the plate's credit.
 // The last is known and left as it is (a picture of the "Fan art" part that does not arrive leaves
 // its place empty over its credit too); whether the place should be given up then is open.
+//
+// A visitor who has chosen nothing for the cards is shown the plates on the cards of the list, and
+// the picture a card is painted with is the file the page's plate is drawn from on a screen with
+// one device pixel, and the file it falls back on where the larger picture does not arrive. So for
+// that visitor the worker has the picture of every bird whose card a visit has shown, and the
+// third page is met only for a bird whose card no visit with a connection was near. A visitor who
+// chose the silhouettes has the picture only of a page that was read down to its plate, and meets
+// the third page for every other bird. Each is held here.
 
 const CREDITS = /\/assets\/data\/plates\.json$/
 const BOXES = /\/assets\/data\/plate-boxes\.json$/
 const PLATE_PICTURE = /\/assets\/cards\/birds-plates\/(?:large\/)?\d+\.webp$/
-/** What a page asks for besides its plate and may not get: the cards' own pictures, which the worker has of the birds a visit has shown, and four more. */
+/** What a page asks for besides its plate and may not get: the cards' silhouettes, which the worker has of the birds a visit has shown, and four more. */
 const BESIDE_THE_PLATE = [
   /\/assets\/cards\/birds\/\d+\.webp$/, /\/assets\/data\/species\/en\.json$/, /\/assets\/data\/community-art\.json$/,
   // The part about the bird, on the birds that have one: the worker asks the network for its files first, as for a plate's picture.
@@ -331,20 +370,37 @@ async function plateInView(page: Page) {
   return picture
 }
 
-const NO_FILE_KEPT = 'after a visit to the list alone, the page of a bird that has a plate is the page of a bird without one, without a connection'
+const NO_FILE_KEPT = 'after a visit to the list alone, the page of a bird that has a plate is the page of a bird without one, without a connection, '
+  + 'beside a card that is painted with the plate'
 test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
   test.setTimeout(150_000)
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await visitTheList(page, baseURL)
+  // The visitor has chosen nothing, so the cards near the first screen are painted with plates,
+  // and the page hands the worker what it loaded before the worker was there.
+  const shown = (await paintedWith(page)).filter(file => /birds-plates/.test(file))
+  expect(shown.length, 'cards of the first screen that are painted with a plate').toBeGreaterThan(0)
+  const yetToKeep = async () => {
+    const kept = await keptFiles(page, baseURL, true)
+    return shown.filter(file => !kept.includes(file))
+  }
+  await expect.poll(yetToKeep, { message: 'plates of the list\'s cards that the worker has yet to keep', timeout: 20_000 }).toEqual([])
 
   await goOffline(page, context, guard)
   const lost = lostRequests(context, guard, baseURL)
   guard.mayFail.push(...BESIDE_THE_PLATE)
   // The page asks for the plate's credit and for where its bird is in the picture, and neither file arrives.
   guard.mayFail.push(CREDITS, BOXES)
+  // For a plate's picture the worker asks the network before it looks at what it keeps, and that
+  // request of its own fails; the plate of a card that no visit was near does not arrive at all.
+  guard.mayFail.push(PLATE_PICTURE)
   const asked: string[] = []
+  const fromTheWorker: string[] = []
   page.on('request', request => {
-    if (/\/assets\/(?:data\/plate|cards\/birds-plates\/)/.test(request.url())) asked.push(path(request.url(), baseURL))
+    if (/\/assets\/(?:data\/plate|cards\/birds-plates\/large\/)/.test(request.url())) asked.push(path(request.url(), baseURL))
+  })
+  page.on('response', response => {
+    if (response.fromServiceWorker() && response.status() === 200) fromTheWorker.push(path(response.url(), baseURL))
   })
   await page.reload()
   await expect(tiles(page)).toHaveCount(18)
@@ -352,6 +408,10 @@ test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
   expect(bird, 'a bird on the first screen that has a plate').toBeTruthy()
   await openFromTheList(page, bird)
 
+  // The card of the page is painted with the plate, which the worker has from the list.
+  await expect(openPage(page).locator('.card-content .content-wrapper').first())
+    .toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird}\\.webp`))
+  expect(fromTheWorker, 'what the worker answered from its store').toContain(`assets/cards/birds-plates/${bird}.webp`)
   // A plate is never shown without its credit: the place is given up, and the page is the page of a bird without a plate.
   await expect(plate(page)).toHaveCount(0)
   await expect(openPage(page)).not.toHaveClass(/with-plate/)
@@ -362,16 +422,20 @@ test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
   }
   await openPage(page).evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
   expect(await brokenPictures(page), 'broken pictures on the page').toEqual([])
-  expect(asked.sort(), 'what the page asked the pack for').toEqual(['assets/data/plate-boxes.json', 'assets/data/plates.json'])
+  expect(asked.sort(), 'what the page asked for of the plates\' two files and their larger pictures')
+    .toEqual(['assets/data/plate-boxes.json', 'assets/data/plates.json'])
   expect(lost, 'requests that failed besides those').toEqual([])
   expect(guard.blockedAnalytics).toEqual([])
 })
 
 const ONE_PAGE_READ = 'after a visit that read a bird\'s page down to its plate, that page is whole without a connection, '
-  + 'and the plate of a bird that was not read is an empty frame over its credit'
-test(ONE_PAGE_READ, async ({ page, context, guard, baseURL }) => {
+for (const silhouettes of [false, true]) test(ONE_PAGE_READ + (silhouettes
+  ? 'and the plate of a bird that was not read is an empty frame over its credit, for a visitor who chose the silhouettes'
+  : 'and the plate of a bird that was not read is drawn from the picture its card was painted with, for a visitor who chose nothing'
+), async ({ page, context, guard, baseURL }) => {
   test.setTimeout(150_000)
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  if (silhouettes) await context.addCookies([{ name: 'assetPack', value: 'silhouette', url: baseURL }])
   await visitTheList(page, baseURL)
   // Two birds of the first screen whose plate has a larger picture: a screen with more device
   // pixels is given that one, so each screen of the tests has a file of its own to keep and to miss.
@@ -386,13 +450,16 @@ test(ONE_PAGE_READ, async ({ page, context, guard, baseURL }) => {
   await expect.poll(() => drawnOnline.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
   const online = { lines: await creditLines(page), picture: await drawnOnline.getAttribute('src') }
   expect(online.picture, 'the file of the plate on this screen').toBe(`assets/cards/birds-plates/${dense ? 'large/' : ''}${read}.webp`)
-  // The worker keeps what passed through it: the two files and this bird's picture.
+  // The worker keeps what passed through it: the two files and this bird's picture. For a visitor
+  // who chose nothing it also has the plate the other bird's card is painted with in the list,
+  // handed to it by the page; for one who chose the silhouettes nothing has asked for that file.
+  const file = `assets/cards/birds-plates/${unread}.webp`
   const notKept = () => page.evaluate(async ({ base, files }) => {
     const missing = new Set(files)
     for (const name of await caches.keys())
       for (const request of await (await caches.open(name)).keys()) missing.delete(request.url.slice(base.length))
     return [...missing]
-  }, { base: baseURL, files: ['assets/data/plates.json', 'assets/data/plate-boxes.json', online.picture] })
+  }, { base: baseURL, files: ['assets/data/plates.json', 'assets/data/plate-boxes.json', online.picture, ...silhouettes ? [] : [file]] })
   await expect.poll(notKept, { message: 'files of the page that the worker has yet to keep', timeout: 20_000 }).toEqual([])
   await backToTheList(page)
 
@@ -400,11 +467,13 @@ test(ONE_PAGE_READ, async ({ page, context, guard, baseURL }) => {
   const lost = lostRequests(context, guard, baseURL)
   guard.mayFail.push(...BESIDE_THE_PLATE)
   // For a plate's picture the worker asks the network before it looks at what it keeps. That
-  // request of its own fails for either bird; what the page is answered is read below.
+  // request of its own fails for either bird; what the page is answered for the two birds' plates
+  // is read below. (The plate of another card that no visit was near does not arrive either.)
   guard.mayFail.push(PLATE_PICTURE)
+  const ofTheTwo = new RegExp(`/assets/cards/birds-plates/(?:large/)?(?:${read}|${unread})\\.webp$`)
   const refused: string[] = []
   page.on('response', response => {
-    if (PLATE_PICTURE.test(response.url()) && response.status() !== 200)
+    if (ofTheTwo.test(response.url()) && response.status() !== 200)
       refused.push(`${path(response.url(), baseURL)}: ${response.status()}${response.fromServiceWorker() ? ' from the worker' : ''}`)
   })
   await page.reload()
@@ -422,23 +491,36 @@ test(ONE_PAGE_READ, async ({ page, context, guard, baseURL }) => {
   expect(refused, 'pictures of the pack the page was refused, on the page that was read').toEqual([])
   await backToTheList(page)
 
-  // A bird whose page was not read: the worker has the credits and the boxes, and not this picture.
+  // A bird whose page was not read: the worker has the credits and the boxes, and no larger picture of this plate.
   const name = await openFromTheList(page, unread)
   await expect(plate(page).locator('figcaption .source a')).toHaveAttribute('href', PLATES[unread].page)
   const lines = await creditLines(page)
   expect(lines.length, 'lines of the credit').toBeGreaterThanOrEqual(3)
   const missed = await plateInView(page)
   // A screen that is given the larger picture asks for that one first, gives it up and asks for the card's.
-  const file = `assets/cards/birds-plates/${unread}.webp`
   await expect(missed).toHaveAttribute('src', file)
+  // The picture still says what it is to a screen reader.
+  expect(await missed.getAttribute('alt')).toBe(`${name}: ${lines[0]}`)
+  if (!silhouettes) {
+    // The card's picture is the one the bird's card in the list was painted with, and the worker has it:
+    // the plate is drawn, with its credit under it, and only the larger picture was asked for in vain.
+    await expect.poll(() => missed.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0), 'the plate\'s picture has arrived')
+      .toBe(true)
+    expect(refused, 'what the page was answered for the pictures of this plate')
+      .toEqual(dense ? [`assets/cards/birds-plates/large/${unread}.webp: 504 from the worker`] : [])
+    expect(await brokenPictures(page), 'pictures of the page that did not arrive').toEqual([])
+    const [frame, caption] = [await plate(page).locator('.frame').boundingBox(), await plate(page).locator('figcaption').boundingBox()]
+    expect(caption.y, 'the credit begins under the frame').toBeGreaterThanOrEqual(frame.y + frame.height - 0.5)
+    expect(lost, 'requests that failed besides those').toEqual([])
+    expect(guard.blockedAnalytics).toEqual([])
+    return
+  }
   await expect.poll(() => missed.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth === 0), 'the picture has failed').toBe(true)
   expect(refused, 'what the page was answered for the pictures of this plate').toEqual([
     ...dense ? [`assets/cards/birds-plates/large/${unread}.webp: 504 from the worker`] : [],
     `${file}: 504 from the worker`,
   ])
   expect(await brokenPictures(page), 'pictures of the page that did not arrive').toEqual([file])
-  // The picture still says what it is to a screen reader.
-  expect(await missed.getAttribute('alt')).toBe(`${name}: ${lines[0]}`)
   // Nothing is drawn in the frame, no sign of a broken picture either: inside its border it is one colour.
   await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
   const frame = await plate(page).locator('.frame').boundingBox()
@@ -476,7 +558,7 @@ test.describe('the daily puzzle', () => {
 
     await goOffline(page, context, guard)
     const lost = lostRequests(context, guard, baseURL)
-    guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/)
+    guard.mayFail.push(CARD_PICTURE)
     const response = await openDaily(page)
     expect(response.status(), 'the answer to /birdle without a connection').toBe(200)
     expect(response.fromServiceWorker(), 'answered by the service worker').toBe(true)
@@ -488,10 +570,11 @@ test.describe('the daily puzzle', () => {
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
     await expect(rows(page)).toHaveCount(2)
 
-    // The two birds' pictures are not kept: nobody has been shown them here. Each is asked for and
-    // does not arrive. Beside a guess it is not drawn. The reveal's card is the list's own and
-    // paints its bird as a background, so nothing stands in the bird's place there, and the card
-    // has every symbol: those the worker fetched by itself.
+    // The two birds' pictures are not kept, the plate of a bird that has one or the silhouette of
+    // another: nobody has been shown them here. Each is asked for and does not arrive. Beside a
+    // guess it is not drawn. The reveal's card is the list's own and paints its bird as a
+    // background, so nothing stands in the bird's place there, and the card has every symbol:
+    // those the worker fetched by itself.
     const pictures = page.locator('app-daily-row img.thumb')
     await expect(pictures).toHaveCount(2)
     await expect.poll(() => pictures.evaluateAll((all: HTMLImageElement[]) => all.every(picture => picture.complete))).toBe(true)
