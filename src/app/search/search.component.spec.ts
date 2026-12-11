@@ -28,6 +28,7 @@ import { AnalyticsEventDirective } from '../analytics-event.directive'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { tryFanArtFilter } from '../store/fan-art-filter'
+import { THREE_STATES } from './three-states'
 import { defaultQuery } from '../store/view-address'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
@@ -1176,8 +1177,10 @@ describe('SearchComponent template', () => {
       }
     })
 
-    // Nothing else in the header can take the focus today: the count chips are click-only. The keys
-    // stop at the header's title all the same, so a control that one day can is covered.
+    // The count chips are buttons, which take the focus and which the browser clicks at Enter and at
+    // Space by itself (stats.component.spec.ts). The keys stop at the header's title, so a press on
+    // a chip does not open the panel as well, and they are not cancelled, or the chip would not be
+    // pressed.
     it('keeps Enter and Space from anywhere else in the title away from the header', () => {
       const stats = fixture.nativeElement.querySelector('mat-panel-title app-stats') as HTMLElement
       expect(stats).withContext('the count chips are in the header in a window as wide as the specs\' browser\'s').not.toBeNull()
@@ -1667,6 +1670,489 @@ describe('SearchComponent template', () => {
 
     it('say nothing of a language on the English site', () => {
       expect(fixture.nativeElement.querySelectorAll('.filter-row [lang], .filter-row [dir], .packs [lang], .packs [dir]').length).toBe(0)
+    })
+  })
+
+  // The rulings switch was a `div` with a click on it: the keyboard did not reach it, and a screen
+  // reader was told a number and nothing else.
+  describe('the rulings switch', () => {
+    const rulings = () => fixture.nativeElement.querySelector('.rulings-toggle') as HTMLButtonElement
+    const key = (target: HTMLElement, name: 'Enter' | ' ', init: KeyboardEventInit = {}) => {
+      const event = new KeyboardEvent('keydown', { key: name, cancelable: true, bubbles: true, ...init })
+      target.dispatchEvent(event)
+      return event
+    }
+    const tip = (selector: string) => fixture.debugElement.query(By.css(selector)).injector.get(MatTooltip)
+
+    it('is a button, which the keyboard reaches and Space and Enter press', () => {
+      expect(rulings().tagName).toBe('BUTTON')
+      expect(rulings().type).toBe('button')
+      expect(rulings().hasAttribute('tabindex')).toBe(false)
+    })
+
+    it('is named by its count and "Official rulings", and says whether it is on', () => {
+      // The count, then the symbol, which is an icon of the icon font and kept from a screen reader,
+      // then the words, which are not drawn.
+      expect(rulings().firstChild.textContent.trim()).toBe('0')
+      expect(rulings().querySelector('mat-icon').getAttribute('aria-hidden')).toBe('true')
+      expect(rulings().querySelector('.visually-hidden').textContent).toBe('Official rulings')
+      expect(rulings().lastElementChild).toBe(rulings().querySelector('.visually-hidden'))
+      expect(rulings().getAttribute('role')).toBe('switch')
+      expect(rulings().getAttribute('aria-checked')).toBe('false')
+      // Only the buttons of the filter rows say "pressed" in this form.
+      expect(rulings().hasAttribute('aria-pressed')).toBe(false)
+      expect(tip('.rulings-toggle').message).toBe('Show official rulings')
+
+      rulings().click()
+      fixture.detectChanges()
+
+      expect(fixture.componentInstance.query.stats.rulings).toBe(true)
+      expect(rulings().getAttribute('aria-checked')).toBe('true')
+      expect(rulings().classList.contains('inactive')).toBe(false)
+      expect(tip('.rulings-toggle').message).toBe('Hide official rulings')
+
+      rulings().click()
+      fixture.detectChanges()
+      expect(rulings().getAttribute('aria-checked')).toBe('false')
+    })
+
+    // The browser clicks a button at Enter and at Space by itself, so neither is cancelled; it also
+    // clicks at every repeat of an Enter that is held, and those are.
+    it('leaves Enter and Space to the browser, and cancels the repeats of an Enter that is held', () => {
+      expect(key(rulings(), 'Enter').defaultPrevented).toBe(false)
+      expect(key(rulings(), ' ').defaultPrevented).toBe(false)
+      expect(key(rulings(), 'Enter', { repeat: true }).defaultPrevented).toBe(true)
+    })
+
+    it('tells Analytics what a click on it always told it', () => {
+      rulings().click()
+
+      expect(sendEvent.calls.allArgs().map(([name]) => name)).toEqual(['Toggle rulings'])
+    })
+
+    it('says its name in the language once it has it, and that it is English until then', () => {
+      const says = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
+      const speak = (translated: { [text: string]: string }) => {
+        const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
+        TestBed.inject(MockStore).setState({ app: {
+          activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent, language: 'de',
+        } })
+        fixture.detectChanges()
+      }
+
+      speak({})
+      expect(says(rulings().querySelector('.visually-hidden'))).toEqual(['en', 'ltr'])
+
+      speak({ 'Official rulings': 'Offizielle Regelklärungen' })
+      expect(rulings().querySelector('.visually-hidden').textContent).toBe('Offizielle Regelklärungen')
+      expect(says(rulings().querySelector('.visually-hidden'))).toEqual([null, null])
+    })
+  })
+
+  // A food and a habitat's count have three states and `aria-pressed` has two values. The line of
+  // its state describes the button, and a press tells the line of the state it led to.
+  describe('a button of three states', () => {
+    const component = () => fixture.componentInstance
+    const food = (name: string) => fixture.nativeElement.querySelector(`[role="button"][aria-label="${name}"]`) as HTMLElement
+    const press = (name: string) => {
+      food(name).click()
+      fixture.detectChanges()
+    }
+    const described = (button: HTMLElement) => document.getElementById(button.getAttribute('aria-describedby'))
+    const status = () => fixture.nativeElement.querySelector('.three-state-told') as HTMLElement
+    const told = () => status().textContent.replace(/\s+/g, ' ').trim()
+    const says = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
+    const speak = (translated: { [text: string]: string }) => {
+      const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent, language: 'de',
+      } })
+      fixture.detectChanges()
+    }
+
+    it('is described by the line of the state it is in, which says what the next press does', () => {
+      expect(described(food('fish')).textContent).toBe(THREE_STATES[0])
+      // Every food at once: none is asked for.
+      expect(described(food('seed'))).toBe(described(food('fish')))
+
+      press('fish')
+      expect(described(food('fish')).textContent).toBe(THREE_STATES[1])
+      expect(described(food('seed')).textContent).toBe(THREE_STATES[0])
+
+      press('fish')
+      expect(described(food('fish excluded')).textContent).toBe(THREE_STATES[2])
+
+      press('fish excluded')
+      expect(described(food('fish')).textContent).toBe(THREE_STATES[0])
+    })
+
+    it('keeps the three lines out of sight: they are read with the button that names them', () => {
+      const lines = ['food-state-0', 'food-state-1', 'food-state-2'].map(id => document.getElementById(id))
+
+      expect(lines.map(line => line.textContent)).toEqual([...THREE_STATES])
+      for (const line of lines)
+        expect(getComputedStyle(line).display).toBe('none')
+    })
+
+    it('tells a screen reader nothing until one is pressed', () => {
+      expect(status().getAttribute('role')).toBe('status')
+      expect(told()).toBe('')
+    })
+
+    it('tells the button\'s name and the line of the state a press led to', () => {
+      press('fish')
+      expect(told()).toBe(`fish. ${THREE_STATES[1]}`)
+
+      press('fish')
+      expect(told()).toBe(`fish excluded. ${THREE_STATES[2]}`)
+
+      press('fish excluded')
+      expect(told()).toBe(`fish. ${THREE_STATES[0]}`)
+    })
+
+    it('is out of sight, and outside the panel, which a habitat\'s count is pressed without opening', () => {
+      expect(status().classList.contains('visually-hidden')).toBe(true)
+      expect(status().closest('mat-expansion-panel')).toBeNull()
+    })
+
+    // A status line is told when it changes. Two presses on two foods lead to lines that differ by
+    // the name alone, and what is told is made anew each time, so that nothing of the last is left.
+    it('makes what it tells anew at every press', () => {
+      press('fish')
+      const first = status().firstElementChild
+      press('seed')
+
+      expect(told()).toBe(`seed. ${THREE_STATES[1]}`)
+      expect(status().firstElementChild).not.toBe(first)
+      expect(status().children.length).toBe(2)
+    })
+
+    it('tells nothing any more once the form has changed in another way', () => {
+      press('fish')
+      expect(told()).not.toBe('')
+
+      food('bowl nest').click()
+      fixture.detectChanges()
+
+      expect(told()).toBe('')
+    })
+
+    // Back and Forward change the form without a press: what the last press told is of the view
+    // that was left, and the button says another state now.
+    it('tells nothing any more once Back or Forward has put another view into the form', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      press('fish')
+      expect(told()).toBe(`fish. ${THREE_STATES[1]}`)
+
+      bar.back()
+      fixture.detectChanges()
+      expect(food('fish').getAttribute('aria-pressed')).toBe('false')
+      expect(told()).toBe('')
+
+      bar.forward()
+      fixture.detectChanges()
+      expect(food('fish').getAttribute('aria-pressed')).toBe('true')
+      expect(told()).toBe('')
+    })
+
+    it('tells nothing of a habitat\'s count any more after Back', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      const stats = component().query.stats
+      component().onStatsChange({ ...stats, habitat: { ...stats.habitat, forest: 1 } })
+      fixture.detectChanges()
+      expect(told()).toBe(`forest birds. ${THREE_STATES[1]}`)
+
+      bar.back()
+      fixture.detectChanges()
+      expect(component().query.stats.habitat.forest).toBe(0)
+      expect(told()).toBe('')
+    })
+
+    it('tells a press on a habitat\'s count the same way', () => {
+      const stats = component().query.stats
+
+      component().onStatsChange({ ...stats, habitat: { ...stats.habitat, wetland: 1 } })
+      fixture.detectChanges()
+      expect(told()).toBe(`wetland birds. ${THREE_STATES[1]}`)
+
+      component().onStatsChange({ ...stats, habitat: { ...stats.habitat, wetland: 2 } })
+      fixture.detectChanges()
+      expect(told()).toBe(`wetland birds excluded. ${THREE_STATES[2]}`)
+
+      component().onStatsChange({ ...stats, habitat: { ...stats.habitat, wetland: 0 } })
+      fixture.detectChanges()
+      expect(told()).toBe(`wetland birds. ${THREE_STATES[0]}`)
+    })
+
+    it('tells nothing of a count of a kind of card, which has two states and says them itself', () => {
+      component().onStatsChange({ ...component().query.stats, hummingbirds: false })
+      fixture.detectChanges()
+
+      expect(told()).toBe('')
+    })
+
+    it('says the name in the language where it has one, and that the line is English, which it is in every language', () => {
+      speak({ fish: 'Fisch', '{food} excluded': '{food} ausgeschlossen' })
+
+      press('Fisch')
+      let [name, line] = [...status().children]
+      expect(name.textContent).toBe('Fisch.')
+      expect(says(name)).toEqual([null, null])
+      expect(line.textContent).toBe(THREE_STATES[1])
+      expect(says(line)).toEqual(['en', 'ltr'])
+
+      press('Fisch')
+      ;[name, line] = [...status().children]
+      expect(name.textContent).toBe('Fisch ausgeschlossen.')
+      expect(says(name)).toEqual([null, null])
+      expect(says(line)).toEqual(['en', 'ltr'])
+
+      // A name the language lacks is English too, and says so.
+      press('seed')
+      ;[name] = [...status().children]
+      expect(name.textContent).toBe('seed.')
+      expect(says(name)).toEqual(['en', 'ltr'])
+
+      for (const id of ['food-state-0', 'food-state-1', 'food-state-2'])
+        expect(says(document.getElementById(id))).withContext(id).toEqual(['en', 'ltr'])
+    })
+
+    it('marks nothing of it as English on the English site', () => {
+      press('fish')
+
+      expect(status().querySelectorAll('[lang], [dir]').length).toBe(0)
+      expect(fixture.nativeElement.querySelectorAll('span[hidden][lang]').length).toBe(0)
+    })
+  })
+
+  // The cross of a chosen bonus card's chip is an icon of the icon font, and its name was the icon's.
+  describe('the cross of a chosen bonus card', () => {
+    it('is named "Remove"', () => {
+      fixture.componentInstance.query.bonus = [1000]
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [{ id: 1000, 'Bonus card': 'Anatomist' }], translatedContent: {},
+        displayedStats: { rulingCards: 0, fanArtCards: 255 },
+      } })
+      fixture.detectChanges()
+
+      const cross = fixture.nativeElement.querySelector('mat-chip-row mat-icon[matChipRemove]') as HTMLElement
+      expect(cross).not.toBeNull()
+      expect(cross.getAttribute('aria-label')).toBe('Remove')
+      expect(cross.getAttribute('role')).toBe('button')
+    })
+  })
+
+  // The suggestions of the bonus cards field show which one the keyboard is on, by a ring, while
+  // the keyboard works the field. A text field shows the keyboard however it was reached, so the
+  // form says it on the field, and the stylesheet draws the ring under that. What brought the
+  // focus is what the visitor last used on the page, a key or a pointer: a press on the field's
+  // label gives the field the focus too, with no press on the field itself.
+  describe('the bonus cards field, worked by the keyboard or by a pointer', () => {
+    const field = () => fixture.nativeElement.querySelector('.long-field') as HTMLElement
+    const input = () => field().querySelector('input') as HTMLInputElement
+    const happens = (event: Event, on: EventTarget = input()) => {
+      on.dispatchEvent(event)
+      fixture.detectChanges()
+    }
+    const byKeys = () => field().classList.contains('by-keys')
+    /** A key pressed somewhere else on the page, as Tab is on the control before the field. */
+    const keyElsewhere = () => happens(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true }), document.body)
+    /** A real press: a browser's has a button down, which is how one made up by a screen reader is told from it. */
+    const pressOn = (on: Element) => happens(new MouseEvent('mousedown', { bubbles: true, buttons: 1, detail: 1 }), on)
+
+    it('says so when the keyboard comes to the field, and neither before nor when the field is left', () => {
+      expect(byKeys()).toBe(false)
+
+      keyElsewhere()
+      happens(new FocusEvent('focus'))
+      expect(byKeys()).toBe(true)
+
+      happens(new FocusEvent('blur'))
+      expect(byKeys()).toBe(false)
+    })
+
+    it('does not say so of a field that a pointer pressed, on its label either, until a key is pressed in it', () => {
+      keyElsewhere()
+      pressOn(field().querySelector('label'))
+      happens(new FocusEvent('focus'))
+      expect(byKeys()).toBe(false)
+
+      happens(new KeyboardEvent('keydown', { key: 'b', bubbles: true }))
+      expect(byKeys()).toBe(true)
+
+      // A press in the field that has the keyboard: the pointer has it again.
+      happens(new PointerEvent('pointerdown', { bubbles: true }))
+      expect(byKeys()).toBe(false)
+    })
+
+    it('says so again when the keyboard comes back after a pointer', () => {
+      pressOn(input())
+      happens(new FocusEvent('focus'))
+      happens(new FocusEvent('blur'))
+      expect(byKeys()).toBe(false)
+
+      keyElsewhere()
+      happens(new FocusEvent('focus'))
+      expect(byKeys()).toBe(true)
+    })
+  })
+
+  // The cross of the bonus cards field goes with what it cleared. Material's field then gives the
+  // focus to the first chosen card, which is gone as well, and the keyboard was left on nothing.
+  // Pressed from the keyboard, the cross hands the keyboard to the field once the form is drawn
+  // again. A pointer's press is left as it was: the field opens its suggestions when it has the
+  // focus, and a text field with the focus opens a phone's keyboard.
+  describe('the cross of the bonus cards field', () => {
+    const input = () => fixture.nativeElement.querySelector('.long-field input') as HTMLInputElement
+    const cross = () => fixture.nativeElement.querySelector('.long-field button[aria-label="Clear"]') as HTMLElement
+    const chosen = () => fixture.nativeElement.querySelectorAll('.long-field mat-chip-row').length
+    /** A chosen bonus card, which is what the cross takes away. */
+    const choose = () => {
+      fixture.componentInstance.query.bonus = [1000]
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [{ id: 1000, 'Bonus card': 'Anatomist' }], translatedContent: {},
+        displayedStats: { rulingCards: 0, fanArtCards: 255 },
+      } })
+      fixture.detectChanges()
+    }
+    /**
+     * A click on the cross. The one a browser makes of Enter or Space on a button counts no press
+     * of a pointer (`detail` is 0), and a pointer's click counts its one press.
+     */
+    const click = async (detail: 0 | 1) => {
+      cross().dispatchEvent(new MouseEvent('click', { bubbles: true, detail }))
+      fixture.detectChanges()
+      await fixture.whenStable()
+    }
+
+    it('hands the keyboard to the field when a key pressed it, once the chosen card is gone', async () => {
+      choose()
+      expect(chosen()).toBe(1)
+      const focus = spyOn(input(), 'focus').and.callFake(() => {
+        // Not before the form is drawn again: Material's field moves the focus at the click itself.
+        expect(chosen()).withContext('the chosen card when the field is given the focus').toBe(0)
+        expect(cross()).withContext('the cross when the field is given the focus').toBeNull()
+      })
+
+      await click(0)
+
+      expect(fixture.componentInstance.query.bonus).toEqual([])
+      expect(focus).toHaveBeenCalledTimes(1)
+    })
+
+    it('leaves a pointer\'s press as it was: the form gives the field no focus of its own', async () => {
+      choose()
+      const focus = spyOn(input(), 'focus')
+
+      await click(1)
+
+      expect(fixture.componentInstance.query.bonus).toEqual([])
+      expect(chosen()).toBe(0)
+      expect(focus).not.toHaveBeenCalled()
+    })
+
+    // A browser clicks the cross when Enter goes down, and the key is still down when the keyboard
+    // is in the field, where the suggestions are open with the first card marked: there Enter
+    // chooses the marked card, and Material's list does so at an Enter that was cancelled too. So
+    // the repeats of an Enter that pressed the cross are heard by nothing (`enterPressesOnce()`).
+    describe('pressed with an Enter that is held', () => {
+      const ANATOMIST = { id: 1000, 'Bonus card': 'Anatomist' }
+      const PHOTOGRAPHER = { id: 1023, 'Bonus card': 'Photographer' }
+      const component = () => fixture.componentInstance
+      const suggestions = (): HTMLElement[] => Array.from(document.querySelectorAll('mat-option'))
+      /** Enter, on what has the keyboard. Material reads a key by its number. */
+      const enter = (on: EventTarget, type: 'keydown' | 'keyup', repeat = false) => {
+        const event = new KeyboardEvent(type, { key: 'Enter', keyCode: 13, repeat, bubbles: true, cancelable: true })
+        on.dispatchEvent(event)
+        fixture.detectChanges()
+        return event
+      }
+      /** What the field holds before the cross is pressed, with the address it has then. */
+      const FIELDS: [string, () => void, string[]][] = [
+        ['a chosen card', () => {
+          component().query.bonus = [PHOTOGRAPHER.id]
+          component().onQueryChange()
+        }, ['', '?bonus=1023', '']],
+        ['a chosen card and a text beside it', () => {
+          component().query.bonus = [PHOTOGRAPHER.id]
+          component().onQueryChange()
+          component().bonusControl.setValue('bird')
+        }, ['', '?bonus=1023', '']],
+        ['only a text', () => component().bonusControl.setValue('bird'), ['']],
+      ]
+
+      beforeEach(() => {
+        // A key reaches the window, and the focus moves, only in a document.
+        document.body.appendChild(fixture.nativeElement)
+        TestBed.inject(MockStore).setState({ app: {
+          activeBonusCards: [ANATOMIST, PHOTOGRAPHER], bonusCards: [ANATOMIST, PHOTOGRAPHER], translatedContent: {},
+          displayedStats: { rulingCards: 0, fanArtCards: 255 },
+        } })
+      })
+
+      for (const [held, fill, entries] of FIELDS) {
+        it(`chooses no bonus card in a field that held ${held}, and the next Enter is a press of its own`, async () => {
+          const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+          fill()
+          fixture.detectChanges()
+
+          // Enter goes down on the cross, and the browser clicks it.
+          expect(enter(cross(), 'keydown').defaultPrevented).withContext('the Enter that presses the cross').toBe(false)
+          await click(0)
+          expect(component().query.bonus).toEqual([])
+          expect(cross()).toBeNull()
+          // The keyboard is in the field, and the field has opened its suggestions.
+          component().openPanel()
+          fixture.detectChanges()
+          await fixture.whenStable()
+          expect(suggestions().map(option => option.classList.contains('mat-mdc-option-active')))
+            .withContext('the suggestions, and which is marked').toEqual([true, false])
+
+          for (let sent = 0; sent < 3; sent++) {
+            expect(enter(input(), 'keydown', true).defaultPrevented).withContext('a repeat is cancelled').toBe(true)
+          }
+          await fixture.whenStable()
+          expect(component().query.bonus).withContext('the chosen cards after the held Enter').toEqual([])
+          expect(chosen()).toBe(0)
+          expect(bar.entries).withContext('the history: what one press makes').toEqual(entries)
+          expect(bar.search()).not.toContain('bonus')
+
+          // Enter is let go. The next one is the visitor's own, and chooses the marked card.
+          enter(input(), 'keyup')
+          enter(input(), 'keydown')
+          await fixture.whenStable()
+          expect(component().query.bonus).withContext('the chosen cards after an Enter of its own').toEqual([ANATOMIST.id])
+        })
+      }
+
+      it('lets nothing in the field hear a repeat, and everything hear the Enter after it', async () => {
+        const heard = jasmine.createSpy('a key heard in the field')
+        component().query.bonus = [PHOTOGRAPHER.id]
+        fixture.detectChanges()
+        input().addEventListener('keydown', heard)
+
+        enter(cross(), 'keydown')
+        await click(0)
+        enter(input(), 'keydown', true)
+        enter(input(), 'keydown', true)
+        expect(heard).not.toHaveBeenCalled()
+
+        enter(input(), 'keyup')
+        enter(input(), 'keydown')
+        expect(heard).toHaveBeenCalledTimes(1)
+      })
+
+      it('makes no rule of Space, which clicks when it is let go', async () => {
+        const heard = jasmine.createSpy('a key heard in the field')
+        component().query.bonus = [PHOTOGRAPHER.id]
+        fixture.detectChanges()
+        input().addEventListener('keydown', heard)
+
+        cross().dispatchEvent(new KeyboardEvent('keydown', { key: ' ', bubbles: true, cancelable: true }))
+        await click(0)
+        enter(input(), 'keydown', true)
+        expect(heard).toHaveBeenCalledTimes(1)
+      })
     })
   })
 

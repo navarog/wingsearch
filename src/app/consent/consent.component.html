@@ -1,21 +1,10 @@
-<mat-card class="mat-elevation-z20" [class.counting]="counting" role="region" aria-labelledby="consent-heading">
-    <div class="body">
-        <!-- While visits are counted without cookies the question is about Google Analytics alone, and
-        says first what is counted either way. With no count it is the question it always was. -->
-        <strong id="consent-heading" [appEnglish]="english(headingWords)">{{ heading() }}</strong>
-        @if (counting) {
-            <p class="counted">
-                @for (said of counted(); track $index) {
-                    <span [appEnglish]="said.english">{{ said.text }}</span>@if (!$last) {&ngsp;}
-                }
-            </p>
-        }
-        <p class="text" [appEnglish]="english('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.')"
-            >{{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}</p>
-    </div>
-    <mat-card-actions>
+<mat-card class="mat-elevation-z20" role="region" aria-labelledby="consent-heading">
+    <!-- One line and two buttons, and nothing else. What is counted, and what the answer changes, is
+    said one press away: the footer's line about the count leads to it. -->
+    <strong id="consent-heading" [appEnglish]="english(headingWords)">{{ heading() }}</strong>
+    <div class="choices">
         <!-- Two identical buttons on purpose: declining has to be exactly as easy as accepting. -->
         <button type="button" class="choice" (click)="accept()" appWords="Accept"></button>
         <button type="button" class="choice" (click)="decline()" appWords="Decline"></button>
-    </mat-card-actions>
+    </div>
 </mat-card>

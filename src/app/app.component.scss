@@ -56,16 +56,23 @@ app-display ~ * {
             text-decoration: unset;
         }
 
-        // What is counted of every visit, above the button that opens the question about the rest.
-        // No wider than the lines above it, so that it does not widen the footer's text. Its lines
-        // are made alike in length: the sentence is a little longer than the width, and broken where
-        // the width ends its last line was the one word "country." (a browser that does not know
-        // `balance` still breaks it there).
+        // The one line about the count without cookies and the link after it, above the button that
+        // opens the question about the rest, and the line about the painted birds. Neither is wider
+        // than the lines above it, so that it does not widen the footer's text. Where one takes two
+        // rows, on a phone, they are made alike in length (a browser that does not know `balance`
+        // breaks it where the width ends).
         .counted,
         .pictures {
             display: inline-block;
             max-width: 38em;
             text-wrap: balance;
+        }
+
+        // The footer's links are told by their place in a sentence. The count's link stands after
+        // a sentence, so it is underlined as the button under it is.
+        .counted a {
+            text-decoration: underline;
+            text-decoration-style: dotted;
         }
 
         // The line about the painted birds ends with the way to the list of their credits, a button
@@ -91,7 +98,8 @@ app-display ~ * {
 }
 
 // In the flow of the page, at the right as it was when it floated in the corner, and the same size:
-// shrink-to-fit up to the card's 347px, flush left on a screen narrower than that plus 5px.
+// shrink-to-fit, as wide as its one line and its two buttons take, and no wider than the screen
+// less 5px.
 app-consent {
     display: block;
     align-self: flex-end;
