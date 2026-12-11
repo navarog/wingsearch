@@ -337,7 +337,9 @@ test('Gould\'s Finch faces right, as the data said until October 2025 and the Wi
 // on this bird.", carried none. The entry stood in the Dove's row, directly under the Chickadee's
 // empty one, from the first commit that holds appendix entries (aebe3f8e, 6 September 2020).
 // The publisher's appendix was not read: no printed appendix and no file of the publisher's was
-// consulted for this. What the place of the entry rests on:
+// consulted for this. (Read since: the printed appendix of the base game names Mountain Chickadee
+// among the five birds of this entry, p. 7, and Mourning Dove among four birds that lay an egg on
+// themselves and have no entry, p. 8.) What the place of the entry rests on:
 // - the entry and the powers. The entry is about caching and speaks of several birds: "The birds
 //   with these powers are known for caching extra food and saving it for later." Mountain
 //   Chickadee caches a seed. The four other birds that have its power, word for word, carry the
@@ -405,6 +407,241 @@ for (const [language, name] of Object.entries({ da: 'Danish', fr: 'French', lt: 
       `the ${name} data has an appendix entry on Mourning Dove: the comment above names it as a ground, and no longer may`)
   })
 }
+
+// The tests from here to the one about raw line breaks hold appendix entries to the printed
+// appendix of their box: the base game's, the European expansion's, the Oceania expansion's and
+// Asia's. The entries of the birds of those four boxes were held against it in December 2026,
+// word for word, and each test says which box and which page its entries were read on. No other
+// printing of the appendix was read. An entry is the field Note of a bird; a symbol of the print
+// is the site's word in square brackets. Each bird is found by its name and not by its id, for
+// the reason given at the Bushlark's test. Whoever reads another word in the printed appendix
+// changes the cell (the sheet Birds of scripts/transform/wingspan-note-list.xlsx), makes the
+// data again, and writes here where it was read.
+const entryOf = name => {
+  const note = birdNamed(name).Note
+  assert.ok(note, `${name} has no appendix entry`)
+  return note
+}
+// Every appendix entry of the English data, to say of a slip that it is gone from all of them.
+const everyEntry = birds.map(bird => bird.Note).filter(Boolean)
+const noEntrySays = (words, why) => {
+  const still = birds.filter(bird => bird.Note && bird.Note.includes(words)).map(bird => bird['Common name'])
+  assert.deepEqual(still, [], `"${words}" ${why}`)
+}
+
+// Four entries had a slip of typing that the printed appendix does not have.
+// - Masked Lapwing (Oceania expansion, p. 6): "Remove each die from he birdfeeder" for "from the
+//   birdfeeder".
+// - Coal Tit (European expansion, p. 5): "end-ofround goals" for "end-of-round goals". The print
+//   breaks the word at a line's end, after "end-of-".
+// - Common Little Bittern and Squacco Heron (European expansion, p. 7): "If no with [card] that
+//   habitat" for "If no [card] with that habitat": the symbol and the word after it had changed
+//   places.
+test('four appendix entries are without their slips of typing, as the printed appendix has them', () => {
+  assert.ok(everyEntry.length > 0)
+  assert.ok(entryOf('Masked Lapwing').includes('Remove each die from the birdfeeder as you gain food.'),
+    'Masked Lapwing\'s entry does not say "Remove each die from the birdfeeder as you gain food."')
+  noEntrySays('from he birdfeeder', 'is the slip Masked Lapwing\'s entry had until December 2026')
+  assert.ok(entryOf('Coal Tit').includes('for the purposes of end-of-round goals,'),
+    'Coal Tit\'s entry does not say "for the purposes of end-of-round goals,"')
+  noEntrySays('end-ofround', 'is the slip Coal Tit\'s entry had until December 2026')
+  for (const name of ['Common Little Bittern', 'Squacco Heron']) {
+    assert.equal(entryOf(name), 'If no [card] with that habitat is available, do not gain anything.')
+  }
+  noEntrySays('If no with', 'is the slip the entries of Common Little Bittern and Squacco Heron had until December 2026')
+})
+
+// Three entries of the Oceania expansion had the print's words and lacked one sentence of the
+// printed passage, each a bird with a passage of its own.
+// - Emu (p. 5): the passage begins "You must gain all seeds available from the birdfeeder."
+// - Kea (p. 10): the passage ends "Among all the bonus cards drawn using this bird’s power, you
+//   keep only 1."
+// - Southern Cassowary (p. 10): after the sentence about the egg cost the passage says "The
+//   discarded bird’s eggs, cached food, and tucked cards are all discarded with it."
+test('the appendix entries of Emu, Kea and Southern Cassowary have the sentence of the printed appendix that they lacked', () => {
+  assert.equal(entryOf('Emu'),
+    'You must gain all seeds available from the birdfeeder. Do not discard any seed tokens; they must be distributed to other players.')
+  assert.ok(entryOf('Kea').endsWith(
+    ' This is a one-time decision. Among all the bonus cards drawn using this bird’s power, you keep only 1.'),
+  'Kea\'s entry does not end with the sentence about keeping only 1 of the bonus cards drawn')
+  assert.ok(entryOf('Southern Cassowary').includes(
+    ' but not the egg cost. The discarded bird’s eggs, cached food, and tucked cards are all discarded with it. You may play the cassowary in an empty space,'),
+  'Southern Cassowary\'s entry does not say, after the egg cost, what becomes of the discarded bird\'s eggs, cached food and tucked cards')
+})
+
+// Four passages of the base game stood on their birds in words that are not those of the printed
+// appendix, the same on every bird of the passage; the print says more, or says it better. The
+// birds of a passage carry one text, as one printed cell serves them.
+// - The birds that lay an egg when another player lays eggs (p. 8). The last sentence spoke of
+//   "The cowbird"; the print says "These birds", and three of the five are no cowbirds.
+// - The ten birds that hunt a card from the deck (p. 11). The print's last sentence says "equal to
+//   or larger than the size specified on your predator’s power".
+// - Gray Catbird and Northern Mockingbird (p. 12). The entry was the beginning of the passage, 21
+//   of its words; the print goes on to say where the repeated power may stand and gives an
+//   example. The print doubles one word of the example ("the the card is tucked"), a slip of the
+//   print: the entry has it once, so it is 75 words where the print has 76.
+// - The eight birds that move to another habitat (p. 12). The print's passage, 116 words, says
+//   that the bird may be the only one of its row, that its eggs travel with it and which habitat
+//   goes on being activated, and ends "to use this power!". The entry had a sentence in brackets
+//   that the print does not have, "(They can be in any column.)".
+// The two passages that were written from the print are held by their count of words and by the
+// words they gained, not by a second copy of the passage.
+const wordsOf = text => text.split(' ').filter(Boolean).length
+const oneText = names => {
+  const texts = new Set(names.map(entryOf))
+  assert.equal(texts.size, 1, `${names.join(', ')} do not carry one text: the printed appendix has one cell for them`)
+  return [...texts][0]
+}
+const LAY_WITH_ANOTHER_PLAYER = ['American Avocet', 'Barrow\'s Goldeneye', 'Bronzed Cowbird', 'Brown-Headed Cowbird', 'Yellow-Billed Cuckoo']
+const HUNT_A_CARD = ['Barred Owl', 'Cooper\'s Hawk', 'Golden Eagle', 'Great Horned Owl', 'Greater Roadrunner', 'Northern Harrier',
+  'Peregrine Falcon', 'Red-Shouldered Hawk', 'Red-Tailed Hawk', 'Swainson\'s Hawk']
+const REPEAT_A_POWER = ['Gray Catbird', 'Northern Mockingbird']
+const MOVE_TO_ANOTHER_HABITAT = ['Bewick\'s Wren', 'Blue Grosbeak', 'Chimney Swift', 'Common Nighthawk', 'Lincoln\'s Sparrow', 'Song Sparrow',
+  'White-Crowned Sparrow', 'Yellow-Breasted Chat']
+
+test('four passages of the base game\'s appendix stand on their birds in the words of the printed appendix', () => {
+  const lay = oneText(LAY_WITH_ANOTHER_PLAYER)
+  assert.ok(lay.endsWith(' no matter how many other players lay eggs. These birds can lay eggs on star nests.'),
+    'the entry of the birds that lay an egg with another player does not end "These birds can lay eggs on star nests."')
+  noEntrySays('The cowbird', 'is how the last sentence of that entry began until December 2026')
+
+  const hunt = oneText(HUNT_A_CARD)
+  assert.ok(hunt.endsWith('equal to or larger than the size specified on your predator’s power, discard the card instead.'),
+    'the entry of the birds that hunt a card does not say "the size specified on your predator’s power"')
+  noEntrySays('larger than your predator’s power', 'is what that entry said until December 2026')
+
+  const repeat = oneText(REPEAT_A_POWER)
+  assert.equal(wordsOf(repeat), 75, 'the entry of Gray Catbird and Northern Mockingbird is not the 75 words of the printed passage with its doubled word written once')
+  assert.ok(repeat.startsWith('A few birds have the power to repeat another bird’s brown power. The repeated bird must be in the same habitat and it can be to the left or to the right of the “repeat” brown power.'))
+  assert.ok(repeat.includes(' This “repeat” power allows a bird to activate twice in one turn. For example, if the Gray Catbird “repeats” a bird that tucks a card behind itself,'))
+  assert.ok(repeat.endsWith(' behind itself, the card is tucked behind that bird, not the Gray Catbird.'))
+  noEntrySays('the the', 'is the word that the print doubles in that passage')
+
+  const move = oneText(MOVE_TO_ANOTHER_HABITAT)
+  assert.equal(wordsOf(move), 116, 'the entry of the birds that move to another habitat is not the 116 words of the printed passage')
+  assert.ok(move.startsWith('These birds are able to live in a variety of habitats,'))
+  assert.ok(move.includes(' the last bird in that row (which includes being the only bird in the row). '))
+  assert.ok(move.includes(' Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful '))
+  assert.ok(move.endsWith(' or you won’t be able to use this power!'))
+  noEntrySays('(They can be in any column.)', 'is a sentence of that entry that the printed appendix does not have')
+  noEntrySays('These birds are all able to live', 'is how that entry began until December 2026')
+})
+
+// Six birds showed no appendix entry where the printed appendix gives them a passage. For five
+// of them the passage stood on the other birds that the same printed cell serves, and they
+// carry that text now:
+// - Broad-Winged Hawk the entry of American Kestrel and of the other birds that roll the dice
+//   that are not in the birdfeeder (base game, p. 11);
+// - Canvasback the entry of Northern Shoveler: "Draw clockwise, starting with the current
+//   player." (base game, p. 9);
+// - Red-Breasted Merganser the entry of Black Tern and of the other birds that draw and then
+//   discard a card (base game, p. 9);
+// - Eurasian Nuthatch the entry of Coal Tit, which has the same power (European expansion, p. 5);
+// - Hooded Merganser the entry of Gray Catbird and Northern Mockingbird, with which it shares
+//   one printed cell (base game, p. 12).
+// The sixth is Brant, whose passage of 25 words (base game, p. 9) stood on no card.
+const SAME_PRINTED_CELL = {
+  'Broad-Winged Hawk': ['American Kestrel', 'Barn Owl', 'Burrowing Owl', 'Eastern Screech-Owl', 'Ferruginous Hawk', 'Mississippi Kite', 'Anhinga'],
+  'Canvasback': ['Northern Shoveler', 'Purple Gallinule', 'Spotted Sandpiper', 'Wilson\'s Snipe'],
+  'Red-Breasted Merganser': ['Black Tern', 'Common Yellowthroat', 'Pied-Billed Grebe', 'Ruddy Duck', 'Wood Duck'],
+  'Eurasian Nuthatch': ['Coal Tit'],
+  'Hooded Merganser': ['Gray Catbird', 'Northern Mockingbird'],
+}
+
+for (const [name, others] of Object.entries(SAME_PRINTED_CELL)) {
+  test(`${name} carries the appendix entry of ${others[0]}, as the printed appendix gives the two one cell`, () => {
+    assert.ok(birdNamed(name).Note, `${name} has no appendix entry again, as in this data until December 2026`)
+    for (const other of others) {
+      assert.equal(entryOf(name), entryOf(other), `${name} carries another text than ${other}, which the same printed cell serves`)
+    }
+  })
+}
+
+test('Brant carries the passage that the printed appendix gives it', () => {
+  assert.ok(birdNamed('Brant').Note, 'Brant has no appendix entry again, as in this data until December 2026')
+  assert.equal(entryOf('Brant'),
+    'If there are fewer than 3 cards in the tray, draw what is remaining from the tray. You don’t get to draw from the deck.')
+  assert.equal(wordsOf(entryOf('Brant')), 25)
+})
+
+// Three entries of Asia lacked a symbol that the printed appendix has, and read broken without it.
+// - Verditer Flycatcher (p. 5): "no matter how many you gained" has a symbol between "many" and
+//   "you". It is the invertebrate, which the bird's power speaks of: "If you have gained a
+//   [invertebrate] from the birdfeeder on this turn".
+// - Rhinoceros Auklet and Sri Lanka Frogmouth (p. 10): "All players may discard a to gain a food"
+//   has a symbol between "a" and "to". It is the card, as in the birds' own power: "All players
+//   may discard 1 [card] from their hand".
+// The words of the two symbols were taken by reading: the symbols themselves were not looked at as
+// pictures.
+// Three entries had the print's words and lacked a mark.
+// - Eurasian Golden Oriole and Eurasian Tree Sparrow (European expansion, p. 4): the print writes
+//   "[specific food type]" in square brackets, twice. The site draws no picture for it: the
+//   brackets are read as they stand, as "[specified food type]" is on five birds of Asia.
+// - Zebra Dove (Asia, p. 6): a comma, "on any bird, not necessarily on the Zebra Dove itself".
+test('three appendix entries of Asia have the symbol that the printed appendix has there', () => {
+  assert.ok(entryOf('Verditer Flycatcher').endsWith('you gain just 1 [fruit] no matter how many [invertebrate] you gained.'),
+    'Verditer Flycatcher\'s entry does not end "no matter how many [invertebrate] you gained."')
+  assert.ok(birdNamed('Verditer Flycatcher')['Power text'].includes('gained a [invertebrate] from the birdfeeder'),
+    'Verditer Flycatcher\'s power no longer speaks of an invertebrate, which the symbol in its entry was taken from')
+  noEntrySays('how many you gained', 'is what Verditer Flycatcher\'s entry said, without its symbol, until December 2026')
+  for (const name of ['Rhinoceros Auklet', 'Sri Lanka Frogmouth']) {
+    assert.ok(entryOf(name).includes(' All players may discard a [card] to gain a food whether or not the die roll was successful.'),
+      `${name}'s entry does not say "All players may discard a [card] to gain a food"`)
+    assert.ok(birdNamed(name)['Power text'].includes('All players may discard 1 [card] from their hand'),
+      `${name}'s power no longer speaks of a card, which the symbol in its entry was taken from`)
+  }
+  noEntrySays('discard a to gain', 'is what the entries of Rhinoceros Auklet and Sri Lanka Frogmouth said, without their symbol, until December 2026')
+})
+
+test('three appendix entries have the brackets and the comma of the printed appendix', () => {
+  const entry = oneText(['Eurasian Golden Oriole', 'Eurasian Tree Sparrow'])
+  assert.equal(entry,
+    'If all dice in the birdfeeder show the same face, you may reset it before gaining the [specific food type]. If the birdfeeder contains none of the [specific food type], you gain nothing.')
+  noEntrySays('the specific food type', 'stands without the square brackets that the printed appendix has around it')
+  assert.ok(entryOf('Zebra Dove').endsWith(' you may lay the [egg] on any bird, not necessarily on the Zebra Dove itself.'),
+    'Zebra Dove\'s entry does not have the comma after "on any bird"')
+  noEntrySays('on any bird not necessarily', 'is what Zebra Dove\'s entry said, without its comma, until December 2026')
+})
+
+// Four translations had the same gaps, and were mended from their own texts: an entry was copied
+// or moved inside a language, and none was translated or typed anew. Where a language has the
+// passage on no bird, the bird shows the English entry there, as before.
+// - Danish, Polish and Portuguese had the passages of Broad-Winged Hawk, Canvasback and
+//   Red-Breasted Merganser on the other birds of the printed cell and not on these three: each
+//   carries what the language's American Kestrel, Northern Shoveler and Black Tern carry.
+// - Danish had no entry on Loggerhead Shrike, which the printed appendix of the base game (p. 7)
+//   names in the row of the caching birds: it carries what the Danish Acorn Woodpecker carries.
+// - Portuguese had no entry on Hooded Merganser: it carries what the Portuguese Gray Catbird
+//   carries.
+// - French had on American Redstart the passage that the printed appendix of the European
+//   expansion (p. 4) gives White-Backed Woodpecker, and no entry on that bird. The base game's
+//   appendix (p. 6) gives American Redstart no passage. The French entry stands on White-Backed
+//   Woodpecker now, as it was typed.
+const COPIED_INSIDE_A_LANGUAGE = {
+  da: ['Danish', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Loggerhead Shrike': 'Acorn Woodpecker' }],
+  pl: ['Polish', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern' }],
+  pt: ['Portuguese', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Hooded Merganser': 'Gray Catbird' }],
+}
+
+for (const [language, [name, copies]] of Object.entries(COPIED_INSIDE_A_LANGUAGE)) {
+  test(`in the ${name} data ${Object.keys(copies).join(', ')} carry the appendix entry of the bird that the same printed cell serves`, () => {
+    const row = translated(language)
+    for (const [bird, source] of Object.entries(copies)) {
+      const entry = row(source)?.Note
+      assert.ok(entry, `the ${name} data has no appendix entry on ${source}, which this test takes ${bird}'s from`)
+      assert.equal(row(bird)?.Note, entry, `the ${name} ${bird} does not carry the entry of ${source}`)
+    }
+  })
+}
+
+test('the French appendix entry about resetting the birdfeeder is on White-Backed Woodpecker and not on American Redstart', () => {
+  const row = translated('fr')
+  assert.ok(!row('American Redstart')?.Note,
+    'the French American Redstart carries an appendix entry again, as it did until December 2026; the printed appendix gives the bird none')
+  assert.ok(row('White-Backed Woodpecker')?.Note, 'the French White-Backed Woodpecker has no appendix entry again, as until December 2026')
+  assert.ok(!birdNamed('American Redstart').Note, 'the English American Redstart has an appendix entry, which this test takes it not to have')
+  assert.ok(birdNamed('White-Backed Woodpecker').Note, 'the English White-Backed Woodpecker has no appendix entry, which this test takes it to have')
+})
 
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
