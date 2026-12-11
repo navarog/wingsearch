@@ -9005,8 +9005,8 @@ It is shown to a visitor whose display is the historical plates, in the list and
   It says that there is no fan art of the bird yet, and has the link "Submit your art" to the same address.
   The two never stand in one window:
   on every page that carried the sign when that was measured (11 Dec 2026),
-  the part's link ends 936px or more below the sign's top at 390x844,
-  and 956px or more at 1280x800.
+  the part's link ends 1053px or more below the sign's top at 390x844,
+  and 1129px or more at 1280x800.
 - **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
   No language has the row translated,
   so every other language shows it in English,
