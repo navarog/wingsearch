@@ -698,7 +698,11 @@ test.describe('Birdle', () => {
       }
 
       // From the list a card is counted by its number again: back to Birdle, on to the list, and a tile.
+      // Each step back is waited for: after the first the guessed bird's card is open over Birdle again, and after
+      // the second it is gone. Two steps in a row came before the page had drawn the first: no card was there yet,
+      // so the wait for none held nothing, and the press on the link went nowhere or met the card, which opened late.
       await page.goBack()
+      await expect(cardPage(page).locator('h1')).toHaveText(name)
       await page.goBack()
       await expect(cardPage(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
