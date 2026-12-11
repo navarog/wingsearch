@@ -137,6 +137,9 @@ test('the list of all credits says what was done in the rows of the edited plate
   const manifest = (await (await request.get('assets/data/plates.json')).json()).plates
   const editedInTheBuild = Object.keys(manifest).filter(id => manifest[id].edited)
   expect(editedInTheBuild.length).toBeGreaterThanOrEqual(EDITED.length)
+  // A plate under a licence that asks for credit says what this site changed in the licence's own line, the edit
+  // with the cut, and has no second line for it.
+  const underALicence = editedInTheBuild.filter(id => manifest[id].licence)
   await withPlates(context, baseURL)
   const dialog = await openCard(page, EDITED[0].id)
   await credit(dialog).getByRole('button', { name: CREDITS_NAME }).click()
@@ -144,8 +147,11 @@ test('the list of all credits says what was done in the rows of the edited plate
   await expect(list.getByRole('heading', { name: CREDITS_NAME })).toBeVisible()
 
   await expect(list.locator('.plate-credits > p').first()).toHaveText(`${LIST_ABOUT} ${LIST_ABOUT_A_SCENE}`)
-  // As many rows have the line as the build has edited plates: no other row has it.
-  await expect(list.locator('li .edited')).toHaveCount(editedInTheBuild.length)
+  // As many rows have the line as the build has edited plates that are under no licence: no other row has it.
+  await expect(list.locator('li .edited')).toHaveCount(editedInTheBuild.length - underALicence.length)
+  await expect(list.locator('li').filter({ has: page.locator('.licence') }).locator('.edited')).toHaveCount(0)
+  for (const id of underALicence)
+    await expect(list.locator('li .licence').filter({ hasText: `(cut to the card, ${manifest[id].edited.join(', ')})` }), `card ${id}`).not.toHaveCount(0)
   for (const plate of EDITED) {
     const row = list.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${plate.name}$`) }) })
     await expect(row.locator('.edited'), plate.name).toHaveText(editedLine(text => text, plate.done))
