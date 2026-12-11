@@ -9,8 +9,8 @@
       </div>
     </div>
     <div class="tools">
-      <button type="button" class="open-help" (click)="openHelp()" [appEnglish]="w.english(words.howToPlay)">{{ w(words.howToPlay) }}</button>
-      <button type="button" class="open-stats" #statsButton (click)="openStats()"
+      <button type="button" class="open-help" appCount="birdle-sheet" (click)="openHelp()" [appEnglish]="w.english(words.howToPlay)">{{ w(words.howToPlay) }}</button>
+      <button type="button" class="open-stats" #statsButton appCount="birdle-sheet" (click)="openStats()"
         [appEnglish]="w.english(words.resultsShort)">{{ w(words.resultsShort) }}</button>
     </div>
   </header>
@@ -59,7 +59,7 @@
           <div class="moves">
             <span class="count" [appEnglish]="w.english(words.guessOf)">{{ w(words.guessOf, { n: game().guesses.length + 1, limit }) }}</span>
             @if (game().hintsOffered > game().hints) {
-              <button type="button" class="hint" (click)="showHint()" [appEnglish]="w.english(words.hintShow)">{{ w(words.hintShow) }}</button>
+              <button type="button" class="hint" appCount="birdle-hint" (click)="showHint()" [appEnglish]="w.english(words.hintShow)">{{ w(words.hintShow) }}</button>
             } @else if (hintAfter()) {
               <span class="hint-later" [appEnglish]="w.english(words.hintLater)">{{ w(words.hintLater, { n: hintAfter() }) }}</span>
             }

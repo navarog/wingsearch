@@ -8,6 +8,7 @@ import { NavigationEnd, Router } from '@angular/router'
 import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { cardNumber } from './count-families'
 import { COUNT_WORDS, CountService, pageKind } from './count.service'
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
@@ -70,13 +71,16 @@ export class AppComponent implements OnInit {
     })
     // The visit is counted for the page this load opened, whether or not the router finds a route
     // for the address; a page opened after that is a view. The count is told the kind of page,
-    // one of four words, and never the address.
-    this.count.visit(pageKind(inject(Location).path()))
+    // one of four words, and for a card's page the card's number, and never the address.
+    const opened = inject(Location).path()
+    this.count.visit(pageKind(opened))
+    this.count.drawn(pageKind(opened), cardNumber(opened))
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed())
       .subscribe((event: NavigationEnd) => {
         this.showDaily(isDailyUrl(event.urlAfterRedirects))
         this.count.page(pageKind(event.urlAfterRedirects))
+        this.count.drawn(pageKind(event.urlAfterRedirects), cardNumber(event.urlAfterRedirects))
       })
   }
 

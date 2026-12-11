@@ -7,7 +7,7 @@ import { GUESS_LIMIT } from '../src/app/daily/daily-clues'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { Told, events, heard, leave, visitor } from './analytics-stand-in'
-import { Counted, VIEWS, VISITS, counted, kept, leave as leaveCounted } from './count-stand-in'
+import { CONTROL_NAMES, Counted, VIEWS, VISITS, counted, kept, leave as leaveCounted } from './count-stand-in'
 import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
@@ -1458,9 +1458,17 @@ test.describe('what the count without cookies is told', () => {
   const upTo = (number: number) => Array.from({ length: number }, (_, at) => tried(at + 1))
   const OUT_OF_TRIES = `${VISITS} p=birdle-out-of-tries e=true b=153`
   const GAVE_UP = `${VISITS} p=birdle-gave-up e=true b=153`
-  /** Every name a game can send, made from the game's limit of guesses. */
+  /**
+   * Every name a game can send, made from the game's limit of guesses, the names of the
+   * controls, which a player presses on the way (a sheet, a hint, Share), and the language the
+   * page is shown in, which every page that is loaded says, Birdle's too: the lists of these tests
+   * leave those out (count-stand-in.ts), count-controls.spec.ts holds which control says which,
+   * and count-usage.spec.ts the language. Birdle is no screen of the count's, and no card that is
+   * opened over it is told: no name of a screen or of a card is among them.
+   */
   const EVERY_NAME = ['/', '/birdle', 'birdle-out-of-tries', 'birdle-gave-up',
-    ...Array.from({ length: GUESS_LIMIT }, (_, at) => [`birdle-try-${at + 1}-unsuccessful`, `birdle-try-${at + 1}-successful`]).flat()]
+    ...Array.from({ length: GUESS_LIMIT }, (_, at) => [`birdle-try-${at + 1}-unsuccessful`, `birdle-try-${at + 1}-successful`]).flat(),
+    ...CONTROL_NAMES, 'language-shown-en']
 
   const player = (browser: Parameters<typeof counted>[0], baseURL: string, consent?: 'granted' | 'denied', views = '') =>
     counted(browser, baseURL, { views, consent, more: ZONE })
