@@ -7262,9 +7262,13 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and the way to the dialog about helping with a language with everything in that dialog,
   since what is counted of the picker is its opening and the language the site is then shown in;
   a chip of a search read as a sentence;
-  the "Bird display" list,
-  which is drawn only while the search text is `images`,
-  with everything in the dialog it opens;
+  the "Bird display" list at the foot of the filter panel,
+  with everything in the note it opens,
+  which has no name in the list:
+  it was drawn only while the search text was `images` when the names were made,
+  and stands in every filter panel since the plates are what a visitor starts with (see "The display a visitor starts with"),
+  so it is used and not counted,
+  and a name for it is a change of its own;
   the Fan Art Pack's switch,
   which is not drawn and has no name in the list (see "The Fan Art Pack");
   the controls that came with the languages' own texts and that the site as it is shows to no visitor:
