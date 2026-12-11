@@ -623,7 +623,7 @@
     "Wildlife Gardener":null,
     "id":3,
     "Native name":null,
-    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. The cowbird can lay eggs on star nests.",
+    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. These birds can lay eggs on star nests.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -4122,7 +4122,7 @@
     "Wildlife Gardener":null,
     "id":24,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -4204,7 +4204,7 @@
     "Wildlife Gardener":null,
     "id":25,
     "Native name":null,
-    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. The cowbird can lay eggs on star nests.",
+    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. These birds can lay eggs on star nests.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -4793,7 +4793,7 @@
     "Wildlife Gardener":null,
     "id":28,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -7255,7 +7255,7 @@
     "Wildlife Gardener":"X",
     "id":42,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -8926,7 +8926,7 @@
     "Wildlife Gardener":null,
     "id":49,
     "Native name":null,
-    "Note":null,
+    "Note":"If there are fewer than 3 cards in the tray, draw what is remaining from the tray. You don\u2019t get to draw from the deck.",
     "CardType":"Bird",
     "rulings":[
 
@@ -9244,7 +9244,7 @@
     "Wildlife Gardener":null,
     "id":51,
     "Native name":null,
-    "Note":null,
+    "Note":"Birds that eat rodents or fish roll all dice that are not in the birdfeeder. (Note that you will never roll more than 4 dice, because when all 5 dice are out of the birdfeeder it must reset immediately.) Roll dice on the table; they do not go back into the birdfeeder. If one or more dice show the specified type, take at most 1 token of that type from the supply and cache it on your card (see \u201cCaching food\u201d). Each token on a bird card is worth 1 point at the end of the game.",
     "CardType":"Bird",
     "rulings":[
 
@@ -9407,7 +9407,7 @@
     "Wildlife Gardener":null,
     "id":52,
     "Native name":null,
-    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. The cowbird can lay eggs on star nests.",
+    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. These birds can lay eggs on star nests.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -9900,7 +9900,7 @@
     "Wildlife Gardener":null,
     "id":54,
     "Native name":null,
-    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. The cowbird can lay eggs on star nests.",
+    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. These birds can lay eggs on star nests.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -10927,7 +10927,7 @@
     "Wildlife Gardener":"X",
     "id":61,
     "Native name":null,
-    "Note":null,
+    "Note":"Draw clockwise, starting with the current player.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -11920,7 +11920,7 @@
     "Wildlife Gardener":"X",
     "id":72,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -12414,7 +12414,7 @@
     "Wildlife Gardener":null,
     "id":76,
     "Native name":null,
-    "Note":"[seed] cached on these birds do not count as being in your supply for the purposes of end-ofround goals, even though they can be used to play more birds.",
+    "Note":"[seed] cached on these birds do not count as being in your supply for the purposes of end-of-round goals, even though they can be used to play more birds.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -13700,7 +13700,7 @@
     "Wildlife Gardener":null,
     "id":85,
     "Native name":null,
-    "Note":"If no with [card] that habitat is available, do not gain anything.",
+    "Note":"If no [card] with that habitat is available, do not gain anything.",
     "CardType":"Bird",
     "rulings":[
 
@@ -14188,7 +14188,7 @@
     "Wildlife Gardener":null,
     "id":89,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -15380,7 +15380,7 @@
     "Wildlife Gardener":null,
     "id":95,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -18174,7 +18174,7 @@
     "Wildlife Gardener":null,
     "id":286,
     "Native name":null,
-    "Note":"Do not discard any seed tokens; they must be distributed to other players.",
+    "Note":"You must gain all seeds available from the birdfeeder. Do not discard any seed tokens; they must be distributed to other players.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -18750,7 +18750,7 @@
     "Wildlife Gardener":"X",
     "id":109,
     "Native name":null,
-    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the specific food type. If the birdfeeder contains none of the specific food type, you gain nothing.",
+    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the [specific food type]. If the birdfeeder contains none of the [specific food type], you gain nothing.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -19522,7 +19522,7 @@
     "Wildlife Gardener":null,
     "id":115,
     "Native name":null,
-    "Note":null,
+    "Note":"[seed] cached on these birds do not count as being in your supply for the purposes of end-of-round goals, even though they can be used to play more birds.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -19879,7 +19879,7 @@
     "Wildlife Gardener":null,
     "id":117,
     "Native name":null,
-    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the specific food type. If the birdfeeder contains none of the specific food type, you gain nothing.",
+    "Note":"If all dice in the birdfeeder show the same face, you may reset it before gaining the [specific food type]. If the birdfeeder contains none of the [specific food type], you gain nothing.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -22443,7 +22443,7 @@
     "Wildlife Gardener":null,
     "id":129,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -23173,7 +23173,7 @@
     "Wildlife Gardener":"X",
     "id":131,
     "Native name":null,
-    "Note":"A few birds have the power to repeat another bird\u2019s brown power. The repeated bird must be in the same habitat.",
+    "Note":"A few birds have the power to repeat another bird\u2019s brown power. The repeated bird must be in the same habitat and it can be to the left or to the right of the \u201crepeat\u201d brown power. This \u201crepeat\u201d power allows a bird to activate twice in one turn. For example, if the Gray Catbird \u201crepeats\u201d a bird that tucks a card behind itself, the card is tucked behind that bird, not the Gray Catbird.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -24195,7 +24195,7 @@
     "Wildlife Gardener":null,
     "id":136,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -25280,7 +25280,7 @@
     "Wildlife Gardener":null,
     "id":140,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -27290,7 +27290,7 @@
     "Wildlife Gardener":null,
     "id":148,
     "Native name":null,
-    "Note":null,
+    "Note":"A few birds have the power to repeat another bird\u2019s brown power. The repeated bird must be in the same habitat and it can be to the left or to the right of the \u201crepeat\u201d brown power. This \u201crepeat\u201d power allows a bird to activate twice in one turn. For example, if the Gray Catbird \u201crepeats\u201d a bird that tucks a card behind itself, the card is tucked behind that bird, not the Gray Catbird.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -29315,7 +29315,7 @@
     "Wildlife Gardener":null,
     "id":298,
     "Native name":null,
-    "Note":"You first draw 1 bonus card, then decide how many additional cards you want to draw and discard the corresponding amount of food. This is a one-time decision.",
+    "Note":"You first draw 1 bonus card, then decide how many additional cards you want to draw and discard the corresponding amount of food. This is a one-time decision. Among all the bonus cards drawn using this bird\u2019s power, you keep only 1.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -31058,7 +31058,7 @@
     "Wildlife Gardener":null,
     "id":161,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -33403,7 +33403,7 @@
     "Wildlife Gardener":null,
     "id":313,
     "Native name":null,
-    "Note":"For dice showing two types of food, you may gain both types. However, this bird\u2019s power lets you gain at most 1 token of each food type. Remove each die from he birdfeeder as you gain food.<br><br>While resolving this power, roll the dice just once at the beginning. If, as a result of gaining food with this bird\u2019s power, the remaining dice in the birdfeeder are showing just one face, you may not reroll them as part of the Masked Lapwing\u2019s action.",
+    "Note":"For dice showing two types of food, you may gain both types. However, this bird\u2019s power lets you gain at most 1 token of each food type. Remove each die from the birdfeeder as you gain food.<br><br>While resolving this power, roll the dice just once at the beginning. If, as a result of gaining food with this bird\u2019s power, the remaining dice in the birdfeeder are showing just one face, you may not reroll them as part of the Masked Lapwing\u2019s action.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -36084,7 +36084,7 @@
     "Wildlife Gardener":null,
     "id":179,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -36162,7 +36162,7 @@
     "Wildlife Gardener":"X",
     "id":180,
     "Native name":null,
-    "Note":"A few birds have the power to repeat another bird\u2019s brown power. The repeated bird must be in the same habitat.",
+    "Note":"A few birds have the power to repeat another bird\u2019s brown power. The repeated bird must be in the same habitat and it can be to the left or to the right of the \u201crepeat\u201d brown power. This \u201crepeat\u201d power allows a bird to activate twice in one turn. For example, if the Gray Catbird \u201crepeats\u201d a bird that tucks a card behind itself, the card is tucked behind that bird, not the Gray Catbird.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -37962,7 +37962,7 @@
     "Wildlife Gardener":null,
     "id":186,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -41216,7 +41216,7 @@
     "Wildlife Gardener":null,
     "id":199,
     "Native name":null,
-    "Note":null,
+    "Note":"This power adds cards to the wetland\u2019s draw card(s) action, but it has a cost. The next player may start their turn while you are deciding which card(s) to discard.",
     "CardType":"Bird",
     "rulings":[
 
@@ -42357,7 +42357,7 @@
     "Wildlife Gardener":null,
     "id":205,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -42435,7 +42435,7 @@
     "Wildlife Gardener":null,
     "id":206,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -43008,7 +43008,7 @@
     "Wildlife Gardener":null,
     "id":421,
     "Native name":null,
-    "Note":"When rolling 2 dice, you cache only 1 [fish] even if both dice show [fish].<br>The second half of these powers is independent of the first: All players may discard a to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
+    "Note":"When rolling 2 dice, you cache only 1 [fish] even if both dice show [fish].<br>The second half of these powers is independent of the first: All players may discard a [card] to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
     "CardType":"Bird",
     "rulings":[
 
@@ -47681,7 +47681,7 @@
     "Wildlife Gardener":"X",
     "id":225,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -48092,7 +48092,7 @@
     "Wildlife Gardener":null,
     "id":342,
     "Native name":null,
-    "Note":"You must pay the food cost of the cassowary, but not the egg cost. You may play the cassowary in an empty space, but then you must pay its egg cost and you do not lay eggs or gain fruit.",
+    "Note":"You must pay the food cost of the cassowary, but not the egg cost. The discarded bird\u2019s eggs, cached food, and tucked cards are all discarded with it. You may play the cassowary in an empty space, but then you must pay its egg cost and you do not lay eggs or gain fruit.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -49574,7 +49574,7 @@
     "Wildlife Gardener":null,
     "id":230,
     "Native name":null,
-    "Note":"If no with [card] that habitat is available, do not gain anything.",
+    "Note":"If no [card] with that habitat is available, do not gain anything.",
     "CardType":"Bird",
     "rulings":[
 
@@ -49814,7 +49814,7 @@
     "Wildlife Gardener":"X",
     "id":435,
     "Native name":null,
-    "Note":"Rolling the ([invertebrate]\/[seed]) face counts as rolling a [invertebrate].<br>The second half of these powers is independent of the first: All players may discard a to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
+    "Note":"Rolling the ([invertebrate]\/[seed]) face counts as rolling a [invertebrate].<br>The second half of these powers is independent of the first: All players may discard a [card] to gain a food whether or not the die roll was successful. You are always included in \u201call players.\u201d",
     "CardType":"Bird",
     "rulings":[
       {
@@ -50961,7 +50961,7 @@
     "Wildlife Gardener":null,
     "id":232,
     "Native name":null,
-    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than your predator\u2019s power, discard the card instead.",
+    "Note":"These birds eat other birds. Look at the wingspan of the top card of the deck and compare it to their hunting power.<br>If the wingspan of the top card in the deck is less than the bird\u2019s hunting power, tuck that card to signify that your predator hunted successfully. Each tucked card is worth 1 point at the end of the game.<br>If the wingspan of the top card is equal to or larger than the size specified on your predator\u2019s power, discard the card instead.",
     "CardType":"Bird",
     "rulings":[
 
@@ -53346,7 +53346,7 @@
     "Wildlife Gardener":null,
     "id":439,
     "Native name":null,
-    "Note":"You may apply this power to [invertebrate] gained before or after activating the Verditer flycatcher. However, you may use the power only once per turn\u2014you gain just 1 [fruit] no matter how many you gained.",
+    "Note":"You may apply this power to [invertebrate] gained before or after activating the Verditer flycatcher. However, you may use the power only once per turn\u2014you gain just 1 [fruit] no matter how many [invertebrate] you gained.",
     "CardType":"Bird",
     "rulings":[
 
@@ -55537,7 +55537,7 @@
     "Wildlife Gardener":null,
     "id":246,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -57474,7 +57474,7 @@
     "Wildlife Gardener":null,
     "id":258,
     "Native name":null,
-    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. The cowbird can lay eggs on star nests.",
+    "Note":"These birds are all nest parasites in the wild: they lay eggs in other birds\u2019 nests. Cowbirds don\u2019t even build their own nests.<br>When another player uses the [grassland] action to lay eggs, you may lay 1 egg. You may do this only once between your turns, no matter how many other players lay eggs. These birds can lay eggs on star nests.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -57650,7 +57650,7 @@
     "Wildlife Gardener":"X",
     "id":259,
     "Native name":null,
-    "Note":"These birds are all able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row. (They can be in any column.) This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use its power!",
+    "Note":"These birds are able to live in a variety of habitats, and their power is to move from habitat to habitat\u2014but only if they\u2019re the last bird in that row (which includes being the only bird in the row). This can be powerful for increasing your abilities in multiple habitats, and for scoring on end-of-round goals. Eggs on these birds travel to the new habitat with the bird. When you activate this bird and move it, continue activating the habitat in which you started (not the new habitat the bird moves to). Be careful not to play another bird to the right of one of these cards, or you won\u2019t be able to use this power!",
     "CardType":"Bird",
     "rulings":[
       {
@@ -58227,7 +58227,7 @@
     "Wildlife Gardener":null,
     "id":447,
     "Native name":null,
-    "Note":"If you discard a [seed] you may lay the [egg] on any bird not necessarily on the Zebra Dove itself.",
+    "Note":"If you discard a [seed] you may lay the [egg] on any bird, not necessarily on the Zebra Dove itself.",
     "CardType":"Bird",
     "rulings":[
 
