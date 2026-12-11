@@ -2173,7 +2173,10 @@ describe('where the counts go', () => {
   })
 })
 
-describe('what the pages say about the count', () => {
+// The sentences about the count, and how they are put together by what a build counts. No page
+// draws them at present: the footer has one short line, and the part of the README that line leads
+// to says each of them word for word (test/count.test.mjs holds it to that).
+describe('the sentences about the count', () => {
   const said = (countsVisits: boolean, countsViews: boolean, translate = (text: string) => `<${text}>`) =>
     countLines({ countsVisits, countsViews } as CountService, translate)
   const texts = (countsVisits: boolean, countsViews: boolean, translate?: (text: string) => string) =>
@@ -2185,25 +2188,23 @@ describe('what the pages say about the count', () => {
     expect(said(false, true)).toEqual([])
   })
 
-  it('is the sentences about visits, about Birdle and about the controls where visits are counted, each through the translation', () => {
-    expect(texts(true, false)).toEqual([`<${COUNT_WORDS.visits}>`, `<${puzzleLine}>`, `<${COUNT_WORDS.controls}>`])
+  it('is the sentence about visits and the sentence about Birdle where visits are counted, each through the translation', () => {
+    expect(texts(true, false)).toEqual([`<${COUNT_WORDS.visits}>`, `<${puzzleLine}>`])
   })
 
-  it('adds the sentence about kinds of pages only where views are counted, after the sentence about visits', () => {
-    expect(texts(true, true)).toEqual([`<${COUNT_WORDS.visits}>`, `<${COUNT_WORDS.views}>`, `<${puzzleLine}>`, `<${COUNT_WORDS.controls}>`])
+  it('adds the sentence about kinds of pages only where views are counted, between the two', () => {
+    expect(texts(true, true)).toEqual([`<${COUNT_WORDS.visits}>`, `<${COUNT_WORDS.views}>`, `<${puzzleLine}>`])
   })
 
   // Birdle is a name: no row of the sheets spells it, and the sentence has a place for it.
   it('puts the puzzle\'s name in after the translation', () => {
     const german = (text: string) => text === COUNT_WORDS.puzzle ? 'Ein Besuch bei {name} wird eigens gezählt.' : text
-    expect(texts(true, false, german)).toEqual([COUNT_WORDS.visits, 'Ein Besuch bei Birdle wird eigens gezählt.', COUNT_WORDS.controls])
+    expect(texts(true, false, german)).toEqual([COUNT_WORDS.visits, 'Ein Besuch bei Birdle wird eigens gezählt.'])
   })
 
   it('does not use a translation that has lost the place of the name: it would not say whose games are counted', () => {
     const lost = (text: string) => text === COUNT_WORDS.puzzle ? 'Ein Besuch wird eigens gezählt.' : text
-    expect(said(true, false, lost)).toEqual([
-      { text: COUNT_WORDS.visits, english: true }, { text: puzzleLine, english: true }, { text: COUNT_WORDS.controls, english: true },
-    ])
+    expect(said(true, false, lost)).toEqual([{ text: COUNT_WORDS.visits, english: true }, { text: puzzleLine, english: true }])
   })
 
   it('says of each sentence whether it is the English one: a language can have one and lack another', () => {
@@ -2212,37 +2213,21 @@ describe('what the pages say about the count', () => {
       { text: 'Jeder Besuch wird gezählt.', english: false },
       { text: COUNT_WORDS.views, english: true },
       { text: puzzleLine, english: true },
-      { text: COUNT_WORDS.controls, english: true },
     ])
     const all = (text: string) => `${text.replace('{name}', '«{name}»')} (übersetzt)`
-    expect(said(true, true, all).map(({ english }) => english)).toEqual([false, false, false, false])
+    expect(said(true, true, all).map(({ english }) => english)).toEqual([false, false, false])
     expect(texts(true, false, all)[1]).toContain('«Birdle»')
   })
 
   it('holds the sentences whole', () => {
     expect(COUNT_WORDS).toEqual({
-      heading: 'May Google Analytics count your visit too?',
+      heading: 'May Google Analytics count your visit?',
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
       views: 'It also counts the kind of page you open.',
       puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
-      controls: 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.',
+      footer: 'Visits are counted with GoatCounter, no cookies.',
+      more: 'What is counted',
     })
-  })
-
-  // The names say which control was used, which choice of a filter, which screen was drawn, in
-  // which language and which card's page, each once for a page load. So the sentence names those
-  // five, and what no name holds: nothing that says who the visitor is and nothing typed. It
-  // does not say that every button is counted, or how often.
-  it('says what is counted of the use of the site and what never is, and promises no count of every one', () => {
-    for (const counted of ['buttons', 'filters', 'pages', 'language', 'cards opened'])
-      expect(COUNT_WORDS.controls).toContain(counted)
-    expect(COUNT_WORDS.controls).toMatch(/never who you are or what you type/)
-    // It goes on from the sentence before it, which says that Birdle's things are counted too.
-    expect(COUNT_WORDS.controls).toMatch(/^So are /)
-    expect(COUNT_WORDS.puzzle).toMatch(/ are counted too\.$/)
-    expect(COUNT_WORDS.controls).not.toMatch(/which card you open/)
-    expect(COUNT_WORDS.controls).not.toMatch(/\b(every|each|all|how often|how many)\b/i)
-    expect(COUNT_WORDS.controls).not.toContain('{')
   })
 
   // What the counter makes of a name it is sent twice by one visitor is the counter's: a page

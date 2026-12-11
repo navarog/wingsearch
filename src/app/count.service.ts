@@ -594,19 +594,24 @@ export class CountService {
  * `puzzle` is said wherever `visits` is: Birdle's own line and what is told of a game go where the
  * visit goes. `{name}` in it is the place of the puzzle's name, which is a name and no row of the
  * sheets. The sheets of the puzzle's own page say what is told of a game in a sentence of their
- * own (`countedAll` in daily-words.ts). `controls` is said wherever `visits` is too, last, after
- * `puzzle`, whose "are counted too" it goes on from: the controls that are used, which choice of
- * a filter it was, the screens that are drawn, the language the site is shown in and the cards
- * whose pages are drawn, by their numbers, go where the visit goes. Nothing that is sent says who
- * a visitor is, and nothing that is typed is sent.
+ * own (`countedAll` in daily-words.ts).
+ * `footer` is the one line the footer has wherever visits are counted, and `more` the words of the
+ * link after it, which leads to the part "What is counted" of README.md. No page draws `visits`,
+ * `views` and `puzzle` since the question became one line: that part of README.md says them, word
+ * for word, and test/count.test.mjs holds it to them.
+ * What this count is told of use (the controls that are used, which choice of a filter it was,
+ * the screens that are drawn, the language the site is shown in and the cards whose pages are
+ * drawn, by their numbers) has no sentence here and is no row of the sheets: that part of
+ * README.md says it in a sentence of its own, which test/count.test.mjs holds it to as well.
  * A change to what is sent makes one of these untrue; change the two together.
  */
 export const COUNT_WORDS = {
-  heading: 'May Google Analytics count your visit too?',
+  heading: 'May Google Analytics count your visit?',
   visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
   views: 'It also counts the kind of page you open.',
   puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
-  controls: 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.',
+  footer: 'Visits are counted with GoatCounter, no cookies.',
+  more: 'What is counted',
 }
 
 /** The place of the puzzle's name in a sentence. */
@@ -634,6 +639,5 @@ export function countLines(count: CountService, translate: (text: string) => str
   if (count.countsViews)
     lines.push(said(COUNT_WORDS.views, translate(COUNT_WORDS.views)))
   lines.push(said(COUNT_WORDS.puzzle, translate(COUNT_WORDS.puzzle)))
-  lines.push(said(COUNT_WORDS.controls, translate(COUNT_WORDS.controls)))
   return lines
 }

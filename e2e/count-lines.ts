@@ -42,43 +42,37 @@ export const LINES_AS_BUILT = [
   LINES.views ? `<meta name="count-views" content="${LINES.views}">` : '<meta name="count-views" content>',
 ]
 
-/** The heading of the cookie question while visits are counted without cookies, and the one it always had. */
-export const HEADING = 'May Google Analytics count your visit too?'
+/** The one line of the cookie question while visits are counted without cookies, and the one it always had. */
+export const HEADING = 'May Google Analytics count your visit?'
 export const OLD_HEADING = 'May we count your visit?'
-/** What is counted of every visit, what else once page views are counted, and what is counted of Birdle wherever visits are. */
-export const LINE = 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.'
-export const MORE = 'It also counts the kind of page you open.'
-export const PUZZLE = 'A visit to Birdle, a game\'s guesses and how it ends are counted too.'
-/** The row of Birdle's sentence in the translators' sheet: the puzzle's name is a name, and has a place. */
-export const PUZZLE_ROW = PUZZLE.replace('Birdle', '{name}')
-/** What is counted of the use of the site, wherever visits are: the last sentence of the line, which goes on from Birdle's. */
-export const USED = 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.'
-/** The sentence about Google Analytics, which the question always had. */
-export const GOOGLE = 'If you accept, Google Analytics counts visits and which features get used. '
-  + 'Your language and expansion settings are kept in cookies on this device either way.'
+/** The footer's one line about the count, wherever visits are counted, and the words of the link after it. */
+export const FOOTER = 'Visits are counted with GoatCounter, no cookies.'
+export const WHAT = 'What is counted'
+/** Where that link leads: the part of the README that says everything that is counted, as GitHub shows it. */
+export const WHAT_ADDRESS = 'https://github.com/navarog/wingsearch#what-is-counted'
 /** Birdle's sentence in its two sheets, wherever visits are counted. */
 export const BIRDLE = 'Counted without cookies: a guess\'s number and result, how a game ended. No bird, nothing typed.'
 
 export interface Said {
-  /** The question's heading, which is also the name it is found by. */
+  /** The question's one line, which is also the name it is found by. */
   heading: string
-  /** The line about the count, in the question and in the footer. Empty where no page speaks of a count. */
+  /** The footer's line about the count, with the words of its link. Empty where no page speaks of a count. */
   line: string
-  /** That line sentence by sentence: each is an element of its own on the page. */
-  sentences: string[]
   /** Birdle's two sheets have their sentence about the count. */
   games: boolean
 }
 
-/** What a build says, in English, that counts visits, or visits and page views, or nothing. */
-export function says(visits: boolean, views: boolean): Said {
-  if (!visits) return { heading: OLD_HEADING, line: '', sentences: [], games: false }
-  const sentences = views ? [LINE, MORE, PUZZLE, USED] : [LINE, PUZZLE, USED]
-  return { heading: HEADING, line: sentences.join(' '), sentences, games: true }
+/**
+ * What a build says, in English, that counts visits or nothing. A views address changes nothing in
+ * it: what is counted there is said in the README's part, which the footer's link leads to.
+ */
+export function says(visits: boolean): Said {
+  if (!visits) return { heading: OLD_HEADING, line: '', games: false }
+  return { heading: HEADING, line: `${FOOTER} ${WHAT}`, games: true }
 }
 
 /** What this build says. */
-export const SAYS = says(COUNTS.visits, COUNTS.views)
+export const SAYS = says(COUNTS.visits)
 
 /** The name of the cookie question on this build, in English: every test that looks for the question finds it by this. */
 export const QUESTION = SAYS.heading

@@ -9,7 +9,7 @@ import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { cardNumber } from './count-families'
-import { CountSentence, CountService, countLines, pageKind } from './count.service'
+import { COUNT_WORDS, CountService, pageKind } from './count.service'
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { openPlateCredits } from './plates/plate-credits-dialog.component'
@@ -27,7 +27,6 @@ export class AppComponent implements OnInit {
   private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
   private count = inject(CountService)
-  private translate = inject(TranslatePipe)
   private router = inject(Router)
   private dialog = inject(MatDialog)
   private tabTitle = inject(Title)
@@ -147,17 +146,8 @@ export class AppComponent implements OnInit {
   }
 
   /**
-   * What is counted of every visit, in the footer for good: the cookie question says it too, but
-   * only to a visitor who has not answered yet. Sentence by sentence, each saying for itself
-   * whether it is English inside another language. Nothing where nothing is counted.
+   * The footer's line about the count, for good: one short sentence, and the words of the link
+   * after it. Nothing where nothing is counted.
    */
-  counted(): CountSentence[] {
-    // A lookup that stands in for the site's in a spec may have `transform()` alone.
-    const elsewhere = (this.translate.language?.() ?? DEFAULT_LANGUAGE) !== DEFAULT_LANGUAGE
-    return countLines(this.count, text => this.t(text)).map(({ text, english }) => ({ text, english: elsewhere && english }))
-  }
-
-  t(text: string): string {
-    return this.translate.transform(text)
-  }
+  readonly countWords = COUNT_WORDS
 }
