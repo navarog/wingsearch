@@ -8577,7 +8577,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and a screen's name that left at once took the place of the second press's name (the browser test of twenty controls lost two of them that way).
   So a visit, a guess and a control are sent as they were before a screen had a name: twenty controls pressed in one moment are twenty names, the last 4.4 seconds after the first.
   Sixteen wait in a list at the most, and a name that finds no room in its list is dropped.
-  The screens' fixed names are seven and the languages twelve, so neither of their lists is ever full.
+  The screens' fixed names are seven, so their list is never full.
+  Neither is the languages' while the list of languages has sixteen or fewer.
+  With more, a language's name finds no room only where more than sixteen languages are gone through while their names still wait, which a visitor's picks do not come to.
   **What is dropped is a name that says which one.**
   Of fifty cards opened in a hurry, every control and every kind of page is counted, and of the cards those the limit let through: the ones that left meanwhile and the sixteen that waited.
   **With a views address the view of every card that is opened is a request of the first list**, as it was before a screen had a name.
