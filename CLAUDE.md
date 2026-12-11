@@ -9933,7 +9933,9 @@ So:
   800,000 bytes,
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
-  which leaves room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
+  which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two,
+  and it is 790,473 bytes since the cards' symbols are drawn exactly,
+  which leaves room for no symbol of that size.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
