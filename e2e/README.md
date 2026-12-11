@@ -3596,7 +3596,7 @@ would do more than more shards:
 by the same times the slowest of thirty-eight would then have taken about 13 minutes by that most,
 of forty-eight 11 and of sixty 9 and a half.
 With 568 birds the list is a sixth longer again: 5,360 tests, where the list had 4,564 before the pages of 176 more birds came.
-The tests of `bird-side.spec.ts` are 1,325 on each screen, where they were 945.
+The tests of `bird-side.spec.ts` were 1,325 on each screen in that list, where they had been 945.
 One machine's times of a run of that list on 10 Dec 2026 (four at a time, on a busy machine) come to 464 minutes of tests in all, 98 of them this file's on the desktop and 164 on the phone.
 Laid on the runner's own cut into thirty-eight (`npx playwright test --list --shard=k/38 --workers=2`, the workflow's two workers) and played two at a time,
 they make the slowest shard 17.9 minutes of tests on that machine and about 25 by that most,
@@ -3624,6 +3624,25 @@ With twenty machines at once the last of a hundred and forty would end about 31 
 with a machine for each,
 about 10 and a half minutes after it and about 26.
 Whether GitHub gives the repository that many machines at once was not checked.
+The list of 11 Dec 2026 has 5,788 tests:
+136 came with other changes,
+and 292 when tests of `bird-side.spec.ts` were cut (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
+The tests of `bird-side.spec.ts` are 1,471 in the list of each screen,
+of which the 142 of the maps at the phone's size are skipped on the desktop and the 114 of the maps at the desktop's size on the phone.
+One machine's times of runs of 10 and 11 Dec 2026 (four at a time, on a busy machine) come to 492 minutes of tests in all, 116 of them this file's on the desktop and 173 on the phone.
+Laid on the runner's own cut into a hundred and forty and played two at a time,
+they make the slowest shard on that machine 6.6 minutes of tests,
+a shard of this file's tests on the phone,
+and the slowest by that most 9.0,
+the desktop tests of `plate-frame.spec.ts` and `plate-large.spec.ts`:
+a shard has 41 to 44 tests,
+two more shards are over 8 by that most (both of this file's tests on the phone, with 8.6 and 8.0),
+and sixty-nine are under 3.
+Cut plainly, the same times make the slowest of thirty-eight about 25 minutes by that most, of a hundred 12, of a hundred and twenty 11 and of a hundred and thirty 9.
+No run of the workflow has timed that list either.
+By those times a hundred and forty shards take about 585 minutes of machines by that most and thirty-eight 478;
+with twenty machines at once the last of a hundred and forty would end about 33 minutes after the build job and the last of thirty-eight about 37,
+and with a machine for each about 10 minutes after it and about 26.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,

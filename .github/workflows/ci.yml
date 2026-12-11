@@ -255,6 +255,15 @@ jobs:
   # the maps on the phone, and one of e2e/every-card.spec.ts on the desktop, with 8.1) and a
   # hundred are under 3. No run of the workflow has timed that list.
   #
+  # The list of 11 Dec 2026 has 5,788 tests: other changes brought 136, and 292 came when the
+  # maps' tests at the phone's size were cut to four maps a test and two more tests of
+  # e2e/bird-side.spec.ts to a test a bird. One machine's times of runs of 10 and 11 Dec 2026,
+  # laid on the runner's own cut into a hundred and forty, make the slowest shard on that
+  # machine 6.6 minutes of tests (tests of e2e/bird-side.spec.ts on the phone) and the slowest
+  # by that most 9.0 (the desktop tests of e2e/plate-frame.spec.ts and
+  # e2e/plate-large.spec.ts): a shard has 41 to 44 tests, two more shards are over 8 by that
+  # most and sixty-nine are under 3. No run of the workflow has timed that list either.
+  #
   # The limit is for a stuck run, not for a slow machine or a suite that has grown: it is about
   # four times the 8 to 10 and a half minutes expected for the slowest job (its tests and about
   # a minute's set-up). A shard that is slow by the tests of the plates' files named above gets
@@ -271,6 +280,9 @@ jobs:
   # twenty machines at once the last of a hundred and forty would end about 31 minutes after
   # the build job and the last of thirty-eight about 34; with a machine for each, about 10 and
   # a half minutes after it and about 26.
+  # By the times of the list of 11 Dec 2026 the shards take about 585 minutes of machines as a
+  # hundred and forty and 478 as thirty-eight, and those ends are about 33 minutes and 37, and
+  # about 10 and 26.
   browser-tests:
     needs: build
     runs-on: ubuntu-latest
