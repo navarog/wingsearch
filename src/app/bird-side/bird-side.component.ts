@@ -1,9 +1,10 @@
 import {
-  Component, ElementRef, EmbeddedViewRef, HostBinding, HostListener, Input, OnChanges, OnDestroy, TemplateRef, ViewContainerRef, effect,
-  inject,
+  ApplicationRef, Component, ComponentRef, ElementRef, EmbeddedViewRef, EnvironmentInjector, HostBinding, HostListener, Input, OnChanges,
+  OnDestroy, TemplateRef, ViewContainerRef, createComponent, effect, inject, untracked,
 } from '@angular/core'
 import { Subscription } from 'rxjs'
-import { DEFAULT_LANGUAGE } from '../store/languages'
+import { englishText } from '../store/english-card'
+import { DEFAULT_LANGUAGE, directionOf } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { BirdSightings } from '../bird-sightings/bird-sightings.service'
 import { FRAME_WORDS, MapFrame, View } from '../bird-sightings/map-frame'
@@ -11,6 +12,17 @@ import { sectionAt, sectionOf } from '../count-families'
 import { CountService } from '../count.service'
 import { BASE_FROM, BASE_TO, readBase, readPart } from './bird-side-markup'
 import { BirdSide, BirdSideService } from './bird-side.service'
+import { BirdTextsRead, PartText, TEXT_MARKS, TranslatedText, fitsText, textsIn } from './bird-texts'
+import { BirdTextsNoteComponent } from './bird-texts-note.component'
+import { BirdTexts } from './bird-texts.service'
+import { PART_NAME } from './bird-texts-words'
+
+/** A text of the part that can be shown in the site's language, and what it shows now. */
+interface ShownText extends PartText {
+  /** The English text's own nodes, kept while a translation stands in their place. */
+  was: Node[] | null
+  shown: TranslatedText | null
+}
 
 /** How near the screen a picture's place, or a map's, has to come before its file is asked for. */
 const NEAR = '300px'
@@ -29,6 +41,11 @@ const A_FIGURE = /^[a-z0-9-]+$/
  *
  *   - a picture's file and the map's lands are asked for when their place comes near the screen;
  *   - the site's own words in it (the ones its file names under `labels`) go through the translation;
+ *   - in a language that has translations of the bird's texts (`BirdTexts`), each text of the part
+ *     that has one shows it, in the place of its English text, and says the language; the part itself
+ *     goes on saying that it is English, and every other text is the part's own. While a machine's
+ *     translation is among them, a small mark at the part's head says so (`BirdTextsNoteComponent`),
+ *     and its box can put the English texts back in place;
  *   - a link to another place of the part scrolls the page there, under the page's bar, and changes
  *     nothing in the address; a link that leaves the site opens a tab of its own;
  *   - Escape closes an open box and not the page with it;
@@ -54,6 +71,9 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
   private translate = inject(TranslatePipe)
   private sides = inject(BirdSideService)
+  private birdTexts = inject(BirdTexts)
+  private environment = inject(EnvironmentInjector)
+  private app = inject(ApplicationRef)
   private count = inject(CountService)
   private beside = inject(ViewContainerRef)
 
@@ -65,7 +85,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   /** What the page has to say after the part: drawn after it when the part is drawn, and taken away with it. */
   @Input() after: TemplateRef<unknown> | null = null
 
-  // The part's own texts are English in every language of the site.
+  // The part's own texts are English in every language of the site. A text that is shown in a
+  // translation says its language itself.
   @HostBinding('attr.lang') readonly lang = 'en'
 
   private drawn: BirdSide | null = null
@@ -76,6 +97,16 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private names: [Element, string][] = []
   // The words among them that say the site's language, because the part around them says English.
   private spoken = new Set<Element>()
+  // The texts of the part that can be shown in the site's language, in the part's order.
+  private texts: ShownText[] = []
+  // The translations they were last drawn from, and whether the visitor asked for the English texts.
+  private textsFrom: BirdTextsRead | null = null
+  private english = false
+  // The translations that the part's reader of markup refused: they are not tried again.
+  private unread = new WeakSet<TranslatedText>()
+  private note: ComponentRef<BirdTextsNoteComponent> | null = null
+  // What the note was last told, so that it is told again only when that has changed.
+  private noteSays = ''
   // The links to another place of the part, each with the place.
   private jumps = new Map<Element, string>()
   private watcher: IntersectionObserver | null = null
@@ -90,9 +121,12 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   constructor() {
     // The words follow the language: its file can arrive after the part is drawn, and it can be changed.
     // (The translation is asked once whatever the part holds, so that the effect hears of a change.)
+    // So do the bird's texts in the language: they are read here whatever is drawn, for the same reason.
     effect(() => {
       this.translate.transform('')
+      this.birdTexts.now()
       this.relabel()
+      this.retext()
     })
     // Before anything else hears the key: see `onKey`.
     document.addEventListener('keydown', this.onKey, true)
@@ -123,6 +157,10 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     this.labels = []
     this.names = []
     this.spoken.clear()
+    this.texts = []
+    this.textsFrom = null
+    this.english = false
+    this.noted(null)
     this.jumps.clear()
     this.host.classList.remove(...this.sheets)
     this.sheets = []
@@ -146,6 +184,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       this.sheets = side.sheets.filter(name => /^sheet-[a-z0-9-]+$/.test(name))
       this.host.classList.add(...this.sheets)
       this.own(nodes, side.labels)
+      this.texts = this.translatable(nodes, side.labels)
       this.links(nodes)
       this.pictures = Array.from(nodes.querySelectorAll<HTMLImageElement>('img[data-figure]'))
         .filter(picture => A_FIGURE.test(picture.dataset.figure))
@@ -165,6 +204,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     if (side)
       this.follow()
     this.relabel()
+    this.retext()
     this.watch()
   }
 
@@ -325,6 +365,123 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       element.setAttribute('aria-label', this.translate.transform(name))
   }
 
+  // ---- the bird's texts in the site's language ----
+
+  /**
+   * The texts of the part that can have a translation: every marked text but the site's own words,
+   * which are translated as such, the source's own words, which are shown as they were written, and
+   * a text without a letter, which is a figure.
+   */
+  private translatable(nodes: ParentNode, labels: string[] | undefined): ShownText[] {
+    const own = new Set(labels ?? [])
+    return textsIn(nodes)
+      .filter(text => TEXT_MARKS.includes(text.mark) && /\p{L}/u.test(text.element.textContent)
+        && !(text.mark === 'label' && own.has(text.element.textContent)))
+      .map(text => ({ ...text, was: null, shown: null }))
+  }
+
+  /**
+   * Each text of the part that has a translation in the site's language shows it, and says the
+   * language; every other text is the English text it was. Asked again whenever the language, its
+   * file of the bird or the visitor's wish for the English texts has changed: a text that shows what
+   * it is to show is left alone.
+   */
+  private retext() {
+    const side = this.drawn
+    const from = side ? this.birdTexts.of(side.slug) : null
+    if (from !== this.textsFrom) {
+      // Other texts than before, or none: what the visitor asked of the ones before is over.
+      this.textsFrom = from
+      this.english = false
+    }
+    let machine = false
+    let rest = (from?.rest ?? 0) > 0
+    for (const text of this.texts) {
+      const found = from?.texts.get(text.mark)?.get(text.english) ?? null
+      // The file is data: a translation is held to its English text here as it was when it was built.
+      const fit = found && !this.unread.has(found) && fitsText(text.english, found.t) ? found : null
+      const shows = this.put(text, this.english ? null : fit, from?.language)
+      rest ||= !!found && (!fit || !shows)
+      machine ||= !!fit?.m && shows
+    }
+    // The note is none of what the texts are drawn from: what it reads is its own.
+    untracked(() => this.noted(machine ? { language: from.language, rest } : null))
+  }
+
+  /**
+   * Shows a text in its translation, or as the English text it was. False where the translation
+   * cannot be shown: the text is then the English one.
+   */
+  private put(text: ShownText, translation: TranslatedText | null, language: string | undefined): boolean {
+    if (text.shown === translation)
+      return true
+    const element = text.element
+    if (translation) {
+      // A translation with tags goes the way the part itself came: read, and held to the part's lists.
+      // One that is refused there is not shown, now or later, and the text stays the English one.
+      const read = /[<&]/.test(translation.t) ? readPart(translation.t).nodes : document.createTextNode(translation.t)
+      if (!read) {
+        this.unread.add(translation)
+        return this.put(text, null, language) && false
+      }
+      text.was ??= Array.from(element.childNodes)
+      element.replaceChildren(read)
+      element.setAttribute('lang', language)
+      element.setAttribute('dir', directionOf(language))
+    } else {
+      element.replaceChildren(...text.was)
+      element.removeAttribute('lang')
+      element.removeAttribute('dir')
+    }
+    text.shown = translation
+    return true
+  }
+
+  /**
+   * The mark at the part's head, there while the part has a machine's translation to show, and also
+   * while the visitor has the English texts put back in its place. It is the site's own element, made
+   * here and put before the part's first line: a part without such a text has no such element.
+   */
+  private noted(says: { language: string, rest: boolean } | null) {
+    if (!says) {
+      this.note?.location.nativeElement.remove()
+      this.note?.destroy()
+      this.note = null
+      this.noteSays = ''
+      return
+    }
+    const told = JSON.stringify([says, this.english, this.card])
+    if (this.note && told === this.noteSays)
+      return
+    this.noteSays = told
+    const fresh = !this.note
+    if (fresh) {
+      this.note = createComponent(BirdTextsNoteComponent, { environmentInjector: this.environment })
+      this.note.instance.englishChange.subscribe((english: boolean) => {
+        this.english = english
+        this.retext()
+      })
+      this.app.attachView(this.note.hostView)
+    }
+    this.note.setInput('language', says.language)
+    this.note.setInput('rest', says.rest)
+    this.note.setInput('english', this.english)
+    // The form is told the language, the card by its English name and its number, and the part's name.
+    this.note.setInput('form', {
+      language: says.language,
+      title: this.card === null ? this.drawn.bird : englishText(this.card, 'Common name'),
+      card: this.card ?? '',
+      field: PART_NAME,
+    })
+    if (fresh) {
+      const head = this.host.querySelector('main.bird') ?? this.host
+      head.insertBefore(this.note.location.nativeElement, head.firstChild)
+    }
+    this.note.changeDetectorRef.detectChanges()
+    // What the box holds may be taller or lower than it was.
+    this.note.instance.again()
+  }
+
   // ---- what is asked for when it comes near ----
 
   /**
@@ -438,11 +595,16 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * "About this map", which opens a box as an "i" does), and a link that leaves the site: one of
    * the row to the bird's pages elsewhere, or a source, a scan or a licence. A box's "Close" and
    * the texts are nothing, and so is the line the page puts after the part (`after`): its link
-   * leads to a form, which is no source, and has no name in the count's list.
+   * leads to a form, which is no source, and has no name in the count's list. So is the mark of a
+   * part that shows a machine's texts, with its box: it stands inside the part and is the site's,
+   * and none of the controls that came with a language's own texts has a name in that list.
    */
   private pressed(on: Element) {
     // What the page puts after the part is the site's and no control of the part: a press in it tells nothing.
     if (this.followed?.rootNodes.some((node: Node) => node.contains(on)))
+      return
+    // Neither does a press on the mark at the part's head or in its box.
+    if (this.note?.location.nativeElement.contains(on))
       return
     const link = on.closest?.('a[href]')
     // The row at the part's end: the bird's pages on other sites.
