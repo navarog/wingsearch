@@ -584,7 +584,7 @@ test('every name a template or a component hands over is a name of the list, wri
 // says which card it was, so a pick is both, and the test picks a card after a load of its own
 // and holds the field's name and, after it, the card's number.
 const SEVERAL_OF_ONE_NAME = [
-  ['src/app/bird-card/card-page-bar/card-page-bar.component.html', 'card-page-jump', 2, 'each button of the pair in the bar of a bird\'s page says the pair'],
+  ['src/app/bird-card/card-page-bar/card-page-bar.component.html', 'card-page-jump', 2, 'each button of the pair "Card" and "Bird" says the pair'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
   ['src/app/page-plate/page-plate.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],

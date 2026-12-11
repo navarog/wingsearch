@@ -126,15 +126,17 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
     return [...new Set(icons.map(icon => icon.name))].sort()
   }
 
-  // A bonus card's dialog: its close button, and the mark of the note beside each of its rulings.
+  // A bonus card's page: none in its bar, whose way out is the word "Back", and under the bar the
+  // mark of the note beside each of its rulings.
   await page.goto('card/1000')
   await expect(page.getByRole('dialog')).toHaveAccessibleName('Anatomist')
-  await expect(page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).locator('mat-icon')).toBeVisible()
+  await expect(page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true })).toBeVisible()
+  await expect(page.locator('app-card-page-bar').locator('mat-icon, .material-icons')).toHaveCount(0)
   const inDialog = await onCard()
-  expect(inDialog).toEqual(['close', 'info_outline'])
+  expect(inDialog).toEqual(['info_outline'])
 
-  // A bird's page: none in its bar. The cross of the bar is a character of a font the device has, so
-  // that a page whose files are late can be left (card-page.spec.ts holds the cross itself). Under
+  // A bird's page: none in its bar. The bar's way out is a word and no glyph of the icon font, so
+  // that a page whose files are late can be left (card-page-sign.spec.ts holds that). Under
   // the bar the page draws one icon, the mark of the note beside each of its rulings.
   await page.goto('card/182')
   await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')

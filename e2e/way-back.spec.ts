@@ -413,9 +413,9 @@ test('a card reached from another card\'s page is left for that card, and that c
     await expect(tile).toBeFocused()
   })
 
-// A card of another kind: the dialog of the first closes and the page of the second opens, and on
+// A card of another kind: the page of the first closes and the page of the second opens, and on
 // the way back the other way round.
-test('a bird reached from a bonus card\'s dialog is left for that dialog, and the dialog for the list', async ({ page }) => {
+test('a bird reached from a bonus card\'s page is left for that page, and the page for the list', async ({ page }) => {
   await page.goto('./')
   await searchBox(page).fill(ANATOMIST.name)
   const tile = tiles(page).filter({ has: page.locator('app-bonus-card') }).first().locator('mat-card')
@@ -429,9 +429,11 @@ test('a bird reached from a bonus card\'s dialog is left for that dialog, and th
 
     await leave(page)
     await expectPath(page, `card/${ANATOMIST.id}`)
-    // The page closes and the dialog opens: for a moment both are there.
+    // The bird's page closes and the bonus card's opens: for a moment both are there.
     await only(page, ANATOMIST.name, ` after ${way}`)
-    await expect(cardPage(page)).toHaveCount(0)
+    await expect(cardPage(page)).toHaveCount(1)
+    await expect(cardPage(page).locator('.card-content app-bonus-card')).toHaveCount(1)
+    await expect(cardPage(page).locator('.card-content app-bird-card')).toHaveCount(0)
     expect(await entries(page), `entries of the history after ${way}`).toBe(open)
   }
 

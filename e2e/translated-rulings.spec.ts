@@ -129,7 +129,7 @@ const PLACES: { [name: string]: (page: Page, language: string) => Promise<{ text
     await expect(dialog(page).locator('.card-page')).not.toHaveClass(/arriving/)
     const rulings = dialog(page).locator('.rulings .ruling')
     await expect(rulings).toHaveCount(OWN.length + SHARED.length)
-    return { texts: rulings.locator('> span:not(.marks)'), headings: rulings.locator('> h3') }
+    return { texts: rulings.locator('> span:not(.marks)'), headings: rulings.locator('> h4') }
   },
   'a bonus card\'s dialog': async page => {
     await page.goto(`./card/${BONUS.id}`)
@@ -420,28 +420,28 @@ async function noteClearOfItsRuling(page: Page, place: string) {
   }
 }
 
-// A card's page has a bar that stays at its top, with the cross that leaves the card, and a note's
-// box is drawn over everything: over the bar it would take the presses that are meant for the cross.
+// A card's page has a bar that stays at its top, with "Back", which leaves the card, and a note's
+// box is drawn over everything: over the bar it would take the presses that are meant for "Back".
 
-/** How the open box of a note stands to the bar of its card's page, and what a press at the middle of the bar's cross would meet. */
+/** How the open box of a note stands to the bar of its card's page, and what a press at the middle of the bar's "Back" would meet. */
 const byTheBar = (box: Locator) => box.evaluate(el => {
   const bar = document.querySelector('app-card-page-bar').getBoundingClientRect()
-  const cross = document.querySelector('app-card-page-bar button')
-  const middle = cross.getBoundingClientRect()
+  const back = document.querySelector('app-card-page-bar button.back')
+  const middle = back.getBoundingClientRect()
   const met = document.elementFromPoint(middle.left + middle.width / 2, middle.top + middle.height / 2)
   const open = el.matches(':popover-open')
   const a = el.getBoundingClientRect()
   return {
     open,
     overTheBar: open ? Math.max(0, Math.round(bar.bottom - a.top)) : 0,
-    atTheCross: cross.contains(met) ? 'the cross' : el.contains(met) ? 'the note\'s box' : met?.tagName ?? 'nothing',
+    atBack: back.contains(met) ? '"Back"' : el.contains(met) ? 'the note\'s box' : met?.tagName ?? 'nothing',
   }
 })
 
-/** A press at the middle of the cross of the open card's page, which has to leave the card. */
-async function crossLeavesTheCard(page: Page, isMobile: boolean) {
-  const cross = await page.locator('app-card-page-bar button').boundingBox()
-  const middle = [cross.x + cross.width / 2, cross.y + cross.height / 2] as const
+/** A press at the middle of "Back" in the bar of the open card's page, which has to leave the card. */
+async function backLeavesTheCard(page: Page, isMobile: boolean) {
+  const back = await page.locator('app-card-page-bar button.back').boundingBox()
+  const middle = [back.x + back.width / 2, back.y + back.height / 2] as const
   if (isMobile) await page.touchscreen.tap(...middle)
   else await page.mouse.click(...middle)
   await expect(page).not.toHaveURL(/\/card\//)
@@ -470,13 +470,16 @@ const putUnderTheTop = (ruling: Locator, down: number) => ruling.evaluate(async 
   return mark.top >= scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom && mark.bottom <= innerHeight
 }, down)
 
-/** Where a ruling's beginning is put under the window's top: near the bar, and where a box over the ruling would reach up to the bar. */
-const UNDER_THE_TOP = [60, 120, 180, 200, 220, 235, 250, 300]
+/**
+ * Where a ruling's beginning is put under the window's top: near the bar, and where a box over the
+ * ruling would reach up to the bar. The bar of a bird's page is 64px tall.
+ */
+const UNDER_THE_TOP = [72, 132, 192, 212, 232, 247, 262, 312]
 
 /**
  * The note of each translated ruling of a bird's page, opened with the ruling at each of those
  * places and its English text closed and open. The box never begins over the bar's foot, and the
- * cross is what a press at its middle meets. With the last note open, that press leaves the card.
+ * "Back" is what a press at its middle meets. With the last note open, that press leaves the card.
  */
 async function noteKeepsOffTheBar(page: Page, isMobile: boolean) {
   const { all, of } = await originals(page, 'a bird\'s page')
@@ -497,7 +500,7 @@ async function noteKeepsOffTheBar(page: Page, isMobile: boolean) {
         await press(mark)
         await expect(box).toBeVisible()
         expect(await byTheBar(box), `the note of ruling ${at}, its English text ${text}, its beginning ${down}px under the window's top`)
-          .toEqual({ open: true, overTheBar: 0, atTheCross: 'the cross' })
+          .toEqual({ open: true, overTheBar: 0, atBack: '"Back"' })
         looks++
         // Escape, and not a second press on the mark: where the window has room on neither side of
         // a ruling the box stands over the ruling's beginning, and its mark can be under it.
@@ -507,16 +510,16 @@ async function noteKeepsOffTheBar(page: Page, isMobile: boolean) {
     }
   }
   expect(looks, 'notes that were opened under the bar').toBe(await all.count() * 2 * UNDER_THE_TOP.length)
-  // The cross with a note open, which is what leaves the card in one step.
+  // "Back" with a note open, which is what leaves the card in one step.
   const last = of(await all.count() - 1)
-  await putUnderTheTop(last.ruling, 220)
+  await putUnderTheTop(last.ruling, 232)
   await press(last.note.locator('button.mark'))
   await expect(last.note.locator('.box')).toBeVisible()
-  await crossLeavesTheCard(page, isMobile)
+  await backLeavesTheCard(page, isMobile)
 }
 
 /** Where the beginning of a ruling with its English text open is put under the window's top: every 20px from the bar down. */
-const WITH_ITS_ENGLISH_OPEN = Array.from({ length: 13 }, (_, at) => 60 + 20 * at)
+const WITH_ITS_ENGLISH_OPEN = Array.from({ length: 13 }, (_, at) => 72 + 20 * at)
 
 /**
  * The note of each translated ruling of a bird's page, opened with the ruling's English text open
@@ -565,13 +568,13 @@ async function noteLeavesTheButtonItsPress(page: Page, isMobile: boolean) {
 
 /**
  * A note that is open while its page is scrolled: the box goes with its ruling, never over the
- * bar, and closes when its mark goes under the bar. The cross then leaves the card.
+ * bar, and closes when its mark goes under the bar. "Back" then leaves the card.
  */
 async function noteClosesUnderTheBar(page: Page, isMobile: boolean, ruling: Locator) {
   const mark = ruling.locator('app-ruling-note button.mark')
   const box = ruling.locator('app-ruling-note .box')
   await goesOn(page)
-  expect(await putUnderTheTop(ruling, 200), 'the mark is in sight').toBe(true)
+  expect(await putUnderTheTop(ruling, 212), 'the mark is in sight').toBe(true)
   if (isMobile) await mark.tap()
   else await mark.click()
   await expect(box).toBeVisible()
@@ -585,8 +588,8 @@ async function noteClosesUnderTheBar(page: Page, isMobile: boolean, ruling: Loca
       return Math.round(scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom - el.getBoundingClientRect().bottom)
     })
     const at = await byTheBar(box)
-    expect({ overTheBar: at.overTheBar, atTheCross: at.atTheCross }, `after ${step + 1} steps`)
-      .toEqual({ overTheBar: 0, atTheCross: 'the cross' })
+    expect({ overTheBar: at.overTheBar, atBack: at.atBack }, `after ${step + 1} steps`)
+      .toEqual({ overTheBar: 0, atBack: '"Back"' })
     // `under`: by how much the mark's foot is above the bar's. A mark is a finger's size at the most.
     if (under > 0) expect(at.open, 'the box of a mark that has gone under the bar').toBe(false)
     if (under < -44) expect(at.open, 'the box of a mark that is whole under the bar\'s foot').toBe(true)
@@ -595,7 +598,7 @@ async function noteClosesUnderTheBar(page: Page, isMobile: boolean, ruling: Loca
   expect(gone, 'the mark went under the bar').toBe(true)
   await expect(box).toBeHidden()
   await expect(mark).toHaveAttribute('aria-expanded', 'false')
-  await crossLeavesTheCard(page, isMobile)
+  await backLeavesTheCard(page, isMobile)
 }
 
 /**
@@ -784,7 +787,7 @@ test.describe('"English original"', () => {
     await button.click()
     await expect(english).toBeVisible()
     // The ruling at the bar: the window has no room over it, so the box stands under the English text.
-    expect(await putUnderTheTop(ruling, 60), 'the mark is in sight').toBe(true)
+    expect(await putUnderTheTop(ruling, 72), 'the mark is in sight').toBe(true)
     const over = async () => {
       const at = await mark.boundingBox()
       const from = [at.x + at.width / 2, at.y + at.height / 2] as const
@@ -844,13 +847,13 @@ test.describe('"English original"', () => {
     })
   }
 
-  // The sizes at which the box of such a note was measured over the bar of a card's page, and over its cross.
+  // The sizes at which the box of such a note was measured over the bar of a card's page, and over what leaves the card there.
   const UNDER_A_BAR = [[320, 568, true], [360, 740, true], [390, 844, true], [768, 1024, true], [1000, 800, false], [1280, 800, false]] as const
   for (const [width, height, phone] of UNDER_A_BAR) {
     test.describe(`at ${width}x${height}`, () => {
       test.use({ viewport: { width, height } })
 
-      test('a bird\'s page: the open note of a translated ruling keeps off the page\'s bar, and the cross leaves the card with the note open', async ({
+      test('a bird\'s page: the open note of a translated ruling keeps off the page\'s bar, and "Back" leaves the card with the note open', async ({
         page, isMobile,
       }) => {
         test.skip(isMobile !== phone, phone ? 'a finger\'s window' : 'a mouse\'s window')

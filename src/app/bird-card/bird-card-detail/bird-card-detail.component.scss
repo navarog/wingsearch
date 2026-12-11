@@ -166,21 +166,41 @@ $measure: 540px;
 // when the credit came, and the part about the bird under it moved down. A hummingbird card's
 // credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
 // longest credits to these numbers; a credit that outgrows one fails there.
+//
+// Every part has its row by name. The plate's column reaches over the rows of the first column
+// and one more, which takes what the plate is taller than they are: so the way to propose a page
+// and the fan art are as tall as what they hold and stand where they stand without a plate, and
+// a plate's place that is given up (its credits could not be had) moves neither.
 @media (min-width: 860px) {
     .with-plate .bird-box {
         grid-template-columns: minmax(0, 1fr) 320px;
+        grid-template-rows: auto auto auto minmax(0, 1fr) auto;
         column-gap: var(--ws-s6);
     }
 
     .with-plate .bird-box > .box-title {
         grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .with-plate .bird-box ::ng-deep .propose {
+        grid-row: 2;
+    }
+
+    .with-plate .bird-box > .fan-art-part {
+        grid-column: 1;
+        grid-row: 3;
     }
 
     .with-plate .bird-box > .hero {
         grid-column: 2;
-        grid-row: 2 / span 2;
+        grid-row: 2 / 5;
         max-width: none;
         margin: 0;
+    }
+
+    .with-plate .bird-box > .bird-side {
+        grid-row: 5;
     }
 
     .with-plate .bird-box > .hero {

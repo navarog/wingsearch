@@ -128,6 +128,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private givingUp: ReturnType<typeof setTimeout> | null = null
   // What had the keyboard focus when the sheet was hidden for the next card. See `keepFocus()`.
   private focusKept: HTMLElement | null = null
+  /** The container a button of the pair asked for while the page was held back: it is gone to once the page is shown. */
+  private wished: PagePart | null = null
   private heading: Element | null = null
   private headingWatcher: IntersectionObserver | null = null
   private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
@@ -190,6 +192,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     asked = true
     this.content?.nativeElement.scroll(0, 0)
     this.at.set(null)
+    this.wished = null
     this.holdUntilWhole(again)
   }
 
@@ -259,9 +262,14 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     clearTimeout(this.givingUp)
     this.givingUp = null
     this.arriving.set(false)
+    const wished = this.wished
+    this.wished = null
     const kept = this.focusKept
     this.focusKept = null
-    if (!kept)
+    // A container that was asked for while nothing of it was shown: what is not shown cannot take the focus.
+    if (wished)
+      afterNextRender(() => this.jump(wished), { injector: this.injector })
+    if (!kept || wished)
       return
     // Once the page is drawn again: what is not shown cannot take the focus. And only if the focus is
     // where it was put, so that it is not taken from wherever the visitor has moved it since.
@@ -347,6 +355,12 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    * keyboard goes on from there. Nothing of the page is hidden for it.
    */
   jump(to: PagePart) {
+    // While the page is held back its containers are not shown, and what is not shown takes no focus:
+    // the wish is kept until the page is shown.
+    if (this.arriving()) {
+      this.wished = to
+      return
+    }
     const page = this.content?.nativeElement
     const box = page?.querySelector<HTMLElement>(to === 'bird' ? '.bird-box' : '.card-box')
     if (!box)

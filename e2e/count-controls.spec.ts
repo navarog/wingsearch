@@ -420,7 +420,7 @@ test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after
 
 // The bar of a bird's page has a pair of buttons, "Card" and "Bird", under one name. Each is pressed
 // after a load of its own: the pair's name, and after it which of the two it was.
-test('each button of the pair in the bar of a bird\'s page says the pair\'s name after a load of its own, and which of the two it was', async ({ browser, baseURL }) => {
+test('each button of the pair "Card" and "Bird" says the pair\'s name after a load of its own, and which of the two it was', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL)
   const { page } = told
   const PAIR = 'card-page-jump'

@@ -147,7 +147,7 @@ export class BonusCardDetailComponent implements OnInit, AfterViewChecked, OnDes
    */
   private own: BonusCard | null = null
 
-  /** The texts the open note names, which are tinted while it is open (`data-names` on the card's wrapper). */
+  /** The texts the open note names, which are tinted while it is open (`data-names` on the page's sheet). */
   readonly names = signal('')
 
   /** The card the note on its texts is about: the language's own, whatever the dialog shows. */

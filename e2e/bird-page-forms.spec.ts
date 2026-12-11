@@ -60,8 +60,8 @@ const corrects = (card: Card) => address('bird-page-correction.yml', 'Bird page 
 // ---- the page ----
 
 const sheet = (page: Page) => page.locator('.card-page .sheet')
-const block = (page: Page) => page.locator('.card-page .sheet > app-propose-page')
-const side = (page: Page) => page.locator('.card-page .sheet > app-bird-side')
+const block = (page: Page) => page.locator('.card-page .sheet app-propose-page')
+const side = (page: Page) => page.locator('.card-page .sheet app-bird-side')
 const line = (page: Page) => side(page).locator('> app-correct-page')
 
 /** A visitor who has answered the cookie question, with whatever else they have stored. */
@@ -100,17 +100,23 @@ const places = (page: Page) => page.evaluate(() => {
     const { left, top, right, bottom, width, height } = el.getBoundingClientRect()
     return { left, top, right, bottom, width, height }
   }
-  const one = (selector: string) => box(paper.querySelector(selector))
-  const pad = parseFloat(getComputedStyle(paper).paddingLeft)
-  const part = paper.querySelector(':scope > app-bird-side')
+  // What the page has of the bird stands in its container "Bird", the sheet's last: inside that
+  // container's edge and the room it keeps at its sides.
+  const bird = paper.querySelector(':scope > .bird-box')
+  const one = (selector: string) => box(bird.querySelector(selector))
+  const pad = parseFloat(getComputedStyle(bird).paddingLeft) + parseFloat(getComputedStyle(bird).borderLeftWidth)
+  const part = bird.querySelector(':scope > app-bird-side')
+  // The head and the two containers, and then what the container "Bird" holds.
+  const all = Array.from(paper.querySelectorAll(':scope > *, :scope > .bird-box > *'))
   return {
     page: [scroller.scrollWidth, scroller.clientWidth], window: [document.documentElement.scrollWidth, innerWidth],
-    inside: { left: paper.getBoundingClientRect().left + pad, right: paper.getBoundingClientRect().right - pad },
-    parts: Array.from(paper.children).map(el => el.localName.startsWith('app-') ? el.localName : el.classList[0]),
+    inside: { left: bird.getBoundingClientRect().left + pad, right: bird.getBoundingClientRect().right - pad },
+    parts: all.map(el => el.localName.startsWith('app-') ? el.localName : el.classList[0]),
     fanArt: one(':scope > app-fan-art'), block: one(':scope > app-propose-page .propose'), blockLink: one(':scope > app-propose-page a'),
-    // The last part of the sheet before the block that has a box of its own.
-    above: box(Array.from(paper.children).filter(el => el.compareDocumentPosition(paper.querySelector(':scope > app-propose-page') ?? el)
+    // The last thing before the block that has a box of its own: the heading of the container the block stands in.
+    above: box(Array.from(bird.children).filter(el => el.compareDocumentPosition(bird.querySelector(':scope > app-propose-page') ?? el)
       & Node.DOCUMENT_POSITION_FOLLOWING && el.getBoundingClientRect().height > 0).at(-1) ?? null),
+    card: box(paper.querySelector(':scope > .card-box')),
     plate: one(':scope > app-page-plate'), main: one(':scope > app-bird-side > main.bird'), sources: one(':scope > app-bird-side #sources'),
     line: one(':scope > app-bird-side > app-correct-page'), lineLink: one(':scope > app-bird-side > app-correct-page a'),
     partEnds: part ? Array.from(part.children).filter(el => !el.matches('[popover]')).map(el => el.localName) : [],
@@ -151,14 +157,16 @@ for (const [what, card] of WITHOUT) {
       await expect(side(page)).toHaveCount(0)
 
       const at = await places(page)
-      // After what the card says and before the fan art, which the plate follows where the page has one.
+      // After what the card says, first in the container "Bird" under its heading, and before the fan art,
+      // which the plate follows where the page has one.
       const here = at.parts.indexOf('app-propose-page')
-      expect(here).toBeGreaterThanOrEqual(2)
+      expect(at.parts.slice(0, here)).toEqual(['app-card-page-head', 'box', 'box', 'box-title'])
       expect(at.parts.slice(here + 1)).toEqual(card.id in PLATES ? ['app-fan-art', 'app-page-plate'] : ['app-fan-art'])
+      expect(at.block.top, 'under the container of what the card says').toBeGreaterThanOrEqual(at.card.bottom - 0.5)
       expect(at.block.top).toBeGreaterThanOrEqual(at.above.bottom - 0.5)
       expect(at.fanArt.top).toBeGreaterThanOrEqual(at.block.bottom - 0.5)
       // On no part of the page, inside the sheet's margins, and the page does not scroll sideways.
-      // The plate is beside what the card says from 1200px and under the fan art below that: never on the block.
+      // The plate is beside the block and the fan art from 860px and under the fan art below that: never on the block.
       const clear = !at.plate || at.plate.top >= at.block.bottom - 0.5 || at.plate.bottom <= at.block.top + 0.5
         || at.plate.left >= at.block.right - 0.5 || at.plate.right <= at.block.left + 0.5
       expect(clear, 'the plate is clear of the block').toBe(true)

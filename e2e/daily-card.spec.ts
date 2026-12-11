@@ -46,7 +46,7 @@ async function expectOneBack(page: Page) {
   const bar = cardPage(page).locator('app-card-page-bar')
   const wide = page.viewportSize().width >= 860
   await expect(bar.getByRole('button')).toHaveText(['Back', 'Card', 'Bird'])
-  await expect(bar.locator('button, a, [role="button"], [tabindex]')).toHaveCount(wide ? 4 : 3)
+  await expect(bar.locator(':is(button, a, [role="button"], [tabindex]):visible')).toHaveCount(wide ? 4 : 3)
   await expect(bar.getByRole('link')).toHaveCount(wide ? 1 : 0)
   await expect(bar).not.toContainText('Birdle')
   await expect(bar).not.toContainText('All cards')

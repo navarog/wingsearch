@@ -903,6 +903,7 @@ test('the families of this file and of count-controls.spec.ts are the families o
     'language-shown',
   ]
   // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no bird of the build has one yet.
-  expect(sorted([...here, 'bird-map-switched'])).toEqual(sorted(FAMILIES))
+  // So is the pair in the bar of a bird's page, each of whose two buttons is pressed there after a load of its own.
+  expect(sorted([...here, 'bird-map-switched', 'card-page-jump'])).toEqual(sorted(FAMILIES))
   expect(ANATOMIST).toBe(BONUS[0].id)
 })

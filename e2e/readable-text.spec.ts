@@ -214,23 +214,23 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   expect(faint(texts)).toEqual([])
 })
 
-test("a bird's page: its power in words under the fold, the headings of its rulings, and the credit under its plate", async ({
+test("a bird's page: its power in words, the headings of its rulings, and the credit under its plate", async ({
   page, baseURL,
 }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   // Osprey: a brown power, rulings it shares with other birds, each under a heading, and a historical
   // plate, which the page shows with its credit under it whatever is chosen as "Bird display".
   await page.goto('card/182')
-  await expect(page.locator('.card-page details.fold summary')).toBeVisible()
+  await expect(page.locator('.card-page .in-words > h3')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
   await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
-  // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
+  // On a phone the related rulings are folded away; a visitor opens them.
   await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
-  await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
+  await expect(page.locator('.card-page .tiles > .power')).toBeVisible()
   await settled(page)
 
   const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
-  // Beside the drawn card the power stands once, in words: the last row under the fold, the words of
+  // Beside the drawn card the power stands once, in words: the last tile of the card in words, the words of
   // its kind and then its text. The row is on the tiles' paper whatever the kind of the power, so it
   // is read like any other text of the page and no band is under it.
   const power = at(texts, 'app-card-tiles').filter(text => /strong\.kind|span\.power-text/.test(text.where))
@@ -242,7 +242,7 @@ test("a bird's page: its power in words under the fold, the headings of its ruli
   expect(Math.min(...power.map(text => text.ratio)), 'the row on its paper').toBeGreaterThanOrEqual(4.5)
   expect(texts.filter(text => !text.face && text.ground === null), 'nothing of the page beside the cards is on a picture').toEqual([])
 
-  const headings = at(texts, 'div.ruling h3')
+  const headings = at(texts, 'div.ruling h4')
   expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
   expect(at(texts, 'app-species-links').length, 'the species links').toBeGreaterThanOrEqual(3)
   // The credit under the plate: who made it, where the scan is from, why it may be shown, the note
@@ -259,7 +259,7 @@ test("a bird's page: its power in words under the fold, the headings of its ruli
   expect([...new Set(soft.map(text => text.color))], 'one soft brown').toHaveLength(1)
 })
 
-// The line about the beak of a bird's Fan Art Pack card stands under the fold on the birds whose
+// The line about the beak of a bird's Fan Art Pack card stands under the card's tiles on the birds whose
 // pack card faces another way, which the Osprey's does not. Its stylesheet writes the page's ink
 // and the page's soft brown again: the line is read here, and its two colours are the page's.
 test("a bird whose Fan Art Pack card faces another way: the line about that beak", async ({ page, baseURL }) => {

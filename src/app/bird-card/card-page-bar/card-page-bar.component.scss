@@ -63,11 +63,15 @@
 // A control's box has a least width in its own letters' size, which a short word is inside in the
 // site's face and in a font of the device, plain and bold: so nothing in the bar moves when the
 // face arrives or when a button of the pair is marked.
+//
+// The line is taller than the letters of either face. A word stands in the middle of its line, so
+// a face with taller letters begins higher: with a line as tall as the letters' size a word stood
+// 3px higher when the site's face arrived, which a browser counts as a move, and with this line 2px.
 button {
     font-family: var(--ws-f-text);
     font-size: var(--ws-t-small);
     font-weight: 600;
-    line-height: 1;
+    line-height: 1.6;
     color: var(--ws-on-band);
     cursor: pointer;
     @include ring;

@@ -117,7 +117,9 @@ const places = (page: Page) => page.evaluate(() => {
     return [box.left - within.left, box.top - within.top + scroller.scrollTop, box.width, box.height].map(n => Math.round(n * 10) / 10)
   }
   const named = (element: Element) => element.id || element.localName + (element.className ? '.' + String(element.className).split(' ').join('.') : '')
-  const parts = Array.from(document.querySelectorAll('.card-page .sheet > *, app-bird-side main > *, app-bird-side main > .sx-grid > *'))
+  // The page's head and its two containers, what each container holds, and the sections of the part about the bird.
+  const parts = Array.from(document.querySelectorAll(
+    '.card-page .sheet > *, .card-page .sheet > .box > *, app-bird-side main > *, app-bird-side main > .sx-grid > *'))
     .filter(element => !element.matches('app-bird-side'))
   return Object.fromEntries(parts.map(element => [named(element), place(element)]))
 })
@@ -242,8 +244,10 @@ for (const bird of BOTH) {
     expect(Object.keys(after)).toEqual(order)
     const change = (name: string) => after[name].map((n, k) => Math.round(n - above[name][k])).join(' ')
     const taller = Math.round(after['range'][3] - above['range'][3])
-    // Above it only what holds the section changed, the grid of the part's sections, and only in its height.
-    expect(order.slice(0, range).filter(name => change(name) !== '0 0 0 0').map(name => `${name}: ${change(name)}`)).toEqual(taller ? [`div.sx-grid: 0 0 0 ${taller}`] : [])
+    // Above it only what holds the section changed, the page's container "Bird" and the grid of the part's sections,
+    // and only in its height.
+    expect(order.slice(0, range).filter(name => change(name) !== '0 0 0 0').map(name => `${name}: ${change(name)}`))
+      .toEqual(taller ? [`page-bird: 0 0 0 ${taller}`, `div.sx-grid: 0 0 0 ${taller}`] : [])
     expect(change('range')).toBe(`0 0 0 ${taller}`)
     expect(order.slice(range + 1).filter(name => change(name) !== `0 ${taller} 0 0`).map(name => `${name}: ${change(name)}`), 'what stands under the Range section').toEqual([])
     expect(order.slice(range + 1).length, 'parts under the Range section').toBeGreaterThan(2)
@@ -301,8 +305,8 @@ test('the range view in the frame is the markup of the bird’s own file, and th
 
 // ---- the arrows ----
 
-// The sheet's margin is not one number: it is narrower between 761 and 1199px, and up to 1423px on a page that
-// has a plate, which is every page of a bird with one. So a bird with a plate and one without, at four widths.
+// The room at the frame's sides is the room the page's container "Bird" keeps inside its edge. A page with a plate
+// has a column for it beside the fan art from 860px, above the part. So a bird with a plate and one without, at four widths.
 const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
 const WITH_ARROWS = [BOTH.find(bird => bird.id in PLATES), BOTH.find(bird => !(bird.id in PLATES))]
 for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either side of the frame, in the sheet’s margin, and both go round the two views (${bird.name}, ${
@@ -609,7 +613,7 @@ test('a bird without the part “The bird” ends with the map of sightings alon
   await toFrame(page)
 
   // Last on the sheet, where the part about the bird stands on the pages that have it.
-  expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
+  expect(await page.locator('.card-page .sheet > .bird-box:last-child').evaluate(box => box.lastElementChild.localName)).toBe('app-bird-side')
   expect(await side(page).evaluate(part => Array.from(part.querySelectorAll('main, main > *, main > section > *')).map(e => e.localName + '.' + e.className)))
     .toEqual(['main.bird sx', 'section.part sx-part sx-seen first', 'h2.', 'div.map-frame mf-alone'])
   await expect(side(page).getByRole('heading', { level: 2 })).toHaveText('Sightings')
@@ -905,17 +909,19 @@ test('the part waits for the map of sightings, so the frame is there when the pa
   await expect(frame(page)).toBeAttached()
   expect(await state(page)).toEqual(SEEN_ON(bird))
   const after = await places(page)
-  // Under 1200px a plate stands above the part, and the page holds the room of the plate's credit under it once
-  // the part is there (see `e2e/bird-side.spec.ts`): the plate with its credit may end later, and nothing else.
-  const narrow = page.viewportSize().width < 1200
+  // Under 860px a plate stands above the part, and the page holds the room of the plate's credit under it once
+  // the part is there (see `e2e/bird-side.spec.ts`): the plate with its credit may end later, and so may the
+  // page's container "Bird", which the part is the last thing of, and nothing else.
+  const narrow = page.viewportSize().width < 860
   const elsewhere = Object.keys(before).filter(name => {
     const [was, is] = [before[name], after[name]]
     if (!is) return true
+    if (name === 'page-bird') return was.slice(0, 3).join() !== is.slice(0, 3).join() || is[3] < was[3]
     if (narrow && name.startsWith('app-page-plate')) return was.slice(0, 3).join() !== is.slice(0, 3).join() || is[3] < was[3]
     return was.join() !== is.join()
   })
   expect(elsewhere, 'what was drawn and is at another place').toEqual([])
-  expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
+  expect(await page.locator('.card-page .sheet > .bird-box:last-child').evaluate(box => box.lastElementChild.localName)).toBe('app-bird-side')
 })
 
 test('a map of sightings that has not come after the page’s three seconds is not waited for: the page is today’s, and stays so', async ({
@@ -1162,7 +1168,8 @@ test('on a device that asks for a dark page the frame and both its views are as 
   const colours = () => frame(page).evaluate(the => {
     const SET = ['color', 'backgroundColor', 'borderTopColor', 'fill', 'stroke', 'boxShadow'] as const
     const drawn = [the, ...Array.from(the.querySelectorAll<HTMLElement>('*'))].filter(e => e.checkVisibility() && !e.closest('g.rm-b > g'))
-    const sheet = getComputedStyle(document.querySelector('.card-page .sheet')).backgroundColor
+    // The page's paper under the part: the container "Bird".
+    const sheet = getComputedStyle(document.querySelector('.card-page .sheet > .bird-box')).backgroundColor
     const sea = getComputedStyle(the.querySelector('.mf-view.on svg.rangemap')).backgroundColor
     const coast = getComputedStyle(the.querySelector('.mf-view.on svg.rangemap .coast path')).fill
     return { sheet, sea, coast, all: drawn.map(e => `${e.localName}.${e.getAttribute('class')}: ${SET.map(property => getComputedStyle(e)[property]).join(' | ')}`) }

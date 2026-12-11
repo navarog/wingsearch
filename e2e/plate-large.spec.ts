@@ -340,7 +340,7 @@ for (const [width, height, dpr] of [[1280, 800, 2], [1000, 800, 1.5], [1440, 900
           for (const path of is.line.slice(1))
             expect(is.boxes[path][1] - was.boxes[path][1], `card ${id}: ${path} is lower by the line`).toBeCloseTo(line[3] + 2, 1)
           // Where the plate has a column of its own the credit's room was held, and its box is the box it was.
-          if (width >= 1200) {
+          if (width >= 860) {
             const caption = is.around[0]
             expect(is.boxes[caption], `card ${id}: the credit's box in its column`).toEqual(was.boxes[caption])
             for (const path of is.around.slice(1))
@@ -965,7 +965,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // nothing under the column moves when the credit arrives. A credit with the line about an upscaled
 // picture is one line longer on the screens that show it, and has to fit that room too: every
 // upscaled plate in English, and in every other language the three whose English credit is tallest,
-// in each of the plate's two columns.
+// in the plate's column, at the least window that has it and at a wide one.
 //
 // Which plates a language opens is found by the English pass, so a language cannot be a test of its
 // own: a test is the English pass and then some of the languages, four at the most, so that a language
@@ -975,7 +975,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // each next one inside the open page, the way Back and Forward go on to it, and the other column in
 // the same page with the window made the other size (open-page.ts says why those are the same looks
 // as a load for each).
-const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
+const COLUMNS = [[860, 800, 320], [1424, 900, 320]]
 const OTHER_LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
 const LANGUAGES_A_TEST = 4
 test.describe('a window with two device pixels to a CSS pixel', () => {
@@ -984,7 +984,7 @@ test.describe('a window with two device pixels to a CSS pixel', () => {
   for (let first = 0; first < OTHER_LANGUAGES.length; first += LANGUAGES_A_TEST) {
     const languages = OTHER_LANGUAGES.slice(first, first + LANGUAGES_A_TEST)
     const enough = 'the room held for a credit is enough for the credits that say "Upscaled for Wingsearch"'
-    test(`${enough}, in a column 270px and 320px wide (English, then ${languages.join(', ')})`, async ({
+    test(`${enough}, in the plate's column at 860px and at 1424px of window (English, then ${languages.join(', ')})`, async ({
       page, context, baseURL, isMobile,
     }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
@@ -1019,7 +1019,7 @@ test.describe('a window with two device pixels to a CSS pixel', () => {
         expect(at.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
         expect(at.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
         if (at.taken > at.held + 0.5 || at.lines > at.held + 0.5)
-          found.push(`card ${id} in ${language}, in a column ${column}px wide: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
+          found.push(`card ${id} in ${language}, in a window ${COLUMNS[window][0]}px wide: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
         return at.lines
       }
       const otherWindow = async () => {

@@ -180,7 +180,7 @@ test('in German a bonus card of the Asia expansion marks the English points line
   await expect(card.locator('.title')).toHaveText('Bewahrer gefährdeter Arten')
   for (const line of await card.locator('.condition').all()) await own(line, await text(line))
   const rulings = page.locator('.card-detail-panel .rulings')
-  await english(rulings.locator('h2'), 'the heading, which the language lacks')
+  await english(rulings.locator('h3'), 'the heading, which the language lacks')
   const source = rulings.locator('.ruling > .marks > a').first()
   await expect(source).toHaveAttribute('aria-label', /^Ruling source: \S/)
   await english(source, 'the name of the source')

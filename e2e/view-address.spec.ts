@@ -876,12 +876,12 @@ test.describe('what Analytics is told', () => {
     await leave(told)
   })
 
-  // What a card's page has and its dialog had not: the cross of its bar, which is a step back in
-  // the history, the card's name coming into the bar, the keys that scroll it, the two folds of a
-  // phone, the row of bonus cards, a click beside the sheet. None of it is an event, none of it is
+  // What a card's page has and its dialog had not: "Back" in its bar, which is a step back in
+  // the history, the pair of its bar, the card's name coming into the bar, the keys that scroll it,
+  // the fold of a phone, the row of bonus cards, a click beside the sheet. None of it is an event, none of it is
   // heard as a change of the address, and a card's own address is reported without the view after
   // it, as before.
-  test('of a card\'s page is nothing more: its cross, its folds, its row of bonus cards and the keys that scroll it send no event', async ({
+  test('of a card\'s page is nothing more: "Back", the pair, its fold, its row of bonus cards and the keys that scroll it send no event', async ({
     browser, baseURL,
   }) => {
     const told = await visitor(browser, baseURL, 'granted')
@@ -902,11 +902,14 @@ test.describe('what Analytics is told', () => {
     await expect(cardPage.locator('.bar-name')).toBeVisible()
     await told.page.keyboard.press('Home')
     await expect(cardPage.locator('.bar-name')).toBeHidden()
-    // The folds: the one over what the card says, and where the page has it (a phone) the one over
-    // the related rulings.
-    await cardPage.locator('details.fold summary').click()
-    await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
-    await expect(cardPage.locator('.fold .power')).toBeVisible()
+    // The pair of the bar, which leads to the page's two containers, the card in words, which stands
+    // open, and where the page has it (a phone) the fold over the related rulings.
+    await cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Bird', exact: true }).click()
+    await expect(cardPage.locator('#page-bird')).toBeFocused()
+    await cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Card', exact: true }).click()
+    await expect(cardPage.locator('#page-card')).toBeFocused()
+    await expect(cardPage.locator('.in-words .tile').first()).toBeVisible()
+    await expect(cardPage.locator('.in-words .power')).toBeVisible()
     const related = cardPage.locator('details.related summary')
     if (await related.count()) {
       await related.click()
@@ -925,7 +928,7 @@ test.describe('what Analytics is told', () => {
     await tile.click()
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
     const paper = await cardPage.locator('.sheet').boundingBox()
-    if (paper.x > 40) await told.page.mouse.click(paper.x / 2, 400)
+    if (paper.x > 20) await told.page.mouse.click(paper.x / 2, 400)
     else await cross.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
@@ -972,7 +975,7 @@ test.describe('what Analytics is told', () => {
     const questionBox = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
     const found = (page: Page) => finder(page).locator('.finder-results > .ruling')
     const cardDialog = (page: Page) => page.locator('mat-dialog-container')
-    // The cross in the bar of a card's page, which is named "Close".
+    // "Back" in the bar of a card's page.
     const closeCard = (page: Page) => cardDialog(page).getByRole('button', { name: 'Back', exact: true }).click()
     const asks = (question: string) => `ask=${encodeURIComponent(question)}`
 

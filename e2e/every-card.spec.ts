@@ -516,8 +516,8 @@ test.describe('the cards with the longest strings, in each other language', () =
 })
 
 // The two sizes above are not the only ones a page is read at. A tile is a quarter of its row
-// whatever the width, the two columns are at their narrowest just above a phone's width, and a
-// phone may be 320px wide. The cards opened are the ones with the most to fit: the widest food
+// whatever the width, the page's containers are at their narrowest in a window of a phone's width or just
+// above it, the card stands beside what it says from 860px, and a phone may be 320px wide. The cards opened are the ones with the most to fit: the widest food
 // cost, three habitats, the longest wingspan, the most continents, the longest name and the longest
 // word in a name, the most rulings, the longest power and the longest appendix entry.
 test.describe('the cards with the widest values, at the widths where a page has least room', () => {
@@ -539,7 +539,7 @@ test.describe('the cards with the widest values, at the widths where a page has 
   ]) picks.set(Number(card.id), named(card))
   const cards = [...picks.values()]
 
-  for (const [width, height] of [[320, 640], [360, 740], [761, 800], [900, 800], [1024, 768], [1199, 800], [1200, 800], [1920, 1080]]) {
+  for (const [width, height] of [[320, 640], [360, 740], [761, 800], [859, 800], [860, 800], [900, 800], [1024, 768], [1920, 1080]]) {
     test(`${width}px wide: ${cards.map(card => card.name).join(', ')}`, async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
       await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
@@ -583,8 +583,7 @@ test.describe('with the silhouettes chosen, the page of every card that has a pl
 
 // The plates with the longest credits at the other widths, for a visitor who has chosen nothing,
 // whose card on the page is painted with the plate as well: a phone 320px wide, the widths around
-// 1200px where the plate gets a column of its own, and around 1424px where that column is at its
-// widest.
+// 860px where the plate gets a column of its own, and wider windows.
 test.describe('the plates with the longest credits, at more widths', () => {
   test.beforeEach(async ({ context, baseURL }) => {
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
@@ -595,7 +594,7 @@ test.describe('the plates with the longest credits, at more widths', () => {
   // the second of them the longest of a bird's page,
   // and a bird's and a hummingbird's whose scan is under a licence that asks for credit.
   const LONGEST = [497, 593, 95, 110, 692, 2002, 2, 140, 269, 2017].map(id => WITH_PLATE.find(card => card.id === id))
-  const WIDTHS = [[320, 640], [360, 740], [761, 800], [1024, 768], [1199, 800], [1200, 800], [1423, 800], [1424, 900], [1920, 1080]]
+  const WIDTHS = [[320, 640], [360, 740], [761, 800], [859, 800], [860, 800], [1024, 768], [1280, 800], [1424, 900], [1920, 1080]]
   for (const [width, height] of WIDTHS) {
     test(`${width}px wide: the plates with the longest credits`, async ({ page, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')

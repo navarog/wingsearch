@@ -26,6 +26,9 @@ describe('CardPageHeadComponent', () => {
     return fixture.nativeElement
   }
   const said = (part: Element) => part.textContent.replace(/\s+/g, ' ').trim()
+  // The line over the name: the kind of card, and the set's name after the set's mark. The two are
+  // parts of one line that the stylesheet sets apart, so each is read by itself.
+  const line = (el: HTMLElement) => [said(el.querySelector('.kind > span')), said(el.querySelector('.kind > .of'))]
   const lines = (el: HTMLElement) => Array.from(el.children).map(part => `${part.tagName.toLowerCase()}.${part.className}`)
   const marks = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLImageElement>('.kind img'))
     .map(mark => [mark.getAttribute('src'), mark.getAttribute('alt')])
@@ -42,7 +45,8 @@ describe('CardPageHeadComponent', () => {
     const el = head(byName('Acorn Woodpecker'))
 
     expect(lines(el)).toEqual(['p.kind', 'h1.name', 'p.scientific'])
-    expect(said(el.querySelector('.kind'))).toBe('Bird card Base game')
+    expect(line(el)).toEqual(['Bird card', 'Base game'])
+    expect(Array.from(el.querySelector('.kind').children).map(part => part.className)).toEqual(['', 'of'])
     // The mark is the expansion's own file, and says nothing that the name after it does not say.
     expect(marks(el)).toEqual([['assets/icons/png/expansion-indicators/core.webp', '']])
     expect(said(el.querySelector('h1'))).toBe('Acorn Woodpecker')
@@ -63,7 +67,7 @@ describe('CardPageHeadComponent', () => {
   it('names a promo pack by the mark all the packs share, which is named, the pack\'s own mark and the pack\'s name', () => {
     const el = head(byName('Dartford Warbler'))
 
-    expect(said(el.querySelector('.kind'))).toBe('Bird card British Birds')
+    expect(line(el)).toEqual(['Bird card', 'British Birds'])
     expect(marks(el)).toEqual([
       ['assets/icons/png/expansion-indicators/promopack.webp', 'Fan-Designed Bird Packs'],
       ['assets/icons/png/expansion-indicators/promo_uk.webp', ''],
@@ -77,16 +81,16 @@ describe('CardPageHeadComponent', () => {
     expect(lines(el)).toEqual(['p.kind', 'h1.name', 'p.scientific', 'p.native'])
     expect(said(el.querySelector('.scientific'))).toBe(robin['Scientific name'])
     expect(said(el.querySelector('.native'))).toBe('Karure')
-    expect(said(el.querySelector('.kind'))).toBe('Bird card Birds of New Zealand')
+    expect(line(el)).toEqual(['Bird card', 'Birds of New Zealand'])
   })
 
   it('says a hummingbird card\'s kind and a bonus card\'s, and of a bonus card no name of a bird', () => {
     const woodstar = head(byName('Amethyst Woodstar'))
-    expect(said(woodstar.querySelector('.kind'))).toBe('Hummingbird card Americas expansion')
+    expect(line(woodstar)).toEqual(['Hummingbird card', 'Americas expansion'])
     expect(lines(woodstar)).toEqual(['p.kind', 'h1.name', 'p.scientific'])
 
     const anatomist = head(bonuses.find(card => card['Bonus card'] === 'Anatomist'), 'bonus-dialog-title')
-    expect(said(anatomist.querySelector('.kind'))).toBe('Bonus card Base game')
+    expect(line(anatomist)).toEqual(['Bonus card', 'Base game'])
     expect(marks(anatomist)).toEqual([['assets/icons/png/expansion-indicators/core.webp', '']])
     expect(said(anatomist.querySelector('h1'))).toBe('Anatomist')
     expect(lines(anatomist)).toEqual(['p.kind', 'h1.name'])
@@ -115,12 +119,12 @@ describe('CardPageHeadComponent', () => {
 
     store.setState(app({ 'Base game': { Translated: 'Grundspiel' } }, 'de'))
     fixture.detectChanges()
-    expect(said(el.querySelector('.kind'))).toBe('Bird card Grundspiel')
+    expect(line(el)).toEqual(['Bird card', 'Grundspiel'])
     expect([mark(kind), mark(set)]).toEqual([['en', 'ltr'], [null, null]])
 
     store.setState(app({ 'Base game': { Translated: 'Grundspiel' }, 'Bird card': { Translated: 'Vogelkarte' } }, 'de'))
     fixture.detectChanges()
-    expect(said(el.querySelector('.kind'))).toBe('Vogelkarte Grundspiel')
+    expect(line(el)).toEqual(['Vogelkarte', 'Grundspiel'])
     expect([mark(kind), mark(set)]).toEqual([[null, null], [null, null]])
   })
 

@@ -3294,8 +3294,8 @@ Things that hold this together:
   and what a person sees for the moment before the bundle runs (~300 ms locally);
   after boot the page is exactly the home page with the card open over it,
   as before:
-  a bird's or a hummingbird's page,
-  or a bonus card's dialog.
+  a bird's,
+  a hummingbird's or a bonus card's page.
   The summary is styled by `.card-summary` in `styles.scss`.
 - **It is a copy of the shell, not a prerender.**
   Nothing runs the app on a server, so nothing in the app has to be server-safe.
@@ -5671,7 +5671,7 @@ not a routed component.
 A dialog is open exactly while the address names its card: it does not close itself, and what a visitor closes it with is a step back to where the card was opened from (see "Leaving a card").
 A card opened from the daily puzzle is not one of these dialogs: the puzzle opens it over itself, at the puzzle's address (see "The daily puzzle").
 A link in such a card to another card leaves the puzzle for that card's address, and that card, when it is left, leads back to the puzzle with the first card open over it.
-A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
+A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens `BonusCardDetailComponent` in the same way, as a page (see "The look of a card's page").
 A card of the same kind as the open one goes to the open dialog's `showCard()`,
 which replaces `data`,
 scrolls the dialog back to the top (the dialog's content scrolls, not the card) and marks the OnPush view for a check:
@@ -5694,8 +5694,7 @@ The dialogs open with `autoFocus: 'dialog'` (focus on the container,
 so nothing shows a ring after a mouse click,
 and MatDialog's `restoreFocus` takes it back to the tile) and `ariaLabelledBy` a heading of each detail template,
 which follows `showCard()`:
-visually hidden in the bonus card's dialog,
-the page's own `h1` on a bird's page (hidden there on a phone, where the card carries the name).
+the page's own `h1`, in the head of every card's page.
 `aria-modal` is left at MatDialog's `false` on purpose: MatDialog already sets `aria-hidden` on everything outside the dialog.
 The rulings' icon-only source links are named "Ruling source: BoardGameGeek":
 the words are a row of the `Other` sheet (`appLabel="Ruling source: {source}"`) and the site's name comes from `RulingSourcePipe`;
@@ -5703,19 +5702,14 @@ a site added to `rulings.tsv` needs an entry there,
 and `ruling-source.pipe.spec.ts` fails until it has one.
 `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
 
-The bonus card's dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card,
-the carousel and the close button turn it back on individually.
-That is what lets a click anywhere else in the panel reach the backdrop and navigate back,
-and it is the constraint on anything added to that dialog:
-a full-width wrapper that takes pointer events would silently stop the click-outside-to-close.
-A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it leaves the card itself on a click on its own background ("A bird's page").
-Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`,
-which is what puts the close button in a corner of the viewport rather than on the card's own corner.
+A card's page covers the whole pane.
+The pane lets clicks through (`.card-detail-panel` is `pointer-events: none`) and the page's scroller takes them back, so the page leaves the card itself on a click on its own background, the ground beside the sheet ("A bird's page").
+A bonus card's page does the same: it has no layout of its own in `styles.scss` any more, and no button in a corner.
 
 ### Leaving a card
 
-A card's page has one control in its bar, the cross at the right end, and a bonus card's dialog has its cross in the corner.
-**The cross,
+A card's page has one control for leaving it, the word "Back" in its bar, on every kind of card (see "The look of a card's page").
+**"Back",
 Escape,
 a click beside the card and the browser's Back all lead to where the visitor came from**:
 the list as it was (its search, its filters, its place, the tile with the focus),
@@ -5727,20 +5721,19 @@ or the card before this one.
 - **A card closes when the address leaves it, and in no other way.**
   `DisplayComponent` opens a card's dialog with `disableClose` and closes it with `closeAll()` when the address stops naming a card.
   What a visitor closes a card with asks `WayBackService.leave()` instead:
-  the cross of the page's bar and a click beside the sheet (`BirdCardDetailComponent.leave()`),
-  the bonus dialog's cross and a click beside its card,
+  "Back" in the page's bar and a click beside the sheet (`leave()` of `BirdCardDetailComponent` and of `BonusCardDetailComponent`),
   and Escape and a click on the backdrop (`leftByTheVisitor()` in `DisplayComponent`).
   Before, the dialog closed first and the app then navigated to an address it remembered, which added an entry: Back from there led onto the card that had just been closed.
 - **Leaving is the browser's own step back** (`Location.back()`) for a card that was opened on the site.
-  So the cross,
-  Escape and Back cannot disagree,
+  So "Back" in the bar,
+  Escape and the browser's Back cannot disagree,
   no entry is added,
   Forward leads to the card again,
   and where the step ends is the browser's to know:
   nothing in the app remembers where a card was opened from.
   From a card that was reached from another card's page the step ends at that card, and the page that is open shows it (`showCard()`).
 - **A card the visit started on has nothing of the site behind it** (a shared link, a search engine, a bookmark, a new tab): a step back would leave the site, or do nothing.
-  There the cross and Escape put the list in the card's place (`navigateByUrl('/', { replaceUrl: true })`): the list as a first visit shows it, or with the view the card's address held.
+  There "Back" and Escape put the list in the card's place (`navigateByUrl('/', { replaceUrl: true })`): the list as a first visit shows it, or with the view the card's address held.
   Back is left to the browser, and leaves the site.
   The other way would be to add the list as a new entry, as the app did before; Back from the list then leads onto the card that was closed.
 - **Which of the two a card is,
@@ -5755,22 +5748,22 @@ or the card before this one.
   a browser keeps a limited number of entries and a visitor can clear them,
   and then the mark is there and the page behind it is not.
 - **One wish, one step.**
-  After a step from a card to the card before it the same cross is under the pointer, so the second press of a double press would go one card further than was meant.
+  After a step from a card to the card before it the same "Back" is under the pointer, so the second press of a double press would go one card further than was meant.
   `leave()` is handed the press,
   and takes the second and later presses of a multiple press (`MouseEvent.detail`) and the repeats of an Escape that is held for the wish the first was;
   a wish made again before the address has moved counts once as well.
-  Enter and Space on the cross come as clicks, which do not say what key they came from.
+  Enter and Space on "Back" come as clicks, which do not say what key they came from.
   Space clicks once, when it is let go.
   A browser clicks whatever button has the keyboard at every repeat of an Enter that is held.
-  When the repeats come the keyboard is on the cross of the card before, or back on the button the card was opened with.
-  So an Enter that pressed a cross presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
-  Both crosses hand their keys to it,
-  the one in the bar of a card's page and the one in the corner of a bonus card's dialog,
+  When the repeats come the keyboard is on "Back" of the card before, or back on the button the card was opened with.
+  So an Enter that pressed "Back" presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
+  The bar hands its keys to it,
+  on every kind of card's page,
   and it takes Enter with Shift held for the Enter it is:
   a browser clicks at that too.
   With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
-  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
+  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its "Back" while it fades out.
   One other button of the site has the rule,
   the cross of the bonus cards field in the filter panel,
   and there the repeats are heard by nothing as well (see "Every control of the panel takes the keyboard").
@@ -5778,7 +5771,7 @@ or the card before this one.
   So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
   So the puzzle hands the page its own way out (`leave` of `CardPageData`) and opens the dialog with `disableClose`, as the list does.
-  The cross, Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
+  "Back", Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
   The rule of one wish is the list's (`ownWish`), and a step that is not heard of within the same second closes the card where it stands and takes the mark off its entry.
   The puzzle's card used to close first and step back afterwards.
   The two orders end at the same entry and,
@@ -5790,19 +5783,19 @@ or the card before this one.
   A link in such a card to another card leaves the puzzle for that card's address;
   that card is one of the list's,
   opened on the site,
-  and its cross steps back to the puzzle with the first card open over it.
+  and its "Back" steps back to the puzzle with the first card open over it.
 - **What a page opens over itself is no step, and takes Escape first.**
   A name of the row of the part about the bird scrolls the page,
   a small "i" of that part and the mark beside a ruling each open a box,
   and "Plate credits" opens a list over the page:
   none of them adds an entry to the history.
   While one of them is open Escape is its own, because the key ends there before the card hears it: the box or the list closes, the page stays, and the next Escape leaves the card.
-  Back leaves the card with a box, a note or the list still open, in one step, and so does the cross with a box or a note open; Forward shows the card with nothing open.
+  The browser's Back leaves the card with a box, a note or the list still open, in one step, and so does "Back" in the bar with a box or a note open; Forward shows the card with nothing open.
   A click beside the sheet closes an open box of the part about the bird and leaves the page where it is (`boxOpen()`),
   and the next click leaves the card;
   with a note open the one click closes the note and leaves the card,
   because a press anywhere else closes a note.
-  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: the cross and Escape put the list in its place, at the list's own address.
+  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: "Back" and Escape put the list in its place, at the list's own address.
   Every link of a page that leaves the site opens a tab of its own, so none is a step of the card's tab.
 - **Analytics hears nothing of it.**
   The step back ends at the site's own listeners like any Back (see "View in the address"),
@@ -5810,19 +5803,168 @@ or the card before this one.
   and no event is sent for leaving a card;
   `e2e/view-address.spec.ts` walks the ways out with its stand-in for the tag.
 - **The count without cookies is told what it is told at Back.**
-  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
+  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by "Back" in the bar and by Escape as by the browser's Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
   A build without a views address sends none of it.
+
+### The look of a card's page
+
+A card's page, of every kind of card, is a bar, a head and one or two containers on the page's ground.
+`src/app/bird-card/card-page-frame.scss` is the frame: what scrolls, the bar, the sheet and the containers.
+The page of a bird or a hummingbird card (`BirdCardDetailComponent`) and the page of a bonus card (`BonusCardDetailComponent`) both list it before their own stylesheet.
+**A bonus card opens as such a page too**: `DisplayComponent.openPage()` opens all three kinds with `cardPageDialog()`, and a bonus card's page is named by its own heading (`bonus-dialog-title`).
+What "Routing and card detail" says of the address, of Back and Forward, of the focus and of the tab's title holds for it as for a bird's page.
+`e2e/look-card-page.spec.ts` reads the page of a bird with the part about the bird and a plate,
+of a bird with neither,
+of a bird of a promo pack,
+of a hummingbird and of a bonus card by one look,
+which names what is not so,
+and tries that look on planted faults.
+
+- **Every colour, size of type, face, corner and shadow of the frame and of the parts it dresses is a token of `src/_tokens.scss`** (`var(--ws-…)`).
+  `test/card-page.test.mjs` holds the frame's stylesheet and the stylesheets of the bar,
+  the head,
+  the tiles,
+  the line about the pack card's beak,
+  the row of bonus cards,
+  the sign of a page that waits and the two pages to writing no colour of their own and to naming only tokens the file has.
+  The parts that are not dressed here keep their look and stand on the container's surface:
+  the part about the bird,
+  the maps,
+  the plate's frame and credit,
+  the fan art,
+  the two ways to a form,
+  the notes.
+- **The bar** (`app-card-page-bar`) stays at the page's top (`position: sticky`), in the band's colour and ink, at least `--ws-bar-h` high: 60px, and 64px with the pair in it.
+  It holds, in the order of the document and of the Tab key: from 860px of window a link to the list, then "Back", then on a bird's page the pair "Card" and "Bird", then the card's name.
+  **The link to the list** is the logo's bird and the site's name in the head face, named "Wingsearch: all cards" for a screen reader.
+  The bird is no new picture:
+  it is the bird's part of the installed app's icon `assets/icons/pwa/192-any-perch.png`,
+  shown through a box of its size (`background-position`),
+  and `test/offline-pictures.test.mjs` leaves that file to the visit.
+  **"Back" is a word, and it is what the cross was**: it tells the page that it was pressed (`left`), and the page leaves the card as "Leaving a card" says, by the same service.
+  No card's page has a cross any more,
+  and everything "Leaving a card" says of the cross is so of "Back":
+  one wish is one step,
+  and an Enter that is held on it presses nothing else (`enterPressesOnce()`).
+  **In a window from 860px the first stop of the Tab key is the link to the list, and "Back" the second**; in a narrower window "Back" is the first (`tabToBack()` in `e2e/fixtures.ts`).
+  **The pair is two buttons in a group named "Go to a part of this page"**, each naming the container it leads to (`aria-controls`).
+  Only a bird's page has it (`paired`): a hummingbird's and a bonus card's bar is "Back" and the name.
+  **The card's name** is in the bar from 560px of window, comes into sight when the page's heading has gone under the bar, and is hidden from a screen reader, which has the heading.
+  What is watched is the page's `h1` at every width (`headingWatcher()` in `card-page-dialog.ts`).
+- **Nothing in the bar moves when a face arrives or a button is marked.**
+  The bar is shown before the page's fonts are here, so a font of the device draws its words first, wider or narrower than the site's face.
+  So "Back" and the pair's buttons stand in boxes with a least width in their own letters' size (5.5em and 5em), which a short word is inside in either face, plain and bold.
+  The site's name stands in a box as wide as the name is in the head face (5em), and what a device's wider font draws past it is cut.
+  A word stands in the middle of its line,
+  so a face with taller letters begins higher:
+  with a line as tall as the letters' size the bar's words stood 3px higher when the site's face came,
+  which a browser reports as a layout shift,
+  and with the line 1.6 times the size it is 2px,
+  which it does not.
+  Those were measured in the tests' browser, whose device font is one font; `e2e/card-page-sign.spec.ts` holds the bar's boxes and the page's layout shifts on a page whose files are late.
+  A translation of "Back" or of the pair's words that is longer than its least width makes its box follow the face again.
+- **A press on a button of the pair brings that container's head up to the bar's lower edge and gives the container the focus** (`jump()` in `BirdCardDetailComponent`):
+  a screen reader says the container's name,
+  and the keyboard goes on from there.
+  Nothing of the page is hidden for it.
+  **Neither button is marked when a page opens**, from the list or by the card's address, and neither on the next card an open page goes on to.
+  As the page is scrolled,
+  the button of the container whose top has reached the bar is marked (`mark()`, `aria-current="true"`):
+  "Card" from there until the container "Bird" reaches the bar,
+  "Bird" from there on,
+  and neither above the container "Card".
+  A marked button is filled, bold and underlined, so that it is told by more than a colour.
+  On a page with a pair the container "Bird" is at least as tall as the window under the bar, so that its head can reach the bar whatever it holds.
+  A press while the page is still held back is kept and done when the page is shown: what is not shown takes no focus.
+- **The head** (`app-card-page-head`, [src/app/bird-card/card-page-head/](src/app/bird-card/card-page-head/)) stands on the ground above the containers.
+  Its first line says the kind of card ("Bird card", "Hummingbird card", "Bonus card"),
+  then the mark of the card's set by its file (`assets/icons/png/expansion-indicators/`; a promo pack has the mark all packs share, which is named, and its own),
+  then the set's name as the filters name it.
+  Under it are the card's name, the page's one `h1`, in the head face, the scientific name and, where the card data has one, the native name.
+  The heading is in sight on a phone as well, where it used to be for a screen reader alone.
+  The page's dialog has the keyboard when the page opens, as before.
+- **The container "Card"** (`section#page-card`, named by its heading) holds the card and what the card says.
+  From 860px the card, at most 400px wide, stands beside the rest (`.cols`: `.rail` and `.rest`); in a narrower window it stands above it, 88% of the container wide and 400px at the most.
+  `.rail` is the card and under it the species links, whose place is held as before.
+  `.rest` begins with **"The card in words", which stands open under its heading**: the fold is gone.
+  `app-card-tiles` is a list of labelled tiles (`dl`):
+  "Points",
+  "Habitat",
+  "food cost",
+  "Nest",
+  "Egg limit",
+  "Wingspan",
+  "Beak direction" and "Continents" with their number,
+  each with the card's own symbols and numbers as its value,
+  and last the power,
+  labelled by its colour,
+  with the words of its kind and its text.
+  Under the tiles is the line about another beak on the Fan Art Pack's card, on the birds that have one, then the appendix entry and the note on a card's texts that are not printed.
+  Under the two columns, as wide as the container, are the compatible bonus cards and then the rulings; a hummingbird's bonus cards stand beside its card.
+  The related rulings are still a fold on a phone, with their number in its line.
+  A hummingbird's and a bonus card's page has no card in words, as before.
+  **A bonus card's page** has the same bar without a pair,
+  the head,
+  and the container "Card" alone:
+  the card,
+  beside it the appendix entry,
+  the note and the rulings,
+  and under them the compatible bonus cards as a grid of cards,
+  each with its name and its share.
+- **The container "Bird"** (`section#page-bird`) holds what the site has of the bird,
+  in this order:
+  the way to propose a page about the bird,
+  the fan art,
+  the bird's plate with its credit,
+  and last the part about the bird itself.
+  Every bird's and every hummingbird's page has it, because every such page has the fan art.
+  The order is the one the parts had:
+  the part about the bird is last because its arrival then moves nothing,
+  and the way to propose a page stands before the fan art because everything from the fan art on can move under a reader.
+  **From 860px a page with a plate has a column for it at the container's right,
+  320px wide**,
+  beside the way to propose a page and the fan art,
+  and the part about the bird stands under both,
+  as wide as the container.
+  Every part has its row by name there, and the plate's column reaches over one row more, which takes what the plate is taller than the parts beside it.
+  So those parts are as tall as what they hold,
+  and a plate's place that is given up,
+  because its credits could not be had,
+  moves nothing above it or beside it:
+  only the fan art has the container's whole width then.
+  The room of the plate's credit is held in that column,
+  322px on a bird's page and 182px on a hummingbird's,
+  and below 860px,
+  where the plate follows the fan art,
+  on a page that goes on with the part about the bird.
+- **The headings.**
+  The card's name is the `h1`, the two containers' names are `h2`, the parts of the container "Card" are `h3` and a ruling's own heading is `h4`.
+  The fan art and the way to propose a page keep the `h2` they had, under the container's.
+- **Behind the page is the ground, `--ws-ground`, and no picture**, on what scrolls and on the dialog's backdrop.
+  The page inside is at most 1180px wide.
+  From 761px the room beside it, 20px or more, is the ground's own and no part of the page: a click there leaves the card.
+  In a narrower window the page is as wide as the window and nothing is beside it, on a bonus card's page as well, whose dialog had a tenth of the window at either side.
+- **Three measures say how far a container's content stands from the window's edge** (`--page-side`, `--box-edge`, `--box-side` in the frame): 16px together up to 760px and 58px from 761px.
+  That is what the part about the bird is laid out for at every width (see "The bird side of a bird's page"), and `test/bird-side.test.mjs` reads the three from the frame.
+  **A change of one of them changes the width the part is drawn at.**
+- **What takes the keyboard is brought into view under the bar** (`scroll-padding-top` on what scrolls):
+  `e2e/look-card-page.spec.ts` walks a whole page with Tab,
+  down and up again,
+  and fails on a control that has the keyboard under the bar.
+- **The count** is told a press on the pair by one name, `card-page-jump`, and which of the two it was (`card`, `bird`), and a press on the link to the list as `list-link`.
+  "Back" is not counted, as the cross was not.
+  The fold over the card in words is gone, and its name with it (see "The count without cookies").
 
 ### A bird's page
 
 A bird's or a hummingbird's card opens as a page: the card as the app draws it, and beside and under it what the card says, at the size of the window.
 It holds what the dialog held and nothing new about the bird.
-A bonus card keeps its dialog.
+A bonus card's page is laid out the same way (see "The look of a card's page").
 
 - **It is still the dialog.**
   `DisplayComponent.openPage()` opens `BirdCardDetailComponent` (one component for both kinds; the hummingbird's own is gone) with `MatDialog` at the overlay's size,
-  panel classes `card-detail-panel card-page-panel` and the site's background as its backdrop (`.card-page-backdrop`, the picture `body` already has).
+  panel classes `card-detail-panel card-page-panel` and the page's ground as its backdrop (`.card-page-backdrop`, `--ws-ground`, with no picture).
   So the address, Back and Forward, `closeAll()`, the page pinned behind it, the return of the focus to the tile and the tab title are the code they were, and their tests did not change.
   The size is `100%`, the overlay's.
   **While a page is open the window has one scrollbar, the page's.**
@@ -5839,7 +5981,7 @@ A bonus card keeps its dialog.
   after asking for a measure,
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
-  because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
+  because a page reached from a bonus card's page through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
   Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
 - **The page scrolls, not the dialog.**
   `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
@@ -5858,19 +6000,20 @@ A bonus card keeps its dialog.
   because a browser reports a click on the nearest element that holds both ends of a drag:
   a selection dragged out of the sheet and let go beside it is a click on the scroller,
   and so is one begun in the margin beside the sheet and let go on the text.
-- **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
-  `.rail` (the card, and under it the species links),
-  `.head` (the name, native and scientific names, the fold over what the card says, and under it, on the birds that have one, the line about another beak on the Fan Art Pack's card),
-  `.how` (the appendix entry),
-  `app-bonus-strip`,
-  `.rulings`,
-  on a card the site has no part "The bird" for `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
+- **The sheet is a head and two containers, and an empty part is not rendered, heading and all** (see "The look of a card's page" for their order).
+  The container "Card" holds `.rail` (the card, and under it the species links),
+  `.rest` (`.in-words`, the card in words with the line about another beak on the Fan Art Pack's card under its tiles, and `.how`, the appendix entry),
+  `app-bonus-strip` and `.rulings`.
+  The container "Bird" holds,
+  on a card the site has no part "The bird" for,
+  `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
   `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   the plate,
   and for some birds `app-bird-side` at the end (the next two sections).
-  Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
+  The card stands beside the rest from 860px, in a column of `clamp(260px, 38%, 400px)`, and above it in a narrower window.
+  Up to 760px the related rulings are a fold and the bonus cards a row that scrolls (`PHONE` in the component).
   A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
-  Running text is held to `$measure` (540px, about 75 characters a line at the text's size): without a plate the column beside the card is wider than reads well.
+  Running text is held to `$measure` (540px, about 75 characters a line at the text's size): the column beside the card is wider than reads well.
   On a phone the related rulings (the general ones a card shares with others, which 643 of the 707 birds have) are folded in a `<details class="related">`,
   closed at first:
   its line is the heading the part has on a wide screen with the number of rulings after it,
@@ -5885,22 +6028,22 @@ A bonus card keeps its dialog.
   A colour on the sheet changed the card on the page and, through `card-previews.mjs`, every link-preview picture; the parts with text of their own set their own.
   `e2e/card-page.spec.ts` compares the card's colour with the dialog's.
 - **The tiles** (`app-card-tiles`): points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents.
-  Each is the card's own symbols and numbers and **no word**: the site has no translated word for what they are, so a label under a tile would be a new row that every language shows in English.
-  The wingspan is the number over the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with `Beak direction: Neither` (two rows the sheets had) for a screen reader.
+  Each is a label, a row of the `Other` sheet, over the card's own symbols and numbers (a `dt` and a `dd` of one `dl`).
+  The wingspan is the number beside the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with "Neither" (a row the sheets had) for a screen reader.
+  The label of the last of the eight says how many continents the card's map colours in.
   [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`,
   and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
-  The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`),
-  because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone.
-  The tiles are inside a `<details class="fold">` under the line "The card in words", closed when the page opens, at every width: the card beside or above them says the same.
-- **The power is on the page once beside the drawn card: the last row under that fold.**
-  It used to stand in a box of its own under the tiles (`.how > .power`), so every reader saw it twice, on the card and under it.
-  It is now the last `<li>` of the tiles' list (`.power`, as wide as the four tiles together):
+  The tiles are a grid of as many columns as fit at 132px, which is two on the narrowest phone, and the symbols are drawn at one height, 24px, and 20px in the food cost, the widest value.
+  They stand open under the heading "The card in words", at every width.
+  They were under a fold of that name, closed when the page opened, until the new look: the page then said nothing of the card twice, and now says the card in words beside the drawn card.
+- **The power is on the page once beside the drawn card: the last tile.**
+  It used to stand in a box of its own under the tiles (`.how > .power`).
+  It is now the last tile of the list (`.power`, as wide as the row):
+  a label that names its colour as the filters name it,
   the words the card opens its power with (`POWER_TITLES`, rows the sheets have, which say what kind of power it is) and its text from the card data,
-  so the row adds no string and follows the language as the card does.
-  The row is on the tiles' paper for every kind of power: the words say the kind, no colour does.
-  The tiles stood open beside the card from 761px until then, and are under the fold there too, because the page is to say nothing of the card twice.
-  A bird without a power has no such row, and a hummingbird's page has no fold.
-  The fold is one element that stays while the page moves to the next card, so a reader who opened it finds it open on the card a ruling's link leads to.
+  so the tile follows the language as the card does.
+  The tile is on the tiles' ground for every kind of power: the words say the kind, no colour does.
+  A bird without a power has no such tile, and a hummingbird's page has no card in words.
   That the drawn card shows the whole power was measured before the box was taken away,
   on every bird with a power:
   at 320,
@@ -5910,8 +6053,8 @@ A bonus card keeps its dialog.
   and with the historical plates chosen;
   no power reached past its band,
   and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
-  `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
-- **Under the fold, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
+  `e2e/every-card.spec.ts` holds every bird's tile to saying what its drawn card says.
+- **Under the tiles, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
   The Fan Art Pack's card of those birds has a beak that counts another way than the card's own (see "The Fan Art Pack"),
   and the page says so where it tells the card's facts:
   "Beak direction",
@@ -5919,39 +6062,26 @@ A bonus card keeps its dialog.
   each with its beak symbols or "Neither",
   and "The beak filter uses the regular card."
   It stood in the "Fan art" part until 6 December 2026, under a heading and a credit of the pack's card that had no picture over them (see "The Fan art part of a bird's page").
-  It is outside the fold and in sight when the page opens: the fold holds what the drawn card says, and this is about a card that is not drawn.
+  It stands under the tiles, with the card's facts, and is about a card that is not drawn.
   Every other bird's page, and every hummingbird's, has nothing there.
   Its words are rows the sheets had, read through `words()`, and its styles are in a stylesheet of its own, because the page's is near the size at which the build warns.
-  That stylesheet writes the page's ink, its soft brown and its measure again, as the other parts of the page do theirs; `test/card-page.test.mjs` holds each copy to the page's value.
+  That stylesheet names the page's tokens for its colours and writes the page's measure again; `test/card-page.test.mjs` holds that copy to the page's value.
   The page written at build time says the same in one sentence of words, after the card's facts (`describePackBeak` in `tools/card-pages/card-pages.mjs`).
-- **The bar has one control: the cross at its right end.**
-  It is the character `×` in a font the device has (`system-ui`),
-  and not an icon of the icon font:
-  the icon font is a file,
-  and while it was on its way the bar stood without its control,
-  or spelt the icon's name out in letters,
-  so a page that waited for its files could not be left by it.
-  The cross is drawn with the bar, from the bar's first frame.
-  A screen reader is told `Close`, a row of the `Other` sheet, said with `appLabel`.
-  No language has that row translated, so in another language the name is English and the cross says so (`lang="en" dir="ltr"`).
-  The cross in the corner of a bonus card's dialog is named the same way.
-  The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
-  The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
-  Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
-  The cross in the corner of a bonus card's dialog is sized by that dialog's own stylesheet (see "Grey text, and what switched off looks like"):
-  `styles.scss` used to trim every icon button of a card's dialog to 40px below 600px,
-  the bar's too at first,
-  and has no such rule now.
-  The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
+- **The bar's way out is the word "Back"** (see "The look of a card's page" for the whole bar).
+  It is a row of the `Other` sheet, set in the site's face, and a font of the device draws it until that face is here:
+  the bar never stands without it, and a page that waits for its files can be left.
+  The bar closes nothing: it tells the page that "Back" was pressed (`left`), and the page leaves the card (see "Leaving a card").
+  Until the new look the bar had one control, a cross at its right end: the character `×` in a font of the device, named `Close` for a screen reader.
+  No card's page has a cross now, a bonus card's neither.
   `Back to the question` is still a row of the `Other` sheets, and no page shows it.
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,
-  watches the `h1`;
-  on a phone the `h1` is for screen readers only,
-  so what is watched there is the name printed on the card (`.card-content .title-border`).
+  watches the `h1`,
+  at every width:
+  the heading is in sight on a phone as well.
   The name's place in the bar is always laid out and only its `opacity` and `visibility` change, so nothing moves when it appears; with reduced motion it has no transition.
-  The watched element is looked up again after every pass, because the card component is replaced with the card.
+  The watched element is looked up again after every pass.
 - **Its words go through the lookup,
   like every text of the site** (see "Internationalization"),
   and never through `| translate`:
@@ -5960,7 +6090,7 @@ A bonus card keeps its dialog.
   the words of a plate's credit are the plates' own rows,
   see the plate below).
   That includes the headings that used to be English in every language ("Appendix entry", "Official rulings", "Compatible bonus cards").
-  The bar hands over one, the name of its cross, and the sign of a page that waits one, its line.
+  The bar hands over five ("Back", the two words of its pair, the pair's name and the name of its link to the list), and the sign of a page that waits one, its line.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
   **It does not follow the "Bird display" choice**:
   every visitor is shown the plate of a card the pack has one for,
@@ -5968,33 +6098,31 @@ A bonus card keeps its dialog.
   and the answer is `null`,
   with nothing requested,
   for a card without one (`plateOf()` is the one place that decides who is shown a plate on a page; see "The historical plates").
-  The choice paints the cards, the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`): the plate stands beside that card or after what it says and never in its place.
+  The choice paints the cards, the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`): the plate stands in the page's second container, under what the card says, and never in the card's place.
   A visitor who has chosen nothing has the plates on the cards too (see "The display a visitor starts with"),
   so on the page of a bird that has a plate that visitor's card is painted with the plate,
   cut to the card,
-  and the plate stands whole beside it;
+  and the plate stands whole further down the page;
   the card is another picture for a visitor who chose the silhouettes or Robbie's birds.
   Which cards have a plate is the `plates` entry of `extra-assets.json`,
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
-  Without a plate the part is left out and the sheet is two columns (1152px at most).
-  With one the sheet has a third column for it (1376px at most) from 1200px,
-  and below that the plate stands after everything the card says:
-  at the end of the page,
-  or before the bird side on a page that has one.
-  That is some way down:
-  on the 534 pages that have a plate,
-  as they open,
-  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.9 on the middle one),
-  0.8 to 3.0 at 768×1024 (1.9) and 1.1 to 3.9 at 1000×800 (2.5),
-  measured on 11 Dec 2026.
+  Without a plate the part is left out.
+  With one the plate stands in the container "Bird":
+  from 860px in a column of its own at the container's right,
+  320px wide,
+  beside the way to propose a page and the fan art,
+  and in a narrower window after the fan art.
+  The part about the bird follows it on a page that has one (see "The look of a card's page").
+  That is some way down the page, under everything the card says.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     A file that fails at once, as it does without a connection, takes the place away before the page is shown.
     One that fails once the page is shown takes it away in sight:
-    from 1200px the sheet goes from three columns to two,
-    and the card and the text beside it grow wider under the reader (at 1280px the card from 330 to 380px and the text's column from 496 to 640px);
-    below 1200px nothing above the plate moves.
+    from 860px the fan art,
+    which stood beside the plate's column,
+    has the container's whole width,
+    and at no width does anything above the plate move.
     The place cannot be kept for a credit that never comes, and the page does not wait for the file.
     The card beside the place is painted all the same, with the plate for a visitor whose display is the plates: a card's picture needs no file of credits.
     `app-page-plate` holds the picture's place,
@@ -6003,8 +6131,8 @@ A bonus card keeps its dialog.
     a picture is never shown without its credit.
     For a visitor whose cards are painted with the plates, which is one who has chosen nothing, the file is the one the card above is painted with, and is downloaded for the card either way.
     For a visitor who chose the silhouettes or Robbie's birds it is a download of the page's plate alone,
-    and putting the `<img>` in late saves it on a page whose plate never comes into view:
-    below 1200px that is a page that is not read down to its plate.
+    and putting the `<img>` in late saves it on a page whose plate never comes into view,
+    which is a page that is not read down to its plate.
   - **The frame has the shape of the bird, not of the picture.**
     A plate's picture is the card's picture box,
     446 by 684 pixels,
@@ -6041,10 +6169,9 @@ A bonus card keeps its dialog.
     **The picture is drawn larger than before**,
     by a factor of 1.1 to 1.9,
     and it has no more pixels than it had:
-    in the 270px column an eighth more CSS pixels than the file has at the most,
-    in the 320px column a third more,
+    in the 320px column a third more CSS pixels than the file has at the most,
     and on a phone 358px wide half as many again.
-    The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
+    The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
     where the plate has one (411 of the 534; see "The larger picture" under "The historical plates"):
@@ -6127,17 +6254,21 @@ A bonus card keeps its dialog.
     The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
     after the words the credit always had;
     where the plate has a column of its own the room held for the credit is enough for it,
-    and below 1200px the plate is the last part of the page.
+    and in a narrower window the plate is the last part of a page that has no part about the bird.
     **Nothing but this component names a larger picture**: the tiles of the list, the card on its page and the daily puzzle draw the card's pictures on every screen, and a test holds each.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
-    That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px),
+    That column is often taller than the parts beside it,
     and the credit arrives after the page is drawn,
-    so without the room the bonus cards and the rulings under the first rows moved down when it came.
+    so without the room the part about the bird under them moved down when it came.
     The room is the height of the longest credit in any language:
-    322px on a bird's page,
-    in the 270px column (1200 to 1423px) and in the 320px one alike,
-    and 201 and 182px on a hummingbird's page,
+    322px on a bird's page
+    and 182px on a hummingbird's page,
     whose credit has no sentence about a beak.
+    The column is 320px wide at every width from 860px.
+    Until the plate stood in the page's second container it was a column of the sheet,
+    270px wide in a window of 1200 to 1423px and 320px in a wider one,
+    and the heights below that name a narrow column were measured in that one:
+    no plate is drawn 270px wide beside other parts now.
     The longest of a bird's page is the credit of the Greater Roadrunner's plate, 321.5px in both columns (in the wide one in German and Japanese only).
     It is one of the six plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
     And it is one of those of the six that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
@@ -6174,8 +6305,8 @@ A bonus card keeps its dialog.
     and that much paper stays empty under it;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
-    Below 1200px the plate comes after everything the card says, and on a page that ends there no room is held.
-    A page that goes on with the bird side holds the room of the 270px column there too, at every width (see "The bird side of a bird's page").
+    Below 860px the plate comes after the fan art, and on a page that ends there no room is held.
+    A page that goes on with the bird side holds a bird's room there too, at every width (see "The bird side of a bird's page").
   - **The credit under the picture** is the artist,
     the work and the year;
     for a plate whose painted scene was left out,
@@ -6210,7 +6341,7 @@ A bonus card keeps its dialog.
   what the sheet holds is laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
   so a visitor sees the bar and the empty sheet,
   and then the page as it will stay.
-  The bar is not held back: its cross is set in a font the device has, so it is there from the bar's first frame, and a page that waits can be left.
+  The bar is not held back: "Back" is a word, which a font of the device draws until the site's face is here, so it is there from the bar's first frame, and a page that waits can be left.
   **A sheet that is still empty after half a second says so.**
   While the sheet is held back the page has `app-card-page-sign` in it ([src/app/bird-card/card-page-sign/](src/app/bird-card/card-page-sign/)):
   the card's name and "Loading…",
@@ -6270,7 +6401,7 @@ A bonus card keeps its dialog.
   as when a page opens,
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
-  The cross of the bar is never hidden, so a focus that is on the cross stays there.
+  The bar is never hidden, so a focus that is on one of its controls stays there.
   **The page also waits for the file of the players' pictures** (`assets/data/community-art.json`, asked for once a visit):
   the "Fan art" part draws those pictures from it,
   and until then a bird the site has no other picture of says that it has none,
@@ -6326,9 +6457,9 @@ A bonus card keeps its dialog.
   a line of another kind goes between the two,
   inside `.card-wrapper`,
   and is then as wide as the card:
-  380px from 1200px (330px beside a plate up to 1423px),
-  260 to 330px from 761px,
-  and on a phone 88% of the screen less its 32px of padding,
+  from 860px 38% of what the container holds,
+  260px at the least and 400px at the most (283px at 860px, 400px from 1169px),
+  and in a narrower window 88% of what the container holds,
   at most 400px (315px on a screen 390px wide).
   **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
   They used to wrap:
@@ -6350,7 +6481,7 @@ A bonus card keeps its dialog.
   and requires every element of the page to be where it was once they have arrived,
   and no layout shift inside the page.
 - **Analytics hears nothing new.**
-  `Bird detail` and `Hummingbird detail` are sent by the tile that was pressed, as they always were; the page, its bar, its two folds and its row of bonus cards send no event.
+  `Bird detail` and `Hummingbird detail` are sent by the tile that was pressed, as they always were; the page, its bar, its fold and its row of bonus cards send no event.
   `e2e/view-address.spec.ts` holds both with the stand-in: the list of events of one walk is the same on a build from before the page.
 
 ### The bird side of a bird's page
@@ -7649,7 +7780,7 @@ So:
   and the spec then measured it from the pixels of a screenshot taken with the letters hidden;
   its ground is one plain colour now,
   and it is held to the line like any other text.
-  The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
+  The power in words on a bird's page is on no picture: it is the last tile of the card in words, on the tiles' ground whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
   One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
 - **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
@@ -8268,7 +8399,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the two answers to the cookie question,
   which are the answer about counting,
   and "Cookie settings";
-  the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
+  the ways out of a card ("Back" in the bar, Escape, a click beside the sheet and the browser's Back, which the browser does not tell apart from Forward);
   the buttons that clear a field or put a row back,
   and the cross of a chosen bonus card's chip,
   which undo a control that is counted;
@@ -8338,7 +8469,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   Four names of the list are at the edge of the sentence's words:
   `search-typed`,
   which says that something was typed into the search field and what the search came to,
-  the two folds of a card's page and `bird-map-switched`.
+  the fold of a card's page, the bar's link to the list and `bird-map-switched`.
   **The sentence is about this count alone.**
   For a visitor who accepted,
   Google Analytics is told the name of a card that is opened from the list (`Bird detail`),
