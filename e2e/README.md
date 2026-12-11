@@ -2483,6 +2483,10 @@ which opens a tab of its own and is named by its words,
 the bird's name and "(opens GitHub in a new tab)".
 It must stand in the tile after the card's control, and no card's control may hold a link.
 A bird without a plate that is not on the list and a bird with a plate must carry none, in the list and on their pages.
+The tile of each and the card's place on its page must be no positioned box:
+only the box of a card that carries the sign is one,
+and a browser paints such a box in a later pass,
+which on a bird's page put the card's shadow over the line under the card.
 **For a bird of the list that has a plate the test brings a list of its own.**
 The build holds the list in its script and has no door for another,
 so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
@@ -2506,7 +2510,8 @@ and a press on the sign of that page must open the form and leave the page open.
 The requests that left the site must be those three, to the form's address, and nothing else.
 Tab from the card must come to its sign, which must show a ring, Shift+Tab must go back to the card, and Enter on the card must open its page.
 **Where the sign lies is read on every card that carries it**,
-in the list at 1280x800 and 990x800 in the desktop project and at 390x844 and 330x640 in the phone project (990 and 330px have the smallest cards the list draws),
+in the list at 1280x800 and 990x800 in the desktop project and at 390x844,
+330x640 and 990x800 in the phone project (990 and 330px have the smallest cards the list draws),
 and on the card's page at 1280x800,
 1000x800,
 390x844 and 320x568.
@@ -2519,6 +2524,13 @@ the sign must be inside the card,
 44px wide or more,
 44px high or more in the phone project and 24px in the desktop project,
 with letters of 11px or more and none of its words cut off.
+**The phone project's 990x800 is a finger in a wide window**,
+as on a tablet:
+the list draws six cards in a row there,
+150px wide,
+and the sign is a finger's 44px tall all the same,
+so that is the size at which a sign comes nearest to its card's middle (2.1px above it on a hummingbird card, measured on 11 Dec 2026).
+A test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
 The cards are gone through in halves,
 a test a half:
 in the list by typing each card's name into the search box,
@@ -2556,6 +2568,15 @@ and neither the names the file has for them nor what the file says of itself,
 and the page written at build time for the bird must not hold the sign.
 With Analytics accepted and answered by the stand-in, a press and Enter on the sign, kept from going anywhere, must send no event and no request to an analytics host.
 And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
+**A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign on its card.
+A second test plays the first day whose bird carries no sign,
+guesses a bird that carries the sign and one that has a plate,
+and opens each from its row:
+the first page must have the sign after the card in the card's place,
+with that bird's own address of the form,
+and the second none,
+with no sign in any row before,
+under or after either page and the address the puzzle's throughout.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,

@@ -235,8 +235,13 @@ test.describe('for a visitor whose display is the historical plates', () => {
       const tile = await find(page, card)
       await expect(tile.locator('app-art-wanted'), card.name).toHaveCount(0)
       await expect(tile.locator('a'), card.name).toHaveCount(0)
+      // Its tile is laid out and painted as it always was. Only the tile of a card that carries the
+      // sign is a positioned box, which a browser paints in a later pass.
+      await expect(tile, card.name).toHaveCSS('position', 'static')
       await open(page, card)
       await expect(place(page).locator('app-art-wanted, a'), `the page of ${card.name}`).toHaveCount(0)
+      // And so is the card's place on its page: positioned, the card's shadow lay over the line under the card.
+      await expect(place(page), `the page of ${card.name}`).toHaveCSS('position', 'static')
     }
     // The bird without a plate is the silhouette it always was.
     const tile = await find(page, OFF_THE_LIST)
@@ -493,13 +498,18 @@ test('Tab reaches the card and then its sign, Shift+Tab goes back to the card, a
 // the most on a busy machine (11 Dec 2026), which is 12 s for a half of twenty-one cards, and the
 // limit is 60 s.
 const HALVES = [CARRYING.slice(0, Math.ceil(CARRYING.length / 2)), CARRYING.slice(Math.ceil(CARRYING.length / 2))]
-const LIST_SIZES = { desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [330, 640]] }
+// The third size of the phone is a finger in a wide window, where the list draws its smallest
+// cards (150px wide, six in a row) and the sign is a finger's height all the same: the size at
+// which the sign comes nearest to its card's middle.
+const LIST_SIZES = { desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [330, 640], [990, 800]] }
+/** A size as a test's title says it: the phone's wide window is the desktop's size with a finger on it. */
+const sizeOf = (project: string, width: number, height: number) => `${width}x${height}${project === 'phone' && width > 600 ? ' under a finger' : ''}`
 const PAGE_SIZES = { desktop: [[1280, 800], [1000, 800]], phone: [[390, 844], [320, 568]] }
 
 for (const [project, sizes] of Object.entries(LIST_SIZES)) {
   for (const [width, height] of sizes) {
     HALVES.forEach((half, at) => {
-      test(`in the list at ${width}x${height} the sign lies on none of its card's marks (cards ${at ? 'of the second half' : 'of the first half'})`, async ({
+      test(`in the list at ${sizeOf(project, width, height)} the sign lies on none of its card's marks (cards ${at ? 'of the second half' : 'of the first half'})`, async ({
         page, context, baseURL,
       }) => {
         test.skip(test.info().project.name !== project, 'this size is the other project\'s')
@@ -595,9 +605,9 @@ test('in German the sign says its words in English and says that they are Englis
 // lines do not hold them); the sign stays on its card, off the card's marks and its middle, and of
 // a size for a mouse or a finger.
 const LONG = 'Würdest du diesen Vogel vielleicht von Hand für Wingsearch zeichnen oder malen wollen?'
-for (const [project, sizes] of Object.entries({ desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [320, 568]] })) {
+for (const [project, sizes] of Object.entries({ desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [320, 568], [990, 800]] })) {
   for (const [width, height] of sizes) {
-    test(`a long translation of the sign's words stays on the card and off its marks at ${width}x${height}`, async ({ page, context, baseURL }) => {
+    test(`a long translation of the sign's words stays on the card and off its marks at ${sizeOf(project, width, height)}`, async ({ page, context, baseURL }) => {
       test.skip(test.info().project.name !== project, 'this size is the other project\'s')
       await returning(context, baseURL, { language: 'de' })
       await page.setViewportSize({ width, height })
@@ -730,7 +740,8 @@ test('pressing the sign tells Analytics nothing', async ({ browser, baseURL }) =
 
 // The puzzle draws a guessed bird's picture in a row and the day's bird as its card in the reveal.
 // Neither is a card of the list or of a bird's page, and neither has the sign: played here on the
-// first day whose bird carries the sign, with another bird that carries it guessed first.
+// first day whose bird carries the sign, with another bird that carries it guessed first. What
+// the puzzle opens over itself is another matter: the second test.
 test.describe('the daily puzzle', () => {
   test.use(ZONE)
 
@@ -757,5 +768,48 @@ test.describe('the daily puzzle', () => {
     await expect(reveal(page).locator('app-bird-card .content-wrapper')).toHaveAttribute('style', new RegExp(`assets/cards/birds/${answer.id}\\.webp`))
     await expect(page.locator('app-daily-page app-art-wanted, app-daily-page a.art-wanted')).toHaveCount(0)
     await expect(page.locator('app-daily-page')).not.toContainText('Draw this bird')
+  })
+
+  // The card that a row's button opens over the puzzle is a bird's page like any other, at the
+  // puzzle's address, and a bird's page has the sign on its card. It is the guessed bird's page and
+  // goes by that bird alone, so it says nothing of the day's bird.
+  test('a guessed bird\'s card that is opened over the puzzle is that bird\'s page, and has the sign as the page has it anywhere', async ({
+    page, context, baseURL,
+  }) => {
+    await returning(context, baseURL)
+    const carrying = new Set(CARRYING.map(card => card.id))
+    // A day whose bird carries no sign, so that the sign on a guessed bird's page is that bird's own.
+    const day = Array.from({ length: 800 }, (_, nth) => nth + 1).find(number => !carrying.has(answerOf(number).id))
+    const answer = answerOf(day)
+    const inGame = (card: Card) => !card.hummingbird && card.id !== answer.id
+      && !String(ROWS.find(row => row.id === card.id).Set).startsWith('promo')
+    const listed = CARRYING.find(inGame)
+    const plated = ROWS.filter(row => row.CardType === 'Bird' && !LISTED.has(row.id) && row.id in PLATES).map(cardOf).find(inGame)
+    const over = page.locator('.card-page-panel')
+    const opener = (card: Card) => rows(page).getByRole('button', { name: `Open the card of ${card.name}`, exact: true })
+
+    await openDaily(page, at(day))
+    await guess(page, listed.name)
+    await guess(page, plated.name)
+    await expect(rows(page).locator('app-art-wanted, a.art-wanted')).toHaveCount(0)
+
+    await opener(listed).click()
+    await expect(over.locator('h1')).toHaveText(listed.name)
+    await expect(sign(place(page))).toBeVisible()
+    expect(await linkOf(sign(place(page)))).toEqual(saysOf(listed))
+    expect(await place(page).evaluate(el => Array.from(el.children).map(part => part.localName))).toEqual(['app-bird-card', 'app-art-wanted'])
+    await expectPath(page, 'birdle')
+    // The puzzle under the page is as it was: no row has a sign.
+    await expect(rows(page).locator('app-art-wanted, a.art-wanted')).toHaveCount(0)
+    await over.getByRole('button', { name: 'Close', exact: true }).click()
+    await expect(over).toHaveCount(0)
+    await expect(page.locator('app-art-wanted, a.art-wanted')).toHaveCount(0)
+
+    // The page of a guessed bird that has a plate has none, as anywhere.
+    await opener(plated).click()
+    await expect(over.locator('h1')).toHaveText(plated.name)
+    await expect(over.locator('.card-page')).not.toHaveClass(/arriving/)
+    await expect(place(page).locator('app-art-wanted, a')).toHaveCount(0)
+    await expectPath(page, 'birdle')
   })
 })
