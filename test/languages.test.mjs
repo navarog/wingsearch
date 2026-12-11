@@ -108,7 +108,9 @@ test('today each language is what test/languages-today.json says: shown by itsel
 // 100. A change of an English card text takes the run's line of that text out of the built file until
 // the text is translated again, so a language can come to stand past that line. It then says so in
 // today's record (englishTexts), with the two numbers, and this test holds them to the built file: on
-// the day its texts have followed, it fails here and says that the line can go.
+// the day its texts have followed, it fails here and says that the line can go. And it fails on a
+// language with a machine's texts that is past the line and does not say so, which is how a change of
+// English texts that takes a shipped language past the line is noticed.
 const CARD_TEXTS = { birds: ['Power text', 'Flavor text', 'Note'], bonuses: ['Condition', 'Explanatory text', 'VP', 'Note'] }
 const cardData = file => JSON.parse(readFileSync(join(root, 'src/assets/data', file), 'utf8'))
 /** Whether a text has a word: a letter is left when its [symbols], <tags> and {places} are taken out. */
@@ -130,7 +132,7 @@ const shownInEnglish = (file, cards) => {
   return [english, all]
 }
 
-test('a language that says how many of its card texts are shown in English says the numbers of its built file, which are more than 2 in 100', () => {
+test('a language of a translation run says how many of its card texts are shown in English exactly where they are more than 2 in 100, with the numbers of its built file', () => {
   // The count itself, on made-up cards: a name, a text without a word and a card's empty field are no card texts.
   const made = {
     birds: [
@@ -147,10 +149,15 @@ test('a language that says how many of its card texts are shown in English says 
 
   const cards = { birds: [...cardData('master.json'), ...cardData('hummingbirds.json')], bonuses: cardData('bonus.json') }
   for (const [code, language] of Object.entries(today.languages)) {
-    if (language.englishTexts === undefined) continue
-    const [, said, of] = String(language.englishTexts).match(/^(\d+) of (\d+) card texts /).map(Number)
+    if (!language.machineTexts) continue
     const [english, all] = shownInEnglish(JSON.parse(readFileSync(join(root, `src/assets/data/i18n/${code}.json`), 'utf8')), cards)
     const within = english * 100 <= 2 * all
+    if (language.englishTexts === undefined) {
+      assert.ok(within, `${code}: its built file has no text for ${english} of ${all} card texts, which is more than 2 in 100. `
+        + 'Such a language is only listed, and its line of test/languages-today.json says so (englishTexts), until the texts have a translation again')
+      continue
+    }
+    const [, said, of] = String(language.englishTexts).match(/^(\d+) of (\d+) card texts /).map(Number)
     assert.deepEqual([said, of], [english, all],
       `${code}: test/languages-today.json says that ${said} of ${of} card texts are shown in English, and its built file has no text for ${english} of ${all}. `
       + (within
