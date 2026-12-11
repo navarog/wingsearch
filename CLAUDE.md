@@ -5346,6 +5346,10 @@ A language whose files hold a machine's texts has such texts and its cards the m
   From 850px the line is an item of a column that is full there, and such an item is squeezed down to a least height that it names for itself.
   So the line does not shrink (`flex-shrink: 0`): squeezed to its mark's 28px, it let the button's two lines reach 5px out of it above and below at 850 and 900px.
   The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
+  **The button has the class `sheet`, and so has the sheet of a card's page.**
+  So `.card-page .sheet` is one element on the page of a card that is printed throughout, and two on the page of a card with a text that is not printed.
+  A browser test that means the page's sheet on such a card asks for `.card-page article.sheet`.
+  `e2e/map-two-views.spec.ts` and `e2e/bird-side.spec.ts` do, because each opens a bird's page in every language of the site.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
   "Card names and texts come from the printed edition where one exists.
