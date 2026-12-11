@@ -111,18 +111,21 @@ test('the service is the one place that sends a count, and its code touches no c
 // ---- the words ----
 
 const { strings, retired, translations } = JSON.parse(read('scripts/count/strings.json'))
-const [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE] = Object.keys(strings)
-/** The heading the question has on a site that counts nothing without cookies: a row the sheets had before the count. */
+const [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE, FOOTER_LINE, MORE] = Object.keys(strings)
+/** The line the question has on a site that counts nothing without cookies: a row the sheets had before the count. */
 const OLD_HEADING = 'May we count your visit?'
 const LANGUAGES = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json')).sort()
 const other = language => JSON.parse(read(`src/assets/data/i18n/${language}`)).other
 
-test('the app shows the strings of scripts/count/strings.json, letter for letter', () => {
-  assert.equal(Object.keys(strings).length, 5)
+// The question's one line, the footer's one line and its link are what a page shows. The three
+// sentences about what is counted stand in the service too, and no page draws them at present:
+// the README's part says them (below).
+test('the app holds the strings of scripts/count/strings.json, letter for letter', () => {
+  assert.equal(Object.keys(strings).length, 7)
   // A string in a TypeScript file has its apostrophe escaped.
   const source = file => read(file).replaceAll('\\\'', '\'')
-  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE])
-    assert.ok(source('src/app/count.service.ts').includes(`'${text}'`), `count.service.ts shows: ${text}`)
+  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, FOOTER_LINE, MORE])
+    assert.ok(source('src/app/count.service.ts').includes(`'${text}'`), `count.service.ts holds: ${text}`)
   // Birdle's sentence is one of the puzzle's words, which are read as the page reads them.
   assert.ok(dailyStrings().includes(BIRDLE_LINE), `daily-words.ts shows: ${BIRDLE_LINE}`)
 })
@@ -139,12 +142,15 @@ test('every string is a row of every language file', () => {
 // its wording, it keeps the names: who is asked about (Google Analytics), who counts without
 // asking (GoatCounter), and that the last sentence is about Birdle. Birdle is a name and no row
 // spells it (test/daily-words.test.mjs): the sentence has the place `{name}` for it, once, and
-// the sentence about kinds of pages has no place at all.
+// no other of these rows has a place at all.
 test('a translation keeps the names of its sentence, and the sentence about visits promises nothing about pages or Birdle', () => {
+  const NO_PLACE = /^[^{}]*$/
   const NAMES = {
-    [HEADING]: [/Google/], [VISITS_LINE]: [/GoatCounter/], [VIEWS_LINE]: [/^[^{}]*$/], [PUZZLE_LINE]: [/^[^{}]*\{name\}[^{}]*$/], [BIRDLE_LINE]: [/^[^{}]*$/],
+    [HEADING]: [/Google/, NO_PLACE], [VISITS_LINE]: [/GoatCounter/], [VIEWS_LINE]: [NO_PLACE], [PUZZLE_LINE]: [/^[^{}]*\{name\}[^{}]*$/],
+    [BIRDLE_LINE]: [NO_PLACE], [FOOTER_LINE]: [/GoatCounter/, NO_PLACE], [MORE]: [NO_PLACE],
   }
-  for (const text of [VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE]) assert.match(text, NAMES[text][0])
+  for (const text of Object.keys(NAMES))
+    for (const name of NAMES[text]) assert.match(text, name)
   let translated = 0
   for (const language of LANGUAGES) {
     const rows = other(language)
@@ -157,7 +163,32 @@ test('a translation keeps the names of its sentence, and the sentence about visi
     const visits = rows[VISITS_LINE].Translated
     if (visits) assert.doesNotMatch(visits, /Birdle|\{name\}/, `${language}: the sentence about visits`)
   }
-  assert.ok(translated >= 18, `only ${translated} translations were looked at`)
+  assert.ok(translated >= 36, `only ${translated} translations were looked at`)
+})
+
+// The question is one line and two buttons. It asks about Google Analytics and says nothing of the
+// count without cookies: the footer names the counter, in a line of its own. So the question's
+// line names the counter in no language, on a site that counts and on one that does not.
+test('the cookie question\'s one line does not name the counter without cookies, in English or in any translation', () => {
+  const counter = /goat\s*counter/i
+  let looked = 0
+  for (const text of [HEADING, OLD_HEADING]) {
+    assert.doesNotMatch(text, counter)
+    assert.ok(text.length <= 40, `the question's line is one short line: "${text}" has ${text.length} characters`)
+    for (const language of LANGUAGES) {
+      const { Translated } = other(language)[text]
+      if (!Translated) continue
+      looked++
+      assert.doesNotMatch(Translated, counter, `${language}: ${text}`)
+    }
+  }
+  assert.ok(looked >= 18, `only ${looked} translations were looked at`)
+
+  // And the template draws that line, the two choices and nothing else that holds words.
+  const template = read('src/app/consent/consent.component.html').replace(/<!--[\s\S]*?-->/g, '')
+  assert.deepEqual([...template.matchAll(/<([a-z][a-z-]*)/g)].map(([, tag]) => tag), ['mat-card', 'strong', 'div', 'button', 'button'])
+  assert.doesNotMatch(template, counter)
+  assert.doesNotMatch(read('src/app/consent/consent.component.scss'), /url\(/, 'the question draws no picture')
 })
 
 // What the site sends of a game is a name for a guess, by its number and by whether it solved the
@@ -183,7 +214,7 @@ test('no sentence about the count promises more than that something is counted: 
 // puzzle's number). scripts/count/add-strings.py takes the rows out; this holds what is built.
 test('a sentence about the count that the site shows no more is in no language file, in no translation memory and nowhere in the app', () => {
   const gone = Object.keys(retired.strings)
-  assert.equal(gone.length, 2)
+  assert.equal(gone.length, 3)
   for (const text of gone) {
     assert.ok(!(text in strings), `listed as retired and as a string: ${text}`)
     assert.ok(retired.strings[text], `no reason for retiring: ${text}`)
@@ -207,9 +238,9 @@ test('the translations that came with the strings are in the language files, unl
   }
 })
 
-// One sentence of the cookie question is about Google Analytics and one about the count. The
-// heading asks about the first alone while the second is switched on, and no sentence of either
-// says that the count can be looked at by a visitor.
+// The cookie question asks about Google Analytics alone, the footer says that visits are counted,
+// and neither they nor the sentences the README says for them say that the count can be looked at
+// by a visitor.
 test('no sentence about the count offers a visitor a look at the numbers', () => {
   for (const text of Object.keys(strings))
     assert.doesNotMatch(text, /dashboard|statistics|public|see the|look at|view the/i, text)
@@ -243,8 +274,15 @@ test('i18n/README.md has a note for each row of the count, and tells translators
   const note = text => at(text) < 0 ? '' : lines[at(text)].slice(`| ${text}|`.length).replace(/\|\s*$/, '').trim()
   const lost = 'a merge takes the workbooks and the language files from the other side, never this file'
 
-  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE])
+  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, FOOTER_LINE, MORE])
     assert.ok(note(text), `i18n/README.md has no row with a note for "${text}": ${lost}`)
+  // A translator is told which rows a page shows: the three sentences about what is counted are
+  // shown by none while the footer has its one line and the README says the rest.
+  const drawn = read('src/app/app.component.html') + read('src/app/consent/consent.component.html') + read('src/app/consent/consent.component.ts')
+  for (const [text, key] of [[VISITS_LINE, 'visits'], [VIEWS_LINE, 'views'], [PUZZLE_LINE, 'puzzle']])
+    assert.equal(/no page shows this sentence at present/i.test(note(text)), !new RegExp(`\\b(countLines|COUNT_WORDS\\.${key}|countWords\\.${key})\\b`).test(drawn),
+      `the note of "${text}" says that no page shows the sentence exactly while the question and the footer do not draw it`)
+  assert.match(note(HEADING), /do not name GoatCounter/, 'the note of the question\'s line tells translators not to name the counter in it')
   assert.match(note(PUZZLE_LINE), /\{name\}/, 'the note of the sentence about Birdle tells translators to keep the place of its name')
   assert.match(note(PUZZLE_LINE), /`every guess` or `each guess`/, 'the note of the sentence about Birdle tells translators not to promise every guess')
   for (const text of Object.keys(retired.strings))
@@ -252,7 +290,9 @@ test('i18n/README.md has a note for each row of the count, and tells translators
   assert.match(note(OLD_HEADING), /counts nothing/,
     `the row of "${OLD_HEADING}" says that it is the heading of a site that counts nothing without cookies: ${lost}`)
   assert.equal(at(HEADING), at(OLD_HEADING) + 1,
-    'the heading the published site shows is the row after the old heading, which is what the old heading\'s note says')
+    'the line the published site shows is the row after the old line, which is what the old line\'s note says')
+  assert.equal(at(MORE), at(FOOTER_LINE) + 1,
+    'the words of the footer\'s link are the row after the footer\'s line, which is what the line\'s note says')
 
   const paragraphs = lines.filter(line => line && !line.startsWith('|'))
   assert.ok(paragraphs.some(line => line.includes(`\`${BIRDLE_LINE}\``)),
@@ -263,4 +303,90 @@ test('i18n/README.md has a note for each row of the count, and tells translators
     'that paragraph tells translators that the rows say nothing of who can see the counts, and that a translation should not either')
   assert.match(facts, /`every guess` or `each guess`/,
     'that paragraph tells translators that no row says every guess or each guess, and that a translation should not either')
+})
+
+// ---- the README ----
+
+// The cookie question is one line and the footer has one short line, so neither says what is
+// counted. The footer's link leads to the part of the README that does, and that part says
+// everything the question and the footer said before they were short: each of the three sentences
+// about the count word for word, what Google Analytics counts after a yes, that nothing is asked
+// of Google before an answer or after a no, and that the settings are kept in cookies either way.
+// It says each once.
+const WHAT_ADDRESS = 'https://github.com/navarog/wingsearch#what-is-counted'
+/** What the question said under its line until it was one line: what a yes turns on, and what is kept either way. */
+const AFTER_A_YES = 'If you accept, Google Analytics counts visits and which features get used.'
+const EITHER_WAY = 'Your language and expansion settings are kept in cookies on this device either way.'
+
+/** The fragment GitHub gives a heading: small letters, a hyphen for each space, nothing for what is neither a letter, a digit nor a hyphen. */
+const anchor = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-')
+
+test('the footer\'s link leads to the part of the README that has its words as its heading', () => {
+  assert.equal(anchor('What is counted'), 'what-is-counted')
+  assert.equal(anchor('Feature request and bug report'), 'feature-request-and-bug-report')
+
+  const headings = read('README.md').split('\n').filter(line => /^#{1,6} /.test(line)).map(line => line.replace(/^#+ /, ''))
+  assert.equal(headings.filter(heading => heading === MORE).length, 1, `README.md has one part with the heading "${MORE}"`)
+  assert.equal(headings.filter(heading => anchor(heading) === anchor(MORE)).length, 1, 'no other heading of README.md has the same address')
+  assert.equal(WHAT_ADDRESS, `https://github.com/navarog/wingsearch#${anchor(MORE)}`)
+
+  // The address is written in the footer's template, as the footer's other links are, and opens
+  // as they do: a tab of its own that is told nothing of the page it came from.
+  const footer = read('src/app/app.component.html')
+  const links = [...footer.matchAll(/<a\b[^>]*>/g)].map(([link]) => link).filter(link => link.includes('countWords.more'))
+  assert.equal(links.length, 1, 'the footer has one link with the words "What is counted"')
+  assert.ok(links[0].includes(`href="${WHAT_ADDRESS}"`), `the link leads to ${WHAT_ADDRESS}: ${links[0]}`)
+  assert.ok(links[0].includes('target="_blank"') && links[0].includes('rel="noopener noreferrer"'), `the link opens a tab of its own: ${links[0]}`)
+  assert.ok(!/appAnalyticsEvent/.test(links[0]), 'the link sends no event: it is no part of what is counted')
+  // The browser tests read the link's address from one place, and it is this one.
+  assert.ok(read('e2e/count-lines.ts').includes(`'${WHAT_ADDRESS}'`), 'e2e/count-lines.ts holds the same address')
+  // No other file of the app writes it, and the question has no link at all.
+  assert.deepEqual(filesUnder('src/app').filter(file => read(file).includes('#what-is-counted') && !file.endsWith('.spec.ts')), ['src/app/app.component.html'])
+  assert.doesNotMatch(read('src/app/consent/consent.component.html'), /<a\b|href/)
+})
+
+test('the README\'s part "What is counted" says everything the question and the footer said, each once', () => {
+  const readme = read('README.md')
+  const from = readme.indexOf(`\n## ${MORE}\n`)
+  assert.ok(from >= 0, `README.md has the part "## ${MORE}"`)
+  const rest = readme.slice(from + 1)
+  const part = rest.slice(0, rest.indexOf('\n## ', 1) < 0 ? undefined : rest.indexOf('\n## ', 1))
+  const times = (text, where) => where.split(text).length - 1
+
+  const said = [
+    [VISITS_LINE, 'what is counted of every visit'],
+    [VIEWS_LINE, 'that the kind of page is counted'],
+    [PUZZLE_LINE.replace('{name}', 'Birdle'), 'what is counted of Birdle'],
+    [AFTER_A_YES, 'what Google Analytics counts after a yes'],
+    [EITHER_WAY, 'that the language and expansion settings are kept in cookies either way'],
+    [FOOTER_LINE, 'the footer\'s line'],
+    [HEADING, 'the question\'s line'],
+    [OLD_HEADING, 'the question\'s line on a copy that counts nothing'],
+  ]
+  for (const [sentence, what] of said) {
+    assert.equal(times(sentence, part), 1, `the part says ${what} once, word for word: "${sentence}"`)
+    assert.equal(times(sentence, readme), 1, `README.md says ${what} in that part and nowhere else: "${sentence}"`)
+  }
+  // The three sentences about the count are the app's own, which the test above holds to
+  // scripts/count/strings.json: the README cannot drift from what the site would say.
+  for (const sentence of [VISITS_LINE, VIEWS_LINE, PUZZLE_LINE])
+    assert.ok(read('src/app/count.service.ts').replaceAll('\\\'', '\'').includes(`'${sentence}'`), sentence)
+
+  // Nothing is asked of Google before an answer or after a no, said once.
+  const google = part.split(/(?<=[.:])\s+/).filter(sentence => /nothing is requested from Google/i.test(sentence))
+  assert.equal(google.length, 1, 'one sentence of the part says that nothing is requested from Google')
+  assert.match(google[0], /until you have answered/i, 'before an answer')
+  assert.match(google[0], /after you decline/i, 'after a no')
+  assert.equal(times('requested from Google', readme), 1, 'README.md says it nowhere else')
+
+  // It promises no more of a guess than the pages do, and offers no look at the numbers.
+  assert.doesNotMatch(part, /\b(every|each|all)\s+(of\s+)?(the\s+|a\s+|your\s+)?(game's\s+)?(guess|guesses|try|tries|attempt)/i)
+  assert.doesNotMatch(part, /dashboard|statistics page|see the (numbers|counts)/i)
+  // The part is a document and cannot follow the two lines as the pages do. It names the two
+  // switches and says what an empty line means, so that it is true of a build with a line emptied
+  // and either line is still the whole change: nothing here holds the part to the state of the lines.
+  for (const name of ['count-visits', 'count-views']) assert.ok(part.includes(`\`${name}\``), `the part names the line ${name}`)
+  assert.match(part, /where a line is empty, what it switches is not counted/, 'the part says what an empty line means for what it lists')
+  // No host of the counter's is written there: the addresses stand in the two lines of src/index.html.
+  assert.doesNotMatch(readme, COUNTER_HOST)
 })

@@ -51,8 +51,8 @@ What the count is follows the build's two count lines: with a views address also
 It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
 once,
 and says what a build with those lines asks the counter for and what its pages say:
-the heading of the cookie question (`QUESTION`),
-the line about the count in the question and the footer,
+the one line of the cookie question (`QUESTION`),
+the footer's line about the count with the words of its link,
 whether Birdle's sheets have their sentence,
 and the requests of a page that is loaded,
 a page that is opened,
@@ -146,18 +146,21 @@ one console line again.
 The last groups hold the words to what is sent (on the build as it is,
 handed a visits address alone,
 both addresses and none,
-in three of the translated languages,
+in three of the translated languages and in one that has none of the rows,
 and no link to the counter anywhere) and the question on a first visit at 1280x800,
 1000x800 and 390x844:
 its buttons and the two links under it each take a press at their middle and near both ends,
 the question is inside the window,
-and its line about the count ends above the falcon.
-The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
+and its three texts,
+the line and the two choices,
+stand out from its plain ground.
+The footer's line is held to one row at 1280 and 1000px, and at 720px and on a phone, where it takes two, to rows alike in length, so that it does not end on one word alone.
 The how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
-With no visits address the question is the box it always was at those three sizes:
-347 by 200px,
+With no visits address the question is the same box with the line it always had,
+at those three sizes:
+one row from 850px and no taller than 120px on the phone,
 its buttons and the links taking their presses,
-its four texts held to the picture under them,
+its three texts held to its ground,
 and the list where it was once the question is answered.
 Jost,
 Open Sans,
@@ -1113,6 +1116,58 @@ It also checks the banner can still be answered,
 that a first visit still shows a card on the first screen,
 and that reopened from the footer at the end of the full list (with cards still loading) it is on screen.
 
+[consent-one-line.spec.ts](consent-one-line.spec.ts) holds the cookie banner to one line and two buttons.
+It finds the banner by its place in the search form and not by its words, and reads what the browser has drawn of it on a first visit.
+At 1280x800 the line and both buttons are one row in a box no taller than 72px, in English and, a test a language, in every language of `i18n/languages.json`.
+The same test then makes the window 1100 and 1000px wide,
+where the box stands beside the row of chips and is no wider than half the window and 10px:
+the line is one row there,
+with the buttons beside it in a box no taller than 72px or under it in one no taller than 120px.
+Which languages have their buttons under the line there follows the device's letters,
+because the banner is set in a font of the device,
+so the test names none and writes down which it found (an annotation of the test):
+on the machine it was written on,
+the Japanese banner at 1100px and the German,
+the Japanese,
+the Polish and the Ukrainian one at 1000px.
+At 390x844 the box is no taller than 120px, with the English line on one row and the buttons under it or beside it, and at 320x568 nothing of it is cut off and nothing reaches out of the window.
+At every size the elements of the box that hold words are the line and the two buttons and no other,
+the box holds no picture (no picture element, and no ground that is one) and does not name the counter without cookies,
+the two buttons are one size,
+44px tall or more,
+side by side,
+each on one row,
+and neither the box nor the page is wider than the window.
+A test a language then shows the banner on the phone,
+at 390 and at 320px wide:
+the line is the language's own from the build's language file,
+or the English one marked as English where the language has no row,
+on two rows at the most,
+in a box no taller than 150px,
+and the footer's line is in the same language.
+The footer has one line about the count and after it a link,
+above "Cookie settings":
+the test reads the link's words,
+its address and how it opens,
+and never follows it,
+because it leads to another site.
+On a build that counts nothing the footer has no such line, and the test says so.
+On a first visit,
+with the banner unanswered,
+at 1280x800,
+1000x800 and 390x844,
+the link,
+"Cookie settings" and the banner's two buttons must each take a press at their middle,
+with a search that finds one card so that the page ends there,
+and no cookie may be written.
+What the answers do is not in this file: smoke.spec.ts, consent-placement.spec.ts, question-leaves.spec.ts and view-address.spec.ts hold it, as before.
+Checked against a build of the commit before the banner became one line:
+every test of the file fails there,
+on the box's 274px,
+on the paragraphs in it,
+on its picture,
+on the counter's name and on the footer's three sentences.
+
 [filter-buttons.spec.ts](filter-buttons.spec.ts) is about the rows of buttons in the filter panel (power colours, foods, nests, beaks, promo packs).
 It makes the clicks of a player who has not seen the panel before and compares the list with the card data of the build under test:
 one click on yellow lists the birds with a yellow power and no others;
@@ -1543,7 +1598,8 @@ which a visitor who chooses Robbie's birds is shown,
 and not the list of plate credits,
 which the page of every bird that has a plate opens.
 The bird's page they open is the Osprey's, which has a plate: the lines of the credit under it are read with the page, each on the sheet's paper.
-The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden): the cookie question.
+The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden).
+No test does today: the cookie question stood on a picture until it became one line, and its ground is one plain colour now.
 On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
 The footer's text is not looked at.
 The reader follows a text's own ancestors,
@@ -2338,20 +2394,19 @@ with nothing animating on the row of chips;
 at rest it is 300px under the closed panel,
 and where a visitor who has answered finds it after a reload.
 After the footer's link, answering the floating banner must move nothing.
-On the site without the row of chips the first card does not move on a wide window (616px at 1280x800,
-613.1 at 1024x768,
-641.2 at 1920x1080:
-the banner and the link under it take what the room takes),
-and on the phone it goes from 373 to 152 in one step.
-That is the English banner, 200px tall.
-The German one is 240px,
-so on the German site the list starts 40px lower and goes up by that when the banner leaves,
-with and without the row of chips;
-the same is asked there at 1280x800,
-by the banner's own height:
-one step up,
-by exactly what it is taller,
-for the answer and for the footer's link.
+The room has 200px for the banner, and the banner is one line and two buttons, one row of 56px on a wide window.
+So the first card does not move there (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080), with and without the row of chips, and on the phone it goes up to 96px under the panel in one step.
+A banner taller than the 200px would put the list lower, and the tests hold the step to exactly what the banner is taller, which for one row is nothing.
+The same is asked on the German site at 1280x800, where the words are a translator's, for the answer and for the footer's link.
+The last wide tests open and close the filters with the banner still in the form,
+at the three wide sizes in English and at 1000x800 on the German site,
+where the banner's buttons stand under its line,
+and read where the list starts and where the panel ends in every frame until the list has stood still for thirty.
+The list must never go against the panel,
+the room under the panel must stay between what it was and what it comes to,
+and with a banner of one row it must be within 2px of where the panel's own progress puts it.
+A banner whose buttons stand under its line is 28px taller than the form keeps room for under the open panel, and the room may be smaller by that in the frames of the closing, which is with the panel.
+For one build the closing did not slide: the list stepped 59px down in its first frame and then went up with the panel, and on a build of that commit each of these tests fails and names the step.
 
 [languages.spec.ts](languages.spec.ts) is about the languages.
 The page says which one it is shown in:
@@ -2359,9 +2414,11 @@ The page says which one it is shown in:
 German's after a switch and English's again,
 and on the English site no element says a language of its own.
 In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
-Of the cookie question that is each sentence about the count that the German file has no row for,
+Of the cookie question that is each of its three texts,
+the line and the two choices,
+that the German file has no row for,
 and nothing else:
-the test reads the German file and the build's two count lines for which those are,
+the test reads the German file for which those are,
 so it does not change when a translator writes one.
 A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
 In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
@@ -3147,8 +3204,10 @@ and then with their two rows emptied,
 where they are English and say so,
 under the plate,
 in the list and in the bird's row of the list;
-and the lines about the count without cookies on a first visit,
-first as the German file has them and then in a German that lacks them.
+and the cookie question's line,
+the footer's line about the count and its link on a first visit,
+first in a German that has the first two and lacks the words of the link,
+and then in a German that lacks all three.
 The test of the count is skipped on a build that counts nothing, which says nothing of a count.
 Two views came with the rows of filter buttons and the larger pictures of the plates.
 The open filter panel:

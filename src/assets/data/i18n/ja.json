@@ -2068,9 +2068,6 @@
     "\u00d7": {
       "Translated": null
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "Google \u30a2\u30ca\u30ea\u30c6\u30a3\u30af\u30b9\u3067\u3082\u8a2a\u554f\u3092\u30ab\u30a6\u30f3\u30c8\u3057\u3066\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "\u3059\u3079\u3066\u306e\u8a2a\u554f\u306f GoatCounter \u304c Cookie \u3092\u4f7f\u308f\u305a\u306b\u30ab\u30a6\u30f3\u30c8\u3057\u307e\u3059\u3002\u5bfe\u8c61\u306f\u3001\u3069\u306e\u30b5\u30a4\u30c8\u304b\u3089\u6765\u305f\u304b\u3068\u3001\u30a2\u30af\u30bb\u30b9\u5143\u306e\u56fd\u3067\u3059\u3002"
     },
@@ -2907,6 +2904,15 @@
     },
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": "Google \u30a2\u30ca\u30ea\u30c6\u30a3\u30af\u30b9\u3067\u8a2a\u554f\u3092\u30ab\u30a6\u30f3\u30c8\u3057\u3066\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": "\u8a2a\u554f\u306f GoatCounter \u304c Cookie \u3092\u4f7f\u308f\u305a\u306b\u30ab\u30a6\u30f3\u30c8\u3057\u307e\u3059\u3002"
+    },
+    "What is counted": {
+      "Translated": "\u30ab\u30a6\u30f3\u30c8\u3055\u308c\u308b\u5185\u5bb9"
     }
   },
   "parameters": {

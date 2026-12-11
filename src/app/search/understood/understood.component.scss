@@ -35,24 +35,10 @@
         // form by the footer's "Cookie settings", the row has the room's 300px again as its
         // least height. A transition runs from one length to another and never from a keyword,
         // so the room is there in one step. From 0 the transition above played: the cards
-        // jumped up to the panel and slid down again.
+        // jumped up to the panel and slid down again. (The form's grid keeps the room's height
+        // meanwhile, and is what slides when the panel opens and closes: search.component.scss.)
         min-height: auto;
         margin: 0;
-    }
-}
-
-// The one slide the keyword above would have cost: on a first visit the panel opens and the room
-// under it grows from nothing to its 100px, in step with the panel as above. It starts when the panel
-// of a form that holds the question opens and at no other moment: the rule is outside the width's
-// query, so a window that is made wider does not start it (below 850px it runs from nothing to
-// nothing), the panel is closed when the page starts, and a form is never handed the question later.
-:host-context(app-search.with-question .search-area.expanded) {
-    animation: room-opens 225ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-@keyframes room-opens {
-    from {
-        min-height: 0;
     }
 }
 
