@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { COUNTS, LINE, MORE, PUZZLE_ROW, QUESTION, SAYS } from './count-lines'
+import { COUNTS, FOOTER, QUESTION, SAYS, WHAT } from './count-lines'
 import { test, expect, openFilters } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -275,49 +275,44 @@ test('in German the sentence about a book\'s name for the bird and the list\'s s
   await english(list.locator('li .fact', { hasText: name }), 'the sentence in the bird\'s row without a German row')
 })
 
-test('in German the lines about the count without cookies are marked sentence by sentence, each where the language lacks it', async ({ page, context }) => {
+test('in German the cookie question\'s line, the footer\'s line about the count and its link are marked each where the language lacks it', async ({ page, context }) => {
   test.skip(!COUNTS.visits, 'this build counts nothing without cookies, and says nothing of a count')
-  // The sentences of the line, each an element of its own, with what each says of its language.
-  const marks = (line: Locator) => line.locator('> span').evaluateAll(sentences => sentences.map(sentence =>
-    [sentence.getAttribute('lang'), sentence.getAttribute('dir')].filter(Boolean).join(' ')))
-  // The sentences that came after the first are rows no language has today: emptied by name, so
-  // that the test is the same on the day a translator fills one.
-  await germanWith(context, { [MORE]: null, [PUZZLE_ROW]: null })
+  // The footer's line is its sentence and the link after it, each an element of its own, with what each says of its language.
+  const marks = (line: Locator) => line.locator('> *').evaluateAll(parts => parts.map(part =>
+    [part.getAttribute('lang'), part.getAttribute('dir')].filter(Boolean).join(' ')))
+  // A German that has the question's line and the footer's sentence and lacks the words of the
+  // link: set by name, so that the test is the same whatever a translator writes.
+  await germanWith(context, {
+    [QUESTION]: 'Darf Google Analytics deinen Besuch zählen?', [FOOTER]: 'Besuche werden mit GoatCounter gezählt, ohne Cookies.', [WHAT]: null,
+  })
   // A first visit by a link that names the language: the question is on the page.
   await page.goto('?lang=de')
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   const question = page.locator('app-consent')
-  // The footer has the same line for good, above "Cookie settings".
+  // The footer has its line for good, above "Cookie settings".
   const footer = page.locator('span.counted')
-  await expect(question.locator('.counted')).toBeVisible()
   await expect(footer).toHaveCount(1)
-  // The German file has the heading and the line's first sentence: neither is marked. A sentence
-  // it lacks is English in the middle of that line, and says so by itself.
+  // The question's line and the footer's sentence are German and unmarked. The link is English
+  // at the end of that line, and says so by itself.
+  await expect(question.locator('#consent-heading')).toHaveText('Darf Google Analytics deinen Besuch zählen?')
   await own(question.locator('#consent-heading'))
-  const later = SAYS.sentences.slice(1)
-  for (const line of [question.locator('.counted'), footer]) {
-    await expect(line.locator('> span')).toHaveCount(SAYS.sentences.length)
-    await expect(line.locator('> span').first()).not.toHaveText(LINE)
-    await expect(line.locator('> span').last()).toHaveText(later.at(-1))
-    await expect.poll(() => marks(line)).toEqual(['', ...later.map(() => 'en ltr')])
-    // The line itself says nothing: a mark on it would be the language of the German sentence too.
-    await own(line)
-  }
+  await expect(footer).toHaveText(`Besuche werden mit GoatCounter gezählt, ohne Cookies. ${WHAT}`)
+  await expect.poll(() => marks(footer)).toEqual(['', 'en ltr'])
+  // The line itself says nothing: a mark on it would be the language of the German sentence too.
+  await own(footer)
 
-  // The same visit in a German that lacks them all. The puzzle's name is put into its sentence
-  // after the translation, so that sentence's row is the sentence with the name's place.
-  await germanWith(context, { [QUESTION]: null, [LINE]: null, [MORE]: null, [PUZZLE_ROW]: null })
+  // The same visit in a German that lacks all three.
+  await germanWith(context, { [QUESTION]: null, [FOOTER]: null, [WHAT]: null })
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await expect(question.locator('#consent-heading')).toHaveText(QUESTION)
   await english(question.locator('#consent-heading'))
-  for (const line of [question.locator('.counted'), footer]) {
-    await expect(line.locator('> span')).toHaveText(SAYS.sentences)
-    await expect(line).toHaveText(SAYS.line)
-    await expect.poll(() => marks(line)).toEqual(SAYS.sentences.map(() => 'en ltr'))
-  }
-  // The sentence under them is a row the language still has.
-  await own(question.locator('.text'))
+  await expect(footer).toHaveText(SAYS.line)
+  await expect.poll(() => marks(footer)).toEqual(['en ltr', 'en ltr'])
+  await own(footer)
+  // The question's two choices are rows the language still has.
+  await expect(question.locator('button')).toHaveCount(2)
+  for (const choice of await question.locator('button').all()) await own(choice)
 })
 
 test('in German the part about the bird says that it is English, and a word of the site\'s in it that German has says German', async ({
