@@ -15,7 +15,10 @@ has a check that CI runs, in plain Python, to hold a part of some birds' pages t
 of a run that the test makes up. So is [i18n/](i18n/), which needs Node and nothing else: a data
 test runs its two tools with `--check`, to hold the translation memory to the workbooks and the
 language files to the memory. And [flags/](flags/): a data test runs its check, which needs Node
-and nothing else, to hold the flag pictures to the record of where each is from.
+and nothing else, to hold the flag pictures to the record of where each is from. And
+[art-wanted/](art-wanted/): a data test runs its script, which needs Node and nothing else, to hold
+the list of the birds for which no free painted plate was found, which is a file of the app's
+bundle.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -409,6 +412,27 @@ new row into every workbook and regenerates the language JSON. It works by the f
 `card-page/strings.py` and `daily/add-strings.py`, stops at a row somebody has translated, and
 writes no translation. `--check` writes nothing.
 `test/bird-display.test.mjs` fails while the footer's line lacks a row or the row that went is back.
+
+## [art-wanted/](art-wanted/) — the birds for which no free painted plate was found
+
+`art-wanted.mjs` writes `src/app/art-wanted/art-wanted.json`, the list of the cards for which no
+free painted plate was found: a card's id and, beside it, its English name. A card of the list
+that has no historical plate carries a sign on its silhouette that asks for hand-made art, and the
+list is part of the site's bundle. With a file, `node scripts/art-wanted/art-wanted.mjs <list.tsv>`,
+it takes a new list (tabs between the columns, the ids in the column `card_id`, and in a column
+`name`, where there is one, each card's English name): it refuses an id that is no bird's or
+hummingbird's card and a name that is not the card's, and leaves out a card that has a plate.
+`--mend` writes the list again as the tree stands, after an import of plates or after card data
+was made again: without the cards that have a plate, and with an entry whose name is another
+card's now moved to that card. `--check` writes nothing and names each fault, and `--count`
+prints how many cards carry the sign. Plain Node, no package, no request;
+`test/art-wanted.test.mjs` runs it on the committed list and on changed copies.
+
+`add-strings.py` is the one change the sign makes to the translation workbooks, as a script that
+can be run again on a newer `master`: it adds the sign's words, which it reads from
+`src/app/art-wanted/art-wanted.ts`, to the `Other` sheet of `i18n/template.xlsx`, has
+`transform/sync-i18n-sheets.py` copy the row into every workbook and regenerates the language
+JSON. `--check` writes nothing.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 

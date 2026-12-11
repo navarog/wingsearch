@@ -470,7 +470,10 @@ test('Tab reaches the card and then its sign, Shift+Tab goes back to the card, a
 // Every card that carries the sign, in the list and on its page, at the two sizes of each project:
 // the sign lies on none of the card's marks, also with the ring the keyboard draws round it, it is
 // inside the card, it is large enough for a mouse or a finger, and all of its words are there.
-// The cards are gone through in halves, so that no test is long.
+// The cards are gone through in halves, so that no test is long. Each says a limit of its own, by
+// the rule of README.md ("How long a test may take"): a load took 2 s and a look half a second at
+// the most on a busy machine (11 Dec 2026), which is 12 s for a half of twenty-one cards, and the
+// limit is 60 s.
 const HALVES = [CARRYING.slice(0, Math.ceil(CARRYING.length / 2)), CARRYING.slice(Math.ceil(CARRYING.length / 2))]
 const LIST_SIZES = { desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [330, 640]] }
 const PAGE_SIZES = { desktop: [[1280, 800], [1000, 800]], phone: [[390, 844], [320, 568]] }
@@ -482,6 +485,7 @@ for (const [project, sizes] of Object.entries(LIST_SIZES)) {
         page, context, baseURL,
       }) => {
         test.skip(test.info().project.name !== project, 'this size is the other project\'s')
+        test.setTimeout(60_000)
         await returning(context, baseURL)
         await page.setViewportSize({ width, height })
         await page.goto('./')
@@ -508,6 +512,7 @@ for (const [project, sizes] of Object.entries(PAGE_SIZES)) {
         page, context, baseURL,
       }) => {
         test.skip(test.info().project.name !== project, 'this size is the other project\'s')
+        test.setTimeout(60_000)
         await returning(context, baseURL)
         await page.setViewportSize({ width, height })
 

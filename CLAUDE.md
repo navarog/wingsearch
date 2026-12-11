@@ -26,6 +26,7 @@ npm run lint           # eslint (angular-eslint); clean, and blocking in CI — 
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
+node scripts/art-wanted/art-wanted.mjs <list.tsv>   # takes a new list of the birds for which no free painted plate was found; `--mend`, `--check` and `--count` beside it (see "The sign that asks for hand-made art")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -447,6 +448,24 @@ a bird's and a hummingbird's card that paint no bird while they wait and print t
 a card of the list's first screen painting its bird in the turn it is drawn in,
 a card that is not the list's painting its bird at once,
 and a card that follows a change of the display once it paints.
+`src/app/art-wanted/art-wanted.spec.ts` holds the sign that asks for hand-made art (see "The sign that asks for hand-made art"):
+which cards carry it,
+a card of the list that has no plate,
+with the plates as the display and with no other,
+and with a list of the spec's own a card of the list that has a plate,
+which carries none;
+the sign as one link to the bird-art form with the card's English name and its id,
+in a tab of its own,
+named by its words,
+the bird and what the link does;
+its words in a language that has them and the mark on them in one that has not;
+the list's template,
+where the sign follows the card's control in the tile and no link stands inside a control;
+a bird's page,
+where it follows the card in the card's place and is gone once the players' file has a picture of the bird;
+and a card that is drawn by itself,
+as the daily puzzle draws one,
+which has none.
 `src/app/app.component.spec.ts` holds the footer's line about the painted birds:
 its sentence,
 which is said whatever the display,
@@ -827,6 +846,26 @@ with the reading tried on a planted condition;
 only the list hands its bird and hummingbird cards the wish to wait for their picture until they are near;
 and the link previews are drawn for a visitor whose stored choice is the silhouettes,
 which the store's first state honours.
+`test/art-wanted.test.mjs` holds the list of the birds for which no free painted plate was found (see "The sign that asks for hand-made art"):
+every entry is a bird's or a hummingbird's card under the name the card data has for its id,
+none has a plate and none stands twice,
+and a fault is named with the command that mends it;
+it tries the check on lists with one fault each,
+and runs `scripts/art-wanted/art-wanted.mjs` on copies in a folder of temporary files:
+a list it mends,
+a name it stops at,
+a new list it takes,
+one it refuses,
+and the number it prints;
+the app imports the list and nothing fetches it,
+no build copies it as a file,
+and only a spec can try another list;
+the sign is one link of its own,
+drawn by the list's template and by a bird's page and by nothing else,
+never inside a card's control,
+with nothing of it counted;
+its words are a row of every language file;
+and this guide names the list and its commands.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -1880,6 +1919,44 @@ each asked for once,
 and moving no card;
 a visitor who chose the silhouettes asked to wait the same way and sent no plate;
 and a page on its way to paper painting every card that still waits.
+`e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
+on cards it finds by the list and by the files of the build:
+a bird and a hummingbird of the list that have no plate carrying the sign in the list,
+with the form's address,
+the link's name and a tab of its own;
+no sign on a bird without a plate that is not on the list,
+on a bird with a plate,
+or on a bird of the list that has a plate,
+for which the test answers the request for the site's script with another list in it;
+the sign after the card's control in the tile,
+and no link inside a card's control;
+a bird's page with the sign on its card,
+and without it once a made-up player's picture of the bird is there,
+while the bird's card in the list keeps it;
+no sign with the silhouettes or Robbie's birds chosen,
+by a stored choice and by a choice made in the panel;
+a press and Enter on the sign opening the form in a tab of its own,
+in a browser profile of the test's own where the form's address is answered by the test,
+with the list left where it is,
+and a press beside the sign opening the bird's page;
+Tab reaching the card and then its sign,
+which shows a ring;
+every card that carries the sign,
+in the list and on its page,
+at two sizes of each project,
+with the sign and that ring on none of the card's marks,
+inside the card,
+of a size for a mouse or a finger and with all of its words;
+the words standing out from their ground;
+in German the English words saying that they are English,
+and a long made-up translation staying on the card;
+on a first visit at 1280x800,
+1000x800 and 390x844 the sign taking a press at its middle and just inside each end,
+with no cookie written;
+a first visit asking for the same files with the sign on its first screen as without it,
+and the build holding no file of the list;
+a press on the sign telling Analytics nothing;
+and the daily puzzle with no sign in a row or on the card of its reveal.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -8251,6 +8328,7 @@ a card that has a plate is painted with it,
 in the list,
 on the card of its page and in the daily puzzle,
 and a card without one keeps its silhouette (see "The historical plates" for how many cards have one).
+Where no free painted plate was found for a bird, that silhouette carries a sign that asks for hand-made art (see "The sign that asks for hand-made art").
 Until December 2026 it was the silhouettes, and the plates were a pack to be chosen.
 `DEFAULT_ASSET_PACK` in `asset-packs.ts` is the one constant that says so.
 
@@ -8361,6 +8439,102 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
 - **Not done.**
   The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
   On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
+
+### The sign that asks for hand-made art
+
+A bird for which no free painted plate was found keeps its silhouette,
+and the silhouette carries a sign:
+"Draw this bird for Wingsearch?",
+a link to the bird-art form with the bird filled in ([src/app/art-wanted/](src/app/art-wanted/)).
+It is shown to a visitor whose display is the historical plates, in the list and on the bird's page, and nowhere else.
+
+- **Which birds: a list in the repository, and the plates.**
+  `src/app/art-wanted/art-wanted.json` lists the cards for which no free painted plate was found, each by its id and its English name.
+  A card carries the sign where it is on the list and the historical plates have no picture of it (`artWanted()` in `art-wanted.ts`).
+  So a card that gets a plate loses its sign by that alone.
+  A bird without a plate that is not on the list has no sign: its plate is held back, or nobody has looked for one, and the site does not say of such a bird that no plate was found.
+  The name beside each id is there because ids are positions (see "Card IDs are positional and load-bearing"): card data that was made again and moves an id is seen by the name, and mended by it.
+- **The list is written by one command, never by hand**: `node scripts/art-wanted/art-wanted.mjs <list.tsv>` takes a new list.
+  A new list is a text file with tabs between its columns: a column `card_id`, and where it has a column `name`, the card's English name in it.
+  The command refuses a list with an id that is no bird's or hummingbird's card, or with a name that is not that card's, and then writes nothing; it leaves out a card that has a plate, and says which.
+  `node scripts/art-wanted/art-wanted.mjs --mend` writes the list again as the tree stands:
+  without the cards that have a plate,
+  with a card that stood twice written once,
+  and with an entry whose name is another card's now moved to that card.
+  **Run it after an import of plates and after card data was made again.**
+  `--check` changes nothing and names each fault, and `test/art-wanted.test.mjs` fails on the same faults, with the command.
+  `node scripts/art-wanted/art-wanted.mjs --count` prints how many cards carry the sign.
+  The script is plain Node, with no package and no request.
+- **The list travels in the bundle, and a visit asks for nothing because of the sign.**
+  `art-wanted.ts` imports the list's cards by name,
+  so the site's script holds the ids and the names and not what the file says of itself,
+  and the first cards of the list have their signs when the page is first drawn.
+  The sign is words in the site's own text face: it has no picture and no icon, which would be a file.
+  **Do not move the list under `src/assets`, and do not fetch it.**
+- **With the plates as the display, and with no other** (`showsArtSign()`).
+  There a silhouette among the plates is a bird without one, which is what the sign is about.
+  A visitor who chose the silhouettes or Robbie's birds, or a local build's pack, is shown every card as it was.
+  The link previews are drawn for a visitor whose stored choice is the silhouettes, so no preview has a sign.
+  The daily puzzle draws a bird's picture in a row and a card by itself in its reveal, and the sign is no part of a card: the puzzle has none.
+  Neither has a bonus card's dialog, or the page a card's address is served with before the app starts.
+- **The sign is a link of its own, beside the card's control and never inside it.**
+  A card of the list is one control that opens the bird's page (a `mat-card` with `role="button"`),
+  and a link inside a button is a control that a screen reader and the keyboard cannot tell from the button.
+  So `display.component.html` draws `app-art-wanted` in the card's tile after the card's control,
+  and the sign lies over the silhouette:
+  a press on the sign opens the form,
+  a press anywhere else on the card opens the page,
+  and Tab comes to the card and then to its sign.
+  On a bird's page `bird-card-detail.component.html` draws it after the card, inside `.card-content`.
+  **After the card, in both**: `tools/card-pages/card-previews.mjs` copies the first thing in `.card-content` into a link's preview picture, and that has to be the card.
+  The link opens a tab of its own with `rel="noopener noreferrer"`,
+  and its address is `submitArtUrl()`,
+  the address of the link in the "Fan art" part:
+  the card's English name and its id,
+  and nothing of the visitor.
+  Its name for a screen reader is its words, the bird's name as the visitor's cards print it, and "(opens GitHub in a new tab)".
+- **The sign's room is a share of the card that no mark of a card reaches.**
+  Whoever draws the sign gives it a box that is the card's (`.card-tile` and `.card-content` are `position: relative` for that),
+  and the sign's element is laid out in shares of that box:
+  from 25% to 95% of its width and from 28% to 60.5% of its height.
+  Measured on every card of the list,
+  in the list and on its page,
+  in windows from 320 to 1280px wide:
+  the left column of a bird card (points, nest, eggs, beak) ends at 19.2% of the width,
+  the name box of a bird card or a hummingbird card at 27.3% of the height at the most,
+  and the wingspan begins at 63.5% of the height.
+  The sign stands at the foot of that room, as wide as its words and never wider or taller than the room.
+  The room takes no press (`pointer-events: none`), so a press beside the sign is the card's.
+  The letters follow the card's height (`cqh` of the room) between 11 and 16px, and on a small card the words take two lines.
+  **The words give way and the target does not**:
+  a longer translation takes more lines,
+  up to four,
+  and then ends in dots,
+  while the link keeps 44px of height below 600px and on a coarse pointer,
+  and 24px elsewhere.
+  The words are `#33627a` on white, 6.63 to 1, inside a dashed line of the same colour, so that the sign reads as the site's own and not as a part of the printed card.
+  The keyboard shows on it as a ring of 3px, 2px away, with white inside it; the room's edges keep that ring off the card's marks, by 1.6px on the smallest card the list draws (150px wide).
+  **A mark that is added to a card, or moved, and reaches into the room fails `e2e/art-wanted.spec.ts`**, which reads every card that carries the sign at two sizes of each project.
+- **The list follows the list alone; a bird's page follows what the page knows.**
+  The list asks for no file to learn whether a player has sent a picture of a bird.
+  A bird's page has the players' file (see "The Fan art part of a bird's page"),
+  and where that file has a picture of the bird the page's card carries no sign (`sent`),
+  while the bird's card in the list keeps its sign until the list is written again.
+  While the file has not answered, and when it could not be fetched, the page's card has the sign.
+- **The page's "Fan art" part is as it was.**
+  It says that there is no fan art of the bird yet, and has the link "Submit your art" to the same address.
+  The two never stand in one window:
+  on every page that carried the sign when that was measured (11 Dec 2026),
+  the part's link ends 936px or more below the sign's top at 390x844,
+  and 956px or more at 1280x800.
+- **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
+  No language has the row translated,
+  so every other language shows it in English,
+  marked as English on the words' own element:
+  the link's name holds the bird's name in the visitor's language,
+  so the mark cannot stand on the link.
+  `i18n/README.md` tells translators what the sign is, and to promise nothing in it.
+- **Nothing is counted**: the sign carries no `appAnalyticsEvent` and sends no event when it is pressed, and the count without cookies is told nothing of it.
 
 ### The AI-made pack is for a local build only
 
@@ -9657,6 +9831,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `images/` (card art),
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
+`art-wanted/` (the list of the birds for which no free painted plate was found),
 `ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
 and write nothing in the tree:
@@ -9673,6 +9848,9 @@ in memory,
 which needs Node and nothing else,
 on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
+`art-wanted.test.mjs` runs `art-wanted/art-wanted.mjs`,
+which needs Node and nothing else,
+on the committed list and on changed copies in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder,
@@ -9683,14 +9861,17 @@ and `plate-boxes.test.mjs` runs `plates/plate-boxes.mjs`,
 which needs Node and nothing else,
 on the committed pictures and on copies in a temp folder);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with three additions:
+with four additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
 `images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
 which are committed as well (see "The site's logo");
-and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
-which is part of the bundle (see "A bird's page").
+`plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
+which is part of the bundle (see "A bird's page");
+and `art-wanted/art-wanted.mjs` writes the list of the birds for which no free painted plate was found,
+`src/app/art-wanted/art-wanted.json`,
+which is part of the bundle too (see "The sign that asks for hand-made art").
 `scripts/bird-side/` is of another kind:
 its check and the faults it plants are plain Python with no dependency and make no request,
 and CI runs both,
@@ -9934,6 +10115,7 @@ because it leaves a link for every SVG it reads where it keeps its temporary fil
 
 Players send a picture of a bird through an issue form, `.github/ISSUE_TEMPLATE/bird-art.yml`.
 A bird's page shows the pictures in its "Fan art" part, which also has the link to the form (see "The Fan art part of a bird's page"); the pack holds none yet.
+The sign on the silhouette of a bird for which no free painted plate was found leads to the form as well (see "The sign that asks for hand-made art").
 What is here is the form, where the pictures go, and the only way in.
 
 - **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`.

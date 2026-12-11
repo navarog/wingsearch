@@ -1877,6 +1877,85 @@ A visitor who chose the silhouettes must be asked to wait the same way and must 
 And a page that is told it goes to paper (`beforeprint`) must paint every card that still waits, without a scroll.
 A test of another spec that reads the picture of a tile brings the tile near first.
 
+[art-wanted.spec.ts](art-wanted.spec.ts) is about the sign that asks for hand-made art (`src/app/art-wanted`):
+a link on the silhouette of a bird for which no free painted plate was found,
+for a visitor whose display is the historical plates.
+No test names a bird for being on the list or for having no plate:
+each takes the first card of its kind by the list (`src/app/art-wanted/art-wanted.json`) and by the files of the build,
+and the tests that go over every card that carries the sign read the list when the tests are listed.
+A bird and a hummingbird of the list that have no plate must carry the sign in the list:
+one link to the bird-art form with the card's English name and its id,
+which opens a tab of its own and is named by its words,
+the bird's name and "(opens GitHub in a new tab)".
+It must stand in the tile after the card's control, and no card's control may hold a link.
+A bird without a plate that is not on the list and a bird with a plate must carry none, in the list and on their pages.
+**For a bird of the list that has a plate the test brings a list of its own.**
+The build holds the list in its script and has no door for another,
+so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
+which it finds by the list's first entry as the build wrote it,
+and it fails where it does not find the list exactly once.
+The list it writes has one bird more that has a plate, which must carry no sign, and one bird more that has none, which must carry it: that the second does shows that the page went by the test's list.
+On a bird's page the sign must follow the card in the card's place, and the one other link to the form on the page must be the "Fan art" part's, to the same address.
+With a made-up player's picture of the bird the page's card must have no sign, the next bird of the list on the same open page must have its own, and the bird's tile in the list must keep its sign.
+With the silhouettes or Robbie's birds stored as the visitor's choice no card may carry a sign, in the list or on a page, and a choice made in the panel must take the sign away and bring it back.
+**The test that presses the sign for real opens a browser profile of its own**,
+in which every address of another host is answered by the test with an empty page,
+and a host of Analytics or of the counter is refused.
+A press on the sign and Enter on it must each open the form's address in a new tab that cannot reach the page it came from,
+with the list left at its address and no card opened;
+a press on the card inside the sign's room,
+beside the sign,
+must open the bird's page;
+and a press on the sign of that page must open the form and leave the page open.
+The requests that left the site must be those three, to the form's address, and nothing else.
+Tab from the card must come to its sign, which must show a ring, Shift+Tab must go back to the card, and Enter on the card must open its page.
+**Where the sign lies is read on every card that carries it**,
+in the list at 1280x800 and 990x800 in the desktop project and at 390x844 and 330x640 in the phone project (990 and 330px have the smallest cards the list draws),
+and on the card's page at 1280x800,
+1000x800,
+390x844 and 320x568.
+The sign's box,
+made 5px larger on every side for the ring the keyboard draws round it,
+must lie on none of the card's marks (each of its pictures, each run of its letters, and the boxes of its name, its habitats, its power and its foot);
+the sign must be inside the card,
+44px wide or more,
+44px high or more in the phone project and 24px in the desktop project,
+with letters of 11px or more and none of its words cut off.
+The cards are gone through in halves,
+a test a half:
+in the list by typing each card's name into the search box,
+and on the page by opening the first card by its address and going on to every next one inside the open page (`open-page.ts`).
+That road was measured for what these tests read (11 Dec 2026):
+the sign's box,
+the room it stands in,
+the size of its letters,
+their lines and the distance to the nearest mark were read on a page loaded from the card's address and on a page that had gone on to the card,
+for every card that carried the sign,
+at the four sizes,
+and no number differed.
+Those tests say a limit of 60 s: on a busy machine a load took 2 s and a look half a second at the most, which is 12 s for the longest of them.
+The sign's words must stand out from their ground by 4.5 to 1 (`contrast.ts`), on a ground of their own and on no picture.
+In German,
+which has no words for the sign,
+the words must be the English ones and say that they are English on their own element,
+and the link's name must hold the bird's German name;
+the address must still hold the English name.
+With a long made-up translation the sign must stay on its card and off the card's marks,
+of a size for a mouse or a finger,
+in the list and on the page,
+at the sizes of the list's tests but for 320x568 in the place of 330x640;
+its words may then be cut off.
+On a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every sign among the first cards of the list and the sign of a bird's page must take a press at its middle and 4px inside either end,
+and no cookie may be written.
+A first visit must ask for the same files with signs on its first screen as with an empty list in the site's script, and for none with `art-wanted` in its name.
+The build must hold no file of the list, hold the list once in its scripts and not what the list's file says of itself, and the page written at build time for the bird must not hold the sign.
+With Analytics accepted and answered by the stand-in, a press and Enter on the sign, kept from going anywhere, must send no event and no request to an analytics host.
+And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
+
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
 which `scripts/plates/plate-boxes.mjs` measured from the file's bytes without a browser.
