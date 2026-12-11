@@ -826,6 +826,8 @@ and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
 and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
+and the appendix entry about caching food to Mountain Chickadee,
+for which the publisher's appendix was not read,
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -863,6 +865,23 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+The appendix entry about caching food stands on Mountain Chickadee (card 171),
+which caches a seed,
+and not on Mourning Dove (card 172),
+the card after it,
+which lays an egg and carried the entry in the English and the Portuguese data until December 2026.
+The test holds the English data to that by the powers:
+each of the five birds with the power "Cache 1 [seed] from the supply on this bird." carries the entry,
+one text on all five,
+and none of the four birds with the power "Lay 1 [egg] on this bird." has an appendix entry.
+It holds the Portuguese data to its entry on Mountain Chickadee and to none on Mourning Dove.
+And it holds the Danish,
+the French,
+the Lithuanian and the Polish data to the same,
+each to the entry its Carolina Chickadee carries:
+they had it so while the English data had the entry on the Dove,
+and the place of the entry rests on them and on the powers.
+The publisher's appendix was not read for it, and the test's comment says so.
 `test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
 because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
 every row that has a name,
