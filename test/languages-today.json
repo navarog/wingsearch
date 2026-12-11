@@ -20,9 +20,9 @@
     "pt-BR": { "firstVisit": "offered", "machineTexts": true },
     "tr": { "firstVisit": "english", "machineTexts": true, "englishTexts": "44 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and the conditions of three bonus cards (Forest Ranger, Grassland Ranger, Wetland Ranger)" },
     "uk": { "firstVisit": "english", "machineTexts": false },
-    "fi": { "firstVisit": "offered", "machineTexts": true },
-    "it": { "firstVisit": "offered", "machineTexts": true },
-    "sr": { "firstVisit": "offered", "machineTexts": true },
-    "sv": { "firstVisit": "offered", "machineTexts": true }
+    "fi": { "firstVisit": "english", "machineTexts": true, "englishTexts": "46 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made, and five texts the language's texts lacked before (one flavour text, the conditions of three bonus cards and one bonus card's appendix entry)" },
+    "it": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" },
+    "sr": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" },
+    "sv": { "firstVisit": "english", "machineTexts": true, "englishTexts": "41 of 1895 card texts are shown in English: the appendix entries of 41 birds, whose English words changed after the language's texts were made" }
   }
 }

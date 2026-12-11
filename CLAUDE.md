@@ -5653,33 +5653,37 @@ The other languages, in the order of the list:
   so a browser that asks for it gets the English site and no line;
   its files hold what its workbook has and nothing else.
 - Finnish (`fi`):
-  shipped,
-  with no printed edition and no reader recorded,
-  so a browser that asks for it gets the English site with the line that offers the language,
-  in Finnish;
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries whose English words changed after its texts were made.
 - Italian (`it`):
-  shipped,
-  with no printed edition and no reader recorded,
-  so a browser that asks for it gets the English site with the line that offers the language,
-  in Italian;
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries whose English words changed after its texts were made.
 - Serbian (`sr`):
-  shipped,
-  with no printed edition and no reader recorded,
-  so a browser that asks for it gets the English site with the line that offers the language,
-  in Serbian;
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries whose English words changed after its texts were made.
 - Swedish (`sv`):
-  shipped,
-  with no printed edition and no reader recorded,
-  so a browser that asks for it gets the English site with the line that offers the language,
-  in Swedish;
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries whose English words changed after its texts were made.
 
 ### The note on a card's texts that are not printed
 
