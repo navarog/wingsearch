@@ -125,6 +125,8 @@ async function openCard(page: Page, id: number) {
   await expect(credit(page).locator('.credit')).not.toBeEmpty()
   await expect(page.getByRole('dialog').locator('.rail.links-pending')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+  // A page is held back until it is whole: what is measured, pressed or printed is the page that is shown.
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   // A page that has just been opened grows to its size for a moment; what is measured is the page at rest.
   await expect.poll(() => page.locator('.card-page-panel .mat-mdc-dialog-surface').evaluate(surface =>
     ['none', 'matrix(1, 0, 0, 1, 0, 0)'].includes(getComputedStyle(surface).transform))).toBe(true)
@@ -912,6 +914,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect.poll(() => drawnFrom(page)).toMatch(LARGER)
       await page.evaluate(() => document.fonts.ready)
       await expect(said(page)).toHaveText(UPSCALED)
+      // A page is held back until it is whole, and what is not shown takes no tap.
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 
       const under = await credit(page).evaluate(caption => {
         const found: { part: string, lines: number, missed: string[] }[] = []
