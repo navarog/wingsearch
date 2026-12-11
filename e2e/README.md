@@ -4126,6 +4126,8 @@ and the small "i" of the range map,
 which are the first of the Range section,
 are not drawn until the frame is turned.
 That test does not turn the frame, because a turn is told to the count; `count-controls.spec.ts` holds a turn, with a map of its own making.
+In `bird-texts.spec.ts` the test of the two readers reads every marked text of a bird's page but for the frame's view of sightings.
+That view is a piece of its own, whose marked words are the site's fixed words, and no builder of a bird's texts reads it; the range view is the part's own and is read whichever view is on.
 **A test that needs a page without a map answers the request for the list of sightings with an empty list**, for the loads it needs it for, and says so where it does.
 **A test that goes by the part's list to know how a page ends has to go by the list of sightings too.**
 
