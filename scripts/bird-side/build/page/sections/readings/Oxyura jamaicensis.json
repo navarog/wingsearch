@@ -1,0 +1,900 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small, compact duck has a long, stiff tail, and it commonly holds the tail pointing up.",
+   "key_sha256": "7ff2f9ba3473b456d451493dad9153058a0adad6cb4371c9c8ca5e5d734f8780",
+   "note": "Grounds say \"small, compact duck… long, stiff tail […]\" and \"commonly seen held upwards\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 calls it an expert diver that swims well under water, “when its rudder comes into use, like a Cormorant’s”. When not in use, the book says, the rudder is held cocked up.",
+   "key_sha256": "c61fda6aec26529b87d59a3e1c3764ea872f0d1155929322bc1eb2cfb61efa11",
+   "note": "Coues 1903 says \"expert diver, and swims well under water, when its rudder comes into use, like a Cormorant’s; it is held cocked up when not in use\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So, the book adds, this duck does not slope down behind on the water as most ducks do.",
+   "key_sha256": "bccc6272818fa04d75d9881ba4aee493ce67b2fcfde71b8284ec2b30de5ebf34",
+   "note": "Coues 1903 says \"so that this Duck does not slope down behind as most do on the water\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the names that a book of 1903 lists for it, several speak of a tail: Stiff-tail, Quill-tail, Bristle-tail, Stick-tail, Spine-tail.",
+   "key_sha256": "e6d62d4e40b6955e0fa026514a31002fd62c646f3bd31b637c04c874e41cef6b",
+   "note": "Coues 1903 gives Trumbull’s list, which has \"Quill-tail. Stiff-tail. … Bristle-tail. Stick-tail. Spine-tail.\" The book lists these names, though it credits the list mostly to Trumbull.",
+   "rests_on": [
+    "name1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus is named for a tail: Oxyura is made from the Ancient Greek words oxus, “sharp”, and oura, “tail”.",
+   "key_sha256": "498755370664177720ec2f4ef89d0ea702eabdaa55e06e832d0d4b8c671ae304",
+   "note": "The article says \"genus name is […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male has a blackish cap and bright white cheeks. In summer his body is a rich chestnut colour and his bill is bright blue.",
+   "key_sha256": "bc66294df69aab28a523c4806b74fda02682c3bd7f38b9865ce044071304368e",
+   "note": "The article says \"blackish cap that […]\" and \"In summer, it […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and males in their first year are brownish. They look somewhat like a winter male, except that a blurry stripe crosses the pale patch on the cheek.",
+   "key_sha256": "b575bc2f38c5bb23640ff31a0af97288ad6a75458dcd3fce4df2f662eac3ac99",
+   "note": "The article says \"female and first […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 gives these measures of the bird; the passage names no unit:",
+   "key_sha256": "649d373c58916e0140df1bcb8d66fea24bb8e73b10f8b5301c534a90eca2d282",
+   "note": "The 1903 passage reads \"Length 15.00–17.00; extent 20.00–24.00…\" and gives no unit, as the line says.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it uses ponds and lakes that are marshy.",
+   "key_sha256": "8a8ee5d8f127c0dc538af7fd7554f6c80fac55f5c24d55fd1baa747ce685d8f0",
+   "note": "The article says \"breeding habitat is […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates. Winter finds it on bays of the coast, and on ponds and lakes that have not frozen.",
+   "key_sha256": "1411d6ad70eeeb273aa3ba0fb9713bf452b61efba130be5b493c20b2ff6954bf",
+   "note": "The article says \"They are migratory […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p5/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly on plant matter, a large amount of it, such as roots and seeds, and on crustaceans and insects of the water.",
+   "key_sha256": "f43d51ed61af6f12a956c865b71c8eb0dae349b6d6ff0452ff5a08cb52c53511",
+   "note": "Grounds: \"mainly feed on […]\". The line keeps \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for its food under water, and it excels at that. Its short, stout bill, shaped like a scoop, is designed for the job.",
+   "key_sha256": "7c52fe76261eeefbf1e45bf6be307389128d80ad077c2f190e691582b2346d00",
+   "note": "Grounds: \"foraged is done […]\" and \"short and stout […]\". The line matches both.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To strain out its food it moves the bill from side to side, opening and closing it. The food stays caught in the bill.",
+   "key_sha256": "0dcb5e036927bbe675894272e08526b29dd02adf87c951c59b11df3fcce5fead",
+   "note": "Grounds: \"straining food... moving their bills […]\" and \"food to stay […]\". Leaving out the substrate is only an omission.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large part of the animals it eats are larvae and pupae. Small molluscs and crustaceans, bivalves and amphipods for example, can be food too.",
+   "key_sha256": "9a9b0aa22f1968432ae6616d0cec53839165ddb3c74441dcbde94bba4c66991b",
+   "note": "Grounds: \"A large portion […]\" and \"can also feed […]\". The line matches both, and \"can\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 23–26 days",
+   "key_sha256": "aa55951f484c3db1d7621ec9d148166e4deb352c44fcb9cd75d0a47bd4c91ba5",
+   "note": "Grounds: \"The female will […]\". The figure and the name given to it match.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s7"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 5.9–6.8 cm",
+   "key_sha256": "c7a2ccc7a5fdc1eabd4d0d85391b5a93d94ad5dd42c0e5a1a2f4a16cecaf96fc",
+   "note": "Grounds: \"Eggs measure 5.9 […]... in length\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 4.3–4.8 cm",
+   "key_sha256": "4025a7cbdc5be453969f709aa0186e305ee01301147d6a14cacc90bcafe03ae7",
+   "note": "Grounds: \"4.3–4.8 cm... in width\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes the nest, of grass. It lies near water in dense marsh plants; she sets it among tall ones, so that it is hidden from predators.",
+   "key_sha256": "bab66a76ac996361b5e0ba1ced0b397a85159e550106b287e28e61dcf50367cc",
+   "note": "Grounds: \"nest in dense […]\" and \"The female builds […]\". The line says nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s1",
+    "wp:Breeding_and_habits/p3/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 calls the nest bulky and places it usually among reeds, in a slough.",
+   "key_sha256": "ddcf6a9c4d6c28a8e43212d1de8b7fd41210a528fec4023b656f2c40ffb38788",
+   "note": "Grounds: Coues, Key to North American Birds, 1903: \"Nest bulky, usually among reeds, etc., in a slough\". The year and kind of source are right, and \"usually\" is kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 says the eggs are very large for the bird: buffy white, finely granular, and less elliptical than usual.",
+   "key_sha256": "35d8e72ccd95b10fbef9fd0d27a0181de9cf6902b348a02cabac096760605fc7",
+   "note": "Grounds: Coues 1903: \"very large for the bird... less elliptical than usual, finely granular, buffy white\". The line matches these words.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are known for a drumming sound: they beat the lower mandible, the lower half of the bill, on the breast, hard enough that swirls of bubbles often show in the water. The display is called “bubbling”.",
+   "key_sha256": "7f7ee27d243ee4f206ddd0a63fd57707ec449f27290f30e3826bd97c6805b48c",
+   "note": "Matches 'males are known […]' and 'known as \"bubbling\"'. 'The lower half of the bill' only explains what the mandible is.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s1",
+    "wp:Breeding_and_habits/p2/s2",
+    "wp:Breeding_and_habits/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bubbling at a rival, the male faces him. Bubbling to court a female, he turns his body sideways to her.",
+   "key_sha256": "a735436d2e14d481228437ce81ff1c13345e3b03e6d1d03504680ed065c7133d",
+   "note": "Matches 'the male faces […]' and 'a bubbling male […]'.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s4",
+    "wp:Breeding_and_habits/p2/s5"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Compared with other ducks it rarely flies. When it does fly, its wings beat very fast and it keeps close over the water.",
+   "key_sha256": "e1203751089c5106bdae12cf97a5974ac2cb5782c3a50df25d42302d038d5fde",
+   "note": "Matches 'In comparison to […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods typically number 5 to 15 ducklings. Once hatched, the young need only about one or two months to be fully ready for flying.",
+   "key_sha256": "1335e0e79529ab5df5d72e6958351fc2592b0a4b6743dfc3691ed27297bfa52f",
+   "note": "Matches 'A typical brood […]' and 'it only takes […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s3",
+    "wp:Breeding_and_habits/p3/s8"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for the book’s “North America at large”. The main part of the United States is marked as a winter land; the West Indies, drawn as the Caribbean, and Guatemala are marked as breeding lands. South America is not filled. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "fa7d1709bc388b76e5fdbfd88525f069178be7ddf2fcae4fcae1ff9236ffa94a",
+   "note": "The legend and the map's own words give Lives: North America, Winters: United States (main part), Breeds: Caribbean, Guatemala. South America is not among the filled lands, and the map has a list 'Named in the book, not drawn'. The heading 'About this map' is not itself shown in the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 calls it abundant “in North America at large”. The book has it wintering in the United States and beyond, to the West Indies and South America.",
+   "key_sha256": "8fdf13fe1db315ccf1afac001206d8aa840e6094757b9b11dfbb959448cc6222",
+   "note": "Matches Coues, Key to North American Birds, 1903: 'abundant in North America at large, wintering in the U. S. and beyond to the West Indies and South America'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding the book of 1903 names parts of the western United States, the country from the northern border of the United States northward, the West Indies and Guatemala.",
+   "key_sha256": "1cfaebc4e5129abc8085b70f45755c406c7f51368bfc57b10885fe18645ef09a",
+   "note": "Matches 'breeding over much of its range, as in parts of western U. S. and from N. border of the U. S. northward, and in West Indies and Guatemala'. Here 'the country' means the land north of the border, not a named nation.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People brought ruddy ducks to the United Kingdom in the 1940s, and a population took hold. Late in the 1950s some escaped from collections of wildfowl; so the species settled in Great Britain, and from there it spread into Europe.",
+   "key_sha256": "53632b248e091ee542d0c968cd50f899bff6df54a4df966e1768ee75af9f029c",
+   "note": "Matches 'In the 1940 […]' and 'escapes from wildfowl […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Invasive_species_and_culling/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the Americas it counts as a highly invasive species, and many countries have started culls to wipe it out there.",
+   "key_sha256": "768c4fb50943de80640df8621b3d01759c597538a7587b7f30ea8c4af7b74ed1",
+   "note": "Matches 'Outside the Americas ... considered a highly […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservationists in Spain were concerned: the ruddy duck courts aggressively and is willing to breed with the white-headed duck, a native duck of southern Europe that is endangered.",
+   "key_sha256": "18f1f75e3a0d8d826ae576b0d25cc54538ebbeffe89091766b11d155ebccfb35",
+   "note": "Matches 'aggressive courting behavior […]'.",
+   "rests_on": [
+    "wp:Invasive_species_and_culling/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By March 2012 a cull in the UK had killed 6,500 ruddy ducks. It had cost £5 million, which is £769 for each bird.",
+   "key_sha256": "59b4c4f354c520c44cf2c283f334b29495f557de1153c2d2eaf84d2ecde28fcd",
+   "note": "Grounds: \"By March 2012 […]).\" The line leaves out the RSPB and adds nothing.",
+   "rests_on": [
+    "wp:Invasive_species_and_culling/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2000, at their peak, Britain had about 5,500 ruddy ducks. By early 2014 the culling had cut them to about 20–100.",
+   "key_sha256": "f92b745a7fe5246bc099569d2858ef4217892f1a822259d33d65315aeea937e7",
+   "note": "Grounds: \"By early 2014 […].\" The figures, years and hedges all match.",
+   "rests_on": [
+    "wp:Invasive_species_and_culling/p2/s6"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2016 it stands on Europe’s “Union list”, which names alien species that are invasive. So in the whole European Union nobody may breed it, import it, transport it, trade in it or release it on purpose.",
+   "key_sha256": "b80113cf482b25ee7e6a6e4f30fd8207dff37eac45c11d80d8979a47598800de",
+   "note": "Grounds: \"included since 2016 […]\" and \"cannot be imported […].\" Both match the line.",
+   "rests_on": [
+    "wp:Invasive_species_and_culling/p3/s1",
+    "wp:Invasive_species_and_culling/p3/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When alarmed, it sometimes sinks quietly backward into the water, like a grebe, a book of 1903 says.",
+   "key_sha256": "ce7028269f7837f7c27d80b15a089c71700a80b378818445583bb524e5055a3c",
+   "note": "Coues 1903 says \"When alarmed, it sometimes sinks quietly backward into the water, like a Grebe\". The source and year are right, and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not pick its prey by sight, for the water it feeds in is clouded: it finds larvae and pupae by touch.",
+   "key_sha256": "37764e85121d57f41eebde17779a67e3ffea63fcbb57ceaf028894277600eaf0",
+   "note": "Grounds: \"foraging occurring with […] ... not through visuals\" and \"tactile location of […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tip of its bill has many sensory endings, and they guide the duck to its food.",
+   "key_sha256": "621d29e09f703eb335582c18ed4c00a87b8ee5b5e590d9c0f6040e2d23c5ae69",
+   "note": "Grounds: \"the tip of […].\" The line matches.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females have been observed as brood parasites: they lay eggs in other nests. No clear factor has been found that makes them do it.",
+   "key_sha256": "e773733141c01c91669ce3269150d9692bf05cd6dc55fc693481e4adbac3ac4a",
+   "note": "Grounds: \"have been observed […]\" and \"There hasn't been […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p4/s1",
+    "wp:Breeding_and_habits/p4/s2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jamaicensis, the second half of its scientific name, stands for “from Jamaica”. John Latham, an English ornithologist, described a “Jamaica shoveler” in 1785 from a specimen that came to him from Jamaica.",
+   "key_sha256": "e461c3a5af671a31dc9c6c90859a6a0a88bdd8ae0ef3d48d17596e7a20e4508b",
+   "note": "Grounds: \"jamaicensis means 'from Jamaica'\" and \"'Jamaica shoveler' ... described in 1785 […].\" The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nickname for it is “butterball”, a word for somebody who is somewhat fat. The duck is short and stout, which makes it awkward at walking upright and at flying.",
+   "key_sha256": "b371e8fa0d03f19533faeca23515fde5e471bb187b59e35762e168f234d02bf0",
+   "note": "Grounds: \"nicknamed 'butterball', a […].\" The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 says it is called by more fanciful and absurd names than any other. Its list has Dumpling Duck, Sleepy-head, Bumble-bee Coot, Water-partridge, Paddy-whack and many more.",
+   "key_sha256": "2e0847389790aadb179aa36c502c03eff0559ae4f8ffbeab630acdf66ba2f7fb",
+   "note": "Coues 1903 says \"more fanciful and absurd names than any other, the Scoters not excepted.\" All five names cited are in the list he prints, which is Trumbull's list.",
+   "rests_on": [
+    "name1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the Andean duck and the ruddy duck were counted as one species. Now they are two, and for the ruddy duck no subspecies is recognised.",
+   "key_sha256": "d75468ae8362f245d528be70f8dbf7e1f88452ad147012af2d735f9ca41a32a7",
+   "note": "The ground says the Andean duck […]' and that after the split the ruddy […]'; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a table of measurements, which this page does not cite. Read for it: Wikipedia, “Ruddy duck”, the revision of 18 November 2026: its section Description gives a wingspan in a table of standard measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 946: “extent 20.00–24.00”, a figure without a unit, which the page shows in the book’s own words. Wikidata, item Q647461, as it stood on 14 November 2026: one wingspan, whose only source is a work that this site links and never copies; it is not shown.",
+   "key_sha256": "850f33af2fac9d7e9f872e357521c52879afb8921cf6242c7164b857ec87262a",
+   "note": "The article has a wingspan only in the table 'Standard Measurements' ('Wingspan | 470 mm (18.5 in)'), never in a sentence. Coues has 'extent 20.00–24.00' with no unit, and Wikidata has one wingspan, sourced to Handbook of the Birds of the World."
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are Wikidata’s; each is marked there as an adult’s weight.",
+   "key_sha256": "3b1117fb5541461e6b5bade5d047ae89d82602c9c43efdc14ee8e51af0fd0192",
+   "note": "Both Wikidata statements, 590 gram (male) and 499 gram (female), are marked 'object of statement has role: adult weight'.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "852c1b2d45c9c0419d1d0705da3b51a1d20252331b1c49c59ea925b620dc0b31",
+   "note": "The sentence 'Ruddy ducks mainly […]' has both words. The beetle picture is judged a stand-in for 'insects'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and beyond to the West Indies and South America”, and the map does not draw it: the far ends of the winter range (“beyond to”), not places of their own; the West Indies are named again further on, as a breeding land.",
+   "key_sha256": "a644ba64eaddf8a1afdbd769deaf3e57ff9e0d0d2d416b5d1446c8da56099e9d",
+   "note": "'wintering in the U. S. and beyond to the West Indies and South America' gives the reach of the winter range. 'and in West Indies and Guatemala' names the West Indies again, under breeding.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as in parts of western U. S.”, and the map does not draw it: parts that the book does not name, told by a direction; its words before, “wintering in the U. S.”, name the land whole, and the map marks it for those.",
+   "key_sha256": "a30fc1d6fbd915652b7ff075161c3a795132bd26eb80ace257a0bec803b88fb1",
+   "note": "'as in parts of western U. S.' names unnamed parts by a direction. 'wintering in the U. S.' names the land whole, and the map lists 'Winters: United States (main part)'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from N. border of the U. S. northward”, and the map does not draw it: a limit and a direction (“from … northward”); the book names no land north of that border.",
+   "key_sha256": "c0c69505fc10ff3902547c48b47e3425f65367724ae012da044736cbb3389657",
+   "note": "'from N. border of the U. S. northward' is a limit and a direction, and the book names no land north of that border.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1903. The book’s breeding in parts of the western United States is not marked: that land keeps the winter’s colour. South America, which the book names as a far end of the winter range, is not filled; the Andean duck, once counted as one species with this bird, is now counted apart. The United Kingdom and Europe are not filled either: the ducks there go back to birds that people brought in.",
+   "key_sha256": "5deabd563c451727217f0595f8114f7442aaa493e3f8cf04fe4bccca4cfc8f1f",
+   "note": "Placed after 'South America ... is not filled', the words 'the Andean duck ... is now counted apart' read as a reason that the South American birds were Andean ducks. No ground says where the Andean duck lives or that Coues's 'South America' meant it; the grounds give only the former conspecific status. The rest (western US keeps the winter fill; UK and Europe birds were introduced or escaped) is carried.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Invasive_species_and_culling/p1/s1",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “abundant in North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "803ec984ecc9baf4245670304ed5714888dfeb688a64817b7d1ef896d7f4ecc1",
+   "note": "'abundant in North America at large' names the area and says the bird is found throughout it, so 'Lives' over the whole continent fits the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “wintering in the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0172011fcf92b452cc6eebaa7034bf61a988e64506cf32d280def9497ee3ba1a",
+   "note": "'wintering in the U. S.' names the land and says the bird winters there, so 'Winters' fits. 'United States (main part)' lies within what 'U. S.' covers; Alaska is a separate area of the set and is not filled under this item.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Breeds”, for these words of the book: “in West Indies and Guatemala”. The legend’s word rests on: “breeding over much of its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e0423814a9dff8cea8938ec32f769764b39e193f588eb72d44877d4a3d97ef2",
+   "note": "The book says the bird breeds \"in West Indies and Guatemala\", and West Indies is an older name for the Caribbean islands. The book likely means only part of the area, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in West Indies and Guatemala”. The legend’s word rests on: “breeding over much of its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "26efec0915b7ab2b462df750fd4e88269b0ae70ba99782059ad74337a48a3790",
+   "note": "\"breeding over much of its range, as in … and in West Indies and Guatemala\" names Guatemala as a place where it breeds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The stiff tail",
+   "key_sha256": "55fd163ffd00b8321b6f52436cb1086060e788134f17af7328816aac7cfaddf0",
+   "note": "Everything under the title speaks of the tail: \"a long, stiff […]\", the \"rudder\", the tail names and Oxyura meaning \"sharp tail\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2",
+    "habits1",
+    "habits1",
+    "name1",
+    "name2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight",
+   "key_sha256": "c99c02ca4cc80930ab1195a0c447db4933068be00de8a0ed5cce32dd53cec255",
+   "note": "Wikidata gives \"mass: 590 gram; sex or gender: male organism; adult weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight",
+   "key_sha256": "51c2e37b6e2e52a3400daff2d22c71dacd80fab08b94bbc9aedb538ad15fa67b",
+   "note": "Wikidata gives \"mass: 499 gram; sex or gender: female organism; adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "41d12abeebc28d961454a2aeb49fc88c34a4b760b2d6b8962cc418be7f235e88",
+   "note": "Under the title stand weights, measures from the 1903 book and plumage descriptions, all of size or look.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1d76e3ffd0930a3649f330473de40398f759d35c77328961bc47af6ba7bd42a9",
+   "note": "The nest passage gives \"eggs 9–14\", which is the number of eggs laid in a nest.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "4cbd4bf6bef02861c209baf7972b1b8e29c43cf06ff91ee2b64f02bdaf43f1b8",
+   "note": "The figure comes from Coues, Key to North American Birds, 1903, p. 946, which is a book.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1903. The book’s breeding in parts of the western United States is not marked: that land keeps the winter’s colour. South America is not filled: the book names it only as a far end of the winter range. The United Kingdom and Europe are not filled either: the ducks there go back to birds that people brought in.",
+   "key_sha256": "d814393627e7105f8b59ceed10d50136ba849ab7c2da20c6cd476c8dcff50c38",
+   "note": "The map rows support most of the note. 'Winters: United States (main part)' with 'as in parts of western U. S.' named but not drawn, and 'beyond to the West Indies and South America' not drawn, back the first claims. The reason given for leaving the United Kingdom and Europe unfilled is not in the grounds: the map is drawn from the 1903 book, which does not name them at all, while the introductions ('introduced to the […]', 'escapes from wildfowl collections') come from the article and are not stated as why the map leaves them out.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Invasive_species_and_culling/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. The book’s breeding in parts of the western United States is not marked: that land keeps the winter’s colour. South America is not filled: the book names it only as a far end of the winter range. The United Kingdom and Europe are not filled either: the book does not name them, and the last line below says that the ducks there go back to birds people brought in.",
+   "key_sha256": "1167e84ccbf72abcd4ef4ea16a0ba8ea7142b1688816290baaecc31fd939cbe7",
+   "note": "The map rule shows 'Winters: United States (main part)' and lists 'as in parts of western U. S.' as named but not drawn, so that breeding is unmarked. Coues names South America only in 'wintering in the U. S. and beyond to the West Indies and South America' and does not name the UK or Europe; the page line says people 'brought ruddy ducks to the United Kingdom' and that escapes from wildfowl collections spread them into Europe.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Invasive_species_and_culling/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Males are known for a drumming sound: they beat the lower mandible on the breast, hard enough that swirls of bubbles often show in the water. The display is called “bubbling”.",
+   "key_sha256": "9248d35f778ce81774f5cceab388921f3fd8f5e2f7bcb0094fbb9a293e9b1c7b",
+   "note": "The grounds say males \"are known […]\", that it is done \"hard […]\", and that \"This display is […]'\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s1",
+    "wp:Breeding_and_habits/p2/s2",
+    "wp:Breeding_and_habits/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A book of 1903 says it is called by more fanciful and absurd names than any other.",
+   "key_sha256": "7b26a2700e2b723013bea03b2825ffb06d5ee9a3c81ec8a9634dcd5d35f2a077",
+   "note": "Coues, Key to North American Birds, 1903, says \"called also by more fanciful and absurd names than any other\". The year and kind of source match, and dropping \"the Scoters not excepted\" only leaves something out.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oxyura jamaicensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "The stiff tail",
+   "key_sha256": "1bc9b7bb9b85bc9d1c6f59ccaa495da0cef01496e262be7e9053682005c23df7",
+   "note": "The article says \"a long, stiff […]\". The book's \"rudder\" held cocked up is that tail, and Oxyura means \"sharp\" plus \"tail\", so the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2",
+    "habits1",
+    "habits1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  }
+ ]
+}

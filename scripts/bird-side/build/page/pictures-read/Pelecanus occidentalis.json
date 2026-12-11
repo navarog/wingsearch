@@ -1,0 +1,25 @@
+{
+ "bird": "Pelecanus occidentalis",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf439",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a pelican’s head and neck, seen from the side and facing right. The top of the head and a stripe down the side of the neck are white, the back of the neck is dark, and the very long bill has a hooked tip and a pouch under it.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone of a pelican's head and upper neck in side view, facing right: the crown and back of the head are white, a white stripe runs down the side of the neck, the hind neck is near black, and the very long bill ends in a hooked nail with the pouch hanging under it. Everything the line says can be seen and it adds nothing that is not there. It leaves out the pale eye set in dark bare skin, the tips of the two halves of the bill standing a little apart, the narrow pale fringe along the rear edge of the dark hind neck, the plain grey ground, and the small monogram in the lower left corner.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-2-leaf439",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 959, in the upper part of the page. The caption names L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 959, and the figure stands in the upper part of the page, above the heading for the cormorant family, so number and place are right. The caption under the figure reads 'American Brown Pelican. (L. A. Fuertes.)', so the caption names him as the line says and as spelled; on the figure itself I found only a small monogram in the lower left corner, three joined letters that I read as LAF (the first could pass for an I), which fits the caption, and a faint smudge in the upper right that is not lettering. The author Coues, the year 1903 and the volume number cannot be seen on these pictures; the running head reads only 'PHALACROCORACIDAE: CORMORANTS.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

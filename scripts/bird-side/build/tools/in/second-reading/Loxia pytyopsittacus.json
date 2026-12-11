@@ -1,0 +1,74 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The heading reads PITYOPSITTACUS (I, not Y, as second letter), as in the words.",
+   "words": "LOXIA PITYOPSITTACUS, Bechst. Parrot Crossbill."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'fir-cones' is divided at a line end ('fir-' / 'cones').",
+   "words": "So far from an error, a defect of nature, and a useless deformity, as stated by Buffon, a more perfect instrument than the bill of this bird for extracting the seeds from between the scales of the fir-cones can scarcely be conceived, just as the bill of the Bullfinch is fitted for shelling the embryo flowers and buds of trees."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The home of the Parrot Crossbill is among the cones which hang on the trees of the interminable forests it inhabits—such forests as formerly existed in Scotland, but which are now only to be found in Norway, Sweden, Russia, and Siberia."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The e of 'assumes' is filled with ink in the print; the word still reads 'assumes'.",
+   "words": "Independently of its larger size, its much thicker, shorter, and deeper bill, it never, in my opinion, assumes so deep a red colouring as L. curvirostra."
+  },
+  "range11-1": {
+   "same": true,
+   "words": "In the British Islands the Parrot Crossbill has never been known to breed; and its occurrence among us is so unfrequent and uncertain that it may be regarded, not only as one of our rarest birds, but as one which we cannot look for with the certainty of finding it."
+  },
+  "range12-1": {
+   "same": true,
+   "note": "The figure reads 1776; colon after 'Scotland' as in the words.",
+   "words": "Pennant first brought the bird under the notice of English ornithologists, two specimens having been sent to him from Shropshire about 1776; since that time, I believe, it has only been found once in Ireland and twice in Scotland: on the other hand, many instances of its occurrence in England are on record; and perhaps greater numbers have been obtained within fifty miles of the metropolis than elsewhere."
+  },
+  "range7-1": {
+   "same": true,
+   "note": "Figures read 21st and 1862.",
+   "words": "Dr. Bree states that three specimens, obtained near Colchester, were brought to him in the flesh, on the 21st of February 1862; and Mr. Bond has received recently killed specimens within the last year or two."
+  },
+  "range8-1": {
+   "same": true,
+   "note": "Figures read 1851, 1850 and (1863–64); the dash between 1863 and 64 is short, about the width of a figure, taken as the en dash the words have and not a hyphen.",
+   "words": "Mr. Alfred Newton has recorded, in the ‘Zoologist’ for 1851, the occurrence of a specimen of this bird near Riddlesworth Hall, in Norfolk, several years previously. He also mentions that he had obtained another, shot at Saxham, in Suffolk, in November 1850. From him I further learn that during the past winter (1863–64) several have been killed near Brandon, on the borders of these two counties, a couple of which, both males, are in the possession of E. C. Newcome, Esq."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "On the Continent, as in England, this species is far from being abundant. The countries in which it is most frequently found are Germany, Russia, Sweden, and Norway."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The print goes on after 'from' with the place-name, which is outside the words given.",
+   "words": "Its extreme northern range does not seem to be known with accuracy; but Mr. A. Newton tells me he has received a single nest from"
+  },
+  "range13-1": {
+   "same": true,
+   "note": "The degree sign after 68 is a small raised o followed by the full stop, as in the words.",
+   "words": "on the Kemi River, in Lapland, about lat. 68°."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "It has also been taken in Holland, Belgium, and France; but in those countries, as in Britain, it must be regarded as an accidental visitor."
+  },
+  "nest10-1": {
+   "same": true,
+   "note": "'ash-colour' is divided at a line end ('ash-' / 'colour').",
+   "words": "They are greenish ash-colour, stained with spots of a pinkish hue, amidst which are a few others of dark umber-brown."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "When they are able to leave the nest and sit upon a branch, the mandibles are just beginning to cross, and are of a purplish flesh-colour; the feathers of both the upper and under surface are striated with brown down the centre, and have greyish margins, except those of the breast, back, and rump, which are washed with yellow; the incipient primaries are dark brown, slightly margined with tawny."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "It will have been understood from the description of the changes of plumage given above, that the female is dressed in grey and dull yellow, while the male is more or less orange-red, according to age and circumstances."
+  }
+ }
+}

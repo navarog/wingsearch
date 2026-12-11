@@ -1,0 +1,26 @@
+{
+ "bird": "Pulsatrix perspicillata",
+ "files": {
+  "sections/wikipedia/Spectacled_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Spectacled_owl",
+   "fetched": "2026-12-05T03:23:46Z",
+   "bytes": 205439,
+   "sha256": "37c0dac39ab493168b3ab13ff9fd484e57e5afd0a152d4079000a6ed78f5e1e3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q911908.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q911908.json",
+   "fetched": "2026-12-05T05:35:58Z",
+   "bytes": 137126,
+   "sha256": "344aedb481cd0a6340ba9b794a36c916587c24ce7c7212650ac65b3e493c4645",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q911908.html": {
+   "url": "https://www.wikidata.org/wiki/Q911908",
+   "fetched": "2026-12-08T00:06:57Z",
+   "bytes": 492576,
+   "sha256": "7448510480db5a5007c805b4e14bfa3fc4b0f68276c3c417bf47fdc32c71904f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

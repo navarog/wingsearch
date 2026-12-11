@@ -1,0 +1,783 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A finch of bright colours: male and female are both marked with red, yellow, green and black.",
+   "key_sha256": "341e7a7ec26bcb1e56c6b89d1286e8585628be4fe14f65804300ae8e3500a491",
+   "note": "\"Both sexes are […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another of its names is the rainbow finch.",
+   "key_sha256": "4d70bf3125783bcab880194e90c3b6b93132a737ee51fed45dc056c0ae712d1d",
+   "note": "\"also known as […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not all have the same head: it can be black, red or yellow.",
+   "key_sha256": "f857ed8072fd7eb43a447d2a5cb5331f8640d6611c266aa5bfb8074f3c25296e",
+   "note": "\"Their heads may […]\": \"can be\" keeps the hedge of \"may be\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These were once taken for three kinds of finch. Today they count as colour forms of one species, all found in the wild.",
+   "key_sha256": "d2573b05fec1a4e324d94b87e21ed073b6aa1e033d193f6cbd68cc8498ce49ba",
+   "note": "\"Formerly considered three […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book sets down the grown bird’s colours in its own words:",
+   "key_sha256": "695867929eb1944fcdb0c4aee103d4fc0858e72adeb6b5cf1ef38a3679ae5370",
+   "note": "The ground is Gould's Handbook to the Birds of Australia, 1865, describing \"The adult\", so \"An 1865 book\" and \"grown bird\" are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 125–140 mm",
+   "key_sha256": "3ec7b9fa17ece3137b612794fe199431c1715993c8ce924d719be09c808d39a4",
+   "note": "\"about 125–140 mm ... long\" gives the same figure, unit, span, hedge and measure.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chest is purple on a male and a lighter mauve on a female.",
+   "key_sha256": "ffac2e587cfce4a2ed3b22a4f58b3f4a7b00f6470d9d76a84120684bb0a1bde8",
+   "note": "\"the male's chest […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females tend to be the less bright of the two.",
+   "key_sha256": "3a8ed4b8ba9c65eb975ef1c7200c9f2fc5f8614bb14f7bdfcc976ca6d7178f66",
+   "note": "\"The females tend […]\" carries the line, and the hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The young bird of the 1865 book is plainer: a grey head, light olive above and pale buff below, with a white chin.",
+   "key_sha256": "699112354fa8402a0c00203bb1fa6a38d68cb6809ca8b11ff267ab63ede6a05f",
+   "note": "The colours match \"head grey; upper surface light olive; under surface pale buff; chin white\" in the 1865 book. But the young-bird passage does not itself call the young bird \"plainer\"; that comparison is only inferred.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are its food, as they are for other finches.",
+   "key_sha256": "24d862e87824fdecdfb957988cc5fea5446dc1c504b9eda62539ebd9dbfd646f",
+   "note": "\"Like other finches […]\" carries the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Six kinds of grass seed have been recorded as its food so far. Researchers have found no proof yet that it eats insects.",
+   "key_sha256": "d0e15e337ff38f77936deb1f88d655de2682597e1673149f13e50f49e0eb9940",
+   "note": "The grounds say 'recorded eating six […]' and 'have yet to […]'. The line keeps 'so far' and 'yet'.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "eat-share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it eats in a day, as a share of its own weight: up to 30%",
+   "key_sha256": "55f8854550c09154e2ffcf4c9dd5de9a6084aad5129f3735b185d24f9b64e3e9",
+   "note": "The grounds say 'up to 30 […]'. The figure, its unit, the hedge 'up to' and the name all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds, its main food is the seed of sorghum grass, ripe or half-ripe.",
+   "key_sha256": "1c7f6dcd7e18783fbf2f69b1cda6f62a3472807206224bf2ee30918cc5b6266c",
+   "note": "The grounds say 'During the breeding season… mainly feed on […]'. The line's 'main food' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the dry season it mostly searches the ground for seeds. In the wet season, the seed of spinifex grass matters much to it.",
+   "key_sha256": "a252746f3d7567ea3aa52914544c16f9b98f26da4071b512bc8bbcb6359519ed",
+   "note": "'mainly forage on […]' is kept as 'mostly searches the ground'. 'an important part […]' is fairly put as 'matters much to it'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 4–8 eggs",
+   "key_sha256": "ae76a469514708f2acaf656f6b3aec71e44ab4ff59ec8fff69eda9a5791bf894",
+   "note": "The grounds say 'a clutch of […]'. The span and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young leave the nest: 19–25 days",
+   "key_sha256": "b3d1f578c792b1caa4c5d6c754c355a2767a8164103302af46d079d6b5a88aa2",
+   "note": "The grounds say 'leave the nest […]'. The span and the name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when they are fully independent: 40 days",
+   "key_sha256": "72004fb1eadd61220e2291096f95bc8922ea1997f359e06182375c548366a9fa",
+   "note": "The grounds say 'completely independent at […]', which the line gives as 'fully independent: 40 days'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is usually in a hollow of a tree.",
+   "key_sha256": "aa063defbd586dbdc5f4f28ab6702cd5cb31420d8ad0506137cab611b6be07e0",
+   "note": "The grounds say 'will usually make […]'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day both parents help to keep the eggs warm. At night the female is the one who sits on them.",
+   "key_sha256": "10ec23afd6df9537eee0936eab7b986bef898c9fcca6379889080d740b22cf7c",
+   "note": "The grounds say 'Both parents help […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding, it often joins mixed flocks, together with masked finches and long-tailed finches.",
+   "key_sha256": "93f218ebdc57cd65d4cd3cc9ffa6f5ff7fc1845dcb3a8d22b1cf41facbe705ae",
+   "note": "The grounds say 'Outside the breeding season… often join mixed […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in one flock: up to 1,000–2,000 birds",
+   "key_sha256": "b2f8c0d32df533cf167f1159a0f239c5a6e9be80e5673f18ceef7c47bd2fe2b5",
+   "note": "\"Flocks can consist […]\": the figure, the span and the \"up to\" are kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting male ruffles his feathers and bobs about, trying to show the female how bright his colours are.",
+   "key_sha256": "23b4fbdee1ce74962ea9302350a66e6fa97813b3ac1dd791841f28571be4cb23",
+   "note": "\"he bobs about […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is much more of a wanderer in the dry season: it goes wherever food and water are to be had.",
+   "key_sha256": "16d1016d6cbded818ec2bea93138abb7fca1c6585b162fd8bfadc102c4181d09",
+   "note": "\"In the dry […]\" is carried.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Australia is filled whole, though its sentence names only the Kimberley district; the Northern Territory is filled whole as well.",
+   "key_sha256": "3f09e1c82bfa89022018b362fb6b67dc10c32a19fadc87acbad80aac2df9c847",
+   "note": "The legend and map grounds show both Northern Territory and Western Australia filled under Lives. The sentences name of Western Australia only \"the Kimberley District\" / \"the Kimberley\", as the line says.",
+   "rests_on": [
+    "wp:Trapping_for_aviculture/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the north of Australia, above all the Kimberley and the Northern Territory.",
+   "key_sha256": "76b74431fa8fdf515594c2eba8d14d0cbcce6c6422b3dddc83ecc794a72cc88c",
+   "note": "\"native to northern […]\" is matched.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of a Mr. Elsey, who saw it in great abundance on the Victoria River.",
+   "key_sha256": "33e79f180b843914cfc2622c58587226934711a1e96811610132b4a1e6bcbc0d",
+   "note": "Gould's Handbook, 1865, p. 421: \"the late Mr. Elsey observed it in great abundance on the Victoria River\". The kind of source and the year are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding, it is normally found on rough slopes of scree with few plants.",
+   "key_sha256": "d22719ac3d7790dea1751667c1168a01bc1f11490a4322eeea9e8743efec4429",
+   "note": "\"During the breeding […]\": the hedge \"normally\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before Australia’s government banned the export of the country’s animals, these finches were shipped worldwide. As a result, many countries now hold captive populations that keep going by breeding.",
+   "key_sha256": "100b55e6c5c8708e0a1c132faadff6ad6491545dad7adaeb9f852ad4a1fe54da",
+   "note": "\"Prior to the […]\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Least Concern on the Red List now. It was rated endangered from 1994 to 2008, then near threatened from 2012 to 2016. Australia’s government has counted it as endangered under laws of 1992 and 1999.",
+   "key_sha256": "e170747b061e9d90d13a11b3a972c7286bdce86a7535b074746fc96c7f6dc611",
+   "note": "The line matches \"currently Least concern\", \"EN in six […]\" and the Australian laws of 1992 and 1999. Leaving out \"Threatened in 1988\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild today, by estimate: this many or fewer: 2,500 birds",
+   "key_sha256": "b7755cf8769c5c246e12ac5b48879da137f0c21a659b069157ea79e7b9640c10",
+   "note": "\"The current estimated […]\": the estimate and the \"or fewer\" are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the twentieth century the number of wild birds fell dramatically: people caused the loss of its habitat.",
+   "key_sha256": "51739a3cf3a687bd057747dc020bebbbbb5fa141577b51df3a2e1b35c9d4b93d",
+   "note": "Grounds: 'decreased dramatically in […]'. The line says the same.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hundreds of thousands early in that century, the count sank to no more than 2,500 by the 1980s.",
+   "key_sha256": "e1f860e9ce9bd5984ae555343ab74bbca61f81f717e84a4b82e43474131891cd",
+   "note": "'Hundreds of thousands […]' matches 'no more than 2,500 by the 1980s'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chief danger now: more large wildfires late in the dry season. Such fires leave fewer tree hollows to breed in and less of the seed it mostly eats.",
+   "key_sha256": "75594b22750f9432c84e8387be109f4285a59a7bf70a5fc9fc266c09a4e4a0ca",
+   "note": "'Primary threat … increase in extensive […] … diet' is carried faithfully, including the 'mostly' hedge.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females from northern Australia have been shown to steer whether their young are sons or daughters, by choosing a mate by the colour of his head.",
+   "key_sha256": "0f1e31a4d7fc32ee76765f114627f58540a9049bbae3de22210204339db7eea3",
+   "note": "'Female Gouldian finches […]'. The line keeps 'have been shown' and the northern Australia limit.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a black-headed and a red-headed bird mate, up to 80% of their daughters can die. The mother can then have extra sons instead: up to four for each daughter.",
+   "key_sha256": "a03ef16478dd34c7a9abc5a0dc67f80043b21fde998456d6de1bdcdaf90cf4be",
+   "note": "'Up to 80%' mortality in female offspring when different head colours mate, and 'over-producing sons […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nestling has several rounded bumps, shimmering like opal, far back in its open mouth. People commonly say the bumps give off light. That is wrong: it is believed they simply reflect it.",
+   "key_sha256": "9e07140afddf2a251ae7ba3754a04957119ce7ec2af714671dd89d81a2a62980",
+   "note": "'Prominent rounded tubercles' with 'opalescent lustre' at […]', and 'believed … simply reflect light' are all carried with the hedge.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the dark nest the young call loudly and show brightly coloured mouths, so that the returning parents can find and feed them.",
+   "key_sha256": "410bcf24a6ddc4f43ed9ad0e4557c71c66132692b40292abcd18afd695a921cc",
+   "note": "'Brightly coloured gapes […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ViewSonic logo is based on this finch.",
+   "key_sha256": "a8c2984c49ead801cb25e4bc280b320c55c06cd7bfa1edcb3b4c6001f24744eb",
+   "note": "'Used as the […]' matches the line.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, a British ornithologist, described this finch in 1844 and named it in honour of his wife Elizabeth, who had died.",
+   "key_sha256": "c1f5e8999f024d36b55d34a9ca202b0047e79095b8d196db8bd818d54119d3fc",
+   "note": "'Described by British […]' matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1865 book, Gould himself writes of dedicating the bird to his late wife:",
+   "key_sha256": "01ca4fd4de40f86115b25d201c76fd032c1374e37de680da4a5bcf93db9f07da",
+   "note": "The citation is Gould's own Handbook to the Birds of Australia, 1865, saying 'to dedicate this lovely bird to the memory of my late wife'. The line names the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book calls it the Gouldian Grass-Finch.",
+   "key_sha256": "20f8d81e5ffdb04ad48b64f6072a8ebdced317183c348c7c6efd39a6f7fef1bb",
+   "note": "The 1865 Handbook heads the species \"POËPHILA GOULDIÆ, Gould. Gouldian Grass-Finch.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names in use: Gouldian finch, and now and then plain “Gould”.",
+   "key_sha256": "e135e2db55b6fd30728e304d5163c8e93498c582534414422e913a1015e60070",
+   "note": "The article gives \"The Gouldian finch … also known as […]\" and \"or sometimes just Gould\"; \"now and then\" keeps the hedge of \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its closest relatives are the parrotfinches.",
+   "key_sha256": "356a2c9a636ad88ed6be0552a3260787dd1e33a01f89222b6783b418ddcceb69",
+   "note": "\"Sister to the […]\" says that they are its closest relatives.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Gouldian finch”, the revision of 1 August 2026: no sentence gives one; one says only what share of its own weight the bird eats in a day. Wikidata, item Q752146, as it stood on 30 November 2026: no mass. Gould, 1865, vol. 1, pp. 420–421: none in the passages kept.",
+   "key_sha256": "fc94f0fcb8ba98117fc7a06dd81859a6b90cd747959e617c7f492ac9dcde9860",
+   "note": "No sentence, list, table or box of the article gives a weight; only \"They eat up […].\" Wikidata has no P2067, and the book passages give no weight."
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Gouldian finch”, the revision of 1 August 2026: no sentence gives one. Wikidata, item Q752146, as it stood on 30 November 2026: no wingspan. Gould, 1865, vol. 1, p. 421: the length of one wing only (“wing 2½”), not the spread of both.",
+   "key_sha256": "125effb0e8d109e1b162851499d9565a32d2a31d7039b9c0a3f1576e7290ccc5",
+   "note": "No wingspan is in any part of the article, and Wikidata has no P2050. The book's p. 421 passage gives \"wing 2½\", the length of one wing only."
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of Australia, two parts are filled and not the whole land. In Western Australia the sentence names only the Kimberley district, which has no area of its own. The 1865 book’s Victoria River is a river and is not drawn.",
+   "key_sha256": "99566d05b46cc1cafab3d10f7aeeb2fa1643eb3fb5fa9d933df0da2692b48273",
+   "note": "The map lists Northern Territory and Western Australia under Lives. The Western Australia sentence names \"the Kimberley District […]\", and the book says \"on the Victoria River\", which is a river.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Trapping_for_aviculture/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Territory” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northern Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fbf0e0bdb4c8056d77c866de7e2f7df8c16d960bc3204fb92f649957cdab04c2",
+   "note": "\"Native to northern […]\" names the Northern Territory as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Western Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Western Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f582d92e8fd988ba26217589aacccb196fe7e73d58526fe975edb8e36602cf0e",
+   "note": "The sentence is about trapping and speaks in the past: the bird \"was often reported […]\" finches in the Kimberley […]. It is unclear that this carries a present \"Lives\" fill for the whole state.",
+   "rests_on": [
+    "wp:Trapping_for_aviculture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rainbow finch",
+   "key_sha256": "a90d364b33b297cb10f1c707d1423ed4fae8d65450d81647b05b52c761edebc6",
+   "note": "\"Also known as […]\" carries the title, and the part under it speaks of the bird's bright colours and colour forms, as the grounds do.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c2b530f79c2cecaabede6e75b60cea1e29b3fe923e74566aa7e6f370462106a8",
+   "note": "The part under the title gives a length (\"about 125–140 mm\") and colour differences of the sexes and the young, so it is about size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\" and the page shows \"cavity\" under this title, so the title claims nothing more than the card.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "775391b8697ae99b4cd47133aa4f6dfca606627341f76f0fe289c59765e1d3cb",
+   "note": "Everything under the title concerns where the bird lives: native to northern Australia (Kimberley, Northern Territory), the Victoria River, scree slopes when breeding, and captive populations in many countries. The plain title \"Where it lives\" claims nothing beyond these grounds; whether filling Western Australia whole is right is a question for the map item, not this title.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Trapping_for_aviculture/p1/s1",
+    "wp:Trapping_for_aviculture/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "wp:Behaviour/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book gives the young bird a grey head, light olive upper parts, pale buff under parts and a white chin.",
+   "key_sha256": "3913fc46f3eb2220a439c17ebabff32c5b46a540c59fc40e7978684351c6b97f",
+   "note": "Gould 1865 p. 421: \"The young bird has the head grey; upper surface light olive; under surface pale buff; chin white\". The line matches these words and names the right book and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Northern Territory is filled whole, as its sentence names it. Western Australia is not filled: the sentences name only its Kimberley district.",
+   "key_sha256": "3b5d90a483fdf05d5ccb2f557698e77b2c70a2b997d3548aee8e1fb24ef30f2a",
+   "note": "\"in particular the […]\" names the Northern Territory whole. The other sentence names only \"the Kimberley District […]\", so leaving Western Australia unfilled agrees with the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Trapping_for_aviculture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the Northern Territory. Of Australia this one part is filled and not the whole land. The Kimberley, in the first line below, is a district of Western Australia and has no area of its own on the map; Western Australia is left unfilled. The 1865 book’s Victoria River is a river and is not drawn.",
+   "key_sha256": "006fb12b4feee6fd218276176088e5d36c5de7d824b9e6fb4905d0e7d996c9e2",
+   "note": "The map fills only the Northern Territory, from \"in particular the […]\". The Kimberley is given as a \"District of Western Australia\", which is left unfilled. The book's \"on the Victoria River\" names a river, which is rightly not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Trapping_for_aviculture/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bc56f99eebf7c2d372434cc02be7f2d7fe5e4a88c3d670d174f946e0b12dd303",
+   "note": "The title stands over the length (\"about 125–140 mm\"), the colour difference between the sexes and the 1865 description of the young bird. All of these are size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Erythrura gouldiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "916e696df56b9ea7862bca4195f30bc3b3fdb0d73d33e358cf700035f6194532",
+   "note": "The title stands over the native range (\"native to northern Australia\"), the breeding habitat (\"rough scree slopes\"), the 1865 Victoria River record and the \"captive breeding populations […]\". All of these concern where the bird lives, wild or kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Trapping_for_aviculture/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "wp:Behaviour/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,771 @@
+{
+ "bird": "Regulus calendula",
+ "slug": "ruby-crowned-kinglet",
+ "name": "Ruby-Crowned Kinglet",
+ "sources": {
+  "wikipedia": "Ruby-crowned_kinglet",
+  "wikidata": "Q117266977",
+  "wikidata_status": "Q576050"
+ },
+ "why": [
+  "The bird is named for the male’s red crown, which the article has usually hidden and raised when the bird is agitated; the 1903 book calls it a beautiful ornament. So the lead is the crown that hides. The page has no picture: the packet names no figure of the book.",
+  "The article is short (60 sentences), so most of it is used: the bird measured against its spread wings on one ruler, its loud song under Behaviour and voice, the clutch under Nesting. Habitat was thin and stands with Range under “Where it lives”. The map is the 1903 book’s North America with its winter land, and breeding lands from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hidden crown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male wears a patch of scarlet red on the top of his head. Usually the feathers around it hide it.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The red crest goes up when the bird is agitated, and when it displays.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Rarely the patch is orange or yellow, and rarely there is none.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book calls the patch a beautiful ornament, and says a female never has it as a normal character.",
+      "on": [
+       "look2",
+       "look3",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "lead4q",
+      "quote": "look2",
+      "from": "A rich scarlet patch",
+      "to": "on the crown."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–11",
+        "unit": "cm",
+        "as": "9 to 11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "16–18",
+        "unit": "cm",
+        "as": "16 to 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5–10",
+        "unit": "g",
+        "as": "5 to 10 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are olive-green. It has two white bars on the wing and a broken white ring round the eye.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book notes the black bill and black feet of the grown male, and under parts whose tone is very variable.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look the same but for the crown. Young birds resemble grown females, for a young male has no crown patch.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book says otherwise: as a rule young males show the patch in their first autumn.",
+      "on": [
+       "look3",
+       "look2",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p2/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small insects and spiders are its main food. It also takes some berries and sap from trees, and it eats fruits and seeds.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food busily, in trees or in shrubs. Sometimes it flies out and snaps up an insect in the air, and it may hover above a branch as it feeds.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "12",
+        "unit": "eggs",
+        "as": "up to 12 eggs",
+        "on": [
+         "wp:lead/p2/s4"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs numerous",
+         "to": "eggs numerous"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a cup and is often hidden. It may hang, or it may rest on a branch of a tree.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book describes a large mass of matted hair, feathers, moss and straws, at or near the end of a bough, usually of a conifer.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Feathers and downy stuff from plants go into the hanging cup, which is hung from a conifer’s branch, well hidden.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book: the eggs are creamy white, with a few brown speckles, mostly round the larger end.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is always on the move, and easy to know by the way it flicks its wings.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It usually travels by short hops, along branches or through the leaves. In flight its wings beat fast, in bursts.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its songs and calls are remarkably loud for so small a bird, and complex.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A 1903 book calls it an exquisite little creature, famous for its vocal power.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "The song has three main parts: a row of high notes, some low trills (two to five of them), and a phrase of three notes that is repeated.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "One bird’s songs vary. Often a song holds no more than one or two of its three parts.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice3",
+      "say": "The third part belongs to the males: only they sing it, and females are heard with a shortened form.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "voice3b",
+      "say": "It also has alarm calls and simple calls for keeping contact, and its chicks call when they beg.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "N. Am. at large",
+       "to": "N. Am. at large"
+      }
+     },
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "wintering in the Southern States",
+       "to": "wintering in the Southern States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "breeding far N.",
+       "to": "breeding far N."
+      },
+      "why": "a direction (“far N.”), not a land of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "in mountains of the west to S. California and Arizona",
+       "to": "in mountains of the west to S. California and Arizona"
+      },
+      "why": "mountains, and a limit (“to”): the book says how far south it breeds in the mountains of the west, not that it fills those two states"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "and beyond to Guatemala",
+       "to": "and beyond to Guatemala"
+      },
+      "why": "a direction and a limit (“beyond to”): the book says how far the winter range reaches, not that the bird winters all through that land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for the book’s “N. Am. at large”, and the South of the United States as a winter land for its “Southern States”. The book’s far north, its mountains of the west and its limits (southern California and Arizona, Guatemala) fill nothing.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America, and the South of the United States as a winter land, are filled from a book of 1903. Canada and Alaska are marked as breeding lands for a sentence of Wikipedia’s. Of the United States Alaska alone is marked so: its west and the north of New England, which a line below names as breeding lands too, are not drawn as such.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found all through North America. It is mostly a migrant, and its range runs from Alaska and the north-west of Canada south to Mexico.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it wintering in the Southern States and beyond, to Guatemala.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds in conifer forests: across Canada and Alaska, in the north of New England and in the west of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it breeding far north, and in the mountains of the west as far as southern California and Arizona.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The forests it breeds in are of spruce and fir, in northern regions and mountain regions of Canada and the United States.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book found it abundant in wooded regions.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Recent counts by the Breeding Bird Surveys point to a growing population.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The main reason given: less disturbed country was found farther north, and there breeding succeeds more often.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The subspecies of Guadalupe Island, which lies off Baja California, was seen for the last time in 1953. It is considered extinct.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Often it acts as if its wing were broken, to draw a predator away from the nest.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It defends its nest without fear and mobs the intruder: a cat, a squirrel or a human, perhaps.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "For its size, it has the biggest clutch of any passerine bird in North America.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It can be taken for Hutton’s vireo, a bird that flicks its wings too, though less often than the kinglet does.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1766 under the name Motacilla calendula.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He built on a description and picture of 1758 by George Edwards, an English naturalist, who called the bird the Ruby-crowned wren.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Edwards had dried specimens of it, sent from Pennsylvania by William Bartram, an American naturalist.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is no close relative of the other kinglets, and in 2021 it was moved into a genus of its own.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book derives “calendula” from words for a kind of lark. In botany, it adds, a word of the same form but another origin names the marigolds.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The evidence points to a split from its nearest relatives some 10 to 15 million years ago.",
+   "on": [
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "needs the name of a genus and the word Miocene explained; not for a child of ten"
+  },
+  {
+   "say": "It is reported that it may possibly have crossed with golden-crowned kinglets.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "hedged twice over, and the sentence gives nothing more"
+  },
+  {
+   "say": "Beside the golden-crowned kinglet it is a little larger, longer in shape and greener.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "says little to a reader who does not know the other bird; the page ran long"
+  },
+  {
+   "say": "Of its two wing bars, the one nearer the wing tip is the wider and lies beside a dark band.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a field mark for a birdwatcher; the look has two lines already"
+  },
+  {
+   "say": "The two vireos it is taken for are bigger birds with thicker bills and legs; neither has the black wing bar; one of them, the dwarf vireo, lives in Mexico.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "the fun fact keeps to the vireo that flicks its wings; the page ran long"
+  },
+  {
+   "say": "A French zoologist, Brisson, described it in 1760 after Edwards and gave it a Latin name that the rules of naming do not accept.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a matter of the rules of naming; Its names is full"
+  },
+  {
+   "say": "The place its first description is tied to was Pennsylvania and has since been narrowed to Philadelphia.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs the idea of a type locality explained"
+  },
+  {
+   "say": "Three subspecies are recognized today; as many as five have been described.",
+   "on": [
+    "wp:lead/p1/s8",
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "counts of subspecies say little to a child of ten; the one subspecies with a story, the island’s, stands under Conservation"
+  },
+  {
+   "say": "One subspecies breeds from north-western Alaska right across Canada to the maritime provinces, and is found at breeding time along the northern states too, and high up in the Rockies and in the Sierra Nevada.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "said of one subspecies; the lines of the breeding range say as much of the bird, and Range is full"
+  },
+  {
+   "say": "The subspecies of the coast from south-eastern Alaska to British Columbia is the smaller, with shorter wings, and darker and greener above.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "a detail of one subspecies"
+  },
+  {
+   "say": "The 1903 book’s measures: length 4.10 to 4.50, spread of wings 6.66 to 7.33, with wing, tail, bill and tarsus after them.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, so the measures can stand neither as figures nor in a plain line; Wikipedia’s three figures stand"
+  },
+  {
+   "say": "One sentence gives three words for its flight, in quotation marks, as the words of another work.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "a quotation: no line rests on it and no word of it is shown"
+  },
+  {
+   "say": "The kinglets, a small group, were once counted among the warblers of the Old World and now form a family of their own.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s2"
+   ],
+   "why": "about the family, not this bird; the page ran long"
+  },
+  {
+   "say": "The 1903 book says the red patch is apparently not gained until the second year in some cases, and that some grown males in spring lack it or have it yellow.",
+   "on": [
+    "look3"
+   ],
+   "why": "the lead keeps the book’s praise of the patch, and the article’s line on orange, yellow or missing patches says nearly the same; the book’s line on young males stands under Size and look"
+  },
+  {
+   "say": "The 1903 book: wings and tail dusky, edged with yellowish; upper parts greenish olive, yellower on the rump; two whitish bars across the wings.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s line gives the same colours in fewer words"
+  },
+  {
+   "say": "Above it is gray-green, below olive-buff.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the line on its look says olive-green from the article’s opening; two more colour words would add little"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The crown of young males: the article says young males have no patch; the 1903 book says that as a rule young males have it in their first autumn. Both are shown, each as its source’s (Size and look), and the small line names the difference.",
+  "The length: Wikipedia’s 9 to 11 cm stands. The 1903 book’s “Length 4.10–4.50” names no unit; read as inches (the book’s custom, which the passage does not say) it would be 10.4 to 11.4 cm, close to the article’s. It is not shown: a measure without its unit cannot stand in a line of ours.",
+  "The wingspan: Wikipedia’s 16 to 18 cm stands. The book’s “extent 6.66–7.33” (no unit named; as inches about 16.9 to 18.6 cm) is not shown. The game card prints 20 cm, above both; a page shows the card’s nest alone.",
+  "The clutch: the opening gives 12 eggs as the most; a second sentence gives twelve too, in words; the 1903 book says only “eggs numerous”, which stands under the figure in the book’s words. The item gives no clutch.",
+  "The nest: the article has a cup, hanging or set on a branch, made of plant down and feathers; the 1903 book a large mass of matted hair, feathers, moss and straws near the end of a bough; the card prints “bowl”. All three are shown, each as its source’s.",
+  "The winter range: no sentence of the article says where the bird winters; the 1903 book alone does (the Southern States and beyond to Guatemala). The page tells it as the book’s, and the map’s winter fill is the book’s.",
+  "The song: the sentence on the three parts of the song holds one word in quotation marks and the song written out in syllables. The line gives the three parts in our own words and shows neither the quoted word nor the syllables. The sentence on the flight is another work’s words in quotation marks: nothing rests on it and no word of it is shown.",
+  "The map, North America: the book’s “N. Am. at large” names the continent, which is filled whole as the rule of names says; in the map’s set it runs from Greenland to Panama and holds the Caribbean. The article’s opening has the bird all through North America too. No row of the rulings of 7 Dec 2026 is used here: those rows are for parts of the continent.",
+  "The map, the winter land: “the Southern States” is taken as an older name of the area “South (United States of America)”, a group of states of the map’s set, and filled as “Winters”. “Beyond to Guatemala” is a limit and fills nothing; Mexico and Central America keep the fill of the continent.",
+  "The map, breeding lands: Canada and Alaska, for the sentence that names them as breeding habitat. The United States is filled in its parts only, as the rule of 6 Dec 2026 says for a land of which sentences name parts the set has: Alaska alone. Its west, the north of New England, its northern tier, the Rocky Mountains and the Sierra Nevada are parts the set does not have (its “West” holds Hawaii), and are not drawn as breeding lands; the line under the map says so. The main part of the United States was not filled whole as “Breeds”: that would paint over the book’s winter fill.",
+  "Not filled for a sentence: Arizona (one sentence gives a described form as breeding there; it was tried as a breeding land, a second reader doubted that a sentence on the bird’s forms carries the fill, and it was taken out; the state keeps the fill of the continent), Mexico (an end of the range, and inside the filled continent already), British Columbia (an end of one subspecies’ range, inside Canada), Baja California (named only to say where Guadalupe Island lies, and that island’s subspecies is considered extinct), Pennsylvania (where the first specimens were sent from: named in passing).",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so status_read is empty.",
+  "Wikidata: the one other statement the reader tool knows is a range map image without a source. It is not shown, and nothing is read from a map of someone else’s.",
+  "“Passerine” in the fun fact on the clutch is the article’s word. The page has no source that explains it, and “songbird” in its place would say another thing than the sentence does.",
+  "The growing population: the article gives as the main reason that less disturbed territory was discovered farther north, and does not say by whom (the birds, or the people who count). The line keeps to “was found”.",
+  "Length: 59 statements and about 1,100 words on the face, above the guide’s aim; the map with its legend and its lines takes a good part of the words. The facts cut for length are among the candidates."
+ ],
+ "status_read": []
+}

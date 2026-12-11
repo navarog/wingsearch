@@ -1,0 +1,26 @@
+{
+ "bird": "Ardea cocoi",
+ "files": {
+  "sections/wikipedia/Cocoi_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Cocoi_heron",
+   "fetched": "2026-12-07T14:43:49Z",
+   "bytes": 196143,
+   "sha256": "88d201bc7320cbff43133ae30724db2ac719c3a0ff7d2d0f3a0954ac52b6e562",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q911449.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q911449.json",
+   "fetched": "2026-12-05T05:31:00Z",
+   "bytes": 133745,
+   "sha256": "807489c7ccc6f71d89ecc0c2690b68a0439418b55bfcce7c47533557f469f0de",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q911449.html": {
+   "url": "https://www.wikidata.org/wiki/Q911449",
+   "fetched": "2026-12-07T14:43:54Z",
+   "bytes": 480572,
+   "sha256": "af69dbbd4db4c34cd1a76314be3fb387d9d5078b1f288b08705c44480eb0fa32",
+   "licence": "CC0 1.0"
+  }
+ }
+}

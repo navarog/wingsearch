@@ -1,0 +1,13 @@
+{
+ "bird": "Heliomaster squamosus",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "eastern Brazil",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

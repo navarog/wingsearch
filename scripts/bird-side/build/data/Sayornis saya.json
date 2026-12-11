@@ -1,0 +1,431 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sayornis saya",
+ "common": "Say's Phoebe",
+ "card": {
+  "id": 218,
+  "common": "Say's Phoebe",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Thomas Say also has snails, crabs, and a snake named after him.",
+  "power": "Lay 1 [egg] on each of your birds with a [bowl] nest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     1
+    ],
+    [
+     578,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "S. say'a. (To Thos. Say.) Say's Pewit Flycatcher. Sayax Phcebe.",
+     "text": "S. say'a. (To Thos. Say.) Say’s Pewit Flycatcher. Sayan Phœbe.",
+     "differences": [
+      {
+       "text_layer": "Sayax Phcebe.",
+       "scan": "Sayan Phœbe."
+      },
+      {
+       "text_layer": "Say's",
+       "scan": "Say’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“S. say'a”, “Say's Pewit Flycatcher. Sayan Phœbe”: the card’s bird, Say’s Phoebe, under the name it has today (the entry’s last line says that earlier editions of the book had “Sayiornis sayi”)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 220 %, the mark after “say” is the book's stress mark, a short slanted stroke after the stressed syllable; it stands in the same place in the words, where it is set as ' as in every heading of this book on the pages before this one; only its form differs, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "S. say'a.",
+        "picture_has": "S. say′a.",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place in both (after say), but the print has a slanted prime-like stroke where the words have a straight upright apostrophe; a difference of form only. The English names are printed in capitals and small capitals (type style, not counted); the apostrophe in Say’s is curly and Phœbe has the ligature, as in the words.",
+      "words": "S. say'a. (To Thos. Say.) Say’s Pewit Flycatcher. Sayan Phœbe.",
+      "then": "kept: enlarged to 220 %, the mark after “say” is the book's stress mark, a short slanted stroke after the stressed syllable; it stands in the same place in the words, where it is set as ' as in every heading of this book on the pages before this one; only its form differs, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     5
+    ],
+    [
+     578,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Length about 7.50; extent 11.00; wing 3.75-4.35; tail 3.25-3.50; bill 0.50-0.60, narrow and slender for a Flycatcher; tarsus 0.80; middle toe and claw 0.67.",
+     "text": "Length about 7.50; extent 11.00; wing 3.75–4.35; tail 3.25–3.50; bill 0.50–0.60, narrow and slender for a Flycatcher; tarsus 0.80; middle toe and claw 0.67.",
+     "differences": [
+      {
+       "text_layer": "3.75-4.35",
+       "scan": "3.75–4.35"
+      },
+      {
+       "text_layer": "3.25-3.50",
+       "scan": "3.25–3.50"
+      },
+      {
+       "text_layer": "0.50-0.60,",
+       "scan": "0.50–0.60,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     10
+    ],
+    [
+     578,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Western U. S. and British Provinces, N. to Arctic regions in Alaska, E. to Kansas, Iowa, Wisconsin, etc., S. in Lower California and Mexico; accidental in Massachusetts; common in open or rocky country, where seen singly or in pairs; the principal Flycatcher of univooded regions, in weedy, brushy places, displaying the usual activity of its tribe, and uttering a melancholy note of one syllable, or a tremulous twitter.",
+     "text": "Western U. S. and British Provinces, N. to Arctic regions in Alaska, E. to Kansas, Iowa, Wisconsin, etc., S. in Lower California and Mexico; accidental in Massachusetts; common in open or rocky country, where seen singly or in pairs; the principal Flycatcher of unwooded regions, in weedy, brushy places, displaying the usual activity of its tribe, and uttering a melancholy note of one syllable, or a tremulous twitter.",
+     "differences": [
+      {
+       "text_layer": "univooded",
+       "scan": "unwooded"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     15
+    ],
+    [
+     578,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Nests naturally on rocks, but soon adapts itself to buildings like the eastern Pewee.",
+     "text": "Nests naturally on rocks, but soon adapts itself to buildings like the eastern Pewee.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     16
+    ],
+    [
+     578,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Nest of mud, straw, moss, feathers, etc.; eggs 3-6, usually 4-5, 0.80 x 0.60.",
+     "text": "Nest of mud, straw, moss, feathers, etc.; eggs 3–6, usually 4–5, 0.80 × 0.60.",
+     "differences": [
+      {
+       "text_layer": "eggs 3-6, usually 4-5, 0.80 x 0.60.",
+       "scan": "eggs 3–6, usually 4–5, 0.80 × 0.60."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     10
+    ],
+    [
+     578,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "But no other bird of our country resembles this one.",
+     "text": "But no other bird of our country resembles this one.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     1
+    ],
+    [
+     578,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Adult '^ 9: Grayish-brown, sometimes witli faiut olivaceous tinge, rather darker on head, where the feathers have dusky centres, paler on throat and breast, then changing to cinnamon-brown on the rest of under parts.",
+     "text": "Adult ♂ ♀: Grayish-brown, sometimes with faint olivaceous tinge, rather darker on head, where the feathers have dusky centres, paler on throat and breast, then changing to cinnamon-brown on the rest of under parts.",
+     "differences": [
+      {
+       "text_layer": "witli faiut",
+       "scan": "with faint"
+      },
+      {
+       "text_layer": "Adult '^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     5
+    ],
+    [
+     578,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Tail perfectly black. Bill and feet black. Iris dark brown.",
+     "text": "Tail perfectly black. Bill and feet black. Iris dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "voice1",
+     "nest1",
+     "nest2",
+     "look1",
+     "look2",
+     "look3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "voice1",
+  "nest1",
+  "nest2",
+  "look1",
+  "look2",
+  "look3"
+ ]
+}

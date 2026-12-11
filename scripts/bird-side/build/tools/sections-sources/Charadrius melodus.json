@@ -1,0 +1,26 @@
+{
+ "bird": "Charadrius melodus",
+ "files": {
+  "sections/wikipedia/Piping_plover.html": {
+   "url": "https://en.wikipedia.org/wiki/Piping_plover",
+   "fetched": "2026-12-07T16:30:59Z",
+   "bytes": 329463,
+   "sha256": "5ab98598c10b5331a6bd7a5a068b3fdbd0c33e7d11e8ab5ecc4fc6ee37112256",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1351070.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1351070.json",
+   "fetched": "2026-12-05T05:50:09Z",
+   "bytes": 146342,
+   "sha256": "eb53fd748c2f1153db6271b9b4a19ae9b9fe4d2ff9672debe68b7eeb5e573068",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1351070.html": {
+   "url": "https://www.wikidata.org/wiki/Q1351070",
+   "fetched": "2026-12-07T16:31:09Z",
+   "bytes": 539974,
+   "sha256": "eca9a653b02eb39cfb132c0c3d2ab325be3ca6b4907ed999b217b3aae2ba8ecd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

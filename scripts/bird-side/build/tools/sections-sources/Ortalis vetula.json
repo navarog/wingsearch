@@ -1,0 +1,26 @@
+{
+ "bird": "Ortalis vetula",
+ "files": {
+  "sections/wikipedia/Plain_chachalaca.html": {
+   "url": "https://en.wikipedia.org/wiki/Plain_chachalaca",
+   "fetched": "2026-12-08T00:05:55Z",
+   "bytes": 177917,
+   "sha256": "a25a56e896e1693c3720e09ca8314cc929bfc4224e27d548f96b74fc4384be05",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q772929.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q772929.json",
+   "fetched": "2026-12-05T00:46:37Z",
+   "bytes": 129009,
+   "sha256": "840de30ba3d0189b07ba083d1b337b6feb7e5453131138740c0ebcdc91a79f09",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q772929.html": {
+   "url": "https://www.wikidata.org/wiki/Q772929",
+   "fetched": "2026-12-08T00:06:05Z",
+   "bytes": 467444,
+   "sha256": "7ca39bb00172773afd337567f70bff1c5800c9af768778af696db2cff0896f58",
+   "licence": "CC0 1.0"
+  }
+ }
+}

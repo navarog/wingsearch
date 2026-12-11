@@ -1,0 +1,1019 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coragyps atratus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This vulture lives by scavenging. In wild country it eats mainly carrion, the bodies of dead animals, and it generally searches for food in a group.",
+   "key_sha256": "21b0298a011e11f322cd984509370e149f05a3fe0d99c9ee9ff9f67cd2e698d2",
+   "note": "The grounds say \"is a scavenger […]\" and \"generally forages in groups\". The line keeps \"mainly\" and \"generally\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p1/s5",
+    "wp:Feeding/p1/s1",
+    "wp:Ecology_and_behavior/p1/s12"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By clearing carrion away it does important work for the living world around it, as other vultures do: left lying, the carrion could spread disease.",
+   "key_sha256": "8f6e749ea4aca99767f513241bfbc1348813a02d048b20e7a8b086b9229bf280",
+   "note": "The grounds say \"Like other vultures […].\" The line keeps the hedge \"could\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book found it “very numerous” in the “S. Atlantic and Gulf States”, above all near the sea, and “semi-domesticated in the towns, where their good offices are appreciated”.",
+   "key_sha256": "45f789ea28dea606aaf92b1be9ff84e02481c1ebbcdcf31d3f8dc41c8509915e",
+   "note": "The book reads \"Chiefly S. Atlantic and Gulf States, especially in maritime regions, there very numerous … and semi-domesticated in the towns\". \"There\" most likely means the maritime regions, but the line sets \"very numerous\" over the states as a whole. The book is Coues, Key to North American Birds, 1903, so the year and kind of source are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 56–74 cm",
+   "key_sha256": "12342b1be5da89a4181587edcb5d6ef132072385f2f02d71660c4fb1c02bfdff",
+   "note": "The sentence says \"measuring 56–74 […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 1.33–1.67 m",
+   "key_sha256": "df7fa56510c0448c06ab6ac90b2483949e8926545a37c2660c5bcf72930e7d33",
+   "note": "The sentence says \"with a 1.33 […]\". The figure is the wingspan and matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "w1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in the Andes and North America: 1.6–3 kg",
+   "key_sha256": "30d95f9b70e12204e263e0c05c0b7be33b3b4e6596c9668c0bb01f7ab42822c7",
+   "note": "The sentence says \"Weight for black […]\". The figure and the regions match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "w2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in tropical lowlands: 1.18–1.94 kg",
+   "key_sha256": "76afb2aaf69dcc75397f5d931049c4a83671228e63e1b71c45f65189ed71ca36",
+   "note": "The sentence says \"in the smaller […]\". This matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are mainly glossy black. The head and the neck have no feathers; their skin is dark grey and wrinkled.",
+   "key_sha256": "c4071c17a6833dde0740e983f6c5e466a82de18c1cfbcd6b993c2d6e7064672f",
+   "note": "The grounds say \"plumage is mainly […]\" and \"head and neck […]\". The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies, a white patch shows under the edge of the wing: the primary feathers have white bases.",
+   "key_sha256": "e8d225fc6f2123a2f98cf8b5127de10d0d96134bb7776a0091b003d699f64a68",
+   "note": "The grounds say \"bases of the […]\". This matches.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it smaller in its measures than the bird it calls “C. aura”, “but a heavier bird”: “length about 2 feet; extent only about 4½ feet”.",
+   "key_sha256": "dd2a1c25f0baf78677cd4bac8d5e092515c8f0b64c018ac89c3b005206b48dda",
+   "note": "The book says \"Smaller than C. aura, in linear dimensions, but a heavier bird; length about 2 feet; extent only about 4½ feet\". The quotes and hedges are kept, and the source is Coues, 1903.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes open country best, where woods or brush stand here and there.",
+   "key_sha256": "ef39e4d295e54124f5acad5514bdc4adf3f7e9a1f88f7c18b1bc070a2ef758d0",
+   "note": "Matches \"prefers open land […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in moist lowland forests, in grasslands and shrublands, in swamps and wetlands, on pastures and in what is left of badly damaged forests.",
+   "key_sha256": "357f94e7c20851334f0898ed2f81b28a7ec1db75913d1839302690c16a3046c9",
+   "note": "Each habitat is in \"moist lowland […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black vulture is usually seen up in the air, soaring, or else perched on a fence post or a dead tree.",
+   "key_sha256": "59a266d2bc5d3225e521d6b1eef49c83e9edbe5fd15d2e78595ad7287552b682",
+   "note": "Keeps the hedge of \"usually seen soaring […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds a meal with its own sharp eyes, or it follows other vultures to a carcass: the turkey vulture and the two yellow-headed vultures.",
+   "key_sha256": "768dea7c80e2e7952cb57f41ea2d967304fa900b7d8b7924bfb4c222607d9764",
+   "note": "\"by sight or […]\". The grounds name the turkey vulture and the lesser and greater yellow-headed vultures as these Cathartes vultures.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those three find carrion by smell: they pick up a gas that dead animals give off when decay begins, and so can search even under the forest canopy.",
+   "key_sha256": "46dceb2f82543223c950e01f1efad5b3a34a1f4dfa52318fccf01687ee320151",
+   "note": "Matches \"detecting the scent […]\" and \"search for carrion […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it eats deer or livestock, and it is the only New World vulture that goes after cattle. Its prey there is mostly newborn: lambs, piglets and calves.",
+   "key_sha256": "9d57c7032cfc9f8fb30beccf414e0527a9288d6af05f37fc0137e1866e7e7393",
+   "note": "\"occasionally feeds on […]\" and \"primarily preys on […]\". The hedges are kept; \"there\" loosely means among livestock.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "260e71c0481df6ddbce80f63dd40a68e8ebcb299554ffecfebd008790f5f2d6b",
+   "note": "\"Clutch size is […]\": \"usually\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 28–41 days",
+   "key_sha256": "1313e9c73992748bf329ddce22e6dc5f0fceb0e426baf295ec99e216106f8d42",
+   "note": "\"hatch after 28 […]\": same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally uses no nest material. The eggs are laid in a wood, on the ground, inside a hollow log or in another kind of hole, seldom higher than 3 m.",
+   "key_sha256": "3c180e1bc509aeb8f5451329bec969995ba5acd5722c6e00bfc22ee0006b6697",
+   "note": "Matches \"generally does not […]\" and \"on the ground […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it nests like the bird it calls “C. aura”, and that the eggs are laid from March to May.",
+   "key_sha256": "c389d0117f68200f64f811254a2893eb131bdda455627e4f4dbcccc0e3169630",
+   "note": "Coues, Key to North American Birds, 1903, says \"Nesting like that of C. aura\" and \"the period of deposition runs from March to May.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is oval, on average 7.56 cm by 5.09 cm. Its smooth shell is grey-green, bluish or white. Round the larger end it is marked, in varying ways, with blotches or spots of lavender or pale brown.",
+   "key_sha256": "48862c0890d04da13a2f687c1d98710a6016ea1cec89d6cc59a10ad32706a207",
+   "note": "Matches \"oval and, on […]\" and \"smooth, gray-green […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, and both feed the nestlings, bringing up food for them at the nest. The young spend two months in the nest and fly with skill once they are 75 to 80 days old.",
+   "key_sha256": "061b35bb4fdfdf876ddca3c4bd2b727aef6088a013e175c10064f8c8dcb735d2",
+   "note": "Matches \"Both parents incubate\", \"Both parents feed […]\" and \"remain in the […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It soars high while it looks for food, and glides on wings held level. Its flapping comes in short bursts with short glides between, and it flaps more often than a turkey vulture.",
+   "key_sha256": "8dfa979e5a6dd2857a22b0e595a8c51d4684aefbd5714fa119c564b612b88f55",
+   "note": "Matches \"soars high while […]\" and \"flaps its wings […]\" than the turkey vulture.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2",
+    "wp:Ecology_and_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it flap “five or six times in rapid succession, then sail a few moments”, and finds its flight heavy, “even laborious”, beside “the stately motion of their relatives”.",
+   "key_sha256": "b7f3856492e0dd4ae32838066e2ee7a5e9d7b5dacb8e32aa6527b3cff52a5833",
+   "note": "The grounds show Coues, Key to North American Birds, 1903, and the quotes match: \"flap their wings five or six times in rapid succession, then sail a few moments; their flight appears heavy, and even laborious, beside the stately motion of their relatives.\"",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no syrinx, the organ birds make their voice with, so it can make very few sounds. It generally keeps silent, though it can hiss and grunt when agitated or while it feeds.",
+   "key_sha256": "e0d2ce0c16654bf55262c24eb597e13954f29b8ed8b22cd952202064dfa80db4",
+   "note": "Matches \"lacks a syrinx… very few vocalization capabilities\", \"the vocal organ […]\" and \"generally silent, but […].\"",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s8",
+    "wp:Ecology_and_behavior/p1/s9",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird: large groups roost together. Where turkey vultures live too, it will roost with groups of them in dead trees, on the bare branches.",
+   "key_sha256": "3df38396878d036a36a5ef57178dcaaf9fe1a3491b429e767a198e0bbc05d6bd",
+   "note": "Matches \"gregarious and roosts […]\" and \"In areas where […].\"",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s10",
+    "wp:Ecology_and_behavior/p1/s11"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "roost1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book saw the two kinds “sitting side by side sunning themselves upon chimney or house-top”.",
+   "key_sha256": "43129af7eee9c09370ea3047de527f55f08dec311e1f2a22cdb266fae3a6cd86",
+   "note": "The 1903 Coues book speaks of the Turkey-buzzard and Carrion-crow \"sitting side by side sunning themselves upon chimney or house-top\". The book puts this as what any observer sees, but the quote is exact.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Five states are filled as the book names them. Central America and South America are each filled whole; on this map Central America holds Mexico as well. “About this map” lists what the book names that is not drawn, its “S. Atlantic and Gulf States” among them.",
+   "key_sha256": "dae0b0566639272d86c6da0996c4ac811301c615496fcb7307e0465bde387a29",
+   "note": "The five states, Central and South America, and the listing of \"S. Atlantic and Gulf States\" under \"Named in the book, not drawn\" all match the map grounds. Nothing in the grounds shows that the map's Central America holds Mexico, so that claim is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from the north-east of the United States, through Mexico and Central America, to Uruguay, central Chile and Peru in South America. It is common all over Brazil.",
+   "key_sha256": "8418a1be84a9e14c1a199820ebbc59fd4273d737d0c42d6aaf6f829ec3466bb1",
+   "note": "Matches \"range extends from […]\", with Mexico and Central America from the second sentence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it stays the whole year wherever it lives. Birds at the far north of the range may migrate a short way, and others may make local moves when conditions turn bad.",
+   "key_sha256": "d7c12ca78ac3fb8fb23d8dec01e14f0c81e5fa52dc850d4124958d6c6dc7077d",
+   "note": "Keeps the hedges of \"usually a permanent resident\", \"may migrate short […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northward the range has been growing during the 21st century: it now reaches farther into the north-east of the United States and into the Midwest.",
+   "key_sha256": "dc77d5e85f9ebbdbdfadc6f26fa13f2599f9d687ea46ee59812544cd0bf04be3",
+   "note": "The grounds say \"In the 21 […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book had it going north regularly as far as North Carolina, and from there “straggling to Massachusetts and even Maine”.",
+   "key_sha256": "0981e0df3268d636a6ce64fbe848040f702c70860ad823681d89c83e2f256e9e",
+   "note": "Coues 1903 gives \"N. regularly to North Carolina, thence straggling to Massachusetts and even Maine\". The book kind and year match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether its numbers are going up or down is unknown. They are very large: an estimated 50 to 100 million mature birds.",
+   "key_sha256": "51f6b4b10dbdba182c8324a0990f0f960def88ecd5c1dc5ac374e005eb70349c",
+   "note": "The grounds say \"current population trend […]\" and \"very large estimated […])\". The hedge \"estimated\" is kept.",
+   "rests_on": [
+    "wp:Legal_protections/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States a law of 1918, its Migratory Bird Treaty Act, protects the bird. Without a permit nobody there may take, kill or keep one; whoever does can be fined up to 15,000 US dollars and jailed for up to six months.",
+   "key_sha256": "4fb79f2d1ce3a7041e32de235faccd61e4f8ebb82af5d1d2fcb2b54693f045d0",
+   "note": "The grounds give the Migratory Bird […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p3/s8",
+    "wp:Legal_protections/p1/s1",
+    "wp:Legal_protections/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cattle ranchers count it a threat because it preys on newborn cattle. Yet such kills are rarely seen as they happen, and vultures gather quickly at any carcass, so it is unclear whether most of the reported livestock deaths are really their work.",
+   "key_sha256": "563a70b86298f01a0027825e7f92fa3f0d178f40c806f36351fc27d5a18cc746",
+   "note": "The grounds give \"considered a threat […]\", \"rarely directly witnessed\" and \"unclear whether the majority ... attributable to vultures\". The line keeps all three.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often lets its droppings fall on its own legs. As the water in them evaporates, the bird is cooled; white streaks stay behind on the legs.",
+   "key_sha256": "1f1c93ec15093afb0b4b10e139d92937cbd983530a4cd2d9b1c3cf4d917103ab",
+   "note": "The grounds say it \"often defecates on […] ... to cool itself\" and that this \"causes white uric […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s6",
+    "wp:Ecology_and_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may decorate the ground around its nest with bottle caps and other metal things, shards of glass, or bright bits of plastic.",
+   "key_sha256": "bda79124ccd89e47bd710ce0f52b436eb027fc4090e22af95cd3628c30c9856f",
+   "note": "The grounds say \"may decorate the […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes these vultures are seen picking ticks off resting capybaras and Baird’s tapirs, and eating them.",
+   "key_sha256": "42435fc01917b6f499b10ee76297adad5bcd318b282742e9c6c53ee7b8af5eb3",
+   "note": "The grounds say \"have sometimes been […]\". The line matches, with \"sometimes\" kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “C. urubu” and calls the bird “Carrion-crow” and “Black Vulture”. It explains “urubu” as a South American name of some bird of this family.",
+   "key_sha256": "0467aeefdf687487386a21a9bf2b7bbb42253a6f5d80ffee200463c6c87b2ad0",
+   "note": "Coues 1903 reads \"C. urubu. (South American name of some bird of this family...) Carrion-crow. Black Vulture.\" The line matches.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has the scientific name Coragyps atratus, and counts “urubu” among the other names the bird is known by.",
+   "key_sha256": "ce950e630a322207c6a193d03daee36204dfa242309f8d4e06528785773f5121",
+   "note": "The article gives \"The black vulture […] ... urubu\", which carries both the scientific name and urubu as another name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus name Coragyps means “raven-vulture” and is drawn together from the Greek words for those two birds. The species name atratus means “clothed in black”.",
+   "key_sha256": "78a903320afb818f8f9e5d23148a80b002f7af7704c279720f70cd8342e5e028",
+   "note": "The grounds say the genus name […]\", a contraction of Greek corax and […], and that ātrātus means \"clothed […]\"; the line keeps both.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no close relative of the Eurasian black vulture, for all the like name and look; that bird belongs to the vultures of the Old World. In its own genus, Coragyps, it is the only living member.",
+   "key_sha256": "d60a256cce8c2d978eb3b7410cbcd73b47510fdbbf4a36850db2fd9157addc55",
+   "note": "The grounds say \"Despite the similar […]\" and \"the only extant […]\"; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a rat for “small mammals”. The three words are Wikipedia’s.",
+   "key_sha256": "25db4a18d37e0a309d81048320bfef66a55e5920304cfea10355d19ebe9c6cd4",
+   "note": "\"insects\" and \"small mammals\" (with \"small snakes\") stand in Wikipedia's sentence. The pictures are a flying beetle and a rat icon held as stand-ins, though the reader thought the rodent could read as a mouse.",
+   "rests_on": [
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. Atlantic and Gulf States, especially in maritime regions”, and the map does not draw it: a group of states told by an ocean and a gulf, and the country near the sea; no area of the map’s set has such a name.",
+   "key_sha256": "97177a5fa0148e39f3de150a79456af9f17cc073ade9b2d7ae7d7ec06414e3cb",
+   "note": "The book's words are \"S. Atlantic and Gulf States, especially in maritime regions\". Calling this a group of states told by an ocean and a gulf, and the land near the sea, is a fair reading, and no such area name is given.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. regularly to North Carolina, thence straggling to Massachusetts and even Maine”, and the map does not draw it: North Carolina stands after “N. … to”, a limit: how far north the bird goes regularly; in Massachusetts and Maine the book has it only straggling.",
+   "key_sha256": "80d2d5604dc6708c0662318613037152499103b1297a96c58ad651212c9f0e72",
+   "note": "\"N. regularly to North Carolina\" is a northern limit, and \"thence straggling to Massachusetts and even Maine\" makes those only straggling; the note says just that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up the Mississippi Valley”, and the map does not draw it: the valley of a river, not a land; the map’s set has the state of Mississippi, which is not the valley.",
+   "key_sha256": "d988f301767d7acb14d8a8ba3ef5039932e768825eddb87b6850c1d2adcb9224",
+   "note": "\"up the Mississippi Valley\" names a river valley, not the state of Mississippi; the note is right not to draw it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually South Dakota; not authenticated as occurring on Pacific side”, and the map does not draw it: South Dakota is named with “casually”, a straggler’s word; of the Pacific side the book says the bird is not proved to occur there, and a side is no area of the map’s set.",
+   "key_sha256": "16e83fa33ef382acd904242621294f72af2d91ad2357c1a22186187fb01223bc",
+   "note": "\"casually South Dakota\" is a straggler's word, and \"not authenticated as occurring on Pacific side\" means not proved to occur there; the note keeps both.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Five states of the Midwest, Central America with Mexico, and South America are filled from a book of 1903; the South and the Northeast of the United States for two sentences of Wikipedia’s. The United States is filled in these parts only. The book’s “S. Atlantic and Gulf States” are no area of the map: the South is filled whole for Wikipedia’s words instead. The Northeast is filled whole too, with Massachusetts and Maine, where the 1903 book had the bird only straggling. Not filled: South Dakota, which the book names as casual; the Pacific side, where the book says the bird is not authenticated; and the rest of the Midwest, which a line below names as a whole. South America is filled whole for the book’s words; the first line below takes the range only as far as Uruguay, central Chile and Peru.",
+   "key_sha256": "ee494181e4b81dfb214024c75e121169b2d10e382846036b8c675f262508957f",
+   "note": "Most of the note matches the grounds: the five states and \"Central and South America\" from the book, the South and Northeast from Wikipedia's \"southern United States\" and \"northeastern United States\", and the straggling in Massachusetts and Maine. But \"Central America with Mexico ... filled from a book of 1903\" is not carried: the book names only \"Central America\", and the grounds do not show that the map's area holds Mexico.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ohio” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Ohio, Indiana, Illinois, Iowa, and Kansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bee0d5abd7c70cc7de1840867f8bb527a06c1069a7e7906cd35338ab6319dc29",
+   "note": "The book says \"up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas\". That \"to\" is the same limit form as \"N. regularly to North Carolina\", which the page itself does not fill. It is unclear that the book says the bird is found in Ohio rather than that its range reaches it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Indiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Ohio, Indiana, Illinois, Iowa, and Kansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "366bf4a0bf4458b86e05cedd25356caa2742951b21f595a72b7ec037f3afff4c",
+   "note": "Indiana stands in the same words, \"up the Mississippi Valley to Ohio, Indiana, ...\", which read as a limit of the range. The page treats the parallel \"to North Carolina\" as a limit and does not fill it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Illinois” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Ohio, Indiana, Illinois, Iowa, and Kansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e209b0e24d480530fc9d811380e0a337320c05eba3c015a2e6323fa65f631fb3",
+   "note": "The book says \"up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas\". That is a limit of how far the bird reaches, and the rule does not fill a limit.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Iowa” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Ohio, Indiana, Illinois, Iowa, and Kansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b217126fc255911b3e2ad4fc902a4d93715d033d61f52f5141b1e6f91e491af1",
+   "note": "Iowa stands only in the limit \"up the Mississippi Valley to … Iowa\". The book does not say the bird is found there, only that its range reaches that far.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Kansas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Ohio, Indiana, Illinois, Iowa, and Kansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cb189c3df8b5e1e8d5f763596348fd9950d4e30ab05609422a9c80a296cd3f54",
+   "note": "Kansas stands only in the limit \"up the Mississippi Valley to … Kansas\". That is an end of the range, which the rule does not fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "25c84250b3235d4fc833d8ce6f5cf0edd4a23966c8c8b0bb5d45c539515d5375",
+   "note": "The book says \"of general distribution in Central and South America\", but the map's Central America also holds Mexico. The book's words \"Central America\" do not clearly cover Mexico, so the area holds a land the words do not carry.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3db62177cdbc23db54e87b78c07c735f80297fa812928488cac163f2ae066abe",
+   "note": "The book says \"of general distribution in Central and South America\", which says the bird is found throughout South America. The area as given holds only South American lands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "656f6d32afc688efedb2a910c7227e3ccf0efd66fa38997f00e6d8fb22a711e9",
+   "note": "The sentence says \"Its range includes … the southern United States\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northeast (United States of America)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeastern United States”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1a34a753c5d1f018ae179aabd73dc1d991f0f5556cfc18ebb206ad704a5d15c8",
+   "note": "The sentence says the range \"extends from […]\", which names that land as the start of the range and so places the bird there. The fill rests only on this end of the range.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f5876c9c7b7e8948ec1b82daf58b5b4b3fde7c6cee9eca5538a208aabe1ecfaa",
+   "note": "The sentence \"listed as a […]\" gives the same status as Wikidata and no year.",
+   "rests_on": [
+    "wp:Legal_protections/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3bd73c9ff327db71e2a8d2cc875431f3bd40950d83a12f79e990e037450a6a6c",
+   "note": "The sentence speaks of the population and says it \"has not […]\". It states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Legal_protections/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The clean-up crew",
+   "key_sha256": "edfd862d64102a3ca61b75f827f222c314a6eda459ed7cb177b83a855f63ae2c",
+   "note": "The title rests on \"plays an important […]\" and \"generally forages in groups\", and claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p1/s5",
+    "wp:Feeding/p1/s1",
+    "wp:Ecology_and_behavior/p1/s12",
+    "wp:Feeding/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c9ce9a8dce7fb2b15a0b3d68f1dc17af5c75932db6873876aabd5a118b1707ee",
+   "note": "The title fits what stands under it: the length, wingspan and weight figures, the plumage, head and wing-patch lines, and the 1903 book's measures. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "50c10cef6859ba0ce364ebb9d469ed4f6b987913a4df0f410d156907519ef9f7",
+   "note": "The quotation under it is from Elliott Coues, Key to North American Birds, vol. 2, 1903, a book, so the kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what follows the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7c54d970ea2338f7d19c0cd93cb1b1736ebc07137b7cc92463e0fa95f2d24231",
+   "note": "What stands under it is flight behaviour (soaring, flapping, the 1903 flight quote), voice (no syrinx, hisses and grunts) and roosting behaviour, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2",
+    "wp:Ecology_and_behavior/p1/s4",
+    "habits2",
+    "wp:Ecology_and_behavior/p1/s8",
+    "wp:Ecology_and_behavior/p1/s9",
+    "wp:lead/p3/s5",
+    "wp:Ecology_and_behavior/p1/s10",
+    "wp:Ecology_and_behavior/p1/s11",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book places it chiefly in the “S. Atlantic and Gulf States”, especially near the sea: “there very numerous, outnumbering Turkey-Buzzards, and semi-domesticated in the towns, where their good offices are appreciated”.",
+   "key_sha256": "4818baa764ff078c10dda567163507051b17ebd8f07d78b63499dc3f8da88d02",
+   "note": "The book says \"Chiefly S. Atlantic and Gulf States, especially in maritime regions, there very numerous...\". \"Near the sea\" is a plainer word for \"maritime regions\", and the quotation is exact. Its source is rightly named as an 1903 book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of the book’s “Central and South America”, South America is filled for the book, whole. Central America is filled for a sentence of Wikipedia’s instead, which names Mexico with it. “About this map” lists the states and the other places the book names that are not drawn, its “S. Atlantic and Gulf States” among them.",
+   "key_sha256": "727c434552d1bb18cf21cab882258f6a34ab90a49fa1c7825cf4534f491ff2eb",
+   "note": "The legend fills South America for the book's \"Central and South America\" and Central America for Wikipedia's \"Mexico, Central America\". The map's \"Named in the book, not drawn\" list includes \"S. Atlantic and Gulf States\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas”, and the map does not draw it: the valley of a river, and after “to” five states as a limit: how far up the valley the bird goes; the map’s set has the state of Mississippi, which is not the valley.",
+   "key_sha256": "d995a0fc66da7e425d406194f7a299be7df3ed10ddd4e7e4c7c6dde19f2b1b60",
+   "note": "\"Up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas\" is indeed a valley and a limit. But no ground shows the map's set of areas, so the claim that it has the state of Mississippi cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1903. The rest is filled for sentences of Wikipedia’s: Central America with Mexico, the South and the Northeast of the United States, and Ohio. The United States is filled in these parts only. The book’s “S. Atlantic and Gulf States” are no area of the map; the South is filled whole for Wikipedia’s words instead. Massachusetts and Maine, where the 1903 book had the bird only straggling, are filled with the Northeast. Not filled: Indiana, Illinois, Iowa and Kansas, which the book names with Ohio as how far the bird goes up the Mississippi Valley; South Dakota, where the book has it casually; the Pacific side, where the book says it is not authenticated; and the Midwest as a whole, of which Wikipedia names the southernmost regions. South America is filled whole; the first line below takes the range only as far as Uruguay, central Chile and Peru.",
+   "key_sha256": "483a30a934b6a1d21d3ba09b7a289ae9027d7417569e74980eb99be0a9edfc6e",
+   "note": "The map lists \"Lives: South America, South, Northeast, Central America, Ohio\". The book has \"straggling to Massachusetts and even Maine\", \"casually South Dakota\" and \"not authenticated as occurring on Pacific side\". Wikipedia names \"the southernmost regions […]\", and the first line reads \"to Uruguay, central Chile and Peru\"; all of this matches the note.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding/p1/s2",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico, Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "561674ed2edfd0b271911df765c013a2c5c895bc8f36247c227b71979a9262f1",
+   "note": "\"Its range includes ... Mexico, Central America\" names Central America as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Ohio” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ohio”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a7cd490fd5ac594d7cba24ceacc9f311ac871e3e7725d6818cb687ad417028bf",
+   "note": "\"Those in Ohio […] [breeding] before March\" says birds are present and breed in Ohio. That carries a \"Lives\" fill, and the \"generally\" hedges only the timing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The clean-up crew",
+   "key_sha256": "f09c909124715146deb159630ad42c0d08f622c870c33d2255820b4d157af9a6",
+   "note": "The title is figurative and is carried by what stands under it. Wikipedia says it \"is a scavenger […]\", \"generally forages in groups\" and plays \"an important […]\". The book adds that \"their good offices are appreciated\" in the towns.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p1/s5",
+    "wp:Feeding/p1/s1",
+    "wp:Ecology_and_behavior/p1/s12",
+    "wp:Feeding/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coragyps atratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas”, and the map does not draw it: the valley of a river, not a land, and after “to” five states as a limit: how far up the valley the bird goes.",
+   "key_sha256": "ee49e3009416d8208cc72441790061acae5a5c320e51928bccfa1febfd3ce729",
+   "note": "The book's words are \"up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas\". The valley is a river's valley, not a land of the list, and \"to\" sets the five states as a limit of the range, like \"N. regularly to North Carolina\". So the note's reason for leaving them undrawn matches the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

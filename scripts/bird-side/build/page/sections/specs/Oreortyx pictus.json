@@ -1,0 +1,746 @@
+{
+ "bird": "Oreortyx pictus",
+ "slug": "mountain-quail",
+ "name": "Mountain Quail",
+ "sources": {
+  "wikipedia": "Mountain_quail",
+  "wikidata": "Q594810"
+ },
+ "why": [
+  "The lead is the topknot: Wikipedia says the bird is easily known by it, the 1903 book names the bird for its plume, and the book’s own picture shows two long plumes on the head. A child sees it at once.",
+  "Where the sources give numbers they are drawn: the length and the spread wings of Wikipedia against those of the 1903 book, on one ruler. The article is short, so the book stands beside it wherever it has something: the look, the eggs, the chicks, the spread into Washington. The map is filled by states and not by whole countries, because the sources name states."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf237",
+  "alt": "An old black-and-white engraving of a plump bird standing on the ground, seen from the side and facing left. Two long, thin plumes sweep back from the top of its head; it has a short bill, pale bars along its side and a dark tail.",
+  "credit": "From Coues, 1903, p. 757, in the middle of the page. The book’s caption says “From Tenney, after Audubon”; no maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The topknot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A mountain quail is easy to know by its topknot. A female’s topknot is the shorter one.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The topknot’s colour changes with the seasons, and also with the place where a given population lives.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it the Plumed Partridge: an elegant species, much larger and more beautiful than the bird that the book calls “Bob White”.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a small bird that lives on the ground, and it belongs to the family of the New World quails.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "26–28",
+        "unit": "cm",
+        "as": "26–28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "35–40",
+        "unit": "cm",
+        "as": "35–40 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "label": "Length, in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Wings spread, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "The 1903 book’s figures reach higher than Wikipedia’s: a length of up to 30.5 cm, and spread wings of up to 43.2 cm."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its face and its back are brown and its breast is grey. Underneath it is heavily barred with white. The wings are rather short and rounded; the legs are long and have no feathers.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Next to a male, a female shows more brown on her back and a paler red below, and the white bars on her flank are wider.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book gives the grown male and female an olive-brown back, wings and tail, a dusky bill that is paler below, and brown feet.",
+      "on": [
+       "voice1",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is chaparral in the mountains, westward of the Rocky Mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high above the sea it is found",
+       "stat": {
+        "id": "elev",
+        "fig": "3,000",
+        "unit": "m",
+        "as": "up to 3,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It lives in the chaparral and the wooded parts of the Sierra Nevada and the Coast Range, and also on lava reefs of the Modoc Plateau in California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "“Seeds” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is plant matter and seeds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Chicks are clearly bigger insect-eaters than adults. Bit by bit, as they grow up, they eat more plant matter.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "9–10",
+        "unit": "eggs",
+        "as": "typically lays 9–10 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "the clutch is 6–16, averaging about a dozen",
+         "to": "the clutch is 6–16, averaging about a dozen"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–25",
+        "unit": "days",
+        "as": "21 to 25 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a simple scrape hidden among plants, often at the foot of a shrub or tree. Usually water is close by.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "An egg is 3.22 to 3.7 cm long and 2.46 to 2.67 cm wide.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "A 1903 book calls the egg a miniature of the Ruffed Grouse’s, told apart only by its smaller size. The eggs are mostly laid in May and June, the book says.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "Usually the female sits on the eggs, and rarely the male. Within hours of hatching the chicks leave the nest, and their parents go with them.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "A 1903 book finds the chicks in down “very curiously striped and spotted”: black, brown and chestnut on head, back and flanks, and dull whitish on breast and belly.",
+      "on": [
+       "chicks1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It gets about mainly on foot. Through brush and undergrowth it can go surprisingly fast.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it does fly, the flight is as a rule short and explosive: many quick wingbeats first, then a slow glide down to the ground.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "In its habits it can be secretive.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In late summer, in fall and in winter, grown birds and their immature young gather as families: groups of as many as 20.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Washington; extension in the latter State recent",
+       "to": "artificially assisted"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book tells of the bird’s recent extension in “the latter State”, which is Washington",
+       "on": [
+        "habitat1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the mountainous parts of the Pacific coast region from California",
+       "to": "the mountainous parts of the Pacific coast region from California"
+      },
+      "why": "a region told by a coast, not filled under that name; “from California” is the start of a “from … to”, a limit"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "lately introduced also on Vancouver Island",
+       "to": "lately introduced also on Vancouver Island"
+      },
+      "why": "an island to which, the book says, the bird had lately been brought; it is not filled under that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Washington is filled whole, though the book has the bird only in the mountainous parts. The book’s “from California” is a limit and is not drawn for the book; California is filled for a sentence of Wikipedia’s. Vancouver Island is not filled under that name.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "California"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "British Columbia"
+     }
+    },
+    {
+     "area": [
+      "MX-BCN",
+      "MX-BCS"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Baja Peninsula"
+     }
+    },
+    {
+     "area": "US-ID",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Status_and_conservation/p2/s2",
+      "from": "Idaho"
+     }
+    },
+    {
+     "area": "US-NV",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Status_and_conservation/p2/s2",
+      "from": "Nevada"
+     }
+    },
+    {
+     "area": "US-OR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Status_and_conservation/p2/s2",
+      "from": "eastern Oregon"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Washington is filled from a book of 1903, which names California too. California, British Columbia, Idaho, Nevada, Oregon, Baja California and Baja California Sur are filled for sentences of Wikipedia’s (the last two for the words “Baja Peninsula”). Each is filled whole, though some of the words name only a part. Canada, the United States and Mexico, named in the first line below, are filled in these parts only. New Mexico is not filled: a fun fact names it only for old bones, found at a place where enough habitat no longer exists.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng3",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range starts in Canada’s British Columbia and in some areas of the state of Washington, in the United States. It ends on the Baja Peninsula of Mexico. All of it lies westward of the Rocky Mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate. Yet in some mountain ranges, some populations may migrate up and down the mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it from California to Washington, and calls its spread in Washington recent: “partly natural, but artificially assisted”. It had lately been introduced on Vancouver Island too, the book says.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is plentiful over a wide range.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "But its success hangs on having enough habitat, and that habitat spreads when the climate is cooler and drier.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Outside California, its habitat has been shrinking in Idaho, in Nevada, and in the east of Oregon and of Washington. Drought is one cause; what people do, farming and development included, is another.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In 2003 the Fish and Wildlife Service of the United States turned down a petition that asked for the bird to be listed as endangered or threatened.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The University of Nevada has done preliminary research. It suggests that males have incubated chicks successfully with no help. That opens the possibility that one pair raises two broods in the same breeding season.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Bones of mountain quail from long ago have turned up where the bird no longer has enough habitat: at Shelter Cave in New Mexico, for example.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3",
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "They are dated between the last ice age’s end and 8000 BC, or not much more.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One tool for helping its numbers where drought stands much in its way: water developments made by people, commonly called “guzzlers”.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is the one species of its genus, Oreortyx. Sometimes Oreortyx is counted as a part of Callipepla.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "That does not fit, the article says: the mountain quail’s ancestors parted from the rest of the New World quails before the bobwhites did, 6 million years ago at the latest.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book sets it under the short name “O. pic'tus”, explains the word by the Latin picta, “pictured, painted”, and gives two English names: Plumed Partridge and “Mountain Quail of the Californians”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The same book says there is “something of a Grouse” in the make-up of “this Partridge”.",
+      "on": [
+       "grouse1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "As the bird ages it loses the many-coloured primary coverts of its wings; by 15 months old it has only coverts of one plain colour.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "needs the words “primary coverts”, which no source in hand explains to a child; the fun facts keep to things a child can picture"
+  },
+  {
+   "say": "Breeding birds keep to one mate and rarely gather with others.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "needs two hard words explained that no source in hand explains; Behaviour keeps to what a child can watch"
+  },
+  {
+   "say": "Five subspecies are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the article’s sentences do not name them, and a bare count says little to a child"
+  },
+  {
+   "say": "A 1903 book gives the egg’s size in its own bare figures, from 1.40 × 1.10 down to 1.30 × 1.00.",
+   "on": [
+    "nest1"
+   ],
+   "why": "figures without a unit, which may stand only as a quotation; the egg’s size is shown in centimetres from the article"
+  },
+  {
+   "say": "A 1903 book also measures the wing, the tail and the tarsus.",
+   "on": [
+    "size2"
+   ],
+   "why": "bare figures without a unit; the length and the extent are shown, which the data gives as numbers"
+  },
+  {
+   "say": "A 1903 book describes a single line of buff or tawny along the folded wing.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a detail of feather tracts that needs words a child does not know"
+  },
+  {
+   "say": "A 1903 book has it inhabit the mountainous parts of the Pacific coast region.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the Range’s third line tells the book’s range already"
+  },
+  {
+   "say": "Wikidata gives a mass of 10.41 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "a hatchling’s weight; the adult’s weight is shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives an average of 26–28 cm, the 1903 book 11.00–12.00 inches (27.9–30.5 cm). Wikipedia’s stands as the figure (the newer source wins a figure of the living bird); both are drawn on the ruler, and its note says that the book’s reach higher.",
+  "The wingspan: Wikipedia has 35–40 cm, the 1903 book an extent of 16.00–17.00 inches (40.6–43.2 cm), which lies just above it. Both are on the ruler. The card prints 38.",
+  "The clutch: Wikipedia has typically 9–10 eggs, the 1903 book 6–16 with about a dozen as the average. Both are shown. Wikidata’s “litter size” is 9.5, a number with a fraction, and is not shown.",
+  "Days on the eggs: Wikipedia’s 21 to 25 days are shown. Wikidata’s 24 days rest on a work that this site links and never copies, and are not shown.",
+  "The weight: the article gives none. Wikidata’s 239 gram is marked as an adult’s weight and has a source of its own; it is shown and named as Wikidata’s. Its other mass, 10.41 gram, is marked as a birth weight and is not shown.",
+  "Small or large: Wikipedia calls the bird small; the 1903 book calls it much larger than the bird it names Bob White. The two do not clash (one is said of birds at large, the other of one other quail), and both stand in the lead as what each source says.",
+  "The colours: Wikipedia has a brown back; the 1903 book has back, wings and tail olive-brown. Both are shown, each as its source’s.",
+  "The book’s forms: every passage of the packet stands under the one heading, with the names Plumed Partridge and Mountain Quail of the Californians. The page tells them as the book’s account of this bird and says nothing of a coast form or a mountain form, since no passage in hand speaks of one.",
+  "The map, Washington: the one fill of the book’s. Its words end a “from … to” at Washington and then tell of the bird’s recent extension in that State; the page reads this as the book placing the bird there.",
+  "The map, California: the book names it only as the start of its “from … to”, which the guide counts as a limit; it is listed as not drawn for the book. It is filled for the article’s sentence on the Modoc Plateau (clause “part”), and the lines under the map say that the book names it too.",
+  "The map, British Columbia and the Baja Peninsula: each is an end of the range in the article’s sentence (clause “end”), and each joins another fill: British Columbia joins Washington, the peninsula joins California. The peninsula holds two areas of the map’s set, Baja California and Baja California Sur, and both are filled, as the rule says of a name that holds two areas. The sentence does not say how far down the peninsula the bird goes; the southern state may be more than it means.",
+  "The map, Idaho, Nevada and Oregon: filled for the article’s sentence on the shrinking habitat, which names them as places where the bird has habitat (Idaho and Nevada by the clause “named”, Oregon by “part”, since the sentence says its east). Washington’s east, named in that sentence too, lies inside the book’s fill.",
+  "The map, countries: Canada, the United States and Mexico are named in the article’s sentence, each with a part that the map’s set has (a province, states, a peninsula). The parts are filled and the countries are not filled whole, by the rule of 6 Dec 2026 on parts and whole lands. The row for “Western U. S.” of the rulings of 7 Dec 2026 was not needed: no passage in hand has such words.",
+  "The map, Vancouver Island: the 1903 book says the bird had lately been introduced there. The set has no area of that name, so nothing is drawn for it; British Columbia, of which the island is a part, is filled for the article’s sentence, which has the bird there today.",
+  "The map, New Mexico: the article tells of old bones found there, where enough habitat no longer exists. It is not filled, and the line under the map says so.",
+  "The old bones: the article’s sentence can be read with both sites in New Mexico or with only Shelter Cave there. The fun fact names Shelter Cave alone. Its dates are given in the article’s own loose terms.",
+  "“6 mya” in the article is read as 6 million years ago.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the bird is not counted as threatened and names no year. The petition of 2003 to a body of the United States was turned down; it stands as a plain line of Conservation and not beside the status.",
+  "The food: the article’s only food words are plant matter and seeds, and that chicks eat more insects. One picture stands under “seeds”; no picture in hand shows plant matter, and the article does not use the word “insects”.",
+  "Wikipedia’s own words: 31 at most may be shown (5% of a short article). The size of a family group (20 birds at the most) is therefore said in a line and not shown as a figure.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "it says the bird is not counted as threatened, which agrees with Wikidata’s Least Concern; the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s1",
+   "why": "a petition to a body of the United States, which turned it down; not the Red List, and no listing came of it"
+  }
+ ]
+}

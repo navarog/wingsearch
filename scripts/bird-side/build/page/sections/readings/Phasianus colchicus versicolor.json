@@ -1,0 +1,830 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This pheasant is Japan’s national bird.",
+   "key_sha256": "d7455a69bb34c4977888f4d04c388eb47773245d32546f0bc9f311b2144e0472",
+   "note": "The ground says \"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Why this bird? A hen walking along with her chicks is taken as a sign of harmony.",
+   "key_sha256": "f6ae6aa962eca436d57ae4406c5c1b707439d39316415052ad39e65eedd6130c",
+   "note": "The ground says they are the […]\", which carries both the reason and the wording.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By nature it lives on the islands of Japan and nowhere else.",
+   "key_sha256": "5002e99e0a69369e2a9e436571b62b9e695eda79720a72fc1fe33bea35a22365",
+   "note": "\"Native to the […]\" carries \"by nature … on the islands of Japan and nowhere else\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cock of the southern form is dark green on his flanks, mantle, neck and breast.",
+   "key_sha256": "c26865dde170e7bcc314c550d7bafd283073a2b83911d5b400284c18824be084",
+   "note": "The ground gives the male of P. v. versicolor \"dark green plumage […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He also has red wattles, a hood of bluish purple, clear tufts at the ears, and a long tail banded with pale grey.",
+   "key_sha256": "19289a456c46ec00198fa586d7d022fff6b9b33399400d48b84f501a10e075cc",
+   "note": "The ground gives \"a bluish-purplish […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen is smaller, and her tail is shorter. Her feathers are brownish black; the dark brown ones have pale brown edges.",
+   "key_sha256": "ca99980694d7a2e512402ff20cb3518fe8475a182094165fdfd4f9cb687866fb",
+   "note": "The ground says the hen is \"smaller […]\"; the line is a fair rewording.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book: beside the Common Pheasant’s hen, this hen has much stronger markings and is darker altogether.",
+   "key_sha256": "ebbe3f21377f3390419775fce2bba7816653480ab4e41ab79e6e675150fe65a6",
+   "note": "Gould's Birds of Asia (1850–83) is an old book. It says the hen \"has all the markings much stronger, and is altogether of a darker colour\" compared with the Common Pheasant's hen.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are three subspecies. Southern males are the darkest, and mainly green. Pacific males are lighter, with more purple and blue; northern males are the lightest, with more bronze on crown and mantle.",
+   "key_sha256": "9759949199cb01804270b3d30b55d473794d480c72cba190faccd12865e7e473",
+   "note": "The grounds give \"three subspecies\": the southern males' plumage is \"darkest … mainly green\"; the Pacific form is \"lighter … more purple and blue\"; the northern form has \"the lightest plumage\" with crown and mantle \"more bronze\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book sets down the male’s colours in its own words:",
+   "key_sha256": "4f85468160aad3a901dc457ccd9adb9a84afcf0ac0a02cc45626c580f1f7de6f",
+   "note": "The line introduces Gould's own description of the male's colours (\"purplish oil-green\", \"glossy-green\" and so on). It claims nothing beyond that the book describes the male.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in woods and along forest edges, in brush, on grassland and in parkland.",
+   "key_sha256": "167f65a91f599233435e0d6a451e2d4c35d7a838698031309ea998cc5a9ad652",
+   "note": "The ground says \"It inhabits woodlands […].\"",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through its home range it is common and widespread.",
+   "key_sha256": "ebb8dc705a2d5ad4ae3f44e0be665132a8fe47c4e216b5c622f2beda07ad6119",
+   "note": "Matches 'common and widespread […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it comes to farmland and to places where people have settled.",
+   "key_sha256": "7100a7d7f128d5285a923f672cc18d7108a87dab8429de6138e2cf2a7f49516b",
+   "note": "Keeps the hedge of 'It often frequents […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its home range the green pheasant outdoes common pheasants that people brought in. The two are close relatives, but the common one is less well fitted to these lands.",
+   "key_sha256": "acfe956cca9957ad5732c2b3ee4afe8dd242b02fa51301aa88e304121098a3ce",
+   "note": "Follows 'outcompetes introduced populations […]', 'close relation' and 'less adapted to […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both animals and plants. Wild birds take small animals, insects and worms for example, and also grains and plants.",
+   "key_sha256": "0c0c32af593d2ac005c4c4b2ee1db7bac1df4fcc30a0d4273fa129328267b24d",
+   "note": "Rests on 'omnivorous' and 'In the wild […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs takes 23 to 25 days.",
+   "key_sha256": "e3d2fbe987be35732cc750730baa56c9377de613ae3600146ee3722204d3beaf",
+   "note": "Matches 'incubated for 23 […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A green pheasant can nest for the first time when it is about one year old.",
+   "key_sha256": "27016ae9cff8a4f20de156490d7faf92ac5b29ab1e149b209772a2d6e247fae8",
+   "note": "'can first breed […]'. The hedge 'about' is kept, and 'nest' is a plainer word for breed.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From March or April until June is the season for breeding.",
+   "key_sha256": "e3279f4c96eae3b048ae120f4d2e1078a77a62107dd9348b4fb5ec67a64b228b",
+   "note": "Matches 'starts during March […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book likens it, in form, habits and temper, to the Common Pheasant, and counts it much in its favour that it has none of the Ring-necks’ urge to wander.",
+   "key_sha256": "899d35e4fc5c0818256675fa419b10e4a1841c50110538cb122ab7b91de71008",
+   "note": "Gould (1850–83) says it 'assimilates more nearly to the Common Pheasant' in form, habits and disposition, and that its lack of 'that inclination to wander, so characteristic of the Ring-necks' is 'much in its favour'. The line leaves out the comparison with P. torquatus, which is allowed.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crosses with the copper pheasant or with the common pheasant are known, in some cases.",
+   "key_sha256": "47a68f87e2e792ecb544a6c7362895aa116d945e0c669b5e928ee6df434a351f",
+   "note": "Keeps 'some cases of […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book says that this bird and two other pheasants breed readily with each other, and that their young, against the usual course of nature, can breed in turn.",
+   "key_sha256": "270fa66cf0d88ae2a0864bdc672e62e424583626a1d519353d2c24fee5cb6631",
+   "note": "Gould says P. colchicus, P. torquatus and P. versicolor 'readily breed with each other' and that 'contrary to the usual course of nature, the progeny of either two are capable of reproduction'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Japan is filled whole for the book’s “the Island of Japan”. Not drawn: China, where the book only says the bird would seem to occur, and the British Islands, where its birds were bred from one male.",
+   "key_sha256": "b6d2384b779c30973c8975fc99f9398887a56745b2c0e6aa609f5e3f9f917b95",
+   "note": "The book says 'no positive evidence that the bird is found elsewhere than in the Island of Japan', and this carries Lives for Japan. The book may mean only a part of Japan, which the rule allows. China rests only on 'it would seem that it also occurs', and the British birds 'have sprung' from 'this single male and a female of the common species', so both are rightly left undrawn.",
+   "rests_on": [
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Japan it lives all over Honshu, Shikoku and Kyushu, and on some smaller islands too.",
+   "key_sha256": "a54d4b5eb3f1ba072ee215be56b59a93089e2a3e95a3eeeb8e598c7c5caa1abf",
+   "note": "The grounds say 'found throughout Honshu […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People took it to Hawaii as a game bird, and the birds there are holding steady. The same was tried in North America, without success.",
+   "key_sha256": "9b53c0ffc105013fcb7d55152e94c307a5c5ac48a0331925d8aa247d007986d8",
+   "note": "The grounds say 'introduced in Hawaii […]' and 'The introduced populations […].'",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No pure green pheasants are left in Western Europe: for years, perhaps, they have bred with common pheasants.",
+   "key_sha256": "eb2395365e1cc9071e6aa86491629c5a4f6111d2cc62fb2597ee98864afd7b72",
+   "note": "The line keeps the hedge 'perhaps' and the source's 'for a number […] it repeats 'no pure green […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going down, but the population is not badly broken up.",
+   "key_sha256": "6bf875d0b5ab49c24ee536705cf7c0d10fea336955e077cdd1b7b2e567763a30",
+   "note": "The grounds say 'population is decreasing […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People eat green pheasants, hunt them for sport, collect specimens and keep them as pets or for show: locally and within the country, not between countries.",
+   "key_sha256": "164840dcb425ebaf78643d56ce147d269efa54377b1396162c9347e856c2dd06",
+   "note": "The grounds say 'On a local […]' and 'None of these […].'",
+   "rests_on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Japan it is one of 29 species named as game. No other species may be hunted by law, and a hunter needs a licence.",
+   "key_sha256": "c1c7f358664a51c607bd762c54c1b871452de0e5526f272bca44265968a0842c",
+   "note": "The grounds say 'one of the […]' and 'A hunting license […].'",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many people in Japan say that green pheasants take fright at earthquakes and scream.",
+   "key_sha256": "042e279b784a8441cc0e1e18cc49b07c6a424c55074db66fa13eb83a2c4ea65e",
+   "note": "The grounds say 'many people claim […]', and the line keeps it as a claim.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The back of Japan’s 10,000 yen note, in the series of 1984, showed a green pheasant.",
+   "key_sha256": "9b5f36762663db69ac94e2867763e63e8429137d95a8212f4ff2fbb803ce1b3e",
+   "note": "The grounds say 'featured on the […])'.",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book says that all the green pheasants then in the British Islands sprang from a single male, mated with a hen of the common pheasant.",
+   "key_sha256": "5e3cc77fbf80a63a90fcccc7199154918646a75f08e2d8f57f77461087a2f3d1",
+   "note": "Gould's The Birds of Asia, from 1850–83, is rightly called an old book. It says 'from this single male and a female of the common species that all the green Pheasants, now becoming so numerous in the British Islands, have sprung'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 1840 the Earl of Derby bought a male and a female, brought from Japan, at a very high price. The female died before she reached his menagerie, and no other bird was brought over.",
+   "key_sha256": "bb1c052075188fe1e85c416a0b3323d65562c77f1a971cda7bf2518f87ddfe8b",
+   "note": "Gould: about 1840 examples 'brought from Japan to Amsterdam', a male and a female 'purchased by the late Earl of Derby at a very high price', the female 'died before reaching the menagerie at Knowsley', and 'No other example having been brought to England'. 'Brought over' plainly means to England.",
+   "rests_on": [
+    "range4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are Japanese green pheasant and kiji.",
+   "key_sha256": "9a63c7ce5f4afacf5f2b3c5bc6ccb6a8c9307a389ff48f2afefe35f98aea3c90",
+   "note": "The lead says 'also known as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book calls it the Japanese Pheasant.",
+   "key_sha256": "a0d8505addfcf895620deb530e8fc57449da48d6aa61df67ee76506c0196f2f1",
+   "note": "Gould's heading reads 'PHASIANUS VERSICOLOR, Vieill. Japanese Pheasant.' The Birds of Asia (1850–83) is rightly called an old book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of its three subspecies has an English name: the southern, the Pacific and the northern green pheasant. The southern one is called kiji too.",
+   "key_sha256": "e0c8fe96565fa9c486a4f9b44a5be1451ceed660dc29c0546eddb77675e09c96",
+   "note": "'three subspecies'; the nominate 'is called the […]'; the Pacific and northern green pheasant are 'the other […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight that this page may show. Read for it: Wikipedia, “Green pheasant”, the revision of 5 December 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q425900 (revision 2569161320): two weights, whose only source is a work that this site links and never copies; they are not shown. Gould, 1850–83, vol. 7, the passages this page was given: none.",
+   "key_sha256": "86e45469205e1105d559ccef862b4c88f7139aa56e9252abd31d154cd4657ecc",
+   "note": "No weight stands in any sentence, the box, the captions or the lists. Wikidata's two masses (1.15 kg and 830 g) cite only Handbook of the Birds of the World. No Gould passage gives a weight."
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Green pheasant”, the revision of 5 December 2026: no sentence, list, table, caption or box gives one; the article gives no measure of the bird at all. Wikidata, item Q425900 (revision 2569161320): no wingspan among the statements read. Gould, 1850–83, vol. 7, the passages this page was given: none.",
+   "key_sha256": "2294b654a826760cc23b7f877f4b7f18b5f7421edbea4e6de106cc61d09bd2c7",
+   "note": "The article has no wingspan or other body measure, only 'smaller than the male' and egg and incubation figures. Wikidata has no P2050 statement, and no Gould passage gives one."
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "6fcd38033a25b635c5c6c07b8981c5eca46f9e927701839bcf96ac874e05a48d",
+   "note": "Both 'insects' and 'grains' stand in 'In the wild […].' The beetle picture is judged a stand-in for 'insects'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it would seem that it also occurs in China”, and the map does not draw it: a guess: the book says only that it would seem so, and that it has no positive evidence.",
+   "key_sha256": "9b41aa94cc92185a8e699eb40ce39cfdaf6020efaa4532240651e959f1d986b3",
+   "note": "Gould: 'we have no positive evidence that the bird is found elsewhere than in the Island of Japan; yet ... it would seem that it also occurs in China'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “now becoming so numerous in the British Islands”, and the map does not draw it: birds bred in a far land from one male brought there and a hen of the common species; no part of the bird’s own range.",
+   "key_sha256": "64ccfd09eb8f033d692bd5b6b1acecd9e133e2ba29a910fce07380d78f77cb8a",
+   "note": "Gould says the British green pheasants 'have sprung' from 'this single male and a female of the common species', the male having been brought from Japan. So they are not the bird's own range.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Japan is filled whole from a book written in 1857; the first line below names three of its islands and some smaller ones. Hawaii is filled for a sentence of Wikipedia’s. Not drawn: North America, where the bird did not take hold; Western Europe, where no pure green pheasants are left; the British Islands, where the old book’s birds all sprang from one male.",
+   "key_sha256": "0cef010dcd956820b25a9f1480f1ad4f25748f2e77ae77dd8e2084bca5bdfde3",
+   "note": "Gould's passage is dated 'Up to the present time then, 1857' and names 'the Island of Japan'; that it may mean only a part of Japan is no fault under the rule. Hawaii rests on 'The introduced populations […]'. North America is 'unsuccessfully', Western Europe has 'no pure green pheasants', and the British birds came from 'this single male'.",
+   "rests_on": [
+    "range2",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Island of Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a0c5c73506922fc307338ad3e85b2202c9b604adcb59586ca17e9dd061c76ca1",
+   "note": "Gould's 'no positive evidence that the bird is found elsewhere than in the Island of Japan' says the bird is found in Japan. The 'Island of Japan' may mean only part of the country, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hawaii” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hawaii”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9ea0e4710c4cfe140d329dace0934f89dd4755e7200489c310d8aca83424a17c",
+   "note": "'The introduced populations […]' names Hawaii as a place where the bird lives, without a hedge. Being introduced does not count against 'Lives'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Japan’s national bird",
+   "key_sha256": "3cbc695940b4c7af151edab50a13bededc48d4d50ee78699a697f9af1c028dc8",
+   "note": "'It is the […]' carries the title. The lines beneath it (the symbol of harmony, endemic to the Japanese archipelago) are grounded and do not stretch it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:In_culture/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "9c7091056cadc57b77cb15950ffa35b0b989f81f82f61d7af0b69add64dafe8f",
+   "note": "Every line under 'How it looks' describes plumage, size or tail of the sexes and subspecies, as the grounds do. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size2",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "35b4c4ee78d329f9bb0caad7cd88a318d870b321edc6a45f24ce729fea90a51f",
+   "note": "'One clutch has […]' matches the name 'Eggs in a clutch' and the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Of Japan only Honshu, Shikoku and Kyushu are filled; Hokkaido and the smaller islands are left plain. The book’s “the Island of Japan” is not drawn whole. Its other places, China and the British Islands, are not drawn: “About this map” says why.",
+   "key_sha256": "5f5460c0c0e011e2f967e09ddffcd1aab4691a597acca43917e4746d79ceb108",
+   "note": "The legend fills only Honshu, Shikoku, Kyushu (and Hawaii), so Hokkaido and the smaller islands stay plain, and the rule lists the Island of Japan, China and the British Islands as named in the book but not drawn. The claim that “About this map” explains why is not shown in any ground.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “the Island of Japan”, and the map does not draw it: Japan is drawn in the three islands that a sentence of Wikipedia’s names, and not whole.",
+   "key_sha256": "a66524b406dfb9342455553d8d3567e569c430f828b2b62b52ab71c518c8526d",
+   "note": "The book's words “the Island of Japan” are in the grounds. The claim that Japan is drawn as the three islands a Wikipedia sentence names rests on a sentence and a map that this item's grounds do not give.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled for sentences of Wikipedia’s alone. Japan is filled in its parts only: the three islands named in the first line below. That line’s smaller islands are not named and have no fill of their own; Hokkaido stays plain. A book written in 1857 says “the Island of Japan”; Japan is not drawn whole for that. Not drawn: North America, where the bird did not take hold; Western Europe, where no pure green pheasants are left; the British Islands, where the old book’s birds all sprang from one male.",
+   "key_sha256": "3162f3b2631c1021b8bd64c7e0a96b5cfbd82d7360b402a40511cae59450fd4f",
+   "note": "“Found throughout Honshu […]”, “(unsuccessfully) in North America”, “no pure green […]” and “from this single male … have sprung” carry the line. The book's “Up to the present time then, 1857” supports “written in 1857”.",
+   "rests_on": [
+    "range2",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Honshu” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honshu”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "89e6bc31a245db6cac9e136b29ac0ebdb3d714bce855b90fb4c7b8210ccf931e",
+   "note": "“It is found […]” names Honshu as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Shikoku” is filled and listed under “Lives”, for these words of Wikipedia’s: “Shikoku”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f5f734fb6dadbd9e98448140a9e8a7a55aa46619066b9efb889a36e4988267e",
+   "note": "“It is found throughout … Shikoku” names Shikoku as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Kyushu” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kyushu”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d6791cb78df70d9730fcccccd7cba78c93260543207130ac0b67734deb128aea",
+   "note": "“It is found throughout … Kyushu” names Kyushu as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Of Japan only Honshu, Shikoku and Kyushu are filled; Hokkaido and the smaller islands are left plain. The book’s “the Island of Japan” is not drawn whole. China, where the book only says the bird would seem to occur, and the British Islands, where its birds were bred from one male, are not drawn.",
+   "key_sha256": "61a709fa61c61e0799af70cd02f37ee9e6032c2180b7c7d3141789cf0fc5aab2",
+   "note": "The legend fills only Honshu, Shikoku, Kyushu and Hawaii, so Hokkaido and the 'some smaller islands' stay unfilled. The map lists 'the Island of Japan', China and the British Islands as 'Named in the book, not drawn'; 'it would seem that it also occurs in China' keeps the book's hedge, and 'from this single male' carries 'bred from one male', with only the female left out.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book names “the Island of Japan”, and the map does not draw it: the book names the land alone, not which of its islands the bird is found on.",
+   "key_sha256": "543fdf46e55e5cd8bead0dd87a7aeeb9fe59e01f99e5ef122889efb0298d4122",
+   "note": "The book says only 'no positive evidence that the bird is found elsewhere than in the Island of Japan' and names none of the islands. The map lists that phrase as named in the book and not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Of Japan only Honshu, Shikoku and Kyushu are filled; Hokkaido and the smaller islands are left plain. The book’s “the Island of Japan” is not drawn whole. China, where the book only says the bird would seem to occur, and the British Islands, where its birds were bred from one male, are not drawn.",
+   "key_sha256": "be5336146d551602b315583606fb175ba559f17384ddc3bdda3d910312c34af1",
+   "note": "The map fills only Honshu, Shikoku, Kyushu and Hawaii, so Hokkaido and the unnamed 'smaller islands' are plain. The book says only that 'it would seem that it also occurs in China', and that the British green pheasants sprang 'from this single male and a female of the common species'; leaving out the female is an omission, not a fault.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Filled for sentences of Wikipedia’s alone. Japan is filled in its parts only: the three islands named in the first line below. That line’s smaller islands are not named and have no fill of their own; Hokkaido stays plain. A book written in 1857 says “the Island of Japan”; Japan is not drawn whole for that. Not drawn: North America, where the bird did not take hold; Western Europe, where no pure green pheasants are left; the British Islands, where the old book’s birds all sprang from one male.",
+   "key_sha256": "4d8c09df6a080217d171ac33c419f83f614b2fb6e5ced9f0ad83c5ff22900b6b",
+   "note": "The map, the islands, North America ('unsuccessfully'), Western Europe ('no pure green […]') and the British Islands all match their grounds. But 'A book written in 1857' rests only on the passage's 'Up to the present time then, 1857', while the grounds date the volume 1850–83, so the year may fit the passage but not the book.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "range2",
+    "voice1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Filled for sentences of Wikipedia’s alone. Japan is filled in its parts only: the three islands named in the first line below. That line’s smaller islands are not named and have no fill of their own; Hokkaido stays plain. An old book says “the Island of Japan”; Japan is not drawn whole for that. Not drawn: North America, where the bird did not take hold; Western Europe, where no pure green pheasants are left; the British Islands, where the old book’s birds all sprang from one male.",
+   "key_sha256": "3630df01e5d3641347061bbe7cd3ecc339cb57ca16eb0d67f3a83a8949b94d71",
+   "note": "The map's legend fills only Honshu, Shikoku, Kyushu and Hawaii, all from Wikipedia's sentences, with Hokkaido and \"some smaller islands\" left plain. The unfilled lands match the grounds: \"(unsuccessfully) in North America\", \"no pure green […]\" for Western Europe, and Gould's \"from this single male … have sprung\" for the British Islands.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "range2",
+    "voice1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus versicolor",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "About 1840 the Earl of Derby bought a male and a female, brought from Japan, at a very high price. The female died before she reached his menagerie, and by the book’s day no other bird had been brought over.",
+   "key_sha256": "153798caf578e64324cfab2d3c2a0ce8ebf2672d13d517d697c34dba6e718ffe",
+   "note": "Gould says living examples 'were brought from Japan to Amsterdam' about 1840, that the Earl bought 'a male and a female… at a very high price', that 'the female died before reaching the menagerie at Knowsley', and that there was 'No other example having been brought to England'. The line's 'brought over' and 'no other bird' fairly render the last of these.",
+   "rests_on": [
+    "range4",
+    "voice1"
+   ]
+  }
+ ]
+}

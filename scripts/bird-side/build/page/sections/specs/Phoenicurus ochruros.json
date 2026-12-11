@@ -1,0 +1,812 @@
+{
+ "bird": "Phoenicurus ochruros",
+ "slug": "black-redstart",
+ "name": "Black Redstart",
+ "sources": {
+  "wikipedia": "Black_redstart",
+  "wikidata": "Q26755"
+ },
+ "why": [
+  "The lead is the move into town: Wikipedia has a bird of mountain cliffs that took to cities, bombed places and industrial sites, and the 1873 book already reports it from Belgian towns; its words on the song name a church top and a chimney. A child can look for it on a roof.",
+  "The book has no figure of the bird, so the page opens with its lead. Where the sources give numbers they are drawn: length against spread wings, the days on the eggs against the days in the nest. The map is the 1873 book’s, with four places from Wikipedia; Conservation sets the book’s Britain without a nest beside the pairs counted today."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A mountain bird in town",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its first home was stony ground in the mountains, cliffs above all. Since about 1900 it has spread into towns and cities as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "What it favours there is bare ground and buildings that are like cliffs. Large industrial sites offer both.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "During the Second World War and afterwards it also lived in places that had been bombed.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Most of Great Britain’s few breeding birds nest in industrial places like these.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Yet a book printed in 1873, well before 1900, already reports it from towns: in Belgium it lived in the large towns on the banks of two rivers.",
+      "on": [
+       "range13",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–14.5",
+        "unit": "cm",
+        "as": "13–14.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "12–20",
+        "unit": "g",
+        "as": "12–20 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male has a black breast and upperparts of dark grey to black. Orange-red colours his tail and lower rump, but the tail’s two middle feathers are a dark red-brown.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In the western subspecies the female is grey, in the eastern ones grey-brown. Her tail and lower rump are orange-red.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book says it has a greater liking for stony and rocky places, and keeps less to the trees than the Redstart does.",
+      "on": [
+       "nest1",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Britain in winter it is fairly common along the Welsh coast and the coasts of England’s west and south. A few are found inland too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_habitat/p3/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Distribution_and_habitat/p3/s2",
+        "from": "tiny crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1873 book’s word, and a shrimp for “tiny crustaceans”. “Flies” and “tiny crustaceans” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It will snatch an insect out of the air as it flies past.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Migrants often hunt on the coast, in the wrack the tide leaves behind, where they look for tiny crustaceans or flies.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book says it feeds on insects and on nothing else.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "4 to 6 eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "from four to six in number",
+         "to": "from four to six in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "13–17",
+         "unit": "days",
+         "as": "13–17 days",
+         "on": [
+          "wp:Breeding/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "Days till the young fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "12–19",
+         "unit": "days",
+         "as": "12–19 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ]
+        }
+       }
+      ],
+      "note": "The female sits on the eggs, starting once the last one is laid. Both parents feed the young and look after them."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, a loose cup of stems and grass with a lining of feathers, wool and hair. Its usual place is a hole or crack in a wall or a rock, or a ledge on a building.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of an 1873 book had seen it nesting in the outhouse of a German garden.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white as a rule, though pale blue ones occur too. A new egg is laid each day.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often flicks its tail. It also ducks its head and body quickly, much as a robin does.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male sings a rattling song. His call is a “tick”.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1873 book calls the song a monotonous chant, poured out by day and by night from the top of a church, a chimney or a rock.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A black redstart usually has just one mate.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1873 book: each pair picks a hill or a building for itself and drives all other black redstarts away from it.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range12",
+       "from": "the temperate and southern parts of Europe",
+       "to": "the temperate and southern parts of Europe"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range12",
+       "from": "the greater portion of North Africa",
+       "to": "the greater portion of North Africa"
+      }
+     },
+     {
+      "area": [
+       "BEL",
+       "su-FXX",
+       "DEU"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "habits1",
+       "from": "breeds in Belgium",
+       "to": "southern Germany"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "cross the Mediterranean in autumn",
+       "to": "cross the Mediterranean in autumn"
+      },
+      "why": "a sea that the book has most of the birds cross in autumn; a direction of travel, not a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food1",
+       "from": "Sussex, Devonshire, and Cornwall",
+       "to": "Sussex, Devonshire, and Cornwall"
+      },
+      "why": "names of counties; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "crosses the Irish Channel",
+       "to": "crosses the Irish Channel"
+      },
+      "why": "a stretch of sea, not a land; the land beyond it, Ireland, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range13",
+       "from": "the banks of the Meuse and Ourthe",
+       "to": "the banks of the Meuse and Ourthe"
+      },
+      "why": "two rivers; the land the book names with them, Belgium, is drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Northern Africa are filled whole, though the 1873 book speaks of Europe’s temperate and southern parts and of the greater portion of North Africa; France’s main part and Germany whole, for the north of the one and the south of the other. Ireland is marked for a sentence of Wikipedia’s; the book finds the bird there only occasionally. The sea, the rivers and the counties it names are listed under “About this map”.",
+    "on": [
+     "range12",
+     "habits1",
+     "range3",
+     "wp:Distribution_and_habitat/p2/s4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MAR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s3",
+      "from": "Morocco"
+     }
+    },
+    {
+     "area": "su-ENG",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "England"
+     }
+    },
+    {
+     "area": "su-WLS",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Wales"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Ireland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1873; sentences of Wikipedia’s add Morocco as a breeding land, and England, Wales and Ireland as winter lands. Each of the three is filled whole for its coasts: the Welsh coast, England’s west and south, Ireland’s south and east. Of Britain only England and Wales are marked as winter lands; Scotland keeps the fill of Europe, and Britain’s few breeding pairs have no mark of their own. Europe is painted whole, to its far north, though the lines below speak of its south, middle and west. Asia is not drawn: the lines below name it only as a continent, and of its lands only central China, the range’s eastern end, far from every fill. The Tibetan Plateau of the last fun fact is no area of the map.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3",
+     "pairs",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds widely across the south and middle of Europe and Asia, and in Africa’s north-west. The range runs from Ireland and Great Britain, where it is only local, southwards as far as Morocco and eastwards as far as central China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Where the climate is milder it stays all year. Birds of the north-east migrate: they winter in the south and west of Europe and Asia, and in North Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Britain sees it mostly on passage and in winter. Migrants arrive in October or November; some move on and some stay for the winter, and in March or April they go back east.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Some also spend the winter on Ireland’s south and east coasts.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Only this many pairs breed in Britain",
+       "stat": {
+        "id": "pairs",
+        "fig": "20–50",
+        "unit": "pairs",
+        "as": "20–50 pairs",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The writer of an 1873 book had never heard of one sure case of it breeding in the British Islands.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1873 book on Britain’s birds calls it an exception to the rule: its relative the Common Redstart comes in spring to spend the summer, but the Black Redstart arrives in autumn and leaves when winter is over.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is not a very close relative of the common redstart. Even so, the two can have young together, and these young seem able to live and to breed.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s3",
+       "wp:Taxonomy_and_systematics/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the Tibetan Plateau it has been studied at a site 4,300 m up. There, eggs were laid between early May and early July.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is made of two Ancient Greek words, and each of them points at the tail’s colour.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Phoenicurus means “red-tailed”. Ochruros joins a word for “pale yellow” to the same ending.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Samuel Gottlieb Gmelin, a naturalist from Germany, described it first, in 1774, and called it Mottacilla ochruros.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Older English names that are no longer used: Tithys redstart, black redtail and blackstart. Today another species is known as the blackstart.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1873 book calls it Ruticilla tithys and, in English, the Black Redstart.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Five to seven subspecies are recognised, depending on the authority. The main difference between them is the colour of the grown males’ underparts; some differ in their calls too.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the western subspecies a male’s belly is blackish-grey and his wing has a whitish panel; in the eastern ones the belly is orange-red and the wings are all blackish.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a detail of subspecies; Size and look has its four tiles, and the line on the female already tells west from east"
+  },
+  {
+   "say": "Young males of the western subspecies come in two forms in their first year: one looks like a female, the much rarer one nearly like a grown male, but without the whitish wing panel.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "hard for a child of ten, with two names of forms that the page could not explain"
+  },
+  {
+   "say": "An average egg is 19.4 mm by 14.4 mm and has a weight of 2.16 g.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran past 60 statements; the sentence does not say which of its two measures is the length"
+  },
+  {
+   "say": "In Central Europe laying normally starts in April’s second half; in Morocco the season lasts from late April into June.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; the Tibetan site among the fun facts gives the months of one place, and Morocco stands on the map"
+  },
+  {
+   "say": "Its line split from its relatives roughly three million years back and later spread over much of Europe and Asia.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "hard for a child of ten, and the sentence is loosely worded about whose ancestors it means"
+  },
+  {
+   "say": "Its nearer relatives are redstarts of Asia: Hodgson’s, the Daurian, the white-winged and perhaps Przevalski’s redstart.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "a list of names; the fun fact on the common redstart says more of kinship"
+  },
+  {
+   "say": "The genus Phoenicurus, where it stands today, was set up in 1817 by Thomas Forster, an English naturalist.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the first description and the old English names"
+  },
+  {
+   "say": "Birds of the eastern race turn up in western Europe only as very rare vagrants.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "a note for watchers of rare birds, not for this page"
+  },
+  {
+   "say": "An 1873 book, after a M. Bailly: the nest is of fallen leaves, moss, roots and straw outside, bound with small pieces of wool or cotton, and lined with hair, feathers and grasses.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s line on the nest says much the same, and Nesting has its four tiles"
+  },
+  {
+   "say": "An 1873 book calls the eggs pure, shining white.",
+   "on": [
+    "nest6",
+    "eggs1"
+   ],
+   "why": "the page ran long; the article’s line gives the colour, and the book’s count of eggs stands under the figure"
+  },
+  {
+   "say": "An 1873 book, after a Belgian writer: it arrives in Belgium from the 20th to the 25th of March.",
+   "on": [
+    "range13"
+   ],
+   "why": "a date of one country in the 1800s; the lead uses the same passage for the towns"
+  },
+  {
+   "say": "An 1873 book: most of them cross the Mediterranean in autumn, but some move west instead, and so reach England’s southern and western counties in October and November.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s lines under the map tell the same journey with today’s months; the counties stand in “About this map”"
+  },
+  {
+   "say": "An 1873 book says its ways are like those of the wheatears.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a comparison a child cannot use without knowing wheatears"
+  },
+  {
+   "say": "It breeds in rocky places across Europe, Asia and North Africa.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lead and the first Range line say it already"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Black redstart”, the revision of 13 November 2026: no sentence names a threat or says how its numbers change; one gives the pairs that breed in Britain. Wikidata, item Q26755, as it stood on 13 November 2026: nothing on either beside the status. Gould, 1873, vol. 2, the passages proved for this page: nothing on either."
+  }
+ ],
+ "doubts": [
+  "Towns: the article dates the move into towns from about 1900. The 1873 book, written before that, already reports the bird from the large towns of Belgium’s river banks, saw a nest in a German outhouse and has it singing from churches and chimneys. Both are shown, each with its source; the page does not say which is right.",
+  "Breeding in Britain: the 1873 book had heard of no sure case in the British Islands; the article counts 20–50 pairs today. Both stand under Conservation, the book’s as the book’s.",
+  "Food: the 1873 book says it feeds only on insects; the article adds flies (insects too) and tiny crustaceans, which are no insects. Both are shown. The game card prints seed and fruit as well; no source in hand names them and the page does not show them.",
+  "The wingspan: the article gives none. Wikidata’s 25 cm (its source is the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 24.",
+  "The clutch: the article and the 1873 book agree on four to six. Wikidata’s “litter size” of 4.9 is no whole number and is not shown.",
+  "Days on the eggs: the article’s 13–17 days stand on the face; Wikidata’s 14 days (British Trust for Ornithology) lie inside that span and are not shown.",
+  "The eggs: pure and shining white in the 1873 book; usually white, sometimes pale blue, in the article. The article’s line is on the face, the book’s among the candidates.",
+  "The first name: the article spells Gmelin’s genus Mottacilla, and the page keeps the article’s spelling.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; no sentence of the article speaks of a status.",
+  "The map, Europe: the book’s words for Europe are its temperate and southern parts. By the rule of names a part fills its area whole, as the Tree Sparrow’s map does for a like phrase, so the continent is filled as “Lives”, to the Urals and with Iceland, the Faroes and the north of Scandinavia, where neither source places the bird. The lines under the map say so. Left to the builder as a decision: the words are not “throughout Europe”.",
+  "The map, Northern Africa: the book’s North Africa is read as the set’s subregion Northern Africa (Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Western Sahara), filled whole as “Lives” though the book says the greater portion. The article names North Africa too, as breeding and as winter land, so it is no far land that only the old book names.",
+  "The map, the breeding lands: Belgium, France’s main part and Germany are “Breeds” for the book’s one row of names; France and Germany whole for a part each. Morocco is “Breeds” for the article’s sentence on its breeding season there (clause “named”).",
+  "The map, Britain and Ireland: the book gives no name of the map’s set for Britain as a winter land (it writes “comes to us”, and names three counties). England and Wales are “Winters” for the article’s sentence on the winter coasts (clause “part”); Britain as a whole is not filled as one land, because a sentence names parts that the set has. Scotland and Northern Ireland keep Europe’s fill. Ireland: the book finds the bird there occasionally, in the season of its coming to England. A first form of the map filled Ireland as “Winters” for those words, with the book’s sentence on its arrival in autumn as the ground of the legend’s word; a second reader in round 601 doubted it (a hedge close to a straggler, and the season said of Britain, not of Ireland). So Ireland is “Winters” for the article’s sentence on two of its coasts (clause “part”), and the line under the legend gives the book’s word. The line under the map says for which coasts England, Wales and Ireland are filled whole.",
+  "The map, not drawn: Asia and central China (the article names China’s centre only as the eastern end of the range, and it would stand far from every fill); the Tibetan Plateau (one study site, and no area of the set); the article’s wide regions (south and central Europe, north-west Africa) beyond what the book’s fills hold.",
+  "The map, Asia: the article names Asia as a continent where the bird breeds and winters, and its opening says Eurasia. No fill is made for the continent: a sentence’s places are countries, states, provinces and islands, the range ends at central China by the same sentence, and the whole of Asia would be painted to Japan and Indonesia. The line under the map says so. Left to the builder as a decision, since the Red Crossbill’s page fills two continents for the one word Eurasia.",
+  "The picture: the packet sets no figure of the book for this bird, so the page has no picture and opens with its lead.",
+  "The song from a church top: a first form of the lead told it with the Belgian towns; a second reader in round 601 found that the book’s fragment names no bird and no place, so the fragment now stands only under the voice, as the book’s words on the song.",
+  "Length: 60 statements and about 1,240 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 270 of them. The cuts made to stay at 60 statements are among the candidates."
+ ],
+ "status_read": []
+}

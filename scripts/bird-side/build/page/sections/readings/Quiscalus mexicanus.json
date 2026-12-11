@@ -1,0 +1,884 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both have long tails. The tail is shaped like a boat’s keel, most of all in grown males, and the bird can fold it upright by lining up its two halves.",
+   "key_sha256": "366afc343d1d85aa9ba317a649049cfa8bd2037ec012888dbf5689f67fcc76b0",
+   "note": "The grounds say 'both sexes have […]' and 'particularly the adult […]'. The line keeps 'particularly' as 'most of all'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its size: 38–46 cm",
+   "key_sha256": "9c0bda55439a69f6231d6368de7370b36f83579d64fc5d21701ecd3e0c516928",
+   "note": "The sentence gives '38–46 cm […])' for the bird's size without naming the dimension. 'Its size' claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 48–58 cm",
+   "key_sha256": "adb86e9f9b702b578aa89c10e6754bc7ba75c0607ddda3571bfc3a00d98dbf2e",
+   "note": "The grounds say 'Wingspan ranging 48 […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the males, those that hold a territory have longer tails than the rest, and are heavier. Both things go with fathering more young.",
+   "key_sha256": "5a28d151418c6acb706cc09c0c6d572cf8732a113ffbb098f68c4030aa546c25",
+   "note": "The grounds say 'Territorial males are […]'. 'Go with' keeps the sense of 'associated with'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives measures with no unit named: a tail of “about 9.00”, in a length “averaging about 18.50”.",
+   "key_sha256": "ab2751870993399817bf6ba1a3b3cfe4df733063ff175ac6e9e7cebede3dfdb9",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903. The passage reads 'tail about 9.00' and 'Length 17.00–20.00, averaging about 18.50', and no unit is printed.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 203–265 g",
+   "key_sha256": "c7513c30fff7be8725e8043a53a2e40e81bda6f49c1abebf651dd68edb6ab7cf",
+   "note": "The sentence says 'males weighing 203 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 115–142 g",
+   "key_sha256": "a3e9c0fab7aeb70125f2caf37a90f717499cfb916a3666736436020ab01663e8",
+   "note": "The sentence says 'females 115–142 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a medium-sized bird: bigger than a starling, smaller than a crow.",
+   "key_sha256": "cbf55da56343e693f6747935a9a6ea30a3d9f96af4b294fedcf47ea57baf5721",
+   "note": "The sentence says 'medium-sized birds […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is a shimmering black; his head and upper body shine purple-blue. The female is brown; her wings and tail are darker.",
+   "key_sha256": "e5e4b9a015637d74d942802f31e45783a4219cd06a274044b9a0484a32f18be0",
+   "note": "The grounds say 'iridescent black with […]'. 'Shimmering' is a plain word for 'iridescent'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds, male or female, have bright yellow eyes. Young ones have brown eyes and are brown like a female, but with a streaked breast.",
+   "key_sha256": "e265256239049ccc654dda6ad7aea09be1b04e08cb33f2cac96b8e50e4288125",
+   "note": "The grounds say 'Adults of both […])'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for its food on the ground, in open places: mangroves, wetlands and pastures among them.",
+   "key_sha256": "d0bf1958337b222c6ee41e05d463658f6764125583af476ee998461e58484691",
+   "note": "The grounds say it forages \"on the ground […]\". Leaving out chaparral is allowed, and \"among them\" keeps the examples as examples.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Austin, a city in Texas, it commonly gathers near the many food trucks and the parking lots of grocery stores.",
+   "key_sha256": "2374862f1df7e9dd9d7dc6a88aca2d3bbfc8715bf0567ab125bea15c9e249b06",
+   "note": "The grounds say \"In Austin, Texas […]\". The line matches, with the hedge \"commonly\" kept.",
+   "rests_on": [
+    "wp:In_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it “very abundant, swarming in towns, where conspicuous by its curious antics as well as great size and numbers”.",
+   "key_sha256": "0fef277bc66703d98751a1602600a3d4ae751149a686d2eed656dc50f508408f",
+   "note": "The source is Coues, Key to North American Birds, 1903, so it is a book of 1903. The quoted words match the passage exactly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is noted for the many ways it finds food. It pulls insects and larvae out of grassy places, searches fresh-ploughed fields and picks parasites off cattle.",
+   "key_sha256": "ad65bab994ecd5cfe709c0936da69296dfab2e882732ffec41b8c95a86669dc9",
+   "note": "The grounds say \"noted for their […]\" and \"remove parasites from cattle\". The line restates these faithfully.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats lizards, eggs and nestlings (young birds still in the nest), fruit such as berries and bananas, and grain such as maize.",
+   "key_sha256": "42115c90eb292935ec8a057c54f3f7e6c1a509ede171f827311bd560042340e4",
+   "note": "The grounds say \"eat lizards, nestlings […]...)\". The gloss of nestlings adds no claim.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It turns things over and looks underneath for food, such as worms and insects. Wading in shallow water, it hunts fish and tadpoles.",
+   "key_sha256": "f0dd6fae47f0c38ca59465a1cabef65c2dc63a46ae84e81d2281a100025e03db",
+   "note": "The grounds say \"turn over objects […]\" and \"hunt tadpoles and […]\". Leaving out crustaceans is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not swim, yet it catches fish: flying low over the water, it dives in a few inches to fetch one out.",
+   "key_sha256": "d38276125c0301bdb44f028de258140aa2bf2d85192a02d367c99bb60ffad7bd",
+   "note": "The grounds say \"although they do […]\". The line matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: usually 4–7 eggs",
+   "key_sha256": "1be3ba7baac53e07a097e25d2b7f8aae715843f429ffdb83dde5e6e0686b9ef7",
+   "note": "The source says \"usually lay around […]\". The figure keeps \"usually\" but drops the hedge \"around\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days on the eggs: usually 13–14 days",
+   "key_sha256": "082393e040a0d48cb65acd84fe463a5f79457d91ed3da8a6163cbe46a7d02ecf",
+   "note": "The source says \"Incubation is usually […]\". The figure drops the hedge \"around\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: usually 12–17 days",
+   "key_sha256": "ff34ded70e1310b98773b322defa7c22ded38bb5ec5f4a60ec14d3c30850f9fe",
+   "note": "The source says \"their young usually […] figure has the same span and hedge, and its name fits what the sentence measures.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is typically high, close to the top of a big or middle-sized tree, and made of things such as twigs, woven grass and some man-made stuff.",
+   "key_sha256": "9b762630391aae15b2f2f4a15e5c81d562f58fbe5f6e0a7d2b533f49ae8b5643",
+   "note": "The line matches 'typically built near […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: nests are “built of any trash, usually with mud”; sometimes many are in one tree, some of them 30 or 40 feet up.",
+   "key_sha256": "ad83723c40890697140aa698c58ca2fc3feb42e4fc09cb0d0ea76841e4e63a5b",
+   "note": "The quote 'built of any trash, usually with mud' is exact. 'sometimes there are many nests in one tree, some at an altitude of 30 or 40 feet' carries the rest, and the grounds give the book as Coues's of 1903.",
+   "rests_on": [
+    "nest1",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs range in colour between bright blue and a pale bluish grey, with swirls and blotches on them of dark brown to black.",
+   "key_sha256": "9c36f842d0db975200e97bba3722982083d22a76992a6c6ddec0ca6dc9613711",
+   "note": "The line matches 'bright blue to […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs in April, May and June, and calls them “greenish- or purplish-white”, “irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints”.",
+   "key_sha256": "dd48c1184b60cd785c2421ff124b7ca8d07a93501eef63e13307f8be587b14cb",
+   "note": "'Eggs in April, May, and June' is carried. Both quotes, 'greenish- or purplish-white' and 'irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints', are exact, from the 1903 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night they sleep together in groups, in trees or among the reeds of wetlands.",
+   "key_sha256": "1f9ba2fad082d32e2a9f00d9f0d3b77fbf4ee9b3522fcf6cef395d2637c15c52",
+   "note": "'communally roost in […]' carries sleeping together in groups in trees or among wetland reeds.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it breeds in colonies: in reedy marshes, with the nest in the rushes over water, or in trees about settlements.",
+   "key_sha256": "b5479f42bb93502cd649bad0ccd5424521f82969c68d9edced35129cd3f6f0c7",
+   "note": "'Breeds in colonies, either in reedy marshes, when the nest is placed in the rushes over water, or anywhere about settlements in trees away from water'. Leaving out 'away from water' is an omission, not an addition.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the males live in one of three ways. Some defend a territory, where many females nest and raise young. Some live in the colony with no territory and no mates. Some stay a few days, then leave, likely for another colony.",
+   "key_sha256": "0a552e905508a57ba412acc60ed28cf9e63cdfc5f74de08fc13eec0fbccbc78a",
+   "note": "The three strategies match the sentence: 'territorial males defend […]'. The hedge 'likely' is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has an unusually large stock of sounds and uses them all year. They run from sweet, tinkling ones to a sound like the rusty hinge of a gate.",
+   "key_sha256": "fd4024e36162d08489e40d94b3c87fbfdcdb3b84729f0693c2a004d3b5bf775e",
+   "note": "The line matches 'unusually large repertoire […]' and 'range from \"sweet […]\"'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas is filled whole, though the book names only the lower Rio Grande there. Nicaragua, where the book ends the range, is not drawn.",
+   "key_sha256": "0f24bf97fa6d6f5d2aabe16f8a5da7f8e88270c0ac18061f6983a56eb93f94a1",
+   "note": "The legend fills Texas for 'Lower Rio Grande of Texas' only, and the map states 'Named in the book, not drawn: to Nicaragua'. The book's range runs 'through Mexico to Nicaragua'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "grow",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Growth of its breeding range, 1880 to 2000: over 5,500%",
+   "key_sha256": "0663b4073a80c7b1b90638d68752660ff63153ff6db4a2a168da002127b99a5a",
+   "note": "The sentence says 'expanded their breeding […]% ... between 1880 and 2000'. The figure, the hedge 'over', the span and the name all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its range reaches Minnesota in the north and Florida in the east. In the west it reaches California, Oregon and Idaho; in the south, the north-west of Venezuela and the west of Colombia and Ecuador.",
+   "key_sha256": "156cfa128cd403b939dec4831244ed3b1d2ffb98ab8df2cbb6cf010317232734",
+   "note": "Matches 'current range stretches […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Strays turn up farther north still, as far as the south of Canada.",
+   "key_sha256": "41107c719a4d2191a6092f472c4a4c60b376ce6b16a47b47fbc3a19428ff7269",
+   "note": "Matches 'with vagrants occurring […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as the lower Rio Grande of Texas, and from there south through Mexico to Nicaragua.",
+   "key_sha256": "71877e2ff762a682cc44ce52ce23e569d04747acc31ab8c50f4bc5a3288b0760",
+   "note": "Coues, Key to North American Birds, 1903, says 'Lower Rio Grande of Texas and S. through Mexico to Nicaragua'. The source kind and year are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1880 to 2000 it pushed northward into North America, along belts of towns and farmland.",
+   "key_sha256": "6f687c19f1aa0cc190fe2b715ba9e544df8f14475fe272becd7d7905c40dffed",
+   "note": "Matches 'moving north into […]'. Leaving out the 5,500% figure and 'breeding range' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range has grown along with farmland and towns.",
+   "key_sha256": "f9e62572ba015af79c371ac514b002c1ea731693d05697fb97b20e8bd9bed0d1",
+   "note": "Restates 'The grackles' range […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because its calls are so loud, some people count it as a pest.",
+   "key_sha256": "5a6c0202e9dd0e8ae094991e73583125d9479c50cca43e8f69bd2af0c5ca9add",
+   "note": "Matches 'Because of their […]'. The hedge 'some' is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can work out the crow-and-pitcher puzzle: food floats out of reach in a tube with some water in it, and dropping things in raises the water until the food can be reached.",
+   "key_sha256": "2ac789ed0f19f21da04a150894a9a7844b7cab3c3b99e2cf7bddebc9e37c140b",
+   "note": "Matches 'tube that is […]' and 'dropping objects into […]'.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parked cars feed it too: it is known for picking the dead insects from their number plates.",
+   "key_sha256": "6cb8d440e9bb94f03bd7c6f62848189010cbaccb8b8f47730621d26f2453404e",
+   "note": "Matches 'known to pick […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1486 and 1502 the Aztec emperor Ahuitzotl had the bird brought into the Valley of Mexico. In the Western Hemisphere, no earlier case is on record of people moving a kind of bird into a new home.",
+   "key_sha256": "771821c5579828d5f0f0d908f69d69166c87ad30d3685aa71bc27a9d670700ea",
+   "note": "Matches 'introduction to the […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Aztecs took it from the Gulf Coast of Mexico to their capital, Tenochtitlan, most likely to decorate things with its shimmering feathers.",
+   "key_sha256": "53e9677901d97de471f981727c339def256e2b1b0a4acb29cfdac7044dc73185",
+   "note": "Matches 'introduced ... from their homeland […]'. The hedge 'most likely' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the Mexican grackle. In Mexico people call it chanate or zanate, and in Colombia maria mulata.",
+   "key_sha256": "292340be317070704610b2af3d3a7d725e9e235fd19f99e4bd96438a3dec2573",
+   "note": "The grounds give \"great-tailed grackle […]\" in Mexico and \"called the maria mulata\" in Colombia.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cartagena, in Colombia, has made it its official bird.",
+   "key_sha256": "f2d2ee7bb5ce70df9610802f56e14a8424c9e605b35482f06c4b5362110135b7",
+   "note": "The ground says it \"is the official […].\"",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A legend in Mexico gives the bird seven songs: at the creation it had no voice, so it stole them from the wise sea turtle.",
+   "key_sha256": "c3b54a3167096dddbe4cfb5978603d26b846b96dfe3631899a3ef3026f6b344c",
+   "note": "The grounds say \"a legend that […]\" and \"In the creation […].\"",
+   "rests_on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today, the story says, you can hear in its voice the seven passions of life: anger, sadness, joy, courage, fear, hate and love.",
+   "key_sha256": "2d8396bed528000adf9273ec2aab14ae37c1ad2a5d4eb0e366c925de0a2627c5",
+   "note": "The ground says \"You can now […].\" The line lists the same seven in another order.",
+   "rests_on": [
+    "wp:In_culture/p2/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788. He put it among the crows and called it Corvus mexicanus.",
+   "key_sha256": "b36ef1e1a9ee72860ef77aabd7c1853319056cc5115d119ff0f61beb5c68cf60",
+   "note": "The grounds say \"formally described in […]\" and \"placed it with […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "6266c2f2d0ef704daceede4eb7f22601fefc66c508e6115ada9b03f48f5b7bd7",
+   "note": "The picture under \"insects\" is a winged scarab beetle, judged a \"stand-in\". The note honestly says a flying beetle stands for the word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the days on the eggs the article says “around”.",
+   "key_sha256": "29d4b7a47d4c8aabae5f9e57a38059e592ab18d76d0565fee2b611745bf66f34",
+   "note": "The article says \"usually around 13 […]\", so it does use \"around\" for incubation. The page keeps only \"usually\", and the note discloses the dropped word.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Nicaragua”, and the map does not draw it: a limit (“to”): the book says how far south the range reaches, not that the bird lives all through Nicaragua.",
+   "key_sha256": "f23478fdf15abf72abaa2931b7a2606322a271a5f279f5785565f7428261502b",
+   "note": "The book's words \"S. through Mexico to Nicaragua\" give only a southern limit, so Nicaragua is rightly left undrawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas and Mexico are filled from a book of 1903; California, Oregon and Idaho for a sentence of Wikipedia’s, as the western end of today’s range. The other ends it names would stand apart from the filled lands and are left plain: Minnesota, Florida and, in the south, the north-west of Venezuela and the west of Colombia and Ecuador. Plain too are Nicaragua, where the book’s range ends, and Canada, which only strays reach. Of North America, only these lands are filled.",
+   "key_sha256": "07d8047d3f203e950217bd920947c7f3dd58af7472e8cca0b653a36a27faee43",
+   "note": "The note matches the map line \"Lives: Texas, Mexico, Oregon, Idaho, California\", the book's \"Lower Rio Grande of Texas ... through Mexico to Nicaragua\" and the sentence's \"to Oregon, Idaho […]\". It openly gives the western limit states as the reason for their fill.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower Rio Grande of Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "08d8a75100b9181616e5158b3c3d5ac01b97811a7ffc758ad8be6e7d227a8c87",
+   "note": "The book's words \"Lower Rio Grande of Texas ... very abundant, swarming in towns\" name Texas and say the bird is found there. The book means only the lower Rio Grande part of Texas, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “through Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "73f7bc263848e2aa9a0d68b73eef65bbaefaf27b69e68271dd84356fffe27bee",
+   "note": "Coues 1903 says the bird ranges \"S. through Mexico to Nicaragua, very abundant\". That names Mexico as a land where it is found, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Oregon”, “Idaho” and “California” are filled and listed under “Lives”, for these words of Wikipedia’s: “Oregon, Idaho, and California”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "871d6d41671089727dcbdea83ff580d928f57d39601c595e7ea8d51b596e5241",
+   "note": "\"Their current range stretches ... to Oregon, Idaho […]\" puts these states within the bird's present range, which carries \"Lives\". The sentence does not say how much of each state the range covers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long tail",
+   "key_sha256": "b9fa01171c9895820236e6e7f41d2799694f7f7b3eae0059d1ce3b6d3181c589",
+   "note": "The parts under this title rest on \"both sexes have […]\", \"a keel […]\", and on territorial males having \"longer tails\". The title claims nothing more than a long tail.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Behavior/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aecdc159e7e6e809c2fe72568530ee32818d5516e03d1b5947c80a44ec97cfd6",
+   "note": "The parts under it give the weights, \"medium-sized ... larger than starlings […]\", and the colours of plumage and eyes. All of that is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Around” that many, the article says.",
+   "key_sha256": "b2f7ac9c9f19bc71207a80b87bcf4f3e53cc46f38ba47be10b00bc8e5b71ecc2",
+   "note": "The article says \"Females usually lay […]\", so \"Around\" is the article's own hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "09449034e4a760558576b16de7a0ecd90e34f8805cf009db331db258901626d0",
+   "note": "The quotation comes from Elliott Coues, Key to North American Birds, 1903: \"usually 3, often 4, rarely 5\". That is a book of 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually: about 4–7 eggs",
+   "key_sha256": "ba924c82e974273d3fb788cde8972e2a18f0f15764964e467f6409437327db81",
+   "note": "The source says \"Females usually lay […].\" The line keeps both hedges (\"usually\", \"about\") and the same 4–7 span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days on the eggs, usually: about 13–14 days",
+   "key_sha256": "f44ade9433b97be1ab0fdd860bba13a60337a25e791b4730b0f46ee02dc5fa5a",
+   "note": "The source says \"Incubation is usually […].\" The line keeps \"usually\" and \"about\", with the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "e61d7092cf55465121add24fb2a9e82449a6a9d98ed3b335c3eba26be8bd1f7f",
+   "note": "The cited source is \"Elliott Coues, Key to North American Birds, vol. 1, 1903\", which is a book of 1903. The quoted words \"usually 3, often 4, rarely 5\" stand in its text, so the label claims nothing more than its grounds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "A 1903 book has older names for this bird: Q. macrurus, and in English the Fan-tailed Crow Blackbird or the Texas Grackle.",
+   "key_sha256": "3a066d59f4f203d2bab8099c1df793c28c801e00650ccd1992755bfcf54337c6",
+   "note": "The grounds print \"Q. macru'rus. … Fan-tailed Crow Blackbird. Texas Grackle.\" from Coues, Key to North American Birds, 1903, which matches the source and year named.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book’s measures name no unit: a tail of “about 9.00”, in a length “averaging about 18.50”.",
+   "key_sha256": "90c2164e2185c65d684b69471648a49ba0e95b86240d7a0bd0ad8ff01d772272",
+   "note": "The grounds give \"tail about 9.00\" and \"Length 17.00–20.00, averaging about 18.50\" with no unit shown, and the line keeps both hedges.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs in April, May and June. It goes on: “greenish- or purplish-white”, “irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints”.",
+   "key_sha256": "5278e271a7c1e4cb028baf4daf4ecd6fb31effafb6a6e5e3e11492ff350abdee",
+   "note": "The grounds say \"Eggs in April, May, and June\". Both quoted phrases stand word for word in the second ground; the omitted \"clouded oftener over smaller end\" is only a leaving-out.",
+   "rests_on": [
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "The long tail",
+   "key_sha256": "86f2cbb184225b2dc44e325cff0d4d0f9b80cb9bfae2f8a7032c163344adf10d",
+   "note": "The grounds say \"both sexes have […]\" and speak of the keel-shaped tail, of territorial males with longer tails, and of the tail \"about 9.00\". The title claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Behavior/p1/s3",
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Quiscalus mexicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "1137a3c10f85a0eb46970a17b08bef0efe35d6100e1b428d1af05136035e3232",
+   "note": "The figure \"usually 3, often 4, rarely 5\" comes from Elliott Coues, Key to North American Birds, 1903, so \"A 1903 book says:\" is right in kind and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Heliomaster furcifer",
+ "common": "Blue-Tufted Starthroat",
+ "card": {
+  "id": 2002,
+  "common": "Blue-Tufted Starthroat",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 33,
+   "page": "5",
+   "lines": [
+    [
+     33,
+     28
+    ],
+    [
+     33,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "5",
+     "text_layer": "235. CALLIPEEJDIA FURCIFERA (Shaw). (ANGELA HUMMING-BIRD.)",
+     "text": "235. CALLIPERIDIA FURCIFERA (Shaw). (ANGELA HUMMING-BIRD.)",
+     "differences": [
+      {
+       "text_layer": "CALLIPEEJDIA",
+       "scan": "CALLIPERIDIA"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Angela Humming-bird”, Calliperidia furcifera: the card’s bird under an older scientific name and the book’s English name",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n32/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 33,
+   "page": "5",
+   "lines": [
+    [
+     33,
+     38
+    ],
+    [
+     34,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "5",
+     "text_layer": "Description. — Crown of head luminous metallic green, changing in some lights to aquamarine, in others to bluish green, and in others to golden green; all the",
+     "text": "Description. — Crown of head luminous metallic green, changing in some lights to aquamarine, in others to bluish green, and in others to golden green; all the",
+     "differences": []
+    },
+    {
+     "leaf": 34,
+     "page": "6",
+     "text_layer": "upper surface and wing-coverts golden green, the golden hue predominating on the lower part of the back; wings purplish brown; tail purplish black, glossed with dark green; behind the eye a spot of white, and on the cheeks a streak of grey; centre of throat rich metallic purplish crimson, on each side of which is a series of elongated feathers of a rich deep metallic blue; under surface deep green, passing into rich blue on the middle of the body; tuft on each side and vent white; under tail-coverts green, fringed with white; bill black; feet blackish brown: whole length 5-2 inches, wing 2-3, tail 1-7.",
+     "text": "upper surface and wing-coverts golden green, the golden hue predominating on the lower part of the back; wings purplish brown; tail purplish black, glossed with dark green; behind the eye a spot of white, and on the cheeks a streak of grey; centre of throat rich metallic purplish crimson, on each side of which is a series of elongated feathers of a rich deep metallic blue; under surface deep green, passing into rich blue on the middle of the body; tuft on each side and vent white; under tail-coverts green, fringed with white; bill black; feet blackish brown: whole length 5·2 inches, wing 2·3, tail 1·7.",
+     "differences": [
+      {
+       "text_layer": "5-2 inches",
+       "scan": "5·2 inches"
+      },
+      {
+       "text_layer": "wing 2-3",
+       "scan": "wing 2·3"
+      },
+      {
+       "text_layer": "tail 1-7",
+       "scan": "tail 1·7"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n32/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n32/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 34,
+   "page": "6",
+   "lines": [
+    [
+     34,
+     16
+    ],
+    [
+     34,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "6",
+     "text_layer": "It is occasionally seen in the riverain wood, and like the other two (Hylocharis sapphirina and Chlorostilbon splendidus) may generally be found hovering over the flowers of the Ceiba-tree — a species of Erythrina.",
+     "text": "It is occasionally seen in the riverain wood, and like the other two (Hylocharis sapphirina and Chlorostilbon splendidus) may generally be found hovering over the flowers of the Ceiba-tree — a species of Erythrina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 34,
+   "page": "6",
+   "lines": [
+    [
+     34,
+     19
+    ],
+    [
+     34,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "6",
+     "text_layer": "Further to the north this species would seem to be more abundant.",
+     "text": "Further to the north this species would seem to be more abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 34,
+   "page": "6",
+   "lines": [
+    [
+     34,
+     13
+    ],
+    [
+     34,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "6",
+     "text_layer": "Hab. S. Brazil, Paraguay, and Argentina.",
+     "text": "Hab. S. Brazil, Paraguay, and Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 34,
+   "page": "6",
+   "lines": [
+    [
+     34,
+     14
+    ],
+    [
+     34,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "6",
+     "text_layer": "Of the three Humming-birds which visit the vicinity of Buenos Ayres in the summer months, Mr. Durnford tells us this is the rarest.",
+     "text": "Of the three Humming-birds which visit the vicinity of Buenos Ayres in the summer months, Mr. Durnford tells us this is the rarest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 34,
+   "page": "6",
+   "lines": [
+    [
+     34,
+     8
+    ],
+    [
+     34,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "6",
+     "text_layer": "whole length 5-2 inches",
+     "text": "whole length 5·2 inches",
+     "differences": [
+      {
+       "text_layer": "5-2 inches",
+       "scan": "5·2 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n33/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "5·2",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "habitat1",
+     "range1",
+     "range4",
+     "range5",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 33,
+   "parts": [
+    "Calliperidia furcifera, Scl. et Salv."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 33,
+   "parts": [
+    "Nomencl. p. 90; Durnford, Ibis, 1877, p. 184 (Buenos Ayres)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 33,
+   "parts": [
+    [
+     "Heliomaster furcifer, White,",
+     "Elliot, Syn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 34,
+   "parts": [
+    [
+     "Mr. Barrows has",
+     "trees elsewhere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 34,
+   "parts": [
+    [
+     "The males seemed",
+     "entire season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 34,
+   "parts": [
+    [
+     "They probably nest",
+     "or March."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 34,
+   "parts": [
+    [
+     "A nearly finished",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 34,
+   "parts": [
+    [
+     "Ten days later",
+     "the sun."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 34,
+   "parts": [
+    "This nest contained two eggs nearly ready to hatch."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 34,
+   "parts": [
+    [
+     "Both nests were",
+     "vegetable down."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 34,
+   "parts": [
+    "The female made",
+    {
+     "leaf": 35,
+     "p": [
+      "several angry rushes",
+      "secure her."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 35,
+   "parts": [
+    [
+     "I once saw a",
+     "distance together.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "habitat1",
+  "range1",
+  "range4",
+  "range5",
+  "number1"
+ ]
+}

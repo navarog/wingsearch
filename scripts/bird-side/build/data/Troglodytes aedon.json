@@ -1,0 +1,792 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Troglodytes aedon",
+ "common": "House Wren",
+ "card": {
+  "id": 153,
+  "common": "House Wren",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 15,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "House wrens will remove the eggs of other birds and take over their nests.",
+  "power": "Play an additional bird in this bird's habitat. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-2",
+   "leaf": 331,
+   "page": "125",
+   "lines": [
+    [
+     331,
+     1
+    ],
+    [
+     331,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "125",
+     "text_layer": "THE HOUSE WRENN. ~-TrocLopytTrs «pon, Vieill. PLATE CXX.—Mate, Femaur, anp Youne.",
+     "text": "THE HOUSE WREN. Troglodytes ædon, Vieill. PLATE CXX.—Male, Female, and Young.",
+     "differences": [
+      {
+       "text_layer": "WRENN.",
+       "scan": "WREN."
+      },
+      {
+       "text_layer": "~-TrocLopytTrs «pon",
+       "scan": "Troglodytes ædon"
+      },
+      {
+       "text_layer": "Mate, Femaur, anp Youne.",
+       "scan": "Male, Female, and Young."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The House Wren”, Troglodytes ædon, Vieill.: the card's bird",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 331,
+   "page": "125",
+   "lines": [
+    [
+     331,
+     5
+    ],
+    [
+     331,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "125",
+     "text_layer": "Although it is extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland, from the middle of April until the beginning of October, I have never been able to trace its motions, nor do I know of any naturalist in our own country, or indeed in any other, who has been more fortunate.",
+     "text": "Although it is extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland, from the middle of April until the beginning of October, I have never been able to trace its motions, nor do I know of any naturalist in our own country, or indeed in any other, who has been more fortunate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 331,
+   "page": "125",
+   "lines": [
+    [
+     331,
+     10
+    ],
+    [
+     331,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "125",
+     "text_layer": "Its flight is short, generally low, and performed by a constant tremor of the wings, without any jerks of either the body or tail, although the latter is generally seen erect, unless when the bird is singing, when it is always depressed.",
+     "text": "Its flight is short, generally low, and performed by a constant tremor of the wings, without any jerks of either the body or tail, although the latter is generally seen erect, unless when the bird is singing, when it is always depressed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 331,
+   "page": "125",
+   "lines": [
+    [
+     331,
+     13
+    ],
+    [
+     331,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "125",
+     "text_layer": "When passing from one place to another, during the love-season, or whilst its mate is sitting, this sweet little bird flutters still more slowly through the air, singing all the while.",
+     "text": "When passing from one place to another, during the love-season, or whilst its mate is sitting, this sweet little bird flutters still more slowly through the air, singing all the while.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 331,
+   "page": "125",
+   "lines": [
+    [
+     331,
+     16
+    ],
+    [
+     331,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "125",
+     "text_layer": "It delights in being near and about the gardens, orchards, and the habitations of man, and is frequently found in abundance in the very centre of our eastern cities, where many little boxes are put up against the walls of houses, or the trunks of trees, for its accommodation, as is also done in the country.",
+     "text": "It delights in being near and about the gardens, orchards, and the habitations of man, and is frequently found in abundance in the very centre of our eastern cities, where many little boxes are put up against the walls of houses, or the trunks of trees, for its accommodation, as is also done in the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 331,
+   "page": "125",
+   "lines": [
+    [
+     331,
+     20
+    ],
+    [
+     331,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "125",
+     "text_layer": "It is seldom, however, at a loss for a breeding place, it being satisfied with any crevice or hole in the walls, the sill of a window, the eaves, the stable, the barn, or the upper side of a piece of timber, under the roof of a piazza.",
+     "text": "It is seldom, however, at a loss for a breeding place, it being satisfied with any crevice or hole in the walls, the sill of a window, the eaves, the stable, the barn, or the upper side of a piece of timber, under the roof of a piazza.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 332,
+   "page": "126",
+   "lines": [
+    [
+     332,
+     15
+    ],
+    [
+     332,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "126",
+     "text_layer": "In the same manner, it makes war on the Martin, the Blue Bird and the House Swallow, the nest of any of which it does not scruple to appropriate to itself, whenever occasion offers.",
+     "text": "In the same manner, it makes war on the Martin, the Blue Bird and the House Swallow, the nest of any of which it does not scruple to appropriate to itself, whenever occasion offers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 332,
+   "page": "126",
+   "lines": [
+    [
+     332,
+     18
+    ],
+    [
+     332,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "126",
+     "text_layer": "Its own nest is formed of dry crooked twigs, so interwoven as scarcely to admit entrance to any other bird.",
+     "text": "Its own nest is formed of dry crooked twigs, so interwoven as scarcely to admit entrance to any other bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 332,
+   "page": "126",
+   "lines": [
+    [
+     332,
+     20
+    ],
+    [
+     332,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "126",
+     "text_layer": "Within this outer frame-work grasses are arranged in a circular manner, and the whole is warmly lined with feathers and other equally soft materials.",
+     "text": "Within this outer frame-work grasses are arranged in a circular manner, and the whole is warmly lined with feathers and other equally soft materials.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 332,
+   "page": "126",
+   "lines": [
+    [
+     332,
+     22
+    ],
+    [
+     332,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "126",
+     "text_layer": "The eggs are five or six, of a regularly oval form, and uniform pale reddish colour. ‘Two broods are raised in the season.",
+     "text": "The eggs are five or six, of a regularly oval form, and uniform pale reddish colour. Two broods are raised in the season.",
+     "differences": [
+      {
+       "text_layer": "‘Two broods",
+       "scan": "Two broods"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 333,
+   "page": "127",
+   "lines": [
+    [
+     333,
+     23
+    ],
+    [
+     333,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "127",
+     "text_layer": "The eggs measure five-eighths of an inch in length, and four and a half eighths in breadth.",
+     "text": "The eggs measure five-eighths of an inch in length, and four and a half eighths in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n234/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 333,
+   "page": "127",
+   "lines": [
+    [
+     333,
+     3
+    ],
+    [
+     333,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "127",
+     "text_layer": "The House Wren, if I am not greatly mistaken, passes southward of the United States, to spend the winter.",
+     "text": "The House Wren, if I am not greatly mistaken, passes southward of the United States, to spend the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n234/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range3",
+     "range2",
+     "voice1",
+     "voice2",
+     "habits1",
+     "nest1",
+     "nest4",
+     "nest5",
+     "habitat1",
+     "nest6",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 331,
+   "parts": [
+    [
+     "From whence the",
+     "to ascertain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 331,
+   "parts": [
+    [
+     "Now and then,",
+     "apple tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 331,
+   "parts": [
+    [
+     "The same nest",
+     "little mending."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 331,
+   "parts": [
+    "The familiarity of the House Wren is extremely pleasing."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 331,
+   "parts": [
+    [
+     "In Pennsylvania a",
+     "so-called) drawingroom."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 331,
+   "parts": [
+    [
+     "The male was",
+     "other species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 331,
+   "parts": [
+    "II. 21",
+    {
+     "leaf": 332,
+     "p": [
+      "window was open,",
+      "happy life."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 332,
+   "parts": [
+    [
+     "It would now",
+     "a moment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 332,
+   "parts": [
+    [
+     "Having procured some",
+     "his mate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 332,
+   "parts": [
+    [
+     "T'or a moment",
+     "conqueror or not."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 332,
+   "parts": [
+    [
+     "When the young",
+     "their progeny."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 332,
+   "parts": [
+    [
+     "This species is",
+     "Fauna Boreali-Americana,"
+    ],
+    {
+     "leaf": 333,
+     "p": [
+      "was the Wood",
+      "the winter."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 333,
+   "parts": [
+    [
+     "Dr. Bacuman informs",
+     "South Carolina."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 333,
+   "parts": [
+    [
+     "“This bird never",
+     "of trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 333,
+   "parts": [
+    [
+     "I have by me",
+     "various materials."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 333,
+   "parts": [
+    [
+     "Among them are",
+     "hay, &c."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 333,
+   "parts": [
+    [
+     "It contained six",
+     "empty space.’?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 333,
+   "parts": [
+    [
+     "Man., vol. i.",
+     "Swains. & Rich."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 333,
+   "parts": [
+    "Biog., vol. i. p. 427; vol. v. p. 470."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range3",
+  "range2",
+  "voice1",
+  "voice2",
+  "habits1",
+  "nest1",
+  "nest4",
+  "nest5",
+  "habitat1",
+  "nest6",
+  "size4"
+ ]
+}

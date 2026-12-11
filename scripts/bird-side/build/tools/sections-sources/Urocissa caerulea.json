@@ -1,0 +1,26 @@
+{
+ "bird": "Urocissa caerulea",
+ "files": {
+  "sections/wikipedia/Taiwan_blue_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Taiwan_blue_magpie",
+   "fetched": "2026-12-08T00:08:25Z",
+   "bytes": 249450,
+   "sha256": "109165105d9b8eb3413421ea0587aa9d4f946b9ac80bec43e539df21d257c631",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q94533.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q94533.json",
+   "fetched": "2026-12-05T05:52:12Z",
+   "bytes": 126645,
+   "sha256": "ca6de95b9726440e5015acf42f4286971e098ea0e6beb915b417c3e8ff80a111",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q94533.html": {
+   "url": "https://www.wikidata.org/wiki/Q94533",
+   "fetched": "2026-12-08T00:08:36Z",
+   "bytes": 445313,
+   "sha256": "2dc262a7d2fa275c19fb8e7708eb1ad13a8c5bbfc04b6e9b71b23222982c81f6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

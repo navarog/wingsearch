@@ -1,0 +1,959 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A great deal of research has been done on this swallow, and it is willing to breed in nest boxes.",
+   "key_sha256": "5a5b2131e94124049e5d1ec13c55f0eb3d98102ba214d3bbf6ba79b9c9ebc182",
+   "note": "Grounds: \"the large amount […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For these two reasons Jason Jones, a biologist, advised that it be treated as a model organism; sometimes it is counted as one.",
+   "key_sha256": "813b30ef26274a43811cd55000ebb2849d703eba38a81b1fafd255920c68132f",
+   "note": "The two reasons, \"biologist Jason Jones […]\", and \"is sometimes considered […]\" are all carried by the grounds, hedge kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes that are already there. Such holes used to be found in forested regions only; since people build nest boxes, the bird has spread into open habitats too.",
+   "key_sha256": "2c1272110bf76c6878748646cb6aaa2f885dc1a2aa3c8e4f576c0d686c63ab56",
+   "note": "Grounds: \"structures with pre […]\" and \"the building of […]\". The line matches them.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 12–14 cm",
+   "key_sha256": "4755e3d9c31261967f1e7e6dd55c6c663456aeecc19ba38aa1f05bc128298d66",
+   "note": "Grounds: \"a length between […]\". Number, unit, span and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 17–25.5 g",
+   "key_sha256": "7acebe6302745f0a9fec96dbfe040c09fae837db9de4b3a2bf4cc6c17111a9c7",
+   "note": "Grounds: \"a weight of […]\". \"About\" keeps the hedge, and the figures match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, tip to tip: 30–35 cm",
+   "key_sha256": "8064c37345b09bfa8286b9d7bf3eacdc547e94374286f838ed5536822356dccd",
+   "note": "Grounds: \"Wingspan ranges from […]\". The line names the wingspan correctly, with no hedge to lose.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is mostly a glossy blue-green above, with blackish wings and tail. Below, and on a patch of the cheek, he is white.",
+   "key_sha256": "175c8bc33a4ebe93fb632b88d7f8bb6e1b816fc3bb1ae2de1a98521a77482313",
+   "note": "Grounds: \"mostly glossy blue […]\" and \"The underparts and […]\". Leaving out the gray-brown underwing coverts is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s colours are duller, and her forehead is sometimes brown.",
+   "key_sha256": "be99ecc18e3954a5d829b99ef0865e56ea67fa5c2fa502e91be91427de2fc863",
+   "note": "Grounds: \"duller in color […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is brown above, with a grey-brown wash on its breast.",
+   "key_sha256": "3ebec7069955ab10bfab6b9a2fad917081904ffe9b2c30a34215a6bf33a4ddde",
+   "note": "Grounds: \"brown upperparts and […]\" of the juvenile. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in open areas and in wooded ones, above all where water is near.",
+   "key_sha256": "8879489e42026bca83811b52584c6f7a2d3ac56dd9f1dda53edb87ab11c65751",
+   "note": "Grounds: \"primarily in open […]\". The line keeps \"mainly\" and \"above all\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it roosts every night. Its favourite resting places are beds of reed or cane over water; it is found over land too, and on wires and trees.",
+   "key_sha256": "d16571190981edcfa69fcf27ed579f8bd9900875835ee1e3efe0f628c32d2cd6",
+   "note": "Matches \"roosts every night […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "roost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From roost to roost: usually 100–150 km",
+   "key_sha256": "78be2e3eb474e0dbb1ff5ee9b4acf4489774f144b6a2db6cfe030a36801a6710",
+   "note": "\"Roosting sites are […] apart\": 'usually' keeps the hedge, and the number, unit and span are the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are most of its food; some spiders, mollusks and fruit come on top.",
+   "key_sha256": "08b300ef937f9ec43b6ebdf6d092014725ed177b73765318c417b4d0a2d6363d",
+   "note": "\"eats mostly insects […]\": the line keeps both 'mostly' and 'some'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "flies",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How much of its food is flies: about 40%",
+   "key_sha256": "f833addfd0fb9c4e716cc09df1ad5d485326b25833a195c1169c666d1434b764",
+   "note": "The source says \"In North America […]\". The line drops 'In North America' and so can be read as true of the bird's whole range.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting height: up to 50 m",
+   "key_sha256": "dbcde30b5e53945db1f9e9f4437c324cd711963c8433b73aa98fe85299425825",
+   "note": "\"forages up to […] above the ground\": the line keeps 'up to', the number and the unit.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "high-chicks",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height, feeding its chicks: up to 12 m",
+   "key_sha256": "d052fadb87642f2b4ecdeccd85e7dd22a026871e6683079ca4e2d83e6f9a83ad",
+   "note": "\"When it is […]\": the line has the right figure, hedge and context.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–7 eggs",
+   "key_sha256": "649d018d78c9b9b448f3f7b39d6bd7cc6d109d6695696e4d08de05cfd8454250",
+   "note": "\"clutch of two […])\": the line gives the usual span with 'usually'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are sat on for: 11–20 days",
+   "key_sha256": "f6d1fb14245a7b17cd84d8e8b8d5130387c9817ee927408fddb128a077065367",
+   "note": "\"incubated by the female... for 11 to […]\": the span matches.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "incub-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most hatch after: 14–15 days",
+   "key_sha256": "7afc96b0ac28610b443af5061848e3d6797a6d7e7940dc08f56b6c81dcd4f608",
+   "note": "\"most hatch after […]\": 'most' is kept and the span matches.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks fledge after: about 18–22 days",
+   "key_sha256": "a04de59f221b4a9f7b38f1066bcb7a7e0cabeb2e5281864f336b31eb3bc7e678",
+   "note": "\"The nestlings fledge […]\": 'about' is kept and the span matches.",
+   "rests_on": [
+    "wp:Breeding/p9/s7"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cup of the nest is moss, grass, water plants and pine needles, which mostly the female collects. Its lining is feathers; the male gathers most of those, in fights.",
+   "key_sha256": "d658f9eaab069739e3989a3589f2693a3a11571c45d21d558282dc298f068afe",
+   "note": "The grounds say \"grass, moss, pine […]\"; the line matches them.",
+   "rests_on": [
+    "wp:Breeding/p1/s17"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in the same area as the year before. In a year only about 14% of the females, and 4% of the males, move to a new site to breed.",
+   "key_sha256": "2e8e802de7edf4800b5bda986e6713a315183c8ceeb43960bdf45991e7bc3c0f",
+   "note": "The grounds say \"usually nests in […]\"; the hedges \"usually\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pure white, and translucent when they are laid. They are roughly 19 by 14 mm.",
+   "key_sha256": "866041d23b9170592566b26a7cbde2840199d46901a1fcaa17178241bec8fd7f",
+   "note": "The grounds say \"pure white, and […]\"; \"roughly\" keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents bring food to the chicks, the male less than the female: about 10 to 20 feeds an hour.",
+   "key_sha256": "f11becc209a1f3b6683fad7c98809e4015ebcce404faabe7657364014efc6b43",
+   "note": "The grounds say \"Both sexes feed […]\"; the line matches.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds it is aggressive. The rest of the year it is sociable and forms flocks; sometimes a flock numbers thousands of birds.",
+   "key_sha256": "d7df8fcc414e22bae65899126723445e6b4a9fa0fe3a09966b36f5c55e3244c2",
+   "note": "The grounds say \"aggressive during the […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the nest, mobbing is common: swallows swarm and dive at an intruder, without actually hitting it.",
+   "key_sha256": "4a88a86545a76e7ec767e34b579d14e87ed530f8fc78829fa321fdc60f8d86a8",
+   "note": "The grounds say \"mobbing behavior is […]\"; the line matches.",
+   "rests_on": [
+    "wp:Predation/p1/s4",
+    "wp:Predation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They start their dives about 5 to 20 m up, and usually come to within about 0.5 to 2 m of the enemy.",
+   "key_sha256": "33602068ce56434aef1cd4689681f29c16266e24511bcc5ee1da8d94a40af3eb",
+   "note": "The grounds say \"diving towards… from around 5 […]… above the ground, usually… coming within about […]… of the predator\"; the figures and hedges are kept, and \"enemy\" is a plainer word for \"predator\".",
+   "rests_on": [
+    "wp:Predation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three parts make up its song: a chirp, a whine and a gurgle.",
+   "key_sha256": "7234910185d7bcd809565b921b814a9a47c74f04be7bc17c77e958b510d2d270",
+   "note": "The grounds say \"song consists of […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts alone or in groups, and its flight mixes flapping with gliding. Insects are caught in flight, and sometimes picked from plants, the ground, the water or upright surfaces.",
+   "key_sha256": "59d3ef30dbaafda0ce0bdeabc3fd00da02aee37a6d1bfa60405c32cac44569f3",
+   "note": "The grounds say \"singly or in groups\", \"a mix of […]\" and \"As well as […]\"; the line matches and keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For “US” the map fills the main part of the United States, and for “West Indies” the Caribbean. That main part and Canada are filled whole, though the range stops at Canada’s tree line and, southwards, goes as far as Tennessee, Kansas, New Mexico and California. Alaska is filled whole for its north-central part.",
+   "key_sha256": "716a5bd70c36442e3fc3112a9e644a0414c1c3fbb1eb717c2f980937e13070f4",
+   "note": "The legend maps \"US\" to United States (main part), \"West Indies\" to Caribbean, and \"north-central Alaska\" to Alaska. The line openly says the fills are whole while the range stops at \"the tree line […]\", reaches \"as far south […]… California and New Mexico… Kansas\", and in Alaska covers only the north-central part, as the grounds say.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:lead/p1/s9",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in North America, in Canada and the US. Northwards its range reaches north-central Alaska and, in Canada, the tree line.",
+   "key_sha256": "cbf2acff3eb95a7110a94b4974081dc81bfa04314875e0edffeabaaf3928a533",
+   "note": "The grounds say it \"breeds in North America\" and \"in the US […]\", and that its range \"extends […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southwards it is found down to Tennessee in the east, Kansas in the middle, and New Mexico and California in the west. Now and then it also breeds south of that line, still in the US.",
+   "key_sha256": "a4aa8c5549117057d3c9c6fe8af51e59dae371cd5c4fade63b10a57b64149c32",
+   "note": "The grounds give \"as far south […]\", and \"occasionally breeds further […]\"; \"now and then\" keeps that hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found in the West Indies and along coasts: from the southern US by way of the Gulf Coast as far as Panama and South America’s north-western coast.",
+   "key_sha256": "b03e774155771dfe74f206c9df8d0c3d1dce3217545336ee070da6afcc4291ad",
+   "note": "The grounds say it \"winters along […]\", and the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it often makes use of stop-over sites. In autumn it spends 57 days at them on average.",
+   "key_sha256": "bff2c591b6d237f7b32450ba4f33b41048e83bd2b2c2b85fb476844be2062297",
+   "note": "The grounds say it \"often uses stop […]\"; the hedge \"often\", the figure and the season are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many, by estimate: about 20,000,000 birds",
+   "key_sha256": "546be202cff1b3f7190e87f13e2e2f71ecd533c72d2d61d04d7c3da34cbd4fb4",
+   "note": "The grounds give a population \"estimated to […]\"; the line keeps both \"by estimate\" and \"about\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average life: 2.7 years",
+   "key_sha256": "b537e0f0360bfc8d618030c49f4324a83f99265b51190c56f5e089b3186792a8",
+   "note": "The grounds say it \"has an average […]\", the same figure, unit and name.",
+   "rests_on": [
+    "wp:Survival/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 79% do not live through their first year. Cold weather is likely behind most deaths: it leaves fewer insects, and the birds starve.",
+   "key_sha256": "03fcc2653c83c8ff5950caa93b1e5a12672f97dea76afd13c0e09d3981c389f3",
+   "note": "The grounds give \"About 79% of […]\"; the hedges \"about\" and \"likely\" are kept.",
+   "rests_on": [
+    "wp:Survival/p1/s2",
+    "wp:Survival/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It suffers when forests are cleared and when marshes shrink; with fewer marshes it has less habitat for the winter.",
+   "key_sha256": "89075e5d7f488dc046bfdd0f82f9963b4abb00c7f8e283e4d95d3a6ded3469dd",
+   "note": "The grounds say it is \"negatively impacted […]\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two laws protect it: Canada’s Migratory Birds Convention Act and, in the US, a law of 1918 named Migratory Bird Treaty Act.",
+   "key_sha256": "7de5a4f714a666e9de0be491550892b848bba645e2e065b03b4880a728855111",
+   "note": "The grounds name the \"Migratory Bird […]\" in the US and the \"Migratory Birds […]\" in Canada; \"Two laws\" counts only the two the sentence names.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its extra calcium is mainly fish bones, clam shells, the shells of birds’ eggs and the hard cases of crayfish.",
+   "key_sha256": "0ee74e5ce62edfce3361d413b0bb949d078137560be623c58b14a0364083e8be",
+   "note": "The grounds list \"calcium supplements, primarily […]\" only in a sentence about nests \"near lakes […]\", where they are \"harder to find\". The line states this generally of the bird, and that context is lost.",
+   "rests_on": [
+    "wp:Feeding/p3/s10"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near lakes that people have turned acid these are harder to find. The adults must then go further than they usually do, now and then as far as 650 m from the nest, and chicks can end up eating plastic.",
+   "key_sha256": "ee010ed4d686a9c734612a100acc45e5bdb2a1bc70d1860f213c9ba958489bd9",
+   "note": "The grounds say calcium supplements \"are harder to find\" near lakes acidified […], that adults travel \"further than […]\", and that acidification \"can result in […]\". The line keeps each of these and its hedge.",
+   "rests_on": [
+    "wp:Feeding/p3/s10",
+    "wp:Feeding/p3/s11",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a predator is close, the alarm call can get older chicks to crouch and beg no more.",
+   "key_sha256": "3c175b8d91be6d3536e030cc998c12af0dc43a25a046bcb3f0c8f735548b74d9",
+   "note": "\"can serve to […]\" is carried by \"can get older chicks to crouch and beg no more\".",
+   "rests_on": [
+    "wp:Voice/p1/s11"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Noise made by people can get in the way: in a 2014 study, broods that had white noise played to them were not as likely to crouch or go quiet at an alarm call.",
+   "key_sha256": "ef424d7b4710aef06263a06113f404d216f38b0bfb2eab3cbd316786f0b33f52",
+   "note": "\"can be disrupted […]\" and \"A 2014 study ... broods for whom […]\" carry the line. \"Go quiet\" is a plain word for \"stop begging\".",
+   "rests_on": [
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nest, a chick nearer the entrance is more likely to get fed. So is one that begs first, or begs more often.",
+   "key_sha256": "32940f102b160784c06fe5c1d04155d32abaa31f555285f4cc53be57a5540d39",
+   "note": "\"Nestlings closer to […]\". Splitting this into two separate traits is a fair reading.",
+   "rests_on": [
+    "wp:Feeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is white-bellied swallow: its underparts are white.",
+   "key_sha256": "134c1ba0f5a21995a137b238db3f7e20896dc165547a6c6cc3d0594e7763481c",
+   "note": "\"also called the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot, a French ornithologist, was the first to describe it, in a book published in 1807. He called it Hirundo bicolor.",
+   "key_sha256": "20d9d686de9515032366ae8506e49de6adc75878339a9191cf28b0c9db0974f7",
+   "note": "\"first described in […]\" and \"in his Histoire […]\" carry the line, including that it was a book.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today, Tachycineta, was set up by Jean Cabanis in 1850, and the bird was put into it then.",
+   "key_sha256": "6e9874d320e2147a3d632653542e61332c12a255f526b7cb490d8ec5873c6f2c",
+   "note": "\"placed in its […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Bicolor is Latin for “two-colored”. Tachycineta goes back to takhykinetos, “moving quickly” in Ancient Greek.",
+   "key_sha256": "df707ba9f1a31349714b9b13883db2b5825efafa12bcf848bca243de5bbdf93a",
+   "note": "The source says \"The generally accepted […]\". The line drops the hedge \"generally accepted\" and states the origin flatly. The bicolor part is right.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”. The three words are Wikipedia’s, for its food in North America.",
+   "key_sha256": "6f9d9515f5ebf1b3d77a05c252a355c35e7d5aa3777fab35fd3739aebca00762",
+   "note": "The beetles picture is rated \"stand-in\" and looks like a scarab. The three words come from \"In North America […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "With chicks to feed it usually goes no further than 200 m from the nest, and mostly keeps it in sight.",
+   "key_sha256": "93f55804a90e7c985b27086640179ac6ea36eb490b585053333b93c49e33cf6c",
+   "note": "\"When it is […]\" carries the line, and the hedges \"usually\" and \"mostly\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, usually from the time the last egg but one is laid.",
+   "key_sha256": "20b8233fa04e8a258da4513853c3fee1206b54f679ba84ba6490537c8e314ab7",
+   "note": "The source says the eggs \"are incubated […]\". The line keeps \"usually\" and says nothing more.",
+   "rests_on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p9/s7"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The main part of the United States is filled as a breeding land, and its southern coasts and the Gulf Coast, which a line below names for the winter, are not marked as winter lands. Panama and South America’s north-western coast, where that line ends the winter range, are not filled.",
+   "key_sha256": "e01f5fe3395b500df0581d682af4ff7fc49c915caab2284338362d6a9e8d2620",
+   "note": "The map lists Breeds: United States (main part), Canada and Winters: Caribbean only. So the \"southern US coasts\", the \"Gulf Coast\", \"Panama\" and \"the […]\" named in the winter sentence are not filled, as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s9",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “US”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "945a76a92f4918ca010b6eed7136794c444ef9477bf0d18ae38026c29356ae26",
+   "note": "\"The tree swallow […]\" names the US as a breeding land, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "357573ec9129f78cff6261e6336282b1ba788d661b94f4d5cebcf4e4cf190994",
+   "note": "\"The tree swallow […]\" names Canada as a breeding land, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “north-central Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bc8dfd8e3e75ad76d1234e0b65b6dd0584dd840a2028e207dd3bd98f3dcd7661",
+   "note": "\"Its range extends […]\" puts the bird's range inside Alaska, so it is found there. The sentence covers only part of Alaska, which the page's rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d0019eae8438c1997a30288efa2551a8f976008e2d43f7ff9cd61b7a06f4aeae",
+   "note": "\"It winters ... in the West Indies\" names the West Indies, which is the Caribbean, as a winter land, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1befa25951c617e5633313cf4550995fdd7c7ee84e190c4edd34fa3eefd78a1f",
+   "note": "The sentence says \"considered to be […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b44962b42ab0e21c5d4606227419109ea2ecf0a87ee5b17f4503bc7267e8d408",
+   "note": "The sentence says \"considered to be […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The much-studied swallow",
+   "key_sha256": "9424ce6fbe888c59a4ba7d78cfc5f5397cbea344f6399aae3fe32bbea4f4acd6",
+   "note": "The grounds speak of \"the large […]\", which carries \"much-studied\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:lead/p2/s8",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e1b7c89c7247ca73f69c5e6d65667b9c8b78a5ce9f6733b13b0d8965bbc47cfa",
+   "note": "The figure \"about 12–14 cm\" is what the sentence calls \"a length between […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f9f39c3970ef822dac5244e903ad9ebd76192666af1a4e3d9fec48aecc8825c3",
+   "note": "The title stands over the length (about 12–14 cm), the weight (approximately 17 to […]), the wingspan (30 to 35 cm) and the plumage lines. It claims nothing beyond size and appearance.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America.",
+   "key_sha256": "d303358d8b324951b72be07b98549d7d80d6a41138b49909b7b84b350b3c5510",
+   "note": "The ground says \"In North America […]\", so the place the line names is the one the grounds give.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be as few as two or as many as eight.",
+   "key_sha256": "3cda0b4abf621c14a8b63a1d55121a68a29d866554fe0de4340db228015034da",
+   "note": "The ground gives \"the clutch of […])\". As few as two and as many as eight matches the outer span.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are stable.",
+   "key_sha256": "618f790fa501e62f6b2317694df951992a64aefa5653c0aea7d0754881ac3c9f",
+   "note": "The ground says \"its stable population […]\", which carries \"Its numbers are stable.\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest: 12 years.",
+   "key_sha256": "f06e6126abe9c0d8ac5b069a7e9d333c2349f2647b7c07ee1c2e4c7e8a3f3016",
+   "note": "The ground gives \"an average lifespan […]\", so \"The longest: 12 years\" is the stated maximum.",
+   "rests_on": [
+    "wp:Survival/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "flies",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Flies in its food, in North America: about 40%",
+   "key_sha256": "1f5f0c1dd5739dc63c1b5d5c2551c1397dc697c77cd2dbfdf24857e61280e61f",
+   "note": "The grounds say \"In North America […]\". The line keeps the number, the unit, the hedge \"about\" and the place.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Near lakes that people have turned acid, its sources of extra calcium are harder to find: mainly fish bones, clam shells, the shells of birds’ eggs and the hard cases of crayfish.",
+   "key_sha256": "873f77697085c5868c23a10ce9ba33f080afef4642e87958ec8a4fc908a32dc0",
+   "note": "The grounds say \"near lakes acidified […]\". The line keeps \"mainly\" for \"primarily\" and the same four items.",
+   "rests_on": [
+    "wp:Feeding/p3/s10"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To get them, the adults must go further than they usually do, now and then as far as 650 m from the nest; and near such lakes chicks can end up eating plastic.",
+   "key_sha256": "e53347276087da1c632368a3385d61772a2be5daaa64fc74e3c2f664a23134ab",
+   "note": "The grounds say \"travel further than […]\". The line's \"now and then as far as 650 m\" and \"can end up eating plastic\" keep both hedges.",
+   "rests_on": [
+    "wp:Feeding/p3/s11",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tachycineta bicolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Bicolor is Latin for “two-colored”. Tachycineta, the genus name that is generally accepted, goes back to takhykinetos, “moving quickly” in Ancient Greek.",
+   "key_sha256": "a9e8625182582a406143854e1d4e7ee634d95b3f3acbf5e37b6222b9be518308",
+   "note": "The grounds say \"The generally accepted […]'\". The second ground names Tachycineta as the current genus.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  }
+ ]
+}

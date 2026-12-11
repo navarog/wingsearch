@@ -1,0 +1,888 @@
+{
+ "bird": "Aix galericulata",
+ "slug": "mandarin-duck",
+ "name": "Mandarin Duck",
+ "sources": {
+  "wikipedia": "Mandarin_duck",
+  "wikidata": "Q200339"
+ },
+ "why": [
+  "The article opens with how unlike the two sexes are, and its description begins with the male. So the lead is the male’s look beside the female’s quieter one, told from the article, with the old book’s praise beside it and the bird’s length and spread wings on one ruler; the packet names no figure of the book, so the page has no picture.",
+  "The article is of middle length (92 sentences). Much of it tells of birds that people brought to other lands and of what a pair of these ducks means to people in China; the page keeps the first under Range and the second under Fun facts. The book of 1850–83 stands beside the article where its writer tells of living birds kept in Europe (a male’s summer change of dress, an egg, a hen that sat on a clutch); the map takes China and Japan from the book and two more lands from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An elaborately coloured male, a quieter female",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male is elaborately coloured; the female wears quieter colours.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A book of 1850–83 counts it as one of two species “pre-eminent for their beauty”.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "41–49",
+         "unit": "cm",
+         "as": "41–49 cm",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "65–75",
+         "unit": "cm",
+         "as": "65–75 cm",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male’s bill is small and red. A large white crescent runs above the eye, and the face is reddish, with “whiskers”.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On his purple breast stand two upright white bars; the flanks are ruddy.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sails",
+      "say": "At his back rise two orange “sails”: flight feathers that stick up like the sails of a boat.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "The female, and the male in eclipse",
+   "tiles": [
+    {
+     "line": {
+      "id": "fem",
+      "say": "The female is greyish brown, much like a female wood duck. A slender white ring surrounds her eye, and a stripe runs back from it.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ecl",
+      "say": "After the mating season the male moults, as many ducks do, into “eclipse” plumage. He then looks much like the female, but has no crest, and his bill is bright yellow-orange, or else red.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ecl-b",
+      "say": "A book of 1850–83 tells of a male that had by the 1st of July become “so like the female as to be scarcely distinguishable”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Where it breeds in its homeland, it prefers rivers and lakes with dense, shrubby forest along their edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it is also found on open rivers, flooded fields and marshes.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s6",
+        "from": "small snakes"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds by dabbling, or while walking on land. Mainly it eats plants and seeds, above all acorns and beech mast; insects, snails and small fish too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its diet changes with the seasons: mostly acorns and grain in autumn and winter, mostly insects, snails, fish and water plants in spring.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "9–12",
+        "unit": "eggs",
+        "as": "nine to twelve eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight at birth, on Wikidata",
+       "stat": {
+        "id": "hatch-w",
+        "wd": "P2067"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In the wild it breeds in thickly wooded places near ponds, marshes or shallow lakes. The nest is a hole in a tree close to water.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays a single clutch, in April or in May. The male does not sit on the eggs; he leaves before they hatch.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "leap",
+      "say": "Soon after the ducklings hatch, the mother flies down and coaxes them into jumping from the nest; then they follow her to water close by.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "shy",
+      "say": "Next to other ducks it is shy: it likes the cover of trees and forms smaller flocks, though birds used to people may act more boldly.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dusk",
+      "say": "It feeds mostly around dawn or dusk, and passes the day perched in a tree or down on the ground.",
+      "on": [
+       "wp:Food_and_feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CHN",
+       "JPN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits3",
+       "from": "whose native habitat is China and Japan",
+       "to": "whose native habitat is China and Japan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits3",
+       "from": "many examples of both sexes have lately been brought to Europe",
+       "to": "many examples of both sexes have lately been brought to Europe"
+      },
+      "why": "living birds were carried to Europe and bred there in a society’s gardens and in a menagerie; the book gives China and Japan as the bird’s native habitat"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits3",
+       "from": "the like success has attended their introduction into Holland",
+       "to": "the like success has attended their introduction into Holland"
+      },
+      "why": "birds introduced into Holland, where the book says they bred as they did in London; the native habitat it gives is China and Japan"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "the Aix sponsa of North America",
+       "to": "the Aix sponsa of North America"
+      },
+      "why": "the home the book gives to another species, the Aix sponsa; this bird’s it gives as China and Japan"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Russia"
+     }
+    },
+    {
+     "area": [
+      "su-ENG",
+      "su-SCT",
+      "su-WLS"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Great Britain"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "China and Japan are each filled whole. Nothing is drawn for the book’s birds brought to Europe and introduced into Holland, nor for North America, the home it gives another species.",
+    "on": [
+     "habits3",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "China and Japan are filled from a book of 1850–83, which calls them the bird’s native habitat; Russia in Asia, whole, for a sentence of Wikipedia’s that names eastern Russia; England, Scotland and Wales for one on a large feral population in Great Britain. Nothing is drawn for the birds that the book says were brought to Europe and introduced into Holland, nor for North America, which it gives as the home of another species.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "nd1",
+     "nd2",
+     "nd3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "A book of 1850–83 calls China and Japan its “native habitat”. Wikipedia’s article adds populations in eastern Russia.",
+      "on": [
+       "habits3",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The Asian birds migrate, wintering in the lowlands of eastern China and in southern Japan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Kept birds frequently get away. In Great Britain a large population gone wild took hold during the 20th century; Britain now has about 7,000.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It was exported on a large scale, and its forest habitat was destroyed: that cut its numbers in China and in the east of Russia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "China has since made it a protected species. A 2009 survey estimated China’s population at 12,000 to 14,000.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "China and Russia’s east, each, by the 1980s: fewer than",
+        "stat": {
+         "id": "pairs-rc",
+         "fig": "1,000",
+         "unit": "pairs",
+         "as": "below 1,000 pairs",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Japan, as was thought: some",
+        "other": true,
+        "stat": {
+         "id": "pairs-jp",
+         "fig": "5,000",
+         "unit": "pairs",
+         "as": "some 5,000 pairs",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Its greatest threat is the loss of habitat through logging. Hunters often cannot recognise the duck in flight, so that many get shot by accident.",
+      "on": [
+       "wp:Threats/p1/s3",
+       "wp:Threats/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To the Chinese, by tradition, mandarin ducks are a symbol of married love and faithfulness: unlike other ducks, they are believed to stay together for life.",
+      "on": [
+       "wp:Chinese_culture/p1/s2",
+       "wp:Chinese_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Cantonese, “yuan-yang”, from the bird’s Chinese name, is often said of an odd couple: the male and the female look so unlike.",
+      "on": [
+       "wp:Chinese_culture/p2/s3",
+       "wp:Chinese_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1850–83 tells of two sets of eggs: a parent bird sat on one, a common domestic hen on the other, “incubating the eggs entrusted to her care two days earlier than the Duck”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus named it Anas galericulata in 1758; the Latin word behind galericulata means a wig. Today it shares the genus Aix with the wood duck.",
+      "on": [
+       "wp:Taxonomy/p1/s8",
+       "wp:Taxonomy/p1/s9",
+       "wp:Taxonomy/p1/s13",
+       "wp:Taxonomy/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Engelbert Kaempfer, who described it in 1727, wrote that he could hardly believe a picture of it in colours until he saw the bird itself.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among waterfowl it is one of the smaller kinds; its relative the wood duck is slightly bigger.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the ruler in the lead shows its size; cut for length before the first round"
+  },
+  {
+   "say": "Wikidata has a wingspan of 71 cm, and the game card prints 71 cm too.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span of 65 to 75 cm, which stands on the ruler"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 10.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, which the item does not say, and so not shown as a count; the article’s clutch stands as the figure"
+  },
+  {
+   "say": "Wikidata lists the bird as endemic to Maguri Motapung Beel.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "the statement has a reference of its own, yet it gives one place as the bird’s only home, against the article and the book; shown, it would mislead (see doubts)"
+  },
+  {
+   "say": "Both sexes have a crest; the male’s, which is purple, is the more pronounced.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The female is paler underneath; her flank has a small white stripe, and the tip of her bill is pale.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its ducklings look almost the same as a wood duck’s and much like a mallard’s; their eye-stripe ends at the eye, a mallard duckling’s runs on to the bill.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The book of 1850–83 describes the male feather by feather (one inner secondary “developed into a fan-shape, standing upright”), and more shortly the female and the nestling.",
+   "on": [
+    "size2",
+    "size4",
+    "size5"
+   ],
+   "why": "the article’s plainer words stand in the lead and under the female; the book’s lists of colours are too long for a line"
+  },
+  {
+   "say": "The book describes the egg as “of a delicate buffy stone-colour, two inches long by one inch and a half broad”.",
+   "on": [
+    "size3"
+   ],
+   "why": "cut for length before the first round"
+  },
+  {
+   "say": "The book gives the dates of one brood: the first egg on the 2nd of May 1851, the female sitting from the 20th, the young hatched on the 20th of June.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The book has the male begin to throw off his fine plumage when the female began to sit, and his primaries not perfect again until the 3rd of August.",
+   "on": [
+    "size1"
+   ],
+   "why": "the line under the eclipse keeps the 1st of July and the book’s own words; the rest is left out for length"
+  },
+  {
+   "say": "It has 84 chromosomes where other ducks have 80, so that it can hardly be crossed with other ducks, perhaps not at all, though that is disputed.",
+   "on": [
+    "wp:Genetics/p1/s1",
+    "wp:Genetics/p1/s2"
+   ],
+   "why": "a fourth fun fact, and a hard one for a child"
+  },
+  {
+   "say": "It mostly keeps to low ground, though breeding may take place in valleys as high as 1,500 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Fresh water is what it prefers, though it may be seen wintering on estuaries and lagoons by the coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Where it was introduced in Europe its haunts are more open than at home: lake edges, water meadows, farmed land with woods close by.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s5"
+   ],
+   "why": "cut for length before the first round; it names Europe as a place of the bird, and the map fills Europe only in Great Britain"
+  },
+  {
+   "say": "In summer it eats frogs, molluscs, small snakes, small fish and small worms.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "the food picture of a snake rests on this sentence; the line itself is left out for length"
+  },
+  {
+   "say": "During the sitting the male may stand guard over the female and the eggs.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the line on the eggs keeps what he does not do; left out for length"
+  },
+  {
+   "say": "Like many other birds, females lay eggs in nests that are not their own; in one reserve in the north-east of China 46.1% of the ducks were found doing so, and research found no harm to the host’s own eggs.",
+   "on": [
+    "wp:Conspecific_brood_parasitism/p1/s1",
+    "wp:Conspecific_brood_parasitism/p1/s2",
+    "wp:Conspecific_brood_parasitism/p1/s3",
+    "wp:Conspecific_brood_parasitism/p2/s1"
+   ],
+   "why": "cut for length before the first round; much of that part of the article speaks of ducks in general"
+  },
+  {
+   "say": "The book says that this bird and the Aix sponsa both have “a habit of perching on the branches of trees”, and that as pets they are “esteemed in the highest degree”.",
+   "on": [
+    "habits2",
+    "range2"
+   ],
+   "why": "the line on its day already has it perched in a tree; cut for length before the first round"
+  },
+  {
+   "say": "The book finds this bird and the Aix sponsa so alike for a short part of the year that it takes a good ornithologist to tell them apart.",
+   "on": [
+    "range2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The article’s opening gives the bird’s home as the east and north-east of Asia, and another sentence has it once widespread in the east of Asia.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the lines of Range name the lands themselves (China, Japan, eastern Russia), each filled on the map; the wider region holds lands the map leaves plain, and naming it would ask one more clause of the line under the map"
+  },
+  {
+   "say": "Ireland has had a few breeding birds of late, mostly in Dublin’s parks.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "small numbers in the parks of one city: not filled on the map, and left off the page for length"
+  },
+  {
+   "say": "The European continent has further populations, the biggest in the region around Berlin. Those of the United States are isolated: a small one in a town of North Carolina, and several hundred free-flying birds in one county of California that go back to escaped ducks.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "cut before the first round, for length: the map fills none of these lands (see doubts), and each land named on the page and left out of the map asks a clause of the line under the map"
+  },
+  {
+   "say": "The opening names regions for the introduced birds: the British Isles, Western Europe and, for smaller introductions, North America.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "a summing-up of what later sentences tell land by land; the map and the page follow those sentences (see doubts)"
+  },
+  {
+   "say": "In the United Kingdom it seems to have done the native wildfowl no harm and is generally not counted as invasive; as it spreads it may yet compete with the goldeneye, another duck that nests in trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A fossil bone from West Runton in England, once put down to this species, is now counted as a duck that cannot be told more closely.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "no longer held to be this bird; left out"
+  },
+  {
+   "say": "Its predators include otters, mink, polecats, raccoon dogs, grass snakes and eagle-owls, and differ from one part of its range to another.",
+   "on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Nobody hunts it to eat, yet poachers still take it, since its beauty is prized.",
+   "on": [
+    "wp:Threats/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Zoos and waterfowl collections keep it widely for its plumage; breeders have raised pale (“silver”) and white forms.",
+   "on": [
+    "wp:In_captivity/p1/s1",
+    "wp:In_captivity/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A proverb of China likens loving couples to two of these ducks at play in the water; the game card prints the saying too.",
+   "on": [
+    "wp:Chinese_culture/p2/s1"
+   ],
+   "why": "the proverb’s words are the article’s own and could stand only as a marked block; the first fun fact tells what the pair means"
+  },
+  {
+   "say": "A mandarin duck is a symbol at Chinese weddings, and Weihaiwei’s flag showed the ducks while Britain ruled there.",
+   "on": [
+    "wp:Chinese_culture/p2/s2",
+    "wp:Chinese_culture/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The book passes on from a Mr. Bennett that the Chinese usually carried the ducks about in pairs in their marriage processions.",
+   "on": [
+    "habits5"
+   ],
+   "why": "cut for length before the first round; the first fun fact tells of the pair as a symbol"
+  },
+  {
+   "say": "For Koreans the ducks stand for peace, fidelity and many children; pairs carved in wood, known as wedding ducks, are a frequent wedding gift.",
+   "on": [
+    "wp:Korean_culture/p1/s1",
+    "wp:Korean_culture/p1/s3"
+   ],
+   "why": "a second fact about weddings; the sentences tell of a custom and do not give Korea as a place of the bird"
+  },
+  {
+   "say": "The Japanese name is oshidori, a word that also stands in a phrase for a happily married couple; the Crown Prince’s formal robe carries a pattern of the ducks.",
+   "on": [
+    "wp:Japanese_culture/p1/s1",
+    "wp:Japanese_culture/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Aix is Ancient Greek: Aristotle’s word for some diving bird that is not identified. Friedrich Boie set up the genus in 1828, and no subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s12",
+    "wp:Taxonomy/p1/s10",
+    "wp:Taxonomy/p1/s11"
+   ],
+   "why": "left out for length; the first line of Its names keeps the Latin half of the name"
+  },
+  {
+   "say": "George Edwards, an English naturalist, pictured it in 1747 as “The Chinese teal”, from a live bird that a merchant kept in Surrey.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The book says the bird was so highly prized in China and Japan that a high price was asked for living birds and they were held back from Europeans; many were brought to Europe all the same and bred in London, in a menagerie and in Holland.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the lands stand in the map’s legend as named and not drawn; the story is left out for length"
+  },
+  {
+   "say": "The book hopes that the bird may become fully naturalized, as an ornament of lakes and lawns.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a wish of the book’s writer; what came of it in Great Britain stands under Range in the article’s words"
+  },
+  {
+   "say": "The book says that, once mated, their attachment appears to cease only with life.",
+   "on": [
+    "habits6"
+   ],
+   "why": "the article gives lifelong pairs as a belief and has the male leave before the eggs hatch; the fun fact tells it as a belief (see doubts)"
+  },
+  {
+   "say": "The book’s plate shows the two sexes at natural size, from a sketch that Mr. Wolf took from living birds in a zoological society’s gardens.",
+   "on": [
+    "size6"
+   ],
+   "why": "the packet names no figure of the book, so the page has no picture to speak of"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikidata has only a weight at birth, shown under Nesting.",
+   "looked": "Wikipedia, “Mandarin duck”, the revision of 5 December 2026: no sentence, list or caption gives a weight. Wikidata, item Q200339, as it stood on 14 November 2026: one mass, 41 gram, marked as a birth weight. Gould, 1850–83, the unnumbered pages of the account: none in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book: one place, two areas. The book’s words “whose native habitat is China and Japan” fill the People’s Republic of China and Japan, each whole, as “Lives” (the whole lands, not their main parts: the book names no far part by itself). The article names both lands too, so the ruling of 7 Dec 2026 on a far land that only an old book names does not touch them.",
+  "The map, Russia: one sentence of the article tells of populations in eastern Russia. The set has no area of that name; it has Russia, Russia (in Asia) and a group of states called Far Eastern. The place is Russia (in Asia), filled whole by the clause “part”: the rulings’ table draws a compass part of Russia as the half of Russia that holds it (“Southern Russia” as Russia in Europe, “Siberia” as Russia in Asia), and I took “eastern Russia” to be words of that kind. By the guide alone the land would be Russia whole. I was not sure and say so in the hand-back; the legend and the line under the map give the sentence’s own words.",
+  "The map, Great Britain: one sentence tells of a large feral population that took hold on Great Britain during the 20th century, and the next gives a count for Britain today. The sentence names the land outright as a place of the bird, with no hedge, and does not call the population isolated; so the place is filled by the clause “named”, as “Lives”, though people brought the birds there. The areas are England, Scotland and Wales, the three that the island’s name holds; the United Kingdom would add Northern Ireland, which the words do not cover, and the set has no main part of the United Kingdom that the ruling on a European land could name. A page of the twenty fills two lands for birds that people brought; the writer of another bird of this half left the lands of feral birds unfilled. I was not sure and say so in the hand-back.",
+  "The map, the other lands of the birds that people brought, none filled and none named on the page: Ireland (small numbers, in the parks of one city: a small flock in one district); the European continent (one sentence gives it further populations and puts the largest near Berlin: it names no country, state or island of the set, and Europe filled whole would paint lands the sentence does not speak of); the United States (the article’s own word for its populations is “isolated”: cut-off populations), with North Carolina (one town) and California (one county) in the sentence after; and the regions of the opening, the British Isles, Western Europe and North America, which sum these sentences up. Western Europe is an area of the set, and by the letter of the rule (a land named only as a land is filled whole) it could have been filled for the opening’s words; I held the later sentences to be the finer account. The map then shows less than the article says, which the rulings of 7 Dec 2026 call no fault. I was not sure of this either and say so in the hand-back. These lands stood in one line of the first draft and were cut before the first round, for length and to keep the line under the map short.",
+  "The map, the book’s other names: Europe and Holland stand in the passage on living birds that were brought there and bred in a society’s gardens and a menagerie; the passage after it only hopes that the bird may become naturalized. Kept birds are no place of the bird, so both stand in the legend as named and not drawn. North America is the home the book gives the Aix sponsa, another species: named, not drawn. London is a city and no area of the set.",
+  "The map, winter: one sentence has the Asian birds winter in the lowlands of eastern China and in southern Japan. Both lands are filled as “Lives” for the book; a second fill as “Winters” would paint over the book’s, which the generator refuses, and the sentence names no part that the set has. A line of Range tells it.",
+  "The map, the wider region: the page does not name the east of Asia as a whole. The opening has the bird native to the east and north-east of Asia; the lines of Range name China, Japan and eastern Russia instead, the lands that the sources name and the map fills. Korea is named in the article only for a custom.",
+  "Wingspan: the article has 65–75 cm, Wikidata 71 cm (with a reference of its own) and the game card 71 cm. The article’s span stands on the ruler; Wikidata’s figure lies inside it and is under candidates.",
+  "The clutch: the article has nine to twelve eggs; Wikidata’s “litter size” of 10.4 is no whole number and is not shown; the book tells of two kept females that laid six and seven eggs.",
+  "Weight: no source in hand gives the weight of a grown bird. Wikidata’s one mass, 41 g, is marked as a birth weight and stands under Nesting as that; the note in the sources says what was read.",
+  "Wikidata’s “endemic to: Maguri Motapung Beel” has a reference of its own and could be shown by the rules. It is not: the article and the book give the bird a home across several lands, and a line that passed the statement on would mislead.",
+  "Pairs for life: the book says the attachment of a mated pair appears to cease only with life; the article gives lifelong pairs as a belief of Chinese tradition and has the male leave before the eggs hatch. The page tells the belief as a belief and does not show the book’s line.",
+  "Status: no sentence of the article names a Red List status, so the status tile has no second line and nothing stands under status_read. One sentence says that China has made the bird a protected species: one country’s protection, told in a line of Conservation.",
+  "Two counts stand in lines and not as figures, because their sentences give no unit: the 12,000 to 14,000 that a survey of 2009 estimated for China, and the 7,000 or so of Britain.",
+  "The two rows of pairs: the sentence says “below” of China and eastern Russia and “some” of Japan, hedges the generator does not know; each stands in the name of its row.",
+  "Food pictures: four pairs, each read before (acorns; seeds under the grain; insects under the beetle, a stand-in; small snakes). No new pair.",
+  "Length: the first draft had 56 statements and 1,313 words on the face. Before the first round it was cut to 48 statements and 921 words; what went stands under candidates. After the two rewordings of round 601 the page has 48 statements and 928 words, a little over the 900 aimed at; the legend, the two lines of the map and the fixed lines of the status and the rulers are a good quarter of them.",
+  "Readings: round 601 read 48 items, 46 true and two doubts. The line on the nest had left out that its sentence speaks of the bird in the wild; the first title of the lead, on the beauty of the male, stood over the ruler’s two figures, which are the bird’s and not the male’s alone. Each was worded anew once and read true in round 602. No line was dropped for a reader."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Sturnus unicolor",
+ "files": {
+  "sections/wikipedia/Spotless_starling.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotless_starling",
+   "fetched": "2026-12-07T16:30:17Z",
+   "bytes": 133163,
+   "sha256": "d2c0745cb4f6d05be1548c9818e083471e0798fd2dcc8fc046a9fea916a5d0a3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q836833.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q836833.json",
+   "fetched": "2026-12-05T05:51:42Z",
+   "bytes": 148479,
+   "sha256": "51e5766bdb99c7ee20ccdd7805c444498f928fa96bac53d513ae9a2a01fc7d4b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q836833.html": {
+   "url": "https://www.wikidata.org/wiki/Q836833",
+   "fetched": "2026-12-07T16:30:22Z",
+   "bytes": 526744,
+   "sha256": "d4cdd9c9f8e5e7ebb72c83bf183d211b0380fc74b7e1983a42c3a12dd0a683a4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

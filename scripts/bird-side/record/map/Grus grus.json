@@ -1,0 +1,93 @@
+{
+ "bird": "Grus grus",
+ "fills": [
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "throughout North Africa, India, and China",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "throughout North Africa, India, and China",
+   "fact": "map1"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "throughout North Africa, India, and China",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "it breeds in Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Russia, Finland and Sweden",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "Russia, Finland and Sweden",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Russia, Finland and Sweden",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "Germany",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GBR",
+   "kind": "breeds",
+   "words": "United Kingdom",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "winters",
+   "words": "Portugal",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle",
+   "why": "a guess of the book’s (“probably”) that names no land, with a direction and a limit",
+   "fact": "nd1"
+  },
+  {
+   "words": "it nested in Britain; but this is no longer the case, and we now only hear of an example having been captured in our islands at uncertain intervals",
+   "why": "the book says the bird nests there no longer and is only caught there now and then: a straggler",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Crane in Ireland, states that although it formerly bred there, its visits are now as uncertain as in Britain",
+   "why": "the book says the bird bred there once and now only visits at uncertain times: a straggler",
+   "fact": "nd3"
+  },
+  {
+   "words": "Africa",
+   "why": "the book’s fuller name for the place, in another passage, is North Africa; the continent is not filled whole for the shorter word",
+   "fact": "nd4"
+  }
+ ]
+}

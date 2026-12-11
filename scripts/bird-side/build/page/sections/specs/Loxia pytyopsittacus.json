@@ -1,0 +1,725 @@
+{
+ "bird": "Loxia pytyopsittacus",
+ "slug": "parrot-crossbill",
+ "name": "Parrot Crossbill",
+ "sources": {
+  "wikipedia": "Parrot_crossbill",
+  "wikidata": "Q645055"
+ },
+ "why": [
+  "Among the crossbills this one is told by its bill: thicker than its relatives’, on a larger head, and made for the cones of the Scots pine. So the lead is the bill, with the bird measured against its own wings on one ruler and John Gould’s praise of the bill in the book’s own words; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (22 sentences), so the 1873 book carries much of the page: how rare the bird was in Britain, how it first came to notice there, what a bird fresh from the nest looks like. The map is the book’s, with Scotland added for one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crossbill with the thicker bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small finch is a crossbill: the two halves of its bill cross at their tips. Its bill is thicker than its relatives’ bills.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p2/s3",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "16–18",
+         "unit": "cm",
+         "as": "16 to 18 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "27–31",
+         "unit": "cm",
+         "as": "27 to 31 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Wingspan, as Wikidata has it",
+        "other": true,
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a little larger than the other crossbills, and quite bulky and heavy.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book praises this bill as a tool for getting seeds out of fir-cones:",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "food2",
+      "from": "a more perfect instrument",
+      "to": "can scarcely be conceived"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "weight",
+         "fig": "44–58.2",
+         "unit": "g",
+         "as": "44 to 58.2 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its average weight",
+        "stat": {
+         "id": "weight-avg",
+         "fig": "53",
+         "unit": "g",
+         "as": "average of 53 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Adult weight, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its colours vary a great deal. A grown male tends to be orange or red, a female yellow or green.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has a larger head and a larger bill than the red crossbill or the Scottish crossbill.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "All the same it is hard to tell from the red and the Scottish crossbill: their plumage hardly differs, and it takes extreme care to name the bird rightly.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Pine forests are where it breeds.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1873 book places its home among the cones that hang on the trees of forests without end.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Forests like those once stood in Scotland, the 1873 book says; by its time they were to be found only in Norway, Sweden, Russia and Siberia.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a specialist. It feeds from the cones of conifers, and the cones of the Scots pine are its speciality.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The unusual shape of its bill is an adaptation: it helps the bird draw the seeds out of a cone.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "Weight at birth, on Wikidata",
+       "stat": {
+        "id": "hatch-w",
+        "wd": "P2067:1"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1873 book describes birds just able to leave the nest and sit on a branch: the two halves of the bill are only just beginning to cross.",
+      "on": [
+       "nest9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "In the British Islands, an 1873 book says, the bird had never been known to breed.",
+      "on": [
+       "range11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it is not breeding it forms flocks, and other crossbills are often among them.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is mainly a bird that stays where it is all year. If its food runs out, though, it will travel south and west.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The best sign of this bird is probably its call: a “choop” or “tyuup” that is deeper and harder.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "DEU",
+       "su-RUE",
+       "SWE",
+       "su-NOR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range9",
+       "from": "Germany, Russia, Sweden, and Norway",
+       "to": "Germany, Russia, Sweden, and Norway"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "Russia, and Siberia",
+       "to": "Russia, and Siberia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range10",
+       "from": "It has also been taken in Holland, Belgium, and France",
+       "to": "an accidental visitor"
+      },
+      "why": "the book has the bird in these three countries, as in Britain, only as an accidental visitor"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range12",
+       "from": "once in Ireland and twice in Scotland",
+       "to": "once in Ireland and twice in Scotland"
+      },
+      "why": "the writer believes that since about 1776 the bird has only been found there once and twice"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range12",
+       "from": "many instances of its occurrence in England are on record",
+       "to": "many instances of its occurrence in England are on record",
+       "also": [
+        "range10",
+        "range11"
+       ]
+      },
+      "why": "another passage of the book says that in Britain the bird must be regarded as an accidental visitor, and a third that in the British Islands one cannot look for it with the certainty of finding it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range13",
+       "from": "on the Kemi River, in Lapland, about lat. 68°",
+       "to": "on the Kemi River, in Lapland, about lat. 68°"
+      },
+      "why": "a river, with the region it lies in and a line of latitude; the passage as held does not say what was found there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range8",
+       "from": "near Riddlesworth Hall, in Norfolk",
+       "to": "shot at Saxham, in Suffolk"
+      },
+      "why": "places of single specimens: Mr. Alfred Newton recorded one near the first and obtained another, shot at the second"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-SCT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Scotland"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Germany, Sweden, Russia in Europe and in Asia, and the main part of Norway are filled for the book’s words, Scotland for a sentence of Wikipedia’s. Holland, Belgium, France and the Kemi River, which the book also names, are not drawn.",
+    "on": [
+     "range9",
+     "habitat2",
+     "range10",
+     "range13",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873: Germany, Russia in Europe, Sweden and Norway (its main part) as the countries where it says the bird is most frequently found, and Russia in Asia for its words “Russia, and Siberia”. Scotland is filled for a sentence of Wikipedia’s on a small population there, though the book’s writer believed the bird had been found there only twice since about 1776. Holland, Belgium and France are not filled: in those countries, as in Britain, the book says the bird must be regarded as an accidental visitor. So England is not filled, though the book has many instances there on record; nor is Ireland, where its writer believed the bird had been found only once. Shropshire, Norfolk and Suffolk, where the book tells of specimens, and the Kemi River in Lapland, which it also names, are not drawn. Europe’s north and north-east, named in the first line below, are not filled as a whole.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "rng1",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the north and north-east of Europe: by one sentence, in north-west Europe and on into western Russia.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Scotland has a small population as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of an 1873 book believed that since about 1776 it had been found only once in Ireland and twice in Scotland; of England, many instances were on record.",
+      "on": [
+       "range12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1873 book called it far from abundant, on the Continent as in England.",
+      "on": [
+       "range9"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In the British Islands, it adds, nobody could look for the bird with the certainty of finding it.",
+      "on": [
+       "range11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Buffon had stated this bill to be an error, a defect of nature and a useless deformity, an 1873 book says. Far from it, answers the book’s writer.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "English ornithologists first came to know the bird through Pennant, an 1873 book says: two specimens had been sent to him from Shropshire about 1776.",
+      "on": [
+       "range12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Moritz Balthasar Borkhausen, a German naturalist, formally described it in 1793 and named it Loxia pytyopsittacus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It has no recognised subspecies.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Loxia comes from loxos, Ancient Greek for “crosswise”. The second word, pytyopsittacus, joins words for “pine” and for “parrot”.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account “Parrot Crossbill” and spells the scientific name Loxia pityopsittacus; Wikipedia’s article writes pytyopsittacus.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Often the crossed tips of the bill are not easy to see.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the lead keeps what the bill is and how it differs"
+  },
+  {
+   "say": "An 1873 book has the female “dressed in grey and dull yellow”, and the male more or less orange-red, according to age and circumstances.",
+   "on": [
+    "size2"
+   ],
+   "why": "left out for length; the article’s colours stand, and the two do not quarrel (the book’s grey and dull yellow beside the article’s green or yellow)"
+  },
+  {
+   "say": "John Gould, who wrote the 1873 book, held that besides its larger size and its much thicker, shorter and deeper bill, it never turns so deep a red as the bird he calls L. curvirostra.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; an opinion, and the passage does not say which bird L. curvirostra is"
+  },
+  {
+   "say": "The 1873 book says of birds just out of the nest that the bill is a purplish flesh-colour, and that their feathers are streaked with brown down the centre and edged with grey, except on the breast, back and rump, which are washed with yellow.",
+   "on": [
+    "nest9"
+   ],
+   "why": "left out for length; the line of Nesting keeps the bill that is only beginning to cross"
+  },
+  {
+   "say": "An 1873 book describes something as greenish ash-colour, stained with pinkish spots and a few of dark umber-brown.",
+   "on": [
+    "nest10"
+   ],
+   "why": "by its place in the account this is the eggs, but the passage as held begins “They are …” and does not name what it speaks of; the page does not say more than the words carry"
+  },
+  {
+   "say": "The small population of Scotland adds to the trouble of telling the bird from the red crossbill, which lives in the same places, and from the endemic Scottish crossbill.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "Size and look already says how hard the three are to tell apart"
+  },
+  {
+   "say": "It had also been taken in Holland, Belgium and France; in those countries, as in Britain, the 1873 book says it must be regarded as an accidental visitor.",
+   "on": [
+    "range10"
+   ],
+   "why": "the line under the map tells it, as the reason why those lands are not filled; said twice it only made Range longer"
+  },
+  {
+   "say": "How far north it ranges did not seem to be known with accuracy, the 1873 book says; a Mr. A. Newton had told its writer of a single nest that he had received.",
+   "on": [
+    "nest3"
+   ],
+   "why": "left out for length; the passage is cut before the place the nest came from, which could not be read for certain"
+  },
+  {
+   "say": "The book’s passage on the Kemi River, in Lapland, about lat. 68°.",
+   "on": [
+    "range13"
+   ],
+   "why": "a piece of a sentence cut around a place-name that could not be read for certain: by itself it says only where, not what was there; it stands in the map’s box as named and not drawn, and no line of the page joins it to the passage before it"
+  },
+  {
+   "say": "In the winter of 1863–64 several were killed near Brandon, on the borders of Norfolk and Suffolk, as the 1873 book’s writer learned from Mr. Alfred Newton; a couple of them, both males, were in the possession of E. C. Newcome, Esq.",
+   "on": [
+    "range8"
+   ],
+   "why": "a third fun fact, left out for length: a record of birds shot, less of a thing a child would repeat than the two that stand"
+  },
+  {
+   "say": "Dr. Bree states, the 1873 book reports, that three specimens obtained near Colchester were brought to him in the flesh on 21 February 1862; and Mr. Bond had received recently killed specimens within a year or two.",
+   "on": [
+    "range7"
+   ],
+   "why": "left out for length; of Mr. Bond’s the passage does not say where they were killed"
+  },
+  {
+   "say": "Perhaps more had been obtained within fifty miles of the metropolis than elsewhere, the 1873 book says.",
+   "on": [
+    "range12"
+   ],
+   "why": "left out for length; the line on Ireland, Scotland and England rests on the same passage"
+  },
+  {
+   "say": "The 1873 book sets the bill beside the Bullfinch’s, which it calls fitted for shelling the embryo flowers and buds of trees.",
+   "on": [
+    "food2"
+   ],
+   "why": "about another bird; the lead quotes the part of the passage on this bird’s bill"
+  },
+  {
+   "say": "The crossbills owe their English name to the two halves of the bill, which cross at the tips.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the lead already says how the bill crosses"
+  },
+  {
+   "say": "Sweden was named as the type locality, by Ernst Hartert.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "not worth a child’s while; and Sweden is named there for the name, not as a place of the bird"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count (the note on the clutch says so)"
+  },
+  {
+   "say": "The countries where an 1873 book says it is most often found are Germany, Russia, Sweden and Norway.",
+   "on": [
+    "range9"
+   ],
+   "why": "the legend shows the book’s own words for these four, and the line under the map says what they are; said a third time it only made Range longer"
+  },
+  {
+   "say": "Some pine-feeding crossbills of southern Europe, now counted as red crossbills, may possibly belong with this species, or be new species of their own; research on that is in its very first steps.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "an open question of the people who study crossbills, hedged twice over; not worth a child’s while, and left out for length"
+  },
+  {
+   "say": "In the British Islands the bird could be counted one of the rarest birds, the 1873 book says.",
+   "on": [
+    "range11"
+   ],
+   "why": "left out for length; the line of Conservation keeps the other half of the passage, that nobody could look for the bird with certainty"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch. Wikidata has only a “litter size” of 3.5, which is no whole number and is not shown as a count.",
+   "looked": "Wikipedia, “Parrot crossbill”, the revision of 25 July 2026: no sentence or list gives a number of eggs; one caption names an egg of the bird, without a number. Wikidata, item Q645055, as it stood on 15 November 2026: a “litter size” of 3.5 and no other count of eggs. Gould, 1873, the unnumbered pages of the account: no number of eggs in the passages held."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Parrot crossbill”, the revision of 25 July 2026: no sentence speaks of either. Wikidata, item Q645055, as it stood on 15 November 2026: the status alone. Gould, 1873, the unnumbered pages of the account: how rare the bird was, nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book’s fills: Germany, Russia in Europe, Sweden and Norway (main part) rest on the book’s list of the countries where the bird is most frequently found, which it gives after speaking of the Continent; by the ruling of 7 Dec 2026 (map question 1) Norway and Russia are drawn as their European main parts. Russia in Asia rests on the book’s “Russia, and Siberia” in the passage on the forests the bird inhabits (the rulings’ row “Siberia”); only the book names it, and it lies on another continent than the article’s Europe, but it borders the western Russia the article names, so the guide decides and it is filled.",
+  "The map, Scotland: the article gives Scotland a small population in a sentence of its own, with no hedge; it is filled by the clause “named”. I was not sure whether a small population set apart by an “also” counts as a cut-off population, which the rule would leave plain. The 1873 book has the bird found in Scotland only twice, as its writer believed; the line under the map says both.",
+  "The map, what is not filled: England, Ireland, Holland, Belgium and France (the book: an accidental visitor in those countries as in Britain; found once in Ireland; in the British Islands not to be looked for with certainty). Shropshire, Norfolk and Suffolk are counties of single specimens; Colchester and Brandon, towns of others, stand only under candidates. The Kemi River, Lapland and the latitude are no areas, and their passage is a cut piece that does not say what was there. Scotland’s forests of former times (the book) are no place of the bird. The article’s north and north-east of Europe, and its north-west, are not filled as regions: a fill of the set’s Northern Europe would paint over the book’s Norway and Sweden, and the sentences name no single land there.",
+  "The two cut passages (the one that ends with a single nest received “from”, and the one that begins on the Kemi River) are two pieces of one sentence of the book, cut around a place-name that could not be read for certain. The page does not join them: the first is not shown at all (it stands under candidates), and the river stands only in the map’s box and in the line under the map, as a place named and not drawn.",
+  "The wingspan: the article gives 27 to 31 cm; Wikidata has 32 cm (its source is a page of the British Trust for Ornithology); the game card has 30 cm. The article’s span and Wikidata’s figure stand on one ruler, each named; the card’s is not shown (only the card’s nest is).",
+  "The weight: the article gives 44 to 58.2 g, with 53 g as the average; Wikidata has 54 g as adult weight. All three stand on one ruler, each named.",
+  "The clutch: no source in hand gives a whole number of eggs. Wikidata’s “litter size” is 3.5; the book’s passage on colours, which by its place speaks of the eggs, does not name them. So Nesting has a note in the sources and no figure, and no line on the eggs.",
+  "Who named the bird: the book’s heading sets “Bechst.” after the name; the article gives Borkhausen, 1793. The page tells the article’s, and of the heading only the English name and the spelling of the species word (pityopsittacus in the book, pytyopsittacus on the card and in the article).",
+  "Scotland stands three ways in the sources: forests that formerly existed there (the book), found twice (the book’s writer’s belief), a small population (the article). The lines tell each as its source’s.",
+  "S3: no sentence of the article speaks of a status; the species’ box names one, which is no sentence. The status is Wikidata’s alone.",
+  "Food pictures: “seeds” under the grain picture is a pair a reader has held (fits); no other picture in the build shows a cone, so the cones are said in a line.",
+  "Wikipedia’s own words are few on so short an article (at most 19): they are spent on the four figures, the word under the food picture and Scotland’s name in the legend.",
+  "Length: the page was cut before its first round from 62 statements and 1,337 words on the face; what went out stands under candidates. The line under the map is long, because it has to name every land the book names and the map leaves out."
+ ]
+}

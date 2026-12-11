@@ -1,0 +1,26 @@
+{
+ "bird": "Falco rusticolus",
+ "files": {
+  "sections/wikipedia/Gyrfalcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Gyrfalcon",
+   "fetched": "2026-12-07T16:34:47Z",
+   "bytes": 350142,
+   "sha256": "54dbf8e502aeb523b5380cff02c64eefb72d64f90954a276566e6e59e3ad92a0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q177688.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q177688.json",
+   "fetched": "2026-12-05T05:47:03Z",
+   "bytes": 193940,
+   "sha256": "f31858691b77ed39792e06c93ead2a6fd7b659823a5126bc9396a8b2f7da3981",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q177688.html": {
+   "url": "https://www.wikidata.org/wiki/Q177688",
+   "fetched": "2026-12-07T16:34:58Z",
+   "bytes": 706619,
+   "sha256": "f2e7e3f90c57624d382ccaa95e33ce83c2cc1a18d6371ebbb5e5a6abd8145c68",
+   "licence": "CC0 1.0"
+  }
+ }
+}

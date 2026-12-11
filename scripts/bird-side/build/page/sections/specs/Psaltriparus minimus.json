@@ -1,0 +1,725 @@
+{
+ "bird": "Psaltriparus minimus",
+ "slug": "bushtit",
+ "name": "Bushtit",
+ "sources": {
+  "wikipedia": "American_bushtit",
+  "wikidata": "Q2746307"
+ },
+ "why": [
+  "The article comes back three times to one thing: a whole bushtit family, helpers and all, sleeps inside the hanging nest, which most breeding birds do not do. So the lead is the nest: who sleeps in it, its shape, and a ruler of how high nests are placed. The one book in hand, Audubon’s of 1840–44, tells of little but such a nest, measured in inches; its nest stands under Nesting, beside the article’s.",
+  "The packet names no figure, so the page has no picture and opens with its lead and a ruler. The article is short (51 sentences): its figures stand as figures and on two rulers (how high the nests are; the weights), and the map rests on two sentences of the article, because no kept passage of the book says where the bird lives."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A hanging nest for the whole family",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the breeding season a whole bushtit family sleeps together inside its large hanging nest. Among most birds that breed, typically a single adult at a time sleeps on a nest.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:lead/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Usual height of nest sites",
+        "stat": {
+         "id": "nest-h",
+         "fig": "1.25–7.5",
+         "unit": "m",
+         "as": "1.25–7.5 m",
+         "on": [
+          "wp:Nesting/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "Rarely, as high as",
+        "other": true,
+        "stat": {
+         "id": "nest-hmax",
+         "fig": "15",
+         "unit": "m",
+         "as": "rarely to 15 m",
+         "on": [
+          "wp:Nesting/p1/s9"
+         ]
+        }
+       }
+      ],
+      "note": "Nests are typically on the trunks or the branches of trees."
+     }
+    },
+    {
+     "line": {
+      "id": "nest-shape",
+      "say": "Near the top of the nest is a hole that leads down into the bowl. The nest hangs as much as a foot beneath the point that holds it.",
+      "on": [
+       "wp:Nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sleepers",
+      "say": "While a nest is in use, every adult that belongs to it sleeps there: the pair that breeds, and the helpers.",
+      "on": [
+       "wp:Nesting/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "sleepers-b",
+      "say": "Young birds move out as soon as their wings are strong enough for flight. After that they sleep on branches.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is among the smallest passerines of North America: a tiny bird with a plump, large head and a long tail.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1",
+      "say": "Most of it is grey-brown. The neck is short, and the beak is small and stubby.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Length",
+       "stat": {
+        "id": "len",
+        "fig": "100–110",
+        "unit": "mm",
+        "as": "100–110 mm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 has:",
+        "stat": {
+         "id": "len-book",
+         "quote": "size21"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "w",
+         "fig": "4.5–6",
+         "unit": "g",
+         "as": "4.5–6 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Birth weight, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female differ in the eyes: his are dark brown to black, and an adult female’s are yellow.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its usual home is open, mixed woodland that has oaks, with scrubby chaparral growing under the trees.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can be found living in parks and gardens as well.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on small insects, primarily, and on spiders.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for them in flocks that hold other species too, chickadees and warblers among them.",
+      "on": [
+       "wp:Behavior/p2/s2",
+       "wp:lead/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–10",
+        "unit": "eggs",
+        "as": "eggs in batches of 4-10",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "In a book of 1840–44:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size8",
+         "from": "nine in number",
+         "to": "nine in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "11–13",
+        "unit": "days",
+        "as": "11–13 days",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the hanging nest together, which can take as long as a month. They make a stretchy sac out of plant material and spider webs.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The outside gets a cover of bits of nearby plants. Fur, feathers and downy scraps of plants are added as insulation.",
+      "on": [
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and plain white; one is 13.7 mm in length and 10 mm in width. Both parents share the sitting, and then both feed and tend the chicks for 14–18 days.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "A book of 1840–44 tells of a nest that a Mr. Nuttall gave its writer: a cylinder nine inches long and three and a half in diameter, hung from the fork of a small twig.",
+      "on": [
+       "size6",
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "nest-book-b",
+      "say": "The book gives its opening, at the top, as no more than seven-eighths of an inch across.",
+      "on": [
+       "size7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a flock",
+       "stat": {
+        "id": "flock",
+        "fig": "10–40",
+        "unit": "birds",
+        "as": "10 to 40 birds",
+        "on": [
+         "wp:lead/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active and social. The members of a group often keep in touch through brief calls.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "help1",
+      "say": "A nesting pair gets help: other adult males bring food to its nest. Wikipedia’s article calls it a unique behaviour that the helpers are typically adult males.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:lead/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "help1b",
+      "say": "Older young of a first brood may help to feed the next one.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Western United States"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s2",
+      "from": "highlands of Mexico"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Behavior/p1/s3",
+      "from": "Guatemala"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico and the main part of the United States are each filled whole, though the sentence names only a part of each.",
+    "on": [
+     "wp:lead/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from two sentences of Wikipedia’s. Mexico is filled whole for its highlands, and the main part of the United States for its west. Canada is not filled: the sentences name only one city there, Vancouver, where the range begins. Central America, named in the second line below, is not filled beyond Guatemala, the one land of it that the sentences name. North America, named on this page only to say how small the bird is, is not filled as a whole.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "size1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins at Vancouver in Canada and runs southward across the western United States, as far as Guatemala. On the way lie California’s foothills and lowlands and Mexico’s highlands.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A black cheek marks the bushtits of Mexico and Central America. Birds living farther inland show a brown mask across the face, and coastal birds tend to be brown on the cap, or crown.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Birds of prey hunt bushtits, the sharp-shinned hawk among them.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Bushtits can be sensitive while they breed. Disturbed early in nesting, they may give up the attempt, and potentially look for a different mate.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Now and then the builders sit inside a nest that is not finished yet, and that stretches it downward.",
+      "on": [
+       "wp:Nesting/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To try out a place for a nest, the male and the female hang spider webs from mistletoe or other leaves.",
+      "on": [
+       "wp:Nesting/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1840–44 tells of a nest lined in one part with the cottony down of willows, which held “a vast quantity of soft feathers, chiefly of Steller’s Jay”.",
+      "on": [
+       "nest21",
+       "size7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1837 John Kirk Townsend, an American ornithologist and naturalist, first described it, and it was given Parus minimus as its scientific name.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1840–44 has it as “Parus minimus, Towns.”, under the heading “Chestnut-crowned Titmouse”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Now it is the one species of the genus Psaltriparus, which Charles Lucien Bonaparte, a French naturalist, introduced in 1850.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Ten subspecies are recognised. One of them, melanotis, used to be considered a species of its own because of its black ears.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The sentence the map rests on also takes the range through the Great Basin.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "a region and no land of the map’s set; the line names California and Mexico, and the line under the map is kept short"
+  },
+  {
+   "say": "The black cheek is missing in the north of the range; inside the United States it is seen only close to Mexico’s border, mainly in Texas.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; Texas lies inside the area the map fills"
+  },
+  {
+   "say": "Close to that border no bird with a black ear patch is a grown female: most are young males that have a dark line or two on the face and no whole patch.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "From the highlands of north-eastern Mexico southward the black-eared birds get more common, and every male there wears the whole black patch on the ear.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A pair typically uses its nest again when it has a second brood in a year.",
+   "on": [
+    "wp:Nesting/p1/s7"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "It can have one or two broods in a year.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "Nesting has its four tiles; the help that older young give stands under Behaviour"
+  },
+  {
+   "say": "In breeding time male and female pair up; both build the nest and both rear the young.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "other lines of the page say each of these things"
+  },
+  {
+   "say": "Townsend reported in 1837 that it lived by the Columbia River, in its forests.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a river, which the map cannot draw; left out so that the line under the map stays short"
+  },
+  {
+   "say": "No other species of its family, the Aegithalidae, lives in the Americas. Eurasia is home to the eleven others.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "left out for length, and so that the line under the map need not name two more lands that are not filled"
+  },
+  {
+   "say": "The “tit” of titmouse goes back to titr, an Old Icelandic word for something small.",
+   "on": [
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "it is about the word titmouse, not about this bird alone; left out for length"
+  },
+  {
+   "say": "The article traces the name bushtit to Parus, a Latin word it gives as standing for titmouse.",
+   "on": [
+    "wp:Etymology/p1/s1"
+   ],
+   "why": "the sentence does not say how the English name comes from that word; too unclear to tell a child"
+  },
+  {
+   "say": "The genus name joins two older ones: Psaltria (Temminck, 1836), made for the pygmy bushtit, and Parus (Linnaeus, 1758), made for the tits.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A second sentence of the article gives the range the other way round, from Mexico’s highland parts to Vancouver, and adds southern Mexico.",
+   "on": [
+    "wp:Behavior/p1/s3"
+   ],
+   "why": "its wording is not clear, so no line of the page rests on it; only the map’s Guatemala does, because this sentence names Guatemala among the places the bird lives in, where the opening’s sentence gives it as the point the range runs to"
+  },
+  {
+   "say": "The book says the nest was two inches wide inside for two-thirds of its length.",
+   "on": [
+    "size7"
+   ],
+   "why": "left out for length; the book’s outer measures and the opening stand under Nesting"
+  },
+  {
+   "say": "Outside, the book’s nest was of “hypna, lichens, and fibrous roots”, woven to a smoothish surface, with a few stems of grasses and some feathers of “Garrulus Stelleri”.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "left out for length; the lining stands as a fun fact"
+  },
+  {
+   "say": "Among the other feathers of the lining the book’s writer could tell those of “Tetrao urophasianus, Columba fasciata, and Tanagra ludoviciana”.",
+   "on": [
+    "nest21"
+   ],
+   "why": "three names in Latin that the book does not put into English, and the page does not translate a book’s names"
+  },
+  {
+   "say": "A book of 1840–44 says the female is rather smaller, and somewhat paler in her colours.",
+   "on": [
+    "size22"
+   ],
+   "why": "left out for length: the page is near a thousand words, and this is the least of the book’s lines"
+  },
+  {
+   "say": "The book calls the tail very long, half the entire length of the bird.",
+   "on": [
+    "size23"
+   ],
+   "why": "left out for length; the article’s long tail stands in the first line of Size and look"
+  },
+  {
+   "say": "The book describes the upper head and hind neck as dull greyish-brown, the upper parts as brownish-grey and the lower parts as brownish-white, the sides tinged with reddish.",
+   "on": [
+    "size24"
+   ],
+   "why": "the article’s grey-brown says it for a child; left out for length"
+  },
+  {
+   "say": "The book calls the eggs pure white.",
+   "on": [
+    "size8"
+   ],
+   "why": "the article says plain white; the book’s “nine in number” stands under the clutch"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “American bushtit”, the revision of 9 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q2746307, as it stood on 21 August 2026: none. Audubon, The Birds of America, vol. 2, 1840–44, pp. 160–161: none in the heading and the nine passages held."
+  },
+  {
+   "id": "nf-trend",
+   "what": "threats",
+   "none": "whether its numbers rise or fall.",
+   "looked": "Wikipedia, “American bushtit”, the revision of 9 October 2026: no sentence says whether its numbers rise or fall. Wikidata, item Q2746307, as it stood on 21 August 2026: the status, and nothing on its numbers. Audubon, The Birds of America, vol. 2, 1840–44, pp. 160–161: nothing on it in the heading and the nine passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The book (Audubon, The Birds of America, vol. 2, 1840–44) has the bird under an older name, “Chestnut-crowned Titmouse, Parus minimus, Towns.”. Its kept passages are a nest that Mr. Nuttall gave the writer, the eggs, a length and a description; none says where the bird lives. Every line that rests on the book names it as a book of 1840–44, and the nest as one nest given to its writer.",
+  "The map has no fill of the book’s. It is filled from two sentences of the article. The opening’s (second paragraph, second sentence) starts the range at Vancouver (Canada), takes it south over the West of the United States, the Great Basin, California’s lowlands and foothills and Mexico’s highlands, and ends it in Guatemala: the United States and Mexico rest on it. Guatemala rests on the third sentence of the section Behavior, which names it among the places the bird lives in: in round 601 a reader doubted Guatemala as an end of the range by the opening’s sentence (an end may be a limit and not a place), so the fill was moved to the sentence that names the land as a place.",
+  "The United States: the sentence’s words are the written-out form of the row “Western U. S.” in the map rulings of 7 Dec 2026, which is drawn as the United States. So the area “United States (main part)” is filled whole, by the clause “part”, as earlier pages of the build draw the United States for such words. Two other readings were weighed and not taken: the set has an area “West (United States of America)”, a group of thirteen states with Alaska and Hawaii, which the guide’s smallest area that holds the name might be; and the same sentence names California, a state of the set, so that the guide’s rule of named parts would fill California alone. The ruling is newer than the guide and its row names these very words; the hand-back says so.",
+  "Canada is not filled. The sentence names it only with one city, Vancouver, as the place where the range begins. By the guide’s clause “end” the land would join the fill of the United States and be filled whole; ruling 4 lets a land stay unfilled where the part named is small beside the land, and a city is. The line under the map names the city.",
+  "Mexico is filled whole for its highlands (ruling 4, clause “part”); Guatemala is filled as a land the second sentence names (clause “named”). Central America, which the line on the black cheek names, is filled in Guatemala only; North America is named by the first line of Size and look in a comparison and is not filled as a whole. The line under the map says each.",
+  "The length: Wikipedia has 100–110 mm; the book has “Length to end of tail 4½ inches”, which is a little more than the article’s span. The book’s measure stands under the figure in the book’s own words and unit, and is not turned into millimetres.",
+  "The clutch: Wikipedia has batches of 4 to 10 eggs; the book has the eggs “nine in number”, which lies inside that span and stands under the figure as the book’s words.",
+  "Wikidata’s mass of 0.72 gram is marked there as a birth weight and has a reference of its own, so it stands on the ruler of weights under that name. The item does not say whether the egg or the hatched chick was weighed; the row says no more than Wikidata does.",
+  "The article’s word “passerines” stands in the first line of Size and look unexplained: a gloss would add what the sentence does not say.",
+  "Flocks: one sentence counts 10–40 birds in a flock, another 10–40 individuals that belong to various species, chickadees and warblers among them. The figure rests on the first; the Food line tells of the mixed flocks.",
+  "S3: the generator found no sentence of the article that speaks of a status; the status is Wikidata’s alone (least concern, from the Red List’s edition of 2021). The article’s box names a status, but a box is not a sentence and is not cited.",
+  "Conservation has, beside the status, what the article tells of dangers to the bird: birds of prey that hunt it, and that disturbance early in nesting may make it give up. A note in the sources says that nothing was found on whether its numbers rise or fall.",
+  "The game card gives a wingspan of 15 cm and seeds as a food; neither the article, the item nor the book has a wingspan or names seeds, and a page shows only the card’s nest. A note in the sources says a wingspan was looked for.",
+  "Two sentences of the article have unclear wording: the one in the section Behavior that gives the range a second time, and the first of the section Etymology. No line of the page rests on either (both stand under candidates with the reason); the first carries one place of the map, Guatemala, which it names plainly.",
+  "Food pictures: one picture, a beetle for “insects”, a pair read before as a stand-in and named so under the picture. The build has no picture of a spider; spiders are said in the line."
+ ]
+}

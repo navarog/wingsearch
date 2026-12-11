@@ -1,0 +1,49 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: SHARP-TAILED GROUSE. in capitals; Tetrao Phasianellus in small capitals with a full-height T and a full-height P, Linn. in italics; PLATE CCXCVIII. in capitals, then a long dash and Male and Female in small capitals. A handwritten cross (pencil) stands before Tetrao; it is not print.",
+   "words": "SHARP-TAILED GROUSE. Tetrao Phasianellus, Linn. PLATE CCXCVIII.—Male and Female."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "A tiny raised stroke stands above the m of am at the line end; it looks like a speck on the paper, not a printed mark.",
+   "words": "This is another species of our birds with the habits of which I am entirely unacquainted."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Townsend is set in small capitals (type style). Lorimie's has a curved apostrophe in the print, as in the words.",
+   "words": "Mr. Townsend informs me that while crossing the north branch of the Platte (Lorimie’s Fork), he found this species breeding, and that as an article of food it proved to be a very well-flavoured and plump bird, considerably superior to any of the other large species that occur in the United States."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "terminated is divided at a line end (ter- / minated).",
+   "words": "Tail short, much graduated, of sixteen feathers, of which the lateral are three inches shorter than the central; all the feathers are more or less concave, excepting the two middle worn along the inner edge, obliquely and abruptly terminated, the two middle projecting an inch beyond the next."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "The half is printed as a small stacked fraction close after 17; the print goes on after 23 with a semicolon.",
+   "words": "Length to end of tail 17½ inches, to end of wings 14, to end of claws 17, extent of wings 23"
+  },
+  "range21-1": {
+   "same": true,
+   "note": "Abundant is divided at a line end (Abun- / dant). Both degree signs are clear.",
+   "words": "Missouri, lat. 41°, to Slave Lake, lat. 61°. Rocky Mountains. Abundant on the Saskatchewan Plains. Accidental in the northern parts of Illinois. Resident."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "Urophasianus is divided at a line end (Uropha- / sianus) and has a capital U; Tetrao Cupido and T. Urophasianus are in italics. A dark speck stands above and to the right of the semicolon after species, at the edge of the cut-out; the semicolon itself is clear. A faint handwritten stroke lies under sianus.",
+   "words": "There is a papillate coloured membrane over the eye, as in the other species; and on each side of the neck is a large bare space, concealed by the plumage, which I have no doubt is inflated, as in Tetrao Cupido and T. Urophasianus, during the love season."
+  },
+  "size22-1": {
+   "same": true,
+   "words": "Bill dusky above, brown beneath; iris light hazel; superciliary membrane vermilion; toes brownish-grey, claws brownish-black."
+  },
+  "size23-1": {
+   "same": true,
+   "note": "Adult Female. stands on a line of its own, the sentence on the next line.",
+   "words": "Adult Female. The female is considerably smaller, but is coloured like the male, the tints being duller."
+  }
+ }
+}

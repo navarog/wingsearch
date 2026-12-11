@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with full stop; second line 'Red-winged Lory.' with full stop.",
+   "words": "APROSMICTUS ERYTHROPTERUS. Red-winged Lory."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "First word is set in small capitals (THIS) as type style; semicolons after 'Timor' and 'Australia' as given.",
+   "words": "This beautiful Lory is very widely distributed over the greater portion of the continent of Australia, and its range also extends to New Guinea and Timor; I must not, however, fail to remark, that specimens from the latter countries, as well as those from Port Essington, are smaller in all their admeasurements than those from the southern and eastern portions of Australia; no difference whatever exists in the markings or colouring of the individuals from all these various localities, I am therefore induced to consider them as so many races of the same bird, rather than as distinct species."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Acacia pendula' in italics; commas after 'basin', 'bird', 'species', 'eight' as given.",
+   "words": "The extensive belts of Acacia pendula which stretch over and diversify the arid plains of the great Australian basin, are tenanted with thousands of this bird, besides numerous other species, roaming about either in small companies of six or eight, or in flocks of a much greater number."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "A small speck stands above the comma after 'Acacia'; it reads as a comma, as given. 'particu-larly' is divided at a line end.",
+   "words": "It is beyond the power of my pen to describe or give a just idea of the extreme beauty of the appearance of the Red-winged Lory when seen among the silvery branches of the Acacia, particularly when the flocks comprise a large number of adult males, the gorgeous scarlet of whose shoulders offers so striking a contrast to the surrounding objects."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Colon after 'southern' as given; 'north-west' with hyphen.",
+   "words": "It is rather thinly dispersed among the trees skirting the rivers which intersect the Liverpool Plains, but from thence towards the interior it increases in number, and probably extends over the whole of the interior, for it is as abundant at Port Essington on the north coast as it is on the southern: I have also received it from South Australia and the north-west coast, but not as yet from Swan River."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Colon after 'indocile', semicolon after 'Parrots', as given.",
+   "words": "In its actions and disposition it has much of the character of the King Lory, being morose and indocile: as it is naturally shy and wary, it is much more difficult of approach than the generality of the Parrots; and although the contrary is sometimes the case, it seldom becomes tame or familiar in captivity."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Its powers of flight are fully adequate and in every way adapted to the extensive plains it is destined to inhabit, enabling it readily to pass, frequently at a great height in the air, from one part of the plain to another."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "'Psittacidæ' is in italics with the ligature æ; no comma after it, as given.",
+   "words": "Its flight is, however, performed with a motion of the wings totally different from that of any other member of the great family of Psittacidæ I have seen, and has frequently reminded me of the heavy flapping manner of the Pewit, except that the flapping motion was even slower and more laboured, like that of the Terns."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It has a loud screeching piercing cry, which it frequently utters during flight."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'Loranthus' and 'Platycerci' in italics; 'bug-like' with hyphen; semicolon after 'trees'.",
+   "words": "Its food consists of berries, the fruits of a species of Loranthus, and the pollen of flowers, to which is added a species of scaly bug-like insect, which infests the branches of its favourite trees; in all probability small caterpillars also form a part, as I have found them in the crops of several of the Platycerci."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Semicolon after 'rivers'; 'seven-eighths' with hyphen.",
+   "words": "It breeds in the holes of the large Eucalypti growing on the banks of rivers; the eggs, which are white, being four or five in number, about an inch and an eighth long by seven-eighths broad."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All semicolons, commas and hyphens (tail-coverts, wing-coverts, crimson-red, orange-scarlet, olive-brown) as given.",
+   "words": "The male has the head and back of the neck verditer green; throat, all the under surface, edge of the shoulder and upper tail-coverts bright yellowish green; back black; rump lazuline blue; wing-coverts deep rich crimson-red; scapularies dark green, tipped with black; primaries black at the base, with the external webs and the apical portion of the inner webs deep green; secondaries black, edged with deep green, and one or two with a tinge of red at the tip; tail green above, passing into yellow at the tip, the extreme end fringed with pink; under surface of the tail black, tipped with yellow and pink as above; irides reddish orange in some, scarlet in others; bill rich orange-scarlet; feet olive-brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Hyphens in wing-coverts, crimson-red, tail-feathers, olive-brown, horn-colour as given.",
+   "words": "The female has the head and upper surface dull green; under surface dull yellowish green; a few of the wing-coverts crimson-red, forming a stripe down the wing; rump pale verditer blue; tail-feathers more largely tipped with pink than in the male; irides olive-brown; bill light horn-colour."
+  }
+ }
+}

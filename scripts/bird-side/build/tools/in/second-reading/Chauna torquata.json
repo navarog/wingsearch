@@ -1,0 +1,132 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "334. CHAUNA CHAVARIA (Linn.). (CRESTED SCREAMER.)"
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The decimal point in 32·0 is a raised point in the print, as in the words.",
+   "words": "length 32·0 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Southern Brazil, Paraguay, and La Plata."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Chajá has its acute accent in the print, as in the words.",
+   "words": "This majestic bird, called Chajá in the vernacular, is common throughout the Plata district, in marshes and on the open level country abounding in water and succulent grasses, and ranges south to the neighbourhood of Bahia Blanca."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It is most abundant on the pampas south of Buenos Ayres city, and on that vast expanse of perfectly level, green country the bird is seen at its best; it is there an important feature in the landscape; its vocal performances are doubly impressive on account of the profound silence of nature, and its singularity—the contrast between its aerial habit and ponderous structure—strikes one more forcibly where the view is so unobstructed and the atmosphere so pure."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The Crested Screamer, like most of the larger birds and mammals in every part of the globe to which European emigration is attracted, is probably doomed to rapid extermination."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "In this book the letter n often prints like u (here in the word in); taken as wear of the type, not as another letter.",
+   "words": "It is partially aquatic in its habits; and in desert places is usually found in marshes, wading in the shallow water, and occasionally swimming to feed on the seeds and succulent leaves of water-loving plants."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "feeding-habits is divided at a line end after feeding-, so it cannot be told from the print whether the hyphen belongs to the compound or only to the division.",
+   "words": "After the old giant grasses of the pampas had been eaten up by the cattle, and the sweet grasses of Europe had taken their place, the Screamers took kindly to that new food, preferring the clovers, and seemed as terrestrial in their feeding-habits as Upland Geese."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It was a common thing a few years ago in the dry season to see them congregated in thousands; and so little afraid of man were they that I have often ridden through large scattered flocks without making the birds take wing."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "A curious thing about the Screamer is that it pairs for life, and yet is one of the most social of birds."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "The first n of invariably looks like u (worn type); read as n.",
+   "words": "But if a large flock is closely looked at, the birds are invariably seen methodically ranged in pairs."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Not certain: the second letter of Another looks like u (Auother). The same look of n is found in other cut-outs of this book (in, invariably, than), so it is taken as a worn or badly inked n; it could be a turned letter.",
+   "words": "Another"
+  },
+  "range3-2": {
+   "same": true,
+   "words": "curious thing is that, notwithstanding the formidable weapons they possess (each wing being armed with two large spurs), they are extremely pacific in temper."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The n of than looks like u (worn type); read as n.",
+   "words": "They are very easily tamed, and in that state seem to show greater docility and intelligence than any of our domestic birds; and become so attached to their home that it is quite safe to allow them to fly about at will."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Towards dogs and cats they are often unfriendly; and when breeding it is dangerous for a strange person to approach the nest, as they will sometimes attack him with the greatest fury."
+  },
+  "voice5-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "the ground laboriously, the wings",
+     "picture_has": "the ground laboriusly, the wings",
+     "class": "letter"
+    }
+   ],
+   "note": "The print divides the word at the line end as labori- and the next line begins usly, at the full left margin; no o is printed between i and u. The line start is not cut off by the edge of the picture. All else agrees.",
+   "words": "The Screamer is a very heavy bird, and rises from the ground laboriously, the wings, as in the case of the Swan, making a loud noise.",
+   "then": "kept: the left strip of the page was cut again with its margin and enlarged to 150 %: the line under “labori-” begins “ously,” with its o whole, at the full left margin; the cut-out of the second reading ended inside that o, so that only “usly” showed; the word is “laboriously”, and the first reading stands"
+  },
+  "voice6-1": {
+   "same": true,
+   "note": "The n of in looks like u in one place (worn type); read as n.",
+   "words": "On sunny windless days, especially in winter and spring, they often spend hours at a time in these sublime aerial exercises, slowly floating round and round in vast circles, and singing at intervals."
+  },
+  "voice7-1": {
+   "same": true,
+   "words": "The voice is very powerful."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "When disturbed, or when the nest is approached, both birds utter at intervals a loud alarm-cry, resembling in sound the anger-cry of the Peacock, but twice as loud."
+  },
+  "voice8-1": {
+   "same": true,
+   "words": "At other times its voice is exercised in a kind of singing performance, in which male and female join, and which produces the effect of harmony."
+  },
+  "voice9-1": {
+   "same": true,
+   "words": "The Screamers sing all the year round, at all hours, both on the ground and when soaring; when in pairs the two birds invariably sing"
+  },
+  "voice9-2": {
+   "same": true,
+   "words": "together, and when in flocks they sing in concert."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "water-lilies is divided at a line end after water-, so it cannot be told from the print whether the hyphen belongs to the compound or only to the division.",
+   "words": "The nest is a large fabric placed among the low rushes and water-lilies, and is sometimes seen floating on the water, away from its moorings."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The eggs are five, pointed at one end, pure white, and in size like the eggs of the domestic goose."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The young are clothed in yellow down like goslings, and follow the parents about from the date of hatching."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "Nevertheless, it loves soaring, and will rise in an immense spiral until it wholly disappears from sight in the zenith, even in the brightest weather; and considering its great bulk and dark colour, the height it ultimately attains must be very great."
+  },
+  "voice11-1": {
+   "same": true,
+   "note": "The I of It (It is the loudest) prints thin and looks like the figure 1; read as I. drum-beats and animal-sound are both divided at line ends after the hyphen, so it cannot be told from the print whether the hyphens belong to the compounds or only to the division. The two long dashes agree.",
+   "words": "The male begins, the female takes up her part, and then with marvellous strength and spirit they pour forth a torrent of strangely-contrasted sounds—some bassoon-like in their depth and volume, some like drum-beats, and others long, clear, and ringing. It is the loudest animal-sound of the pampas, and its jubilant martial character strongly affects the mind in that silent melancholy wilderness."
+  }
+ }
+}

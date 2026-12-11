@@ -1,0 +1,613 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus coronoides",
+ "common": "Australian Raven",
+ "card": {
+  "id": 269,
+  "common": "Australian Raven",
+  "set": "oceania",
+  "points": 7.0,
+  "wingspan_cm": 100,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Ravens will cache extra food under debris, in grass tussocks, or in the soil.",
+  "power": "Cache up to 5 [wild] from your supply on this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     0
+    ],
+    [
+     85,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "CORVUS CORONOIDES, Vig. and Horsf: White-eyed Crow.",
+     "text": "CORVUS CORONOÏDES, Vig. and Horsf. White-eyed Crow.",
+     "differences": [
+      {
+       "text_layer": "CORONOIDES",
+       "scan": "CORONOÏDES"
+      },
+      {
+       "text_layer": "Horsf:",
+       "scan": "Horsf."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Corvus coronoides”, “White-eyed Crow”: the card’s bird under the scientific name it still has; Gould’s species takes in the crows and ravens of every part of Australia he knew",
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     8
+    ],
+    [
+     85,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "Tuts species is so intermediate in size, in the development of the feathers of the throat, in its voice, and in many parts of its economy, between the Carrion Crow and Raven of our own island, that it is difficult to say to which of those species it is most nearly allied; I prefer however placing it among the true Crows to assigning it to a companionship with the larger members of the family.",
+     "text": "This species is so intermediate in size, in the development of the feathers of the throat, in its voice, and in many parts of its economy, between the Carrion Crow and Raven of our own island, that it is difficult to say to which of those species it is most nearly allied; I prefer however placing it among the true Crows to assigning it to a companionship with the larger members of the family.",
+     "differences": [
+      {
+       "text_layer": "Tuts species",
+       "scan": "This species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     11
+    ],
+    [
+     85,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "Every part of Australia yet explored has been found to be inhabited by it; some slight difference however is observable between individuals from Port Essington, Swan River, Van Diemen’s Land, and New South Wales, but these differences appear to me to be too trivial to be regarded as specific; specimens from Western Australia are somewhat less in size than those procured in the other localities mentioned.",
+     "text": "Every part of Australia yet explored has been found to be inhabited by it; some slight difference however is observable between individuals from Port Essington, Swan River, Van Diemen’s Land, and New South Wales, but these differences appear to me to be too trivial to be regarded as specific; specimens from Western Australia are somewhat less in size than those procured in the other localities mentioned.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     18
+    ],
+    [
+     85,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "In Western Australia for the greater part of the year this bird is met with in pairs or singly; but in May and June it congregates in families of from twenty to fifty, and is then very destructive to the farmer’s seed crops, which appears to be its only inducement for assembling together, as it is not known to congregate at any other period.",
+     "text": "In Western Australia for the greater part of the year this bird is met with in pairs or singly; but in May and June it congregates in families of from twenty to fifty, and is then very destructive to the farmer’s seed crops, which appears to be its only inducement for assembling together, as it is not known to congregate at any other period.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     21
+    ],
+    [
+     85,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "In New South Wales and Van Diemen’s Land it is also usually seen in pairs, but occasionally congregated in small flocks.",
+     "text": "In New South Wales and Van Diemen’s Land it is also usually seen in pairs, but occasionally congregated in small flocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     22
+    ],
+    [
+     85,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "At Port Essington, where it is mostly seen in pairs, in quiet secluded places, it is not so abundant as in other parts of Australia.",
+     "text": "At Port Essington, where it is mostly seen in pairs, in quiet secluded places, it is not so abundant as in other parts of Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     24
+    ],
+    [
+     85,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "The stomach is tolerably muscular, and the food consists of insects, carrion of all kinds, berries, seeds, grain, and other vegetable substances.",
+     "text": "The stomach is tolerably muscular, and the food consists of insects, carrion of all kinds, berries, seeds, grain, and other vegetable substances.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     26
+    ],
+    [
+     85,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "Its croak very much resembles that of the Carrion Crow, but differs in the last note being lengthened to a great extent.",
+     "text": "Its croak very much resembles that of the Carrion Crow, but differs in the last note being lengthened to a great extent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     28
+    ],
+    [
+     85,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "Its nest, which is formed of sticks and of a large size, is usually placed near the top of the largest gumtrees.",
+     "text": "Its nest, which is formed of sticks and of a large size, is usually placed near the top of the largest gum-trees.",
+     "differences": [
+      {
+       "text_layer": "gumtrees",
+       "scan": "gum-trees"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     29
+    ],
+    [
+     85,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "The eggs, which are three or four in number, are very long in form, and of a pale dull green colour, blotched, spotted and freckled all over with umber-brown, the blotches being of a much greater size at the larger end; they are about one inch and three-quarters long by one inch and an eighth broad.",
+     "text": "The eggs, which are three or four in number, are very long in form, and of a pale dull green colour, blotched, spotted and freckled all over with umber-brown, the blotches being of a much greater size at the larger end; they are about one inch and three-quarters long by one inch and an eighth broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     32
+    ],
+    [
+     85,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "The whole of the plumage rich shining purplish black, with the exception of the elongated feathers on the throat, which are slightly glossed with green; bill and feet black; irides in some white, in others brown.",
+     "text": "The whole of the plumage rich shining purplish black, with the exception of the elongated feathers on the throat, which are slightly glossed with green; bill and feet black; irides in some white, in others brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 85,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     85,
+     7
+    ],
+    [
+     85,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "unnumbered page",
+     "text_layer": "Crow of the Colonists.",
+     "text": "Crow of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat1",
+     "food1",
+     "habits1",
+     "habits2",
+     "food2",
+     "voice2",
+     "nest1",
+     "size1",
+     "size2",
+     "name4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 85,
+   "parts": [
+    "Orn., vol. i. p. 151.?—Gmel."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 85,
+   "parts": [
+    "Nat., vol. i. p. 365.?— Daud."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 85,
+   "parts": [
+    [
+     "Syn., vol. i.",
+     "p. 109.?—Lath."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 85,
+   "parts": [
+    "Wur-dang, Aborigines of Western Australia."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat1",
+  "food1",
+  "habits1",
+  "habits2",
+  "food2",
+  "voice2",
+  "nest1",
+  "size1",
+  "size2",
+  "name4"
+ ]
+}

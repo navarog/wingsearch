@@ -1,0 +1,154 @@
+{
+ "bird": "Dryocopus martius",
+ "fills": [
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "the pine-forests of Norway, Sweden",
+   "fact": "map1"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "the pine-forests of Norway, Sweden",
+   "fact": "map1"
+  },
+  {
+   "area": "CHE",
+   "kind": "lives",
+   "words": "Switzerland, Sicily, Turkey, Greece",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ITY",
+   "kind": "lives",
+   "words": "Switzerland, Sicily, Turkey, Greece",
+   "fact": "map2"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Switzerland, Sicily, Turkey, Greece",
+   "fact": "map2"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "Switzerland, Sicily, Turkey, Greece",
+   "fact": "map2"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "Germany, Russia, Siberia, and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Germany, Russia, Siberia, and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Germany, Russia, Siberia, and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Germany, Russia, Siberia, and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "Italy",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "lives",
+   "words": "Korea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "lives",
+   "words": "Korea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "China",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iran and Kazakhstan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KAZ",
+   "kind": "lives",
+   "words": "Iran and Kazakhstan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Finmark",
+   "why": "the passage sets this name beside Norway and Sweden and says no more of where it lies",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Ionian Islands",
+   "why": "a group of islands, named as a whole; the passage names no single island",
+   "fact": "nd2"
+  },
+  {
+   "words": "if I mistake not, Mr. Swinhoe showed me specimens from Northern China",
+   "why": "the book’s writer is not sure of it (“if I mistake not”), and he speaks of specimens that were shown to him",
+   "fact": "nd3"
+  },
+  {
+   "words": "it had sometimes been seen in Devonshire",
+   "why": "a report that the book passes on: one man informed another that the bird had sometimes been seen there",
+   "fact": "nd4"
+  },
+  {
+   "words": "thirty notices of its occurrence in various English counties",
+   "why": "notices that others recorded, and sightings that people stated to the writer: the passage tells what was reported",
+   "fact": "nd5"
+  },
+  {
+   "words": "thirty reported instances of this bird in Great Britain",
+   "why": "instances that were reported, and that another man counted up: reports of the bird, not a statement of the book’s own that it lives there",
+   "fact": "nd6"
+  },
+  {
+   "words": "Apart from England, and even just over the North Sea",
+   "why": "England is named as the land set aside (“apart from England”), and “just over the North Sea” tells a direction across a sea, not a land",
+   "fact": "nd7"
+  },
+  {
+   "words": "It is not found in the Atlas range, in North Africa; at least it is not included in Loche’s ‘List of the Birds of Algeria’; consequently the European shores of the Mediterranean is the limit of its range in a southern direction",
+   "why": "the book says the bird is not found in the Atlas range, in North Africa (at least a list of the birds of Algeria does not include it), and names the European shores of the Mediterranean as the limit of its range to the south",
+   "fact": "nd8"
+  },
+  {
+   "words": "brought in the flesh from the Continent to the London markets",
+   "why": "dead specimens carried to market: the passage does not give London as a home of the bird, and “the Continent” names no single land",
+   "fact": "nd9"
+  }
+ ]
+}

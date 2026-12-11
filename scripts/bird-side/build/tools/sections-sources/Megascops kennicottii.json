@@ -1,0 +1,26 @@
+{
+ "bird": "Megascops kennicottii",
+ "files": {
+  "sections/wikipedia/Western_screech_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_screech_owl",
+   "fetched": "2026-12-07T20:05:59Z",
+   "bytes": 190319,
+   "sha256": "719880374451028cd26bccd8b195d377b094e4bf9e590cc599f1aab0d3d46cdd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1264818.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1264818.json",
+   "fetched": "2026-12-05T05:53:09Z",
+   "bytes": 129089,
+   "sha256": "cd5fa444470e44eb2df81a234c92bdbbd47635f3de00f44fd4fa438f85c39a27",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1264818.html": {
+   "url": "https://www.wikidata.org/wiki/Q1264818",
+   "fetched": "2026-12-07T20:06:05Z",
+   "bytes": 467969,
+   "sha256": "39865c2ee4e4daf4c5441a74b485d69cfc051a4fe96df291a84b1d08f92c955a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

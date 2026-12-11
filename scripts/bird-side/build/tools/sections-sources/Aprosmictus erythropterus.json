@@ -1,0 +1,26 @@
+{
+ "bird": "Aprosmictus erythropterus",
+ "files": {
+  "sections/wikipedia/Red-winged_parrot.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-winged_parrot",
+   "fetched": "2026-12-07T20:03:23Z",
+   "bytes": 151795,
+   "sha256": "ede135ec4a1d2f51c547226c61ca7d7e51aed526b6bebe08e91547e25003fe33",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q934646.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q934646.json",
+   "fetched": "2026-12-05T03:05:38Z",
+   "bytes": 125421,
+   "sha256": "d9a3683eab55ed27f5da18702adee91ff597ec9fa55b598e990a29ef8b62c03a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q934646.html": {
+   "url": "https://www.wikidata.org/wiki/Q934646",
+   "fetched": "2026-12-07T20:03:29Z",
+   "bytes": 448526,
+   "sha256": "1cef993f617d808f6a9bb8c98b4d74aab1f7c3a89a98c316c28df69afbd89183",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Names in small capitals (type style). The stress mark after 'canaden' is a slanting prime-like mark; the words give a straight apostrophe (mark present in both). BLACK- stands at a line end and HEADED begins the next line, so the print alone cannot show whether the hyphen of 'Black-headed' is a true hyphen or only the line division; the words keep the hyphen.",
+   "words": "B. canaden'sis. (Of Canada. Fig. 633.) Canada Goose. Common Wild Goose. Cravat Goose. Common or Big Gray Goose. Bay Goose. Reef Goose. Black-headed Goose. Canada Brant. Honker. Bustard (from old Canadian-French outarde)."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Longer dash between 18 and 20, short hyphen before 'feathered', as in the words.",
+   "words": "Tail normally 18–20-feathered."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'for-ward' and 'eye-lids' are divided at line ends; the words give 'forward' and 'eyelids'. Double curly quotation marks around cravat as in the words.",
+   "words": "Adult ♂ ♀: Bill, feet, head, and neck black; on chin a broad white patch or “cravat” mounting on sides of head behind eyes, sometimes broken on chin; not extending forward to jaws; white touches usually on eyelids."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Decimals printed with a full stop on the line (7.00, 3.00-3.50, 2.00), as in the words; dashes in 18-20 and 3.00-3.50 are the longer range dash.",
+   "words": "Length 3 feet or more; extent 5 feet; wing 18–20 inches; tail 7.00; tarsus 3.00–3.50; middle toe and claw more; bill about 2.00."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 3 feet or more"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "extent 5 feet"
+  },
+  "number3-1": {
+   "same": true,
+   "words": "wing 18–20 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "North America at large. The most generally distributed and on the whole most abundant Goose of our country."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'in trees' is in italics in the print (type style, not counted).",
+   "words": "It breeds in various parts of the northern U. S., sometimes in trees, but many individuals pass farther north to nest."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The dash between 5 and 9 looks a little shorter than the range dash in '18-20' on the same page; at this size I cannot tell for certain whether it is a short range dash (as the words have) or a hyphen. Everything else agrees, including the multiplication sign and the full-stop decimals.",
+   "words": "Eggs 5–9, usually 5 or 6, ellipsoidal, smooth, pale dull greenish or whitish, about 3.50 × 2.50."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "General color brownish-gray, paler or more ashy-gray below, all the feathers with paler gray or whitish edges, those of sides of body usually darker than rest of under parts; lower belly and crissum definitely white, with a very well marked line of demarcation."
+  }
+ }
+}

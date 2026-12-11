@@ -1,0 +1,26 @@
+{
+ "bird": "Coragyps atratus",
+ "files": {
+  "sections/wikipedia/Black_vulture.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_vulture",
+   "fetched": "2026-12-07T14:42:30Z",
+   "bytes": 488624,
+   "sha256": "cc02d45840517f375bb52f89fffe10d35bcd5976d7fa181898bde3212355b6ed",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q213366.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q213366.json",
+   "fetched": "2026-12-05T02:37:20Z",
+   "bytes": 156258,
+   "sha256": "69de18062e45cdf6e864d37112640f3f1902abcf8ac8d02a9e11182cd009aae4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q213366.html": {
+   "url": "https://www.wikidata.org/wiki/Q213366",
+   "fetched": "2026-12-07T14:42:35Z",
+   "bytes": 572196,
+   "sha256": "dd3f983dcbcec24574ba221de551b0f24c46d7b1dceceebe3259140740bdfc03",
+   "licence": "CC0 1.0"
+  }
+ }
+}

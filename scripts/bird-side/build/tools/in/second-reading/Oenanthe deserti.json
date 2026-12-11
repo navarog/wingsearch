@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals with the hyphen (THE DESERT-WHEATEAR.); second line in capitals and small capitals as type style (SAXÍCOLA DESÉRTI, large S only), acute accents over the I and the E present, comma, then Rüppell. in ordinary type with the two dots over the u.",
+   "words": "THE DESERT-WHEATEAR. Saxícola desérti, Rüppell."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Although the Desert-Wheatear has a still more southern habitat than the preceding species, it has undoubtedly been obtained on three occasions in Great Britain."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The above appear to be the only notices of the occurrence of the Desert-Wheatear in Europe."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "As the name implies, this species is to be found in dry, sandy regions, such as North Africa, Egypt, Nubia, Arabia, Palestine, Persia, Afghanistan, the plains of Turkestan up to an elevation of over 12,000 feet, and the mountain ranges to the north of Kashmir."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In winter the bird occurs in North-western India, Scind, Baluchistan, Southern Persia, Somali-land and Abyssinia."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest of the Desert-Wheatear is placed in crevices of rocks, walls of wells, in burrows, or under bushes."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The hyphen in 'liver-coloured' is printed very short and thick, almost like a point at mid height; read as a worn hyphen (the hyphens in greenish-blue and Black-throated are clear). The decimal points before 75 and 5 are raised points with no figure before them, as in the words.",
+   "words": "The eggs are of a greenish-blue, paler than those of the Black-throated Wheatear, with liver-coloured spots round the larger end: measurements ·75 by ·5 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food appears to be ants and other insects; the stomach of the bird shot at Alloa contained small flies."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In its movements this species is even more restless than the Common Wheatear; and its song is said to be short and pleasing."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'tail black, almost to the base' is in italics (type style). The first i of 'conspicuous' is a damaged sort (its dot and stem look a little like an exclamation mark) but reads as i.",
+   "words": "The male in spring has the crown sandy-grey, shading into buff on the back and lower wing-coverts; secondaries, brown in the centre, with pale margins; primaries blackish, with light margins to the inner webs, very conspicuous on the underside; under wing-coverts and axillaries black tipped with white; tail-coverts white; tail black, almost to the base; under parts white, washed with buff on the breast; throat and sides of neck to the shoulders black; a whitish streak above and behind the eye."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Bill, legs and feet black; the latter small for the size of the bird."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised decimal points in 5·6 and 3·6 in print and in the words.",
+   "words": "Length 5·6 in.; wing to the tip of 3rd and longest quill 3·6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised decimal point in 5·6 in print and in the words.",
+   "words": "Length 5·6 in."
+  }
+ }
+}

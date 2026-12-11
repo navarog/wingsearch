@@ -1,0 +1,1014 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Picoides borealis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other woodpeckers dig their holes into dead trees, whose wood has gone soft with rot. Only this one carves its holes in nothing but living pines.",
+   "key_sha256": "3d29500bb1c08b701dcc69decf72a2c1961519a7589de3e72fa5a1180d008956",
+   "note": "Grounds: other woodpeckers bore 'in dead trees […]', and this bird is 'the only […]'. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 18–23 cm",
+   "key_sha256": "37a5553c39171953676eb3c4c4eb275f7043f314333c87e5836300b298725811",
+   "note": "Grounds: 'measures 18–23 cm ... in length'. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 34–41 cm",
+   "key_sha256": "93a5022e0d5d119307c08ef079ca8ba2466c7f0fb5f1e2220cd6c739c41b976e",
+   "note": "Grounds: 'spans 34–41 cm ... across the wings'. This is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 40–56 g",
+   "key_sha256": "8d2731c19a9f567d9dd01d75dc848cfc09fe4a4ccfedecfcc6b5606f27dec298",
+   "note": "Grounds: 'weighs 40–56 g'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Carving one hole is long work: it can be done in under a year, or it can take several decades. Once a hole is finished, it can stay in use for decades.",
+   "key_sha256": "b0c3b8f6a57c58faf986285d27fe42fde1d263db50a392cb0b5686b1285fbbf2",
+   "note": "Grounds: 'anywhere from under […]' and 'can remain in […]'. The figures match, but 'long work' is the line's own judgement, and the grounds do not call it long when it takes under a year.",
+   "rests_on": [
+    "wp:Behavior/p3/s4",
+    "wp:Behavior/p3/s7"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite pines are older trees, and these often have a fungus called red heart rot: it attacks the middle of the trunk and softens the wood inside.",
+   "key_sha256": "d3ede5fae6b2c35659e4e6e0b4a30740600d1a93393e08b69f36785410850c2c",
+   "note": "Grounds: 'The older pines […] ... to become soft'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "resin1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a tree whose hole is in use, the birds keep up small resin wells around the entrance, which ooze sap. The flow of resin often reaches several metres below the entrance.",
+   "key_sha256": "c2b8595aa68dd4294ca5d54b366c7bda44230e1f70619554cb7533ae58ad0fb0",
+   "note": "Grounds: 'In cavity trees […]' and 'often extends several […] hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behavior/p5/s1",
+    "wp:Behavior/p5/s3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "resin1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The resin protects the birds from rat snakes, and possibly from other predators too. It makes the bark smoother, so a snake gets less grip, and resin that sticks to the scales of a snake’s underside hampers its climbing.",
+   "key_sha256": "fed5c03e26016e3f0d532cf98643d7ca18b5c32d3177c508246fa6702345f389",
+   "note": "Grounds: 'against rat snakes […]', and 'resin adhering to […] ... reduces mobility'. The hedge 'possibly' is kept.",
+   "rests_on": [
+    "wp:Behavior/p5/s4",
+    "wp:Behavior/p5/s5",
+    "wp:Behavior/p5/s6"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black and white stripes run across its back. What marks it out most is its black cap and nape, which ring a large white patch on each cheek.",
+   "key_sha256": "6e4bd6f87387538cc38898172b12381442d28dde02c47c0f0bd113872fcd77df",
+   "note": "Grounds: 'barred with black […]' and 'most distinguishing feature […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small to middle-sized woodpecker. In size it stands between the downy and the hairy, the two woodpeckers most widespread in North America.",
+   "key_sha256": "909c0cb6a3c30fad2d143dd2132cb89a59dc3f4e46cbe216d3debb1fac8e228a",
+   "note": "Grounds: 'small- to mid […])'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s notes that on a high tree it looks as if it were entirely black.",
+   "key_sha256": "a5fb7349f3af93a1ac49622e8b6966831688cdcc75eb72ff2ec306d8e546f6a2",
+   "note": "\"When on a high tree, it looks as if entirely black.\" The source is Audubon's book of 1840–44, so \"a book of the 1840s\" is right.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the pine savanna, a kind of country that depends on fire.",
+   "key_sha256": "a97037f53a1e162e5ac08c1548801ebf2fd6e32130f01f6327f2299418f123b8",
+   "note": "\"makes its home […]\" is plainly restated.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often it prefers longleaf pines; other southern pines will do as well.",
+   "key_sha256": "27d6f90c41a073ee160ae5eae6c79b8ce7cb4abbeea3bf28bbe3aa3bbeb7717c",
+   "note": "\"Longleaf pines ... are most commonly […]\" matches the line, and the hedge is kept as \"most often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s says that pine barrens suit it best.",
+   "key_sha256": "c6c7ce333f14496042947ad0514f5d0654a04337e7b1dfdff18582fad3ee40ce",
+   "note": "\"Pine-barrens suit it best\" comes from Audubon's book of 1840–44.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly it eats spiders, cockroaches, caterpillars, ants, beetles and insects that bore into wood. Occasionally it takes berries and fruit.",
+   "key_sha256": "d4e64fd28fa8dabe60a959c18ad6d9b019af8f9eb30aa1516575bec3eb8a6760",
+   "note": "\"feeds primarily on […]\" gives the same list, with \"primarily\" as \"mainly\" and \"occasionally\" kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By far the most of its searching for food is done on pines, and it strongly prefers large trees. Occasionally it searches hardwoods too, and it will even go after corn earworms in a cornfield.",
+   "key_sha256": "aeba0b5c49f30f7c780509e98810f505ad45dd96dac50160b35d871c4fbd3bd8",
+   "note": "\"The vast majority […]\" is faithfully restated, with the hedges kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of the 1840s repeatedly watched it on the ground in the pine barrens of Florida, searching for grain and fruits that had fallen from the trees. At such times, he writes, it is always silent.",
+   "key_sha256": "9b57062d2dae14964477732aa53bad0053156205f412cc2a2b2df63b655a5364",
+   "note": "\"come to the ground to search for those which have fallen from the trees ... I repeatedly observed so occupied in the Pine Barrens of the Floridas. On such occasions it is always silent.\" Here \"those\" refers to grain and fruits, and \"the Floridas\" is the older name for Florida.",
+   "rests_on": [
+    "food7"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "dee4266dd16d91d17716917cf65f366c6f69cd7b8fc6e9b740e2cfc9df27a4fd",
+   "note": "\"lays three to […]\" gives 3–4.",
+   "rests_on": [
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–13 days",
+   "key_sha256": "5a792e975e53e80b0439cf59bc71af0c7a932ae78b6e1c6448e5d28999e76863",
+   "note": "\"incubate the small […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest hole: about 26–29 days",
+   "key_sha256": "005828609b621aaca523f72f18fa3dc921965d16944c4fd3321c0eba77a14981",
+   "note": "\"remain in the […]\" gives the same span, with \"about\" kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "dig1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carving a hole: usually 1–3 years",
+   "key_sha256": "a70b392a9b05028e3aebc79b5d9f4e7cdb8fe2e17dfb607372ae1ba25295d245",
+   "note": "\"Cavities are generally […]\": \"usually\" keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "dig2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a longleaf pine, on average: 4.4 years",
+   "key_sha256": "1ff6856885c4f78cc0c20c926c25085c746d4e2fb699548e56f893cd38b38e2b",
+   "note": "\"takes an average […]\" in longleaf pine: the line gives the same figure, thing and hedge.",
+   "rests_on": [
+    "wp:Behavior/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hole carved into a live pine, and the longleaf pine is the favourite. The nesting season is April to June.",
+   "key_sha256": "611339ed63fe18483f2a3a26a56403dfddd6102141ca987f71c04ef3abd7e6af",
+   "note": "\"excavate cavities in […]\" and \"The nesting season […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s2",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of the 1840s the nest is not seldom bored in a decayed stump about thirty feet high: the wreck of a pine that a hurricane destroyed.",
+   "key_sha256": "adf26f0975f01aaa11bb0116ef27110d8eea4c790fb833666f58744bf3a4c189",
+   "note": "Audubon, vol. 4, 1840–44: \"not unfrequently bored in a decayed stump about thirty feet high, the wreck of a noble pine, destroyed by... a hurricane\". \"Not seldom\" and \"about\" keep the hedges, and \"1840s\" fits the dates.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are small and white. The female of the breeding pair lays them in the hole where her mate roosts; then members of the group sit on them.",
+   "key_sha256": "10fb95608a43050d01d0d1f3519fe281ec8006d31f3b271ec02a710587003f4b",
+   "note": "\"The breeding female lays... in the breeding […]\" and \"Group members incubate […]\" carry the line.",
+   "rests_on": [
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s calls the eggs smooth and pure white. The young, it says, crawl out of their holes and wait on the branches around for the food their parents bring.",
+   "key_sha256": "bad5772e66d4e2adb35c18957a947560a68aa87c8434c75fcffb087eb9f6229a",
+   "note": "Audubon 1840–44: \"smooth and pure white\" and \"crawl out of their holes, and on the branches around wait for the food brought by their parents\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds that have fledged often stay on with their parents. That makes groups: more typically of three or four members, though there can be as many as nine, or more.",
+   "key_sha256": "f59fb39bec852fb5eb3a362cf9f7d9ec97492b717f10d5b2a05aff379942c98a",
+   "note": "\"the young often […]\": the line keeps \"often\", the span and \"or more\".",
+   "rests_on": [
+    "wp:Behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In each group only one pair breeds, and normally it raises just one brood a year. The other birds of the group are known as helpers. Usually they are males of the previous breeding season. They help to sit on the eggs and to bring up the young.",
+   "key_sha256": "7167b5138977cf1884e26c5cf1ff464ebf92044296f24de01c0ef9c532f802fd",
+   "note": "\"only one pair […]\" and \"helpers, usually males […]\" carry the line with its hedges.",
+   "rests_on": [
+    "wp:Behavior/p2/s7",
+    "wp:Behavior/p2/s8"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every member of the family needs a hole to roost in. The top male usually has the best one. Young birds are left with poorer holes or with none, and then have to spend the night outside on a branch.",
+   "key_sha256": "67cf088417d0305bbd709c69dfa127ed3c4ee1067141c85eca84faad8b7d06cc",
+   "note": "\"each family member […]\" and \"Juveniles are left […]\" carry the line.",
+   "rests_on": [
+    "wp:Conservation/p5/s5",
+    "wp:Conservation/p5/s3",
+    "wp:Conservation/p5/s4"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s has it gliding up and sideways along trunks and branches, on the lower side of a branch as well as the upper. At every move it gives a short, shrill and clear note, which can be heard a considerable way off.",
+   "key_sha256": "ac8e1ca1013bf4d588991958648b18ded787fd03a138e0df979b80861755ff5f",
+   "note": "Audubon 1840–44: \"glides upwards and sidewise along the trunks and branches, on the lower as well as the upper side\" and \"at every motion emitting a short, shrill and clear note, which can be heard at a considerable distance\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida, Georgia and South Carolina are each filled whole for a book of the 1840s, which speaks of their pine barrens. Texas is filled whole, though the sentence of Wikipedia’s names only its east. The book’s “from Texas to New Jersey” and “as far as Tennessee” tell how far the bird was found, and fill nothing.",
+   "key_sha256": "364c0a0e1c1818f3d1ed4495d5981ae81c5c2fcb5e9a338e9d549e4f58afc8a8",
+   "note": "The book (vol. 4, 1840–44) says the bird is \"nowhere more numerous than in those [pine-barrens] of the Floridas, Georgia, and South Carolina\", and the legend fills those three for it. Texas rests on Wikipedia's \"eastern Texas\", and the map lists \"from Texas to New Jersey\" and \"as far as Tennessee\" as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "food1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the south-east of the United States and nowhere else. Today its groups are found between Florida and Virginia, and westwards as far as eastern Texas and the south-east of Oklahoma.",
+   "key_sha256": "c941fac6f034f6fbd87622872690c2e32d8106d0165b8a771dea8315140880ed",
+   "note": "\"endemic to the […]\" carries \"nowhere else\". \"from Florida to […]\" carries the present range.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Historically its range was wider. It took in Maryland and New Jersey, and reached inland to Tennessee, Missouri and Kentucky. In all five of those states the bird has since died out.",
+   "key_sha256": "614903dea5a4cff594662026a9aa990be2ab5ceabfac2b81aabe4c7cf89b57e1",
+   "note": "The historical range is \"to New Jersey […]\", and the bird is \"extirpated in Kentucky […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate.",
+   "key_sha256": "f6658158d20a86ce4df65e45a582403023c4e610833c78f198590c107bdf61bd",
+   "note": "The grounds call it a \"nonmigratory\" species.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States, the Fish and Wildlife Service lists it as Threatened. The law behind that listing is the Endangered Species Act, which dates from 1973.",
+   "key_sha256": "4161e6c0e2493f335cf05053a13c4ee2b78f25c186b1eedc8d8933bcab75efa4",
+   "note": "The grounds say \"Threatened by the […]\" and \"a threatened species […]\". Tying the two listings together is a close reading of these sentences.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "birds",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Birds alive today, an estimate: 12,500 birds",
+   "key_sha256": "05bb0e840c27a961245771773e3b4f0ad2b6e89f7aab0f9b5a030c8880612ebd",
+   "note": "The source has \"estimated that there […] ..., or 12,500 birds\". The line keeps \"estimate\" but drops \"about\", which can be read to cover the 12,500 too.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Left of the original population: about 1%",
+   "key_sha256": "f025f131347ffcf8ec99c66cc892cfcc794db65d1df1a1613f4c2f8d60c48485",
+   "note": "The source says \"representing about one […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When pines it could live in are taken away, its habitat breaks into pieces, and the bird suffers. Where a bigger cluster of birds is split up, the young find it hard to get mates.",
+   "key_sha256": "b998271e53e1c7473bc08bc72afb835bbb810de0dfdaa9d0fa9d8a87f3cc023e",
+   "note": "The source has \"suffers from habitat […]\" and \"When a larger […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To raise its numbers, wildlife managers in states such as Alabama, Georgia, Louisiana and Texas make holes for it in longleaf pines. In the newest and most respected way, a hole is cut into the tree and a man-made wooden box that resists rot is set in, with a PVC pipe so small that only this woodpecker fits through.",
+   "key_sha256": "0e5ced4d50f2d35585e579b1400fda068a96eae522e9b909eedeb612715a385e",
+   "note": "The source has \"states such as […]\" and \"The most respected […]\".",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such boxes are known as inserts and can last for up to 10 years. Birds have been seen roosting in one as early as the very night it was put in.",
+   "key_sha256": "6814365f0c49194f747e379ff269c47bf6462cc61ff42ba8ff352ec4dfd1ed81",
+   "note": "The source has \"also known as […]\".",
+   "rests_on": [
+    "wp:Conservation/p4/s4",
+    "wp:Conservation/p5/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least 27 kinds of animals with backbones use its holes after it, among them eastern bluebirds, evening bats, gray treefrogs and broad-headed skinks. Ants, moths, bees and wasps move in too.",
+   "key_sha256": "9d2a9eee8a2fba300d1ea55585a376cda99c29d12e8c25c94e4f193d843bc76e",
+   "note": "The grounds say \"at least 27 […] eastern bluebirds, evening bat, broad-headed skinks and gray treefrogs, and list wasps, bees, moths […] as invertebrates. The line keeps \"at least\" and separates the invertebrates correctly.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s tells of one bird that got out onto the floor of an unfinished room. It hopped to the wall and went up the bare bricks as if they were the bark of a favourite tree, peeping into the gaps and seizing the spiders and other insects that lurked there.",
+   "key_sha256": "6d4c1438342cfe55677f13ad7cab4b96560b3522d8f453cbff58eeef9ac23c79",
+   "note": "The grounds say \"leaped upon the floor… hopped to the wall, and ascended as if it had been on the bark of one of its favourite trees… The room being unfinished, the bricks were bare… peeped into the interstices, and seized the spiders and other insects\". The book is dated 1840–44, so \"of the 1840s\" fits.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snakes are among its main predators, and yet they also help it in a roundabout way: they prey on flying squirrels, which are main predators of the woodpecker too.",
+   "key_sha256": "20d55a2d6a973fdadac68bcb7c2f3fbdec84b7d6a18fe10d5d8c8989b69ad9b9",
+   "note": "The grounds say \"primary predators… are snakes and […]\" and that snakes \"indirectly benefit the […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Behavior/p7/s1",
+    "wp:Behavior/p7/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name comes from the male’s cockade: a small streak of red on either side of his black cap. It can rarely be seen, except perhaps in the breeding season and when a territory is being defended.",
+   "key_sha256": "f46a1c00e5a82feb911efcd7f4b6b16148e6730684c90feb6a3a4235f1e0e217",
+   "note": "The grounds say \"Rarely visible, except […]\". The line keeps both \"rarely\" and \"perhaps\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s says that generally, even on a bird seen close at hand, the red line over the eye is covered by the feathers next to it; at least it was so on the two birds its writer tells of.",
+   "key_sha256": "bec46c88adc975b47801efe24c4d597dcc578930ff8a01e1f7333f593d134a95",
+   "note": "The grounds say \"Generally too, even when seen close at hand, the red line over the eye is covered by the adjacent feathers; at least this was the case with the two individuals mentioned above\". The source is a book dated 1840–44.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "9776018ff0ca9b576cd38bd6d3624cc0a0175959862e85513b34aab6663481ff",
+   "note": "The words \"ants\", \"beetles\" and \"caterpillars\" all come from the Wikipedia diet sentence. The picture under \"beetles\" is described as an Egyptian scarab and judged a \"stand-in\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second figure is for longleaf pines alone; the first names no kind of tree.",
+   "key_sha256": "6055b24c9013d2bb22f7fd3468fdba2e11c2e3a5a276421da0cfd2246e8db219",
+   "note": "\"Cavities are generally […]\" names no tree. \"Cavity excavation in […]\" is for longleaf pine.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Behavior/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Texas to New Jersey, and inland as far as Tennessee”, and the map does not draw it: the two ends of a stretch (“from … to …”) and a limit (“as far as”): the words tell how far the bird was found, and fill nothing.",
+   "key_sha256": "3a4142bf244d1716997c84b979cea66fede4e6287900a58f0143e400d24849b4",
+   "note": "The book's words are \"is found abundantly from Texas to New Jersey, and inland as far as Tennessee\". These are the ends of a stretch and a limit, and the map lists them as named but not drawn.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Texas to New Jersey, along the Atlantic districts. Common. In the interior to Lower Mississippi”, and the map does not draw it: the two ends of a stretch once more, a coast that the book does not name by a land, and a limit in the interior (“to”).",
+   "key_sha256": "d684db031b806dfeab209a4d85252a2b8e5878975277d084d4f40703a4691e9f",
+   "note": "The book's words are \"From Texas to New Jersey, along the Atlantic districts… In the interior to Lower Mississippi\". These are the ends of a stretch, a coast not named by a land, and a limit, and the map lists them as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida, Georgia and South Carolina are filled from a book of the 1840s; Texas, Louisiana and Alabama for sentences of Wikipedia’s. Of the United States only these six states are filled. Virginia and Oklahoma, which the first line below names as ends of today’s range, are left plain: Virginia would stand apart from the other fills, and of Oklahoma the sentence names just the south-east.",
+   "key_sha256": "bba83f449a7397cee9a3de8e1503581311488696aa87e9dc3d95d3a3ab9e48dd",
+   "note": "The map lists \"Lives: Florida, Georgia, South Carolina, Texas, Louisiana, Alabama\". The first three come from the book (\"nowhere more numerous than in those of the Floridas, Georgia, and South Carolina\") and the other three from Wikipedia sentences. The range sentence names \"from Florida to […] neither state is filled, as the note says.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Conservation/p4/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “nowhere more numerous than in those of the Floridas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "738ea4f9bf037d75b2b9d6606ee46f97c0c2b2611adf20705de36b70ff814c37",
+   "note": "The book's words 'nowhere more numerous than in those of the Floridas … at any time of the year' say the bird is found there, and 'the Floridas' is an older name covering Florida. That name once meant more than today's state, which is no fault under the rule.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Georgia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e9e8f5c40d93e32632ac777e0b862c1b16f1401302158a5fdf9fb6f13a8021b",
+   "note": "The book says the bird is 'nowhere more numerous than in those of … Georgia', so it is found there. Georgia here is the US state, given among Texas, New Jersey and South Carolina.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South Carolina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d949acc4355f8a3edd1cb09821119dd12eeb4e3e67e8f420bb553c1dfdd5fd7",
+   "note": "The book says the bird is 'nowhere more numerous than in those of … South Carolina', so it is found there.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "426c5d99dec150e321921d378ecb0e55236147095fed3473dc8574a27ede047c",
+   "note": "The sentence places the groups 'from Florida to […]', so they live in eastern Texas. Under the page's clause, that part fills Texas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Louisiana” and “Alabama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Louisiana, Alabama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2bb1e703f55d3515939d55a2400d9a9b1fb84b5a5e3c0d8de5abcf5356b4258d",
+   "note": "The sentence says only that 'states such as […]'. It speaks of management work and does not say the bird lives in Louisiana or Alabama.",
+   "rests_on": [
+    "wp:Conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8bb271407d1508ab36ebf6051abff83891864ad16de610cbaeca269deafd1497",
+   "note": "The sentence names only the 'Endangered Species […]', a national law. It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "dd3b375b1c1e7af05d38645111bd5ca8ef28b57ceff9401e76fbd5a21f48f7d8",
+   "note": "'Locally extinct (extirpated […] …' speaks of local losses and is not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The woodpecker that carves its home into living pines",
+   "key_sha256": "ac070feab676cb40893a515318329c1cd47a8c41a61be8e6b55db245dbd9beae",
+   "note": "The grounds say 'the only one […]', and the cavities are the ones the birds use. The title claims no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Behavior/p3/s4",
+    "wp:Behavior/p3/s7",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Behavior/p5/s1",
+    "wp:Behavior/p5/s3",
+    "wp:Behavior/p5/s4",
+    "wp:Behavior/p5/s5",
+    "wp:Behavior/p5/s6"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight, by Wikidata",
+   "key_sha256": "e3ebcac019370cdaefa11a72dec82e1890d783d244c45b5054edc17dcdd3d202",
+   "note": "Wikidata gives 'mass: 47 gram' with the role 'adult weight', which the row's name matches.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e114431377d9fd2004c90a4a1eba816ed9885a4588c327a225d5b3f64c84b769",
+   "note": "Under the title stand the bird's weight ('40–56 g', '47 g'), its size relative to the downy and […], and its markings (barred back, black cap and nape, white cheek patches, looking black on a high tree). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says:",
+   "key_sha256": "0e6614ad8bb4c95d4e9aa3bd7f29ec60a03f10b0b0a7299889c3da81488be0f0",
+   "note": "The ground is Audubon's The Birds of America, vol. 4, dated 1840–44, so \"An 1840s book\" names the right kind of source and decade. The quoted words \"usually four, although I have found as many as six\" stand in that passage.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces exactly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once there were over 1 million.",
+   "key_sha256": "99d45ed0686a0b73ca34fffc9cfa4413e5cf2cdde819129088afca2bbb73c43f",
+   "note": "The sentence says the original population was \"over 1 million […]\", and \"Once there were over 1 million\" says no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Carving one hole can take under a year, or it can take several decades. Once a hole is finished, it can stay in use for decades.",
+   "key_sha256": "7ade6aa360d2f2d7395d8467d3b10a95994473eb1cae9dc511db8565d875b316",
+   "note": "The line matches \"anywhere from under […]\" and \"can remain in […]\".",
+   "rests_on": [
+    "wp:Behavior/p3/s4",
+    "wp:Behavior/p3/s7"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of the 1840s has it gliding up and sideways along trunks and branches. At every move it gives a short, shrill and clear note, which can be heard a considerable way off.",
+   "key_sha256": "9f00acf179e96f3535bce60f92dc43341491d97b23b9b786bd30ff9983172356",
+   "note": "The line follows \"glides upwards and sidewise along the trunks and branches\" and \"at every motion emitting a short, shrill and clear note, which can be heard at a considerable distance\". The work is Audubon's Birds of America, vol. 4, 1840–44, so \"a book of the 1840s\" is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida, Georgia and South Carolina are each filled whole, though the book speaks of their pine barrens. Its “from Texas to New Jersey” and “as far as Tennessee” tell how far the bird was found, and fill nothing.",
+   "key_sha256": "6a77176c138d1546769ae8335d97393d48ac2e306ae18c0a76d17d8cbba7d4cb",
+   "note": "The map fills Florida (\"the Floridas\"), Georgia and South Carolina, where the book says it is \"nowhere more numerous\" in their pine-barrens. \"From Texas to New Jersey\" and \"as far as Tennessee\" are listed as named, not drawn, which matches the map's own words.",
+   "rests_on": [
+    "food1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A book of the 1840s calls it resident, and common from Texas to New Jersey.",
+   "key_sha256": "3cb7e68cfe3a6243f7f87a66429b9a0608509e9ada70863f5c65162caabbde8b",
+   "note": "The book says \"From Texas to New Jersey, along the Atlantic districts. Common.\" The line drops \"along the Atlantic districts\", so it can be read as common across the whole span, inland too.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of the 1840s: the three states where it found the bird most numerous. Virginia, Texas and Oklahoma, which the first line below names as the ends of today’s range, are left plain; each would stand apart from the three filled states.",
+   "key_sha256": "c8b546adf795658698d887d368b2bf52fb43dc861a626c4646fb6b057418c298",
+   "note": "\"Nowhere more numerous than in those of the Floridas, Georgia, and South Carolina\" carries \"most numerous\". The range line names Virginia, eastern Texas and south-east Oklahoma as today's ends, and the map leaves them unfilled. That none of them borders a filled state is the map's own geography, which the grounds do not state.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The woodpecker that carves its home into living pines",
+   "key_sha256": "595ea1b1d9babd9f58828686d2e141fe3f436c372ddbd40c50241c48ad9bb642",
+   "note": "The title rests on \"the only one […]\"; the cavity is the bird's home in the content below.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Behavior/p3/s4",
+    "wp:Behavior/p3/s7",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Behavior/p5/s1",
+    "wp:Behavior/p5/s3",
+    "wp:Behavior/p5/s4",
+    "wp:Behavior/p5/s5",
+    "wp:Behavior/p5/s6"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "By today’s estimate: about 5,000 groups, or 12,500 birds. Once the number was above 1 million.",
+   "key_sha256": "968a92ed54d3e2ab69b2b11d6f2aa34db73be4f865f582a96cd81f5bc0d4b5b9",
+   "note": "\"It is estimated […] ..., or 12,500 birds\" and \"over 1 million […]\" carry the line, and the hedge \"estimated\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of the 1840s calls it resident, and common from Texas to New Jersey along the Atlantic districts.",
+   "key_sha256": "4fd6d77f801efbd93b4ac325e431e1c4cbc7577d6f253f39e9383e51378dda74",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, says \"From Texas to New Jersey, along the Atlantic districts. Common. … Resident.\" The line keeps both words and their place; leaving out the interior range to the Lower Mississippi is an omission, not a fault. \"Resident\" stands at the end of the entry and most plainly covers the whole range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "It looks for its food on pines by far the most, and it strongly prefers large trees. Occasionally it searches hardwoods too, and it will even go after corn earworms in a cornfield.",
+   "key_sha256": "ca621d75c8d8f1c503b1fce0036bec2c76ae4f1e2a07cd1d19d7a17990e75427",
+   "note": "The grounds say \"will occasionally forage […]\", so 'occasionally' covers both. The line puts 'Occasionally' only on the hardwoods and then says \"it will even go after corn earworms\" with no hedge, which can read as more than an occasional habit.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides borealis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "It looks for its food on pines by far the most, and it strongly prefers large trees. Occasionally it also searches hardwoods, or even goes after corn earworms in cornfields.",
+   "key_sha256": "d454f140525f3c58d457d149ac645e2bb3b659c8ccd4c5c1d9f4f70695383016",
+   "note": "\"Vast majority of […]\" carries the first sentence. In the source, \"will occasionally forage […]\" puts the 'occasionally' over both, as the line does.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  }
+ ]
+}

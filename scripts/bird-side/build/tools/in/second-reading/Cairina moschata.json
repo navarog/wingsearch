@@ -1,0 +1,27 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "343. CAIRINA MOSCHATA (Linn.). (MUSCOVY DUCK.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print divides 'wing-' / 'coverts' at a line end, so the picture alone cannot show whether the hyphen belongs to the word; the words have 'wing-coverts'. The t of 'tail' in 'tertials and tail' is a damaged sort but reads as t. The points in 29·0, 15·0 and 7·5 are raised in the print, as in the words.",
+   "words": "Description.—Whole head and neck and body beneath brownish black; belly closely banded with narrow white lines; back greenish purple, with the feathers edged with black; scapulars and elongated tertials and tail bright shining green; secondaries edged with metallic blue; primaries black; upper and under wing-coverts and axillary plumes white; flanks slightly tinged with green; bill with caruncles red; feet black: whole length 29·0 inches, wing 15·0, tail 7·5."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 29·0, as in the words.",
+   "words": "length 29·0 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Central and South America."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Everyone is familiar with this species in its domestic state, called in the Argentine country Pato creollo (Creole Duck); but the wild bird, called Pato real, is little known, although a few stragglers are seen as far south as Buenos Ayres, where I have met with eight or nine examples."
+  }
+ }
+}

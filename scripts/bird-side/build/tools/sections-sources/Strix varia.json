@@ -1,0 +1,26 @@
+{
+ "bird": "Strix varia",
+ "files": {
+  "sections/wikipedia/Barred_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Barred_owl",
+   "fetched": "2026-12-07T12:50:21Z",
+   "bytes": 1273325,
+   "sha256": "03432e3360572f23f730be22c358898bdf582bb52e52b769af7f0da00fbe0526",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q630457.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q630457.json",
+   "fetched": "2026-12-05T02:36:44Z",
+   "bytes": 134515,
+   "sha256": "1e502dbd28f7be24133cc548b79ac7ae49e987eac2088cc128390b461739d1c3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q630457.html": {
+   "url": "https://www.wikidata.org/wiki/Q630457",
+   "fetched": "2026-12-07T12:50:48Z",
+   "bytes": 506448,
+   "sha256": "8291ca92fee83f7db090659acb864605ff1cd9d9938cf6c5fb57750382917778",
+   "licence": "CC0 1.0"
+  }
+ }
+}

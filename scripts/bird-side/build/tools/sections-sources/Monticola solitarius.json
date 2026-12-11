@@ -1,0 +1,26 @@
+{
+ "bird": "Monticola solitarius",
+ "files": {
+  "sections/wikipedia/Blue_rock_thrush.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue_rock_thrush",
+   "fetched": "2026-12-08T00:07:23Z",
+   "bytes": 240331,
+   "sha256": "255aed1b250dcec1c7374a4b2c22134d8cffc2a7947157e76b8c6cc11782f9d4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q152144.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q152144.json",
+   "fetched": "2026-12-05T05:22:40Z",
+   "bytes": 197782,
+   "sha256": "95304fe9a159863038e7d297527806deb82632156fdef6edad9bee2bf6331a4f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q152144.html": {
+   "url": "https://www.wikidata.org/wiki/Q152144",
+   "fetched": "2026-12-08T00:07:33Z",
+   "bytes": 697890,
+   "sha256": "824c0ce86565afd50487c8236803961d093d2e609c890d397bab5dca51fa84a8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

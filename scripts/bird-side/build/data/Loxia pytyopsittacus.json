@@ -1,0 +1,957 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Loxia pytyopsittacus",
+ "common": "Parrot Crossbill",
+ "card": {
+  "id": 185,
+  "common": "Parrot Crossbill",
+  "set": "european",
+  "points": 6.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The parrot crossbill is one of only five bird species in the world with a crossed bill.",
+  "power": "Remove any 1 [die] from the birdfeeder, then gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     0
+    ],
+    [
+     189,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "LOXIA PITYOPSITTACUS, Beeast. Parrot Crossbill.",
+     "text": "LOXIA PITYOPSITTACUS, Bechst. Parrot Crossbill.",
+     "differences": [
+      {
+       "text_layer": "Beeast.",
+       "scan": "Bechst."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Parrot Crossbill”, Loxia pityopsittacus: the card’s bird under the book’s English name; the book spells the species word “pityopsittacus” where the card has “pytyopsittacus”",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     10
+    ],
+    [
+     189,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "So far from an error, a defect of nature, and a useless deformity, as stated by Buffon, a more perfect instrument than the bill of this bird for extracting the seeds from between the scales of the fircones can scarcely be conceived, just as the bill of the Bullfinch is fitted for shelling the embryo flowers and buds of trees.",
+     "text": "So far from an error, a defect of nature, and a useless deformity, as stated by Buffon, a more perfect instrument than the bill of this bird for extracting the seeds from between the scales of the fir-cones can scarcely be conceived, just as the bill of the Bullfinch is fitted for shelling the embryo flowers and buds of trees.",
+     "differences": [
+      {
+       "text_layer": "fircones",
+       "scan": "fir-cones"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     15
+    ],
+    [
+     189,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "The home of the Parrot Crossbill is among the cones which hang on the trees of the interminable forests it mhabits—such forests as formerly existed in Scotland, but which are now only to be found in Norway, Sweden, Russia, and Siberia.",
+     "text": "The home of the Parrot Crossbill is among the cones which hang on the trees of the interminable forests it inhabits—such forests as formerly existed in Scotland, but which are now only to be found in Norway, Sweden, Russia, and Siberia.",
+     "differences": [
+      {
+       "text_layer": "it mhabits",
+       "scan": "it inhabits"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     5
+    ],
+    [
+     190,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "Independently of its larger size, its much thicker, shorter, and deeper bill, it never, in my Opinion, assumes so deep a red colouring as LZ. curvirostra.",
+     "text": "Independently of its larger size, its much thicker, shorter, and deeper bill, it never, in my opinion, assumes so deep a red colouring as L. curvirostra.",
+     "differences": [
+      {
+       "text_layer": "my Opinion",
+       "scan": "my opinion"
+      },
+      {
+       "text_layer": "LZ. curvirostra",
+       "scan": "L. curvirostra"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     12
+    ],
+    [
+     190,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "In the British Islands the Parrot Crossbill has never been known to breed; and its occurrence among us is so unfrequent and uncertain that it may be regarded, not only as one of our rarest birds, but as one which we cannot look for with the certainty of finding it.",
+     "text": "In the British Islands the Parrot Crossbill has never been known to breed; and its occurrence among us is so unfrequent and uncertain that it may be regarded, not only as one of our rarest birds, but as one which we cannot look for with the certainty of finding it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     17
+    ],
+    [
+     190,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "Pennant first brought the bird under the notice of English ornithologists, two specimens having been sent to him from Shropshire about 1776; since that time, I believe, it has only been found once in Ireland and twice in Scotland: on the other hand, many instances of its. occurrence in England are on record; and perhaps greater numbers have been obtained within fifty miles of the metropolis than elsewhere.",
+     "text": "Pennant first brought the bird under the notice of English ornithologists, two specimens having been sent to him from Shropshire about 1776; since that time, I believe, it has only been found once in Ireland and twice in Scotland: on the other hand, many instances of its occurrence in England are on record; and perhaps greater numbers have been obtained within fifty miles of the metropolis than elsewhere.",
+     "differences": [
+      {
+       "text_layer": "its. occurrence",
+       "scan": "its occurrence"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     21
+    ],
+    [
+     190,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "Dr. Bree states that three specimens, obtained near Colchester, were brought to him in the flesh, on the 21st of February 1862; and Mr. Bond has received recently killed specimens within the last year or two.",
+     "text": "Dr. Bree states that three specimens, obtained near Colchester, were brought to him in the flesh, on the 21st of February 1862; and Mr. Bond has received recently killed specimens within the last year or two.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     23
+    ],
+    [
+     190,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Alfred Newton has recorded, in the ‘ Zoologist.’ for 1851, the occurrence of a specimen of this bird near Riddlesworth Hall, in Norfolk, several years previously. He also mentions that he had obtained another, shot at Saxham, in Suffolk, in November 1850. From him I further learn that during the past winter (1863-64) several have been killed near Brandon, on the borders of these two counties, a couple of which, both males, are in the possession of KE. C. Newcome, Esq.",
+     "text": "Mr. Alfred Newton has recorded, in the ‘Zoologist’ for 1851, the occurrence of a specimen of this bird near Riddlesworth Hall, in Norfolk, several years previously. He also mentions that he had obtained another, shot at Saxham, in Suffolk, in November 1850. From him I further learn that during the past winter (1863–64) several have been killed near Brandon, on the borders of these two counties, a couple of which, both males, are in the possession of E. C. Newcome, Esq.",
+     "differences": [
+      {
+       "text_layer": "‘ Zoologist.’ for",
+       "scan": "‘Zoologist’ for"
+      },
+      {
+       "text_layer": "1863-64",
+       "scan": "1863–64"
+      },
+      {
+       "text_layer": "of KE. C.",
+       "scan": "of E. C."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     28
+    ],
+    [
+     190,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "On the Continent, as in England, this species is far from being abundant. The countries in which it is most frequently found are Germany, Russia, Sweden, and Norway.",
+     "text": "On the Continent, as in England, this species is far from being abundant. The countries in which it is most frequently found are Germany, Russia, Sweden, and Norway.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     29
+    ],
+    [
+     190,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "Its extreme northern range does not seem to be known with accuracy; but Mr. A. Newton tells me he has received a single nest from",
+     "text": "Its extreme northern range does not seem to be known with accuracy; but Mr. A. Newton tells me he has received a single nest from",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range13",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     31
+    ],
+    [
+     190,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "on the Kemi River, in Lapland, about lat. 68°.",
+     "text": "on the Kemi River, in Lapland, about lat. 68°.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     31
+    ],
+    [
+     190,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "It has also been taken in Holland, Belgium, and France; but in those countries, as in Britain, it must be regarded as an accidental visitor.",
+     "text": "It has also been taken in Holland, Belgium, and France; but in those countries, as in Britain, it must be regarded as an accidental visitor.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     42
+    ],
+    [
+     190,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "They are greenish ashcolour, stained with spots of a pinkish hue, amidst which are a few others of dark umber-brown.",
+     "text": "They are greenish ash-colour, stained with spots of a pinkish hue, amidst which are a few others of dark umber-brown.",
+     "differences": [
+      {
+       "text_layer": "ashcolour",
+       "scan": "ash-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     49
+    ],
+    [
+     190,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "When they are able to leave the nest and sit upon a branch, the mandibles are just beginning to cross, and are of a purplish flesh-colour; the feathers of both the upper and under surface are striated with brown down the centre, and have greyish margins, except those of the breast, back, and ramp, which are washed with yellow; the incipient primaries are dark brown, slightly margined with tawny.",
+     "text": "When they are able to leave the nest and sit upon a branch, the mandibles are just beginning to cross, and are of a purplish flesh-colour; the feathers of both the upper and under surface are striated with brown down the centre, and have greyish margins, except those of the breast, back, and rump, which are washed with yellow; the incipient primaries are dark brown, slightly margined with tawny.",
+     "differences": [
+      {
+       "text_layer": "and ramp,",
+       "scan": "and rump,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 190,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     190,
+     56
+    ],
+    [
+     190,
+     58
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "unnumbered page",
+     "text_layer": "It will have been understood from the description of the changes of plumage given above, that the female is dressed in grey and dull yellow, while the male is more or less orange-red, according to age and circumstances.",
+     "text": "It will have been understood from the description of the changes of plumage given above, that the female is dressed in grey and dull yellow, while the male is more or less orange-red, according to age and circumstances.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n189/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food2",
+     "habitat2",
+     "size1",
+     "range11",
+     "range12",
+     "range7",
+     "range8",
+     "range9",
+     "nest3",
+     "range13",
+     "range10",
+     "nest10",
+     "nest9",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 189,
+   "parts": [
+    "Deutsch., vol. ii. p. 106."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 189,
+   "parts": [
+    "Crucirostra pinetorum, Meyer, Vog."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 189,
+   "parts": [
+    [
+     "Had there been",
+     "no Eucalypti."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 189,
+   "parts": [
+    [
+     "It is true the",
+     "also found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 189,
+   "parts": [
+    [
+     "In countries south",
+     "thrive there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 189,
+   "parts": [
+    [
+     "Crossbills are wandering",
+     "Lowa curvirostra."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 189,
+   "parts": [
+    [
+     "Mr. Wheelwright, who",
+     "vce versa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 189,
+   "parts": [
+    [
+     "If this be really",
+     "following reasons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 189,
+   "parts": [
+    [
+     "When Crossbills are",
+     "in company."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 189,
+   "parts": [
+    [
+     "Further, if the",
+     "countries also?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 189,
+   "parts": [
+    [
+     "In America the",
+     "the two."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 189,
+   "parts": [
+    [
+     "If all these",
+     "America respec-"
+    ],
+    {
+     "leaf": 190,
+     "p": "tively?",
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 190,
+   "parts": [
+    [
+     "In this example,",
+     "LZ. mexicana."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 190,
+   "parts": [
+    [
+     "If the forests",
+     "met with."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 190,
+   "parts": [
+    [
+     "With respect to",
+     "wide apart."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 190,
+   "parts": [
+    [
+     "The Parrot Crossbill",
+     "Common one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 190,
+   "parts": [
+    [
+     "By the middle",
+     "feather or two."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 190,
+   "parts": [
+    [
+     "The eggs of the",
+     "bolder character."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 190,
+   "parts": [
+    [
+     "Their full number",
+     "a nest.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 190,
+   "parts": [
+    [
+     "Those who may",
+     "and circumstances."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food2",
+  "habitat2",
+  "size1",
+  "range11",
+  "range12",
+  "range7",
+  "range8",
+  "range9",
+  "nest3",
+  "range13",
+  "range10",
+  "nest10",
+  "nest9",
+  "size2"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Aegotheles cristatus",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, head to the right: long hind leg bent up in a high angle, folded wings along the back, long feelers swept back, eye, short front legs; drawn in loose angular strokes (could also be: a cricket or locust (same sort of jumping insect); grasshopper is likelier. At a very small size the broken strokes could be hard to read as an animal at all)",
+   "verdict": "fits",
+   "note": "The picture shows a jumping insect from the side with a high bent hind leg, folded wings and long feelers, which reads as a grasshopper, though the loose strokes make it the least sharp of the five.",
+   "round": "batch-11a-icons"
+  }
+ ]
+}

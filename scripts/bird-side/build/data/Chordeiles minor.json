@@ -1,0 +1,471 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chordeiles minor",
+ "common": "Common Nighthawk",
+ "card": {
+  "id": 89,
+  "common": "Common Nighthawk",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Nighthawks are crepuscular, hunting flying insects at dawn and dusk.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 48,
+   "page": "568",
+   "lines": [
+    [
+     48,
+     47
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 48,
+     "page": "568",
+     "text_layer": "C. vlrginia'nus. (Lat. Virginian. Figs. 379, 385, 386.) Night-hawk. Mosquito-hawk. Bull-bat. Piramidig. Pisk.",
+     "text": "C. virginia'nus. (Lat. Virginian. Figs. 379, 385, 386.) Night-hawk. Mosquito-hawk. Bull-bat. Piramidig. Pisk.",
+     "differences": [
+      {
+       "text_layer": "vlrginia'nus",
+       "scan": "virginia'nus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. virginianus, “Night-hawk”, “Mosquito-hawk”, “Bull-bat”: the card's bird under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n47/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 49,
+   "page": "569",
+   "lines": [
+    [
+     49,
+     6
+    ],
+    [
+     49,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "569",
+     "text_layer": "Lengtli 9.00 or more; extent about 2.3 00; wiug about 8.00; tail 4.50; whole foot J. 25; culnien scarcely 0.25; gape about 1.25.",
+     "text": "Length 9.00 or more; extent about 23.00; wing about 8.00; tail 4.50; whole foot 1.25; culmen scarcely 0.25; gape about 1.25.",
+     "differences": [
+      {
+       "text_layer": "Lengtli",
+       "scan": "Length"
+      },
+      {
+       "text_layer": "2.3 00",
+       "scan": "23.00"
+      },
+      {
+       "text_layer": "wiug",
+       "scan": "wing"
+      },
+      {
+       "text_layer": "J. 25",
+       "scan": "1.25"
+      },
+      {
+       "text_layer": "culnien",
+       "scan": "culmen"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 49,
+   "page": "569",
+   "lines": [
+    [
+     49,
+     7
+    ],
+    [
+     49,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "569",
+     "text_layer": "Temperate N. Am., chiefly Eastern, abundant; migratory; l)ree(ls tliroughout its N. Am. range; winters beyond, in the Bahamas, Central, and much of South America.",
+     "text": "Temperate N. Am., chiefly Eastern, abundant; migratory; breeds throughout its N. Am. range; winters beyond, in the Bahamas, Central, and much of South America.",
+     "differences": [
+      {
+       "text_layer": "l)ree(ls tliroughout",
+       "scan": "breeds throughout"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 49,
+   "page": "569",
+   "lines": [
+    [
+     49,
+     9
+    ],
+    [
+     49,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "569",
+     "text_layer": "The N. limit is reached in Labrador, the region immediately S. of Hudson's Hay and N. of Lake Winnipeg, and farther N. W. to lat. 65°; western limits uncertain, owing to blending with the two next varieties; but specimens indistinguishable from the stock form occur iu British Columbia, Washington, Oregon, and California.",
+     "text": "The N. limit is reached in Labrador, the region immediately S. of Hudson’s Bay and N. of Lake Winnipeg, and farther N. W. to lat. 65°; western limits uncertain, owing to blending with the two next varieties; but specimens indistinguishable from the stock form occur in British Columbia, Washington, Oregon, and California.",
+     "differences": [
+      {
+       "text_layer": "Hudson's Hay",
+       "scan": "Hudson's Bay"
+      },
+      {
+       "text_layer": "occur iu British",
+       "scan": "occur in British"
+      },
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 49,
+   "page": "569",
+   "lines": [
+    [
+     49,
+     14
+    ],
+    [
+     49,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "569",
+     "text_layer": "This species dies abroad at all times, though perhaps most active toward",
+     "text": "This species flies abroad at all times, though perhaps most active toward",
+     "differences": [
+      {
+       "text_layer": "species dies abroad",
+       "scan": "species flies abroad"
+      }
+     ]
+    },
+    {
+     "leaf": 49,
+     "page": "569",
+     "text_layer": "evening and iu dull weather; and is generally seen in companies, busily foraging for insects with rapid, easy, and protracted Hight; in the breeding season it performs curious evolutions, falling through the air with a loud booming sound.",
+     "text": "evening and in dull weather; and is generally seen in companies, busily foraging for insects with rapid, easy, and protracted flight; in the breeding season it performs curious evolutions, falling through the air with a loud booming sound.",
+     "differences": [
+      {
+       "text_layer": "and iu dull",
+       "scan": "and in dull"
+      },
+      {
+       "text_layer": "protracted Hight",
+       "scan": "protracted flight"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 49,
+   "page": "569",
+   "lines": [
+    [
+     49,
+     18
+    ],
+    [
+     49,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "569",
+     "text_layer": "No nest; 2 eggs laid May-July, mostly in June, on bare ground or rock in field or pasture (often burnt over) or <ni a flat city roof",
+     "text": "No nest; 2 eggs laid May–July, mostly in June, on bare ground or rock in field or pasture (often burnt over) or on a flat city roof",
+     "differences": [
+      {
+       "text_layer": "May-July",
+       "scan": "May–July"
+      },
+      {
+       "text_layer": "or <ni a flat",
+       "scan": "or on a flat"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "habitat1",
+     "food1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 49,
+   "parts": [
+    [
+     "Young similar, with",
+     "with tawny."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 49,
+   "parts": [
+    [
+     "This is that",
+     "of the un-"
+    ],
+    {
+     "leaf": 50,
+     "p": [
+      "670 SYSTEMATIC SYNOPSIS.",
+      "v. henryi."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 50,
+   "parts": [
+    [
+     "A, p. 14; Chordediles",
+     "902; A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 50,
+   "parts": [
+    [
+     "The lighter-colored form",
+     "be assigned."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 50,
+   "parts": [
+    "(To Frank M. Chapman, the distinguished ornithologist.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 50,
+   "parts": [
+    [
+     "Similar to C",
+     "tail 4.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 50,
+   "parts": [
+    "Florida to Texas, and southward."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 50,
+   "parts": [
+    [
+     "C. popetue minor",
+     "264; Kidgw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 50,
+   "parts": [
+    [
+     "Auk, Jan. 1888, p. 37; Chordeiles virginianus chapmani",
+     "903; A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "habitat1",
+  "food1",
+  "nest2"
+ ]
+}

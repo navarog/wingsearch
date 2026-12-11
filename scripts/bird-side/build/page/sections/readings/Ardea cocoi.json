@@ -1,0 +1,985 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardea cocoi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No heron of South America is bigger than the cocoi: a long-legged wading bird, mostly pale grey, with a crest of darker grey.",
+   "key_sha256": "199b072a35448f42e0c0254bf31fb538b83c21c74347efb50f76acfca24630ec",
+   "note": "The grounds say \"the largest of […]\", \"long-legged […]\" and \"predominantly pale grey […]\", which carry each part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 95–130 cm",
+   "key_sha256": "03d74217af869b5261fafa5bcf2c04362b3dcff666f20561dabc65f727a80991",
+   "note": "The sentence gives \"measures 95–130 cm … in length\", the same number, unit and span. The regional variation it notes does not hedge the range itself.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book says the Cocoi closely resembles the “Common Heron of Europe” in size, form and colour; in flight, “language” and feeding habits it calls the two identical, though they live so far apart.",
+   "key_sha256": "8bc24ac62420d324d744bfafe1be78967e405c0ae078a65f13e263efd2a64a54",
+   "note": "The book's words \"In size, form, and colour the Cocoi closely resembles the Common Heron of Europe; in flight, language, and feeding-habits the two species are identical, albeit inhabiting regions so widely separated\" match the line, and the 1888–89 book is named correctly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article finds it similar to the grey heron in looks: the cocoi is a little darker, and its neck and crest are longer.",
+   "key_sha256": "de53dde97eb61b19afa414ea5289f9e3628df39879b897b14582ef2c9d830bb5",
+   "note": "The article says \"similar in appearance […]\" with \"slightly darker colouration […] little darker\" keeps the \"slightly\".",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight: 1.14–3.2 kg",
+   "key_sha256": "0d2a72bb92fbc124ad4ecd50069129480b05ed6d0ebc5e3259773b69168ee06a",
+   "note": "The sentence gives \"Adult weight of […]\", which matches the label, figure and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing: 421–455 mm",
+   "key_sha256": "90ea825dbbeeb3a2157a49e14d5b48f8104386beb657339f26433582e6fe5fca",
+   "note": "The sentence gives \"wing length has […]\" for the adult, so this is wing length, not wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "tarsus",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lower leg (tarsus): 179–192 mm",
+   "key_sha256": "4465a2ef6bc42d9431f2e726e762dc3bae38d6a43e9842ad66d72ce0412c1f21",
+   "note": "The sentence gives \"tarsus 179–192 mm\". The label names the tarsus outright, and \"lower leg\" is only a plain gloss.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill (culmen, from its base): 128.5–148.7 mm",
+   "key_sha256": "5ff4ab76311945be6dab8a04fdc7f2e37037817d0fb1c81c01bd7dc50743e4a9",
+   "note": "The sentence gives \"culmen from base […]\", which matches the figure and the named measure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back and upper wings are grey. The white neck is bent like an S and streaked with black; forehead and crown are black, up to a pointed crest that hangs over the nape.",
+   "key_sha256": "83b1e74a08ffbe2c31717ad5a967c1eed8d2ee09bb1c1e614defe47b0a06e358",
+   "note": "The grounds give \"grey back and […]\", \"white S-shaped neck\", \"black streaks on […] \"forehead and crown … black … up to the […]\", which match the line.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book describes it as grey above and white beneath; the top of the head, the wings and the tail “plumbeous black”; the neck and the sides of the belly striped with black.",
+   "key_sha256": "30f3d024242b33375c0394d92e1db82ee4e8ef20212e93a699b7bb3261771813",
+   "note": "The book says \"Above grey; head above, wings, and tail plumbeous black; beneath white, neck and sides of belly striped with black\", which the line renders faithfully. The 1888–89 book is named correctly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are alike in size and colour. A young bird is duller: ash grey below with buff streaks, and without the adult’s long plumes and crest.",
+   "key_sha256": "a1fc98e854f5ab19e50f6bd839bd9d0780c9a3bb94ec9781c7c0532e1e76a4f2",
+   "note": "The grounds say 'The sexes are […]', the juveniles are 'duller' with 'underparts ash grey and […]', and they 'lack the long […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Similar_species/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives by almost any water or wetland that lies away from thick forest, such as rivers, swamps, estuaries and the shores of lakes.",
+   "key_sha256": "bb5c9ed6d96109bf763d6d9d6288c66931edc57f0b2134f33f80bd6a2f8e1512",
+   "note": "This matches 'almost any body […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height above the sea: up to 2,550 m",
+   "key_sha256": "0311fd23cf65ed9dc61090f1b8f94b8aa7f81d92edf06f9796631beaf5ad7762",
+   "note": "This matches 'found at elevations […]', with the hedge 'up to' kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "fish",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of the fish it mostly eats: over 20 cm",
+   "key_sha256": "a91ec5e5741ae5369595a2a32ca7f671bd0895300cc2051ead95c5f1509418db",
+   "note": "This matches 'feeds primarily on […]'. 'Mostly' renders 'primarily'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hunter of shallow water and eats mainly fish. Mammals and amphibians are taken too, and insects sometimes.",
+   "key_sha256": "28d3835853dcb9166bc9f617c1edb14939b05aa6a504c64bec5515607a4f4e94",
+   "note": "This matches 'hunts fish and […]' and 'primarily on fish ... with mammals, amphibians […]'. Leaving out crustaceans is an allowed omission.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have watched it eat blue crabs too, and carrion (dead animals).",
+   "key_sha256": "dd892450aa540cecf3fc6757507b34daebb747b1e4852885feda2f751bbb3bda",
+   "note": "This matches 'has also been […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "9eb1ea989f5e524310339d0563356293ff4125e8a5db77d52f72d690a8260880",
+   "note": "This matches 'Clutch size is […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "incub1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs: a Buenos Aires colony (estimate): 24–26 days",
+   "key_sha256": "de3a76150f7bb45a39a460a0409971d7b9d42d293bba7ffc7608d225701085dc",
+   "note": "This matches 'From one colony […]'. The figure, the span and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "incub2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs: a Chilean colony (estimate): 27 days",
+   "key_sha256": "44eb05dec927f8b954d36746669db5e08e4d186a9f91f2abc221aa71974b9773",
+   "note": "This matches 'in one Chilean colony ... incubation period was […]'. The figure and the hedge are kept, and leaving out the range is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cocoi herons nest in colonies, usually in trees. The nest is large and deep, built of sticks, branches and grass.",
+   "key_sha256": "674132b671c7589c29af6c1dcdfdd4db99295980b7b94f867a7ff1f8141eb158",
+   "note": "This matches 'nests colonially in trees' and 'The large, deep […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book tells it differently: on the pampas a solitary nest amongst the rushes, and in the southern part of South America no breeding in heronries. In Paraguay, it reports from Azara, the bird breeds on trees.",
+   "key_sha256": "7a14fd8a23bceffa9389d6774e8a62eb5bf4156e7f71b147ff8dd9f17f1feeda",
+   "note": "The book says 'On the pampas it makes its solitary nest amongst the rushes', 'nor does it breed in heronries' of the southern part, and 'Azara says that in Paraguay ... it ... breeds on trees'. Leaving out the book's 'may be owing to' explanation is an omission, not a fault.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are pale blue; they have lighter speckles and some marks of whitish colour.",
+   "key_sha256": "52e703fb987b9634f748d3f0a2e43501ca5bd776d1d6cca090db55ee89a79299",
+   "note": "The source says 'pale blue with […]'; the line only uses plainer words.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches prey with a stab: the head strikes into the water and the bill is thrust downwards.",
+   "key_sha256": "9375708295c264993cd6e0cde79b827128eeba2c89cef57c1c7c80c2f84884d4",
+   "note": "The source says 'striking its head […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it feeds, its neck and head are quick and its body keeps still.",
+   "key_sha256": "197cc8e259aad4aefbe2726aaf1c1d6d8eb9feecd7474ebd5973aab6aaabcdc7",
+   "note": "The source says 'the head and […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book says these herons are always seen fishing singly, yet they pair for life: male and female are never found far apart, and keep to the same stream or marsh all the year round.",
+   "key_sha256": "1345046d019a7565da8c1d33fbc94030f030d0bccc89ecdd21fad61f592bd623",
+   "note": "The line follows the book's 'always seen fishing singly, they pair for life ... never found far apart, but haunt the same stream or marsh all the year round', and the book and year are as the grounds give them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says feeding is usually by day and alone, especially in Argentina, and that in Venezuela the bird has also been seen feeding in large groups.",
+   "key_sha256": "2fa45418efde2bcc84e28b35885e5096cf5551d3bcb63d99b6bd6a6ba51a11c6",
+   "note": "The hedge 'usually diurnal and […]' is kept, and 'In Venezuela, it […]' carries the rest.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Chile it is thought to feed largely at night, and to roost by day in trees that look over the water.",
+   "key_sha256": "ed7e32e6977c3d8bd7862a8182b20adb4ee285a43fa638a74b68417a207d8d67",
+   "note": "The hedges 'considered to be […]' and 'diurnal roosting taking […]' are carried over.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls with a deep croak. On its large wings it flies slowly, but in a sturdy and graceful way.",
+   "key_sha256": "fc2338bc292831ac4bca453f3a8c01f51c9819639c6960a6a4b8ca201c6e5628",
+   "note": "The sources say 'a deep croak' and 'its large wings […]'.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The whole continent is filled for the book’s “South America”, and Paraguay is listed though the book calls the bird very scarce there. North America, which the book names too, is not filled for the book; “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "05042f219af9b4ab96e2ad70ab5e311ab2cabaf1379f4abfa76a718d52cfa5af",
+   "note": "The legend fills South America for the book, but it also lists 'Not here: Falkland Islands', so 'the whole continent is filled' can be read to claim too much. The 'Named in the book, not drawn' list shows only the fragment 'North', not 'North America' as the line implies.",
+   "rests_on": [
+    "range1",
+    "habits2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives through much of South America. The Andes are left out, and so are some parts of Argentina.",
+   "key_sha256": "627a81e8322adc029422c3e3e69188fca4fd19fc739c9754b277a01c4b2fdccd",
+   "note": "The source says 'throughout much of […]', and the line keeps 'much of' and 'some parts'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range starts in Central America and ends at the mainland shores of the Strait of Magellan. South of Argentina’s Chubut it is found only rarely.",
+   "key_sha256": "b06cbfe77b63c0a8c452cb4f4eb59870ab194abf686408accdc1887d549d5ce4",
+   "note": "The ground says it \"ranges from Central […]\". The line keeps the span and the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North and Central America have a close relative of about the same size, the great blue heron, a species of its own. Where the cocoi’s range ends in the north, in Colombia and Panama for example, the two sometimes overlap.",
+   "key_sha256": "3c91c1389f06d34cec8d482b5ade06347cb7da3f19420b44e35bf9d9208498db",
+   "note": "The grounds give \"North and Central […]\", \"all of these species\", \"closely related and […]\" and \"At the northernmost […]) ... sometimes overlaps\". The line carries all of these.",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p2/s1",
+    "wp:Similar_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN’s reasons, as the article gives them: a very wide range, a large population, and a trend that looks stable.",
+   "key_sha256": "bddf56cec31a64e8b9437b42e5aa1cf6b41202957595cb7c12be6ed0694416ad",
+   "note": "The ground says \"extensive geographical range […]\". \"Looks stable\" keeps the hedge of \"apparently\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas farm chemicals, changes to the land and people disturbing nests and eggs affect the birds. None of this is a severe threat, or puts the species in danger of dying out.",
+   "key_sha256": "ef62b681beed9474d4c4c008f1f475ec01a575bc5842729bfe4d79f6493e43e5",
+   "note": "The ground says \"Individuals in some […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crested caracara may be a natural threat. At one Buenos Aires colony, young caracaras hatched before the herons in a nest close by, and were reared mostly on heron chicks.",
+   "key_sha256": "f11550aaa36f608aa6d49aa99519c99709a804bdf16a613d89659d7b74ccc3d3",
+   "note": "The grounds say \"may be posed […]\", that the caracara young \"hatched before that […]\", and that they were \"reared largely […]\". The line keeps the hedges \"may\" and \"mostly\".",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south-east of Peru, cocoi herons may fall prey to green anacondas.",
+   "key_sha256": "fe3f4ef0b3b6f520ee1886f624c6dee0d0e78b3b25b8a5a632a9ab93b580f637",
+   "note": "The ground says \"In southeastern Peru […]\". \"May fall prey\" keeps \"potential\".",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book says the streams of the pampas are so muddy that a human eye cannot see a fish two inches under the surface. Yet these herons fish there by night and by day.",
+   "key_sha256": "f5f77d7d9b9ef307c88c5a5a43273586ebf0e0c4ca8b7658569d9d94399fe403",
+   "note": "The book is Sclater and Hudson's Argentine Ornithology, 1888–89: \"a fish two inches below the surface is invisible to the human eye, yet in these thick waters the Herons fish by night and by day\". The line names the right kind of source and the right years.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may sometimes make use of dead whitemouth croakers, fish that people fishing for sport have thrown away.",
+   "key_sha256": "60dbf477ec5ea8b2582086679901ab96693fb890b2c6f7aa137e7a596a3e4284",
+   "note": "The ground says \"may also sometimes […]\". Whitemouth croaker is listed among the \"Fish species consumed\", so calling it a fish is carried.",
+   "rests_on": [
+    "wp:Feeding/p3/s4",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows where the species name “cocoi” comes from. It may be related to “cuca”, a common name of the bird in Chile, which stands for its call note.",
+   "key_sha256": "fb397d42302e73ead8372653295849ab7e4fa9f92d200c91d58cdeb425f2eeed",
+   "note": "The ground says \"The origin of […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South America it is better known as garza mora (“black heron”).",
+   "key_sha256": "c3c0e7f1849b420d21479e8e81515ec91402c982d66c239aff271bc500356d0c",
+   "note": "The ground says \"more widely known […]\\\"\". The line matches it.",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus first described the bird in 1766, in the 12th edition of his Systema Naturae.",
+   "key_sha256": "cbf16c8f45ca279ae917410f614fdfa53bd7ae3cb7676b55a2df6e9e786d29db",
+   "note": "The grounds say 'originally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book heads its account with the names Ardea cocoi and Cocoi Heron.",
+   "key_sha256": "b4e1cec9c95788e8cc966c5f8199c4cd2ca8a8ff432a1620a932a336105dcb16",
+   "note": "The grounds read '315. ARDEA COCOI, Linn. (COCOI HERON.)' in Sclater and Hudson's Argentine Ornithology, vol. 2, 1888–89, p. 93.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia’s article as it stood on 18 November 2026, which gives the length of a wing and not the spread of both; Wikidata’s item Q911449; the 1888–89 book, pages 93 and 94.",
+   "key_sha256": "1c0424bc5054af35a8371020b3853fcbd238fd09c62a9d811be133be138079f3",
+   "note": "The article gives only 'wing length has […]' and no wingspan in its text, box or captions. Wikidata has no P2050. The book gives 'wing 18·0', which is a wing and not a spread, and its passages come from pp. 93 and 94."
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives 36 inches. Size varies by region, Wikipedia’s article says; the southern birds are probably the largest.",
+   "key_sha256": "0746fd07cc2fd30b542a0179cd83cb29d4f38ed036e8d08f5521352f4efe725e",
+   "note": "The book says 'whole length 36·0 inches'. Wikipedia says 'body sizes vary […]', and the line keeps the hedge 'probably'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lengths recorded for adult birds.",
+   "key_sha256": "b8fe336daa31674ea83d3d0538d312c1f0a3ec1e209cc606cc953eff23e1fdc1",
+   "note": "The sentence reads 'In the adult […] …, culmen from base … and tarsus …', so these are recorded lengths of adults.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians”, a rat for “rodents” and a snake for “reptiles”; all three words are Wikipedia’s. Fish, the main food, has no picture here.",
+   "key_sha256": "831667d7fa807660140bf5e3058ecde44afd3d77608358008c36f4e157b32f02",
+   "note": "'amphibians' comes from 'feeds primarily on fish … with mammals, amphibians', and 'rodents' and 'reptiles' from 'terrestrial rodents and reptiles'. 'Primarily on fish' carries 'the main food', and the grounds show pictures only for the three words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs are sat on, as estimated at two colonies. In the Chilean one the time ranged from 26 to 29 days.",
+   "key_sha256": "7334bb4a000ef76d6983bc922d2746064aa7a27e9f2bc02bad4a313a9c981886",
+   "note": "The grounds say 'From one colony […]' and 'in one Chilean colony … estimated as 27 […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “North”, and the map does not draw it: North America, the first of the two continents the book names; the page does not fill it on the old book’s word alone, and the line under the map says why.",
+   "key_sha256": "3c388e2838b271ad4f66181dc4a65fd11c8ee90d36c0f6ffda5abb23a90107e4",
+   "note": "The book does say 'North and South America.', and North is the first continent named. But the grounds do not show the line under the map, so the claim that it 'says why' cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the southern part of South America”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "dae5ebddf2987505151791230ce86c74b1a83a6a0077aa724c1cd068b87f89f2",
+   "note": "The book says 'In the southern part of South America it is not seen associating with its fellows'. This is a part of a continent told by a direction, not a named area.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the pampas”, and the map does not draw it: the pampas are no land of the map’s set: no area has that name.",
+   "key_sha256": "7c60254d3a051a0220d36dd91b35be2d8a1f17a46204964d33d9265639189459",
+   "note": "The book says 'On the pampas it makes its solitary nest'. The pampas are a region and not a land with a name in the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South America is filled whole from a book of 1888–89, the Andes and all of Argentina included, where the first two lines below say less. Sentences of Wikipedia’s add Panama, the only part of Central America that is filled, and Trinidad and Tobago, which the bird visits regularly without breeding. The Falkland Islands are left plain: it is only a vagrant there. The book’s North America is not filled: the article gives North and Central America to another species, the great blue heron. The book’s pampas have no area on the map.",
+   "key_sha256": "fbd19db181f4ef78bc2db497821924a7b3c077f9f2d1dfa787d30fd6728e7027",
+   "note": "Most of the note holds: the book's \"South America\", Panama as \"native\", Trinidad and Tobago as a \"regular, non […]\" and the Falklands \"as a vagrant\". But \"the article gives North and Central America to another species\" claims more than the grounds: the article says the cocoi \"ranges from Central America\" and only sometimes overlaps the great blue heron at its northern edge.",
+   "rests_on": [
+    "range1",
+    "habits2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Taxonomy_and_evolution/p2/s1",
+    "wp:Similar_species/p1/s1",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1754d7eade9d63f5c048df73863621568dbd1e7e5fbb565fcb93960fe859af85",
+   "note": "The book's words \"North and South America\" name South America as where the bird is found, so the whole area may be filled under the rule. The page itself leaves the Falkland Islands, one land of that area, unfilled, so \"filled whole\" does not match the page's own map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Paraguay, where it is very scarce”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7486bd33272d159c545f620362aba0f4b0f7aad008224cb1eff615c0abcbaeda",
+   "note": "The book says \"in Paraguay, where it is very scarce, it goes in pairs and breeds on trees\", so it is found there. Scarce is not missing or straggler, so the \"Lives\" fill holds.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1ad29706ac1d607a005431fa4d7f705fbaf4ae7039870041bb268bc253de1e2c",
+   "note": "\"It is native […], ...\" names Panama as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ee25a0e9383af9ae69cbbb17dee98abb5aebeb059e1207d2d7a92ac1adb83bf8",
+   "note": "\"It is a […]\" says the bird is found there regularly, which carries \"Lives\". The map does not claim it breeds there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Falkland Islands (Malvinas)” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Falkland Islands”.",
+   "key_sha256": "7308b56cc3717c36c4dfa21fe1e7d5c5454504f82915812b82cccab3a88429ae",
+   "note": "The sentence says it \"occurs as a […]\". That justifies leaving the area unfilled, but it does not say the bird is \"missing there\"; it says the bird does occur, as a vagrant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6b99eaf55ed0c62ddead12f891c915db25edb3468628ae01a6252dddf3259c68",
+   "note": "\"classified by the […]\" states the same status as Wikidata and gives no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1888–89 book",
+   "key_sha256": "8e15d646e6d985edb1ddb5681730f7e67dbe05d7076abe0f8803521f403d2617",
+   "note": "The book gives \"length 36·0 inches\", which is 91.4 cm, and the source is the 1888–89 Argentine Ornithology.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America’s largest heron",
+   "key_sha256": "a4772ff97ad7017c4f80bb3e8c712828bbb0536fed47b97b9881acdf895e5a34",
+   "note": "\"The cocoi heron […]\" carries the title.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "number1",
+    "food1",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "13887181c8cf55d97093a1c715e9b1cc350c76725fd420298ba93913337d6980",
+   "note": "What stands under the title is weights, measurements and plumage descriptions, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Similar_species/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888–89 book says:",
+   "key_sha256": "b65767ac2eba2bebf1f915111075db0bc34038466b7fa853cd31c62d15a3f5f2",
+   "note": "The grounds cite Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, which is a book of 1888–89. The words it stands over, \"three blue eggs\", are that book's own.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4d96c363fbe6692e801b89728fad771d43403f9e03066f7faf5e408d5863dbc1",
+   "note": "The lines under the title cover how it feeds and catches prey, whether it feeds alone, and how it flies, which is behaviour. \"The voice is […]\" is voice. The title claims nothing more than these.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s3",
+    "voice1",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s4",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of the book’s “North and South America”, South America is filled whole. North America is not filled for the book’s word; “About this map” lists it under “North”, with the other places the book names that are not drawn. Paraguay is listed though the book calls the bird very scarce there.",
+   "key_sha256": "d8079645dca0f686a72d766b4b5fc025a4e6cc2550dcc3f1e67e853f463b8ed7",
+   "note": "The legend fills \"South America\" and Paraguay (\"in Paraguay, where it is very scarce\"), and the map lists \"North\" under \"Named in the book, not drawn\"; the book's \"North and South America\" carries the rest.",
+   "rests_on": [
+    "range1",
+    "habits2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It turns up on the Falkland Islands as a vagrant (a stray).",
+   "key_sha256": "f9edd72ee2894750861335381be341f79cc5fae52fb668bdb401e2cdd0c4aef5",
+   "note": "The sentence says it \"occurs as a […]\"; leaving out the other islands is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North and Central America have a close relative of about the same size, the great blue heron, a species of its own. Where the cocoi’s range ends in the north, in Colombia and Panama for example, the two sometimes overlap.",
+   "key_sha256": "78a364fbe4edf9881e4ce5054d330be826a10253736096dcdfdc59a5e34a2c3e",
+   "note": "The grounds give \"North and Central […]\" and \"all of these species\". They also say it \"sometimes overlaps\" at \"the northernmost […])\".",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p2/s1",
+    "wp:Similar_species/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “North”, and the map does not draw it: North America, the first of the two continents the book names; the page does not fill it on the old book’s word alone.",
+   "key_sha256": "aef9e2077c9f2186bd9ab3134e364b82dc1d6ea00e48dd21d802182da80febeb",
+   "note": "The book says \"North and South America\", and the map lists \"North\" as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "South America is filled whole from a book of 1888–89: the Andes, all of Argentina and the Falkland Islands are filled with it, where the lines below say less. Sentences of Wikipedia’s add Panama, the only part of Central America that is filled, and Trinidad and Tobago, which the bird visits regularly without breeding. The book’s North America is not filled: there the article has another species, the great blue heron, which it calls the cocoi’s North American counterpart. The book’s pampas have no area on the map.",
+   "key_sha256": "d4b064d2cc1cdf0c8285b35af1b862b0efb74b46c5bd3635b4ad41780b75a168",
+   "note": "Most of the note is carried: Panama and Trinidad and Tobago are the only other fills, Trinidad and Tobago is a \"regular […]\", the article calls the great blue heron the \"North American counterpart\", and the pampas are \"not drawn\". But no ground shows that the map's \"South America\" area takes in the Falkland Islands, so that part is not carried.",
+   "rests_on": [
+    "range1",
+    "habits2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Taxonomy_and_evolution/p2/s1",
+    "wp:Similar_species/p1/s1",
+    "wp:Description/p1/s4",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea cocoi",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled whole from a book of 1888–89, the Andes and all of Argentina included, where the lines below say less; the Falkland Islands, where the bird is a vagrant, are not set apart from it. Sentences of Wikipedia’s add Panama, the only part of Central America that is filled, and Trinidad and Tobago, which the bird visits regularly without breeding. The book’s North America is not filled: there the article has another species, the great blue heron, which it calls the cocoi’s North American counterpart. The book’s pampas have no area on the map.",
+   "key_sha256": "48584b4f7b01dc852eb51e1f5dac33950b6b91baa11b4611a25de225d44b3600",
+   "note": "The note matches its grounds. The book says \"North and South America\", and the article says \"except in the […]\" and \"a regular, non […]\". The map's Lives list has Panama as its only Central American land, the article calls the great blue heron \"its North American counterpart\", and \"On the pampas\" is listed as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "habits2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Taxonomy_and_evolution/p2/s1",
+    "wp:Similar_species/p1/s1",
+    "wp:Description/p1/s4",
+    "range1",
+    "nest1"
+   ]
+  }
+ ]
+}

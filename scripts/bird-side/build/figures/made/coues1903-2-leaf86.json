@@ -1,0 +1,51 @@
+{
+ "id": "coues1903-2-leaf86",
+ "volume": "coues1903-2",
+ "leaf": 86,
+ "page": "606",
+ "page_from": "the scan data",
+ "source": "keytonorthameric02coue/n85_w1200.jpg",
+ "source_sha256": "6f087695ac6cbefafe5b2e4b2dca3515e5ab716710cc2e2faf714a17bf0741c3",
+ "source_size": [
+  2230,
+  3657
+ ],
+ "box_set_by_eye": [
+  163,
+  1020,
+  2156,
+  2286
+ ],
+ "cut": [
+  173,
+  1020,
+  2156,
+  2286
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-2-leaf86.webp",
+ "size": [
+  640,
+  409
+ ],
+ "bytes": 75690,
+ "scan": "https://archive.org/details/keytonorthameric02coue/page/n85/mode/1up",
+ "lettering": "From Brehm (in the caption)",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; the maker is not named (the caption says “From Brehm” (his “Thierleben”, from which the publishers took the cut); who drew it is not named, and no name was read on the cut)",
+  "makers": [],
+  "published": 1903
+ }
+}

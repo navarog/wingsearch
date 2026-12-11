@@ -1,0 +1,45 @@
+{
+ "bird": "Ortalis vetula",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico to Texas in the Lower Rio Grande Valley, abounding in some localities",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Mexico to Texas in the Lower Rio Grande Valley, abounding in some localities",
+   "fact": "map1"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "northern Guatemala",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "northern Honduras",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Lower Rio Grande Valley",
+   "why": "the valley of a river; no area of the map’s set has that name, and Texas, where the book places the valley, is filled whole",
+   "fact": "nd1"
+  }
+ ]
+}

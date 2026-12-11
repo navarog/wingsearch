@@ -1,0 +1,1056 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird wears three colours: red on its head and neck, black on its back and tail, white on its belly and rump.",
+   "key_sha256": "f0922666b2b742a0f40daecb46f4ddca51739caa39a1b4e6b4d2da2a76bf1906",
+   "note": "Matches \"distinctly tricolored, with […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the shoulders up it is crimson all over.",
+   "key_sha256": "f08b5ac33f70f981fab4c1a838ef1de79594ca68484691776f7b2e0407045027",
+   "note": "Matches \"entirely crimson above […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males and females have the very same plumage. A young bird is marked much like them, but its head is grey.",
+   "key_sha256": "3185c64a74bf1d7033d9383d6c52fe684eb95dc598938deeb918ca2d811a2dfb",
+   "note": "Matches \"Adult males and […]\" and \"Juveniles have similar […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red-bellied woodpecker, a bird of similar size, should not be mistaken for it. That one’s crown and nape are a vivid orange-red, and its back is patterned in black and white; the Red-headed’s back is solid black.",
+   "key_sha256": "602bca178cb369fc1861ba826ef9623a9960b0886e0df07890ccd24f31410b3a",
+   "note": "Matches \"similar in size […]\" and \"patterned black and […].\" The line only leaves out where the name comes from.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–25 cm",
+   "key_sha256": "1915c621fcc310935578f3a010377046984a08846b0ad9940d8bffc39e978531",
+   "note": "\"from 19 to […] ... in length\" is said of both sexes.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 42.5 cm",
+   "key_sha256": "49798a43f3e129ee822c5002cad1b2515f474a7260b2e238c1ddd8abc6992463",
+   "note": "\"with a wingspan […]\": the same figure, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 56–97 g",
+   "key_sha256": "2ab51342743d2af83cccce879952504e7709dfd468b9d5422824133f339aaecc",
+   "note": "\"They weigh from […]\": the same span and unit.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 2.1–3 cm",
+   "key_sha256": "61bb460d66382d6240c2cbc6cc7cf6056f16669e0e3b3454f82729eeb0346003",
+   "note": "\"the bill measures […]\": the same figure, said of the bill.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it perches with folded wings, a three-cornered white patch shows low on its back; now and then it is called a “backpack” or a “saddle”. On each black wing the secondary flight feathers are white.",
+   "key_sha256": "f8649aedbf7c00400aa771190f3f25c9c68b4d8e3512abd2634d1c069629efe6",
+   "note": "\"A triangular patch […]\" and \"black with white […]\". The hedge \"sometimes\" is kept as \"now and then\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals alike; plants make up about two thirds of what it eats. Fruits and nuts are on its list too, and now and then a small rodent, or even other birds’ eggs.",
+   "key_sha256": "7ba3669f8ffd02e58a2b0b75f67f3fb5f5014ce853086d62c773e86cf3c6e706",
+   "note": "\"omnivorous ... fruits ... nuts, and occasionally […]\" and \"About two-thirds […]\". The hedges \"about\" and \"occasionally\" are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it feeds on apples as well as other fruit. It drives its sharp, open bill into an apple with all its force, flies off with it to a fence-stake or a tree, and eats it there at leisure.",
+   "key_sha256": "746ac2a69af23dcb817b344f414be82b07102d6e7af5f87d949e7cb8fed7cf9e",
+   "note": "Audubon's 1840–44 volume says 'They feed on apples as well as on other fruit, and carry them off by thrusting into them their sharp bills when open, with all their force… fly away to a fence-stake or a tree, and devour them at leisure.' The line follows this closely and names the source and years right.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps stores of food, which keep it well fed all year. It is known to have pushed food into tree holes, into cracks and under the bark of trees.",
+   "key_sha256": "920efeeb1df0ad23b3e985a5d1d217cc64e241011aa732a5f237077c4fb1f236",
+   "note": "The grounds say 'keep food caches', 'This keeps them […]' and 'have been known […]'. The line keeps the 'have been known' hedge.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only three other kinds of woodpecker are seen to do this: the downy, the red-bellied and the acorn woodpecker.",
+   "key_sha256": "b8c2fe2939a7fa4d64237c6a0cf5b6086ce833cda1fa02678f5976dff597959f",
+   "note": "The ground says 'only seen in […]', so the 'Only' is carried.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–7 eggs",
+   "key_sha256": "e6aba9666610f5acdc08c023bf28907f67ce580ae42bcef2573a0a8a02dd97e3",
+   "note": "The ground says 'the female lays […] matches 4–7 eggs as the clutch.",
+   "rests_on": [
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: 2 weeks",
+   "key_sha256": "b0fdac59daef422a3fe82425aca9d8214329703fee469a1c34127e40b08c701a",
+   "note": "The ground says the eggs 'are incubated for […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a young bird stays in the nest: usually 27–31 days",
+   "key_sha256": "13d6d87275caf57879c55d857a1dc43ce5db87659d14c581173fc4de0844dc5f",
+   "note": "The ground says the young 'stay in the […]'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Nesting/p1/s10"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female chooses the spot for a new nest hole and shows her choice by tapping on it. If no hole is there yet, both parents drill one out; the male does most of that work.",
+   "key_sha256": "326a8fd29b194598bb668916c64ca3402c04295d2596a6c8a5ea28b85339b978",
+   "note": "The grounds say 'Females choose the location… indicating their choice […]' and 'both parents will […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s3",
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly the holes are in utility poles or dead trees, 2.45 to 24.5 m above the ground. A book of 1840–44 found some no more than six feet up, others as high as possible.",
+   "key_sha256": "16888654eab4d2699c1cb8c809fb3442782dbc2ce1587b99efe11f4200bfe85f",
+   "note": "The ground says the cavities are 'mostly […]'. Audubon's 1840–44 volume says the eggs are laid 'sometimes in holes not more than six feet from the ground, at other times as high as possible'.",
+   "rests_on": [
+    "wp:Nesting/p1/s6",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. The female lays them in early May and sits on them by day; at night the male takes over. A book of 1840–44 calls them pure white and translucent.",
+   "key_sha256": "66efeb2af8730c2be09b305fa7d3b993b298a9b173b7abb6cfec88f88f1147d9",
+   "note": "The grounds say 'In early May […]… white eggs', 'The female incubates […]', and Audubon's 1840–44 volume says 'pure white and translucent'.",
+   "rests_on": [
+    "wp:Nesting/p1/s7",
+    "wp:Nesting/p1/s8",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair can raise two broods in one nesting season. They may start the second while still caring for the fledged young of the first, and commonly make a fresh hole for it.",
+   "key_sha256": "c595f2c731e33724a8c2ad2e3e1faaf4c992df3a4c0e3e1fa9178e55c545b2c7",
+   "note": "The grounds say 'Two broods can […]' and 'it is common […]'. The line keeps the hedges 'can', 'may' and 'commonly'.",
+   "rests_on": [
+    "wp:Nesting/p1/s15",
+    "wp:Nesting/p1/s11",
+    "wp:Nesting/p1/s12"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once a pair holds a territory, the parents defend it hard. They are known to have destroyed other birds’ nests and eggs inside it.",
+   "key_sha256": "18881aaad8bec30e70439f28bbe66d4a36e5abd4b8195e0de96f6454eb7e3cdb",
+   "note": "\"become very territorial\" and \"have been known […]\" carry the line. \"Defend it hard\" is a plain rewording.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the breeding season a grown male sets up a territory, then calls and drums to draw a mate. Its call is a “tchur-tchur”.",
+   "key_sha256": "d82b1d47fe011a0d894c6bfb854d260783b740c97a7dc72b3985a1fb788cf498",
+   "note": "The first sentence matches \"establish a territory […]\". But \"Its call is a 'tchur-tchur'\" can be read as the bird's only call, and pins it on the male, where the grounds say only that \"this species gives […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair, it is believed, mostly stays faithful and remains together over several breeding seasons. That is not certain, for there are reports of a male having more than one mate (polygyny).",
+   "key_sha256": "09159be0fc82f390755306c514062140bfabaa845b2824b127d00befc6038962",
+   "note": "The line keeps the hedges \"believed to be […]\". It also keeps the doubt: \"It is uncertain ... there have been […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "bookq0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 describes its visit to a house and garden:",
+   "key_sha256": "6d80ec60b159f8a0d629afc2b73e780ecdc87b4121f1366967cbc6af564451f4",
+   "note": "The quote has the bird alight \"on the roof of the house\" and dive \"into your garden\". The source is Audubon's book, vol. 4, 1840–44, as the line says.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, for the book’s “all parts of the United States”. Louisiana is drawn as “All year”: the book has great numbers winter there, and two broods a year reared there. Texas and Nova Scotia, the book’s two ends of the breeding range, are not marked by themselves.",
+   "key_sha256": "9f2c644aaa1f8fb5398fb5c5d4d87dcd09243c9eb3897e94e72cf000b5a7c768",
+   "note": "The legend and the map's own words match the line: United States (main part) as Lives for \"found in all parts of the United States\", and Louisiana as All year, resting on \"Great numbers spend the winter in Louisiana\" and \"In Louisiana ... rears two broods each year\". \"From Texas to Nova Scotia\" is listed as named in the book but not drawn.",
+   "rests_on": [
+    "habitat6",
+    "range5",
+    "nest7",
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in temperate North America. It breeds in open country across the south of Canada and in the east-central part of the United States.",
+   "key_sha256": "9cae41def91fd118f9b9710428fe4e9b86b9718265dd7d224a4301e3969d8e9a",
+   "note": "The grounds say \"found in temperate […]\" and \"open country across […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the greater part of its range, people have heavily changed the land it lives on.",
+   "key_sha256": "bd38d3ca78947c093da59f7d724c92b34e4034dbf3009b70f6f72e1525ed086f",
+   "note": "\"Throughout most of […] ... heavily altered by humans\" is matched, and the hedge \"most\" is kept as \"greater part\".",
+   "rests_on": [
+    "wp:Status/p3/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the north typically set out by late October, to spend the winter in the range’s southern parts. By late April they have typically come back to where they breed.",
+   "key_sha256": "1e2186980d76b4efaa5a8398e37100036aae45a73b5067c788e3599c5e7b50b6",
+   "note": "The hedge \"typically\" is kept in both parts: \"By late October […]\" and \"typically return to […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has them migrate by night, beginning in the middle of September and going on for a month or six weeks.",
+   "key_sha256": "159d4df8cf7747946b1b6a835de763b769c9f881dade638f66f6edd95790bf68",
+   "note": "The quote says \"migration takes place under night, is commenced in the middle of September, and continues for a month or six weeks\". The source is Audubon's book, 1840–44, as the line says.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the south are not as likely to migrate as those of the north. The range where the bird winters has spread further north, probably because of climate change.",
+   "key_sha256": "9f012dc67f0bffdbf50af7da910d96baed716d3c5310a7ba0d60e1d111759b0c",
+   "note": "\"Less likely to […]\" is matched. \"Likely a result […]\" is kept as \"probably\".",
+   "rests_on": [
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 2004 it was listed as near threatened; in 2018 it went back to least concern. In Canada and in several states of the US its status is “threatened”.",
+   "key_sha256": "9cf8cdc87d0a35ce26037942903ed48e165161cd0bd948d7753684e715d75a2d",
+   "note": "The grounds say 'downgraded to near […]' and 'returned to a […] … in 2018'. They also say 'threatened status in […]'.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much of its numbers it seemed to lose over 40 years: 65.5%",
+   "key_sha256": "ca1b0ed7dfd7071232db9d10d0ce03212731e709175dac44964cdaf0c8f10378",
+   "note": "The ground says 'appeared to have […]'. The hedge 'appeared' is kept as 'seemed', and the figure and span match.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the fall can be put down to the loss of its habitat and to the invasive European starling, which competes with it for nest holes. Less standing dead wood to nest in, limits on its food supply and, possibly, red-bellied woodpeckers competing for nest sites are named too.",
+   "key_sha256": "20ad9782926c023c813d7a91547f289a1b5c2878e059903cde83a27c1568fc2a",
+   "note": "The grounds say 'Most of the decline … can be attributed […]'. The other factors, 'loss of standing […] … red-bellied woodpeckers', are given with the hedge kept.",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1966 and 2015 its numbers fell by more than 1.5% a year all through the valleys of the Mississippi and the Ohio and in central Florida.",
+   "key_sha256": "360616f43ff61f80ee7d3008d55839b718498396c94bd671a85835af0ecdece7",
+   "note": "The ground says 'From 1966 to […]'. The line matches it.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looking after its habitat more is claimed to have played a part in steadying its numbers.",
+   "key_sha256": "da05aca0ce0038a45ce67252e195c14331083b3b3cc8aafa39e0c20c11a311ca",
+   "note": "The ground says 'Increased habitat management […]'. The line keeps both 'claimed' and 'in part'.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44: when nothing is seen moving in the bark, it gives a smart rap with its bill, bends its neck sideways and lays its head close. The least crawl of a beetle, or even of a grub, is found out at once, and the bird digs until it reaches its prey.",
+   "key_sha256": "1fbb99f7a56a8400b4866e3cc42272946b22d5e8629ba1fe2ffe0658f0777f17",
+   "note": "The ground is Audubon, The Birds of America, vol. 4, 1840–44, which says 'gives a smart rap with its bill, and bending its neck sidewise lays its head close … least crawling motion of a beetle or even a larva is instantly discovered … continues to dig until it reaches its prey'. The kind of source and the years are right; the passage itself says only 'the Woodpecker'.",
+   "rests_on": [
+    "food8"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most fledged young go off by themselves within two weeks or so. One that has not left the territory a few weeks on is chased out by its own parents.",
+   "key_sha256": "96a91caaeca701abc14bf756a38f46704fd21f946464635234fc17ff65f250a8",
+   "note": "The ground says 'Most of the […]'. It adds that 'if a fledgling […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s14"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1996 the postal service of the United States brought out a 2-cent stamp that shows a Red-headed Woodpecker, perched. Brought out again in 1999, it stayed on sale until 2006.",
+   "key_sha256": "ced91e905cf1e916ae233781b80adfe7adc566cf4b1c9eaaadb0f41578f361ea",
+   "note": "The grounds say 'In 1996, the […]'. They add that it was 're-issued in […]'.",
+   "rests_on": [
+    "wp:Popular_culture/p1/s1",
+    "wp:Popular_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, erythrocephalus, joins two Classical Greek words: one meaning “red”, the other “headed”.",
+   "key_sha256": "fc8e954472e005fa8700c735e3bd5a5622bb9191f412d74a79bcffac32cb043e",
+   "note": "The ground says 'The specific epithet […]\"'. The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mark Catesby, an English naturalist, described and drew it in a book that came out from 1729 to 1732. He gave it the English name “Red-headed Wood-pecker”.",
+   "key_sha256": "a83341d435679c331c0806db45435c23efb368e09a5a14f79d76f9115c5fb4e0",
+   "note": "The grounds say 'The English naturalist […]'. They also say 'Catesby used the […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Carl Linnaeus, a Swedish naturalist, cited Catesby’s book and coined the scientific name Picus erythrocephalus.",
+   "key_sha256": "e335c3b09df7cbbef59c01453ab3a88e8a080fd6cd0d11d0484d4940dabab19b",
+   "note": "The grounds say that in 1758 the […]'. The line matches this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “The Red-headed Woodpecker. Picus erythrocephalus, Linn.”, and says the birds usually go by the name “Red-heads”.",
+   "key_sha256": "e1503b3555ff42c3303fed3b393458c12ed9ad37512a688e4e4e5b02c94c7d14",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, p. 274, has the heading 'THE RED-HEADED WOODPECKER. PICUS ERYTHROCEPHALUS, Linn.' It also says 'The Red-heads (by which name this species is usually designated)'. The source kind, the years and the hedge 'usually' are all kept.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is placed in Melanerpes, a genus of 24 species. William Swainson, an English ornithologist, set the genus up in 1832 specially to hold this bird.",
+   "key_sha256": "23a8ec128a05e1f75264defc86277b617f2569a9569b3dd1d5f3ae046c763bf7",
+   "note": "The grounds say it is 'one of […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "842700277aae94a74d810a647f2da699d6356062015ee9eef1c5b5b40520b3a2",
+   "note": "The reader took the picture under 'insects' for a scarab beetle and judged it a stand-in, so 'a beetle stands for insects' is right. 'insects', 'seeds' and 'berries' all appear in the Wikipedia sentence 'eating insects, seeds […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Texas to Nova Scotia”, and the map does not draw it: the two ends of the breeding range (“from … to …”): limits, not lands of their own.",
+   "key_sha256": "ee2e5a12b9b8544d81eacced65b9f134a8b4422a41bc36670b80c312a6b4cc05",
+   "note": "In 'Breeds from Texas to Nova Scotia', 'from … to …' marks the two ends of a range, which the rule counts as limits. Leaving it undrawn is correct.",
+   "rests_on": [
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the interior to the head waters of the Missouri; thence to Lake Huron”, and the map does not draw it: a part of the land told without a name (“the interior”), then limits set by a river’s head waters and by a lake; no area of the map’s set has these names.",
+   "key_sha256": "7c7b43288087799941a787215f4a599b5e0bb43e99e3776811c3279558bf2545",
+   "note": "'throughout the interior to the head waters of the Missouri; thence to Lake Huron' names an unnamed part ('the interior'), a river's head waters and a lake. None of these is an area of the map's set.",
+   "rests_on": [
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Southern Districts”, and the map does not draw it: a part of the United States told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "ce9788cfd86e6bba4a71bb6bbf9d080beca3dfaa6edc4f1c2b80e2aa95a5a056",
+   "note": "'many of them remain in the Southern Districts' is said within 'residents of the United States'. It is a part of the United States told by a direction, not an area name of the set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Middle Districts”, and the map does not draw it: a part of the United States; no area of the map’s set has that name.",
+   "key_sha256": "3b1bef72a5e1b289c277bb906951dca01ede08d933e4c45e1c8aec288b45d488",
+   "note": "'in the Middle Districts more usually only one' refers to a part of the United States in Audubon's usage. It is not an area of the map's set.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44, but for Canada, which a sentence of Wikipedia’s adds. Every land is filled whole, though the first line below gives as breeding lands only the south of Canada and, in the United States, the east-central part. The map does not show the yearly moves between north and south that the lines below tell of.",
+   "key_sha256": "5d64bd00e35b6cd86bdb35acb413b873cdc752694672d621b40df215dfeac5de",
+   "note": "The map lists Lives: United States (main part), All year: Louisiana and Breeds: Kentucky, all from the book. Canada is from the Wikipedia sentence 'across southern Canada […]'. The note rightly says that lands are filled whole although the breeding line names only the south of Canada and the […], and that migration is not drawn.",
+   "rests_on": [
+    "habitat6",
+    "range5",
+    "nest7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in all parts of the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e6a38af615dee6370db85e00c85a879efbc700855976d3276be959149ac8f57f",
+   "note": "'The Red-headed […] found in all parts of the United States' names the land and says the bird is found there. This carries 'Lives' for United States (main part).",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kentucky” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Kentucky, the Red-headed Woodpecker rears two broods each year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06ac6ae5e136d84a7064848986b81aea82307b309546ba2f1f9395bb08886916",
+   "note": "\"In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year\": the book says the bird nests in Kentucky, which carries \"Breeds\".",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Great numbers spend the winter in Louisiana”. The legend’s word rests on: “In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7bb843cd78368f39a198a5d6a9e0c23962586da5e7b5ee45988df5f1527d2f1d",
+   "note": "The book says the bird breeds in Louisiana (\"rears two broods each year\") and that \"Great numbers spend the winter in Louisiana\". Neither sentence says it stays the whole year, so \"All year\" is only inferred from the two together.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "808ec94e45e46285129d96fc91079ef5856e857b305c2a1110044e4e9143d3a6",
+   "note": "\"Its breeding habitat […]\" names breeding in a part of Canada, and by the stated clause a part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3a346dcdad9ab095f92497b557cfdccfd2083bd80e48695015d7f79213db0223",
+   "note": "\"leading to its […]\" names no Red List category and no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red head",
+   "key_sha256": "647c8e49f4d0d2b8bbe8568fa72089085c47b5398143655f11cfe2bedbdf6366",
+   "note": "The part under it speaks of the bird's \"red head and neck\" and says it is \"entirely crimson above […]\", so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average: 76 g.",
+   "key_sha256": "c8734ecb696db5a613f0b20ea134727d8ab3f9e2044b24dedbf2793b79b42aa3",
+   "note": "\"with an average […]\" gives the same figure and unit.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "76e06bf61bff1793b24ed297c00120a948635f1db62665ba748a304acac1d92c",
+   "note": "\"measure from 19 […] ... in length\": the figure is the length.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b92435d0d536f17baa5cb45579c9b6b42dbe632f2fe2a3d3ac9f22f96fa6acfc",
+   "note": "\"with a wingspan […]\": the figure is the wingspan, i.e. the wings spread.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7a5da0d0e4dfd94aa6ce7335b0ceca4358b427c55379a2b5a6303f2c22d3b12f",
+   "note": "The part holds the length, wingspan, weight and bill measures and the plumage marks (\"triangular patch of white\", \"white secondary flight feathers\"), which fits \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "f9a207e2cbd6ed873dd2f27a6c7178732d150c742da86ad3503bdaaad4c1f8e2",
+   "note": "The ground is Audubon's The Birds of America, vol. 4, 1840–44, a book of those years, and it says \"The female lays from two to six eggs\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", and the label \"On the game card, the nest is:\" claims only that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "da2f4e4422b94acd08e9893840a00327766499426d900b70ebbb7d0cef8e55e9",
+   "note": "Under the title stand the parents' territorial defence, the male's calling and drumming (\"tchur-tchur\"), the mostly monogamous pairing and Audubon's account of the bird that \"utters a cry\". All are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "voice3",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3f3576a5afffd1ee8ad3f62b43472c32fe3b0f54cf6a5cef0c69819b49eb6afe",
+   "note": "Under the title stand the range (\"found in temperate […]\", breeding across \"southern Canada […]\"), the map drawn from Audubon's places and the migration and wintering range. All of it says where the bird lives, so the plain title claims nothing more.",
+   "rests_on": [
+    "habitat6",
+    "nest7",
+    "wp:lead/p1/s2",
+    "range5",
+    "nest7",
+    "habitat10",
+    "habitat10",
+    "range1",
+    "nest7",
+    "habitat6",
+    "range5",
+    "nest7",
+    "habitat10",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status/p3/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4",
+    "range6",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book calls the number of insects it destroys incalculable: a full return to the farmer for the mischief it does in his garden and fields.",
+   "key_sha256": "7d981bbc2ac93dc9386a40e3756579996fa7d6ce1c8e7c984f5b67f03cd83425",
+   "note": "The book says the number of insects destroyed is 'incalculable' and 'affords to the husbandman a full return for the mischief which it commits in his garden and fields'. The line leaves out 'alone' and 'of all sorts', which is allowed.",
+   "rests_on": [
+    "food12"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the breeding season a grown male sets up a territory, then calls and drums to draw a mate. On its territory the species drums, or calls “tchur-tchur”.",
+   "key_sha256": "bbde39f85d775a03df41d21d02cbfa8923d12d8e84a6832111aaef0d2c4adf10",
+   "note": "The grounds say a 'mature male… will establish a […]' and that the species 'gives a […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, for the book’s “all parts of the United States”. Louisiana is drawn as “Winters” for the book’s own sentence on it; the book also has two broods a year reared there. Texas and Nova Scotia, the book’s two ends of the breeding range, are not marked by themselves.",
+   "key_sha256": "d668bd3450a1c2aeaaee72c28835f304d978e1adfbf89b6ecc1d57f6fc653448",
+   "note": "The map's own account gives Lives: United States (main part) and Winters: Louisiana, with 'from Texas to Nova Scotia' named but not drawn. The book's sentences give 'spend the winter in Louisiana' and 'In Louisiana… rears two broods each year', so the line matches both.",
+   "rests_on": [
+    "habitat6",
+    "range5",
+    "nest7",
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44, but for Canada, which a sentence of Wikipedia’s adds. Every land is filled whole, though the first line below gives as breeding lands only the south of Canada and, in the United States, the east-central part. The map does not show the yearly moves between north and south that the lines below tell of.",
+   "key_sha256": "188463da8859489440178e4109aa34cb05211e1cfbe07723d18056f91636bd35",
+   "note": "Only Canada is filled from Wikipedia's 'southern Canada'; the rest is filled from the 1840–44 book. The first line below names 'south of Canada' and 'east-central part of the United States' as breeding lands, and the migration lines speak of moves the map does not show.",
+   "rests_on": [
+    "habitat6",
+    "range5",
+    "nest7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Kentucky” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc65f44dd6e275a94488cbe85535a7d2af9843a540d5fb0068a28ac40f0fd24a",
+   "note": "'In Louisiana and Kentucky… rears two broods each year' names Kentucky as a place where the bird nests, which carries 'Breeds'.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Great numbers spend the winter in Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "60d41284be5594cc83c868f36d2d89d2e61e64dc5957aa7b87bc200cf686546c",
+   "note": "'Great numbers spend the winter in Louisiana' names Louisiana as a place where the bird winters, which carries 'Winters'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "20f2dfb4c37c64eeb80affc71203493b8b6e55fd893f7f9deb465b805694f399",
+   "note": "Under the title stand territorial behaviour, pairing, calls and drumming, and the book's account of the bird on a house roof uttering a cry. All of this is behaviour and voice.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "voice3",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "bd8c32acb511d27f603ba5f7bd12e6addad51e3d6ec2957f3cacf0f29fbd7e06",
+   "note": "Under the title stand range, breeding habitat, wintering and migration, from the book and from Wikipedia. 'Where it lives' claims nothing beyond these.",
+   "rests_on": [
+    "habitat6",
+    "nest7",
+    "wp:lead/p1/s2",
+    "range5",
+    "habitat10",
+    "habitat10",
+    "range1",
+    "nest7",
+    "habitat6",
+    "range5",
+    "nest7",
+    "habitat10",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status/p3/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4",
+    "range6",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes erythrocephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Mark Catesby, an English naturalist, described and drew it in a book that came out from 1729 to 1732. In it he used the English name “Red-headed Wood-pecker”.",
+   "key_sha256": "8b52a6f532dd9bce61bf91f7dc55f00056222e748993a22b9c91d5433b6da137",
+   "note": "The grounds say \"The English naturalist […]\" and that he \"used the English […]\"\". The line drops the article \"The\" and the Latin name, which is leaving out, not adding.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  }
+ ]
+}

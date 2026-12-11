@@ -1,0 +1,780 @@
+{
+ "bird": "Ibidorhyncha struthersii",
+ "slug": "ibisbill",
+ "name": "Ibisbill",
+ "sources": {
+  "wikipedia": "Ibisbill",
+  "wikidata": "Q217704"
+ },
+ "why": [
+  "The bill is the lead: the bird is named for it, the article sets it beside an ibis’s, and the old book’s own name for the bird begins with the bill’s colour. The leaves of the book’s account hold no figure, so the page opens with the bird measured against its bill on one ruler.",
+  "The old book’s account is short and says itself that nothing had been reported of the bird’s habits; it gives the colours, the old name and the old range, and the article gives the rest. Habitat is a full part because the bird is tied to one kind of river."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bill like an ibis’s",
+   "tiles": [
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its long, crimson bill curves downward like the bill of an ibis, though an ibis is no relative of this bird.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "bill1b",
+      "say": "In the air it looks like an ibis too: it flies with its neck stretched out, on rounded wings.",
+      "on": [
+       "wp:Description/p1/s13"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "38–41",
+         "unit": "cm",
+         "as": "38–41 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "6.8–8.2",
+         "unit": "cm",
+         "as": "6.8–8.2 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill2",
+      "say": "An old book, John Gould’s The Birds of Asia (1850–83), calls this bird by an older name, the Red-billed Erolia. It gives the bill as “coral-red”.",
+      "on": [
+       "H:s",
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "bill2b",
+      "say": "In certain of its specimens the bill was “reddish horn-colour” instead. The book guesses that these may be females, or young males that do not have their full plumage, all their grown feathers, yet.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fam1",
+      "say": "The waders are its relatives, yet it is so unlike them that it has a family of birds all to itself, the Ibidorhynchidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "fam1b",
+      "say": "A group that holds the oystercatchers, the avocets and the stilts seems to be its nearest kin.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "w",
+         "fig": "270–320",
+         "unit": "g",
+         "as": "typically weighs 270–320 g",
+         "on": [
+          "wp:Description/p1/s10"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "How heavy, a grown bird",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067:2"
+        },
+        "other": true
+       },
+       {
+        "label": "Weight at hatching",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s range. The two below are Wikidata’s figures, which it marks “adult weight” and “birth weight”."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is grey, and white on the belly. Its face is black, and so is a band across its breast.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The old book adds a “conspicuous streak of white” that parts the black of the head and face from the pale grey neck.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look alike. The female’s bill is slightly longer, and she weighs slightly more.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A young bird has no black on its face or breast, and its bill is duller.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Breeding height",
+        "stat": {
+         "id": "alt",
+         "fig": "1,700–4,400",
+         "unit": "m",
+         "as": "typically between 1,700 and 4,400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "When not breeding, may go down to",
+        "stat": {
+         "id": "alt-win",
+         "fig": "100",
+         "unit": "m",
+         "as": "100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the shingle of river banks, in the Himalayas and on central Asia’s high plateaux.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "For all its striking looks, it does not catch the eye in the stony places where it lives.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Typically it is found in river valleys 100 to 1,500 m wide, where sand and silt lie in patches among the pebbles and small boulders of a shingle bed.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "To feed, it has to live beside slow water. That limits where it can live, though its range is large.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "Specimens of it were seldom found in Indian collections, says the old book. From that it calls it “pretty certain” that the bird’s habitat is “somewhat restricted”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "caddisfly and mayfly larvae"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "grasshoppers"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A maggot stands for “caddisfly and mayfly larvae”, a cricket for “grasshoppers”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds by probing beneath the rocks or the gravel that lie on the beds of streams.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It takes a variety of invertebrates (animals without a backbone), some from land and some from water, and small fish as well.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four oval eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval. They are laid as April ends and May begins; the exact time shifts with the weather.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is hardly more than a scrape in the ground. Sometimes it may have a lining of small pebbles. It lies on a bank, an island or a peninsula of the river.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Both parents take their turns on the eggs. How long the eggs take to hatch is not known exactly.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Young from the brood before may lend a hand at the nest; so it is suspected.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A small flock",
+        "stat": {
+         "id": "flock",
+         "fig": "8",
+         "unit": "birds",
+         "as": "up to eight birds",
+         "on": [
+          "wp:Behaviour/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "One group reported",
+        "stat": {
+         "id": "group",
+         "fig": "25",
+         "unit": "birds",
+         "as": "25 ibisbills",
+         "on": [
+          "wp:Behaviour/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In autumn and winter it typically keeps to itself, though pairs and small flocks are met with too.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It breeds apart from others of its kind and holds a territory. Where fitting ground is scarce, though, ibisbills can end up breeding next to one another.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "In the breeding season it is known to run a short way with its head held low, and to stand up straight only for a look around.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "As a rule it is not shy of people. It calls klew-klew, a ringing sound like the call of a greenshank.",
+      "on": [
+       "wp:Behaviour/p1/s4",
+       "wp:Description/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "The old book regrets that “even now, after a lapse of five-and-twenty years”, no account of the bird’s habits had been received.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Kazakhstan is filled whole, though its sentence names only river valleys there. Of Russia, only the two areas that bear the Altai’s name are filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "KAZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Kazakhstan"
+     }
+    },
+    {
+     "area": [
+      "RU-AL",
+      "RU-ALT"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Altai"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from two sentences of Wikipedia’s; the old book’s words fill no land. Kazakhstan is filled whole, though the article names only river valleys in the Tien Shan there. Of Central Asia, which the first line below names as a whole, no other land is filled: Kazakhstan is the one land of it that the lines name by itself. Russia is filled in the Altai alone. Not drawn: the Himalayas and the Tien Shan (mountains), Lake Issyk-Kul, Manchuria (the range only reaches its border) and Nepal (in the old book, one end of a stretch of slopes).",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "hab1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common in the Himalayas and in Central Asia. One end of its range is Lake Issyk-Kul, the other the southern edge of Manchuria. In Russia it is found in the Altai.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The highlands of the Tien Shan are home to it as well. In Kazakhstan it is found there in river valleys, those of the Chilik and the Issyk among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The old book has it on the southern slopes of the Himalayas, from “Nepaul” (Nepal) to “our western frontier”: “probably the only parts of the country it frequents”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large: an estimated 5 million square kilometres. It is not believed to be shrinking or breaking up into pieces.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "How many ibisbills there are is unknown; the thinking is that they are not getting fewer.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is a good swimmer, and would rather swim across a river than fly over it.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To scratch the feathers of its head, it brings its toes up over the wing. Plovers and lapwings scratch that way too. Stone-plovers do not: they are among the waders that reach straight up from under the wing.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Soon after an ibisbill dies, its legs turn crimson, close to the shade of its bill.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A breeding adult’s legs are greyish purple. The old book, of 1850–83, gives the feet as red.",
+      "on": [
+       "wp:Description/p1/s5",
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The species is named after a Dr. Struthers. He gathered specimens of it in the Himalayas.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1831 Vigors described the species from a painting of John Gould’s.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Two years before that, Brian Hodgson had sent Bengal’s Asiatic Society a manuscript that called it the “Red-billed Erolia”. It came out only in 1835, and the editor apologised.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its toes number three, with no hind toe; a small web joins the outer toe to the middle one.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "details of the foot; the page is long, and the legs have their fun fact"
+  },
+  {
+   "say": "Wikidata has a clutch of 4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside Wikipedia’s two to four, which stands on the face as the figure"
+  },
+  {
+   "say": "Breeding has been recorded down to a height of 500 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a third row on the ruler of heights; the usual span and the winter low tell the story, and the page is long"
+  },
+  {
+   "say": "It seems that a bird breeds with one mate.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the article hedges it and says no more; Nesting has four tiles"
+  },
+  {
+   "say": "In winter the birds tend to be rather still, and grow livelier and noisier as breeding nears.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "Behaviour has four tiles; the old book’s line on the unknown habits was kept instead"
+  },
+  {
+   "say": "The larvae it eats are ones that hide in streams, beneath boulders.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the line on probing under rocks already says where it looks for food"
+  },
+  {
+   "say": "Near the nest the grown birds are said to behave much as lapwings do.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "hearsay in the article, and it tells a child nothing without knowing lapwings"
+  },
+  {
+   "say": "The plate of the old book shows the bird at its natural size, with a smaller figure in the distance.",
+   "on": [
+    "size4"
+   ],
+   "why": "the leaves in hand hold no figure, so the page shows no plate to speak of"
+  },
+  {
+   "say": "Hodgson later proposed another genus name, Clorhynchus, and called Gould’s description inaccurate.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a quarrel over names that a child of ten would not follow"
+  },
+  {
+   "say": "The old book finds the black breast band of very different breadth from specimen to specimen, and the face greyish in some.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the same passage’s guess about the horn-coloured bill is in the lead; one line of it is enough"
+  },
+  {
+   "say": "The old book gives the tail as grey, barred irregularly with brownish black, the outer feather on each side white.",
+   "on": [
+    "size3"
+   ],
+   "why": "the look is told from the article and from the book’s white streak; the tail would crowd the part"
+  },
+  {
+   "say": "Its order of birds also holds the gulls, the terns, the auks, the skuas, the plovers and the sandpipers.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the lead already says whose relative it is"
+  },
+  {
+   "say": "A large range and numbers that are thought steady are the article’s reasons for the status.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "the status is Wikidata’s alone on this site; the two facts stand as lines of their own"
+  },
+  {
+   "say": "Such valleys tend to have very few plants and gentle slopes, so that the water flows slowly.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the next line already says that the bird needs slow water; the page is long"
+  },
+  {
+   "say": "The article calls the scratch over the wing an indirect way of reaching the head.",
+   "on": [
+    "wp:Behaviour/p3/s2"
+   ],
+   "why": "the fun fact says what the bird does; the name of the pattern adds nothing for a child"
+  },
+  {
+   "say": "It has no subspecies (the article’s word is monotypic).",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a dry fact for a child of ten; the lead already says it has a family to itself"
+  },
+  {
+   "say": "The old book is Gould’s own and heads its account Ibidorhyncha Struthersi, Vig.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the lead already gives the book, its writer and its name for the bird"
+  },
+  {
+   "say": "Only from the Himalayan slopes had the old book’s writer received examples of the bird.",
+   "on": [
+    "range1"
+   ],
+   "why": "the Range line quotes the same passage; the line on Indian collections says as much"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan with a source that this page may use.",
+   "looked": "Wikipedia, “Ibisbill”, the revision of 15 November 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q217704, as it stood on 14 November 2026: one wingspan, 74 centimetres, and the only source it names for it is a handbook that this site never copies from; so this page does not show it. Gould, 1850–83, vol. 7, the unnumbered page of the account: none in the passages in hand."
+  }
+ ],
+ "doubts": [
+  "The legs: the article’s opening calls them red; its Description gives greyish purple for breeding adults, dull sepia or greenish for others, and a change to crimson soon after death; the old book says “feet red”. The page sets the book’s red beside the change after death in one fun fact and draws no conclusion of its own; the opening’s red is not used.",
+  "The weight: Wikipedia has a usual span of 270–320 g; Wikidata 294 g, marked adult weight, and 37 g, marked birth weight, both from one study. They agree; all three stand on one ruler, and the 37 g is named as the weight at hatching, as other pages of this build name that mark.",
+  "The clutch: Wikipedia two to four, Wikidata 4. Wikipedia’s span stands as the figure; Wikidata’s 4 lies inside it and is not shown.",
+  "Wikidata has six statements “endemic to”, each naming one park or reserve of India, each with a web address as its reference. A bird cannot be found only in each of six places, and the article gives it a range of millions of square kilometres: none of the six is shown.",
+  "Wikidata’s wingspan (74 cm) names as its only source the printed handbook that came before one of the sites this site links and never copies: not shown, and said under “Looked for, and not found”. The note cannot name the handbook, because the checker lets the names of those sites stand only in the links.",
+  "The book’s year: the packet’s citation gives 1850–83 for the whole work, and the page says so. The passage’s “five-and-twenty years” is counted from a time the passage does not name; the page quotes the words and gives no year for them.",
+  "The book’s range: “the country” and “our western frontier” are not named in the passage (the writer speaks of Indian collections in the sentence before). The page quotes both and names no country for them.",
+  "The map, the book: the passage’s only name of a land is “Nepaul”, and it stands as one end of a stretch of mountain slopes (“from … to …”). By the rule of names a limit is not filled, so the book fills nothing. A first build listed the book’s words as not drawn in the box “About this map”; the checker lets that box speak of no book where no book fills a place, so the spec has no map of the book’s at all: the book’s words are told in a line of the Range and named in the line under the map.",
+  "The map, Kazakhstan: its sentence names only river valleys of the Tien Shan within that land, a small part of a very large land. Filled whole by the clause “part”, as the rule of 6 Dec 2026 has it; the line under the map says which part is named. Leaving it plain would have left the map with next to nothing.",
+  "The map, Russia: its sentence places the bird in that land’s Altai. The set has two areas that carry that name (Gorno-Altay and Altay), so those two are filled and not Russia whole. It is not sure that the sentence means the two areas and not the mountains alone; a builder may rule otherwise.",
+  "The map, Central Asia: the set has an area of that name (five lands from Kazakhstan to Turkmenistan). The article calls the bird common there in one sentence, names only the south of it for breeding in another, and gives the range by two ends, a lake in the east of that area and the border of Manchuria far to the east of it; its Central Asia is plainly a wider and looser region than the set’s. So the area is not filled whole: of its lands only Kazakhstan, which a sentence names by itself, is filled, and the line under the map says so. This is the narrower of two readings; a builder may rule otherwise.",
+  "The map, Manchuria: named only as the land whose southern border the range reaches, and no area of the set has that name; not filled.",
+  "The list of rivers in the article’s sentence on Kazakhstan holds a name that is a mountain range elsewhere (Dzhungar Alatau); the page names two of the rivers and not that one.",
+  "S3: one sentence of the article speaks of a status (wp:Conservation_status/p1/s3): the same status as Wikidata’s, with no year. Nothing is added to the status tile.",
+  "The call is given in the article’s spelling, klew-klew, inside a line of the page’s own.",
+  "Food pictures: the build has no picture of a fish, so the small fish are said in a line. The maggot under the larvae and the cricket under the grasshoppers are new pairs, named as stand-ins, and wait for the reader of pictures.",
+  "The scratching: a first wording of the fun fact (“other waders, such as stone-plovers”) was doubted in round 601, since plovers and lapwings are waders too; the fact now names both groups as the article does."
+ ]
+}

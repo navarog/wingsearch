@@ -1,0 +1,711 @@
+{
+ "bird": "Monticola solitarius",
+ "slug": "blue-rock-thrush",
+ "name": "Blue Rock-Thrush",
+ "sources": {
+  "wikipedia": "Blue_rock_thrush",
+  "wikidata": "Q152144"
+ },
+ "why": [
+  "Both sources meet in one thing: the article explains the second word of the scientific name as the solitary one, and the writer of the 1873 book watched the bird sit alone on house walls in Malta, whose national bird it is today. So the lead is the bird that sits alone.",
+  "The book’s account is short: an older name, the lands, the habit of sitting alone and a guess about an old saying; it has no measures, no nest and no eggs. The figures (length, clutch, years of life, pairs and territory on one Korean island) are the article’s. The page has no picture, because the packet names no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that sits alone",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Solitarius, the second word of its scientific name, means “solitary”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1873 book says the word points to a habit of the bird’s. The book itself calls the bird by another scientific name, Petrocossyphus cyanus.",
+      "on": [
+       "habits3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The book’s writer watched the bird in Malta. There it was often to be seen perched alone on the front walls of the flat-roofed houses, and on the Maltese islands he never saw two together on the same wall.",
+      "on": [
+       "habits4",
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Malta has made it its official national bird; it has held that place since 1971.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "21–23",
+         "unit": "cm",
+         "as": "21–23 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In one subspecies, the one the article calls the nominate, a breeding male cannot be mistaken: he is blue-grey all over, except for his darker wings.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Females and young birds are much plainer: dark brown above and, below, a paler brown with a scaly look.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In the subspecies philippensis the male is rufous-chestnut, a reddish brown, from the middle of his breast down to under his tail.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The bird is the size of a starling, and its bill is long and slim.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The rock thrush has reddish outer feathers in its tail. In the blue rock thrush neither sex has them.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The 1873 book calls its colouring unusual. The book’s figures, drawn life-size from specimens from Mentone, show what its writer took for a male and a female.",
+      "on": [
+       "habits2",
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it takes to the mountains, where the land is open. Its usual places are rocky cliffs, escarpments (steep slopes) and outcrops of rock on the coast.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "From 2005 to 2009 a study looked at the blue rock thrushes of Hongdo, an island of South Korea. For a home the birds there strongly preferred cliffs of rock, and bare rock faces above all.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "On Hongdo, by the study’s estimate, there were about 8 breeding pairs on one square kilometre. A territory there was about 2.87 hectares on average. Both numbers are for that island.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "It lives beside people too: in Malta, pairs have been found that live in towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A flying beetle stands for “insects” and a snake for “reptiles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore: it eats both animals and plants. Insects of many kinds and small reptiles are on its list, and so are seeds and berries.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "usually lays 3–5 eggs",
+        "on": [
+         "wp:Behaviour/p1/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Weight at hatching",
+       "stat": {
+        "id": "hatch",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure; the item calls it the birth weight."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes its nest in a hollow in the rock or in a wall. The eggs it lays are usually three to five.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "El Bouni, in Algeria, has the first confirmed successful nest in a town. A study followed the birds there through three breeding seasons, 2016 to 2018.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "That nest was under the roof of a house where people lived: very unlike the cliffs and rocky outcrops the bird usually picks.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male’s call is clear and tuneful. It resembles the rock thrush’s call, but is louder.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The birds of the Europe group and of the Asia group each have a long song and a short one, made of much the same tuneful whistles and trills, and of notes that are more burry.",
+      "on": [
+       "wp:Vocalizations/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "In the Asia group, birds use their long song a little more.",
+      "on": [
+       "wp:Vocalizations/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The birds that live in Indonesia have four basic calls.",
+      "on": [
+       "wp:Vocalizations/p2/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A wild bird’s life",
+       "stat": {
+        "id": "life",
+        "fig": "5–10",
+        "unit": "years",
+        "as": "typically lives 5-10 years",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s7"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-FXX",
+       "su-PRX",
+       "su-ESX",
+       "DEU"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range6",
+       "from": "found in France, Portugal, and Spain",
+       "to": "in the south of Germany"
+      }
+     },
+     {
+      "area": [
+       "EGY",
+       "DZA",
+       "sub-northern-africa"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range6",
+       "from": "Egypt, Algeria, Northern Africa",
+       "to": "Egypt, Algeria, Northern Africa"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range5",
+       "from": "even in India",
+       "to": "even in India"
+      }
+     },
+     {
+      "area": "MLT",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habits4",
+       "from": "what I saw of it in Malta",
+       "to": "what I saw of it in Malta"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range6",
+       "from": "in Savoy",
+       "to": "in Savoy"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range6",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "an old name: the Palestine of an 1873 book is no one area of the map’s set, and by a ruling of 7 Dec 2026 on that name it is not drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "France, Portugal and Spain are filled as their main parts; Germany, India and Malta whole, though of Germany the book names only the south. Northern Africa is filled whole for the book’s own words, beside Egypt and Algeria. Savoy and Palestine are not drawn.",
+    "on": [
+     "range6",
+     "range5",
+     "habits4"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873 alone. Not drawn: the rest of southern Europe; Central Asia, northern China and Malaysia, the ends of the Asian breeding range; Indonesia, which this page names for its birds’ calls; the winter lands south of the Sahara and in south-east Asia; Great Britain, where the book only expected a stray; South Korea, named for a study on one island, Hongdo; and North America, with its three sightings. India is “Lives” for the book and a winter land in the article. Germany is filled whole for the book’s “the south of Germany”; a line below, from the article, has the bird in Europe’s north and west as a visitor, a very uncommon one.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "hab2",
+     "beh3",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands are the south of Europe and the north-west of Africa, and then a band of Asia: from Central Asia as far as northern China and Malaysia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The birds of Europe, north Africa and south-east Asia mostly stay all year, except for moves up and down the mountains. Other Asian birds migrate more: they spend the winter in Africa south of the Sahara, in India and in south-east Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "To the north and west of Europe it comes as a visitor, and a very uncommon one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The 1873 book, on the birds of Great Britain, had little doubt that the bird would sooner or later be counted among that country’s accidental visitors, since it lived as near as France, Portugal and Spain.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The 1873 book called it a common bird of the lands further south and east, “even in India”.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Three sightings are known from North America: one of 1997 in British Columbia, one of 2024 in Oregon and on the Farallon Islands, and one of September 2026 in Portland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1873 book says most writers of its day took this bird to be the “sparrow which sitteth alone on the house-top”. Having watched it in Malta, the book’s writer thought they were probably right.",
+      "on": [
+       "habits2",
+       "habits4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Malta’s former currency had coins of Lm 1, and this bird was on them.",
+      "on": [
+       "wp:In_culture/p1/s3",
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Maltese the bird is called Merill, and it runs deep in Malta’s culture. It has inspired songs, poems, stamps, cartoons and place names, books too, and old sayings about talkativeness.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described the bird in 1758 and named it Turdus solitarius. That was in his Systema Naturae, tenth edition.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Monticola, the first word of its scientific name, joins the Latin for “mountain” and “to dwell”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Wikipedia’s article counts it as a chat. It looks like a thrush and was once counted in the family Turdidae; then molecular studies of kinship put the rock thrushes closer to the Old World flycatchers.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Five subspecies are recognised. A formal proposal of 2010 would split the bird into two species, a western and an eastern one; early in 2026 there was still no agreement on it.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s5",
+       "wp:Taxonomy/p4/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The first of these birds to be described came from Italy.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the place a specimen came from in the 1700s, not a line on where the bird lives; it would put one more land on the page that the map leaves plain"
+  },
+  {
+   "say": "A child-care centre and a high-income fund carry its name.",
+   "on": [
+    "wp:In_culture/p1/s5"
+   ],
+   "why": "not worth a child’s while; the line on Malta’s culture has enough"
+  },
+  {
+   "say": "Hongdo’s birds come in spring and are gone by autumn, so they are migrants and not residents.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "one island’s birds; the Range already says which birds stay and which migrate, and the page stood at its sixty statements"
+  },
+  {
+   "say": "On the Maltese islands sparrows were abundant while the writer of the 1873 book never saw two of these birds together.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the lead has the half that is about this bird"
+  },
+  {
+   "say": "The calls of the birds of Indonesia are strongest at around 1.6 kHz and last from 200 to 1500 ms.",
+   "on": [
+    "wp:Vocalizations/p2/s7",
+    "wp:Vocalizations/p2/s8"
+   ],
+   "why": "measures of sound that a child of ten cannot use; the page gives the number of basic calls, four"
+  },
+  {
+   "say": "Its breeding and winter ranges overlap in part with the common rock thrush’s.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a line about two birds at once, and its lands are named for the overlap, not for this bird alone"
+  },
+  {
+   "say": "Five other rock thrushes look especially like it, each told apart by its colours.",
+   "on": [
+    "wp:Similar_species/p1/s2"
+   ],
+   "why": "a list of other birds’ marks; the page keeps the one comparison the Description makes, with the rock thrush’s tail"
+  },
+  {
+   "say": "Nobody is sure that the bird of Oregon and the bird of the Farallon Islands, both of 2024, were one and the same.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "a doubt about two sightings; the fun fact already counts them as one of three"
+  },
+  {
+   "say": "Wikidata has a clutch of 4.2 and 13 days on the eggs.",
+   "on": [
+    "wd:P7725",
+    "wd:P7770"
+   ],
+   "why": "the first is no whole number (by its look a mean, and the item does not say so); the second names as its source a work this site links and never copies"
+  },
+  {
+   "say": "On Hongdo the study’s writers concluded that how a place is built mattered more to the birds than how much food it had.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "a finding of one study on one island, and hard to say plainly; the line above it has what the birds chose"
+  },
+  {
+   "say": "One big reason why the split is not agreed: the subspecies are able to breed with one another.",
+   "on": [
+    "wp:Taxonomy/p4/s6"
+   ],
+   "why": "the line on the split is long enough for a child; the reason is the scientists’ business"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blue rock thrush”, the revision of 27 November 2026: no sentence gives one. Wikidata, item Q152144: no wingspan. Gould, 1873, vol. 2, the passages held of the bird’s account: none."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight of the grown bird.",
+   "looked": "Wikipedia, “Blue rock thrush”, the revision of 27 November 2026: no sentence gives one. Wikidata, item Q152144: its only mass is 5.95 gram, marked “birth weight”. Gould, 1873, vol. 2, the passages held of the bird’s account: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird today, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Blue rock thrush”, the revision of 27 November 2026: no sentence speaks of either. Wikidata, item Q152144: the status alone. Gould, 1873, vol. 2, the passages held of the bird’s account: none."
+  }
+ ],
+ "doubts": [
+  "The book’s name: Gould’s heading of 1873 is Petrocossyphus cyanus, with the English name Blue Rock-Thrush as today. The page says so once, in the lead, where it first rests on the book.",
+  "The map, the book’s fills: France, Portugal and Spain as their main parts (ruling 1 of 7 Dec 2026: a land of Europe); Germany whole for “the south of Germany” (the set has no main part of Germany); Malta for what the writer saw there; India for “even in India … a common denizen”; Egypt, Algeria and the subregion Northern Africa for the three names the book sets side by side. Savoy has no area; Palestine is not drawn by the ruling on that name.",
+  "India: the book calls the bird a common denizen there, the article names India as a winter land of Asian birds that migrate. The map keeps the book’s “Lives” (a sentence may not paint over the whole of a book’s fill) and the line under the map says what the article says.",
+  "Germany and France: the article has the bird in the north and west of Europe as a visitor, and a very uncommon one, and names no land there; the book says it is found in France and occurs in the south of Germany. Both are shown: the fills are the book’s, and the line under the map sets the article’s line beside Germany’s fill.",
+  "S1: no place of the map rests on a sentence. Indonesia was tried as “Lives” (clause “named”) for the sentence on the calls of the populations there, and Malaysia as “Breeds” (clause “end”, joining Indonesia); the second reader of round 601 doubted Indonesia, as a land named only in passing in a sentence about calls. It was taken out, and Malaysia with it: without Indonesia that end of the range would stand apart from every other fill.",
+  "Not filled, though sentences name them: Central Asia and Malaysia (ends of the range that would stand apart from the other fills), China (the sentence names only its north, a small part beside the land, and as an end; left plain, the narrower reading), Indonesia (named in a sentence about calls), South Korea (one small island, Hongdo), British Columbia and Oregon (three sightings in all of North America), Italy (the place the first specimen came from; not on the page). The regions southern Europe, north-west Africa, sub-Saharan Africa and south-east Asia are not filled as wholes; of north Africa the book’s own fill covers the subregion.",
+  "The two numbers from Hongdo (pairs on a square kilometre, the size of a territory) stand in a sentence that does not name the island; the sentence that opens the study’s account does. So they are told in one line of the Habitat (hab3), under the line on the study: it rests on both sentences and names Hongdo. They are not shown as figure boxes, because a figure rests on one sentence and its box would name no place. The line keeps the sentence’s own hedges (about, estimated, averaged).",
+  "The weight at hatching is Wikidata’s only mass (5.95 g, marked “birth weight”, citing a paper on birds’ body sizes); it is shown as Wikidata’s, with what the item calls it. No source in hand gives a grown bird’s weight.",
+  "S3: no sentence of the article names a status, the IUCN or a list; nothing is added to the status tile.",
+  "“Nominate”, “escarpments” and “interbreed” are the article’s words; the page keeps each and says beside it what it means or whose word it is.",
+  "The life of 5 to 10 years stands in a sentence about the North American sightings; it is shown as the article’s “typically”.",
+  "Northern Africa: the book sets “Northern Africa” beside Egypt and Algeria. The map’s set has a subregion of that very name (Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia), and it is filled whole by the rule of names, as an earlier page of this build did for another book’s “North Africa”. No row of the rulings of 7 Dec 2026 names the word; it is put to the builder in the hand-back.",
+  "Egypt: the article does not name Egypt, but it speaks of north African birds and of the north-west of Africa, so Egypt is no far land that only the old book names; it is filled for the book.",
+  "Mentone, where the book’s specimens came from, is a town and no land of the map’s set; the line under the map does not speak of it.",
+  "The words on the face are about 1,200 at 55 statements: the line under the map is long, because it names every land that a line of the page names and the map leaves out."
+ ]
+}

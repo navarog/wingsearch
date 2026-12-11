@@ -1,0 +1,76 @@
+{
+ "bird": "Phoenicopterus ruber",
+ "fills": [
+  {
+   "area": "BHS",
+   "kind": "lives",
+   "words": "Bahamas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "Florida",
+   "fact": "map2"
+  },
+  {
+   "area": "CUB",
+   "kind": "breeds",
+   "words": "Trinidad and Tobago, Cuba, Jamaica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JAM",
+   "kind": "breeds",
+   "words": "Trinidad and Tobago, Cuba, Jamaica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "breeds",
+   "words": "Trinidad and Tobago, Cuba, Jamaica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DOM",
+   "kind": "breeds",
+   "words": "the Dominican Republic",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HTI",
+   "kind": "breeds",
+   "words": "Haiti",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ECG",
+   "kind": "breeds",
+   "words": "Galápagos Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Gulf Coast",
+   "why": "a coast, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "and southward",
+   "why": "a direction; the book names no land for it",
+   "fact": "nd2"
+  },
+  {
+   "words": "said to have been N. to S. Carolina",
+   "why": "a limit (“N. to”), which the book gives only as a report (“said to have been”)",
+   "fact": "nd3"
+  }
+ ]
+}

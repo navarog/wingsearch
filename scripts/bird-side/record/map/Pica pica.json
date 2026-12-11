@@ -1,0 +1,66 @@
+{
+ "bird": "Pica pica",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "it occurs throughout Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "nowhere more common than in Norway and Sweden",
+   "fact": "map2"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "nowhere more common than in Norway and Sweden",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland it is said to have been introduced",
+   "fact": "map4",
+   "why": "“generally dispersed over the British Islands”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "the Magpies of those countries, and of France",
+   "fact": "map5"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Orkney, Shetland, or Western Islands",
+   "why": "the book says the bird does not go so far north in Scotland as these islands",
+   "fact": "nd1"
+  },
+  {
+   "words": "the neighbourhood of the rivers Don and Volga",
+   "why": "the book gives this as the bird’s apparent limit in an eastern direction, and it names two rivers",
+   "fact": "nd2"
+  },
+  {
+   "words": "to the borders of the Mediterranean",
+   "why": "a limit (“to the borders of …”): the book says how far through Europe the bird occurs",
+   "fact": "nd3"
+  },
+  {
+   "words": "the British Islands",
+   "why": "a name for a group of islands, not for a single land",
+   "fact": "nd4"
+  }
+ ]
+}

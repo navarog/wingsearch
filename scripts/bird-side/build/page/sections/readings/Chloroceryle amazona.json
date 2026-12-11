@@ -1,0 +1,942 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This kingfisher usually starts its hunt on a perch. From there it dives into the water after its prey.",
+   "key_sha256": "0284dd7649ca7f87db39287c550b3a3c8e7db402536536796a78fe69bcc88db3",
+   "note": "Grounds: \"usually hunts from […]\". The line keeps the hedge \"usually\" and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it hovers before the dive.",
+   "key_sha256": "3961ab4453ae8547bfc7513e8060b0d4b3676395443fdb762ba3eb96c001002e",
+   "note": "\"Occasionally it hovers […]\" is fairly rendered as \"Now and then it hovers before the dive\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of canals made to water farmland, swift and full of small fishes. The bird seemed to prefer them as hunting-grounds to the rocky river-bed.",
+   "key_sha256": "486f5422060428a6459bc8ec7f3515a7aa519eb561ac7400bb20a400a7ce0379",
+   "note": "The book is Sclater and Hudson, 1888–89, which matches. It speaks of \"canals made for the purpose of irrigating the cultivated lands\" with \"a swiftly flowing current\", that \"abound in small fishes\", and says the bird \"seems to prefer them as hunting-grounds to the rocky river-bed\".",
+   "rests_on": [
+    "food1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its shape is a typical kingfisher’s, with a long, heavy bill and a shaggy crest.",
+   "key_sha256": "1569c34e40f6574a1650e94d3cb15fdd3002e29c7b3ca94b5eb5adb88915f140",
+   "note": "Grounds: \"typical kingfisher shape […]\". The line matches them.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its black bill is pale yellow in part, at the base. Its legs are dark grey, and so are its feet.",
+   "key_sha256": "c1d6cba38a581c7cb1efd968934a93eb3e6ef26531c3435e8f48d77d92a36319",
+   "note": "The source says \"some pale yellow […]\". The line says only \"at the base […] bill, which drops that it is the mandible and can be read as the whole bill base. The legs and feet being dark grey matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 30 cm",
+   "key_sha256": "b3eaadb7b80a3da2680e3b788d21cfd6474a139033e8d347e5f026d4b66c6dee",
+   "note": "Grounds: \"about 30 cm […]\". The figure, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 98–121 g",
+   "key_sha256": "8f975fd865b563ba3e458a188186d1a4325d374698916284fadb2b048853cf40",
+   "note": "Grounds: \"Males weigh 98 […]\". The span, the unit and the sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 125–140 g",
+   "key_sha256": "86fa6e42d2718907611158e421ebacbdfb231df08379db17e984cd24a71ea74b",
+   "note": "Grounds: \"females 125 to […]\". The span, the unit and the sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is dark bronzy green above, with a white collar. Chin and throat are white, the breast rich rufous with dark green at its sides, the belly white with dark green streaks along the side.",
+   "key_sha256": "8ae7a7d973261db216ff7465791c2250951066a496f68260afabcd1dd8ced287",
+   "note": "Every detail matches \"dark bronzy green […]\" and \"white chin and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female has no rufous breast: the green of her sides reaches across it, almost to the middle.",
+   "key_sha256": "aba51f63774b446aaca80aff97d949f231842fe949e59d7033c99744e47d34bb",
+   "note": "Grounds: \"Adult females lack […]\". The line matches, including the hedge \"almost\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has it dark green above with a white neck-band, and white beneath with a broad chestnut band on the breast. In the female, it says, dark green takes that band’s place, but not completely. Its measures:",
+   "key_sha256": "100dc8ff87d1caeb5cc0ca3d98d8bc9fe06c27d297f22a175c4b61fdef1425ec",
+   "note": "The grounds say 'Above dark green, with a white neck-band: beneath white, with a broad chestnut pectoral band' and 'Female without the red pectoral band, which is incompletely replaced by dark green'. The book is Argentine Ornithology, 1888–89.",
+   "rests_on": [
+    "size1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on large rivers, slow ones and fast ones alike, and on wooded shores of freshwater lagoons and of lakes.",
+   "key_sha256": "641b5c94f2ac9d4526d416545efebb44176338f703be43867b81fd0ada1c4a69",
+   "note": "The grounds say 'inhabits large rivers […]'. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it is also found in brackish lagoons, among mangroves and in estuaries where the tide comes in.",
+   "key_sha256": "9cac608c53cf3b19cb4deeda5eef04c17cb703517353dee8e6330089000431d8",
+   "note": "'Now and then' keeps the hedge 'occasionally occurs in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers open country to dense forest.",
+   "key_sha256": "5b1583fcf165e0a22f660c8dbd48d4892d3d37feded7a79734a1a95e7ecc28fe",
+   "note": "The grounds say 'favors open landscapes […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is found at heights below 1,200 metres. In Venezuela it occurs as far up as 2,500 metres.",
+   "key_sha256": "a1f20a05b8ae2403185a53d156a3363c4b3aa2cf18cd9b694c3dc5e02e360641",
+   "note": "The grounds say 'mostly found below […]' and 'occurs as high […]'. The line keeps the hedge and the figures.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At “Cosquin”, a book of 1888–89 says, it was usually met with along canals made to water the farmed land.",
+   "key_sha256": "691552a8e8a29268b1dffa03abdb2aa3623954a694b97acd74f39b3ffa1f7c20",
+   "note": "The book says 'found by White at Cosquin, where it is usually met with along the acequias, or canals made for the purpose of irrigating the cultivated lands'. The past tense in the line is harmless, and the source is rightly named as a book of 1888–89.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly fish, and crustaceans as well.",
+   "key_sha256": "97a24bcd01e92aa4e559c248d9178cd4cd7e90fefebbb12ae103f7713c07af3b",
+   "note": "The grounds say 'Its diet is […] ... and crustaceans'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the fish, those of the family Characidae are taken above all.",
+   "key_sha256": "798148c55a6d3f4dc1bf7d20123d70bda1e143570a2c1aef5a909d3c634b12b2",
+   "note": "The grounds say 'mostly fish, especially […]'. 'Above all' renders 'especially'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "65141be8f3fc4712942082f6c87e147c14e6cbaef0cc5409fac82c4b289e4de8",
+   "note": "The grounds say 'The clutch size […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 22 days",
+   "key_sha256": "6cf9395d9920e6337b383974ba76abdb0cef4a76794219e2a75630fef796300b",
+   "note": "The grounds say 'The incubation period […]'. The line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 29–30 days",
+   "key_sha256": "705a9893f05be073e12ddaef2f420e111cc362ff8ded6dfa4ec2626a9f5eecb3",
+   "note": "\"fledging occurs 29 […]\" matches the line's figure, span, unit and name.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest, both birds of a pair dig a burrow into a river bank or something like one.",
+   "key_sha256": "e5807814f11700d60b26de929b025ca632adb5502f51ef16ef9238694fe54918",
+   "note": "\"Both members of […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The burrow slopes slightly. At its far end is the chamber for the nest.",
+   "key_sha256": "b17b55b5f50998700246fc13e2348efbfa46912c4ad693aa68ef1ca03f7f52fc",
+   "note": "\"slightly inclined burrow\" and \"has a […]\" carry both sentences of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By night it is mostly the female that sits on the eggs, and by day mostly the male.",
+   "key_sha256": "972f3d4533942b60b87f79ae2967b34383e1de20c93c5f26937bc34c0372781b",
+   "note": "\"Most incubation at […]\": the \"most\" covers both halves, and the line keeps it as \"mostly\" for each.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season differs from region to region. In Central America it generally falls in the year’s first half; elsewhere it has not been described in detail.",
+   "key_sha256": "c7de2735ed40f0e52e7ef3298e1189f38fa6bb9905c2727753565cc2ddcd4514",
+   "note": "\"varies geographically\", \"generally in the […]\" are kept, hedge included.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1888–89 always saw them singly or in pairs at “Buenos Ayres”.",
+   "key_sha256": "6eada445df1af87b6056e90f340f71a688ded10ff8ac173cc431f885295d29f9",
+   "note": "\"as far south as Buenos Ayres, where I have always seen them singly or in pairs\" is from the 1888–89 Argentine Ornithology, so the kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "cry1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book calls its usual cry exceedingly loud, hard and abrupt, and repeated so fast that it sounds like a policeman’s rattle.",
+   "key_sha256": "e3b62cd25c42b9832de704c3c82fa99b3565c766e56894c52c94c78054b03c3f",
+   "note": "\"Its usual cry is exceedingly loud, hard, and abrupt, and so rapidly reiterated as to ... resembl[e] ... a policeman’s rattle\" is matched by the line and the book is the 1888–89 one.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "cry1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its calls are also described as loud, harsh and repeated; a short, clipped one may be drawn out into a rattle.",
+   "key_sha256": "127ff03977c2c2a77f2ec444509023cc28c8ecb4b7b605a442109a280b30c738",
+   "note": "The source calls only the 'tek'/'klek' call \"loud, harsh, repeated\". The line says this of \"its calls\" in general, which can be read to cover the staccato 'chrit' too. The rattle part (\"may be extended […]\") is right.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "call2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another call is a string of clear notes that gets faster and faster. It is believed to be an alarm call or a greeting.",
+   "key_sha256": "4135a02b44cfbec84f3594e1f8223f493c3e29e3f75c5178bfdad6f517fb64fc",
+   "note": "\"an accelerating series […]\": the line keeps the hedge as \"believed\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled for the book’s line of range, “South America”, but for Chile, which a sentence of Wikipedia’s leaves plain. “Buenos Ayres” and “Cosquin”, which the book names too, are not drawn by themselves; “About this map” lists both.",
+   "key_sha256": "24acd89bf3e3035ee806839370e5e4119ca684a87c6b83c8965f0eb69ece3cdd",
+   "note": "The legend fills South America as Lives from the book's \"South America.\" and lists Chile as Not here from Wikipedia's words. The rule's text lists both \"as far south as Buenos Ayres\" and \"found by White at Cosquin\" as named in the book, not drawn.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north the range starts in two states of Mexico, Tamaulipas and Sinaloa. It runs on through Central America into Venezuela and Colombia.",
+   "key_sha256": "91d51d1d6d4a64035c481b080ea681791d7378bc44fb33188947e360c4ec883c",
+   "note": "The ground reads \"found from the […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Separately, the bird lives on the eastern side of the Andes: in all the countries of South America but Chile, south as far as central Argentina.",
+   "key_sha256": "500c0fa067c9bdc8a701fcf7b91465d2811599dc25f987633b33536676267fe2",
+   "note": "The ground reads \"separately east of […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is in lowlands, in the tropics of the Americas.",
+   "key_sha256": "2f1f1daa7132c6d5ffa45bd3d4a367c2a6120843de04e092a8f060d384c3d2c7",
+   "note": "The ground reads \"found in the […]\"; the line leaves out the span but adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally believed to stay put, but strays have been recorded in Texas and on Trinidad, Curaçao and Aruba.",
+   "key_sha256": "9409ec91011df346fedd23fa405ea5114096724be89a4ad65732b5655e9cf912",
+   "note": "The ground's \"generally believed to […]\" is kept, and the four strays, \"Aruba, Curaçao, Trinidad […]\", match the ground.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least half a million grown birds are estimated to live. Their number, however, is believed to be going down.",
+   "key_sha256": "ea09029402fef90222681919b2aae26d5c91897c5cfdec2d9cc3f09d446936c7",
+   "note": "The line keeps the hedges of \"estimated population of […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large, and nothing has been identified that threatens it right now.",
+   "key_sha256": "a31f549167ceeff46ed2a830fc12b3417629f4790ce8282a07943e7a8d7b9ee7",
+   "note": "The grounds read \"extremely large range\" and \"No immediate threats […]\"; \"right now\" is a fair plain rendering of \"immediate\".",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One day the writer of a book of 1888–89 was greatly surprised to hear one of these kingfishers warbling long, clear notes, somewhat like a flute, as it flew from tree to tree beside a stream.",
+   "key_sha256": "1b6d0708b8a5f32e3601693eac4b2b08efba79f059a675bcd359ea86817a7c61",
+   "note": "The line follows \"greatly surprised one day at hearing one warbling long clear notes, somewhat flute-like ... from tree to tree along the borders of a stream\", and the book is Sclater and Hudson, 1888–89, as the line says.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer found a melodious kingfisher very strange, and believed that birds of this group can sing but very rarely do.",
+   "key_sha256": "dc5458952d428bbc5aca8a0eb7e581c95d333001fa38a0506c2c09e04f7007e1",
+   "note": "The grounds read \"very strange that there should be a melodious Kingfisher\" and \"birds of this group possess a singing faculty, but very rarely exercise it\"; the line matches them.",
+   "rests_on": [
+    "voice4",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair’s burrow typically runs up to 1.6 metres long. The bird itself is about 30 cm long.",
+   "key_sha256": "9f9196d9a59fe500458014229284001759dc554b950055ffadf6a3c11470cd1c",
+   "note": "The line keeps the hedges of \"typically up to […]\" (a burrow both members of […] dig) and \"about 30 cm […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its calls are like a frog’s.",
+   "key_sha256": "a6a7bfda40a40ef4f4198eef76791df2b8973efcf5038ed2b762a8174345c03f",
+   "note": "The ground reads \"It also makes […]\"; \"some of its calls\" is fair, because \"also\" marks these as only some of its calls.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, was the first to describe it formally, in 1790. He named it Alcedo amazona.",
+   "key_sha256": "a657d91fbe1905815b571111f0a4a4b368b2a87e4c09059ed78f433dd747a772",
+   "note": "The grounds say: \"first formal description ... by the English […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Jakob Kaup set up Chloroceryle, the genus it is placed in today, in 1848.",
+   "key_sha256": "41884596fd4405be5985e997bf57432eb936d406544709647c7ad90a1c495dd2",
+   "note": "The grounds say: \"The current genus […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it the “Amazonian Kingfisher” and gives it the scientific name “Ceryle amazona”.",
+   "key_sha256": "0f4a9550cdff77347c68b5e681413428b01bf193d6b003b6499f68985987acfd",
+   "note": "Sclater & Hudson's Argentine Ornithology, vol. 2, 1888–89, heads the entry \"CERYLE AMAZONA (Lath.). (AMAZONIAN KINGFISHER.)\". The kind of source and the years match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the water kingfishers: the subfamily Cerylinae, in the family Alcedinidae.",
+   "key_sha256": "031a557e339d18b063785c345f7896ecfce3867abca4ceed7dab43f73c5678f8",
+   "note": "The grounds say: \"a species of […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Amazon kingfisher”, the revision of 26 August 2026: no sentence gives one, and neither do its lists, its captions or its box. Wikidata, item Q456421: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 27: the length of one wing only (“wing 5·3”); no spread of the wings.",
+   "key_sha256": "09284abbe9ac6546f4bd08b2ac017f46f5620c57240bd2fac06a92400f881842",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement. The book gives only \"wing 5·3\" alongside \"whole length 11·0 inches\"."
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By these figures a female is heavier than a male.",
+   "key_sha256": "b474c2bb570d33eb3ae85129be180a35f04dbf9572775c9fb0e8c46773e12cec",
+   "note": "\"Males weigh 98 […]\": the whole female span is above the male span.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Buenos Ayres”, and the map does not draw it: a limit (“as far south as”): the book says how far south the bird is found.",
+   "key_sha256": "3fc33971fcabe1fa959df0ec509cbf2ca7ceaa1c73141cce959c667cdafb41d9",
+   "note": "The book's words \"is also found as far south as Buenos Ayres\" are a southern limit of where the bird is found, and the line calls them that.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “found by White at Cosquin”, and the map does not draw it: a place where a collector found the bird, not a land; the map marks no single place of that kind.",
+   "key_sha256": "583a2a17b7cacc622bd4d5b88d22462ac1f1b3f2f3841d7f1dff49cf3a6679e0",
+   "note": "\"This Kingfisher was found by White at Cosquin\" names a single locality where a collector found the bird, not a land of the map.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; sentences of Wikipedia’s add Mexico and Central America and leave Chile plain. The map shows more than the first line below says: Mexico is filled whole, though the range starts in its states of Tamaulipas and Sinaloa, and South America is filled on both sides of the Andes and south of central Argentina. Texas, Trinidad, Curaçao and Aruba are not filled: the bird is recorded there as a vagrant, a stray. The book’s “Buenos Ayres” and “Cosquin” are not drawn by themselves.",
+   "key_sha256": "d0b94cf545884497f707cdf6ce5259835a2e3262e9ecae07d6beab079e076048",
+   "note": "The book's range line is \"South America.\" Wikipedia's sentence names the Mexican states […], Central America, east of the Andes, \"except Chile\" and \"as far south […]\". It gives Aruba, Curaçao, Trinidad […] as vagrant records. All of these match what the line says of the map, which lists Lives: South America, Mexico, Central America; Not here: Chile.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Movement/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The legend’s word rests on: “C. amazona is also found as far south as Buenos Ayres”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b9cd5bcd6e0f1e70723825f2e74f9fa3561a9664181739f6b92f41a94875010f",
+   "note": "The book's range entry \"South America.\" names the area, and \"C. amazona is also found ... Buenos Ayres\" says the bird is found there, which carries \"Lives\". The book's words cover the whole continent and set no land apart. Chile's exclusion comes from Wikipedia's \"except Chile\", not from the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ee2ef40210be99ecb401ff9872c5f5f34e62d6a30d895ee48adf67901f609ab0",
+   "note": "The sentence says the bird \"is found in […] ... from southern Mexico south\", so it lives in part of Mexico. A part of the land carries the \"Lives\" fill, though only southern Mexico is meant.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aa3a51c2336eab18d1a5330756646dd44d830aeebb71e9316ddeef2963464987",
+   "note": "\"found ... south through Central America\" names Central America without a hedge as a place where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Chile”.",
+   "key_sha256": "9fbe15a4fdf687dcacf9aa2ffeb3b4ed11aaa6e65ddeb7f0a3b400b17cd13ab9",
+   "note": "\"in every South […]\" says the bird is missing from Chile.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "db95dd5ead6daab512fb08775d33467ef1da57d9e129cdabdb78c12fc12de04b",
+   "note": "\"The IUCN has […]\" states the same status and gives no year, so it shows no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Diving from a perch",
+   "key_sha256": "0c81b4f1c5ca530fe40570628ebf868efe60d19620e11a84e21e1db94a7bf467",
+   "note": "\"usually hunts from […]\" carries the title, and the hedge \"usually\" stands in the text below it. The parts on shape and bill below it are not claimed by the title, but the title states nothing against them.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "food1",
+    "habitat2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "de19266e7436f7c32e5cdc7bde21147c70000b69425e4c6b4608a7a26392f497",
+   "note": "What stands under it is length, weights of males and females, and plumage descriptions (\"about 30 cm\", \"Males weigh 98 […]\", \"dark bronzy green upperparts\"), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size1",
+    "look2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Home and food",
+   "key_sha256": "e5135d0a79977b0f9e813892e726dc6ea7c72d18373eb5274c1d82b15ce26927",
+   "note": "Under it are the habitat (\"inhabits large rivers\", \"favors open landscapes\", elevation, the canals at Cosquin) and the diet (\"mostly fish ... and crustaceans\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "habitat2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "\"The game card: nest: wild.\" matches the words standing before what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cec3e8c22083fa79298eae845e2b64f8c0eb5c9e04db8786a13afa13439b55e4",
+   "note": "Under it are behaviour (\"always seen them singly or in pairs\") and calls (\"Its usual cry ...\", \"'tek' or 'klek'\", \"accelerating series of […]\").",
+   "rests_on": [
+    "voice1",
+    "voice2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bill is black; a part of it, the mandible, has some pale yellow at its base. The legs are dark grey, and so are the feet.",
+   "key_sha256": "12a7ab79d3a02b7dbcb817bebefd89450ebe4fdeb9cea14684579e555c8ba16f",
+   "note": "The line restates \"The bill is […]\" in plainer words. Nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "cry1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One of its calls is described as loud, harsh and repeated; another, short and clipped, may be drawn out into a rattle.",
+   "key_sha256": "b43549ffa2519c4df19df6132b2bea65891ccfa1eba22de87beb1999ce74ec9d",
+   "note": "\"Loud, harsh, repeated 'tek […]\" carry the line. \"Short and clipped\" is a plain rendering of \"staccato\", and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Diving from a perch",
+   "key_sha256": "2c005c1d15e9d128a6dd2093085f0e1c1a5733cdf176d263f759fb8f9cc82f0f",
+   "note": "\"Usually hunts from […]\" carries a title naming its hunting method. The title claims no \"only\" or \"always\" beyond what the grounds say.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "food1",
+    "habitat2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "dd1407edc8d8472c0d4cb5ddc3d72f15400666719f793ea8f1de581b3fe6acdd",
+   "note": "Under the title stand behaviour (\"always seen them singly or in pairs\") and several calls (\"Its usual cry\", \"'tek' or 'klek'\", \"accelerating series of […]\"). The title fits these and claims no more.",
+   "rests_on": [
+    "voice1",
+    "voice2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "In Central America the breeding season generally falls in the year’s first half.",
+   "key_sha256": "6b6c340d719554d4940ec40e7593cfae6a4bf5071b93ac1261e1bd0f4179a4a7",
+   "note": "The ground says \"It is generally […]\" and keeps \"generally\", but the 'It' is never named as the breeding season in the grounds given, so it is unclear whether they carry that subject.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "con1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "There are estimated to be at least half a million grown birds. Their number, however, is believed to be going down.",
+   "key_sha256": "4ee7a68290cde73aadeb09798b4b8b0f40cc2d1eeb29985a24bf7e84579a07c6",
+   "note": "The ground says \"estimated population of […]\". The line keeps \"estimated\", \"at least\" and \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It belongs to a group called the water kingfishers.",
+   "key_sha256": "78c037d1a07e8639b69b209f3436d84a3d3650da643138492a0ab9fc9e3e85d7",
+   "note": "The ground says \"is a species […]\", which carries that it belongs to the water kingfishers.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Home and food",
+   "key_sha256": "4ab6ad95fc8677db8c9e8987cc692edfcb27412bbd2a5265800bbb4d5fb4f6ad",
+   "note": "Under the title stand lines on where it lives (rivers, lagoons, open landscapes, elevation) and what it eats (\"mostly fish... and crustaceans\"). \"Home and food\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloroceryle amazona",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In Central America the breeding season generally falls in the year’s first half.",
+   "key_sha256": "c8ef9190a84d05e7e1b0165cc4ccc7d8fec8266439fe014ae04363911ee7599d",
+   "note": "The grounds say \"It is generally […]\"; the line keeps the hedge \"generally\", the place and the time, and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  }
+ ]
+}

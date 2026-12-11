@@ -1,0 +1,23 @@
+{
+ "bird": "Petroica traversi",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "wētā",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, head to the right: long folded hind leg standing up in a sharp angle, shorter front legs, wings along the back, long feelers swept back, a large eye (could also be: a cricket or a locust; grasshopper is likelier)",
+   "verdict": "stand-in",
+   "note": "The picture shows a winged grasshopper, while a wētā is a large wingless cricket-like insect, so it is a near relative of the same sort but not the animal named.",
+   "round": "9a-1"
+  },
+  {
+   "icon": "lorc/maggot",
+   "word": "grubs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "most likely a fat grub (beetle larva) curled into a C, seen from the side: a bumpy, ringed back running round the top and left, a few short legs on the inner side, a smooth oval head at the right end with a small jaw under it (could also be: at first glance a head of cauliflower or broccoli, or a bushy tree crown or cloud with something egg-shaped beside it; the short legs can also be read as the fingers of a hand; a curled grub is likelier, but I only saw it on the closer look)",
+   "verdict": "fits",
+   "note": "On the closer look I read it as a curled grub with ringed back, short legs and head before seeing the word, but it is not clear at a glance (it first looks like a cauliflower or bushy tree), so it fits only with the word under it.",
+   "round": "9a-1"
+  }
+ ]
+}

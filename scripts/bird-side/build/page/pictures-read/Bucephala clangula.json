@@ -1,0 +1,25 @@
+{
+ "bird": "Bucephala clangula",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf409-fig649",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a duck’s head and neck, seen from the side and facing left. The head is dark and puffy, with a pale eye, a dark bill and a round white patch between the two; the neck below it is white.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone on cream paper of a duck's head and neck in side view, bill pointing left: a dark head with a high, fluffy-edged crown and nape, a pale eye with a dark pupil, a dark pointed bill, a roundish white patch at the base of the bill just below and in front of the eye, and a white neck. Everything the line says can be seen and it adds nothing that is not there. It leaves out the dark wedge at the lower right where the dark back begins, the small monogram written on the white neck at the lower right, and the faint print from the other side of the leaf that shows through the dark head.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "coues1903-2-leaf409-fig649",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 929, in the upper part of the page. The caption names L. A. Fuertes, and the picture is signed “LAF”.",
+   "agrees": true,
+   "remark": "The page number printed at the top right of the page is 929, and the figure (Fig. 649, the one with the round patch) stands in the upper part of the page, on the right, with a second head figure lower left. The printed caption under it reads 'Fig. 649. - American Golden-eye. (L. A. Fuertes.)', and on the white neck at the lower right of the figure (quarter 4) there is a small joined monogram that I read as L, A, F, followed by two dots; the other three quarters carry no lettering. The author Coues and the year 1903 cannot be seen on any of these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}
