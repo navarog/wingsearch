@@ -1,8 +1,9 @@
-// The lines of a retired sentence about the count, and the tool that takes them out of a memory
+// The lines of a retired sentence, and the tool that takes them out of a memory
 // (scripts/count/retired-lines.mjs).
 //
 // A sentence about the count that the site shows no more is in no translation memory
-// (test/count.test.mjs). The importer takes the line of a row that left the workbooks out of a
+// (test/count.test.mjs), and neither is a row that the bird display's script took out of the
+// sheets (test/bird-display.test.mjs). The importer takes the line of a row that left the workbooks out of a
 // memory, and only that: a line that was not made from a workbook is not the importer's to change.
 // So a memory that a translation run made elsewhere, against an English that still had the
 // sentence, brings a machine's line of it, and the tool here is what takes it out.
@@ -14,21 +15,45 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
-import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Memory, keyOf } from '../scripts/i18n/memory.mjs'
-import { retired, run } from '../scripts/count/retired-lines.mjs'
+import { goneFromTheDisplay, retired, retiredOfTheCount, run } from '../scripts/count/retired-lines.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const tool = 'scripts/count/retired-lines.mjs'
 const SENTENCES = retired()
 
-test('the retired sentences are the ones scripts/count/strings.json lists, and there are some', () => {
+test('the retired sentences are the ones scripts/count/strings.json lists and the rows the bird display\'s script took out, and there are some of each', () => {
   const listed = JSON.parse(readFileSync(join(root, 'scripts/count/strings.json'), 'utf8')).retired.strings
-  assert.deepEqual(SENTENCES, Object.keys(listed))
-  assert.ok(SENTENCES.length > 0)
+  assert.deepEqual(retiredOfTheCount(), Object.keys(listed))
+  assert.ok(retiredOfTheCount().length > 0)
+  // The display's script names its rows in one list, which test/bird-display.test.mjs holds to the
+  // title that spoke of a hidden pack. This test reads the list in its own way.
+  const script = readFileSync(join(root, 'scripts/bird-display/strings.py'), 'utf8')
+  const gone = goneFromTheDisplay()
+  assert.ok(gone.length > 0, 'scripts/bird-display/strings.py takes no row out')
+  for (const row of gone) assert.ok(script.includes(`GONE = [`) && script.includes(row), `the script does not name ${JSON.stringify(row)}`)
+  assert.ok(gone.some(row => /hidden asset pack/.test(row)), 'the title that spoke of a hidden pack is not among them')
+  assert.deepEqual(SENTENCES, [...Object.keys(listed), ...gone])
+})
+
+test('the rows the bird display\'s script took out are read as the script writes them', () => {
+  const folder = mkdtempSync(join(tmpdir(), 'retired-lines-'))
+  try {
+    const scripts = join(folder, 'scripts/bird-display')
+    mkdirSync(scripts, { recursive: true })
+    // No script, no row: a tree from before the display's change.
+    assert.deepEqual(goneFromTheDisplay(folder), [])
+    writeFileSync(join(scripts, 'strings.py'), 'SHOWN = ["A line"]\nGONE = [\'One row\', "Another\\\'s row"]\n')
+    assert.deepEqual(goneFromTheDisplay(folder), ['One row', 'Another\'s row'])
+    writeFileSync(join(scripts, 'strings.py'), 'SHOWN = ["A line"]\n')
+    assert.throws(() => goneFromTheDisplay(folder), /no list `GONE = \[\.\.\.\]`/)
+  } finally {
+    rmSync(folder, { recursive: true, force: true })
+  }
 })
 
 test('no memory of the repository holds a line of a retired sentence', () => {

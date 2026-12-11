@@ -3211,7 +3211,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Ja, löschen","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Ja, anzeigen","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Nach {n} Versuchen kannst du einen Hinweis anfordern.","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Du hast gerade ein verstecktes Asset-Paket ausgewählt! 🥚","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Du brauchst ein GitHub-Konto. Das Bild muss dein eigenes Werk sein und darf nicht mit KI erstellt sein.","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Deine Versuche","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Deine Sprachen","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}

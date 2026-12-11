@@ -15830,10 +15830,6 @@
       "Translated": "Szab\u00e1lypontos\u00edt\u00e1sok a(z) {card} oldal\u00e1n",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "\u00c9ppen egy rejtett k\u00e9pcsomagot v\u00e1lasztott\u00e1l! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Ezt a rajong\u00f3i alkot\u00e1st Robbie rajzolta {name} seg\u00edts\u00e9g\u00e9vel \ud83d\udc4f",
       "m": true
@@ -16546,6 +16542,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

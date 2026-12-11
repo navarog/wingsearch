@@ -14901,10 +14901,6 @@
       "Translated": "Aclaraciones en la p\u00e1gina de {card}",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "\u00a1Acabas de seleccionar un paquete de recursos oculto! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Esta obra de fan art la dibuja Robbie con la ayuda de {name} \ud83d\udc4f",
       "m": true
@@ -15617,6 +15613,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

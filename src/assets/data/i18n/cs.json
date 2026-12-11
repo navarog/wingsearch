@@ -15940,10 +15940,6 @@
       "Translated": "V\u00fdklady na str\u00e1nce {card}",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "Pr\u00e1v\u011b m\u00e1\u0161 vybran\u00fd skryt\u00fd obsahov\u00fd bal\u00ed\u010dek! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Tento fanart nakreslil Robbie s pomoc\u00ed {name} \ud83d\udc4f",
       "m": true
@@ -16656,6 +16652,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

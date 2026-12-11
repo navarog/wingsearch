@@ -2655,7 +2655,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Ano, smazat","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Ano, zobrazit","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Nápovědu můžeš získat po {n} pokusech.","from":"machine","by":"haiku","run":"2026-12-05-cs-10","glossary":2,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Právě máš vybraný skrytý obsahový balíček! 🥚","from":"machine","by":"haiku","run":"2026-12-05-cs-13","glossary":2,"mcheck":"changed"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Potřebuješ účet na GitHubu. Obrázek musí být tvé vlastní dílo a nesmí být vytvořen umělou inteligencí.","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Tvé pokusy","from":"machine","by":"haiku","run":"2026-12-05-cs-10","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Tvé jazyky","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}

@@ -3109,7 +3109,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Ja, ryd","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Ja, vis den","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Du kan bede om et hint efter {n} gæt.","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Du har lige valgt en skjult grafikpakke! 🥚","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Du skal have en GitHub-konto. Billedet skal være dit eget værk og ikke lavet med AI.","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Dine gæt","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Dine sprog","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}

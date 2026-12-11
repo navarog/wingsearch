@@ -2085,7 +2085,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Ναι, διαγραφή","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Ναι, δείξε το","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Μπορείς να ζητήσεις υπόδειξη μετά από {n} εικασίες.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Μόλις επέλεξες ένα κρυφό πακέτο εικόνων! 🥚","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Χρειάζεσαι λογαριασμό GitHub. Η εικόνα πρέπει να είναι δική σου δημιουργία και όχι φτιαγμένη με AI.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Οι εικασίες σου","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Οι γλώσσες σου","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}

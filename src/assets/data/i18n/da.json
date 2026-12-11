@@ -14366,10 +14366,6 @@
       "Translated": "Regelafklaringer p\u00e5 siden for {card}",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "Du har lige valgt en skjult grafikpakke! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Denne fan-art er tegnet af Robbie med hj\u00e6lp fra {name} \ud83d\udc4f",
       "m": true
@@ -15082,6 +15078,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

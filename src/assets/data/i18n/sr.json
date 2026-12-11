@@ -13435,10 +13435,6 @@
       "Translated": "Zvani\u010dna poja\u0161njenja na stranici za {card}",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "Upravo si izabrao skriveni paket resursa! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Ovaj fan art je nacrtao Robbie uz pomo\u0107 {name} \ud83d\udc4f",
       "m": true
@@ -14151,6 +14147,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

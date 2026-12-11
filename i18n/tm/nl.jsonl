@@ -3139,7 +3139,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Ja, wissen","from":"machine","by":"haiku","run":"2026-12-05-nl-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Ja, toon het","from":"machine","by":"haiku","run":"2026-12-05-nl-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Je kunt na {n} gokken om een hint vragen.","from":"machine","by":"haiku","run":"2026-12-05-nl-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Je hebt net een verborgen assetpakket geselecteerd! 🥚","from":"machine","by":"haiku","run":"2026-12-05-nl-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Je hebt een GitHub-account nodig. De afbeelding moet je eigen werk zijn en niet met AI gemaakt.","from":"machine","by":"haiku","run":"2026-12-08-nl-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Jouw pogingen","from":"machine","by":"haiku","run":"2026-12-05-nl-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Jouw talen","from":"machine","by":"haiku","run":"2026-12-08-nl-04","glossary":3,"mcheck":"ok"}

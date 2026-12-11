@@ -14707,10 +14707,6 @@
       "Translated": "Oficial\u016bs paai\u0161kinimai kortos {card} puslapyje",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "K\u0105 tik pasirinkote pasl\u0117pt\u0105 turinio paket\u0105! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "\u0160\u012f fan\u0173 men\u0105 nupie\u0161\u0117 Robbie su {name} pagalba \ud83d\udc4f",
       "m": true
@@ -15423,6 +15419,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },
