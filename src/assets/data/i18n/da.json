@@ -2392,16 +2392,13 @@
       "Common name": "S\u00f8rgedue",
       "Power text": "L\u00e6g 1 [egg] p\u00e5 denne fugl.",
       "Flavor text": "\u00c9t par duer kan opdr\u00e6tte 5 eller 6 sm\u00e5 kuld i l\u00f8bet af et \u00e5r.",
-      "Note": "Fuglene med denne effekt er kendt for at gemme ekstra f\u00f8de til et senere tidspunkt. Som skrevet p\u00e5 kortet m\u00e5 man gemme 1 f\u00f8debrik p\u00e5 kortet, n\u00e5r kortets effekt aktiveres. Man kan ikke v\u00e6lge at bruge en f\u00f8debrik, der ligger p\u00e5 et kort. Hver f\u00f8debrik, der ligger p\u00e5 et kort i slutningen af spillet, er 1 point v\u00e6rd. Hvis terningerne p\u00e5 foderbr\u00e6ttet alle viser den samme side, m\u00e5 man kaste dem alle igen og se, om fuglens f\u00f8de er tilg\u00e6ngelig. L\u00f8ber man t\u00f8r for f\u00f8debrikker, kan man gemme kort under fuglekortene i stedet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Flavor text"
-      ],
-      "o": [
-        "Note"
       ]
     },
     "173": {

@@ -3173,7 +3173,7 @@
       "Common name": "Chapim-serrano",
       "Power text": "Armazena 1 [seed] da reserva nesta ave.",
       "Flavor text": "Os chapins-serranos encontram-se geralmente nas florestas de con\u00edferas do oeste dos Estados Unidos.",
-      "Note": null,
+      "Note": "As aves com estes poderes s\u00e3o conhecidas por armazenarem alimento extra e guard\u00e1-lo para mais tarde. Tal como indicado nestas cartas, podes armazenar exatamente 1 ficha de alimento quando o poder for ativado, colocando-a numa carta de ave. Quando uma ficha de alimento \u00e9 armazenada numa carta de ave, n\u00e3o a podes gastar. Cada ficha na carta no fim do jogo vale 1 ponto. Se os mesmos dados estiverem vis\u00edveis no comedouro, podes relan\u00e7ar para ver se cumpres a condi\u00e7\u00e3o da ave. Se ficares sem fichas de alimento, podes armazenar cartas em vez disso.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3183,7 +3183,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3191,7 +3192,7 @@
       "Common name": "Rola-carpideira",
       "Power text": "P\u00f5e 1 [egg] nesta ave.",
       "Flavor text": "Um par de pombas pode criar 5 ou 6 pequenas ninhadas por ano.",
-      "Note": "As aves com estes poderes s\u00e3o conhecidas por armazenarem alimento extra e guard\u00e1-lo para mais tarde. Tal como indicado nestas cartas, podes armazenar exatamente 1 ficha de alimento quando o poder for ativado, colocando-a numa carta de ave. Quando uma ficha de alimento \u00e9 armazenada numa carta de ave, n\u00e3o a podes gastar. Cada ficha na carta no fim do jogo vale 1 ponto. Se os mesmos dados estiverem vis\u00edveis no comedouro, podes relan\u00e7ar para ver se cumpres a condi\u00e7\u00e3o da ave. Se ficares sem fichas de alimento, podes armazenar cartas em vez disso.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3201,8 +3202,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

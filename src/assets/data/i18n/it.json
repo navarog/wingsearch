@@ -3167,7 +3167,7 @@
       "Common name": "Cincia montana",
       "Power text": "Accantona 1 [seed] dalla riserva su questo uccello.",
       "Flavor text": "Le cince di montagna si trovano generalmente nelle foreste di conifere del West americano.",
-      "Note": null,
+      "Note": "Gli uccelli con questi poteri sono noti per accantonare cibo in pi\u00f9 e conservarlo per dopo. Come indicato su queste carte, puoi accantonare esattamente 1 segnalino cibo quando il loro potere viene attivato, posizionandolo su una carta uccello. Una volta che un segnalino cibo \u00e8 accantonato su una carta uccello, non puoi spenderlo. Ogni segnalino sulla carta alla fine della partita vale 1 punto. Se nella mangiatoia sono visibili gli stessi dadi, puoi ritirare per verificare se soddisfi la condizione dell'uccello. Se esaurisci i segnalini cibo, puoi invece accantonare carte.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3177,7 +3177,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3185,7 +3186,7 @@
       "Common name": "Tortora americana",
       "Power text": "Deponi 1 [egg] su questo uccello.",
       "Flavor text": "Una sola coppia di colombi pu\u00f2 allevare 5 o 6 piccole covate in un anno.",
-      "Note": "Gli uccelli con questi poteri sono noti per accantonare cibo in pi\u00f9 e conservarlo per dopo. Come indicato su queste carte, puoi accantonare esattamente 1 segnalino cibo quando il loro potere viene attivato, posizionandolo su una carta uccello. Una volta che un segnalino cibo \u00e8 accantonato su una carta uccello, non puoi spenderlo. Ogni segnalino sulla carta alla fine della partita vale 1 punto. Se nella mangiatoia sono visibili gli stessi dadi, puoi ritirare per verificare se soddisfi la condizione dell'uccello. Se esaurisci i segnalini cibo, puoi invece accantonare carte.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3195,8 +3196,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

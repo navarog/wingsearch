@@ -2404,16 +2404,13 @@
       "Common name": "Tourterelle triste",
       "Power text": "Pondez 1 [egg] sur cet oiseau.",
       "Flavor text": "Un seul couple de colombes peut \u00e9lever 5 ou 6 petites couv\u00e9es au cours d'une ann\u00e9e.",
-      "Note": "Les oiseaux avec ces pouvoirs sont connus pour stocker de la nourriture et la conserver pour plus tard. Comme note\u0301 sur ces cartes, vous pouvez stocker exactement 1 jeton Nourriture lorsque leur pouvoir est active\u0301, en le plac\u0327ant sur une carte Oiseau. Quand un jeton Nouriture est stocke\u0301 sur une carte, vous ne pouvez pas le de\u0301penser. Chaque jeton ainsi stocke\u0301 vous rapportera 1 point en fin de partie. S\u2019il n\u2019y a plus de jetons nourriture disponibles, vous pouvez glisser des cartes sous votre oiseau a\u0300 la place.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Flavor text"
-      ],
-      "o": [
-        "Note"
       ]
     },
     "173": {

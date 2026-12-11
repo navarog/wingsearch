@@ -3170,7 +3170,7 @@
       "Common name": "S\u00fdkora horsk\u00e1",
       "Power text": "Ulo\u017e 1 [seed] ze z\u00e1soby na tohoto pt\u00e1ka.",
       "Flavor text": "S\u00fdkory horsk\u00e9 se obvykle vyskytuj\u00ed v jehli\u010dnat\u00fdch les\u00edch americk\u00e9ho z\u00e1padu.",
-      "Note": null,
+      "Note": "Pt\u00e1ci s t\u011bmito schopnostmi jsou zn\u00e1m\u00ed t\u00edm, \u017ee ukl\u00e1daj\u00ed nav\u00edc potravu a \u0161et\u0159\u00ed ji na pozd\u011bji. Jak je uvedeno na t\u011bchto kart\u00e1ch, m\u016f\u017ee\u0161 ulo\u017eit p\u0159esn\u011b 1 \u017eeton potravy, kdy\u017e je jejich schopnost aktivov\u00e1na, a to polo\u017een\u00edm na kartu pt\u00e1ka. Jakmile je \u017eeton potravy ulo\u017een na kart\u011b pt\u00e1ka, nem\u016f\u017ee\u0161 ho utratit. Ka\u017ed\u00fd \u017eeton na kart\u011b na konci hry m\u00e1 hodnotu 1 bod. Pokud kostky v krm\u00edtku ukazuj\u00ed stejn\u00e9 strany, m\u016f\u017ee\u0161 p\u0159ehodit, abys zjistil, zda spl\u0148uje\u0161 podm\u00ednku pt\u00e1ka. Pokud ti dojdou \u017eetony potravy, m\u016f\u017ee\u0161 m\u00edsto toho ukl\u00e1dat karty.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3180,7 +3180,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3188,7 +3189,7 @@
       "Common name": "Hrdli\u010dka karolinsk\u00e1",
       "Power text": "Snes 1 [egg] na tohoto pt\u00e1ka.",
       "Flavor text": "Jeden p\u00e1r hrdli\u010dek m\u016f\u017ee za rok vyv\u00e9st 5 nebo 6 mal\u00fdch sn\u016f\u0161ek.",
-      "Note": "Pt\u00e1ci s t\u011bmito schopnostmi jsou zn\u00e1m\u00ed t\u00edm, \u017ee ukl\u00e1daj\u00ed nav\u00edc potravu a \u0161et\u0159\u00ed ji na pozd\u011bji. Jak je uvedeno na t\u011bchto kart\u00e1ch, m\u016f\u017ee\u0161 ulo\u017eit p\u0159esn\u011b 1 \u017eeton potravy, kdy\u017e je jejich schopnost aktivov\u00e1na, a to polo\u017een\u00edm na kartu pt\u00e1ka. Jakmile je \u017eeton potravy ulo\u017een na kart\u011b pt\u00e1ka, nem\u016f\u017ee\u0161 ho utratit. Ka\u017ed\u00fd \u017eeton na kart\u011b na konci hry m\u00e1 hodnotu 1 bod. Pokud kostky v krm\u00edtku ukazuj\u00ed stejn\u00e9 strany, m\u016f\u017ee\u0161 p\u0159ehodit, abys zjistil, zda spl\u0148uje\u0161 podm\u00ednku pt\u00e1ka. Pokud ti dojdou \u017eetony potravy, m\u016f\u017ee\u0161 m\u00edsto toho ukl\u00e1dat karty.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3198,8 +3199,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

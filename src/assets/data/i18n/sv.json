@@ -3173,7 +3173,7 @@
       "Common name": "Bergtita",
       "Power text": "Lagra 1 [seed] fr\u00e5n det allm\u00e4nna f\u00f6rr\u00e5det p\u00e5 den h\u00e4r f\u00e5geln.",
       "Flavor text": "Bergtitor f\u00f6rekommer i allm\u00e4nhet i barrskogarna i amerikanska v\u00e4stern.",
-      "Note": null,
+      "Note": "F\u00e5glarna med dessa f\u00f6rm\u00e5gor \u00e4r k\u00e4nda f\u00f6r att lagra extra f\u00f6da och spara den till senare. Som det st\u00e5r p\u00e5 dessa kort kan du lagra exakt 1 f\u00f6dobricka n\u00e4r deras f\u00f6rm\u00e5ga aktiveras genom att l\u00e4gga den p\u00e5 ett f\u00e5gelkort. N\u00e4r en f\u00f6dobricka v\u00e4l har lagrats p\u00e5 ett f\u00e5gelkort kan du inte anv\u00e4nda den. Varje bricka p\u00e5 kortet vid spelets slut \u00e4r v\u00e4rd 1 po\u00e4ng. Om samma t\u00e4rningar visas i f\u00e5gelmataren f\u00e5r du sl\u00e5 om f\u00f6r att se om du uppfyller f\u00e5gelns villkor. Om du f\u00e5r slut p\u00e5 f\u00f6dobrickor kan du lagra kort i st\u00e4llet.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3183,7 +3183,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3191,7 +3192,7 @@
       "Common name": "Spetsstj\u00e4rtad duva",
       "Power text": "L\u00e4gg 1 [egg] p\u00e5 denna f\u00e5gel.",
       "Flavor text": "Ett par duvor kan uppfostra 5 eller 6 sm\u00e5 kullar under ett \u00e5r.",
-      "Note": "F\u00e5glarna med dessa f\u00f6rm\u00e5gor \u00e4r k\u00e4nda f\u00f6r att lagra extra f\u00f6da och spara den till senare. Som det st\u00e5r p\u00e5 dessa kort kan du lagra exakt 1 f\u00f6dobricka n\u00e4r deras f\u00f6rm\u00e5ga aktiveras genom att l\u00e4gga den p\u00e5 ett f\u00e5gelkort. N\u00e4r en f\u00f6dobricka v\u00e4l har lagrats p\u00e5 ett f\u00e5gelkort kan du inte anv\u00e4nda den. Varje bricka p\u00e5 kortet vid spelets slut \u00e4r v\u00e4rd 1 po\u00e4ng. Om samma t\u00e4rningar visas i f\u00e5gelmataren f\u00e5r du sl\u00e5 om f\u00f6r att se om du uppfyller f\u00e5gelns villkor. Om du f\u00e5r slut p\u00e5 f\u00f6dobrickor kan du lagra kort i st\u00e4llet.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3201,8 +3202,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

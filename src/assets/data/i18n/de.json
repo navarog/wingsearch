@@ -2266,25 +2266,25 @@
       "Common name": "Gambelmeise",
       "Power text": "Erhalte 1 [seed] aus dem Vorrat und lagere ihn auf dieser Karte.",
       "Flavor text": "Gambelmeisen kommen nat\u00fcrlicherweise in den Nadelw\u00e4ldern im Westen Amerikas vor.",
-      "Note": null,
+      "Note": "Die V\u00f6gel mit diesen F\u00e4higkeiten sind daf\u00fcr bekannt, zus\u00e4tzliches Futter zu lagern und f\u00fcr sp\u00e4ter aufzuheben. Wie auf diesen Karten angegeben, kannst du genau 1 Futterpl\u00e4ttchen lagern, wenn ihre F\u00e4higkeit aktiviert wird, indem du es auf eine Vogelkarte legst. Sobald ein Futterpl\u00e4ttchen auf einer Vogelkarte gelagert ist, kannst du es nicht ausgeben. Jedes Pl\u00e4ttchen auf der Karte ist am Spielende 1 Siegpunkt wert. Wenn im Vogelh\u00e4uschen dieselben W\u00fcrfel gezeigt werden, kannst du neu werfen, um zu sehen, ob du die Bedingung des Vogels erf\u00fcllst. Wenn dir die Futterpl\u00e4ttchen ausgehen, kannst du stattdessen Karten lagern.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
-      "Photographer": null
+      "Photographer": null,
+      "m": [
+        "Note"
+      ]
     },
     "172": {
       "English name": "Mourning Dove",
       "Common name": "Carolinataube",
       "Power text": "Lege 1 [egg] auf diesen Vogel.",
       "Flavor text": "Ein Taubenpaar br\u00fctet und zieht 5 bis 6 kleine Gelege pro Jahr auf.",
-      "Note": "Die V\u00f6gel mit diesen F\u00e4higkeiten sind daf\u00fcr bekannt, zus\u00e4tzliches Futter zu lagern und f\u00fcr sp\u00e4ter aufzuheben. Wie auf diesen Karten angegeben, kannst du genau 1 Futterpl\u00e4ttchen lagern, wenn ihre F\u00e4higkeit aktiviert wird, indem du es auf eine Vogelkarte legst. Sobald ein Futterpl\u00e4ttchen auf einer Vogelkarte gelagert ist, kannst du es nicht ausgeben. Jedes Pl\u00e4ttchen auf der Karte ist am Spielende 1 Siegpunkt wert. Wenn im Vogelh\u00e4uschen dieselben W\u00fcrfel gezeigt werden, kannst du neu werfen, um zu sehen, ob du die Bedingung des Vogels erf\u00fcllst. Wenn dir die Futterpl\u00e4ttchen ausgehen, kannst du stattdessen Karten lagern.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
-      "Photographer": null,
-      "m": [
-        "Note"
-      ]
+      "Photographer": null
     },
     "173": {
       "English name": "Mute Swan",

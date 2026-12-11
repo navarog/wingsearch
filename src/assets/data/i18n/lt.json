@@ -2385,16 +2385,13 @@
       "Common name": "Ni\u016brioji zenaida",
       "Power text": "ant \u0161io pauk\u0161\u010dio pad\u0117kite 1 [egg].",
       "Flavor text": "Viena porel\u0117 baland\u017ei\u0173 per metus gali i\u0161auginti 5 ar 6 ma\u017eus perus.",
-      "Note": "Pauk\u0161\u010diai, turintys \u0161ias galias, gamtoje yra \u012fdom\u016bs tuo, kad kaupia maist\u0105 ir saugo j\u012f v\u0117lesniam laikui. Kaip nurodyta \u0161iose kortose, kai aktyvuojama \u0161i\u0173 pauk\u0161\u010di\u0173 galia, ant pauk\u0161\u010dio kortos vienu metu galite pad\u0117ti tik 1 maisto \u017eeton\u0105 \u2013 tai vadinama kaupimu. Kai maisto \u017eetonas kaupiamas ant pauk\u0161\u010dio kortos, juo sumok\u0117ti negalima. Kiekvienas ant kortos esantis \u017eetonas \u017eaidimo pabaigoje yra vertas 1 ta\u0161ko. Jei lesykl\u0117l\u0117je esantys kauliukai vienodi, galite juos i\u0161ridenti i\u0161 naujo ir pa\u017ei\u016br\u0117ti, ar atitinkate pauk\u0161\u010dio kortos s\u0105lyg\u0105. Jei maisto \u017eetonai baigsis, galite vietoj j\u0173 kaupti kortas.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Flavor text"
-      ],
-      "o": [
-        "Note"
       ]
     },
     "173": {

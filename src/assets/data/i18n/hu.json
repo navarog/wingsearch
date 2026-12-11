@@ -3164,7 +3164,7 @@
       "Common name": "Gambel-cinege",
       "Power text": "Rakt\u00e1rozz el 1 [seed]-t a k\u00e9szletb\u0151l erre a mad\u00e1rra.",
       "Flavor text": "A Gambel-cineg\u00e9k \u00e1ltal\u00e1ban az amerikai nyugat t\u0171level\u0171 erdeiben \u00e9lnek.",
-      "Note": null,
+      "Note": "Ezeknek a k\u00e9pess\u00e9geknek a madarai arr\u00f3l h\u00edresek, hogy extra t\u00e1pl\u00e1l\u00e9kot rakt\u00e1roznak el k\u00e9s\u0151bbre. Ahogy ezeken a k\u00e1rty\u00e1kon is szerepel, pontosan 1 t\u00e1pl\u00e1l\u00e9kjelz\u0151t rakt\u00e1rozhatsz el, amikor a k\u00e9pess\u00e9g\u00fck aktiv\u00e1l\u00f3dik, egy mad\u00e1rk\u00e1rty\u00e1ra helyezve. Miut\u00e1n egy t\u00e1pl\u00e1l\u00e9kjelz\u0151t elrakt\u00e1rozt\u00e1l egy mad\u00e1rk\u00e1rty\u00e1n, nem k\u00f6ltheted el. A k\u00e1rty\u00e1n l\u00e9v\u0151 minden jelz\u0151 a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r. Ha ugyanazok a kockaoldalak l\u00e1that\u00f3k a mad\u00e1retet\u0151ben, \u00fajradobhatsz, hogy l\u00e1sd, teljes\u00edted-e a mad\u00e1r felt\u00e9tel\u00e9t. Ha elfogynak a t\u00e1pl\u00e1l\u00e9kjelz\u0151id, helyette k\u00e1rty\u00e1kat is elrakt\u00e1rozhatsz.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3174,7 +3174,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3182,7 +3183,7 @@
       "Common name": "Sirat\u00f3 gerle",
       "Power text": "Rakj erre a mad\u00e1rra 1 [egg]-t.",
       "Flavor text": "Egy galambp\u00e1r \u00e9vente 5 vagy 6 kis k\u00f6lt\u00e9st is felnevelhet.",
-      "Note": "Ezeknek a k\u00e9pess\u00e9geknek a madarai arr\u00f3l h\u00edresek, hogy extra t\u00e1pl\u00e1l\u00e9kot rakt\u00e1roznak el k\u00e9s\u0151bbre. Ahogy ezeken a k\u00e1rty\u00e1kon is szerepel, pontosan 1 t\u00e1pl\u00e1l\u00e9kjelz\u0151t rakt\u00e1rozhatsz el, amikor a k\u00e9pess\u00e9g\u00fck aktiv\u00e1l\u00f3dik, egy mad\u00e1rk\u00e1rty\u00e1ra helyezve. Miut\u00e1n egy t\u00e1pl\u00e1l\u00e9kjelz\u0151t elrakt\u00e1rozt\u00e1l egy mad\u00e1rk\u00e1rty\u00e1n, nem k\u00f6ltheted el. A k\u00e1rty\u00e1n l\u00e9v\u0151 minden jelz\u0151 a j\u00e1t\u00e9k v\u00e9g\u00e9n 1 pontot \u00e9r. Ha ugyanazok a kockaoldalak l\u00e1that\u00f3k a mad\u00e1retet\u0151ben, \u00fajradobhatsz, hogy l\u00e1sd, teljes\u00edted-e a mad\u00e1r felt\u00e9tel\u00e9t. Ha elfogynak a t\u00e1pl\u00e1l\u00e9kjelz\u0151id, helyette k\u00e1rty\u00e1kat is elrakt\u00e1rozhatsz.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3192,8 +3193,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

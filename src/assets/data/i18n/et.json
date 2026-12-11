@@ -3137,7 +3137,7 @@
       "Common name": "M\u00e4gitihane",
       "Power text": "Talleta sellele linnule 1 [seed] varust.",
       "Flavor text": "M\u00e4gitihaseid leidub \u00fcldiselt Ameerika l\u00e4\u00e4neosa okasmetsades.",
-      "Note": null,
+      "Note": "Nende v\u00f5imetega linde tuntakse selle poolest, et nad talletavad lisatoitu ja hoiavad seda hiljemaks. Nagu nendel kaartidel m\u00e4rgitud, v\u00f5id aktiveerimisel talletada t\u00e4pselt 1 toidu\u017eetooni, asetades selle linnukaardile. Kui toidu\u017eetoon on linnukaardile talletatud, ei saa seda kulutada. Kaardil olev iga \u017eetoon on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt. Kui s\u00f6\u00f6gimajas on samad t\u00e4ringud, v\u00f5id uuesti veeretada, et n\u00e4ha, kas linnu tingimus t\u00e4itub. Kui toidu\u017eetoonid otsa saavad, v\u00f5id selle asemel talletada kaarte.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3147,7 +3147,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3155,7 +3156,7 @@
       "Common name": "H\u00e4nd-ruugetuvi",
       "Power text": "Mune sellele linnule 1 [egg].",
       "Flavor text": "\u00dcks tuvipaar v\u00f5ib \u00fche aasta jooksul kasvatada 5 v\u00f5i 6 v\u00e4ikest poegkonda.",
-      "Note": "Nende v\u00f5imetega linde tuntakse selle poolest, et nad talletavad lisatoitu ja hoiavad seda hiljemaks. Nagu nendel kaartidel m\u00e4rgitud, v\u00f5id aktiveerimisel talletada t\u00e4pselt 1 toidu\u017eetooni, asetades selle linnukaardile. Kui toidu\u017eetoon on linnukaardile talletatud, ei saa seda kulutada. Kaardil olev iga \u017eetoon on m\u00e4ngu l\u00f5pus 1 punkti v\u00e4\u00e4rt. Kui s\u00f6\u00f6gimajas on samad t\u00e4ringud, v\u00f5id uuesti veeretada, et n\u00e4ha, kas linnu tingimus t\u00e4itub. Kui toidu\u017eetoonid otsa saavad, v\u00f5id selle asemel talletada kaarte.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3165,8 +3166,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

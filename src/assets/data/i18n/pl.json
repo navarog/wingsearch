@@ -2383,16 +2383,13 @@
       "Common name": "Go\u0142\u0119biak D\u0142ugosterny",
       "Power text": "Z\u0142\u00f3\u017c 1 [egg] i po\u0142\u00f3\u017c na tej karcie.",
       "Flavor text": "Jedna para go\u0142\u0119bi mo\u017ce wyprowadzi\u0107 w ci\u0105gu roku 5 lub 6 ma\u0142ych l\u0119g\u00f3w.",
-      "Note": "Ptaki obdarzone t\u0105 zdolno\u015bci\u0105 znane s\u0105 z przechowywania po\u017cywienia na p\u00f3\u017aniej. Zdolno\u015b\u0107 ta pozwala przechowa\u0107 (po\u0142o\u017cy\u0107 na karcie ptaka) 1 \u017ceton po\u017cywienia podczas ka\u017cdej aktywacji tej karty. Przechowywane na karcie \u017cetony nie mog\u0105 zosta\u0107 wykorzystane w trakcie gry. Ka\u017cdy z tych \u017ceton\u00f3w jest wart 1 punkt na koniec gry.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Flavor text"
-      ],
-      "o": [
-        "Note"
       ]
     },
     "173": {

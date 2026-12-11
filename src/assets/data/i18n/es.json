@@ -2562,13 +2562,14 @@
       "Common name": "Carbonero monta\u00f1\u00e9s",
       "Power text": "Obt\u00e9n 1 [seed] del suministro y almac\u00e9nalo en esta carta.",
       "Flavor text": "Los carboneros de monta\u00f1a se encuentran generalmente en los bosques de con\u00edferas del oeste de Estados Unidos.",
-      "Note": null,
+      "Note": "Las aves con estos poderes son conocidas por almacenar alimento extra y guardarlo para m\u00e1s tarde. Como indican estas cartas, puedes almacenar exactamente 1 ficha de alimento cuando se active su poder, coloc\u00e1ndola sobre una carta de ave. Una vez que una ficha de alimento est\u00e1 almacenada en una carta de ave, no puedes gastarla. Cada ficha de la carta al final de la partida vale 1 punto. Si los mismos dados aparecen en el comedero, puedes volver a tirar para ver si cumples la condici\u00f3n del ave. Si te quedas sin fichas de alimento, puedes almacenar cartas en su lugar.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -2576,14 +2577,13 @@
       "Common name": "Zenaida huilota",
       "Power text": "Pon 1 [egg] en esta ave.",
       "Flavor text": "Una pareja de palomas puede criar de 5 a 6 peque\u00f1as nidadas en un a\u00f1o.",
-      "Note": "Las aves con estos poderes son conocidas por almacenar alimento extra y guardarlo para m\u00e1s tarde. Como indican estas cartas, puedes almacenar exactamente 1 ficha de alimento cuando se active su poder, coloc\u00e1ndola sobre una carta de ave. Una vez que una ficha de alimento est\u00e1 almacenada en una carta de ave, no puedes gastarla. Cada ficha de la carta al final de la partida vale 1 punto. Si los mismos dados aparecen en el comedero, puedes volver a tirar para ver si cumples la condici\u00f3n del ave. Si te quedas sin fichas de alimento, puedes almacenar cartas en su lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

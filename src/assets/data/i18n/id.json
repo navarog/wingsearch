@@ -2951,14 +2951,15 @@
       "Common name": null,
       "Power text": "Timbun 1 [seed] dari persediaan pada burung ini.",
       "Flavor text": "Mountain chickadee umumnya ditemukan di hutan konifer di Amerika Barat.",
-      "Note": null,
+      "Note": "Burung-burung dengan kekuatan ini dikenal karena menimbun makanan ekstra dan menyimpannya untuk nanti. Seperti yang tertulis pada kartu-kartu ini, kamu dapat menimbun tepat 1 token makanan saat kekuatannya diaktifkan dengan meletakkannya pada kartu burung. Setelah token makanan ditimbun pada kartu burung, kamu tidak dapat membelanjakannya. Setiap token pada kartu tersebut saat akhir permainan bernilai 1 poin. Jika dadu yang sama terlihat di tempat pakan, kamu boleh melempar ulang untuk melihat apakah kamu memenuhi syarat burung tersebut. Jika kamu kehabisan token makanan, kamu dapat menimbun kartu sebagai gantinya.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -2966,7 +2967,7 @@
       "Common name": "Merpati duka",
       "Power text": "Letakkan 1 [egg] pada burung ini.",
       "Flavor text": "Sepasang merpati dapat membesarkan 5 atau 6 kelompok anak kecil dalam setahun.",
-      "Note": "Burung-burung dengan kekuatan ini dikenal karena menimbun makanan ekstra dan menyimpannya untuk nanti. Seperti yang tertulis pada kartu-kartu ini, kamu dapat menimbun tepat 1 token makanan saat kekuatannya diaktifkan dengan meletakkannya pada kartu burung. Setelah token makanan ditimbun pada kartu burung, kamu tidak dapat membelanjakannya. Setiap token pada kartu tersebut saat akhir permainan bernilai 1 poin. Jika dadu yang sama terlihat di tempat pakan, kamu boleh melempar ulang untuk melihat apakah kamu memenuhi syarat burung tersebut. Jika kamu kehabisan token makanan, kamu dapat menimbun kartu sebagai gantinya.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2976,8 +2977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

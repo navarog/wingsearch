@@ -54,7 +54,7 @@ async function visitor(context: BrowserContext, baseURL: string, more: Record<st
 /** A card's page by its address, shown and standing still. */
 async function open(page: Page, id: number) {
   await page.goto(`card/${id}`)
-  await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await expect(page.locator('.card-page article.sheet')).toBeVisible()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
@@ -66,7 +66,7 @@ async function openFromList(page: Page, id: number) {
     history.pushState(null, '', path)
     dispatchEvent(new PopStateEvent('popstate', { state: null }))
   }, `card/${id}`)
-  await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await expect(page.locator('.card-page article.sheet')).toBeVisible()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 }
 
@@ -257,7 +257,7 @@ for (const bird of BOTH) {
     await expect(side(page).locator(':popover-open')).toHaveCount(1)
     await page.keyboard.press('Escape')
     await expect(side(page).locator(':popover-open')).toHaveCount(0)
-    await expect(page.locator('.card-page .sheet')).toBeVisible()
+    await expect(page.locator('.card-page article.sheet')).toBeVisible()
 
     await toFrame(page)
     await chip(page, 'Sightings').click()
@@ -317,7 +317,7 @@ for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either
     await toFrame(page)
     const at = async () => ({
       previous: await arrow(page, 'Previous map').boundingBox(), next: await arrow(page, 'Next map').boundingBox(),
-      views: await frame(page).locator('.mf-views').boundingBox(), sheet: await page.locator('.card-page .sheet').boundingBox(),
+      views: await frame(page).locator('.mf-views').boundingBox(), sheet: await page.locator('.card-page article.sheet').boundingBox(),
     })
     const first = await at()
     // Beside the views and not over them, inside the sheet, and as wide as the views are without them.
@@ -347,7 +347,7 @@ for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either
     expect(await state(page), `${width}px`).toEqual(SEEN_ON(bird))
     // A press on an arrow is not a press beside the sheet: the page stays.
     await expectPath(page, `card/${bird.id}`)
-    await expect(page.locator('.card-page .sheet')).toBeVisible()
+    await expect(page.locator('.card-page article.sheet')).toBeVisible()
   }
 })
 
@@ -606,7 +606,7 @@ test('a bird without the part “The bird” ends with the map of sightings alon
   await toFrame(page)
 
   // Last on the sheet, where the part about the bird stands on the pages that have it.
-  expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
+  expect(await page.locator('.card-page article.sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
   expect(await side(page).evaluate(part => Array.from(part.querySelectorAll('main, main > *, main > section > *')).map(e => e.localName + '.' + e.className)))
     .toEqual(['main.bird sx', 'section.part sx-part sx-seen first', 'h2.', 'div.map-frame mf-alone'])
   await expect(side(page).getByRole('heading', { level: 2 })).toHaveText('Sightings')
@@ -909,7 +909,7 @@ test('the part waits for the map of sightings, so the frame is there when the pa
     return was.join() !== is.join()
   })
   expect(elsewhere, 'what was drawn and is at another place').toEqual([])
-  expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
+  expect(await page.locator('.card-page article.sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
 })
 
 test('a map of sightings that has not come after the page’s three seconds is not waited for: the page is today’s, and stays so', async ({
@@ -1156,7 +1156,7 @@ test('on a device that asks for a dark page the frame and both its views are as 
   const colours = () => frame(page).evaluate(the => {
     const SET = ['color', 'backgroundColor', 'borderTopColor', 'fill', 'stroke', 'boxShadow'] as const
     const drawn = [the, ...Array.from(the.querySelectorAll<HTMLElement>('*'))].filter(e => e.checkVisibility() && !e.closest('g.rm-b > g'))
-    const sheet = getComputedStyle(document.querySelector('.card-page .sheet')).backgroundColor
+    const sheet = getComputedStyle(document.querySelector('.card-page article.sheet')).backgroundColor
     const sea = getComputedStyle(the.querySelector('.mf-view.on svg.rangemap')).backgroundColor
     const coast = getComputedStyle(the.querySelector('.mf-view.on svg.rangemap .coast path')).fill
     return { sheet, sea, coast, all: drawn.map(e => `${e.localName}.${e.getAttribute('class')}: ${SET.map(property => getComputedStyle(e)[property]).join(' | ')}`) }

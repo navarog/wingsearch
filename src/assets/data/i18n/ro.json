@@ -2924,14 +2924,15 @@
       "Common name": null,
       "Power text": "Depoziteaz\u0103 1 [seed] din rezerva general\u0103 pe aceast\u0103 pas\u0103re.",
       "Flavor text": "Pi\u0163igoii de munte sunt \u00een general \u00eent\u00e2lni\u021bi \u00een p\u0103durile de conifere din vestul Americii.",
-      "Note": null,
+      "Note": "P\u0103s\u0103rile cu aceste puteri sunt cunoscute pentru faptul c\u0103 depoziteaz\u0103 hran\u0103 suplimentar\u0103 \u0219i o p\u0103streaz\u0103 pentru mai t\u00e2rziu. A\u0219a cum se men\u021bioneaz\u0103 pe aceste c\u0103r\u021bi, po\u021bi depozita exact 1 jeton de hran\u0103 atunci c\u00e2nd puterea lor este activat\u0103, plas\u00e2ndu-l pe o carte de pas\u0103re. Odat\u0103 ce un jeton de hran\u0103 este depozitat pe o carte de pas\u0103re, nu \u00eel po\u021bi cheltui. Fiecare jeton de pe carte la finalul jocului valoreaz\u0103 1 punct. Dac\u0103 acelea\u0219i zaruri sunt afi\u0219ate \u00een hr\u0103nitoare, po\u021bi arunca din nou pentru a vedea dac\u0103 \u00eendepline\u0219ti condi\u021bia p\u0103s\u0103rii. Dac\u0103 r\u0103m\u00e2i f\u0103r\u0103 jetoane de hran\u0103, po\u021bi depozita c\u0103r\u021bi \u00een schimb.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -2939,7 +2940,7 @@
       "Common name": "Turturic\u0103 american\u0103",
       "Power text": "Depune 1 [egg] pe aceast\u0103 pas\u0103re.",
       "Flavor text": "O pereche de porumbei poate cre\u0219te 5 sau 6 puiate mici \u00eentr-un an.",
-      "Note": "P\u0103s\u0103rile cu aceste puteri sunt cunoscute pentru faptul c\u0103 depoziteaz\u0103 hran\u0103 suplimentar\u0103 \u0219i o p\u0103streaz\u0103 pentru mai t\u00e2rziu. A\u0219a cum se men\u021bioneaz\u0103 pe aceste c\u0103r\u021bi, po\u021bi depozita exact 1 jeton de hran\u0103 atunci c\u00e2nd puterea lor este activat\u0103, plas\u00e2ndu-l pe o carte de pas\u0103re. Odat\u0103 ce un jeton de hran\u0103 este depozitat pe o carte de pas\u0103re, nu \u00eel po\u021bi cheltui. Fiecare jeton de pe carte la finalul jocului valoreaz\u0103 1 punct. Dac\u0103 acelea\u0219i zaruri sunt afi\u0219ate \u00een hr\u0103nitoare, po\u021bi arunca din nou pentru a vedea dac\u0103 \u00eendepline\u0219ti condi\u021bia p\u0103s\u0103rii. Dac\u0103 r\u0103m\u00e2i f\u0103r\u0103 jetoane de hran\u0103, po\u021bi depozita c\u0103r\u021bi \u00een schimb.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2949,8 +2950,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

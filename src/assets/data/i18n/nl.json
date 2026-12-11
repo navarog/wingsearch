@@ -2500,13 +2500,14 @@
       "Common name": "Gambels mees",
       "Power text": "pak 1 [seed] uit de voorraad en bewaar die op deze kaart.",
       "Flavor text": "Gambels mezen komen doorgaans voor in de naaldbossen van het Amerikaanse Westen.",
-      "Note": null,
+      "Note": "De vogels met deze eigenschappen staan erom bekend extra voedsel te bewaren en voor later op te slaan. Zoals op deze kaarten staat, kun je precies 1 voedselfiche bewaren wanneer hun eigenschap wordt geactiveerd, door het op een vogelkaart te leggen. Zodra een voedselfiche op een vogelkaart is bewaard, kun je het niet besteden. Elke fiche op de kaart is aan het einde van het spel 1 punt waard. Als de dobbelstenen in het vogelhuisje dezelfde zijde tonen, mag je opnieuw dobbelen om te zien of je aan de voorwaarde van de vogel voldoet. Als je geen voedselfiches meer hebt, kun je in plaats daarvan kaarten bewaren.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -2514,14 +2515,13 @@
       "Common name": "Treurduif",
       "Power text": "leg 1 [egg] op deze vogel.",
       "Flavor text": "E\u00e9n duivenpaar mag per jaar 5 of 6 kleine broedsels grootbrengen.",
-      "Note": "De vogels met deze eigenschappen staan erom bekend extra voedsel te bewaren en voor later op te slaan. Zoals op deze kaarten staat, kun je precies 1 voedselfiche bewaren wanneer hun eigenschap wordt geactiveerd, door het op een vogelkaart te leggen. Zodra een voedselfiche op een vogelkaart is bewaard, kun je het niet besteden. Elke fiche op de kaart is aan het einde van het spel 1 punt waard. Als de dobbelstenen in het vogelhuisje dezelfde zijde tonen, mag je opnieuw dobbelen om te zien of je aan de voorwaarde van de vogel voldoet. Als je geen voedselfiches meer hebt, kun je in plaats daarvan kaarten bewaren.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {
