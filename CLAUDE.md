@@ -2759,8 +2759,8 @@ with each control's name once in the order of first use,
 no cookie but the site's own,
 and nothing of it at a views address;
 that the walks,
-the test of a bird's two maps and the test of the button to a language's spreadsheet send every name of the list between them,
-but for the name of the link to the rules question page while the site has no such page;
+the test of a bird's two maps and the test of the button to a language's spreadsheet send every name of the list between them with the tests of `e2e/count-met.spec.ts`,
+but for the names of the rules question page while the site has no such page;
 every button of a row,
 every handle of a slider,
 every count chip and every set by its row's one name,
@@ -2777,7 +2777,7 @@ after a load of its own (the card a question names, the card that heads a ruling
 which is skipped while the site has no such page;
 the two links of a bird's page that lead to a form,
 the way to propose the part about the bird and the way to correct it,
-which say nothing,
+which each say the forms' one name and which of the two forms it was,
 with a source of the part pressed after the second,
 which is told;
 Birdle's three buttons that open a sheet,
@@ -5308,7 +5308,7 @@ A visitor who does not read English finds the button in the open filters, as the
   and of what is done in it the language the site is then shown in,
   by the site's code for it,
   once its words are on the page.
-  It is told nothing of what is typed into the picker's field, and no row has a name of its own (see "The count without cookies").
+  It is told nothing of what is typed into the picker's field, and of a row that is picked the language's code alone (see "The count without cookies").
   The button at the panel's foot that fetches the language's texts as a spreadsheet has a name of its own, `language-spreadsheet`.
 
 ### A first visit's language, and what is kept of a choice
@@ -6982,7 +6982,7 @@ a template or a language file.
 - **Each address is made as the fan art's is** (`proposePageUrl` and `correctPageUrl` in `bird-page-forms.ts`): the form's file, the title, the card's English name and its id, each escaped the same way.
   The name is the English one in every language, so the address holds the card and nothing of the visitor.
   Each link opens a tab of its own with `rel="noopener noreferrer"` and says so to a screen reader.
-  Neither sends an event: nothing in either place carries `appAnalyticsEvent`, and the count without cookies is told nothing of them.
+  Neither sends an event: nothing in either place carries `appAnalyticsEvent`, and the count without cookies is told that such a link was pressed and which of the two forms it leads to, never the bird.
 - **The words are rows of the `Other` sheets.**
   `scripts/bird-page-forms/add-strings.py` adds them to every workbook and makes the language files again, and `list-strings.mjs` beside it reads them from the two templates.
   The block's heading and "opens GitHub in a new tab" are rows the sheets had.
@@ -7392,12 +7392,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and the end of a game that ran out of guesses or was given up (see "The count without cookies").
   It is told nothing of the bird, of the puzzle's number or of the day, and nothing that was typed.
   The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, wherever visits are counted.
-  Of the page's buttons it is told three,
+  Of the page's buttons it is told six,
   like the controls of every other page,
   each by a name of its own and once for a page load:
   that a sheet was opened ("How to play", "Results" or "Your results"),
   that a hint was shown,
-  and that "Share" was pressed.
+  that "Share" was pressed,
+  and since 11 Dec 2026 that a card was opened over the puzzle,
+  that the results were cleared and that the link back to the list was pressed.
   The sheets' sentence is about a game and does not name them: the part "What is counted" of the README does, which the footer's line about the count leads to.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
