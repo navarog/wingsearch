@@ -2073,7 +2073,7 @@ with the plates chosen either,
 or by the page of a card without a plate;
 a page whose boxes cannot be had has no plate and is whole without it.
 And with the cookie question unanswered,
-on the page of the widest plate,
+on the page of a plate in the lowest frame,
 where everything under the frame has moved the most,
 every line of the credit,
 its link and its button take a tap at their middle at the same three sizes.
