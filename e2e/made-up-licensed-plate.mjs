@@ -8,6 +8,9 @@
 //                  notice; this site's picture of it is offered under CC BY-SA 4.0
 //   EDITED         the same picture, edited after the cut
 //   BY_ACCOUNT     a person's own picture whose page names the holder only as an account
+//   SPEAKS_AS_HOLDER  an old plate, in the public domain by its painter's year of death, whose page
+//                  speaks as the holder of the file and names that holder only as an account,
+//                  beside a library the scan comes from: the ground and the licence together
 //   ATTRIBUTION    a person's own picture under CC BY 4.0
 //   WAIVED         a picture whose maker gave up their rights in it with CC0 1.0
 //
@@ -213,6 +216,71 @@ export const BY_ACCOUNT_CREDIT = {
         url: 'https://creativecommons.org/licenses/by-sa/4.0/',
         author: 'Reedpainter',
         of: 'picture',
+        offered: BY_SA_4,
+    },
+}
+
+// An old plate whose page speaks as the holder of the file: the licence stands in the words "I,
+// the copyright holder of this work", the page names that holder only as the account that put the
+// file there, and its source field gives the library the scan comes from. The plate itself is in
+// the public domain, on a ground the record shows. The record holds the ground and the licence
+// together (answered on 10 December 2026): the ground carries the plate, and the credit names the
+// library, the account and the licence the page states. Without the ground such a page is refused,
+// for its public-domain statement and for the library it names.
+export const SPEAKS_AS_HOLDER_RECORD = {
+    bird: MADE_UP_RECORD.bird,
+    scientific: MADE_UP_RECORD.scientific,
+    artist: 'Ann Example',
+    work: 'A Made-Up History of Shore Birds',
+    date: '1862',
+    source: { name: 'Example Picture Commons', page: 'https://pictures.example/file/shore-birds-plate-12' },
+    scan: { page: 'https://pictures.example/file/shore-birds-plate-12', by: 'Example National Library' },
+    ground: 'artist',
+    evidence: { last: 'Ann Example', died: 1890, names: 'one', read: 'the page\'s artist field gives her life dates' },
+    licence: {
+        name: 'CC BY-SA',
+        version: '3.0',
+        url: 'https://creativecommons.org/licenses/by-sa/3.0/',
+        author: 'Platekeeper',
+        holder: 'account',
+        offered: 'CC BY-SA 4.0',
+        freer: 'No other scan of this plate was found in the public domain, under CC0 or under CC BY.',
+    },
+    fetched: {
+        page: { address: 'https://pictures.example/file/shore-birds-plate-12', sha256: 'f'.repeat(64) },
+        rendition: { address: 'https://pictures.example/files/shore-birds-plate-12-960.jpg', sha256: '0'.repeat(64) },
+    },
+    read: {
+        artist: [{ field: 'Artist', words: 'Ann Example (1815–1890)' }],
+        work: [{ field: 'Source', words: 'A Made-Up History of Shore Birds, plate 12' }],
+        date: [{ field: 'Date', words: '1862' }],
+        died: [{ who: 'Ann Example', died: 1890, field: 'Artist', words: 'Ann Example (1815–1890)' }],
+        scanBy: [{ field: 'Source', words: 'This file comes from Example National Library' }],
+        licence: [{ field: 'Licensing', words: 'I, the copyright holder of this work, hereby publish it under the following license: Creative Commons Attribution-Share Alike 3.0 Unported' }],
+        licenceAuthor: [{ field: 'File history', words: 'Uploaded by Platekeeper' }],
+    },
+    pageSays: {
+        artist: 'Ann Example',
+        date: '1862',
+        licence: 'CC-BY-SA-3.0 | PD-old-100',
+    },
+}
+
+export const SPEAKS_AS_HOLDER_CREDIT = {
+    artist: 'Ann Example',
+    work: 'A Made-Up History of Shore Birds',
+    year: '1862',
+    source: 'Example Picture Commons',
+    scan: 'Example National Library',
+    page: 'https://pictures.example/file/shore-birds-plate-12',
+    ground: 'artist',
+    last: 'Ann Example',
+    died: 1890,
+    licence: {
+        name: 'CC BY-SA',
+        version: '3.0',
+        url: 'https://creativecommons.org/licenses/by-sa/3.0/',
+        author: 'Platekeeper',
         offered: BY_SA_4,
     },
 }

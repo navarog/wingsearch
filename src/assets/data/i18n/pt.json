@@ -1853,7 +1853,7 @@
       "Common name": null,
       "Power text": "Ganhe 1 [seed] do estoque e estoque-o nesta carta.",
       "Flavor text": null,
-      "Note": null,
+      "Note": "As aves com estes poderes s\u00e3o conhecidas por estocar comida reservando-a para depois. Como pode ser notado nas cartas, voc\u00ea pode estocar exatamente 1 ficha de comida quando seus poderes s\u00e3o ativados, colocando-a sobre a carta de ave. Quando uma ficha de comida \u00e9 estocada em uma carta de ave, voc\u00ea n\u00e3o pode mais gast\u00e1-la. Cada ficha de comida sobre a carta ao final do jogo garante 1 ponto. Se todos os dados do comedouro s\u00e3o iguais, \u00e9 permitido rolar de novo para ver se cumpre a condi\u00e7\u00e3o da ave. Se acabarem as fichas de comida, pode-se usar cartas no lugar.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1864,7 +1864,7 @@
       "Common name": null,
       "Power text": "Bote 1 [egg] nesta ave.",
       "Flavor text": null,
-      "Note": "As aves com estes poderes s\u00e3o conhecidas por estocar comida reservando-a para depois. Como pode ser notado nas cartas, voc\u00ea pode estocar exatamente 1 ficha de comida quando seus poderes s\u00e3o ativados, colocando-a sobre a carta de ave. Quando uma ficha de comida \u00e9 estocada em uma carta de ave, voc\u00ea n\u00e3o pode mais gast\u00e1-la. Cada ficha de comida sobre a carta ao final do jogo garante 1 ponto. Se todos os dados do comedouro s\u00e3o iguais, \u00e9 permitido rolar de novo para ver se cumpre a condi\u00e7\u00e3o da ave. Se acabarem as fichas de comida, pode-se usar cartas no lugar.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -6868,6 +6868,12 @@
       "Translated": null
     },
     "The spreadsheet could not be fetched.": {
+      "Translated": null
+    },
+    "Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929": {
+      "Translated": null
+    },
+    "The plate names this bird {name}.": {
       "Translated": null
     }
   },

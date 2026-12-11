@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 525 plates: 489 birds and 36 hummingbirds; 439 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 22 more have a record and are held back: 10 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 2 whose page says that the plate shows another bird, 3 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 289 credits name who the scan comes from.
+The pack holds 534 plates: 497 birds and 37 hummingbirds; 448 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive. The scans of 37 of them are under a licence that asks for credit, 37 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 20 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence that its record does not credit yet, 2 whose page says that the plate shows another bird, 3 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 295 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -42,7 +42,7 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
-That is the 402 records that are still of the first import's 403. Twenty more are of files that
+That is the 400 records that are still of the first import's 403. Twenty more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
 each once, and their pictures were cut here on 5 December from those very files. Seven more files
@@ -53,7 +53,9 @@ were cut later, for an edit", below). One record, the
 American Bittern's (card 4), was of the first import and is now of another file, a wider scan of
 the same plate, fetched on 5 December ("The American Bittern's wider scan", below).
 Three more files found by the bird's name came in on 7 December 2026, each through an edit after
-the cut ("Three more files", in that section).
+the cut ("Three more files", in that section). Nine more came on 10 December 2026, of file pages
+that were fetched on 9 December and renditions that were fetched on 4 or 9 December ("The plates
+of 10 December 2026", in that section).
 
 **Leaves of books at the Internet Archive.** For each book the table has its record at the Archive
 (`https://archive.org/metadata/<item>`), for each plate the picture of its leaf from the Archive's
@@ -93,7 +95,7 @@ One entry per plate, by card id:
 | `source.name`, `source.page` | what the source is called, and the address of its page for the plate. For a book: the book's record |
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
-| `ground` | why the plate is in the public domain: one of the six grounds below. A plate that rests on a licence alone has none |
+| `ground` | why the plate is in the public domain: one of the seven grounds below. A plate that rests on a licence alone has none |
 | `evidence` | what the ground rests on, and `evidence.read`: where that was read |
 | `licence` | the licence that asks for credit, where the page of the scan or of the picture states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them); `of`, `holder`, `title` and `notice` where they apply; and for a ShareAlike licence `offered` (the licence this site's picture is offered under) and `freer` (which freer pictures of the bird were looked at). "A licence that asks for credit", below, has each |
 | `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
@@ -274,18 +276,19 @@ The years of death of the artists these plates print (John and Elizabeth Gould, 
 Henry Constantine Richter, William Matthew Hart, John Gerrard Keulemans) are quoted from the
 people's own pages on Wikimedia Commons, which the table already had.
 
-## The six grounds
+## The seven grounds
 
 The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 444 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 448 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 19 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 30 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 23 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 24 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 9 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
+| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 4 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
@@ -317,11 +320,44 @@ import holds the record to naming the maker among those the credit names, and re
 whose page names somebody else the file comes from, or that states a licence which asks for credit
 beside CC0. That the one who stated CC0 on the page is the maker is for whoever writes the record.
 
-On the five other grounds the source itself has to say that the plate is in the public domain
-(`pageSays.licence`), with one exception: a book whose record gives no statement of rights
+**`died-by-1955` rests on two years that were read.** It is there since 10 December 2026, when
+it was answered that a plate may come into the pack where everyone who painted or drew it died in
+1955 or earlier, which is more than 70 years ago, and it was published before 1929, wherever that
+was. The first year is the one `printed-by-1849` ends at (`PAINTER_DEAD_BY` in the import) and the
+second the year of `us-before-1929` (`PUBLISHED_BEFORE`), so the import has no new number. Both
+years are read and quoted, and the credit prints both: "Public domain: Archibald Thorburn died in
+1935, more than 70 years ago, and the plate was published in 1895, before 1929". The record holds
+what the `artist` ground holds (`evidence.last`, `evidence.died`, `evidence.names`, a year of death
+under `read.died` for everyone the credit names), and the import refuses a year of death that is
+missing, that is later than 1955 or that no quoted words give, and a year later than 1955 of
+anyone else under `read.died`, counted in the credit's line or not. The year of publication is a
+year, or a span of years whose latest year is before 1929 (`evidence.latest`): not "c. 1910", not
+a year in brackets and not "before", and `read.date` quotes it. **Each entry of `read.died` and of
+`read.date` says where it was read**: a field of the plate's own page (`field`), another fetched
+page (`in`, its address: the painter's page or category at Wikimedia Commons, the record of the
+book at the Internet Archive), or the plate itself (`"on": "plate"`). The source's own word is
+asked for as on the other grounds that rest on years.
+
+**The ground is for plates that none of the older grounds carries.** A plate of the pack keeps
+the ground it has, and a new plate that an older ground carries is written on that one: a painter
+who died in 1925 or earlier is the `artist` ground's. One kind of plate is the new ground's all
+the same although its painter died long ago: a plate that prints, beside the one who drew it,
+somebody who put it on stone or engraved it and whose year of death no fetched page gives. The
+`artist` ground asks for a year of everyone the plate prints as its artist. On `died-by-1955` the
+one who painted or drew the picture decides, and the other is named in the record with what the
+plate says of them and that the year was not read (`evidence.others`:
+`[{"who": ..., "what": ..., "died": "year not read"}]`, a name the lettering quoted under
+`read.artist` has to hold). Nothing is made up for the year, and the credit names the painter
+alone. A year that was read goes under `read.died` like anyone's, and one later than 1955 keeps
+the plate out. The firm that printed a plate ("imp.") is no artist of it and is not named.
+
+On the six other grounds the source itself has to say that the plate is in the public domain
+(`pageSays.licence`), with two exceptions. One is a book whose record gives no statement of rights
 (`pageSays.rights`). The grounds that rest on years that were read allow that (`artist`,
-`us-before-1929`, `printed-by-1849`), and the two that rest on the source's word about its author
-do not. Where such a record holds a copyright notice, the import takes it beside `us-before-1929`
+`us-before-1929`, `printed-by-1849`, `died-by-1955`), and the two that rest on the source's word
+about its author do not. The other is a page that speaks as the holder of the file and states a
+licence and nothing else of rights ("A page that speaks as the holder of the file", below): its
+record holds the ground and the licence together, and the same four grounds allow it. Where such a record holds a copyright notice, the import takes it beside `us-before-1929`
 only and only for a year before 1929: there the notice cannot matter, because a copyright of such
 a year has run out in the United States, and it is one more word that the book was published
 there. Beside another ground a notice is for the site owner to rule on, and the import says so.
@@ -488,7 +524,7 @@ is how the import, the record and the credit hold that. Every rule of it is show
 
 Each address is the one the licence's own text prints as its "Canonical URL". CC BY-SA 1.0 is not
 listed: its text lets a changed work go out under 1.0 alone (below). CC0 asks for no credit and is
-no licence of this table: it is a ground ("The six grounds", above).
+no licence of this table: it is a ground ("The seven grounds", above).
 
 Another version is another text: read it, then list it, with the address of its text. So is a
 port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
@@ -661,7 +697,7 @@ and a person's own picture under an older ShareAlike version (made up, as the te
 
 A plate whose page states a public-domain mark and a licence keeps its `ground` and has the
 `licence` beside it: the plate is in the public domain, and the scan is credited as the library
-that offers it asks. All 35 licensed plates of the pack are of this kind. Their scans were posted
+that offers it asks. All 37 licensed plates of the pack are of this kind. Their scans were posted
 by the Biodiversity Heritage Library under CC BY 2.0, the page of each says so in its licensing
 section and in the review of the upload, and it names the library as where the file comes from.
 A plate can also rest on a licence alone, with no `ground`; a person's own picture always does.
@@ -681,13 +717,36 @@ public domain beside the licence (`pageSays.licence`); and the page names nobody
 comes from (no `scan.by`). A person's own picture is held to the last two as well, and has no
 `ground`: a ground would say that the picture is old. This is what lets in an old plate that
 somebody scanned and put on Wikimedia Commons as their own work under a ShareAlike licence, with
-nothing else on its page, and what keeps the Black Vulture's page out (below). The import reads
+nothing else on its page. The import reads
 the record and no page: that the page's author field names nobody else is for whoever writes the
 record. That the words "I, the copyright holder of this work" are quoted wherever the page has
 them is held where the fetched files are: `check-fetched.py` reads the fetched page of every
 record that has a licence and refuses one whose page has those words while the record does not
-quote them (`test/plates.test.mjs` shows it on a made-up page). No page of the 35 licensed plates
-has them.
+quote them (`test/plates.test.mjs` shows it on a made-up page). No page of the plates that a
+library offers under CC BY 2.0 has them.
+
+**A page that speaks as the holder of the file.** Somebody scans or photographs an old plate,
+puts the file on Wikimedia Commons and licenses it there in the words "I, the copyright holder of
+this work". Where the plate itself stands on a ground, such a file may be in the pack since
+10 December 2026, when that was answered: the record holds **the ground and the licence
+together**, and the credit names the library the file comes from, where the page gives one, the
+account, and the licence with its version and a link to its text. The account is credited by the
+name the page prints for it, in its author field or in the entry of its file history
+(`read.licenceAuthor`), with `"holder": "account"`; `"of"` is left out, because what the account
+licenses is its scan and the plate is not its work. For such a record the import no longer asks
+that the page states no public domain and names no other source: a public-domain mark for the
+plate fits the ground, and the library is named in the credit (`scan.by`, quoted under
+`read.scanBy`). It still asks for the licence in the holder's own words, for a listed version
+that is no port, for the account's name whole, and for the library the page gives as the scan's
+source or, where the page gives none, for the words of its source field that say that the file
+is the uploader's own work (`read.ownWork`).
+Where the page states nothing of rights but the licence, the ground has to be one that rests on
+years that were read (`artist`, `us-before-1929`, `printed-by-1849`, `died-by-1955`); `before-1870`
+and `old-publication` still ask for the source's own word that the author died long ago. **The
+refusal stands where the record has no ground**: an account's own work that rests on its licence
+alone is held to the four things above, as before. A ShareAlike licence of the account makes this
+site's picture a file of `share-alike.txt`, by the rule below.
+`test/plates.test.mjs` shows the shape on a made-up record, with the refusals.
 
 **A page with more than one offer.** Wikimedia Commons writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for
 a file that is offered under each of those versions, and in words "3.0 Unported, 2.5 Generic, 2.0
@@ -722,7 +781,7 @@ quoted under `read.licence`, state CC0, however the page writes it (`CC0`, `CC-Z
 Universal Public Domain Dedication", "Creative Commons Zero", the address of CC0's text): a
 person's own picture, an account's own work and a scan alike, under CC BY as under CC BY-SA. The
 other way round is refused too: a record on the ground `cc0` whose page states a licence that asks
-for credit ("The six grounds"). Before this rule such a picture came in under the less free of the
+for credit ("The seven grounds"). Before this rule such a picture came in under the less free of the
 two, and a ShareAlike one stood in the list of files. And a public-domain statement beside a
 person's own picture or an account's own work is read however the page writes its capitals
 ("Public Domain Dedication"). The rule reads CC0 and the Creative Commons BY licences; a licence of
@@ -752,8 +811,10 @@ Wingsearch", neither the one of an edit nor the one of a painted scene that was 
 what was changed is said once, where the licence asks for it; the list of ShareAlike files says it
 in the same words (`changed_words()` in the import, `changedWords()` on the site). In the cut and in an edit
 nothing is drawn, filled, repainted, recoloured or mirrored, and the list of credits says so of
-these plates above its rows. The 35 licensed plates of the pack are cut and not edited, and their
-credits read as they did.
+these plates above its rows. The 35 licensed plates that the pack had before 10 December 2026 are
+cut and not edited, and their credits read as they did; the White-Tipped Dove's (card 706) and
+the Andean Cock-of-the-Rock's (card 603), which came on that day, were edited after the cut, and
+the licence's line of each says what was done.
 
 **What the licences ask, and where the credit meets it.** CC BY 2.0, section 4: the address of the
 licence with every copy (the link); the name of the original author and the title of the work
@@ -802,27 +863,31 @@ nothing was drawn. A credit for such a picture would have to say that the pictur
 a program that made up the pixels between the source's own, name the program, and stand under the
 answer's "nothing painted in"; that is not built and not asked.
 
-**Two plates are still held for a licence.** The page of the Black Vulture's plate (card 32)
-states CC BY-SA 4.0 in the words "I, the copyright holder of this work, hereby publish it under
-the following license". It names that holder nowhere but as the account that put the file there,
-its source field says that the file comes from Gallica Digital Library, and its permission field
-says that the file is free of known restrictions under copyright law. So the page does not say
-whom the licence asks to be named, and its statements do not fit each other: a plate with an
-unclear licence, which stays out. Its line under `held` says so, and the rule above refuses a
-record of that page that credits the account, for its public-domain mark and for the library it
-names (`test/plates.test.mjs` tries it).
+**One plate is still held for a licence, and one that was is not the card's plate.** The
+Black Vulture's plate of the first import (card 32) was held back for its page, which states CC
+BY-SA 4.0 in the words "I, the copyright holder of this work, hereby publish it under the
+following license", names that holder nowhere but as the account that put the file there, says
+in its source field that the file comes from Gallica Digital Library and in its permission field
+that the file is free of known restrictions under copyright law. Without a ground the rule above
+still refuses a record of such a page that credits the account, for its public-domain mark and
+for the library it names (`test/plates.test.mjs` tries it). With the plate's own ground such a
+file may be taken since 10 December 2026 ("A page that speaks as the holder of the file", above).
+It was not: the bird has another print of the same engraving, a file that states the public
+domain and no licence, and among pictures as good a plain ground comes first ("The order of
+choice", below). That print is the card's plate now, and the file that was held is listed under
+`drop` with this reason ("The plates of 10 December 2026", below).
 The Many-Colored Fruit-Dove's plate (card 312) is one of the plates found by the bird's name
 (below). Its page states CC BY 2.0 beside its public-domain mark, and its record was written
 while the pack could credit no licence: it holds neither `licence` nor the page's words for the
 licence and for whom it asks to be named. The plate is held back until its record holds them, as
-the records of the 35 do, and its line under `held` says so.
+the records of the licensed plates of the pack do, and its line under `held` says so.
 
 **The order of choice.** Where a bird has more than one picture that could be taken: one in the
 public domain or under CC0 first, then one under CC BY, and one under a ShareAlike licence only
 where none of those fits the bird. The import sees one record per card and cannot look, so a
 record under a ShareAlike licence has to say what was looked at: `licence.freer`, one line on
 which freer pictures of the bird were looked at and why none was taken. The import refuses a
-ShareAlike record without it, and nothing reads the line but a person. For the 35 under CC BY 2.0
+ShareAlike record without it, and nothing reads the line but a person. For the 37 under CC BY 2.0
 the records hold no other scan of the same plate; nobody searched Wikimedia Commons for one.
 **A picture that a model made stays out whatever its licence**, and so does a host that refused
 a request: neither is something a record can show, and both are for whoever brings a picture in.
@@ -898,7 +963,7 @@ section's.
 scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 ```
 
-cuts every picture again from the file its record names and compares the bytes: the 402 of the
+cuts every picture again from the file its record names and compares the bytes: the 400 of the
 first import, every plate from a book and every plate found later, held back or not. For a plate
 that was edited afterwards it cuts the picture the edit began with, the record's `picture`.
 For a plate whose record says `scene` it also measures that no pixel it kept whole was changed,
@@ -979,7 +1044,8 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   other (346), a sliver of the flank of a Trumpeter Finch (437), a sliver of the chin and the
   vent of the Indian Courser (462) and the throat, breast and belly of the Manx Shearwater (559).
   On a ground that is not white each of these would show a hole.
-  Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
+  Of the 35 plates under a licence that the pack had before 10 December 2026, laid on a coloured
+  ground, three are of that kind too: the
   flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
   and the white of the tail of the Great Hornbill (394).
 - A plate whose drawing runs to the edge of the page ends there in a straight line. Those are in
@@ -992,7 +1058,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. Ninety plates of that kind have had their scene taken away since (the
+  any plate was edited. Ninety-eight plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1028,15 +1094,21 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   the Brahminy Starling (452), the Brazilian Merganser (616), the Eurasian Coot (381), the Great Eared Nightjar (459), the Great Kiskadee (630), the Greater Rhea (633), the Inca Tern (638), the Italian Sparrow (515), the Large-Billed Crow (405), the Olive-Backed Sunbird (410), the Paradise Tanager (658), the Pheasant Coucal (323), the Red-Vented Bulbul (419), the Sunbittern (689), the Wattled Jacana (702) and the Zebra Dove (447);
   twelve of these sixteen had no painted scene either and are counted for their credits' words: what
   was taken away there is told in each row of the table;
-  five of the first seventy-four
+  and eight files that came on 10 December 2026 ("The plates of 10
+  December 2026", below), each a row of that table as well: the Bali Starling (448), the Iberian
+  Magpie (514), the Black Noddy (273), the White-Tipped Dove (706), the King Vulture (641), the
+  Wood Stork (256), the Andean Cock-of-the-Rock (603) and the Crimson Topaz (2032); six
+  of the eighty-two others
   had no painted scene and are counted for their credits'
   words: the Red-Crowned Crane, which stood on bare paper, the Least
-  Seedsnipe, whose mound is the cutter's own cut, the Common Merganser and the Griffon Vulture,
+  Seedsnipe, whose mound is the cutter's own cut, the Common Merganser, the Griffon Vulture and
+  the King Vulture,
   for each of which the same operation brought back the white of the bird that the cut had taken for
   paper, and the Purple Martin, beside which it took away the end of a word of the plate's
   lettering). All seven of the seven named here are among them now. Whether the
   fifty of the first import that are not among the
-  seven, and the first three, were among the 22 was not written down; the fourteen found later were not of that import.
+  seven, and the first three, were among the 22 was not written down; the fourteen found later, the sixteen of
+  9 December and the eight of 10 December were not of that import.
   Five plates from books had their scene taken away
   the same way: the Red-Breasted Merganser (199), whose plain cut had kept a bank, reeds and
   water round the two birds, and the Common Goldeneye (82), the Tundra Swan (567), the Great
@@ -1204,7 +1276,8 @@ softened", in that order. It reads no mask and no scan. A plate under a licence 
 credit may be edited like any other since 9 December 2026 ("A licence that asks for credit",
 above): the site then says what was done in the licence's own line, "Adapted (cut to the card,
 background removed, edges softened) from …", and draws no separate line "Edited for Wingsearch".
-None of the 35 licensed plates of the pack is edited. What changes a colour (`levels`) is refused
+Two licensed plates of the pack are edited, the White-Tipped Dove's (card 706) and the Andean
+Cock-of-the-Rock's (card 603). What changes a colour (`levels`) is refused
 for a licensed plate as for every other.
 
 ```bash
@@ -1379,6 +1452,15 @@ masks:
 | Sandwich Tern (564) | cut again with the whole scan as the page, because the cut's window ended inside the top tern's wing tip; the cut took the three terns' white bodies for paper and kept the painted rock, hills and water as a block with the frame line: the birds' own masks stand, so the white parts show as the scan has them, on the rock the upper two stand on and a soft patch of the shoal under the third's feet; the hills, the water, the frame line and the lettering are taken away | recut, background removed, edges softened |
 | Swainson's Hawk (232) | the cut took the hawk's white throat, belly, thighs and tail for paper and kept the vignette of leaves round the branch as a block: the bird's own mask stands, so those parts show as the scan has them; the leaves are taken away, the branch the hawk grips stays and fades where it was cut | background removed, edges softened |
 | Zebra Dove (447) | the cut kept the two small doves of a second print pasted over the sheet's upper left, letters of the caption and both signatures, a painted ground with shrubs and the scan's paper between the legs: they are taken away in five parts by the masks of the dove and its dead tree, the stump's foot fades out, and the two stubs of the left branch that the pasted print cuts off in a straight line fade out before that line, in three small parts more; elsewhere the cut stands | background removed, edges softened |
+| Bali Starling (448) | a sheet of two birds, the white starling above and a second kind below, each named by a line of the caption, before a blue wash: the cut took the white starling for paper and kept the wash and the second bird. The masks of the upper bird and of its branch stand as they are, so the white bird shows in the scan's own cream, and the wash, the second bird with its ground, the pencilled marks and the lettering are left out; the faintest outer strands of the crest's tip lie outside the mask and are left | background removed |
+| Iberian Magpie (514) | the cut kept the whole painted vignette behind the bird, a green and brown wash with faint leaves and twigs: the bird stays with the oak bough it stands on and the twigs, the leaves and the acorn that grow from it, and the wash is left out, also where the bough's mask had taken some of it under the large leaf, with a loose piece of a twig beside the leaves | background removed |
+| Black Noddy (273) | a tern on a rock before painted sky and sea: the cut kept ragged blocks of the scene and the painter's monogram under the rock, and took the white cap, the edge of the pale outer tail feather and the lit half of the rock for paper. The bird's own mask and the rock's stand, so those parts show as the scan has them, the scene and the monogram are left out, and the rock fades at its foot, where its mask runs through its pale underside | background removed, edges softened |
+| White-Tipped Dove (706) | a sheet of two doves in one painted vignette, a log with leaves and ground; the plate's captions name the lower left one, figure 1, which is the card's bird under an older name of one of its races, and the one on the log, figure 2, under another name, which the file's page reads, with a question mark, as another race of the same bird. The cut kept the vignette, both doves, the painter's signature and the scale fraction under the feet: figure 1 alone stays, by its mask, with a soft patch of ground under its feet that ends above the fraction | background removed, edges softened |
+| King Vulture (641) | a pale vulture on a log, on a print that is pasted on a larger sheet: the cut took the pale belly and flank for paper together with the drawing on them, a ragged hole through the shaded belly feathers and the pale patch above the tail. In four boxes that lie wholly inside the bird, clear of its outline, the bird's own mask stands, so the belly shows in the scan's own cream with its drawing; the outline and everything else are the cutter's own cut | background removed |
+| Black Vulture (32) | a print with a yellow frame drawn round the picture, lettering under it and a ruled line under the frame's top: the scan is cut from a box just inside the frame and under that line, and the mound the bird stands on and the tip of one leaf fade where the frame cut them. The bird is the cutter's own cut, and the plant that grows from the mound stays | frame removed, edges softened |
+| Wood Stork (256) | a sheet painted to its edges: the stork stands on a bank before a marsh with a far flock, and the cut kept the whole sheet as one block, margin and lettering with it. The background is taken away with the bird's mask, which has an entry of its own for the inner toe and for the hind toe's claw of the right foot; a soft patch of the bank stays under the feet, and a small rectangle under the tip of the right foot's middle toe clears a piece of bank that the mask holds there | background removed, edges softened |
+| Andean Cock-of-the-Rock (603) | a cock on a mound in a painted vignette: the cut kept the mound with a tuft of grass, a strip of the far shore and a ragged lower edge from which the plate's figure "2/3" hangs. The scene is taken away and the bird is kept by its mask, on a soft patch of the ground under its feet; the ground seen between the two legs is inside the mask and shows up to the belly | background removed, edges softened |
+| Crimson Topaz (2032) | a print that sets the bird in a painted landscape: the cut kept a far mountain, a strip of ground with rocks and grass, pieces of the lettering under it and a speck on the paper. They are taken away in four strips that lie under the bird and beside its perch and in a small box round the speck; the stump whose branch the bird sits on is kept by a mask of its own, and its foot fades. The bird, the branch and its leaves are the cutter's own cut | background removed, edges softened |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -1616,15 +1698,15 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-406 of the 525 plates have a larger picture: 406 from the scan's own pixels and none
-enlarged by an upscaler. 119 keep the card's picture: 9 because the scan has hardly more of the
+411 of the 534 plates have a larger picture: 411 from the scan's own pixels and none
+enlarged by an upscaler. 123 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 104 that were edited after the cut and have no larger picture of their edit
-(52 of the 156 plates that were edited after the cut have the larger picture of their edit: "An
+and 108 that were edited after the cut and have no larger picture of their edit
+(57 of the 165 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 32.4 MB (the card's pictures are 15.0 MB); the mean is 80 kB and
+Together the larger pictures are 32.6 MB (the card's pictures are 15.1 MB); the mean is 79 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1662,9 +1744,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 156 plates that were edited, 8 have a scan that gives no larger picture worth its file (cards
-157, 254, 310, 480, 492, 496, 574 and 658), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 148 was
+Of the 165 plates that were edited, 10 have a scan that gives no larger picture worth its file (cards
+157, 254, 310, 448, 480, 492, 496, 574, 658 and 706), and they keep the card's picture. A larger picture shows a
+fault of a mask's edge two to three times as large as the card does, so **each of the other 155 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -1674,17 +1756,17 @@ between two masks and at every foot. The reader said of each whether the bird is
 there is a rim of the scene that was taken away, a step or a straight line along a mask, a
 see-through crack, paper of the scan left in a gap, or anything else the card's picture does not
 show. A picture with a fault that shows on white at that size is not in the pack, also where the
-card's picture has the same fault smaller, which is the usual case: the look kept 96 out (cards 2,
-4, 12, 14, 30, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148,
+card's picture has the same fault smaller, which is the usual case: the look kept 98 out (cards 2,
+4, 12, 14, 30, 32, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148,
 161, 167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271, 277,
 282, 292, 308, 334, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 413, 418, 422, 425, 426, 428,
 434, 444, 453, 463, 466, 471, 473, 487, 488, 497, 507, 539, 546, 551, 553, 564, 567, 580, 582, 592,
-599, 615, 634, 642, 667, 675, 681, 2010, 2015 and 2036). Their pages draw the card's picture on
+599, 615, 634, 642, 667, 675, 681, 2010, 2015, 2032 and 2036). Their pages draw the card's picture on
 every screen, as they did. No mask, no operation and no prompt was changed for a larger picture.
 `test/plates-large.test.mjs` names those plates and fails on a larger picture of one of them: such a
 picture comes back only by a change of that list, which is to say with a new look, after its edit
 was mended. A pass that its reader doubted was looked at once more by a second such reader, and a
-finding by either kept the picture out. Three of the 96 passed both looks and are out all the same
+finding by either kept the picture out. Three of the 98 passed both looks and are out all the same
 (cards 144, 357 and 434): a look named a piece of the scene, or what is left of a part of the bird
 that the cut took for paper, that stands free on white beside what shows of the bird (under the
 Wrybill's tail, a row of cream dashes where the white of the tail's edge and of the underside is
@@ -1701,8 +1783,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
-plates came later, one hundred and seventeen were edited and lost theirs, fifty-two edited plates
-have the larger picture of their edit, and the pack has 406). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, fifty-seven edited plates
+have the larger picture of their edit, and the pack has 411). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -1732,13 +1814,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the fifteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the fifty-two larger
-pictures of edited plates, the pack's larger pictures are 32.4 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the fifty-seven larger
+pictures of edited plates, the pack's larger pictures are 32.6 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 80 kB, so the pack has room for ninety-five more.
+**When the 40 MB are full.** A larger picture is about 79 kB, so the pack has room for ninety-four more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -1961,9 +2043,8 @@ or, for card 303, in its "Other versions" field), the file carries a copyright n
 embedded data (two plates: the Savannah Sparrow's, card 216, names a photographer with "©2012",
 and the Common Crane's, card 500, names the library that gave the scan as the holder of a
 copyright with "all rights reserved", in data that dates itself to 2 November 2012; the notice of 1855 in the record of Cassin's book is
-another matter, see "What a ground can have beside it"), the page states a licence that the pack
-does not credit yet (two plates: the Black Vulture's, card 32, above, whose page does not say
-clearly whom the licence asks to be named, and the Many-Colored Fruit-Dove's, card 312, which was
+another matter, see "What a ground can have beside it"), the page states a licence that the record
+does not credit yet (the Many-Colored Fruit-Dove's plate, card 312, which was
 found by the bird's name and whose record, written while the pack could credit no licence, does
 not hold the credit), the page says
 that the plate shows another bird than the card's (the Emu's plate, card 286: its page says the
@@ -2018,15 +2099,17 @@ the birds that had no plate, and cut here.
 
 The survey's picks are where the list of files comes from; its reading of the pages is not what
 the records rest on. Every one of their renditions and file pages is in `fetched.tsv` as it was
-fetched on 4 December 2026 (402 of each, since the American Bittern's plate is taken from another
-file: "The American Bittern's wider scan", below). Each rendition is byte for byte the file the survey cut, and the
+fetched on 4 December 2026 (400 of each, since the American Bittern's plate, the Black Vulture's
+and the Crimson Topaz's are taken from other files: "The American Bittern's wider scan" and "The plates of 10 December
+2026", below). Each rendition is byte for byte the file the survey cut, and the
 survey's cutter, which is `cut-plate.py` here, cuts the pack's exact picture from it. Each record was then brought up
 to its page as fetched: titles lost an author's name the survey had put before them, years the
 survey had worked out gave way to the page's own date, and a year of death no file page states is
 quoted from the person's own page on Wikimedia Commons. `test/plates.test.mjs` holds what was kept
 of the first import (the bird, the file, the picture and the survey's notes of every plate) by
-hash. The hash was renewed once, for card 4 alone, and the test shows that it was: with the line
-the first import had for that card put back, the 403 lines give the hash the test had before.
+hash. The hash was renewed for each card that left, cards 4, 32 and 2032, and for those alone, and the
+test shows that it was: with the line the first import had for each of them put back, the 403
+lines give the hash the test had at first.
 
 **Which way a plate faces is not checked.** `plateFaces` is the survey's automatic reading of each
 plate. The survey calls these calls noisy (of 409 scans it read twice, 99 came out opposite), and a
@@ -2035,16 +2118,18 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Thirty-six records are of files of Wikimedia Commons that the survey did not pick. Twenty came
+Sixty-one records are of files of Wikimedia Commons that the survey did not pick. Twenty came
 first: 17 plates of
 the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
 whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
 file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
 second time: "The file histories were read", below). They are for birds that had no plate.
-Three of the other sixteen came on 7 December 2026, each through an edit after the cut ("Three more files",
-below); until there, this section is about the twenty. The other thirteen are at its
+Three of the other forty-one came on 7 December 2026, each through an edit after the cut ("Three more files",
+below); until there, this section is about the twenty. Thirteen more are at its
 end ("More files found by the bird's name", and after it the paragraph on the files that were cut
-later for an edit).
+later for an edit), the sixteen that came on 9 December 2026 after them ("The plates that came on
+9 December 2026"), and the nine that came on 10 December 2026 after those ("The plates of 10
+December 2026"); two of the nine are for birds whose plate of the first import was held back.
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
@@ -2094,7 +2179,7 @@ files have one version, the upload itself. Pesquet's Parrot's (card 322) has two
 23 April 2013, 514 by 866 pixels, and the current one of 24 April 2013, 1,927 by 2,306 pixels, from
 another uploader, with the words "higher resolution, color, brightness". The page does not say
 whether that is a better scan in the first one's place or a scan whose colour and brightness
-were changed. The pack holds a plate back on such words (seven of the first import: "light
+were changed. The pack keeps a file out on such words (seven of the first import: "light
 levels, colour balance", "colors and contrasts" and the like), so this plate is held back too.
 None of the twenty pages has an "Other versions" field or a category for retouched pictures.
 Two things keep a file's history from going unread again. `check-fetched.py` counts the versions
@@ -2102,9 +2187,14 @@ in the file history of every fetched file page and refuses a record whose `pageS
 says another number (a record gives the number where there is more than one). And
 `test/plates.test.mjs` fails on a plate found by the bird's name whose file has more than one
 version, unless it is held back by a line that quotes the entry of the current version: the hand
-review read those entries for the first import, and nobody reviewed these plates by hand. A
-newer version that changes nothing of the picture (a quarter turn, say) would need that rule
-changed first, on purpose.
+review read those entries for the first import, and nobody reviewed these plates by hand.
+**One kind of newer version changes nothing of the picture, and a plate with it may be in the
+pack** since 10 December 2026: a bot's quarter turn of the file, which the file history enters as
+"Bot: Image rotated by 90°". Such a record says how many versions the file has and quotes the
+words of every entry after the first, the newest first (`pageSays.turned`). The import takes
+those words and no others, `check-fetched.py` finds each at the end of its row of the fetched
+page's file history, and the test then asks for no line under `held`. A file that was changed in
+any other way after the scan was made stays out, whatever is true of its ground.
 
 **The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
 the table; eleven of the twenty with settings, which are in the record's `cut` ("The cut", above),
@@ -2217,6 +2307,18 @@ the Red-Vented Bulbul's (card 419),
 the Sunbittern's (card 689),
 the Wattled Jacana's (card 702)
 and the Zebra Dove's (card 447).
+The files that came on 10 December 2026 were cut on that day and gone through for an edit in the
+same way. Those of them that are in the pack through an edit are told below, each where it came
+("The plates of 10 December 2026"):
+the Bali Starling's (card 448),
+the Iberian Magpie's (card 514),
+the Black Noddy's (card 273),
+the White-Tipped Dove's (card 706),
+the King Vulture's (card 641),
+the Black Vulture's (card 32),
+the Wood Stork's (card 256),
+the Andean Cock-of-the-Rock's (card 603)
+and the Crimson Topaz's (card 2032).
 One file of the twenty that came first has an edit too and was not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above).
@@ -2316,6 +2418,193 @@ Sixteen more birds that had no plate got one on 9 December 2026: all from files 
 - the Northern Bobwhite (card 174), [the plate](https://archive.org/details/bookofbirdscommo00nati/page/n67/mode/1up): the painter, Louis Agassiz Fuertes, died in 1927, less than 100 years ago (the book's record at the Internet Archive: "Fuertes, Louis Agassiz, 1874-1927"; his initials stand in the picture). The plate is in the public domain because the book was published in the United States in 1918, and the pack's notes have a line of the credit for such a plate ("Louis Agassiz Fuertes died in 1927."), but they say that no plate of the pack has it today: "the two records with such a painter are held back", and test/plates.test.mjs fails on a plate of the pack whose record names such a painter (evidence.painter). Bringing it in would mean changing that test, which is the site owner's to decide.
 - the California Scrub-Jay (card 583), [the plate](https://archive.org/details/bookofbirdscommo00nati/page/n38/mode/1up): the painter, Louis Agassiz Fuertes, died in 1927, less than 100 years ago (the book's record at the Internet Archive: "Fuertes, Louis Agassiz, 1874-1927"; his initials stand in the picture). The plate is in the public domain because the book was published in the United States in 1918, and the pack's notes have a line of the credit for such a plate ("Louis Agassiz Fuertes died in 1927."), but they say that no plate of the pack has it today: "the two records with such a painter are held back", and test/plates.test.mjs fails on a plate of the pack whose record names such a painter (evidence.painter). Bringing it in would mean changing that test, which is the site owner's to decide.
 
+### The plates of 10 December 2026
+
+Two things were answered on 10 December 2026: that a plate may stand on the two years of
+`died-by-1955` ("The seven grounds", above), and that a file whose page speaks as the holder of
+the file may be taken where the plate itself stands on a ground ("A page that speaks as the holder
+of the file", above). The files that either lets in were then gone through card by card, for birds
+that had no plate, and with them the other files of those birds: where a file with a plain ground
+is as good a picture as one that carries a licence, the plain one is the card's plate ("The order
+of choice", above). Each is a file of Wikimedia Commons that was found by the bird's name, and what
+this section says above of such a record holds for it: it quotes, under `read.name`, the words of
+its own file page that give the card's scientific name, its file history was read, and it has a
+`grade` and none of the survey's readings. The file pages are as they were fetched on 9 December
+2026 and the renditions as they were fetched on 4 or 9 December, each once; the pictures were cut
+on 10 December by `cut-plate.py` with the cutter's own numbers, and each was gone through for an
+edit ("The edit", above): an examiner, the tool, and a verifier who had not made the masks.
+
+**A sheet with a second figure.** Where a sheet holds the card's bird and another figure, the
+plate is taken only where the sheet's own caption names the card's figure and that figure stands
+apart from the other. The edit then keeps the card's figure by its mask, and the other figure is
+left out with the scene: the plate's row of the table of edited plates says so, and where the other
+figure is another species the record's `also` still names it, because the plate holds it.
+
+**The Bali Starling's (card 448)** is a plate of *Novitates Zoologicae*, volume 19, drawn and put
+on stone by Henrik Grønvold ("H. Grönvold del. et lith." under the picture), whose years, 1858 to
+1940, the page's Author field gives. The year, 1912, is the page's and the plate's own heading.
+The caption's first line names the upper of the sheet's two birds *Leucopsar rothschildi*, the
+card's bird, and its second line the lower one, another species, which the page files the sheet
+under as well (`also`). The white starling stands before a blue wash: the plain cut took the bird
+for paper and kept the wash and the second bird, and the edit keeps the upper bird and its branch
+by their masks. The file is small: the pack pins its rendition 500 pixels wide, which gives no
+larger picture worth its file.
+
+**The Iberian Magpie's (card 514)** is from L. Howard Irby's *The Ornithology of the Straits of
+Gibraltar*: the file is named after the Internet Archive's item of the book, whose record, a row
+of the fetch table, gives the title and the year, 1895, which the page's description gives too.
+The page's Artist field says "unknown but in old book by Lt Col L Howard Irby". The plate is
+signed "A. Thorburn." in the picture and lettered "Litho. W. Greve, Berlin." under it, and prints
+the card's scientific name. The credit names Archibald Thorburn, by the name of his page at
+Wikimedia Commons, which gives his years, 1860 to 1935, and `credit` in `decisions.json` says why;
+that the signature is his is a reading, because no fetched page says in so many words who painted
+this plate. W. Greve put the plate on stone and printed it, and no fetched page gives a year of
+death under that name: the record says so under `evidence.others`, the credit does not name it,
+and that is why the plate stands on the two years and not on the `artist` ground. The file's
+history lists two versions, the second a bot's quarter turn, which the record quotes
+(`pageSays.turned`: "The file histories were read", above). The edit takes the painted vignette
+away and keeps the bird on its oak bough.
+
+**The Black Noddy's (card 273)** is from *The Birds of the Sandwich Islands*, which the page's
+Date field puts between 1890 and 1899, drawn and put on stone by Frederick William Frohawk ("F.W.
+Frohawk del. et lith." on the plate), whose years, 1861 to 1946, the page's Author field gives.
+The plate prints "STERNA HAWAIIENSIS.", which is not the card's name. The file's page says of the
+plate "Anous hawaiiensis (Sterna hawaiiensis) (now Anous minutus )" and files it under *Anous
+minutus*, the card's scientific name: the tie rests on the file's page alone, the plate is taken
+as a race of the card's bird, and its credit says "The plate names this bird Sterna hawaiiensis."
+(`printedName`; its line under `species` in `decisions.json`). The edit takes the painted sky and
+sea and the painter's monogram away and keeps the bird on its rock, which fades at its foot.
+
+**The White-Tipped Dove's (card 706)** is plate 20 of *The Birds of South America*, in a part
+that was issued in 1915 by the page's description, drawn by Henrik Grønvold ("H. Grönvold" in the
+picture). The scan is the Biodiversity Heritage Library's, put on Flickr under CC BY 2.0, which
+the page's licensing section and the review of the upload say, so the record holds the ground of
+the plate and the licence of the scan, and the licence's line of the credit names the library and
+says what this site changed, the edit included. The sheet holds two doves. The first caption, "1.
+Leptoptila chloroauchenia. Green-naped Dove.", is the lower left one's, and the page gives that
+name as *Leptotila verreauxi chlorauchenia*: a race of the card's species, which the page of
+Wikispecies for the species lists among its races (a `species` row of the fetch table; the line
+under `species` says that the tie rests on Wikispecies and on the file's page). The credit says
+"The plate names this bird Leptoptila chloroauchenia." The second dove, "2. Leptoptila callauchen.
+Salvadori's Dove.", which the page reads, with a question mark, as another race of the same
+species, stands apart on a log and is left out with the vignette; the edit keeps the first by its
+mask, with a soft patch of ground under its feet. The scan gives no larger picture worth its
+file. In the plate's narrow column this credit is as tall as the tallest the pack had, 321.5
+pixels of the 322 the page holds.
+
+**The King Vulture's (card 641)** is a print of the *Iconographia Zoologica* in the Special
+Collections of the University of Amsterdam, drawn by Paul Louis Oudart ("P. Oudart del.") and
+lithographed by C. Motte ("Litho de C. Motte"). The page's Artist field names both, each in a box
+of his own with life dates: Paul Louis Oudart, 1796 to 1860, and Charles Étienne Pierre Motte,
+who died in 1836. So the record has both (`names: "linked"`) and the credit names both, as the
+Rufous Hornero's does (card 670); the plate stands on the `artist` ground, and its line names
+Oudart, who died last. The record first named Oudart alone and said that the page names one
+artist, and so did the Crimson Topaz's of its draughtsman: nothing counted the names of a page's
+field. `check-fetched.py` now counts the people that field names in a box of their own and
+refuses a record that says "one" beside two, and the import refuses "one" beside the life dates
+of a second person. A
+second file of the bird, a scan that its uploader offers under a licence, may enter since 10
+December 2026 as well; the print with the plain ground is the card's plate. The print is lettered
+"Le Zopilote dit Roi des Vautours, Gypagus papa.", and the sheet it is pasted on has "Vultur
+Papa. Lin. (Amer. merid.)" written by hand. The page gives the print's Latin name as
+*Sarcoramphus papa*, the card's scientific name, and the page of Wikispecies for the species gives
+"Vultur papa (protonym)" (a `species` row of the fetch table): the print's own name has that
+species word under another genus, and the credit says "The plate names this bird Gypagus papa."
+The cut took the pale belly and flank for paper together with the drawing on them. In four boxes
+that lie wholly inside the bird its own mask stands, so the belly shows in the scan's own cream,
+and the outline is the cutter's.
+
+**A card whose plate became another file.** A card has one record. Where the file of a card's
+record stays out and another file of the bird is taken, the record is the new file's from then
+on, as the American Bittern's is (below). The file that was the record gets a line under `drop`
+in `decisions.json` with the reason that is true today, `again` says which file is the card's
+now, and the test keeps the line the first import had for the card, so that the first import's
+hash can still be proved (`LEFT_THE_FIRST_IMPORT` in `test/plates.test.mjs`). The rows of the
+old file leave the fetch table with its record.
+
+**The Black Vulture's (card 32)** is a print of the *Iconographia Zoologica* in the Special
+Collections of the University of Amsterdam: Martinet's plate "Vautour du Brésil.", lettered
+"Dessiné et gravé par Martinet.", whose years the page's Artist field gives (he died in 1804), so
+the plate stands on the `artist` ground. The page gives the print's Latin name as *Coragyps
+atratus*, the card's scientific name. The card's plate of the first import was another copy of
+the same engraving, a scan from Gallica Digital Library that its page offers under CC BY-SA 4.0
+as the uploader's own work, and it was held back for that page ("A licence that asks for
+credit", above). Since 10 December 2026 such a file may be taken with the plate's ground and the
+licence together; the print with the plain ground is as good a picture and comes first, so it is
+the card's plate, and the file that was held is under `drop`. The print draws a yellow frame
+round the picture: the edit cuts just inside it and fades the mound the bird stands on, and one
+leaf's tip, where the frame cut them. The plant's two upper twigs run into the frame's top as
+well. The box ends 18 scan pixels under that edge, to leave out a line that is ruled there, and
+each twig ends at the box in a cut one or two card pixels wide. No fade is set for them: the
+rules' measure of a straight cut is a run of more than 34 card pixels, and the rules' own fade,
+over 28 pixels of the card (63 of the scan), would thin both twigs to below the place where the
+berries' stalk leaves the first, about 23 scan pixels under the box's top.
+
+**The Wood Stork's (card 256)** is plate 216 of Audubon's *The Birds of America* in the
+University of Pittsburgh's scan, which the page's Source field names. The page's Author field
+gives Audubon's years, 1785 to 1851, and its Date field puts the plate between 1827 and 1838: the
+plate stands on the `artist` ground. It prints "Wood Ibiss" and "TANTALUS LOCULATOR.", which is
+not the card's name today. The page files the plate under *Mycteria americana*, the card's
+scientific name, and the page of Wikispecies for the species gives "Tantalus loculator Linnaeus,
+1758" among its synonyms (a `species` row of the fetch table; the line under `species` says that
+the tie rests on Wikispecies and on the file's page). The credit says "The plate names this bird
+Tantalus loculator." A second file of the bird, a library's scan under CC BY 2.0 of a plate of
+1903, could stand on a ground too and was not brought: Audubon's plate has the plain ground and
+shows the bird as well. The sheet is painted to its edges, and the plain cut kept all of it. The
+first masks did not give the whole bird and nothing else, and the plate was to stay out; a
+second look at that named one more set of entries, with one of its own for the inner toe and one
+for the hind toe's claw of the right foot, and with those the bird is whole, on a soft patch of
+its bank.
+
+**The Andean Cock-of-the-Rock's (card 603)** is plate XV of Sclater and Salvin's *Exotic
+Ornithology* ("Ex. Orn. XV" on the plate), in the Biodiversity Heritage Library's scan, put on
+Flickr under CC BY 2.0, which the page's licensing section and the review of the upload say. The
+page's Date field gives 1869 and its tags say that the author died more than 70 years ago, so
+the plate stands on `old-publication` with the licence of the scan beside it, and the licence's
+line of the credit names the library and says what this site changed. The page's Author field
+lists five names of the book, the last of them "Smith, J."; the plate itself prints "J. Smit
+lith." and names nobody else as having drawn it, so the credit names J. Smit, as the plate
+writes the name (`credit` in `decisions.json` says why). A second file of the bird, a scan that
+its uploader offers under a ShareAlike licence, may enter since 10 December 2026 as well; this
+one is as good a picture, and CC BY comes before a ShareAlike licence ("The order of choice",
+above). The plate prints "RUPICOLA
+SANGUINOLENTA.", which is not the card's name. The page tags the plate *Rupicola peruvianus
+sanguinolentus* and files it under *Rupicola peruvianus*, the card's scientific name, and the
+page of Wikispecies for the species lists *R. p. sanguinolentus* among its races (a `species` row
+of the fetch table): the plate is taken as a race of the card's bird, and its credit says "The
+plate names this bird Rupicola sanguinolenta." The file's history lists two versions, the second
+a bot's quarter turn (`pageSays.turned`). The edit takes the painted vignette away and keeps the
+cock on a soft patch of its mound.
+
+**The Crimson Topaz's (card 2032)** is a print of the *Iconographia Zoologica* in the Special
+Collections of the University of Amsterdam. The page's Artist field names two people, each in a
+box of his own: George Edwards, with the year of his death, 1773, and Johann Michael Seligmann,
+1720 to 1762. The print says who did what: "G. Edwards ad viv. del." and "J. M. Seligmann sculps.
+et excud. Norimb.". The record has both (`names: "linked"`) and the credit names both, as the
+American Redstart's does (card 10), a print of the same two: the plate stands on the `artist`
+ground, its line names Edwards, who died last, and its date is "before 1773", because the page's
+own date is the collection's bracket, 1700 to 1880. The print is also lettered "Avis mellivora, major, rubra, macroura." and "Le COLIBRI rouge, à
+longue-queuë."; "Topaza pella L. (Cayenne)" is written on the sheet by hand, and the page gives
+*Topaza pella*, the card's scientific name, as the print's old and its new Latin name. The
+card's plate of the first import was a plate of Gould's *Monograph of the Trochilidae*, held
+back because its file was changed after the scan was made (the file history's entry for the
+current version says "colours and contrasts"); that file is under `drop` now, and this print,
+whose file history lists one version, the upload, is the card's plate ("A card whose plate
+became another file", above). The print sets the bird in a painted landscape, a far mountain
+and a strip of ground with rocks and grass: the edit takes the landscape and what the cut had
+kept of the lettering away in strips under the bird and round the stump it perches on, keeps
+the stump by a mask of its own and fades its foot; the bird, the branch and its leaves are the
+cutter's own cut.
+
+**Their larger pictures.** Five of these plates have the larger picture of their edit ("An edited
+plate has the larger picture of its edit", above), each looked at by a reader who had not made
+it: the Iberian Magpie's, the Black Noddy's, the King Vulture's, the Wood Stork's and the Andean
+Cock-of-the-Rock's. A look kept two out, and their pages draw the card's picture on every
+screen: the Black Vulture's, where paper of the scan left in the gap between the legs shows on
+white at that size, and the Crimson Topaz's, where paper left in closed gaps between the
+leaflets of the branch does. The Bali Starling's scan and the White-Tipped Dove's give no larger
+picture worth its file.
+
 ## The American Bittern's wider scan
 
 The plate survey picked a scan of Audubon's plate of the American Bittern (card 4, the file
@@ -2355,17 +2644,28 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
   each by its card and its leaf: `in` where the plate was cut with its scene left out and is in
   the pack, `skipped` where it is not, with the reason ("Painted scenes", above). It is not part
   of the survey's review; it is here because the import reads it.
-- `drop`: the 57 plates left out for good, each with the reason: a plate shared with other species
+- `drop`: the 56 plates left out for good, each with the reason: a plate shared with other species
   on which the card's bird does not lead, or whose scan is already used for another card (17); a
   cut-out that kept a line or a patch of paper from the scan (16); a Commons file that is a
   retouched or restored copy (6); a pale bird lost with the paper (5); the wrong or a doubtful
   species (2); a plate that reads badly at card size (2); a licence ground the file page does not
-  show (2); a photograph of an album page with no artist and no date (1); and six files that were
-  found later, for birds without a plate, on which no ground holds: the artist died after 1925
-  and the book came out after 1885 and not in the United States (6). No plate listed here may
+  show (2); a photograph of an album page with no artist and no date (1); and three files that
+  were found later, for birds without a plate (3). Six such files stood here until 10 December
+  2026 because no ground held for them: the artist died after 1925 and the book came out after
+  1885 and not in the United States. The ground of the two years carries such a plate, and three
+  of the six are in the pack on it ("The plates of 10 December 2026", above). The other three
+  stay out for another reason, which each line now gives: a file that was changed after the scan
+  was made (Thekla's Lark's), a plate on which a bird of another species lies before the card's
+  bird (the Mediterranean Shearwater's), and a plate whose printed name is not confirmed as the
+  card's bird (the Rufescent Tiger-Heron's). And two files of the first import (2) are here since
+  that day because they are no longer the card's plate: the Black Vulture's and the Crimson
+  Topaz's, each of which was the card's
+  record, held back, until another print took its place ("The plates of 10
+  December 2026", above). No plate listed here may
   be in the pack, and a bird listed here has a record only under `again`.
 - `again`: the birds under `drop` that have a plate after all, from a book at the Internet
-  Archive. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
+  Archive or, for the Black Vulture and the Crimson Topaz, from another file of Wikimedia Commons than the one the first
+  import had. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
   plate, or of another plate. Each entry says why the reason for the drop does not hold for it
   (the library's scan keeps no paper in its cut; the octavo edition gives the species a plate of
   its own; the leaf is as the library scanned it and no retouched copy; the plate is another one,

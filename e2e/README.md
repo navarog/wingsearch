@@ -40,9 +40,11 @@ see "When the tests' own server does not answer" below.
 On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
 Its first test shows the build under the published name,
 as count.spec.ts does,
-because there one request does leave the site:
+because there requests do leave the site:
 the count of the visit,
 once for each page that is loaded,
+the name of the one control the test uses on the way,
+the opening of the filter panel,
 and nothing else to the counter or to any other host.
 What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
 (A page that is loaded on Birdle sends Birdle's own line beside its visit; the pages of that test are the list and a card.)
@@ -56,7 +58,8 @@ the footer's line about the count with the words of its link,
 whether Birdle's sheets have their sentence,
 and the requests of a page that is loaded,
 a page that is opened,
-a guess of a game of Birdle and a game's end.
+a guess of a game of Birdle,
+a game's end and a control that is used (`uses`).
 Each line is a switch of the site,
 and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
 **a test that looks for the cookie question takes its heading from there and never writes it out**,
@@ -67,7 +70,10 @@ To try a state the build does not have, change the line in `src/index.html`, bui
 [count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
 one request to the counter when a page is first seen,
 one more the first time Birdle is in sight after a page has loaded,
-and of a game of Birdle one for a guess and one for a game that ends unsolved,
+of a game of Birdle one for a guess and one for a game that ends unsolved,
+one for a control the first time it is used after a page has loaded (count-controls.spec.ts, below, is about those),
+and one for a screen the first time it is drawn,
+for which one of the site's own things it was and for the language the site is shown in (count-usage.spec.ts, below),
 for every visitor,
 whatever they answered about Google Analytics.
 The site counts only under its published name,
@@ -82,8 +88,19 @@ The page is handed stand-in addresses in place of the two lines of the build (`<
 so that a test can have each address set or empty,
 whatever the build's own lines hold;
 the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
+The stand-in keeps the names of use apart from the rest:
+`said()`,
+`plain()` and `inOrder()` list the visit,
+Birdle's line,
+a game's names and the views,
+and `controls()`,
+`views()`,
+`members()`,
+`cards()` and `languages()` the names of use by their kinds.
+So a test of the visit or of a game says what it said before a screen had a name, and what the names of use say is held where it is asked.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
+and after it one each for the screen that is drawn and for the language,
 with no body,
 no `Cookie` and no `Referer` header (a cookie for the counter's host is put into the browser first),
 and nothing is kept:
@@ -103,17 +120,29 @@ the rules question page,
 while the site has it,
 and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
-with Birdle's own line once at the visits address;
+with Birdle's own line once at the visits address,
+and there the names of the controls the walk presses (a bird's tile and the link to Birdle,
+and while the site has the rules question page the link to it and the link to a card under one of its results),
+of the screens it draws and of the cards whose pages it draws (three with that page, two without),
+and nothing of them at the views address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
 The build as it is sends what its two lines say and nothing else,
 through a walk of every kind of page and a game of Birdle,
 in the order the requests leave:
 with the visits address alone the visit,
 Birdle's own line the first time Birdle is opened and not the second,
+the name of each control the walk presses,
+the first time it is pressed after the load,
+the names of the screens it draws,
+the language,
 the game's first guess and how the game ended,
 each to the site's own address,
 and nothing for a page view;
-no name holds a digit but the number of the guess;
+the order is held among the controls' names,
+among the screens' and the language,
+and among everything else,
+because a control's name leaves at the press and what the page it opens sends a moment later;
+no name holds a digit but the number of the guess and the number of the card that was opened from the list;
 every page it serves has the same two lines,
 each empty or the one address it is for,
 and a request to the real address is refused before it leaves where no stand-in answers for it.
@@ -125,11 +154,15 @@ a made-up word in `find`,
 `plain`,
 `ask`,
 an unknown parameter,
-the fragment and an unknown path is in no request's address or headers;
-typing,
+the fragment and an unknown path is in no request's address or headers,
+and of a card's address the count is told the card's number alone;
+of typing,
 filters,
 Back and Forward,
-a page shown again and the cookie question's answers add no request;
+a page shown again and the cookie question's answers the count is told the names of the controls that were used (the search field, the opening of the panel, the row of power colours),
+the colour that was pressed and what the search came to,
+and nothing else,
+with no word that was typed in any request;
 and of the page a visitor came from the count holds the host,
 tried from a page of another site that hands on its whole address,
 from a sister site and from the site itself.
@@ -164,6 +197,284 @@ one row from 850px and no taller than 120px on the phone,
 its buttons and the links taking their presses,
 its three texts held to its ground,
 and the list where it was once the question is answered.
+
+[count-controls.spec.ts](count-controls.spec.ts) is about what the count is told of the controls:
+the name of a control,
+at the visits address,
+the first time the control is used after a page has loaded.
+It shows the build under the published name with the counter's stand-in, as count.spec.ts does.
+[controls-walk.ts](controls-walk.ts) is a walk through the controls,
+screen by screen,
+as a visitor with a pointer makes it:
+the search field,
+the language picker's button and the filter panel;
+the list,
+with a ruling among the cards,
+a tile of each kind of card,
+a bonus card's dialog and,
+while the site has it,
+the rules question page (`RULES_PAGE` in `src/app/store/rules-page.ts`: without the page the list has no link to it, and the walk of the list ends at the bonus card);
+a bird's page;
+the part about the bird;
+and Birdle,
+from its link on the list to the end of a game.
+Each step of a walk says, before it is made, the name the count has for the control and what Google Analytics hears of the press, so the two lists are written where the control is pressed.
+The walk finds a control by what a visitor finds it by (its name, its place) and never by the attribute the count goes by,
+because the same walk has to be the walk of a build from before the count knew a control.
+A link that leaves the site is pressed and kept from opening its tab (`staysHere`),
+since the tests refuse every request to another host. count-controls.spec.ts takes each walk for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+on both screens,
+and requires the names in the order of first use,
+each once after a load,
+nothing else at the visits address but the visit and what a game of Birdle sends,
+nothing at a views address but page views (the visitor who declined is handed one),
+and no cookie but the site's own.
+The first test holds the walks to the list:
+between them,
+and with the test of a bird's two maps and the test of the button to a language's spreadsheet,
+they send every name the service has,
+but for `rules-link` while the site has no rules question page:
+the name stays in the service's list,
+and no control of the site sends it.
+[count-names.ts](count-names.ts) reads that list from the service's own file, so a name is written once.
+**A name that is counted is sent in a walk**, or that test fails on the name nothing sends.
+**A walk holds a name, and not every element that has the name.**
+A name leaves once after a load, so an element that is pressed after another of the same name sends nothing, whether it has the name or has lost it.
+An element is held to its name by a press that is the name's first use after a load.
+Where a template has one element of a name, `test/count.test.mjs` holds the element, by the files that hand each name over.
+Where a template has several,
+a test of count-controls.spec.ts presses each of them after a load of its own,
+and `test/count.test.mjs` has the list of those templates with the number of such elements in each.
+**An element that joins one of them fails there.**
+That test reads no press, so its list is changed only once the element is pressed after a load of its own.
+A row has one name:
+a test for each place in a row presses the button that every row of the panel has at that place,
+with the handle of each slider,
+the count chip of each kind and the set that stand there,
+after one load,
+and requires the row's name each time,
+and after it which button it was,
+by the name the site's data has for it.
+The tests are as many as the longest row has buttons, eight.
+They were two, the places 1 and 2 and the places 3 to 8, and the second took 24 to 28 s of the 30 s every test has, because the names of a load leave four a second.
+One test presses the eleven links to a source that share a template with another,
+each after a load of its own,
+with a made-up picture of a player answered in the place of the players' file:
+under a plate and in the list of plate credits the scan where its page names a holder,
+the scan where it names none,
+the licence,
+and the licence this site's picture is offered under;
+and in "Fan art" the credit of Robbie's drawing,
+a player's name and a player's licence.
+Only the credit of a picture under a ShareAlike licence has the last of a plate's four links,
+and the pack has no such picture,
+so for those two presses the page is answered with the credit of a made-up one (made-up-licensed-plate.mjs) on the card that the made-up plates stand on.
+A press on a scan first reads which of the template's two lines it is on ("Scan:" or "Source:"), and the test tries all eleven and names together the ones that said something else.
+One presses the three links to a card of the rules question page, each after a load of its own: the card a question names, the card that heads a ruling and a card a general ruling applies to.
+It is skipped while the site has no such page.
+One presses the two links of a bird's page that lead to a form,
+the way to propose the part about the bird and the way to correct it,
+and requires that neither says anything:
+the second stands inside the part's element,
+where a link that leaves the site is counted as a source,
+and a source of the part that is pressed after it is told.
+One presses Birdle's three buttons that open a sheet,
+"How to play",
+"Results" and "Your results" of a game that is over,
+each after a load of its own,
+and holds one order over everything the count is told on the way:
+the visit,
+Birdle's line,
+the language,
+a control's name and a guess.
+One turns the frame of a bird's two maps,
+with the made-up maps of map-two-views.spec.ts (it needs `python3`):
+by a chip,
+and then by an arrow or,
+on the phone,
+by a finger;
+the frame as the page draws it says nothing.
+One presses the button at the foot of the language picker that fetches a language's texts as a spreadsheet,
+on a page in another language than English,
+where alone the button is drawn,
+which is why no walk presses it:
+the walks are English.
+The language is read from the build: the first of the site's list that the build has a workbook for.
+The press says `language-spreadsheet` in one request,
+a POST without a body with the fields `p`,
+`e` and the mark of a test's browser,
+a second and a third press say nothing,
+the file comes from the site itself,
+and no request to the counter holds the file's name,
+its folder or its kind,
+and the button's name holds no language.
+What is never in a name:
+one test types a made-up word into every field of the site (the search field,
+the field of the bonus cards,
+the search field of the language picker,
+the rules question,
+Birdle's guess box;
+while the site has no rules question page the word comes as a question in that page's old address,
+which shows the list),
+moves a slider,
+opens a card by its German name,
+presses a ruling's link to a card,
+presses a ruling's source and picks a language,
+and looks in every request to the counter,
+address and headers,
+for the word,
+the value the slider was set to,
+the card's names,
+the ruling's id,
+the host of its source and the language's name.
+Of the card and of the language the count is told the card's number and the language's code, and of the bird that was guessed on Birdle nothing.
+One holds that nothing is sent for what the page does by itself:
+a search,
+filters and a language from the address,
+a card and a rules question opened by their address (the list, while the site has no rules question page),
+the note beside a ruling under the mouse and with the keyboard's focus,
+Back and Forward,
+the sheet a newcomer to Birdle is shown,
+and the list scrolled.
+One makes the presses from the keyboard, one, on the phone, with a finger, after a finger that scrolls the list and opens nothing.
+Three are the six counts of the list and the rulings switch,
+which are real buttons:
+each of the seven is pressed twice,
+by a pointer in one test,
+with Space in the next and with Enter in the third,
+each way after a page load of its own,
+and all three are held to the same requests:
+the control's name once,
+and after the names which count it was,
+once for each.
+A food pressed at the end is how the test knows that nothing more is on its way.
+The last presses twenty controls in one moment,
+from inside the page,
+and requires twenty requests in the order of the presses and never more than four in any second (the fourth of the twenty is the link to the rules question page while the site has that page,
+and otherwise a link to a card under a ruling of the list);
+after them the screens that the presses drew,
+by their fixed names,
+and then what says which one.
+**A test that loads another page waits first for what it pressed.**
+Four requests leave in a second and the screens and the cards have names too,
+so a name can wait for its turn,
+a control's for a second and a tenth at the most,
+and a page that is left takes with it what still waits.
+The walk of the list rests that long before each further load, and a test that reads a card's own name or the language polls for it before its next `goto`.
+
+[count-usage.spec.ts](count-usage.spec.ts) is about which of the site's own things the count is told of:
+beside the fixed name of a control or of a screen a second name that says which one it was,
+a member of a family (`src/app/count-families.ts`).
+It shows the build under the published name with the counter's stand-in, as count.spec.ts does.
+[count-names.ts](count-names.ts) reads each family's members from the data the app reads them from,
+so a card that is added,
+a language or a section is known to the tests without a line of them changing.
+For a visitor who has not answered the cookie question,
+one who declined (with a views address, which is told nothing of it) and one who accepted,
+on both screens:
+the screens by a press (the list, two birds' pages and the first again, the rules question page while the site has it, and Birdle, which has no name of a screen);
+the screens by an address,
+thirteen loads in two tests:
+a card of each kind with the part about the bird and without,
+the address of the rules question page with a question and without,
+which is that page's screen while the site has the page and the list's otherwise,
+Birdle,
+an address that names no card,
+one the site has no page for,
+and a card's address with a view after it;
+the site without the rules question page,
+in three tests that are skipped while the site has it:
+the row between the search panel and the cards holds the link to Birdle alone,
+no element of the page says `rules-link` and a press on that one link says `birdle-link`;
+and the page's old address,
+without a question and with one,
+shows the list at the list's own address and is counted as the list (the visit, the language, `view-list`, and with a views address one view of the list),
+with no name that holds `rulings` at either address,
+no word of the question in any request to the counter and none in what Google is told;
+every button of every row of the filter panel,
+every count chip and every set,
+each by the name the search form's query has for it,
+in two tests,
+so that neither waits half a minute for its names;
+every section of the part about the bird,
+by a name of the part's row and by a small "i",
+on the first bird of the data whose part has every section with an "i";
+what a typed search came to,
+one search of each of the four kinds;
+that such a search is told a second after the last letter and not before,
+with the page's clock held:
+six letters,
+each nine tenths of a second after the one before,
+of a word whose beginnings find cards by their text and that finds none whole,
+which is told as the closest names and never as text;
+and the language at the start,
+after three picks in the language picker and after a page loaded again,
+which is shown in the language that was picked for every visitor.
+Then,
+for one visitor:
+a sample of the bonus cards picked as filters and of the cards of each kind opened through the router,
+each by its number;
+every language of the list by a link that names it,
+the two codes of before,
+a word that names no language,
+and a language whose file cannot be fetched,
+which is not told;
+a game of Birdle played to its end with the card of a guessed bird and the card of the reveal opened,
+which sends Birdle's line and the game's names as they were and no card;
+a ruling's link in a guessed bird's card,
+once to the guessed bird itself and once to another card,
+which leaves Birdle for a card's address whose page is counted by its kind and never by its number,
+at Back and Forward too,
+and a card opened from the list after it,
+which is counted by its number again;
+a name of the row of the part about the bird,
+opened in a tab of its own from a guessed bird's card,
+which is a page load of the bird's own address that was loaded from Birdle:
+its page is counted by its kind and never by its number,
+also when the tab is loaded again,
+and a card opened from the tab's list after it is counted by its number;
+and fifty cards opened in five seconds,
+with never more than four requests in a second,
+every fixed name sent,
+a control pressed meanwhile sent with the next turn,
+the cards' own names in the order of the cards and fewer than fifty,
+and a card whose name was dropped counted when its page is drawn again.
+The same test runs once more with a views address,
+which is what the site has:
+every card that is opened is then a page view as well,
+a request of the list a control's name waits in,
+so the views leave first,
+at least sixteen of them and fewer than fifty,
+no card's own name that waited leaves before the last of them,
+and the fold's name waits behind them or finds the sixteen places taken,
+and is then counted at its next press.
+The last test holds the families of this file and of count-controls.spec.ts to the list of the families.
+**A test with two pages under the published name reads what each page told by itself.**
+Each page sends four requests a second by a count of its own, and nothing orders what two pages send: a name that waits for its turn in one page can arrive before the other page's visit or after it.
+The test of the tab opened from a guessed bird's card is the one test with two such pages.
+The press that opens the tab says two names in Birdle's tab, which has just sent four requests, so the two wait for their turn there while the new tab loads.
+The test waits for those two by themselves and reads what the tab's page load said without them.
+It compared the names since the last visit whole at first,
+which holds only where the two leave before the tab's visit:
+on one busy machine that was red in 8 of 16 runs on two workers and in 15 of 16 on one,
+and in none of 12 on four (11 Dec 2026).
+
+[analytics-controls.spec.ts](analytics-controls.spec.ts) takes the same walks at the tests' own address, where nothing is counted, with the stand-in for Google's tag (analytics-stand-in.ts).
+For a visitor who accepted it requires the events of the walk,
+event for event with its label and in its category,
+as the walk writes them down;
+for a visitor who has not answered and for one who declined it requires that no host of Google's is asked for anything.
+The lists are what Analytics was told of these walks before the count knew a control.
+So the file is the same test on a build from before and on one from after,
+and it is how to see that the count took nothing from Analytics and gave it nothing:
+build the commit before,
+and run the file on it with `E2E_SITE`.
+Two things in the lists are not what one would guess,
+and both were so before:
+a press on the label of the empty search field is told twice (a click on the label and one on the box it names),
+so the walk presses the field once it holds a word;
+and the field of the bonus cards is told once for the press on it and once more for the card picked from its list.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,
@@ -1723,7 +2034,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Emu, whose plate is held back, keep their silhouettes and their pages have no plate.
 No note opens when the plates or the silhouettes are picked in the list.
 The footer says in one line what the painted birds are,
 in both languages (in German the sentence in English, as the language file has it, before a button with the German name),
@@ -1944,6 +2255,16 @@ One serves a person's own picture under CC BY 4.0,
 whose credit names no offered licence,
 and then a picture under CC0,
 whose credit and row say that its maker waived all rights in it and have no line about a licence.
+One serves a plate that rests on two years ([made-up-plate.mjs](made-up-plate.mjs)):
+under the plate and in the bird's row the credit names who painted it,
+says in one line the year the painter died and the year the plate was published,
+and has the link to its source,
+with no word past the credit or the row and no sentence about a death beside the ground.
+One serves an old plate whose page speaks as the holder of the file:
+the credit and the row name the library the scan comes from,
+the account and the licence,
+whose address is read from its link,
+beside the ground of the plate itself.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
 at 1200 and 1424px:
@@ -1979,7 +2300,8 @@ the plate's place has the larger picture of the same edit where the build's file
 and the card still has the pack's file.
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those seven,
-in as many rows as the build's file of credits has edited plates and in none of the three,
+in as many rows as the build's file of credits has edited plates that are under no licence and in none of the three,
+with what was done said in the licence's line of an edited plate that is under one,
 and says above its rows what was done to some plates and how,
 and after that,
 in the same paragraph,

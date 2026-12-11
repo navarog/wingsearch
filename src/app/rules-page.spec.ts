@@ -14,6 +14,7 @@ import { AnalyticsService } from './analytics.service'
 import { routes } from './app-routing.module'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
+import { cardNumber } from './count-families'
 import { COUNT_ADDRESSES, COUNT_WINDOW, CountService, LIVE_HOST, pageKind } from './count.service'
 import { HOME_TITLE } from './display/display.component'
 import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
@@ -84,7 +85,7 @@ describe('the rules question page behind its flag', () => {
             addressToldOnly(),
             {
               provide: CountService,
-              useValue: jasmine.createSpyObj('CountService', ['visit', 'page'], { countsVisits: false, countsViews: false }),
+              useValue: jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn'], { countsVisits: false, countsViews: false }),
             },
             provideMockStore({ initialState: { app: { translatedContent: {} } } }),
             TranslatePipe,
@@ -311,7 +312,7 @@ describe('the rules question page behind its flag', () => {
       })
 
       it(`the shell tells the count ${on ? 'of the page' : 'nothing of the page'}, started at its address and on the way`, async () => {
-        const count = jasmine.createSpyObj('CountService', ['visit', 'page'], { countsVisits: true, countsViews: true })
+        const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn'], { countsVisits: true, countsViews: true })
         const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
         Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
         TestBed.configureTestingModule({
@@ -338,6 +339,12 @@ describe('the rules question page behind its flag', () => {
         expect(count.visit.calls.allArgs()).toEqual([[on ? 'rulings' : 'list']])
         expect(count.page.calls.allArgs().map(([kind]) => kind))
           .toEqual(on ? ['rulings', 'card', 'rulings', 'card'] : ['list', 'card', 'list', 'card'])
+        // The screen that is drawn, which the count is told beside the page: at the start and on
+        // the way, the page's own only while the site has it, and of the address a card's number
+        // and nothing else, so nothing of a question.
+        const page = on ? 'rulings' : 'list'
+        expect(count.drawn.calls.allArgs())
+          .toEqual([[page, undefined], [page, undefined], ['card', 182], [page, undefined], ['card', 5]])
       })
 
       it(`the count ${on ? 'sends the page\'s name' : 'never sends the page\'s name'}, with a views address set`, () => {
@@ -375,6 +382,48 @@ describe('the rules question page behind its flag', () => {
 
         expect(sent).toEqual(['/', on ? 'wingsearch-view-rulings' : 'wingsearch-view-list', 'wingsearch-view-card'])
         expect(sent.some(name => name.includes('rulings'))).toBe(on)
+      })
+
+      const screen = on
+        ? 'says the page\'s screen by its name for the address the page has'
+        : 'says the list\'s screen, never the page\'s, for the address the page had'
+      it(`the count ${screen}`, () => {
+        const sent: string[] = []
+        const window = {
+          location: { hostname: LIVE_HOST, origin: `https://${LIVE_HOST}` },
+          document: { referrer: '', visibilityState: 'visible', addEventListener: () => { }, removeEventListener: () => { } },
+          navigator: { webdriver: false },
+          fetch: (url: string) => {
+            sent.push(new URL(url).searchParams.get('p'))
+            return Promise.resolve(new Response(null))
+          },
+          performance: { now: () => 1000 },
+          // A screen's name leaves in the task after the one that brought it: this spec runs that task itself.
+          setTimeout: (run: () => void) => {
+            run()
+            return 0
+          },
+        } as unknown as Window
+        Object.defineProperty(window, 'parent', { value: window })
+        TestBed.configureTestingModule({
+          providers: [
+            { provide: COUNT_WINDOW, useValue: window },
+            // A stand-in: no request leaves a spec, `fetch` is the stand-in browser's. No views address:
+            // a screen's name goes to the visits address.
+            { provide: COUNT_ADDRESSES, useValue: { visits: 'https://visits.count.invalid/count', views: '' } },
+          ],
+        })
+        const count = TestBed.inject(CountService)
+
+        // A visit that starts at the page's address with a question, and the address again on the way.
+        const opened = `/${RULINGS_PATH}?ask=${WORD}`
+        count.visit(pageKind(opened))
+        count.drawn(pageKind(opened), cardNumber(opened))
+        count.drawn(pageKind(`/${RULINGS_PATH}`), cardNumber(`/${RULINGS_PATH}`))
+
+        expect(sent).toEqual(['/', on ? 'view-rulings' : 'view-list'])
+        expect(sent.some(name => name.includes('rulings'))).toBe(on)
+        expect(sent.join(' ')).not.toContain(WORD)
       })
     })
   }

@@ -222,11 +222,97 @@ when it is sent and when not,
 the host a visitor came from,
 Birdle's own line,
 the names of a guess of a game of Birdle and of a game's end,
-everything that can ever be sent as a list made from the game's limit of guesses,
+the name of a control that is used,
+once for a page load and never before the page was seen,
+at the visits address alone,
+with no field but the name's,
+and nothing for a string that is no name of the list,
+everything that can ever be sent as a list made from the game's limit of guesses and from the list of the controls,
+with that list written out and held under sixty,
 the names of a page view,
 the limit of four requests a second,
+which one of a control's own things was used,
+by the name its family's list gives it,
+once for each,
+and never a value under its neighbour's name or one the data does not have,
+a screen that is drawn,
+by its fixed name,
+without a press and before no page was seen,
+a card's page by the card's number,
+and by its kind alone where the router came to it from Birdle or its page was loaded from Birdle,
+until the router has been at the list or at the rules question page,
+the language by the site's code,
+after the visit and last of a page load,
+every name of use as a list made from the two lists of fixed names and from the site's data,
+with a digit in a card's number alone,
+fifty cards in a hurry and twenty controls pressed in one moment,
+with what leaves first and what is dropped,
+the same fifty with a views address,
+where the views of the cards leave first,
+and what a page load sends at once with a views address and what waits,
+a control that finds no room dropped whole,
+with which one it was,
 and the sentences about the count,
 as they are put together with each of the two addresses set and empty (see "The count without cookies").
+`src/app/count-families.spec.ts` holds the families of those names to the site's data:
+how many there are and each one's members in the data's order,
+how a member is said in a name,
+that a value is a member only of its own family and only as the data has it,
+every card by its number with its kind and whether its page ends with the part about the bird,
+a card's number read from an address and nothing else of it,
+and the section of a bird's part that a press stands in.
+`src/app/count-search.spec.ts` holds what a typed search came to:
+one of four words by what the list shows,
+told once the typing has rested for a second and not for a word half typed,
+with the second and the waits written in milliseconds,
+never a word of the search,
+and nothing for a search that an address or a step back brings.
+`src/app/count-shown.spec.ts` holds the language the count is told:
+English at once where a visit starts in it,
+another language when its words are on the page and never English for the moment before,
+nothing for a language whose file does not arrive,
+the language a visitor picks,
+and with the real address service what a first visit is told as:
+English on the site as it is whatever the browser asks for,
+the browser's language once a list has it shipped with an edition behind it,
+and with such a list English and then the browser's language for a page view that opens off the list,
+once the list is seen in it,
+and without the rules question page the browser's language,
+and never English,
+at the address that page had.
+`src/app/count.directive.spec.ts` holds the directive a template counts a control with to stand-in controls of each kind:
+a click on a button,
+a link and a fold's line,
+a key that the site's own handler makes a click of,
+something typed into a text field,
+a panel's header when the panel is opened,
+an option that the visitor picks,
+an option of an autocomplete,
+a slider's handle moved to another value,
+nothing while the page is drawn or for a value the page sets itself,
+a control that takes itself away at its click,
+which is counted because the directive hears the click first,
+the value of the site's data that a template hands over beside the name,
+and nothing of the control but the name it was written with and that value.
+`src/app/count-part.spec.ts` holds what the frame of the part about the bird tells the count of a press,
+on a made-up part with a line of the page's after it:
+a link to another place of the part and a small "i",
+each with its section,
+a link to the bird on another site and a link to a source,
+nothing for a box's "Close" or a text,
+and nothing for a press on the line the page puts after the part,
+on its link or beside it.
+`src/app/count-sheet.spec.ts` holds what the button that fetches a language's texts as a spreadsheet tells the count,
+with the button as the site draws it,
+the real service and a stand-in browser:
+its name when it is pressed,
+in one request without a body,
+nothing while it is drawn,
+nothing more when the file arrives or cannot be had,
+once for a page load however often and in whichever place it is pressed,
+the same name in another language,
+and never the language,
+the file's name or its address.
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -236,6 +322,10 @@ and what it tells after a page loaded again,
 results cleared,
 storage refused,
 midnight with the page open and a game that another tab played on.
+It also holds each of the three buttons that open a sheet,
+pressed by itself,
+and the button of a hint to handing the count their names,
+and the sheet a newcomer is shown and a guess to handing it none.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -407,7 +497,13 @@ the link above the list,
 the page's dialog,
 the page's address with a question and without (a page opened at it, Back or Forward onto it and a link inside the app),
 a question in the address,
-and what the count is told and sends.
+and what the count is told and sends:
+the kind of page,
+and the screen that is drawn,
+which is the page's own by its name while the site has the page,
+and the list's,
+never the page's,
+for the page's old address without it.
 The specs of the page set the state they are about with `tryRulesPage(true)`, and `tryRulesPage()` afterwards puts the flag's own value back, as the specs of the Fan Art Pack filter do with theirs.
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
@@ -458,6 +554,9 @@ on a plate that is also in the public domain and on one that rests on its licenc
 the ground,
 and the sentences a ground can have beside it for a plate,
 with the name and the year where a language puts them and after a late language file;
+the line of the ground that rests on two years,
+which is the English one and says so where its translation has lost one of its three places,
+under the plate and in the bird's row of the list;
 the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
@@ -855,6 +954,8 @@ and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
 and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
+and the appendix entry about caching food to Mountain Chickadee,
+for which the publisher's appendix was not read,
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -892,6 +993,23 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+The appendix entry about caching food stands on Mountain Chickadee (card 171),
+which caches a seed,
+and not on Mourning Dove (card 172),
+the card after it,
+which lays an egg and carried the entry in the English and the Portuguese data until December 2026.
+The test holds the English data to that by the powers:
+each of the five birds with the power "Cache 1 [seed] from the supply on this bird." carries the entry,
+one text on all five,
+and none of the four birds with the power "Lay 1 [egg] on this bird." has an appendix entry.
+It holds the Portuguese data to its entry on Mountain Chickadee and to none on Mourning Dove.
+And it holds the Danish,
+the French,
+the Lithuanian and the Polish data to the same,
+each to the entry its Carolina Chickadee carries:
+they had it so while the English data had the entry on the Dove,
+and the place of the entry rests on them and on the powers.
+The publisher's appendix was not read for it, and the test's comment says so.
 `test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
 because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
 every row that has a name,
@@ -945,12 +1063,32 @@ that the cookie question's one line names the counter without cookies in no lang
 and that its template draws that line,
 the two choices and nothing else,
 that none of the sentences promises a count of every guess,
+that the sentence about what is used is the README's alone,
+a row of no sheet and drawn by no page,
+and promises no count of every button or each click,
+the names of the controls,
+small letters and hyphens,
+each handed over by a template or by the code as it is written and each name of the list by something,
+the templates that put one name on several elements,
+which are one list with the number of such elements in each and the browser test that presses each of them after a page load of its own,
+the guide's table of them,
+which has the list's rows in the list's order with the files that hand each over,
+the names of the screens and the guide's table of them,
+each family's members as the site's data has them,
+read here from the data by itself,
+with the guide's table of the families,
+that a template hands a member over as a value of the component's or written out and never put together,
+that every name the site can send for a use stands in exactly one row of the guide's three tables,
 that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
 that no browser test writes the cookie question's heading itself,
 that the footer's link leads to the part of the README that has the link's words as its heading,
-and that this part says everything the question and the footer said before they were short,
-each once (see "The count without cookies").
+that this part says everything the question and the footer said before they were short,
+and after it the sentence about what is used,
+each once,
+and that the part gives names the site can send,
+one of each kind,
+and says of a name nothing that stopped being true when a second name came to say which one it was (see "The count without cookies").
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
 the card's entry in the German appendix is its `Note`,
 character for character,
@@ -1120,7 +1258,9 @@ and this file names the one plate whose record has a later year for someone that
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
-and is held back where its file was uploaded again,
+and is held back where its file was uploaded again and a newer version is anything but a bot's turn of the file,
+this file names each plate of the pack whose file a bot turned,
+and no other,
 the folder's README names every such file that came into the pack later with an edit,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
@@ -1148,6 +1288,8 @@ on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
 on the Southern Rough-Winged Swallow's record with the author of its book in the line about the ground,
 which is refused,
+on a record that says its source names one artist and has the life dates of a second person,
+which is refused,
 on a record whose credit is changed to "artist not named",
 which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
 on a record of a book whose only ground would be the words "No Known Copyright Issues",
@@ -1169,8 +1311,23 @@ refused with another offered licence than the rule gives,
 without the line on the freer pictures that were looked at,
 with an author that its page's author field does not name and with a public-domain statement or another source beside it,
 on a picture and a scan whose page names the holder only as an account,
-and on the Black Vulture's record written that way,
+and on a made-up record of a library's scan written that way with no ground,
 which is refused for its public-domain mark and for the library its page names,
+on a made-up plate whose page speaks as the holder of the file,
+which passes with its ground and its licence together and with the library,
+the account and the licence in its credit,
+and is refused without the ground,
+without the library its page names,
+without the account's name and under a version or a port that is not listed,
+on a made-up plate whose painter died by 1955 and that was published before 1929,
+which passes with both years in its credit and is refused with a year of death that is missing,
+that is 1956 or that no quoted words give,
+with a second person under `read.died` who died in 1960,
+and with a year of publication that is missing,
+that is 1929,
+"c. 1910" or a span that ends in 1930,
+on a made-up plate that prints another name than its card's,
+whose credit says which,
 on an edited picture under a licence,
 which passes with what was done in its credit and is refused with a change of colour or an upscaled larger picture,
 on a made-up person's own picture under CC BY 4.0 and on one under CC0,
@@ -1191,6 +1348,10 @@ a plate's record that says the source states no rights passes while the fetched 
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
+And with a made-up file page whose artist field names two people,
+each in a box of their own:
+a record that says the field names one artist is refused,
+and one that says every name is linked to life dates is refused with the life dates of one of the two.
 And with the made-up page of a picture whose licence stands in the words "I, the copyright holder of this work": a record with a licence that does not quote those words is refused.
 With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
 where numpy,
@@ -1623,6 +1784,17 @@ a made-up picture under CC BY 4.0,
 which names no offered licence,
 and one under CC0,
 whose credit says that its maker waived all rights in it;
+a made-up plate that rests on two years,
+whose credit says who painted it,
+when the painter died and when the plate was published,
+with the link to its source,
+under the plate and in the bird's row,
+with nothing cut off;
+a made-up old plate whose page speaks as the holder of the file,
+whose credit names the library,
+the account and the licence,
+with the licence's address read from its link,
+under the plate and in the bird's row;
 on a first visit at 1280,
 1000 and 390px,
 with the cookie question unanswered,
@@ -1642,7 +1814,8 @@ under the page's plate after the line where the scan is from and in the bird's r
 with the edited picture drawn on the card and in the plate's place,
 which on a screen with more device pixels is the larger picture of the same edit where the build has one;
 no such line for the three plates that were looked at and left;
-as many rows of the list with the line as the build's file of credits has edited plates;
+as many rows of the list with the line as the build's file of credits has edited plates that are under no licence,
+and what was done in the licence's line of an edited plate that is under one;
 the list's first paragraph;
 the line following the language file under the plate and in the list;
 and for a visitor who chose the silhouettes the edited plate on the bird's page,
@@ -2550,14 +2723,18 @@ the same for a visitor who has not answered,
 one who declined and one who accepted,
 with no cookie,
 no referrer and nothing kept;
-nothing of the address and nothing from use;
+nothing of the address but the number of a card it names,
+and from use the names of the controls that were used,
+of the screens that were drawn and of which one it was,
+and nothing else;
 the host a visitor came from;
 Birdle's own line,
 with the visit of a page that was loaded on Birdle and otherwise the first time Birdle is opened,
 once for a page load;
 the page views and their limit of four a second with a views address,
 and on the build as it is what its own two lines say and nothing else,
-in the order it leaves,
+in the order it leaves among the controls' names,
+among the screens' and among everything else,
 through every kind of page and a game of Birdle;
 nothing at a local address,
 under another name,
@@ -2565,6 +2742,125 @@ in a frame or while the page is hidden;
 a counter that fails;
 the count through the service worker;
 and the words about the count and the question's place on a first visit (see "The count without cookies").
+`e2e/count-controls.spec.ts` holds what the count is told of the controls (see "The count without cookies"),
+under the published name with the same stand-in:
+a walk through each screen (`e2e/controls-walk.ts`:
+the search and the filter panel,
+the list with a bonus card and,
+while the site has it,
+the rules question page,
+a bird's page,
+the part about the bird,
+Birdle),
+on both screens,
+for a visitor who has not answered,
+one who declined and one who accepted,
+with each control's name once in the order of first use,
+no cookie but the site's own,
+and nothing of it at a views address;
+that the walks,
+the test of a bird's two maps and the test of the button to a language's spreadsheet send every name of the list between them,
+but for the name of the link to the rules question page while the site has no such page;
+every button of a row,
+every handle of a slider,
+every count chip and every set by its row's one name,
+and after it which one it was;
+each of the eleven links to a source that share a template with another,
+after a load of its own (under a plate and in the list of plate credits the scan with a holder,
+the scan without one,
+the licence and the licence a picture is offered under,
+which the credit of a made-up picture under a ShareAlike licence has,
+and in "Fan art" Robbie's credit,
+a player's name and a player's licence);
+each of the three links to a card of the rules question page,
+after a load of its own (the card a question names, the card that heads a ruling and a card a general ruling applies to),
+which is skipped while the site has no such page;
+the two links of a bird's page that lead to a form,
+the way to propose the part about the bird and the way to correct it,
+which say nothing,
+with a source of the part pressed after the second,
+which is told;
+Birdle's three buttons that open a sheet,
+each after a load of its own,
+in one order with the visit,
+Birdle's line,
+the language and a guess;
+a bird's two maps turned by a chip,
+an arrow and a finger,
+with made-up maps;
+the button at the foot of the language picker that fetches a language's texts as a spreadsheet,
+pressed on a page in another language on both screens,
+which says its name in one request without a body,
+once however often it is pressed,
+with the file fetched from the site and nothing of its name,
+of its address or of the language in the name;
+a made-up word typed into every field,
+a slider moved,
+a ruling's source and a ruling's link pressed,
+none of which is in any request,
+and of a card opened and a language picked the card's number and the language's code alone;
+nothing for what the page does by itself or for a control that is looked at and not pressed;
+the keyboard;
+the six counts of the list and the rulings switch,
+which are buttons,
+each pressed twice by a pointer,
+with Space and with Enter,
+each way after a load of its own,
+with the control's name once and which count it was once for all three ways;
+a tap,
+and a finger that scrolls;
+and twenty controls pressed in one moment,
+which leave four a second,
+all twenty before the screens they drew and before which one each was.
+`e2e/count-usage.spec.ts` holds which of the site's own things the count is told of,
+under the published name with the same stand-in,
+for a visitor who has not answered,
+one who declined and one who accepted,
+on both screens:
+every screen by its fixed name,
+opened by a press and by an address,
+with an address that names no card and one the site has no page for;
+the site without the rules question page,
+where the row under the search panel holds the link to Birdle alone and no press says the name of the other link,
+and the page's old address,
+with a question and without,
+is counted as the list and tells the counter no word of the question (these are skipped while the site has the page, as the tests of its link and of its screen are without it);
+every button of every row of the filter panel,
+every count chip and every set by its own name,
+as the search form's query calls it;
+every section of the part about the bird by a name of its row and by a small "i";
+what a typed search came to,
+a second after the last letter and not before,
+by the page's clock;
+the language at the start,
+after a pick and after a page loaded again;
+a sample of the bonus cards as filters and of the cards of each kind by their numbers;
+every language of the list by a link that names it,
+the two old codes among them,
+and a language whose file cannot be fetched;
+a game of Birdle played to its end with the card of a guessed bird and the card of the reveal opened,
+which tells no card and no bird;
+a ruling's link in a guessed bird's card,
+to the guessed bird itself and to another card,
+whose page is counted by its kind and never by its number,
+with a card from the list counted by its number again after it;
+a name of the row of the part about the bird that is opened in a tab of its own from a guessed bird's card,
+whose page is counted by its kind as well,
+also when the tab is loaded again;
+and fifty cards opened in five seconds,
+which leave four requests a second with every fixed name sent and the cards' own names giving way,
+without a views address and with one,
+where the views of the cards leave first and a control that found no room among them is counted at its next press.
+The test of that tab is the one with two pages that both count:
+each page sends four requests a second by itself,
+so the test reads what the press told in Birdle's tab and what the tab's page load told each by itself,
+whichever arrives first.
+`e2e/count-names.ts` reads the lists of the fixed names from the service's own file and each family's members from the site's data, so no browser test writes either a second time.
+`e2e/analytics-controls.spec.ts` takes the same walks at the tests' own address and holds what Google Analytics is told on the way:
+for a visitor who accepted every event with its label,
+as the walk writes them down where each control is pressed,
+and for a visitor who has not answered or who declined nothing at all.
+The walk finds a control by what a visitor finds it by and never by the attribute the count goes by, so it is the same walk on a build from before the count knew a control.
 `e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
 Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
 So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
@@ -4870,6 +5166,8 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
   A file that cannot be had is said in a `role="status"` line under the button, "The spreadsheet could not be fetched.", and the next press asks again.
   The two texts are rows of the `Other` sheet (`sheet` in `src/app/language-words.ts`) that no language has translated, so they are English and say so.
   The button sends no event, and Analytics hears nothing of a press.
+  The count without cookies is told that the button was pressed, by one fixed name, `language-spreadsheet`, once for a page load.
+  It is told nothing of the file: not the language, not the file's name or address, and not whether the file could be had (see "The count without cookies").
 - **No list of the service worker names a workbook.**
   The maker runs after the build has written `ngsw.json`, so the worker fetches none by itself, and no group of `ngsw-config.json` reaches one.
   The worker passes a press on to the server and keeps nothing of the answer; without a connection it answers 504, and the line says that the file could not be fetched.
@@ -5004,6 +5302,14 @@ A visitor who does not read English finds the button in the open filters, as the
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
   So a visitor who is shown a language by itself is handed to the tag as `en` until they pick a language or keep the one they are shown.
   The picker sends no event of its own but the one of the way to the dialog, which the mark beside the select sent.
+- **The count without cookies is told that the picker was opened**,
+  by the name of its button (`language-opened`),
+  the first time after a page has loaded,
+  and of what is done in it the language the site is then shown in,
+  by the site's code for it,
+  once its words are on the page.
+  It is told nothing of what is typed into the picker's field, and no row has a name of its own (see "The count without cookies").
+  The button at the panel's foot that fetches the language's texts as a spreadsheet has a name of its own, `language-spreadsheet`.
 
 ### A first visit's language, and what is kept of a choice
 
@@ -5634,11 +5940,11 @@ A bonus card keeps its dialog.
   at the end of the page,
   or before the bird side on a page that has one.
   That is some way down:
-  on the 525 pages that have a plate,
+  on the 534 pages that have a plate,
   as they open,
   the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.9 on the middle one),
   0.8 to 3.0 at 768×1024 (1.9) and 1.1 to 3.9 at 1000×800 (2.5),
-  measured on 10 Dec 2026.
+  measured on 11 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     A file that fails at once, as it does without a connection, takes the place away before the page is shown.
@@ -5698,7 +6004,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (406 of the 525; see "The larger picture" under "The historical plates"):
+    where the plate has one (411 of the 534; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -5793,6 +6099,15 @@ A bonus card keeps its dialog.
     It is one of the six plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
     And it is one of those of the six that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
     The Roadrunner's line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
+    The White-Tipped Dove's credit (card 706) is as tall in the narrow column,
+    321.5px,
+    and comes to 283.8px in the wide one:
+    its scan is under a licence that asks for credit,
+    whose line also says what the edit did and takes three lines in the narrow column,
+    it stands on the ground of the two years,
+    whose sentence takes three lines there,
+    and its plate prints another name than its card's,
+    which is a sentence of two lines more.
     An edited plate of the six whose line is one line comes to 302.7px,
     which was the room (303px) while the Acorn Woodpecker's was the one edited plate of the six,
     and one that was not edited to 281.8px,
@@ -5800,6 +6115,11 @@ A bonus card keeps its dialog.
     Three plates whose scan is under a licence that asks for credit come to those 281.8px in the narrow column: such a credit has a line more than the others, two lines of text (38px) in either column.
     So do some of the plates that were edited after the cut, in Polish, Portuguese or Ukrainian, and the tallest of them, the Violet-Green Swallow's, comes to 283.8px in Spanish, Dutch and Polish.
     The longest of a hummingbird's page are the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
+    The Crimson Topaz's (card 2032) is as tall,
+    under no licence:
+    its first line names two artists,
+    and it comes to 200.4px in the narrow column in French,
+    Polish and Portuguese and to 181.6px in the wide one in every language.
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
@@ -7072,6 +7392,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and the end of a game that ran out of guesses or was given up (see "The count without cookies").
   It is told nothing of the bird, of the puzzle's number or of the day, and nothing that was typed.
   The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, wherever visits are counted.
+  Of the page's buttons it is told three,
+  like the controls of every other page,
+  each by a name of its own and once for a page load:
+  that a sheet was opened ("How to play", "Results" or "Your results"),
+  that a hint was shown,
+  and that "Share" was pressed.
+  The sheets' sentence is about a game and does not name them: the part "What is counted" of the README does, which the footer's line about the count leads to.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
   none is translated yet,
@@ -7720,16 +8047,23 @@ for every visitor,
 whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
 Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
+So is the use of a control, by the control's name, the first time after a page has loaded.
+So is a screen that is drawn, by a name of its own, whether a press or an address opened it.
+And beside the name of a control or of a screen a second name can say which one of the site's own things it was:
+the food of the row of foods,
+the card whose page is drawn,
+by its number,
+the language the site is shown in.
 The kind of each page that is opened is counted by one more such request, to a second address.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
-  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle and what is told of a game.
+  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle, what is told of a game, the controls that are used, the screens that are drawn and the language.
   With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
   **It holds `https://navarog.goatcounter.com/count`, so a request is sent for a page view.**
   Emptying it switches those off and nothing else.
-  **Nothing of Birdle's own line or of a game goes to it**, set or empty.
+  **Nothing of Birdle's own line, of a game, of a control, of a screen's own name or of the language goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
   The pages' words follow the lines,
@@ -7760,21 +8094,30 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   which is `/` for a visit,
   `/birdle` for Birdle's own line,
   and a name for a guess,
-  a game's end or a page view;
+  a game's end,
+  a control that was used,
+  a screen that was drawn,
+  which one of the site's own things it was or a page view;
   `r`,
   on a visit and on Birdle's line of a page that was loaded on Birdle,
   the site the visitor came from;
-  `e=true` on a guess,
-  a game's end or a page view,
-  which tells the counter that the name is an event and no path;
+  `e=true` on every name that is no path,
+  which tells the counter that the name is an event;
   and `b=153` from an automated browser (`navigator.webdriver`),
   which the counter answers and does not count.
   A guess is `birdle-try-<n>-unsuccessful` or `birdle-try-<n>-successful`, with its number in the game from 1, and a game that no guess solved ends as `birdle-out-of-tries` or `birdle-gave-up`.
   A solved game has its last guess's `-successful` and no other end.
   The names follow `GUESS_LIMIT`:
-  `count.service.spec.ts` makes the list of everything that can be sent from that limit (with eight guesses, sixteen names of a guess, the two ends and the two paths),
+  `count.service.spec.ts` makes the list of everything that can be sent from that limit,
+  from the service's two lists of fixed names and from the site's data (with eight guesses,
+  sixteen names of a guess,
+  the two ends,
+  the two paths,
+  the 37 names of controls,
+  the 7 names of screens and a name for every member of the 17 families),
   and holds the service to it whatever it is handed.
-  **No name holds a bird, the puzzle's number, a day or anything typed**: the one digit in a name is the number of a guess.
+  **No name holds anything typed, a value a slider or a field was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
+  A digit stands in a name in two places: as the number of a guess, and as the number of a card whose page is drawn or that is picked as a bonus filter.
   With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
   Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
   The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
@@ -7783,15 +8126,27 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   its languages,
   and the header `Origin`,
   which names the site's host.
-- **The service is never handed an address, a title or a card.**
-  `AppComponent` tells it the kind of page, one of four words (`pageKind`).
+- **The service is never handed an address or a title.**
+  `AppComponent` tells it the kind of page,
+  one of four words (`pageKind`),
+  and for a card's page the card's number (`cardNumber` in `count-families.ts`):
+  the digits after `/card/` as the router writes them,
+  and nothing else of the address.
+  What the router takes for a parameter of that segment (`/card/182;x=1`, which nothing on the site writes) is read past, as the router reads past it.
+  A number is sent only if the card data has a card with it.
   Birdle's page tells it the number of a guess and whether that guess solved the puzzle (`guessed()`), and how a game ended that no guess solved, one of two words (`ended()`).
   A number that is no whole number from 1 to the game's limit sends nothing, and neither does any other word for an end.
-  **Every word that is sent is written in the service**: nobody hands it a name.
+  A control tells it its name, one of the service's own list (`used()`), and a string that is not in the list sends nothing.
+  With the name a control can hand over a value of the site's data (the food a button stands for), which is sent only if the family's list has it.
+  **Every fixed name that is sent is written in the service,
+  and a member's name is made in `count-families.ts` from a list of the site's**:
+  nobody hands either a name,
+  and nothing that is handed over is put into a name unread.
   Of the page's own address it reads the host name and the origin.
   Of the page the visitor came from it keeps the host (`https://www.example.com`),
   nothing where that is this site itself,
   and the plain address of a sister site on the same host (`https://navarog.github.io/wyrmsearch/`).
+  It also reads whether that page was this site's Birdle, which it neither keeps nor sends: a card of a page that was loaded from Birdle is not counted by its number (below).
   It sets no cookie and writes to no store.
   `count.service.spec.ts` hands it a stand-in browser that writes down every property the service reads and everything it touches,
   and `e2e/count.spec.ts` puts a made-up word wherever a visitor's words can stand (`find`,
@@ -7802,7 +8157,448 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the fragment,
   an unknown path,
   the referring page's address) and looks for it in every request.
+  `e2e/count-controls.spec.ts` types such a word into every field,
+  opens a card,
+  presses a ruling's link and picks a language,
+  and looks in every request for the word,
+  the card's name and number,
+  the ruling's id and its source's host,
+  and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
+- **A control that is used is counted by a name of its own, once for a page load.**
+  `CONTROL_NAMES` in the service is the one list of the names, 37 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  A name is small letters and hyphens.
+  **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no value a slider or a field was set to, no bird and no day.
+  It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
+  The service keeps the names it has sent in memory, and nothing is stored.
+  A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
+  A name that could not be sent, because the page was never in sight or sixteen requests were waiting, is not kept, and the control's next use is counted.
+  **Only a visitor's own click, tap or key press on a control is a use.**
+  What the page does by itself is none:
+  a search,
+  filters or a language that an address or a cookie brings,
+  a card or a rules question opened by its address,
+  the how-to-play sheet a newcomer is shown,
+  Back and Forward,
+  a note that shows under the mouse or with the keyboard's focus,
+  and the list as it is scrolled.
+  **A template says it with `appCount="filter-nest"` on the control's own element** (`CountDirective`, [src/app/count.directive.ts](src/app/count.directive.ts)),
+  beside `appAnalyticsEvent` where the control has one.
+  The two directives know nothing of each other: Google Analytics hears what it heard, with the same names and labels, for a visitor who accepted, and this count is for every visitor.
+  What a use is follows the kind of control:
+  something typed for a text field (the browser's `input` event),
+  a handle moved to another value for a slider (`userChange`),
+  the panel opened for the header of the filter panel,
+  an option that the visitor picks for the Expansions list and for the list of the bonus field (Material says which change is the visitor's),
+  and a click for everything else,
+  which is also what a browser makes of Enter and Space on a button,
+  a link and a fold's line,
+  and what the site's own key handlers make of them on a tile and on a filter's button.
+  The directive reads nothing of its element but which kind of element it is, and it listens outside Angular's zone, because counting draws nothing.
+  The part about the bird is markup from a file and has no template.
+  So `BirdSideComponent` tells the service itself,
+  from the one click listener it has (`pressed()`):
+  a link to another place of the part,
+  a small "i",
+  a link to the bird on another site,
+  any other link that leaves the site.
+  A press on the line the page puts after the part, inside the part's element, tells nothing: that line is the site's and no control of the part (below, "Not counted").
+  The frame of a bird's two maps says that it was turned (`MapFrame.changed`), which only a chip, an arrow and a finger do.
+  **A template is not checked against the list by the compiler** (`strictTemplates` is off), so a string that is no name is caught in two other places.
+  The service sends nothing for it.
+  And `test/count.test.mjs` reads every `appCount` of a template and every `used(` of the code,
+  and fails on a string that is not in the list,
+  on a binding or a value put together in the place of a written name,
+  on a name of the list that nothing hands over,
+  and on a row of the table below that is not the list's.
+  **A row of buttons has one name, and a family beside it.**
+  The eight foods are `filter-food`, which counts every use of the row, and the button that was pressed says which food with a name of the family (`filter-food-fish`).
+  The four sliders have a name each and no family: where a handle was moved to is a value, and is never told.
+  **A link that leaves the site is counted by its kind**:
+  `link-species` for the bird on another site,
+  `link-source` for where a ruling,
+  a picture or a statement comes from,
+  and `fan-art-submit` for the form.
+  The address is never read.
+  **Not counted**,
+  each because of what it is:
+  the two answers to the cookie question,
+  which are the answer about counting,
+  and "Cookie settings";
+  the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
+  the buttons that clear a field or put a row back,
+  and the cross of a chosen bonus card's chip,
+  which undo a control that is counted;
+  a press on a field that types nothing,
+  Enter in the search field,
+  and what is typed into the bonus field,
+  which only narrows the list a card is picked from;
+  the Expansions list as it is opened,
+  since the pick is what is counted of it;
+  of the language picker everything but its button and the button to the spreadsheet of the language's texts:
+  its search field,
+  its rows,
+  its cross,
+  and the way to the dialog about helping with a language with everything in that dialog,
+  since what is counted of the picker is its opening,
+  the language the site is then shown in and a press on the button to the spreadsheet;
+  a chip of a search read as a sentence;
+  the "Bird display" list at the foot of the filter panel,
+  with everything in the note it opens,
+  which has no name in the list:
+  it was drawn only while the search text was `images` when the names were made,
+  and stands in every filter panel since the plates are what a visitor starts with (see "The display a visitor starts with"),
+  so it is used and not counted,
+  and a name for it is a change of its own;
+  the Fan Art Pack's switch,
+  which is not drawn and has no name in the list (see "The Fan Art Pack");
+  the controls that came with the languages' own texts and that the site as it is shows to no visitor:
+  the two buttons of a first visit's line about its language,
+  the mark "About this translation" on a card's texts that are not printed with "Show the English text",
+  "English original" under a ruling that is shown in translation,
+  and every "Suggest a better translation";
+  a language that ships with such texts brings controls that are used and not counted,
+  and a name for one of them is a change of its own;
+  the two links of a bird's page that lead to a form (see "A bird's page proposed by players"),
+  the way to propose the part about the bird and the way to correct it,
+  which have no name in the list:
+  the second stands inside the part's element,
+  where the part's one listener would take it for a link that leaves the site and count it as a source,
+  so that listener leaves alone what the page puts after the part;
+  a name for the two is a change of its own;
+  a card opened over Birdle,
+  of which nothing is told (below);
+  the "+N" that shows the rest of the cards a ruling is filed under,
+  and its "Show less";
+  the rules question page's own field,
+  its examples and its buttons;
+  Birdle's guess box and its questions,
+  since a game is counted by its guesses and its end,
+  its link back to the list,
+  "Start guessing" on the sheet a newcomer is shown,
+  "Clear my results" and "Try again";
+  "Plate credits" and every "Close";
+  and the footer's links.
+  A press of the middle button on a link opens the link and is no click to a browser, so it is not counted; a click with Control held is.
+  The scrolling of the list is not counted either: no press makes it.
+  **A phone and a desk are not told apart**: no name says how the page was laid out.
+  The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
+  **The list of fixed names is to stay short.**
+  `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under sixty and write the names of screens out.
+  The members are as many as the site's data has, and a card that is added brings its name with it.
+  **To count another control**:
+  add its name to the list,
+  put `appCount` on the control's own element,
+  add its row to the table,
+  and read the sentence about what is used in the part "What is counted" of the README:
+  a control that is none of the things it names makes it untrue.
+  Four names of the list are at the edge of the sentence's words:
+  `search-typed`,
+  which says that something was typed into the search field and what the search came to,
+  the two folds of a card's page and `bird-map-switched`.
+  **The sentence is about this count alone.**
+  For a visitor who accepted,
+  Google Analytics is told the name of a card that is opened from the list (`Bird detail`),
+  as it was before;
+  the part's next paragraph,
+  "Counted only after a yes",
+  is the one about Analytics.
+  `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
+  **Where the control's template already has an element with the same name, the walk is not enough**: a name leaves once after a load, so the walk holds whichever of the two it presses first.
+  `test/count.test.mjs` fails on such a template until that test's list has it with the number of its elements,
+  and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
+  The data test reads no press: its list is changed only once the new element is pressed that way.
+  The list and the options of the bonus field are two such elements that one press reaches together:
+  the list hears that a card was picked and the option says which card it was,
+  so the test the list names for them picks a card and holds the field's name and the card's number after it.
+- **A family says which one of the site's own things it was.**
+  A family is a fixed name and the values the site's data has for it, 17 families in [src/app/count-families.ts](src/app/count-families.ts) (the third table below).
+  A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
+  **A member comes from a list of the site and never from the visitor**:
+  the keys the search form's own query has,
+  the numbers the card data gives its cards,
+  the codes of `i18n/languages.json`,
+  the ids the birds' files give the sections of the part about the bird.
+  `memberName()` looks a value up in its family's list as it is handed over and answers with the list's own name for it,
+  so a string the data does not have,
+  a number no card has and a code no language has send nothing,
+  and no value is sent under another family's name.
+  **The fixed names of the first 35 controls are sent as they were**: a family adds a name and takes none away, so the fixed name is the family's total and the members say how it is shared out.
+  Each member is sent once for a page load, after its control's name.
+  A template hands a member over beside the control's name,
+  as a value it has from the component's own lists (`appCount="filter-nest" [countOf]="button.nest"`) or written out (`countOf="birds"`),
+  and the part about the bird hands over the section a press stands in (`sectionOf()`, `sectionAt()`: the id of the `<section>` around it).
+  `test/count.test.mjs` fails on a `countOf` that is put together,
+  on one beside a control that has no family,
+  on a written value the data does not have,
+  and on a list written in code that is not the data's.
+  **What a member of a row of buttons says is which button was pressed, not what the row then filters by.**
+  A food has three states and a press goes to the next: the first press on a food after a page has loaded is counted, which from the form as a first visit shows it is "must have".
+  Whether a food is excluded, and whether a set, a pack or a kind of card was switched on or off, is not told.
+  **A typed search is told by what it came to**, a family of `search-typed`: cards the text found (`text`), the closest names in their place (`names`), a reading as a sentence (`sentence`), or nothing.
+  `CountSearch` ([src/app/count-search.ts](src/app/count-search.ts)) reads it from what the list shows once the typing has rested for a second,
+  because the list follows every letter and a half-typed word finds nothing.
+  Of the text it reads whether there is any; of a search that an address or Back brings nothing is told at all, no name of the family and not the member `nothing`.
+  **The one thing that plays a tab's part is the frame of a bird's two maps**, and its family is the view that was turned to (`seen`, `range`).
+  **No family**:
+  the sliders,
+  for the reason above;
+  a ruling,
+  whose id is never told;
+  `link-species` and `link-source`,
+  because which site a link leads to is in its address,
+  which is never read;
+  the language picker,
+  whose pick is told by the language the site is then shown in (below);
+  the button that fetches a language's texts as a spreadsheet (`language-spreadsheet`),
+  because the file is of the language the site is shown in,
+  which the same page load has told (`language-shown-<code>`, below):
+  a name of its own for each language would tell the counter nothing more,
+  and would be a second request for a press;
+  and every control of Birdle.
+  **Where a visitor changes the language and then presses that button, the page load has told two languages, and the file is of the later one.**
+  The button's name is sent once for a page load, so a second file, of another language, is not told.
+- **A screen that is drawn is counted by a fixed name, without a press.**
+  `VIEW_NAMES` in the service is the list,
+  7 names of screens (the second table below):
+  the list,
+  the rules question page,
+  the page of a card by the card's kind,
+  and for a bird or a hummingbird whether its page ends with the part about the bird,
+  which the list in the bundle says.
+  Birdle has no name there: its own line, the path `/birdle`, is that count.
+  `AppComponent` tells the service what the router is at (`drawn()`), when the page loads and at every arrival of the router, so a page that an address opened is counted as one that a press opened.
+  Each name is sent once for a page load, the first time its screen is drawn after the page was seen.
+  An address `/card/<id>` that names no card is the list, which is what the app shows there.
+  **The two names of the rules question page are sent only while the site has that page** (`RULES_PAGE` in `src/app/store/rules-page.ts`; see "The rules question page"),
+  and the default branch has had none since 11 Dec 2026.
+  `rules-link` and `view-rulings` stay in the service's lists,
+  in the tables below and in the tests' lists,
+  and nothing sends them:
+  the link is not drawn,
+  and the page's old address,
+  with a question or without,
+  is the list's to `pageKind()` as it is to the router,
+  so a visit that begins there says `view-list`.
+  **So a zero beside either name says that the site has no such page, and not that nobody wanted one.**
+  No line of the count's code asks the flag: the link's element and what the app takes for the page's address do.
+  `src/app/rules-page.spec.ts` holds the shell and the service to it both ways,
+  and `e2e/count-usage.spec.ts` holds the site as it ships:
+  no press says `rules-link`,
+  and a load of the old address says the list's name,
+  no name with `rulings` in it and no word of a question.
+  The list under a card that a visit started on is counted when the card is left for it.
+  **A card's page is also counted by the card's number**, a family of each of the three kinds (`view-card-bird-182`), once for each card for a page load.
+  **A card opened over Birdle sends none of it**: it is not opened by an address, the router does not move, and nothing of the card is told, whether it is a guess's bird or the day's.
+  **A card that is reached from Birdle is counted by its kind and never by its number.**
+  A ruling's link in a card over Birdle leaves Birdle for a card's address, and on 169 of the 707 birds a ruling of the bird's page links to the bird itself.
+  The number of the card such a link leads to would say which bird was guessed, or on the reveal's card which bird the day's is, and the number of another card would narrow it down.
+  So from the router's arrival at Birdle on,
+  the service sends no card's own name:
+  not for the card the link leads to,
+  not for a card that is gone on to from there,
+  and not at Back and Forward between them,
+  until the router is at the list or at the rules question page (`fromPuzzle` in the service).
+  Such a page is counted by the link (`card-link`), by its kind (`view-card-bird`) and by whether it ends with the part about the bird.
+  That a bird has that part is what a press on the part in a card over Birdle says already, by its control's name.
+  **So is a card whose page was loaded from Birdle.**
+  A card over Birdle also holds links to the card's own address, the names of the row of the part about the bird, for a reader who opens one in a tab of its own (see "The bird side of a bird's page").
+  That tab is a page load of the guessed bird's own address, or of the day's bird's.
+  The page it was loaded from is Birdle,
+  which the service reads from the path of the referring page (`cameFromPuzzle`) and of which it keeps and sends nothing:
+  the tab's card is counted by its kind,
+  and is still when the tab is loaded again,
+  because a browser keeps the referring page of a tab.
+  **A page that the router came to from Birdle and that is then loaded again is counted by the card's number**,
+  and so is a tab that is opened from such a page:
+  each is a page load of a card's address like any other,
+  and nothing is kept that could say where the card was reached from.
+  **Nothing of this goes to the views address**, which gets what it got: one of four names for a page that is opened, where the address is set.
+- **The language the site is shown in is counted by the site's code for it** (`language-shown-de`),
+  a family without a fixed name:
+  every page that is loaded shows one,
+  so the family's total is the visit.
+  `CountShown` ([src/app/count-shown.ts](src/app/count-shown.ts)),
+  started with the app,
+  tells the service the language whose words are on the page,
+  as `<html lang>` says it:
+  the one a visit starts in,
+  and another once its file has arrived:
+  one a visitor has chosen,
+  or the browser's when the list is seen in a page view that held it back (below).
+  The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
+  **A choice has no name of its own**:
+  a row of the picker and the two buttons of a first visit's line about its language are not counted,
+  and what is told of a choice is the language the site is then shown in.
+  That the picker was opened is `language-opened`, by its button.
+  Where a visit starts in another language than English nothing is told until that language's file is there, so English is not counted for the moment before it.
+  A language whose file cannot be fetched is not told, and neither is the English the page then stays in.
+  **What the language of a first visit says of the visitor follows the list of languages.**
+  Until a visitor has said which language they want,
+  the site goes by what their browser asks for (see "A first visit's language, and what is kept of a choice"):
+  a language that has shipped with an edition or a reader behind it is shown by itself to a visitor whose browser asks for it.
+  Today English is the one language that has shipped, so a first visit starts in English whatever the browser asks for, and its language says nothing of the visitor.
+  **On the day another language ships that way, `language-shown-<code>` of a first visit says that the visitor's browser asks for that language before any other the site has whole.**
+  A browser says its languages by itself in every request (above), so the counter is handed nothing it was not handed before; what is new then is that a figure of the count says it.
+  **A page view that opens off the list is then told two languages.**
+  It holds the browser's language back and is English until the list is seen in it (see "A first visit's language, and what is kept of a choice").
+  So such a page load is told `language-shown-en` at once, and `language-shown-<code>` after it, when the list is seen and the language's file has arrived, with no choice made.
+  A visitor who opens a card's address and never sees the list is counted as English alone, whatever their browser asks for.
+  On the site as it is no language is held back, and nothing of this is sent.
+  Another language at the start is otherwise the visitor's own choice:
+  of an earlier visit,
+  kept in a cookie once the cookie question was answered,
+  of this visit,
+  carried in the address until then,
+  or the `lang` of a link.
+- **What a number of the counter is.**
+  The counter counts a name once for one browser name behind one internet address in eight hours ("Sessions").
+  So the number beside a name is how many such visitors sent it in a day, and never how often a thing was used.
+  `filter-food` is how many used the row of foods and `filter-food-fish` how many pressed fish,
+  and a visitor who pressed two foods is in both members and once in the total:
+  the members of a family add up to its total or to more.
+  `view-card-bird-182` is how many had that card's page drawn, not how often it was opened.
+  A name is sent once for a page load, so a visitor's second page load in those eight hours sends it again and the counter counts it no second time.
+  That is how the counter is described; nothing in the repository has tried it against a counter.
+- **Never more than the limit, and a name that says which one is what gives way.**
+  A page that is loaded sends the visit, the view of its page, the name of its screen and the language: four requests where it sent two, and six on a bird's own address.
+  Without a views address it is one fewer of each.
+  The limit of four a second holds for all of it (below).
+  **What waits for its turn waits in one of four lists, and a list is sent from only when the lists before it are empty** (`Turn` in the service).
+  The first is what was counted before a name said which screen or which one: the visit, Birdle's line, a game's names, a control's name, a view by kind.
+  The second is a screen's fixed name.
+  The third is the names that say which one it was: a card's own name, the food of the row of foods.
+  The fourth is the language.
+  **Only the first list leaves in the task that brought the name**, and the others in the task after it.
+  What waits on a promise runs as soon as a listener has returned,
+  so the router can arrive at a card between two presses that a script makes in one moment,
+  and a screen's name that left at once took the place of the second press's name (the browser test of twenty controls lost two of them that way).
+  So a visit, a guess and a control are sent as they were before a screen had a name: twenty controls pressed in one moment are twenty names, the last 4.4 seconds after the first.
+  Sixteen wait in a list at the most, and a name that finds no room in its list is dropped.
+  The screens' fixed names are seven and the languages twelve, so neither of their lists is ever full.
+  **What is dropped is a name that says which one.**
+  Of fifty cards opened in a hurry, every control and every kind of page is counted, and of the cards those the limit let through: the ones that left meanwhile and the sixteen that waited.
+  **With a views address the view of every card that is opened is a request of the first list**, as it was before a screen had a name.
+  In such a hurry the views take the turns:
+  sixteen of them wait and the rest is dropped,
+  nothing that says which screen or which card leaves before the last of them,
+  and a control that is pressed while sixteen views wait finds no room,
+  as it found none before,
+  and is counted at its next press.
+  Fifty cards at ten a second are 33 views, and after them the sixteen cards that waited (`count.service.spec.ts`, by the spec's clock).
+  A name that was dropped is not held to be sent: its card is counted the next time its page is drawn, and its button the next time it is pressed.
+  **A member never leaves without its control's name**: a control whose own name finds no room in the first list is dropped whole, with which one it was (`used()`).
+  **A name that still waits when its page is left is lost**: at a reload, a closed tab, or a link that leaves the site in the same tab.
+  A control's name waits a second and a tenth where four requests have just left,
+  and longer only behind what is before it in its own list:
+  controls that were pressed before it,
+  and with a views address the views of cards that were opened in a hurry.
+  On a bird's own address the visit, the view of the page and the two fixed names of its screen leave at once, and the card's own name and the language a second and a tenth after them.
+  Without a views address the card's own name is the fourth request and the language alone waits.
+  On a bonus card's address the language is the fifth request, and waits.
+  So for a visitor in a hurry the members of a family can add up to less than its total,
+  and a visit that ends within a second of a card's address is counted without its language,
+  and on a bird's address without the card's number.
+  There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
+  **What it costs** was measured on 10 Dec 2026 in the test browser, with the counter answered on the machine, while the site had the rules question page.
+  A request is its address and seven headers of the browser's, 363 to 393 bytes as HTTP/1.1 writes them, and has no body.
+  With the views address the site has,
+  a page that is loaded sends four of them on the list,
+  on the rules question page and on Birdle,
+  five on a bonus card's address and six on a bird's,
+  where each sent two and Birdle three.
+  One walk through every screen, seven page loads with the controls of each pressed, sent 110 requests, 42.0 kB, where it sent 64, 24.4 kB.
+  Fifty cards opened in about six seconds sent 57 where they sent 38:
+  37 views of a card,
+  as before,
+  three names of screens and 17 of the cards' own names,
+  and not the name of a control that was pressed at the end,
+  which found the sixteen places taken;
+  on the phone's screen it found one and was sent.
+  Without a views address a page that is loaded sends one fewer,
+  the walk sent 93 requests,
+  35.4 kB,
+  where it sent 49,
+  18.5 kB,
+  and the fifty cards 39:
+  three names of screens,
+  35 of the cards' own names and the control's.
+  The scripts of the first load are 5.1 kB larger, 1.4 kB gzipped.
+- **A click is heard before anything else on the control hears it.**
+  `CountDirective` listens for a click and for a typed letter from the moment it is made, which is before Angular adds the element's other listeners.
+  A link to a card on the rules question page closes the page it stands on at the click, and a listener of an element that is gone is not called.
+  And a tile's own listener starts the router: heard after it, the tile's name left behind the names of the page it opened.
+
+| Name | What sends it | Where | Handed over in |
+| --- | --- | --- | --- |
+| `search-typed` | Something typed into the search field | The search panel | `src/app/count-search.ts`, `src/app/search/search.component.html` |
+| `filters-opened` | The filter panel opened, by a press on its header or by Enter or Space there | The search panel | `src/app/search/search.component.html` |
+| `bonus-filter` | A bonus card picked from the list of the field "Search birds by applicable bonus cards" | The filter panel | `src/app/search/search.component.html` |
+| `filter-power` | A button of the row of power colours | The filter panel | `src/app/search/search.component.html` |
+| `filter-food` | A button of the row of foods | The filter panel | `src/app/search/search.component.html` |
+| `filter-nest` | A button of the row of nest types | The filter panel | `src/app/search/search.component.html` |
+| `filter-beak` | One of the two beak buttons | The filter panel | `src/app/search/search.component.html` |
+| `filter-eggs` | A handle of the eggs slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-points` | A handle of the points slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-wingspan` | A handle of the wingspan slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-food-cost` | A handle of the food cost slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-rulings` | The switch that shows the rulings among the cards | The filter panel | `src/app/search/search.component.html` |
+| `filter-expansions` | A set switched on or off in the Expansions list | The filter panel | `src/app/search/search.component.html` |
+| `filter-packs` | A button of the row of promo packs | The filter panel | `src/app/search/search.component.html` |
+| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
+| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
+| `filter-reset` | The Reset button | The filter panel | `src/app/search/search.component.html` |
+| `language-opened` | The button of the language picker, which opens the picker | The filter panel | `src/app/language-picker/language-picker.component.html` |
+| `language-spreadsheet` | The button "All texts in this language as a spreadsheet", which fetches the texts of the language the site is shown in as a file | The foot of the language picker on a page that is not English; and the note on a card's texts that are not printed and the line under the footer's sentence about them, which no language of the site has today | `src/app/language-sheet/language-sheet.component.html` |
+| `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
+| `card-opened-hummingbird` | The tile of a hummingbird card pressed | The list | `src/app/display/display.component.html` |
+| `card-opened-bonus` | The tile of a bonus card pressed | The list | `src/app/display/display.component.html` |
+| `card-link` | A link to a card pressed: in a ruling's text, or under a ruling in the list of the cards it applies to | Wherever a ruling is shown | `src/app/applink.directive.ts`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html` |
+| `card-words-fold` | The line "The card in words", opened or closed | A bird's page | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
+| `related-rulings-fold` | The line of the related rulings, opened or closed | A bird's or a hummingbird's page on a phone | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
+| `ruling-note` | The mark "About this text" beside a ruling pressed | Wherever a ruling is shown | `src/app/ruling-note/ruling-note.component.html` |
+| `bird-part-jump` | A link to another place of the part about the bird: a name of its row, or a reference in it | A bird's page that has the part | `src/app/bird-side/bird-side.component.ts` |
+| `bird-part-box` | A small "i" of the part about the bird, or its "About this map" | A bird's page that has the part | `src/app/bird-side/bird-side.component.ts` |
+| `bird-map-switched` | The frame of a bird's two maps turned, by a chip, an arrow or a finger | A bird's page that has a map of sightings | `src/app/bird-side/bird-side.component.ts` |
+| `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
+| `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html` |
+| `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
+| `rules-link` | The link to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | Under the search panel | `src/app/ruling-finder/ruling-finder-link.component.html` |
+| `birdle-link` | The link to Birdle | Under the search panel | `src/app/daily/daily-link.component.html` |
+| `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
+| `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
+| `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-reveal.component.html` |
+
+| Screen | What is drawn | Reached by |
+| --- | --- | --- |
+| `view-list` | The list of cards, with the search panel | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle, and the address the rules question page had while the site has no such page |
+| `view-rulings` | The rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026: its address is then counted as `view-list`) | Its link under the search panel, its address, Back and Forward |
+| `view-card-bird` | The page of a bird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
+| `view-card-hummingbird` | The page of a hummingbird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
+| `view-card-bonus` | The dialog of a bonus card | A tile of the list, a link to the card, the card's address, Back and Forward |
+| `view-bird-part` | The page of a bird or a hummingbird that has the part about the bird, by the list in the bundle | With the page of such a card, however it is reached |
+| `view-no-bird-part` | The page of a bird or a hummingbird that has no such part | With the page of such a card, however it is reached |
+
+| Names | Members | Where the members come from | Total |
+| --- | --- | --- | --- |
+| `filter-power-<colour>` | 5: `brown`, `pink`, `white`, `teal`, `yellow` | The keys of `colors` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-power` |
+| `filter-food-<food>` | 8: `invertebrate`, `seed`, `fruit`, `fish`, `rodent`, `nectar`, `no-food`, `wild-food` | The keys of `food` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-food` |
+| `filter-nest-<nest>` | 6: `bowl`, `cavity`, `ground`, `none`, `platform`, `wild` | The keys of `nest` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-nest` |
+| `filter-beak-<side>` | 2: `left`, `right` | The keys of `beak` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-beak` |
+| `filter-expansions-<set>` | 5: `core`, `european`, `oceania`, `asia`, `americas` | The keys of `expansion` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-expansions` |
+| `filter-packs-<pack>` | 6: `promo-asia`, `promo-ca`, `promo-europe`, `promo-nz`, `promo-uk`, `promo-us` | The keys of `promoPack` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-packs` |
+| `filter-card-kinds-<kind>` | 3: `birds`, `hummingbirds`, `bonuses` | The switches of `stats` in `defaultQuery()` of `src/app/store/view-address.ts` that a count chip has | `filter-card-kinds` |
+| `filter-habitats-<habitat>` | 3: `forest`, `grassland`, `wetland` | The keys of `stats.habitat` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-habitats` |
+| `bonus-filter-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `bonus-filter` |
+| `bird-part-jump-<section>` | 10: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names` | The sections the row of names leads to in the files of `src/assets/data/bird-side/` | `bird-part-jump` |
+| `bird-part-box-<section>` | 11: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names`, `sources` | The ids of the sections in the files of `src/assets/data/bird-side/` | `bird-part-box` |
+| `bird-map-switched-<view>` | 2: `seen`, `range` | The type `View` of `src/app/bird-sightings/map-frame.ts` | `bird-map-switched` |
+| `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
+| `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
+| `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
+| `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
+| `language-shown-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
+
 - **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
 - **Birdle's own line is the path `/birdle`,
   once for a page load**,
@@ -7862,8 +8658,26 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   So **no sentence a page shows says more than that these things are counted**: none says "every guess" or "each guess", and `test/count.test.mjs` fails on one that does.
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
-  `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
+  `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait in one of its lists (above), the newest are dropped.
+  The sixteen of the first list are of everything that was counted before a name said which screen or which one,
+  so a guess of Birdle that is made while sixteen names of controls wait is dropped and is not told later.
+  That takes twenty controls,
+  each used for the first time since the page loaded,
+  inside the second before the guess,
+  or with a views address cards opened in such a hurry that sixteen of their views still wait.
   It keeps the times in memory and nothing else.
+  Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
+  **The limit is one page's.**
+  The times are in the page's memory, so a page that is loaded again begins anew, and so does a second tab.
+  A page load sent one request before a screen had a name, or two with a views address, so two loads inside one second stayed under four between them.
+  It sends four in its first moment now (three on the list without a views address), so a second load inside that second is over the limit.
+  Without a views address a bird's address that was loaded again at once sent five in one second in one of four takes in the test browser and four in the other three, where it sent one.
+  With one, three of the four takes that were made sent four in a second, where they sent two: the second load took longer than a second to come.
+  The fourth sent six: the first load's card's number and language, which leave a second and a tenth after its first four, and the second load's first four.
+  What the counter refuses then is lost, with the browser's one line in the console.
+  Of a page that is loaded again that is a name the first load has sent,
+  which the counter would count no second time;
+  of two tabs that are looked at inside one second it can be a name of the second tab's own.
 - **A counter that is down or blocked changes nothing for the visitor.**
   The request is not awaited, its failure is caught and nothing is sent again.
   The one trace is the browser's own:
@@ -7900,6 +8714,24 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and that the language and expansion settings are kept in cookies either way.
   It says each once, and after them what exactly is sent.
   `test/count.test.mjs` holds the part to those sentences, and the link's address to the part's heading.
+  **The part has a fourth sentence, about what is used, and that sentence is the README's alone**: "So are buttons, filters, pages, language and cards opened, never who you are or what you type."
+  It goes on from the sentence about Birdle,
+  whose "are counted too" it shares,
+  and names what the names of use say:
+  the controls,
+  which choice of a filter it was,
+  the screens that are drawn,
+  the language the site is shown in,
+  and the cards whose pages are drawn.
+  It says nothing of how often, because a name is counted once for a page load, and `test/count.test.mjs` fails on a sentence that says "every button" or "each click".
+  "Never who you are" rests on what is sent: no name is an identifier, no request carries a cookie, and nothing is kept in the browser.
+  The internet address a browser connects from is the counter's to see, as it is any server's, and the sentence about visits says what the counter makes of it: the country.
+  It is no text of `count.service.ts`, no row of the sheets and no page draws it: the question and the footer are short, and what is counted of use is said where the footer's link leads.
+  `test/count.test.mjs` holds the part's list to the four sentences in their order,
+  and the fourth to standing in no file of the app,
+  of the tests of the build or of the browser tests,
+  in no language file and in no translation memory.
+  Under the list the part has a paragraph about what is used and one about what is drawn, each with names the site can send.
   **The three sentences are still in `count.service.ts`, with `countLines()`, which puts them together by what a build counts, and no page draws them.**
   The change to that file was kept to the two new texts, and the README's part is held to the sentences as the file has them.
   Their rows stay in the translators' sheets, each with a note that no page shows it at present.
@@ -9099,6 +9931,9 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   the sentence search (the phrase is not in the vocabulary, in English or as a translator wrote the label),
   and the reducer (a query with `fanArt: true` is not narrowed).
   **Set it to `true` and the filter is back as it was; nothing else has to change.**
+  The switch is then the one filter of the panel that the count without cookies has no name for:
+  a build that shows it counts nothing for it,
+  and giving it a name is a change of its own (see "The count without cookies").
   It is not a setting: no address, cookie, stored value or typed word changes it, and `test/fan-art-filter.test.mjs` holds the file to reading nothing.
   - **An address is the one place a visitor can have the filter saved**: a link, a bookmark, a tab the browser restores, an entry of the history.
     The site stores no query (its cookies are the language, the picture pack, the sets and the cookie answer, and the daily puzzle keeps its results in `localStorage`).
@@ -9615,17 +10450,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-525 public-domain plates from old bird books (489 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-15.0 MB,
+534 public-domain plates from old bird books (497 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+15.1 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 525 of the 747 bird and hummingbird cards (70.3%).
-406 of the 525 plates have a larger picture for a card's page as well,
+a plate for 534 of the 747 bird and hummingbird cards (71.5%).
+411 of the 534 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-32.4 MB,
+32.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
-439 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
-The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 22 plates have a record and are held back ("A plate can be held back" below).
+448 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+The scans of 37 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
+Another 20 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -9690,10 +10525,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (184 kB, 17 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (188 kB, 17 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (44 of the 525 show no work,
+  artist · work · year (44 of the 534 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -9729,7 +10564,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 289 of the 525),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 295 of the 534),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -9766,10 +10601,21 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   - **The ground is said plate by plate.**
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
-    one of five sentences (`GROUND_TEXT`),
+    one of seven sentences (`GROUND_TEXT`),
     with the one who died last of those who drew the plate,
     and the year,
     after the `artist` ground.
+    The sentence of the ground of the two years,
+    `died-by-1955`,
+    has three places and says both years itself:
+    "Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929",
+    with the one who died last of those who painted or drew the plate,
+    that year,
+    and the year or the span of years of the credit's first line (`groundFill()`);
+    a translation that has lost one of the three places is not used (`groundLine()`):
+    the line is then the English one,
+    under the plate and in the list,
+    and says that it is English.
     Three things can be true of a plate that a reader of its ground should be told,
     and each is then a sentence of its own after the ground,
     under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit):
@@ -9804,7 +10650,21 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     where the plate or its own book gives it,
     and where another fetched text says whose it was first,
     with a `note` that says how those words are read.
-    The year of a plate is not said again in the ground: it is in the first line of the credit.
+    **A fifth sentence is about the bird's name too**: "The plate names this bird Sterna hawaiiensis."
+    (`printedName` in the record and in the credit, `PRINTED_NAME` with `{name}` where the name goes).
+    It is for a plate that prints another name than its card's and shows the card's bird all the same:
+    an older name of the species,
+    or the name of a race of it,
+    which is taken as the card's bird with the credit saying which name the plate prints.
+    The record quotes the name as it is lettered on the plate and,
+    beside it,
+    what ties it to the card's bird:
+    the words of the file's own page that give both names,
+    or the words of the page of Wikispecies for the card's species,
+    with a `note`;
+    a line under `species` in `decisions.json` says what the tie is and what it rests on.
+    An English name alone is no tie, and a name that is not confirmed keeps the plate out.
+    The year of a plate is not said again in the ground, but for the ground of the two years: it is in the first line of the credit.
 - **Beak direction.**
   A plate is never flipped: the bird faces as it was drawn, on an edited plate and on one whose painted scene was left out too.
   Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
@@ -9889,19 +10749,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons and leaves of books at the Internet Archive,
   and a plate from another source passes with the same record;
   `test/plates.test.mjs` runs the import on two made-up plates from a book.
-  A plate passes on one of the six public-domain grounds,
+  A plate passes on one of the seven public-domain grounds,
   on a licence the script's `ALLOWED_LICENCES` lists,
   or on both;
   the sixth ground,
   `cc0`,
   is for a picture whose maker gave up their rights in it with CC0 1.0,
   and no plate of the pack stands on it;
+  the seventh,
+  `died-by-1955`,
+  rests on two years that were read ("The ground of the two years" below);
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
-  402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
+  400 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 52 were found later by the bird's name,
+  The other 61 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -9942,9 +10805,23 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as the plates of the first import with such words are.
   So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
-  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
-  `scripts/plates/decisions.json` is the hand review of those plates (57 left out for good,
-  six of them files that were found later and stand on no ground,
+  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry,
+  but for one kind of newer version.
+  **A bot's turn of the file keeps no plate out**, since 10 December 2026.
+  The file history enters such a version in fixed words, "Bot: Image rotated by 90°", and by those words the picture was turned and nothing else was done to it.
+  A record then says how many versions the file has and quotes the words of every entry after the first (`pageSays.turned`):
+  the import takes those words and no others,
+  `check-fetched.py` finds each at the end of its row of the fetched page's file history,
+  and the test asks for no line under `held`.
+  A bot turned the files of these plates of the pack: the Iberian Magpie's (card 514) and the Andean Cock-of-the-Rock's (card 603).
+  A file that was changed in any other way after the scan was made stays out, whatever is true of its ground.
+  **That a turn is no change of the scan is a reading,
+  and the site owner's to rule on**:
+  the rule that a file that was changed after its scan was made stays out is older than the first plate with a turn,
+  and it names no exception.
+  `scripts/plates/decisions.json` is the hand review of those plates (56 left out for good,
+  three of them files that were found later and stay out for a reason that the ground of the two years does not lift,
+  and two files of the first import that were the card's record until another print took its place,
   each with its reason;
   corrected credits;
   who each scan's Artist field names and where each year of death was read),
@@ -9953,7 +10830,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the test holds the records to the rest.
   Some of the corrected credits are of files that were found by the bird's name:
   the Moltoni's Warbler's (card 168),
-  the Boat-Billed Heron's (card 615) and the Southern Rough-Winged Swallow's (card 681).
+  the Boat-Billed Heron's (card 615),
+  the Southern Rough-Winged Swallow's (card 681),
+  the Iberian Magpie's (card 514) and the Andean Cock-of-the-Rock's (card 603).
   The Moltoni's Warbler's page names C. J. Temminck,
   the author of its book,
   in its Author field;
@@ -9967,9 +10846,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as a machine read them.
   So the credit names Claude W. Wyatt, and so does the line about the ground; the record keeps Sharpe's year as it was read.
   Nobody has looked at the leaf itself.
-  23 of the birds the review left out have a record after all,
+  The Iberian Magpie's page (card 514) says of its artist "unknown but in old book by Lt Col L Howard Irby".
+  The plate itself is signed "A. Thorburn." in the picture, so the credit names Archibald Thorburn, by the name of his page at Wikimedia Commons, a row of the fetch table, which gives his years.
+  That the signature is his is a reading: no fetched page says in so many words who painted this plate.
+  The Andean Cock-of-the-Rock's page (card 603) lists five names of its book in its Author field, its authors, its printers and, misspelt, the one who put the plate on stone.
+  The plate itself prints "J. Smit lith." and names nobody else as having drawn it, so the credit names J. Smit.
+  25 of the birds the review left out have a record after all,
   of another scan or another plate,
-  from a book at the Internet Archive;
+  from a book at the Internet Archive or,
+  for the Black Vulture (card 32) and the Crimson Topaz (card 2032),
+  of another file of Wikimedia Commons than the one the first import had;
   `again` in that file names each with why the reason for the drop does not hold for it,
   or that it does and the plate is held back,
   and the test fails on a dropped bird with a record that is not there.
@@ -10012,7 +10898,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Bullfinch's (55) stands under *Pyrrhula europaea*, which is read as the western race of the card's *Pyrrhula pyrrhula*: that tie is a reading, and its line says what it rests on.
   The line of card 316 says that the last step of its tie rests on Wikispecies,
   which volunteers write:
-  its page for the species is a row of the fetch table (a `species` row, the one page of that host),
+  its page for the species is a row of the fetch table (a `species` row; the other pages of that host in the table are of the plates that print another name than their card's, above),
   and the record quotes its "Certhia novaehollandiae (protonym)" under `read.name`.
   The test takes a page of Wikispecies for that and for nothing else: quoted for a bird's name, with a note, by a plate whose line says that its tie rests on it.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
@@ -10056,6 +10942,43 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the title page an engraver "M. Schmid";
   whether they are one man is not settled,
   so the year is not counted.)
+  **The ground of the two years.**
+  The seventh ground,
+  `died-by-1955`,
+  was answered on 10 December 2026:
+  a plate is in the public domain where everyone who painted or drew it died in 1955 or earlier,
+  more than 70 years ago,
+  and it was published before 1929 (`PAINTER_DEAD_BY` and `PUBLISHED_BEFORE` in the import).
+  Both years are read,
+  and the record says where:
+  the year of death of everyone the credit names,
+  under `read.died`,
+  on the file's page,
+  on the painter's page at Wikimedia Commons or in the record of the book at the Internet Archive,
+  each a row of the fetch table;
+  and the year of publication,
+  under `read.date`,
+  on such a page or on the plate itself (`"on": "plate"`).
+  The year of publication is one year or a span whose last year is before 1929, and never "c.".
+  No year of anyone else the record has may be later than 1955 either.
+  Someone the plate's lettering names beside the painter,
+  who put it on stone or engraved it,
+  and whose year of death was read nowhere,
+  is written down under `evidence.others` as the lettering's words and "year not read";
+  the credit names none of them,
+  and the firm that printed the plate is no artist of it.
+  **The ground is for plates that none of the older grounds carries**:
+  a plate of the pack keeps the ground it has,
+  and a new plate that an older ground carries is written on that one,
+  so a painter who died in 1925 or earlier is the `artist` ground's.
+  One kind of plate is the new ground's although its painter died long ago:
+  one that prints,
+  beside who drew it,
+  somebody whose year of death no fetched page gives,
+  because the `artist` ground asks for a year of everyone the plate prints as its artist.
+  The import reads one record and cannot tell which ground would also carry it: that is for whoever writes the record.
+  The credit says both years, under the plate and in the list.
+  The import takes it only with the two years quoted, and `test/plates.test.mjs` runs it on a made-up plate with each fault.
 - **The pictures are cut by `scripts/plates/cut-plate.py`**,
   the survey's cutter,
   in the repository so that a picture can be made again from its scan:
@@ -10197,13 +11120,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  406 of the 525 plates have a larger picture: 406 from the scan's own pixels and none enlarged by an upscaler.
-  119 keep the card's picture:
+  411 of the 534 plates have a larger picture: 411 from the scan's own pixels and none enlarged by an upscaler.
+  123 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 104 that were edited after the cut and have no larger picture of their edit.
+  and 108 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 32.4 MB, 80 kB a plate and 220 kB at the most.
+  Together they are 32.6 MB, 79 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -10231,9 +11154,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    52 of the 156 plates that were edited after the cut have the larger picture of their edit.
-    8 have a scan that gives none worth its file.
-    **Each of the other 148 was looked at before it came in**,
+    57 of the 165 plates that were edited after the cut have the larger picture of their edit.
+    10 have a scan that gives none worth its file.
+    **Each of the other 155 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -10244,7 +11167,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     by a reader who had not made it (a fresh run of a language model that was given the pictures and the questions and nothing else).
     One with a fault that shows on white at that size is not in the pack,
     also where the card's picture has the same fault smaller:
-    the look kept 96 out,
+    the look kept 98 out,
     and their pages draw the card's picture on every screen.
     A piece of the scene,
     or what is left of a part of the bird that the cut took for paper,
@@ -10387,7 +11310,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   CC0,
   and the GNU Free Documentation License only to require its quote;
   no other licence that asks for credit.
-  The 35 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
+  The 37 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
   **Whose work, and whom to name.**
   `licence.of` is `"picture"` for a person's own picture and left out for a scan.
@@ -10408,7 +11331,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the import then asks for those words of the page (`read.licence`),
   for the source field's "Own work" (`read.ownWork`),
   and refuses a public-domain statement beside the licence and another source (`scan.by`).
-  That is what keeps the Black Vulture's page (card 32) out, and what lets in an old plate that somebody scanned and offers as their own work with nothing else on its page.
+  That is what lets in an old plate that somebody scanned and offers as their own work with nothing else on its page.
+  **Both fall where the plate itself stands on a ground** (answered on 10 December 2026).
+  A record whose page speaks as the holder of the file,
+  and names that holder only as the account,
+  may hold a ground and a licence together:
+  the ground carries the plate,
+  and the credit names the library the page gives as the scan's source (`scan.by`, quoted under `read.scanBy`),
+  the account and the licence,
+  with its version and the link to its text.
+  Where the page gives no library the record quotes the words of its source field that say that the file is the uploader's own work (`read.ownWork`).
+  Beside a ground that rests on years that were read such a page need not state the public domain; a ground that rests on the source's own word still asks for that word.
+  A ShareAlike licence is offered on as for any other plate (`licence.offered`), and the picture's files are rows of the list beside the pictures.
+  Without a ground such a record is refused as before, and so is one without the library its page names, without the account's name or under a version or a port that is not listed.
   The import reads the record and no page, so that the page's author field names nobody else is for whoever writes the record.
   That the holder's words are quoted wherever the page has them is held where the fetched files are: `check-fetched.py` refuses a record with a licence whose fetched page has them unquoted.
   `licence.title` and `licence.notice` hold the title the page gives the picture and the copyright notice it carries,
@@ -10442,7 +11377,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so a ShareAlike record holds `licence.freer`,
   one line on which freer pictures of the bird were looked at and why none was taken,
   and is refused without it.
-  For the 35 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
+  For the 37 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
   **The licence's line** is one of four sentences,
   `LICENCE_LINES` in `plates.service.ts` (a scan or a picture, with a title or without),
   "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
@@ -10471,8 +11406,20 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
-  None of the 35 is edited after the cut, and none is a plate whose painted scene was left out.
-  No plate of the pack is under CC BY-SA today: the one candidate (card 32) is held back because its page does not say clearly whom the licence asks to be named.
+  Two of them are edited after the cut,
+  the White-Tipped Dove's (card 706) and the Andean Cock-of-the-Rock's (card 603),
+  whose licence's line says what was done,
+  and none is a plate whose painted scene was left out.
+  No plate of the pack is under CC BY-SA today, and no plate is held back for such a licence.
+  The Black Vulture's plate of the first import (card 32) was held back for a page that offers the scan under CC BY-SA 4.0 as the uploader's own work;
+  the card's plate is now another print of the same engraving,
+  a file that states the public domain and no licence,
+  and the file that was held is listed under `drop` in `decisions.json`,
+  with `again` saying which print is the card's.
+  The Crimson Topaz's plate (card 2032) went the same way on that day:
+  the file of the first import was held back because it was changed after the scan was made,
+  and the card's plate is now another print,
+  a file whose history lists one version.
   The tests show such credits with made-up plates (`e2e/made-up-licensed-plate.mjs`):
   a museum's scan that rests on its licence alone,
   a person's own picture under CC BY-SA 3.0,
@@ -10492,8 +11439,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the file page and the rendition of the American Bittern's wider scan,
   and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions;
   and on 9 December the file pages of the 16 files that came into the pack that day,
-  which were fetched again to be read as they stood then),
-  each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
+  which were fetched again to be read as they stood then;
+  fifteen files on 9 and 10 December,
+  of the nine plates that came on the 10th),
+  each once (the pictures of the first 400 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -10502,9 +11451,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the files found after these 20,
   16 in all,
   on 7 December,
-  and those of the 16 files that came on 9 December on that day),
-  the leaves and records of the books at the Internet Archive from 4 to 8 December,
-  the last two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
+  and those of the 16 files that came on 9 December on that day,
+  and those of the nine that came on 10 December on that day),
+  the leaves and records of the books at the Internet Archive from 4 to 10 December,
+  two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
+  and the last on the 10th (the record of the book that the Iberian Magpie's plate is from),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -10525,10 +11476,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  22 are held back:
-  10 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
+  20 are held back:
+  9 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
-  1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
   1 whose page states a licence that asks for credit while its record does not hold the credit yet (the Many-Colored Fruit-Dove's,
   card 312,
   under CC BY 2.0:
@@ -10557,7 +11507,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Ninety plates of that kind have had their scene taken away since (the American White Pelican's,
+  Ninety-eight plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -10593,14 +11543,23 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Red-Vented Bulbul's,
   the Sunbittern's,
   the Wattled Jacana's and the Zebra Dove's,
-  twelve of which had no painted scene either;
-  five of the first seventy-four had no painted scene,
+  twelve of which had no painted scene either,
+  and eight that came on 10 December 2026,
+  the Bali Starling's,
+  the Iberian Magpie's,
+  the Black Noddy's,
+  the White-Tipped Dove's,
+  the King Vulture's,
+  the Wood Stork's,
+  the Andean Cock-of-the-Rock's and the Crimson Topaz's;
+  six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
   the Least Seedsnipe's,
   whose mound is the cutter's own cut,
   the Common Merganser's,
-  the Griffon Vulture's and the Purple Martin's,
+  the Griffon Vulture's,
+  the King Vulture's and the Purple Martin's,
   and are counted for their credits' words:
   the same operation brought back the white of the bird that the cut had taken for paper,
   and beside the Purple Martin it took away the end of a word of the plate's lettering;
@@ -10684,7 +11643,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
     A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
-    None of the 35 licensed plates of the pack is edited.
+    Two licensed plates of the pack are edited, the White-Tipped Dove's (card 706) and the Andean Cock-of-the-Rock's (card 603).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
@@ -10753,6 +11712,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
   A page can also name no illustrator at all where its book has one, and no test can see that.
+  **A record that says its page names one artist was once taken at its word.**
+  The King Vulture's (card 641) and the Crimson Topaz's (card 2032) said so,
+  and the Artist field of each page names two people,
+  each in a box of their own with life dates:
+  the one who drew the plate and the one who put it on stone or engraved it.
+  Both records have both now, as the other prints of that collection do, and their credits name both.
+  `check-fetched.py` counts the people a fetched page's artist field names in a box of their own:
+  it refuses a record that says "one" where the field has a box for more than one,
+  and one that says every name is linked to life dates where the field has more boxes than the record has people.
+  The import refuses "one" beside the life dates of a second person under `pageSays.people`.
+  A name that the field gives in plain words has no box and is not counted, and the import reads no page: so a new record is done when both pass it.
   The Southern Rough-Winged Swallow's page (card 681) names nobody but the author of its book:
   who drew its plate was read on the Internet Archive's page of the volume that the file page links,
   and the plate's leaf has his initials,
@@ -10768,7 +11738,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and for a book the record's publisher field quoted for the place;
   `printed-by-1849` needs one year,
   1849 or earlier,
-  quoted from the volume.
+  quoted from the volume;
+  `died-by-1955` needs both of its years quoted,
+  the year of death of everyone the credit names and the year of publication.
   Where a named person's death year is stated by no fetched page, the plate goes by its publication date (`old-publication`) or is left out.
   Card ids are positional, so a regenerated `master.json` that shifts them fails the test and makes the import refuse.
 - **Nothing asks Wikimedia or the Internet Archive for anything.**

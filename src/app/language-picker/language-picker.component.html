@@ -3,7 +3,7 @@
      sentence, "Language: Deutsch", so its spans are not read and its flag has no name.
      The name is in the language the page is in, so it says its language only where the page is not
      in it yet (its file is on the way, or could not be fetched). -->
-<button #button type="button" class="language-button" [attr.aria-label]="words(WORDS.name, { name: current().name })"
+<button #button type="button" class="language-button" appCount="language-opened" [attr.aria-label]="words(WORDS.name, { name: current().name })"
   aria-haspopup="dialog" [attr.aria-expanded]="open()" [attr.aria-controls]="id" (click)="toggle()">
   <span class="label" aria-hidden="true" [appWords]="WORDS.panel"></span>
   <img class="flag" src="assets/icons/i18n/{{ current().code }}.webp" alt="" width="32" height="16">
