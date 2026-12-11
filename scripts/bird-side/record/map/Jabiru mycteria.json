@@ -1,0 +1,45 @@
+{
+ "bird": "Jabiru mycteria",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Texas",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "in Misiones, and in other districts on the northern frontiers of the Republic",
+   "fact": "map2",
+   "why": "“The Republic” is the Argentine Republic of the book’s title.",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguayan Chaco",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Central and South America to La Plata",
+   "why": "two regions told with a limit (“to La Plata”): the words do not cover the whole of South America, and of Central America the book names no single land",
+   "fact": "nd1"
+  },
+  {
+   "words": "rarely found near Buenos Ayres",
+   "why": "the neighbourhood of one place (“near”), not a land; the map marks no such place by itself",
+   "fact": "nd3"
+  }
+ ]
+}

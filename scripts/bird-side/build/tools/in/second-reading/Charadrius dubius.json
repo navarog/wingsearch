@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the ligature: 'ÆGIALITIS MINOR.', then 'Little Ringed Plover.'",
+   "words": "ÆGIALITIS MINOR. Little Ringed Plover."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In the British Islands the Little Ringed Plover is but seldom seen, and must be regarded as a merely accidental visitor during its periodical migrations, nearly every instance of its occurrence having taken place in spring and autumn."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "On the continent of Europe it is numerous, and there, as well as in India and China, it is a regular migrant."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'sur-' / 'prised' is divided at a line end; one word.",
+   "words": "From the vast powers of flight possessed by all the Plovers, we must not be surprised at learning that it is also found in Africa, being plentiful on the Nile and in the provinces of Algeria and Constantine."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print goes on after 'inland waters' with ', ponds, and reser'; that is beyond the last word given and was not compared.",
+   "words": "Although frequently found on the shingly beaches of the coast, it is on the whole less maritime than its congener; for it rather affects the sides of inland waters"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'depo-' / 'siting' is divided at a line end; one word.",
+   "words": "With the exception of Britain, the Little Ring-Dotterel breeds in all the countries above mentioned, depositing its four freckled eggs either on the bare shingle or among the scanty herbage growing in the situations it affects."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Several of the common species were on the side of the reservoir at the same time; and Mr. Harting observed that its note was not a double whistle like the note of that bird, but was similar to that of the Common Sandpiper."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "Print has curly single quotation marks with a space after the opening one: ‘ Ornithologie de la Savoie;’ with the semicolon inside the closing mark, as in the words. 'cer-' / 'tainly' is divided at a line end.",
+   "words": "Nilsson states that it occasionally visits Sweden in summer, Temminck that it is found in Germany and Central Europe; it certainly inhabits Provence and Italy; Bailly gives it a place in his ‘ Ornithologie de la Savoie;’ Lord Lilford found it tolerably abundant in Corfu in April and May, particularly in the Val de Corissia and Potamo, but only remaining a few days; Mr. Wright says it is common in Malta and Gozo, where it arrives in March."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Both long dashes ('night—to', 'locality—and') are in the print.",
+   "words": "The Little Ring-Plover is said to migrate in small companies of from five to ten in number, the movement being always made at night—to be sociable in its habits, several broods being brought out in the same locality—and not shy, but admitting of a somewhat near approach."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' has the ligature in the print.",
+   "words": "Its food consists of larvæ, worms, and the infinite number of insects which occur on the borders of the waters it frequents."
+  },
+  "habits6-1": {
+   "same": true,
+   "note": "'pri-' / 'maries' is divided at a line end; one word.",
+   "words": "The thick and fleshy ring round the eye was of a bright straw-yellow; the bill black, with a tinge of fleshy yellow at the base of the under mandible; the eyes black, full, and round; the outer tail-feathers, instead of being wholly white (as is generally the case in the ordinary species), had a dusky spot on their inner webs; the primaries are of a uniform blackish brown, with the exception of the shaft of the outer one, which is white; while in the larger species the shafts of all the primaries are white."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The two fractions are set very small ('1¼ oz.' and '2¼ oz.'); each looks like a 1 over a 4, read as ¼, but the tiny lower figure is not sharp enough to be read with full certainty.",
+   "words": "The weight of this specimen, a young male bird of the year in capital condition, was 1¼ oz. and 65 grains, while that of a female of the Common Ring-Dotterel shot the same day was 2¼ oz."
+  }
+ }
+}

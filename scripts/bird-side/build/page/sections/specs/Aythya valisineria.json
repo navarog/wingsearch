@@ -1,0 +1,800 @@
+{
+ "bird": "Aythya valisineria",
+ "slug": "canvasback",
+ "name": "Canvasback",
+ "sources": {
+  "wikipedia": "Canvasback",
+  "wikidata": "Q378533"
+ },
+ "why": [
+  "The lead is the wild celery: the duck’s species name is taken from that plant, Wikipedia has it as the favourite winter food, and the 1903 book says the plant gave the bird its fame at table. No other duck of the game is named for what it eats.",
+  "Where the sources give numbers they are shown: a male’s mean weight beside a female’s on a ruler, the size of an egg, and the great winter count of Chesapeake Bay. The page has no picture, for the packet names no figure of the book. The map is the 1903 book’s, with two breeding lands from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The wild celery",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck is named after a favourite food: its species name, valisineria, is taken from wild celery (Vallisneria americana), a water plant. Outside the breeding season that plant’s rhizomes and winter buds are its preferred food.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "H:s"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Fed on wild celery, says a 1903 book, it takes on a peculiarly fine flavour, which made it famous among lovers of good food; on other food its meat is worse than that of most river ducks.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "48–56",
+        "unit": "cm",
+        "as": "48–56 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "79–89",
+        "unit": "cm",
+        "as": "79–89 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "862–1,588",
+        "unit": "g",
+        "as": "862–1,588 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "No diving duck of North America is larger. It is about the size of a mallard, but heavier and more compact in build.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "head1",
+      "say": "Its head is wedge-shaped, and the sloping profile sets it apart from other ducks. A 1903 book likens the bill to a goose’s in shape and finds it decidedly longer than the head.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s12",
+       "size1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males wintering in New York, on average",
+        "stat": {
+         "id": "wt-m",
+         "fig": "1,252",
+         "unit": "g",
+         "as": "1,252 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Females wintering in New York, on average",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "fig": "1,154",
+         "unit": "g",
+         "as": "1,154 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The birds weighed were 191 males and 54 females, in the west of New York."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The drake (male) is chestnut red on head and neck and black on the breast; belly, back and sides are white, finely marked like woven canvas.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The hen (female) is light brown on head and neck, darker brown on the chest, greyish brown on sides and back.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding grounds are the prairie potholes of North America.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Also important for breeding are Saskatchewan’s subarctic river deltas and Alaska’s interior.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter its ideal home is a brackish bay or marsh of an estuary, rich in underwater plants and in animals without backbones.",
+      "on": [
+       "wp:Migration/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insect larvae"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It mostly eats roots, tubers, leaves, buds and seeds, and also snails and insect larvae.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It gets food mainly by diving, sometimes by dabbling. Its large webbed feet suit diving, and its bill can dig up tubers.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Studies of the late 1930s found plants to be four-fifths of its food. By the 1970s Baltic clams, very common in Chesapeake Bay, made up four-fifths of what the ducks ate: with fewer underwater plants, they had changed their diet.",
+      "on": [
+       "wp:Diet/p1/s4",
+       "wp:Diet/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–11",
+        "unit": "eggs",
+        "as": "approximately 5–11 eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "An egg’s length",
+       "stat": {
+        "id": "egg-len",
+        "fig": "6–6.7",
+        "unit": "cm",
+        "as": "6–6.7 cm",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "An egg’s width",
+       "stat": {
+        "id": "egg-wid",
+        "fig": "4.2–4.6",
+        "unit": "cm",
+        "as": "4.2–4.6 cm",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In a marsh it builds a bulky nest out of plants and lines it with down.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It likes best to nest above water, on a permanent prairie marsh ringed by cattails, bulrushes or similar plants that give cover.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are greenish drab. A 1903 book calls them greenish-drab or greyish-olive, less buffy and darker than a Redhead’s eggs usually are.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A chick hatches with a coat of down and can leave the nest soon afterwards.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Usually it finds a new mate every year. The pairs form on ocean bays, late in winter.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A canvasback sometimes lays eggs in another canvasback’s nest, and canvasback nests are often parasitized by redheads.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "winters in the U. S.",
+       "to": "winters in the U. S."
+      },
+      "why": {
+       "id": "map2w",
+       "say": "the main part: the book names Alaska by itself",
+       "on": [
+        "range1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "US-NE",
+       "US-OR",
+       "US-NV"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "in Nebraska, Oregon, and Nevada",
+       "to": "in Nebraska, Oregon, and Nevada"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "they end the book’s list that begins “breeds”",
+       "on": [
+        "range1"
+       ]
+      }
+     },
+     {
+      "area": "US-ND",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest1",
+       "from": "found it breeding in North Dakota",
+       "to": "found it breeding in North Dakota"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "breeds from the northwestern tier of States N. to Alaska",
+       "to": "in the Rocky Mts. farther S."
+      },
+      "why": "limits (“from … N. to”) and a range of mountains; no area of the map’s set has the name of that tier of States, and Alaska is filled only for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "southward to Guatemala",
+       "to": "southward to Guatemala"
+      },
+      "why": "a limit (“southward to”): the book says how far south the bird winters; Guatemala is an end of the range, not a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "formerly abundantly along Atlantic coast",
+       "to": "rare from the middle districts northward"
+      },
+      "why": "a coast, a bay and “the middle districts”: no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book takes the bird south only to Guatemala. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-SK",
+      "US-AK"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s6",
+      "from": "Saskatchewan",
+      "to": "Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1903; a sentence of Wikipedia’s adds Saskatchewan and Alaska as breeding lands. The United Kingdom, where only a few birds that crossed the ocean have been sighted, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It migrates along the Mississippi Flyway to winter in the mid-Atlantic part of the United States and in the alluvial valley of the lower Mississippi, or along the Pacific Flyway to winter on California’s coast.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most canvasbacks once wintered on Chesapeake Bay. Since the bay lost underwater plants of late, their range has moved south, towards the lower Mississippi valley.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated on Chesapeake Bay in winter, early 1950s",
+       "stat": {
+        "id": "pop50",
+        "fig": "225,000",
+        "unit": "birds",
+        "as": "225,000 canvasbacks",
+        "on": [
+         "wp:Diet/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The 225,000 were half of North America’s canvasbacks. By 1985 only 50,000 ducks wintered on the bay, a tenth of the population.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Hunting is not the cause: federal rules now limit it. Scientists have concluded that the ducks declined because the underwater plants did.",
+      "on": [
+       "wp:Diet/p2/s3",
+       "wp:Diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is particularly open to harm from drought and from the draining of wetlands on the prairies. The loss of places to nest has made populations fall.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Today the population is steady and even rising slightly, but nowhere near its old size.",
+      "on": [
+       "wp:Diet/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A small number of canvasbacks are known to have flown across the Atlantic to the United Kingdom. One was sighted in a Kent quarry in December 1996; a further sighting followed in January 1997 in Norfolk, and at least five more have been confirmed in England since.",
+      "on": [
+       "wp:Migration/p1/s4",
+       "wp:Migration/p1/s5",
+       "wp:Migration/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the mid-1800s canvasback was a game dish of particular prestige in America. Edith Wharton mentions a dinner of it with blackcurrant sauce, in the New York City of the 1870s, as especially luxurious.",
+      "on": [
+       "wp:Cuisine/p1/s1",
+       "wp:Cuisine/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The earliest mention of the bird that a 1903 book’s writer knew is in President Jefferson’s Notes on Virginia, as the “Sheldrach, or Canvas back”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name comes from its back: Europeans who lived early in North America said it had the colour of canvas, and the drake’s fine markings look like the weave of canvas.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Other languages just call it a duck with a white back: morillon à dos blanc in French, pato lomo blanco in Spanish.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book heads its account with four names: Canvas-back, White-back, Bull-neck and “Can.”",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1903 book writes the species name vallisneria, like the plant’s name; Wikipedia’s article spells it valisineria.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book says it nests quite like the Redhead.",
+   "on": [
+    "nest2"
+   ],
+   "why": "says nothing of the nest without the Redhead’s account; the article’s line on the nest stands"
+  },
+  {
+   "say": "The genus name Aythya goes back to a Greek word for a seabird that nobody can now identify; Hesychius and Aristotle are among the authors who mention it.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a name of the whole genus, not of this bird"
+  },
+  {
+   "say": "Alexander Wilson, a naturalist from Scotland who worked in America, described the species in 1814.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "Both sexes have a black bill; the feet and legs are a bluish grey.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ],
+   "why": "the page ran long; the two lines of the look keep the colours of the feathers"
+  },
+  {
+   "say": "The iris: bright red in spring, duller in winter.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "Size and look is full, and the sentence does not say whether it means the drake alone"
+  },
+  {
+   "say": "Next to wild celery it likes sago pondweed tubers, which at times can be all it eats.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the page ran long; the lead has the wild celery, and Food keeps the list of foods and the change to clams"
+  },
+  {
+   "say": "An egg’s length and width on one ruler.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long: the two stand as figures beside the clutch, and the one ruler of the page is that of the two sexes’ weights"
+  },
+  {
+   "say": "When the 1800s ended the duck had become scarce or dear, or was not to be had.",
+   "on": [
+    "wp:Cuisine/p1/s4"
+   ],
+   "why": "the page ran long; the fun fact keeps the dinner of the 1870s"
+  },
+  {
+   "say": "Canvasback and Terrapin à la Maryland were the fixed dishes of an elegant menu known as the Maryland Feast.",
+   "on": [
+    "wp:Cuisine/p2/s2"
+   ],
+   "why": "about a menu more than about the bird; the dinner Edith Wharton mentions is the better table fact"
+  },
+  {
+   "say": "The ducks for the table mostly came from Chesapeake Bay and Maryland; wild celery was held to give them their taste.",
+   "on": [
+    "wp:Cuisine/p1/s3"
+   ],
+   "why": "the lead has the 1903 book on the same taste"
+  },
+  {
+   "say": "Redheads also eat the tubers of underwater plants; they could not adapt, and their numbers stay low.",
+   "on": [
+    "wp:Diet/p2/s7"
+   ],
+   "why": "a fact about another duck"
+  },
+  {
+   "say": "Ducks that migrate far, the canvasback among them, are well served when their nesting places are protected, even if they are hunted elsewhere.",
+   "on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "said of many ducks, not of this one; Conservation is full"
+  },
+  {
+   "say": "A 1903 book has it breeding from the north-western states north to Alaska and wintering south as far as Guatemala; it formerly wintered in abundance along the Atlantic coast south from the middle districts, especially on the Chesapeake, and the writer found it breeding in North Dakota.",
+   "on": [
+    "range1",
+    "nest1"
+   ],
+   "why": "the map’s legend and the line under it say where the book places the bird; “the middle districts” would need explaining, and the article’s line has the Chesapeake"
+  },
+  {
+   "say": "A 1903 book: the bill is high at the base and narrow all along, its nostrils reaching the middle of the bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "a key’s detail for telling the bird in the hand; the line on the head keeps the goose-like shape and the length"
+  },
+  {
+   "say": "In Mexico its name is pato coacoxtle.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the page ran long; Its names keeps the French and the Spanish name, which say what the book’s “White-back” says"
+  },
+  {
+   "say": "Its numbers have swung widely: low in the 1980s, much higher in the 1990s.",
+   "on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the count of Chesapeake Bay and where the population stands today"
+  },
+  {
+   "say": "A 1903 book gives the bill’s length along the top as 2½ inches to nearly or quite 3.",
+   "on": [
+    "size1"
+   ],
+   "why": "a measure in inches that the proved data holds only inside a quotation; the line keeps that the book finds the bill longer than the head"
+  },
+  {
+   "say": "The plant genus was itself named for Antonio Vallisneri, an Italian botanist of the 1600s; the 1903 book calls him a naturalist.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "H:s"
+   ],
+   "why": "the page ran long; a fact about the plant’s name more than about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The species name: the 1903 book’s heading spells it vallisneria (with a stress mark in print), as the plant’s genus is spelled; the article and the card spell it valisineria. The page shows both, each with its source. The book also names the plant V. spiralis, the article Vallisneria americana; the page gives the article’s name.",
+  "The drake’s back: one sentence of the article calls it greyish, the next has sides, back and belly white with fine markings. The page follows the second, which is the one the bird’s name rests on.",
+  "The English name: one sentence of the article puts it down to the colour of the back, another to the fine markings that look like woven canvas. The line under Its names gives both.",
+  "The bill: the 1903 book’s measure of it is in inches and stands in the proved data only inside a quotation, so it is no figure and stands on no ruler; the line says in the page’s own words that the book finds the bill longer than the head, and the inches are among the candidates.",
+  "The wingspan: Wikipedia’s 79–89 cm stands alone. Wikidata’s 82 cm names as its source the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; it lies inside Wikipedia’s span, and the card prints 82 too.",
+  "The two mean weights are of birds wintering in one part of one state (191 males, 54 females). A second reader would not take them for a male’s and a female’s weight as such, so the rows of the ruler name the place and the season, and the note under it the count.",
+  "The winter count of Chesapeake Bay: 225,000 is an estimate of the early 1950s and stands as a figure. The 50,000 of 1985 could not stand beside it on a ruler: its sentence counts “ducks”, a word the generator does not know as a unit of birds, so it is said in a line.",
+  "The clams: the sentence on the diet of the 1970s speaks of “the ducks” in a paragraph about Chesapeake Bay; the line keeps “the ducks” and names the bay, and does not say that canvasbacks everywhere eat clams.",
+  "“Today the population has steadied” is the article’s word in a revision of 9 August 2026, in the paragraph on Chesapeake Bay; it names no year, and it is not plain whether the bay’s birds or all are meant.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; its one sentence found by the generator tells of lists of special concern in the 1980s, without saying whose, and of numbers that rose in the 1990s. It is named in status_read; no line of the page rests on it.",
+  "The map, North America: the book’s first words are “North America at large”, which names the continent; by the guide a continent is filled where the book names it. The rulings of 7 Dec 2026 draw a region of North America (“Eastern N. Am.”, “Temperate N. Am.”) as Canada and the United States; these words name no region but the whole, so the continent is filled as “Lives”, as Europe is for “Throughout Europe”. That fills lands of the continent which no source names for the bird (the far north, the islands, the lands beyond Guatemala); the line under the legend says that the book goes south only to Guatemala.",
+  "The map, the United States: “winters in the U. S.” fills the main part of the land and not the whole, because the book names Alaska by itself (as the northern end of breeding). Hawaii is thus not a winter land on the map.",
+  "The map, the breeding lands: Nebraska, Oregon, Nevada (the book’s list) and North Dakota (where its writer found the bird breeding) are filled whole. “From the northwestern tier of States N. to Alaska” is a pair of limits and is not drawn; Alaska and Saskatchewan are filled as “Breeds” for the article’s sentence on other important breeding areas (clause “part”: the sentence names the interior of the one and river deltas in the other).",
+  "The map, lands not added: California’s coast and the mid-Atlantic states, winter lands in the article, lie inside the filled main part of the United States, which is “Winters” already. Guatemala, the book’s southern end, is not a fill of its own; it lies inside the filled continent as “Lives”. The United Kingdom is not filled: the article has only a few birds there that crossed the ocean.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Hunting: the article says federal rules restrict the harvest today and counts hunting out as a reason for the fall; the 1903 book has nothing on numbers except that the bird was formerly abundant on the Atlantic coast.",
+  "The card’s own fact line gives a flight speed; neither the article nor the book has one, and a page shows of the card only the nest.",
+  "The lead’s title: two first titles (“The wild celery duck”, “Named after wild celery”) were doubted by a second reader: no source calls the bird so, and only its species name comes from the plant. The title now names the plant alone, and the line on the bird’s size, which stood in the lead, went to Size and look.",
+  "Length: 55 statements and a little over 1,000 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 200 of them, and the fixed lines of the status about 45. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "tells of lists of special concern in the 1980s, without naming the Red List, and of numbers that rose in the 1990s: no Red List status and no year of one"
+  }
+ ]
+}

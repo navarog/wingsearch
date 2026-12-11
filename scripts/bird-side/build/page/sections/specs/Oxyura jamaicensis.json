@@ -1,0 +1,839 @@
+{
+ "bird": "Oxyura jamaicensis",
+ "slug": "ruddy-duck",
+ "name": "Ruddy Duck",
+ "sources": {
+  "wikipedia": "Ruddy_duck",
+  "wikidata": "Q647461"
+ },
+ "why": [
+  "The lead is the tail. The article’s description begins with the long, stiff tail that is carried pointing up, and the genus is named for a tail; the book of 1903 tells what the tail does under water.",
+  "The article has the bird’s length, weight and wingspan only in a table, so Size and look shows Wikidata’s two weights on a ruler and the book’s measures in the book’s own figures. Nesting draws the article’s egg sizes and gives the clutch in the book’s words. The map is the book’s alone; the ducks of Britain and Europe, which people brought there, are told in lines and not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The stiff tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small, compact duck has a long, stiff tail, and it commonly holds the tail pointing up.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1903 calls it an expert diver that swims well under water, “when its rudder comes into use, like a Cormorant’s”. When not in use, the book says, the rudder is held cocked up.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "So, the book adds, this duck does not slope down behind on the water as most ducks do.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Among the names that a book of 1903 lists for it, several speak of a tail: Stiff-tail, Quill-tail, Bristle-tail, Stick-tail, Spine-tail.",
+      "on": [
+       "name1",
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Its genus is named for a tail: Oxyura is made from the Ancient Greek words oxus, “sharp”, and oura, “tail”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both figures are Wikidata’s; each is marked there as an adult’s weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male has a blackish cap and bright white cheeks. In summer his body is a rich chestnut colour and his bill is bright blue.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Females and males in their first year are brownish. They look somewhat like a winter male, except that a blurry stripe crosses the pale patch on the cheek.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A book of 1903 gives these measures of the bird; the passage names no unit:",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size2",
+      "from": "Length 15.00–17.00",
+      "to": "tail 3.50"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it uses ponds and lakes that are marshy.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It migrates. Winter finds it on bays of the coast, and on ponds and lakes that have not frozen.",
+      "on": [
+       "wp:Breeding_and_habits/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly on plant matter, a large amount of it, such as roots and seeds, and on crustaceans and insects of the water.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It looks for its food under water, and it excels at that. Its short, stout bill, shaped like a scoop, is designed for the job.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "To strain out its food it moves the bill from side to side, opening and closing it. The food stays caught in the bill.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "A large part of the animals it eats are larvae and pupae. Small molluscs and crustaceans, bivalves and amphipods for example, can be food too.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "9–14",
+        "to": "9–14"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "23–26",
+        "unit": "days",
+        "as": "23–26 days",
+        "on": [
+         "wp:Breeding_and_habits/p3/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egg-len",
+         "fig": "5.9–6.8",
+         "unit": "cm",
+         "as": "5.9–6.8 cm",
+         "on": [
+          "wp:Breeding_and_habits/p3/s6"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "other": true,
+        "stat": {
+         "id": "egg-wid",
+         "fig": "4.3–4.8",
+         "unit": "cm",
+         "as": "4.3–4.8 cm",
+         "on": [
+          "wp:Breeding_and_habits/p3/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes the nest, of grass. It lies near water in dense marsh plants; she sets it among tall ones, so that it is hidden from predators.",
+      "on": [
+       "wp:Breeding_and_habits/p3/s1",
+       "wp:Breeding_and_habits/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1903 calls the nest bulky and places it usually among reeds, in a slough.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of 1903 says the eggs are very large for the bird: buffy white, finely granular, and less elliptical than usual.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males are known for a drumming sound: they beat the lower mandible on the breast, hard enough that swirls of bubbles often show in the water. The display is called “bubbling”.",
+      "on": [
+       "wp:Breeding_and_habits/p2/s1",
+       "wp:Breeding_and_habits/p2/s2",
+       "wp:Breeding_and_habits/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Bubbling at a rival, the male faces him. Bubbling to court a female, he turns his body sideways to her.",
+      "on": [
+       "wp:Breeding_and_habits/p2/s4",
+       "wp:Breeding_and_habits/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Compared with other ducks it rarely flies. When it does fly, its wings beat very fast and it keeps close over the water.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Broods typically number 5 to 15 ducklings. Once hatched, the young need only about one or two months to be fully ready for flying.",
+      "on": [
+       "wp:Breeding_and_habits/p3/s3",
+       "wp:Breeding_and_habits/p3/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "abundant in North America at large",
+       "to": "abundant in North America at large"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "wintering in the U. S.",
+       "to": "wintering in the U. S."
+      }
+     },
+     {
+      "area": [
+       "sub-caribbean",
+       "GTM"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "in West Indies and Guatemala",
+       "to": "in West Indies and Guatemala"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "nest1",
+       "from": "breeding over much of its range",
+       "to": "breeding over much of its range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "and beyond to the West Indies and South America",
+       "to": "and beyond to the West Indies and South America"
+      },
+      "why": "the far ends of the winter range (“beyond to”), not places of their own; the West Indies are named again further on, as a breeding land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "as in parts of western U. S.",
+       "to": "as in parts of western U. S."
+      },
+      "why": "parts that the book does not name, told by a direction; its words before, “wintering in the U. S.”, name the land whole, and the map marks it for those"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "from N. border of the U. S. northward",
+       "to": "from N. border of the U. S. northward"
+      },
+      "why": "a limit and a direction (“from … northward”); the book names no land north of that border"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for the book’s “North America at large”. The main part of the United States is marked as a winter land; the West Indies, drawn as the Caribbean, and Guatemala are marked as breeding lands. South America is not filled. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903. The book’s breeding in parts of the western United States is not marked: that land keeps the winter’s colour. South America is not filled: the book names it only as a far end of the winter range. The United Kingdom and Europe are not filled either: the book does not name them, and the last line below says that the ducks there go back to birds people brought in.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "A book of 1903 calls it abundant “in North America at large”. The book has it wintering in the United States and beyond, to the West Indies and South America.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "For breeding the book of 1903 names parts of the western United States, the country from the northern border of the United States northward, the West Indies and Guatemala.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People brought ruddy ducks to the United Kingdom in the 1940s, and a population took hold. Late in the 1950s some escaped from collections of wildfowl; so the species settled in Great Britain, and from there it spread into Europe.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Invasive_species_and_culling/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Away from the Americas it counts as a highly invasive species, and many countries have started culls to wipe it out there.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Conservationists in Spain were concerned: the ruddy duck courts aggressively and is willing to breed with the white-headed duck, a native duck of southern Europe that is endangered.",
+      "on": [
+       "wp:Invasive_species_and_culling/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "By March 2012 a cull in the UK had killed 6,500 ruddy ducks. It had cost £5 million, which is £769 for each bird.",
+      "on": [
+       "wp:Invasive_species_and_culling/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In 2000, at their peak, Britain had about 5,500 ruddy ducks. By early 2014 the culling had cut them to about 20–100.",
+      "on": [
+       "wp:Invasive_species_and_culling/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Since 2016 it stands on Europe’s “Union list”, which names alien species that are invasive. So in the whole European Union nobody may breed it, import it, transport it, trade in it or release it on purpose.",
+      "on": [
+       "wp:Invasive_species_and_culling/p3/s1",
+       "wp:Invasive_species_and_culling/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When alarmed, it sometimes sinks quietly backward into the water, like a grebe, a book of 1903 says.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It does not pick its prey by sight, for the water it feeds in is clouded: it finds larvae and pupae by touch.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The tip of its bill has many sensory endings, and they guide the duck to its food.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Females have been observed as brood parasites: they lay eggs in other nests. No clear factor has been found that makes them do it.",
+      "on": [
+       "wp:Breeding_and_habits/p4/s1",
+       "wp:Breeding_and_habits/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Jamaicensis, the second half of its scientific name, stands for “from Jamaica”. John Latham, an English ornithologist, described a “Jamaica shoveler” in 1785 from a specimen that came to him from Jamaica.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A nickname for it is “butterball”, a word for somebody who is somewhat fat. The duck is short and stout, which makes it awkward at walking upright and at flying.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1903 says it is called by more fanciful and absurd names than any other. Its list has Dumpling Duck, Sleepy-head, Bumble-bee Coot, Water-partridge, Paddy-whack and many more.",
+      "on": [
+       "name1",
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Once the Andean duck and the ruddy duck were counted as one species. Now they are two, and for the ruddy duck no subspecies is recognised.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In winter the male’s upper side is a dull grey-brown, his underside paler, and his bill a dull grey.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the summer male, which gives the bird its name, is shown"
+  },
+  {
+   "say": "In winter it often eats more animal food.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps what it eats and how it gets it"
+  },
+  {
+   "say": "A book of 1903 gives the size of an egg as “about 2.40 × 1.80”.",
+   "on": [
+    "nest3"
+   ],
+   "why": "figures without a unit, which the page may not convert; the article’s egg sizes stand on a ruler"
+  },
+  {
+   "say": "The mother looks after her young, though never for the whole fledgling period; rearing them is normally no business of the male’s.",
+   "on": [
+    "wp:Breeding_and_habits/p3/s9",
+    "wp:Breeding_and_habits/p3/s5"
+   ],
+   "why": "the page ran long; and another sentence has the sitting female guarded by her mate, which a child could take for the opposite"
+  },
+  {
+   "say": "Through most of the year neither sex is known for calling much; they get louder when courting and when raising young.",
+   "on": [
+    "wp:Vocalizations/p1/s1"
+   ],
+   "why": "the page ran long; the drumming display is the sound this bird is known for"
+  },
+  {
+   "say": "A male’s calls are short; a female’s is much higher, and she hisses at intruders.",
+   "on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "calls written out in letters say little to a child; Behaviour is full"
+  },
+  {
+   "say": "Seen flying, its wings are solidly dark on top.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a mark for a birdwatcher; the bird rarely flies"
+  },
+  {
+   "say": "Its head is slightly peaked, and its neck fairly short and thick.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; Size and look keeps the colours"
+  },
+  {
+   "say": "On average a female is smaller and lighter than a male.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the ruler of the two weights shows it"
+  },
+  {
+   "say": "Other migrating ducks pair up where they winter; ruddy ducks often start courting only on the breeding ground. Pairs form anew each year.",
+   "on": [
+    "wp:Breeding_and_habits/p1/s1",
+    "wp:Breeding_and_habits/p3/s4"
+   ],
+   "why": "the sentence has a hard word for the other ducks that no ground explains; Behaviour is full"
+  },
+  {
+   "say": "Males and females have been seen being aggressive to each other, and resting side by side a few minutes afterwards.",
+   "on": [
+    "wp:Breeding_and_habits/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Where several males court at once, each switches quickly between forms of bubbling; females mostly respond to what the male does.",
+   "on": [
+    "wp:Breeding_and_habits/p2/s6",
+    "wp:Breeding_and_habits/p2/s7"
+   ],
+   "why": "hard to say plainly; the two forms of bubbling are told"
+  },
+  {
+   "say": "The young are on their own very quickly, and so they often drift away from the others of their brood.",
+   "on": [
+    "wp:Breeding_and_habits/p3/s8"
+   ],
+   "why": "the page ran long; the line keeps how soon they can fly"
+  },
+  {
+   "say": "Eggs laid in other nests were seen to hatch males more often than females; some suspect the laying has to do with a female being out of tune with the signs around her.",
+   "on": [
+    "wp:Breeding_and_habits/p4/s3",
+    "wp:Breeding_and_habits/p4/s4"
+   ],
+   "why": "a finding and a guess that need more explaining than a fun fact can carry"
+  },
+  {
+   "say": "Looking for food set out at random, ruddy ducks tried the spots that had paid off before ahead of new ones, more often than chance would give.",
+   "on": [
+    "wp:Feeding/p3/s1"
+   ],
+   "why": "a result of a study that the article does not describe; three fun facts stand"
+  },
+  {
+   "say": "The slightly crooked shape of its mandible lets it tear at plants under water.",
+   "on": [
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "the page ran long; Food has the scoop-shaped bill and the straining"
+  },
+  {
+   "say": "Its windpipe, air sacs that it can blow up and its gullet are used in displays.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the sentence does not say how; the bubbling display is told"
+  },
+  {
+   "say": "In 2003 the BBC put the cost of killing one bird at £915; a group named Animal Aid put the cost of the last few birds at £3,000 each.",
+   "on": [
+    "wp:Invasive_species_and_culling/p2/s2",
+    "wp:Invasive_species_and_culling/p2/s7"
+   ],
+   "why": "three prices for one bird would need explaining; Conservation keeps the one that goes with the count of 6,500"
+  },
+  {
+   "say": "The plan to remove the bird from Britain’s breeding species was controversial; other countries of Europe have tried culls too. A British birder said in 2012 that the cull could not succeed.",
+   "on": [
+    "wp:Invasive_species_and_culling/p1/s3",
+    "wp:Invasive_species_and_culling/p2/s3",
+    "wp:Invasive_species_and_culling/p2/s4"
+   ],
+   "why": "a quarrel among people, told in quotations; the page keeps the counts"
+  },
+  {
+   "say": "Johann Friedrich Gmelin described the bird formally in 1789 and named it Anas jamaicensis, after Latham’s account. The genus Oxyura dates from 1828.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "names and years of naming; Its names keeps where the name comes from. The book of 1903 dates Gmelin’s name 1788, which the doubts tell"
+  },
+  {
+   "say": "The stiff-tailed ducks have six living species; this is one.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long; the lead tells the tail and the genus’s name"
+  },
+  {
+   "say": "A book of 1903 explains the name as Latin for “of or pertaining to Jamaica”, whence Latham first described the bird in 1785 as the “Jamaica Shoveller”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the article’s line tells the same; the heading’s older names are not explained by any ground in hand"
+  },
+  {
+   "say": "A book of 1903 calls it “a curious and interesting Duck”.",
+   "on": [
+    "nest1"
+   ],
+   "why": "praise without a fact in it; the book’s facts are shown"
+  },
+  {
+   "say": "A book of 1903 adds that some other sea ducks, such as the Harlequin, also sink backward into the water.",
+   "on": [
+    "habits2"
+   ],
+   "why": "about other ducks; the fun fact keeps to this one"
+  },
+  {
+   "say": "A book of 1903 also measures the tarsus, the middle toe with its claw, and the bill.",
+   "on": [
+    "size2"
+   ],
+   "why": "bare figures of small parts; the quotation keeps the first four measures"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a table of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Ruddy duck”, the revision of 18 November 2026: its section Description gives a wingspan in a table of standard measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 946: “extent 20.00–24.00”, a figure without a unit, which the page shows in the book’s own words. Wikidata, item Q647461, as it stood on 14 November 2026: one wingspan, whose only source is a work that this site links and never copies; it is not shown.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: the article has one only in its table of measurements, which the page does not cite. The 1903 book’s “Length 15.00–17.00” carries no unit; it is shown in the book’s own words and is not turned into centimetres.",
+  "The weight: Wikidata’s two figures (a male 590 g, a female 499 g, each marked as an adult’s weight, from a paper on the body sizes of birds) stand on a ruler. The article’s table has one weight, which lies between them and is not cited.",
+  "The wingspan: the article has it only in the table; Wikidata’s rests on a work this site only links; the game card prints another figure; the book’s “extent 20.00–24.00” has no unit. None is shown as a figure; the book’s words stand in its quotation, and a note says “Not shown”.",
+  "The clutch: no sentence of the article gives the eggs in a clutch, only the ducklings of a typical brood (5 to 15). The book’s “9–14” stands as the figure, and the brood in a line under Behaviour. The game card’s egg limit is the game’s and is not shown.",
+  "The eggs’ size: the article’s centimetres stand on a ruler. The book’s “about 2.40 × 1.80” has no unit and is among the candidates.",
+  "How the bird came to Britain: the article’s opening says it was brought to the United Kingdom in the 1940s and built up a population; a later part says that escapes from collections late in the 1950s led to its settling in Great Britain. The Range line tells both, in that order, and does not choose.",
+  "The male’s part: one sentence says he normally has no share in rearing, another that he guards the sitting female. The page shows neither as a line; the first is among the candidates.",
+  "The year of the name: the article has Gmelin’s description in 1789; the heading of the 1903 book writes “Anas jamaicensis Gm. 1788”. The page gives neither year, only Latham’s 1785, on which the two agree. The article spells Latham’s bird “Jamaica shoveler”, the book “Jamaica Shoveller”; the line follows the article, its ground.",
+  "The book’s own name for the bird, “E. jamaicen'sis”, is not shown: the passages do not spell out the older genus, the mark in the word is the book’s stress mark, and no ground in hand explains either. The heading also points to a figure of the book; the packet sets none, so the page has no picture.",
+  "The “rudder”: the 1903 book says it of the part that is held cocked up, which the article says of the tail. The lead quotes the book’s word and does not itself say that the rudder is the tail.",
+  "The lower mandible is named as the article names it, without a gloss: no ground explains the word. The article’s “substrate”, from whose surface the food is strained, is left unsaid: no ground explains it.",
+  "The names: after its own sentence on the bird’s many names the 1903 book prints a list of 55 of them and says that the list is, for the most part, Trumbull’s. They are names in common use, which are no one’s words, so the list is kept as a passage of the book. The lead shows five of its names and Its names five more, each as a name that the book lists. Neither line names Trumbull; the box behind each line’s “i” shows the book’s own words, which do.",
+  "“Away from the Americas”: the one sentence of the article that names the Americas says only that the bird counts as invasive outside them. The page does not make of it a sentence on where the bird is at home.",
+  "The cull: the article’s 6,500 killed has no word for what was counted but “per bird” beside the price; the line says ruddy ducks. The body that backed the cull is left out.",
+  "The map, the continent: the book’s “abundant in North America at large” names the continent itself, so the continent is filled as “Lives” (rule of names: a continent is filled only where the book names it; the ruling of 7 Dec 2026 says the same of these very words). In the map’s set North America runs from Greenland to Panama and holds the West Indies.",
+  "The map, the United States: “wintering in the U. S.” is a land given as the bird’s for one season, so it is filled with the season as the legend’s word (the ruling’s row on a visitor of a season). It is drawn as the main part of the United States, as every “U. S.” of this book is drawn in the build and as the ruling draws “the United States”; no source names Alaska or Hawaii for the bird. Alaska keeps the continent’s “Lives”.",
+  "The map, “parts of western U. S.”: by the ruling’s row “Western U. S.” these words are drawn as the United States, not as the set’s region named West. That land is already filled for the wintering, and one land carries one word of the legend; “Winters” stays, because the book says the wintering of the whole land and the breeding only of parts. “All year” was weighed and left: the book does not say the bird stays the whole year anywhere in that land. The words are listed in “About this map”, and the line under the map says that the breeding there is not marked.",
+  "The map, “from N. border of the U. S. northward”: a limit and a direction, not filled as a breeding land (rule of names). The land north of that border lies inside the filled continent.",
+  "The map, the West Indies and Guatemala: the book says the bird breeds “in West Indies and Guatemala”; both are filled as “Breeds”, the West Indies as the set’s Caribbean. They rest on the old book alone. The ruling on far lands was held against them: the article names the Americas, and Jamaica as the land the first described specimen came from, so neither is on another continent than every land the article names; they are filled as the guide says. No sentence of the article says that the birds of either are counted apart.",
+  "The map, South America: not filled. The book names it after “beyond to”, as a far end of the winter range, which the rule of names does not fill; that is the reason the line under the map gives, and the book’s words stand in the first line below the map. The ruling of 7 Dec 2026 on a book whose species took in birds now counted apart was held against it too: the article says that the Andean duck was once counted with this species and is now apart, and it names no land of South America for the ruddy duck. But the article does not say where the Andean duck lives; only its name points to the Andes. A first wording of the line under the map gave that duck as a reason; a second reader doubted it for want of such a ground, and the reason was taken out. The duck is told under Its names.",
+  "The map, the United Kingdom and Europe: not filled. The article’s birds there were brought in by people and spread from Britain: a population cut off from the bird’s own range, which the rule of names leaves plain, and which culls had cut to a few birds in Britain by 2014. The lines of Range and Conservation tell it. Southern Europe and Spain are named only for another duck and for the people who feared for it. A second reader doubted a wording of the line under the map that gave the bringing-in as the map’s reason; the line now says the two facts: the book does not name these lands, and the line below it tells of birds that people brought.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a Red List status of this bird; one sentence calls another bird, the white-headed duck, endangered, and the page says that of that bird.",
+  "The food pictures: “seeds” under grain and “insects” under a beetle are pairs a reader has held. Crustaceans, larvae and pupae, molluscs and roots have no picture that a reader has held for those words; they are said in lines.",
+  "Not used from Wikidata: the wingspan (its source is a work this site only links) and the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 57 statements and about 1,250 words on the face, above the guide’s aim; the map with its legend, its two lines and the lines of the range takes about 300 of them. A first build had 63 statements; the cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

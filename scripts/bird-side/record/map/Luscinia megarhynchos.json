@@ -1,0 +1,81 @@
+{
+ "bird": "Luscinia megarhynchos",
+ "fills": [
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "Portugal, Spain, Italy, Greece and Turkey",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "Portugal, Spain, Italy, Greece and Turkey",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "Portugal, Spain, Italy, Greece and Turkey",
+   "fact": "map1"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "Portugal, Spain, Italy, Greece and Turkey",
+   "fact": "map1"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Portugal, Spain, Italy, Greece and Turkey",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "breeds",
+   "words": "it breeds also in North Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "in Russia it is confined to the southern provinces",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "South East England and East Anglia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Northern Germany appears to be the highest authenticated latitude",
+   "why": "a limit: the highest latitude at which the book is sure of the bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout Central Europe",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Palestine",
+   "why": "an old name: the Palestine of an 1899 book is no one area of the map’s set, and by a ruling of 7 Dec 2026 on that name it is not drawn",
+   "fact": "nd3"
+  },
+  {
+   "words": "the valley of the Vistula",
+   "why": "a limit (“north-eastern limit”), and the valley of a river",
+   "fact": "nd4"
+  },
+  {
+   "words": "as far south as Abyssinia and the Gold Coast",
+   "why": "a limit (“as far south as”): the book says how far south it goes for the winter",
+   "fact": "nd5"
+  }
+ ]
+}

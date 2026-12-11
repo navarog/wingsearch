@@ -1,0 +1,47 @@
+{
+ "bird": "Stelgidopteryx ruficollis",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Honduras and Costa Rica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Honduras and Costa Rica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "abundant in Entrerios throughout the summer",
+   "why": "one place’s name, given on the word of a Mr. Barrows; the book does not say here which land it lies in",
+   "fact": "nd1"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "CHL",
+   "words": "Chile",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ]
+}

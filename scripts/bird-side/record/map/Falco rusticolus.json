@@ -1,0 +1,51 @@
+{
+ "bird": "Falco rusticolus",
+ "fills": [
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Norway, Lapland, and Finland",
+   "fact": "map1",
+   "why": "“It habitually breeds in the three countries first mentioned”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "Norway, Lapland, and Finland",
+   "fact": "map1",
+   "why": "“It habitually breeds in the three countries first mentioned”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "winters",
+   "words": "winter in more temperate latitudes; thus it is at that season that it appears in Holland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Siberia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Lapland",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "in all probability it is also found in the northern parts of Russia, if not in Siberia",
+   "why": "the book only thinks it likely (“in all probability”, “if not”); it does not say that the bird is there",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Gyrfalcon inhabits the Dovre fjeld",
+   "why": "the book calls it an “elevated region”: high ground, and no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

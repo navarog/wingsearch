@@ -1,0 +1,26 @@
+{
+ "bird": "Quiscalus mexicanus",
+ "files": {
+  "sections/wikipedia/Great-tailed_grackle.html": {
+   "url": "https://en.wikipedia.org/wiki/Great-tailed_grackle",
+   "fetched": "2026-12-08T00:14:07Z",
+   "bytes": 259180,
+   "sha256": "f6e8c951916d56fab05025a1805a80173ce781a61ebf634b5ac3468ab5d41814",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1234856.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1234856.json",
+   "fetched": "2026-12-05T05:32:02Z",
+   "bytes": 136865,
+   "sha256": "4f1bfb65bf454a74d03a2a31544777113f35afc035854fa3599d3de5ccd7dd0e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1234856.html": {
+   "url": "https://www.wikidata.org/wiki/Q1234856",
+   "fetched": "2026-12-08T00:14:18Z",
+   "bytes": 503820,
+   "sha256": "8815c489538d5e5c0488f4b597b1999863cdf274c6c576f108dd82af45f06977",
+   "licence": "CC0 1.0"
+  }
+ }
+}

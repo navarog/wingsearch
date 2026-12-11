@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "aca'dica",
+     "picture_has": "aca′dica",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'aca' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, points and brackets otherwise agree. The English names are set in capitals and small capitals as type style (ACADIAN OWL. SAW-WHET OWL.), read as 'Acadian Owl. Saw-whet Owl.'; the line runs on with 'WHITE-' after the words given.",
+   "words": "N. aca'dica. (Lat. acadica, of Acadia.) Acadian Owl. Saw-whet Owl.",
+   "then": "kept: the mark after “aca” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Under parts white, diffusely streaked or dappled with a peculiar light brown, almost pinkish-brown."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Bill black; claws dark; eyes yellow."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Length 7.50–8.00; extent 17.00–18.00; wing 5.25–5.75; tail 2.60–2.90; tarsus 0.75; bill without cere 0.50; middle toe without claw 0.60."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 7.50–8.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Length 7.50–8.00; extent 17.00–18.00"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This curious little Owl, the most diminutive species found in Eastern N. Am., inhabits the U. S. from Atlantic to Pacific, goes N. to lat. 52° in British Am., and S. into Mexico."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Though common and generally distributed, it is not very well known, as it is shy and retiring, perfectly nocturnal in habits, and does not often come under casual observation; in regions E. of the Mississippi Valley it is most frequently found in the N. half of the U. S., but in the Rocky Mts. ranges throughout; it is a wood Owl, seldom if ever occurring in open country."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is chiefly noted for its shrill notes, which, being likened to filing a saw, have occasioned its name."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Apostrophes in Woodpecker’s and squirrel’s are curly in print and in the words.",
+   "words": "The nest is usually made in the hollow of a tree or stump, as a Woodpecker’s or squirrel’s hole, but sometimes the bird has"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "occupied artificial retreats set up for its accommodation, like the Purple Martin; the eggs are 3–6 or 7 in number, white, subglobular, about 1.18 × 1.00; the largest ones about equal those of the preceding species in length, but are both relatively and absolutely narrower."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "They are laid mostly in April, but from late in March to early in June."
+  }
+ }
+}

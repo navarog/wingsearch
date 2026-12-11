@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "TROGON ELEGANS. Graceful Trogon."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on after 'inches' with a semicolon and further measures, beyond the words given and not compared.",
+   "words": "Total length about 12 inches"
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In point of affinity it is most nearly allied to the bird we have called ambiguus, the chief point of difference being in the decided barring of the outer tail-feathers, and in the stronger marking on the wings."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'tail-' stands at a line end and 'feathers' begins the next line, so the print cannot show whether the hyphen belongs to the word; 'tail-coverts' in the same passage and 'tail-feathers' elsewhere on the page are printed with a hyphen. The comma in 'outer webs, only the inner webs black' stands after 'webs' in the print, as in the words.",
+   "words": "Male. Face, fore part of the head, ear-coverts, and throat black; chest, back of the neck, back, and upper tail-coverts green; a white crescent separates the green of the chest from the breast, which together with the belly and under tail-coverts is scarlet; wings brownish black, the primaries having their outer edges fringed with white; secondaries and centre of the wings grey, strongly marked with zigzag transverse lines of black; two middle tail-feathers green with bronzy reflections on their outer webs, only the inner webs black; all six are largely tipped with black; the remaining six black at the base and white at the tip, the middle portions of these latter feathers barred with black and white, which is most strongly depicted on their outer edges; feet brown; bill fine gamboge yellow."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is printed THE, a capital T followed by small capitals; taken as type style. 'Guatimala' is spelled with an i in the print, as in the words.",
+   "words": "The beautiful bird here figured under the specific title of elegans is a native of Guatimala, a country rich beyond measure in zoological stores, and of the numberless productions of which a large proportion are yet to be characterized by the scientific."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Guatimala' with an i in the print, as in the words.",
+   "words": "The Graceful Trogon was received from Paris, to which city it was sent from Guatimala in company with several other species, as the Trog. resplendens, &c."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The print itself has 'tails ... seems', as the words do.",
+   "words": "The lengthened tails of many of the Mexican Trogons seems a feature which distinguishes them from all the other Trogons of the new continent; but in this particular the Trog. elegans is especially conspicuous, possessing as it does a more lengthened tail than any other of the smaller species of this genus."
+  },
+  "look3-1": {
+   "same": true,
+   "note": "'description' is divided at a line end (de-scription) in the print; one word.",
+   "words": "The female is readily distinguished from the male by her more obscure and less gaudy colouring, a description of which is given above."
+  }
+ }
+}

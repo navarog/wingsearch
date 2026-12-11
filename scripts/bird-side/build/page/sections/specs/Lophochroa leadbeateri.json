@@ -1,0 +1,724 @@
+{
+ "bird": "Lophochroa leadbeateri",
+ "slug": "major-mitchells-cockatoo",
+ "name": "Major Mitchell's Cockatoo",
+ "sources": {
+  "wikipedia": "Pink_cockatoo",
+  "wikidata": "Q644135"
+ },
+ "why": [
+  "The lead is the bird’s look: the article’s description begins with the pink plumage and the bright crest, the explorer it was long named after praised its wings and crest, and the 1848 book calls it the most beautiful of its genus. A few of the explorer’s own words stand as the page’s one block of Wikipedia’s words.",
+  "The article is short. Its two figures are both ages and stand on one ruler under Nesting; it says nothing of food or of eggs, so the page has no Food part and a note says that no clutch was found. The map is filled in the mainland of Australia and two of its states for the 1848 book’s words, and in Victoria for a sentence of the article. Its names is a full part, because the article’s longest section tells how the English name changed."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Pink wings, bright crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its feathers are soft, white and salmon-pink, and its big crest is bright with red and yellow.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "mitchell",
+      "wpq": "wp:Description/p1/s2",
+      "from": "Few birds more enliven",
+      "to": "flowing crest"
+     },
+     "lead_in": "Major Thomas Mitchell’s words, as Wikipedia gives them"
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1848 book calls it the most beautiful and elegant bird of its genus found up to then.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Among cockatoos it is of middle size. Females and males look almost alike, and the males are usually the bigger birds.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female has a wider yellow stripe on her crest, and her eye turns red when she is grown.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1848 book describes it as white in general, tinged with rose-colour on the forehead, the front and sides of the neck and the middle of the belly, and rich salmon-colour under the wing.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Each crest feather, the book says, is crimson at the base, with a yellow spot in the centre and a white tip.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the dry and half-dry inland of Australia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It needs wide stretches of woodland. Its favourite trees are the conifers called Callitris, sheoaks and eucalypts.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book says it never comes very near the sea, and much prefers the belts of lofty gum trees and scrub along the rivers of the interior.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "title": "Nesting and life span",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Old enough to breed",
+        "stat": {
+         "id": "grown",
+         "fig": "3–4",
+         "unit": "years",
+         "as": "around 3–4 years old",
+         "on": [
+          "wp:Reproduction_and_lifespan/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The oldest on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "83",
+         "unit": "years",
+         "as": "83 years old",
+         "on": [
+          "wp:Reproduction_and_lifespan/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Pairs will not nest near one another, and in that they differ from other cockatoos.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The writer of an 1848 book found out that it bred every year at Gawler in South Australia.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually goes about in pairs or in small groups, and looks for food on the ground as well as up in trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its cry is plaintive and yodelling. Apart from this bird, only corellas have such a cry.",
+      "on": [
+       "wp:Taxonomy_and_naming/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1848 book finds its note more plaintive than that of a bird it calls C. galerita, with none of that bird’s harsh grating sound.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The 1848 book tells of two that the Earl of Derby owned. They seemed to bear captivity as well as any bird of their genus.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "They were less lively than those, the book says, but also much less noisy.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat3",
+       "from": "a wide range over the southern portions of the Australian continent",
+       "to": "a wide range over the southern portions of the Australian continent"
+      }
+     },
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat3",
+       "from": "it annually visits the Toodyay district of Western Australia",
+       "to": "it annually visits the Toodyay district of Western Australia"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat3",
+       "from": "it annually breeds at Gawler in South Australia",
+       "to": "it annually breeds at Gawler in South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat4",
+       "from": "on the banks of the rivers Darling and Murray",
+       "to": "on the banks of the rivers Darling and Murray"
+      },
+      "why": "the banks of two rivers, not a land; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat4",
+       "from": "most of the interior districts between New South Wales and Adelaide",
+       "to": "most of the interior districts between New South Wales and Adelaide"
+      },
+      "why": "districts told only by the two places they lie between: the two are the ends of a stretch, not places the book gives the bird, and Adelaide is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat4",
+       "from": "either from the north or north-west coasts",
+       "to": "either from the north or north-west coasts"
+      },
+      "why": "the book says that no specimen had yet come from these coasts; and a coast told by a direction is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "Colonists of Swan River",
+       "to": "Colonists of Swan River"
+      },
+      "why": "the line gives a name the bird had among those colonists, not a place where it lives; and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern portions and had no specimen from the north or north-west coasts. Western Australia and South Australia are filled whole as well: the first for its Toodyay district, the second for Gawler, where the book has the bird breed. The two rivers it names, and the districts told only by the two places they lie between, have no fill of their own.",
+    "on": [
+     "habitat3",
+     "habitat4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-VIC",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Victoria"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The mainland of Australia and two of its states are filled from a book of 1848, and Victoria for a sentence of Wikipedia’s on its Mallee region. The mainland is filled whole, though the first line below gives the bird the dry inland across Australia but for the north-east. New South Wales, named in the second line, lies inside that fill and has none of its own. Adelaide and the two rivers of that line are not drawn, for they are no lands of the map’s set; nor is Swan River, named under Its names only for a name the bird had there.",
+    "of": [
+     "map3",
+     "map1",
+     "map2",
+     "mapw1",
+     "nd3",
+     "nd5",
+     "rng1",
+     "rng3",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across Australia in the dry inland, but not in the north-east.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the 1848 book, travellers had met it above all on the banks of the rivers Darling and Murray, and it lived in most of the inland districts between New South Wales and Adelaide.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "A law of 1999, the Act for protecting the environment and conserving biodiversity, has it on its list as endangered.",
+      "on": [
+       "wp:Australia/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People have changed the dry inland of Australia, and this cockatoo’s numbers have gone down as a result. The galah’s have gone up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Because its pairs keep their nests apart, it cannot bear land that is broken up and partly cleared. Its range is shrinking.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Brookfield Zoo opened in 1934, and a pink cockatoo named Cookie lived there from the start. He died in August 2016, aged 83.",
+      "on": [
+       "wp:Aviculture/p1/s1",
+       "wp:Aviculture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where galahs and pink cockatoos nest in the same part of Victoria’s Mallee region, the two have now and then had young together.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Until 2023 the International Ornithologists’ Union had Major Mitchell’s cockatoo as its official name. Major Thomas Mitchell had praised the bird warmly in the books about his expeditions.",
+      "on": [
+       "wp:Taxonomy_and_naming/p4/s1",
+       "wp:Taxonomy_and_naming/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The name Mitchell himself used was red-top cockatoo.",
+      "on": [
+       "wp:Taxonomy_and_naming/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 2023 pink cockatoo became the official name again, as it had been on a checklist of 1926.",
+      "on": [
+       "wp:Taxonomy_and_naming/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "BirdLife Australia gave up the old name for two reasons: Mitchell had a part in a massacre of Aboriginal people, and there is a general move towards species names that take in more cultures.",
+      "on": [
+       "wp:Taxonomy_and_naming/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its scientific name honours Benjamin Leadbeater, a naturalist and taxidermist, who had supplied the specimen that later became the type of the species.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Edward Lear in 1832 and John Gould in 1848 both called it Leadbeater’s cockatoo.",
+      "on": [
+       "wp:Taxonomy_and_naming/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Gould’s book of 1848 notes that colonists of Swan River knew it as the Pink Cockatoo. Gould also wrote down a name that indigenous people used: Jak-kul-yak-kul.",
+      "on": [
+       "habitat2",
+       "wp:Taxonomy_and_naming/p4/s6"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "It has also been called wee juggler, joggle-joggle, chock-a-lock, chockalott and desert cockatoo. Wee juggler is an English shaping of wijugla, a Wiradjuri word.",
+      "on": [
+       "wp:Taxonomy_and_naming/p4/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1848 book finds the yellow spots of the crest clearer in the female, and the salmon tint of the underside much stronger in the male.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page ran long; the small line before it says how the article tells the sexes apart"
+  },
+  {
+   "say": "How far north it ranged the 1848 book could not yet say: no specimen had come from the north or north-west coasts.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "the page ran long; a gap in what was known in 1848, which “About this map” still lists"
+  },
+  {
+   "say": "The description of 1831 is by Nicholas Aylward Vigors, an Irish naturalist; Leadbeater had given him the specimen.",
+   "on": [
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2"
+   ],
+   "why": "the page ran long; the line keeps the man the name honours"
+  },
+  {
+   "say": "An 1848 book: for its beauty it will always be highly prized for the cage and the aviary.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the lead keeps the book’s praise of its look"
+  },
+  {
+   "say": "An 1848 book gives the bill as light horn-colour and the feet as dark brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "the page ran long; the plumage and the crest are what a child looks at"
+  },
+  {
+   "say": "Like the galah, it can still lay pale, thinned-out colour into its body feathers, but it no longer makes melanin colours, which leaves it the lighter bird of the two.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s3"
+   ],
+   "why": "the page ran long, and melanin needs explaining to a child of ten"
+  },
+  {
+   "say": "The galah readily takes over land that has been cleared or partly cleared.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; Conservation sets the two birds side by side"
+  },
+  {
+   "say": "An 1848 book gave it a wide range over the southern parts of the Australian continent, and had it visit the Toodyay district of Western Australia every year.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "the page ran long; the map’s legend and the line under it show both stretches of the book’s words"
+  },
+  {
+   "say": "In Mitchell’s books his phrase for the bird is “cockatoo of the interior”.",
+   "on": [
+    "wp:Taxonomy_and_naming/p4/s3"
+   ],
+   "why": "the page ran long; the small line gives the name he used himself"
+  },
+  {
+   "say": "On the checklist of 1926, Major Mitchell stood as a second choice of name.",
+   "on": [
+    "wp:Taxonomy_and_naming/p4/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Edward Lear painted the bird for his 1832 book of parrot pictures.",
+   "on": [
+    "wp:Taxonomy_and_naming/p1/s3"
+   ],
+   "why": "the page ran long; the small line keeps the name Lear used"
+  },
+  {
+   "say": "From 2009 on, poor health kept Cookie out of public view.",
+   "on": [
+    "wp:Aviculture/p1/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps to the years of his life"
+  },
+  {
+   "say": "The article tells of a change of genus in 2023, which a congress of ornithologists made.",
+   "on": [
+    "wp:Taxonomy_and_naming/p3/s1"
+   ],
+   "why": "a matter of classification, hard for a child of ten; left to the article"
+  },
+  {
+   "say": "It stands nearer to the white cockatoos than the galah does.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s1"
+   ],
+   "why": "needs the family tree of the cockatoos explained; not for a child of ten"
+  },
+  {
+   "say": "Its line split off about when the long crest was gained, or shortly after.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s2"
+   ],
+   "why": "a long argument about descent; not for a child of ten"
+  },
+  {
+   "say": "Leave the crest aside, and it looks almost like a galah that has lost nearly all its pigment.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s4"
+   ],
+   "why": "rests on a hard word for a loss of pigment"
+  },
+  {
+   "say": "A big crest and rounded wings are shared only by this bird and the white cockatoos proper.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s5"
+   ],
+   "why": "a point of classification; the cry, from the same sentence, is shown"
+  },
+  {
+   "say": "In body, behaviour and voice it is much like the white cockatoos.",
+   "on": [
+    "wp:Taxonomy_and_naming/p3/s2"
+   ],
+   "why": "a point of classification, and it names no feature"
+  },
+  {
+   "say": "William Swainson, citing Lear, gave it another scientific name.",
+   "on": [
+    "wp:Taxonomy_and_naming/p1/s4"
+   ],
+   "why": "a scientific name that did not last; Its names is full"
+  },
+  {
+   "say": "Kakalyalya is its Pitjantjatjara name, used in Central Australia to the south of Alice Springs.",
+   "on": [
+    "wp:Taxonomy_and_naming/p4/s8"
+   ],
+   "why": "Its names has four tiles; the sentence names a region that the map’s set does not have"
+  },
+  {
+   "say": "South Australia has given more names for it, among them yangwina, yangkunnu, nkuna and kukkalulla; two more come from the Wimmera and the lower Murray.",
+   "on": [
+    "wp:Taxonomy_and_naming/p4/s9"
+   ],
+   "why": "a long list of names; Its names has four tiles"
+  },
+  {
+   "say": "The massacre was at Mount Dispersion.",
+   "on": [
+    "wp:Taxonomy_and_naming/p5/s1"
+   ],
+   "why": "the place adds nothing a child needs; the line gives the two reasons for the new name"
+  },
+  {
+   "say": "Mitchell’s sentence ends by saying that such wings and such a crest would have suited a richer land.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the block of Wikipedia’s words stops before the hard words, and a page may show only so many of them"
+  },
+  {
+   "say": "An 1848 book calls the sexes nearly equal in size, and the male’s crest larger but less varied in colour.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line says which sex is usually bigger"
+  },
+  {
+   "say": "An 1848 book also finds rose-colour on the middle of the under wing and at the base of the inner webs of the tail feathers.",
+   "on": [
+    "size1"
+   ],
+   "why": "too fine a detail; the line names the parts a child can see"
+  },
+  {
+   "say": "An 1848 book: their being less noisy makes people like them more, not less.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the writer’s own taste; the line before says they were less noisy"
+  },
+  {
+   "say": "The article calls Cookie a much-loved resident of the zoo, which stands near Chicago in Illinois.",
+   "on": [
+    "wp:Aviculture/p1/s1"
+   ],
+   "why": "the fun fact keeps to the years; the land of a zoo is no place of the wild bird and is left off the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Pink cockatoo”, the revision of 6 October 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q644135, as it stood on 18 November 2026: no mass among the statements read. Gould, 1848, vol. 5, the passages of the bird’s account: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Pink cockatoo”, the revision of 6 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q644135, as it stood on 18 November 2026: no wingspan among the statements read. Gould, 1848, vol. 5, the passages of the bird’s account: none."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Pink cockatoo”, the revision of 6 October 2026: no sentence, list, table, caption or box speaks of eggs. Gould, 1848, vol. 5, the passages of the bird’s account: nothing on eggs. Wikidata, item Q644135, as it stood on 18 November 2026: one “litter size”, 3.2, which is no whole number: by its look a mean, and the item does not say so, so this page does not show it as a count."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Major Mitchell’s Cockatoo, the article pink cockatoo. The page’s head is the card’s; Its names tells both names and why the official one was changed in 2023.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; its one sentence on a listing has the bird as endangered under an Act of 1999, and stands under the heading “Australia”. Both are shown, each with its source. The line does not say whose Act it is, because the sentence itself does not.",
+  "The numbers: the article says they have fallen and that the range is contracting, and gives no count and no year.",
+  "The clutch: no source in hand gives a number of eggs that a page may show. Wikidata’s “litter size” is 3.2, no whole number, and is not shown; a note in the sources says so.",
+  "Not shown from Wikidata: 24 days on the eggs (its source is the Handbook of the Birds of the World, a work this site links and never copies), “endemic to: Australia” (no source) and the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "No weight and no wingspan in any source in hand; the card prints a wingspan of 81 cm, which a page does not show.",
+  "No Food part: the article has one clause on where the bird feeds (shown under Behaviour) and none on what it eats; the book’s passages say nothing of food. The card’s food is not shown.",
+  "The sexes: the article has the males usually bigger; the 1848 book calls the sexes nearly equal in size and the male’s crest the larger. The article’s stands on the face, the book’s among the candidates. On the crest the two agree: more yellow shows in the female’s.",
+  "The age of 83 stands twice: on the ruler as the oldest on record, and in the fun fact as the age of the zoo bird Cookie. The article gives each in a sentence of its own and does not say in so many words that Cookie is that record.",
+  "The block of Wikipedia’s words holds words of Major Mitchell that the article quotes; it is cut after the crest, before the harder end of his sentence.",
+  "The 1848 book compares the voice with that of a bird it names only as “C. galerita”; the page keeps the book’s name and does not say which bird that is, since the passage does not. Where the book says “genus”, the page says genus too: the group as that book counted it.",
+  "The book’s English name for the bird (Leadbeater’s Cockatoo) is told from the article’s sentence that says Gould used it in 1848; the book’s heading is not cited.",
+  "The map, the book’s part: the mainland of Australia is filled whole as “Lives” for the book’s wide range over the south of the continent, by the rule of names, as the build’s page of the Wedge-tailed Eagle does. Beside it, Western Australia is filled as “Lives” for the Toodyay district, which the book says the bird visits every year, and South Australia as “Breeds” for Gawler. Each state is filled whole for one district or one town: the two are read as places inside that wide range, not as a land named for a single cut-off district.",
+  "The map, Australia as a whole, which stays open: the book speaks of the southern portions of the continent, and the whole mainland is filled for those words. So the north and the north-east are painted, though the first Range line says the bird is missing in the north-east and the book had no specimen from the north or north-west coasts. The map shows more of Australia than either source says; the line under the legend and the line under the map say so. From the article, Victoria alone is filled: by the ruling of 6 Dec 2026 a land of which a sentence names a part that the set has is filled in that part and not whole.",
+  "The map, New South Wales: the book has the bird in most of the interior districts between New South Wales and Adelaide. That is a stretch told by its two ends, and an end is not filled; Adelaide is a town. The rivers Darling and Murray are rivers. So nothing of the book’s second passage has a fill of its own; New South Wales lies inside the mainland’s fill.",
+  "The map, Victoria: filled as “Breeds” by the clause “part”, for the article’s sentence on the Mallee region, where this bird and the galah nest in one area. Not filled from the article: South Australia a second time (named in a sentence on names, and filled for the book already), the region south of Alice Springs and the Wimmera and the lower Murray (named for names of the bird; no area of the set), Illinois (the home of a zoo bird).",
+  "The article’s exception, the north-east of Australia, is no area of the map’s set, so no place is marked “Not here”: the north-east is painted with the rest of the mainland, and the line under the map sets the whole fill against the first Range line.",
+  "Length: 48 statements and 1047 words on the face, above the aim; the map with its legend and its two lines takes about 250 of them, the fixed lines of the status about 60. The article has 38 sentences, many of them on classification and names. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

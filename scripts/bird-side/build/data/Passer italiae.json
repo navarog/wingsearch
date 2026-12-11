@@ -1,0 +1,282 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passer italiae",
+ "common": "Italian Sparrow",
+ "card": {
+  "id": 515,
+  "common": "Italian Sparrow",
+  "set": "promoEurope",
+  "points": 4.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Depictions of this bird or a close relative have been discovered at Pompeii.",
+  "power": "If this bird has 2–3 [egg] on it, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-3",
+   "leaf": 155,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     155,
+     19
+    ],
+    [
+     155,
+     21
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "unnumbered page",
+     "text_layer": "ALPINE SPARROW. Pyrgita cisalpina, Cwv. Le Gros-bec cisalpin.",
+     "text": "ALPINE SPARROW. Pyrgita cisalpina, Cuv. Le Gros-bec cisalpin.",
+     "differences": [
+      {
+       "text_layer": "Cwv.",
+       "scan": "Cuv."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Pyrgita cisalpina, “Alpine Sparrow”: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 155,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     155,
+     33
+    ],
+    [
+     155,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "unnumbered page",
+     "text_layer": "Of the nidification and eggs of the two species here figured we have been unable to obtain any information.",
+     "text": "Of the nidification and eggs of the two species here figured we have been unable to obtain any information.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 155,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     155,
+     27
+    ],
+    [
+     155,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "unnumbered page",
+     "text_layer": "In the male, the top of the head and back of the neck are of a pure bright chestnut in summer, becoming, after the autumn moult, of a redder tinge, every feather being then edged with rufous; the cheeks pure white; in other respects the colour is like that of our own bird.",
+     "text": "In the male, the top of the head and back of the neck are of a pure bright chestnut in summer, becoming, after the autumn moult, of a redder tinge, every feather being then edged with rufous; the cheeks pure white; in other respects the colour is like that of our own bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 155,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     155,
+     30
+    ],
+    [
+     155,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "unnumbered page",
+     "text_layer": "The female is so like that of P. domestica that one description will apply to both, with the exception that in the present bird the head and back of the neck are of a lighter ash-colour, and that its tints are generally paler.",
+     "text": "The female is so like that of P. domestica that one description will apply to both, with the exception that in the present bird the head and back of the neck are of a lighter ash-colour, and that its tints are generally paler.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 155,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     155,
+     34
+    ],
+    [
+     155,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "unnumbered page",
+     "text_layer": "Our Plate represents a male of each species, and the head of the female of P. cisalpina.",
+     "text": "Our Plate represents a male of each species, and the head of the female of P. cisalpina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "size1",
+     "size2",
+     "name1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 155,
+   "parts": [
+    [
+     "‘Tue Alpine Sparrow,”",
+     "of Europe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 155,
+   "parts": [
+    [
+     "It differs in",
+     "and villages."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "size1",
+  "size2",
+  "name1"
+ ]
+}

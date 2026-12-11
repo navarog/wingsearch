@@ -1,0 +1,499 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coragyps atratus",
+ "common": "Black Vulture",
+ "card": {
+  "id": 32,
+  "common": "Black Vulture",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 150,
+  "egg_limit": 1.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Turkey vultures have a better sense of smell, so black vultures follow them to food.",
+  "power": "When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     2
+    ],
+    [
+     185,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "C. urubu. (South American name of some bird of this family. Figs. 480, 481.) Carriox- CROW. Black Vulture.",
+     "text": "C. urubu. (South American name of some bird of this family. Figs. 480, 481.) Carrion-crow. Black Vulture.",
+     "differences": [
+      {
+       "text_layer": "Carriox- CROW.",
+       "scan": "Carrion-crow."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Carrion-crow. Black Vulture.”, C. urubu: the card’s Black Vulture under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     7
+    ],
+    [
+     185,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "Smaller than C. aura, in linear dimensions, but a heavier bird; length about 2 feet; e.Ktent only about 4^ feet; wing 17.00 inches; tail 8.00; tarsus ,S.OO; middle toe rather less; chord of culmen without cere 1.00 or less.",
+     "text": "Smaller than C. aura, in linear dimensions, but a heavier bird; length about 2 feet; extent only about 4½ feet; wing 17.00 inches; tail 8.00; tarsus 3.00; middle toe rather less; chord of culmen without cere 1.00 or less.",
+     "differences": [
+      {
+       "text_layer": "e.Ktent",
+       "scan": "extent"
+      },
+      {
+       "text_layer": "4^ feet",
+       "scan": "4½ feet"
+      },
+      {
+       "text_layer": "tarsus ,S.OO",
+       "scan": "tarsus 3.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     8
+    ],
+    [
+     185,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "length about 2 feet",
+     "text": "length about 2 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "label": "Length",
+   "value": "2",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     9
+    ],
+    [
+     185,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "wing 17.00 inches",
+     "text": "wing 17.00 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "17.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     12
+    ],
+    [
+     185,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "Nesting like that of C. aura; eggs similar, but averaging larger, or at any rate longer, being usually a little over;3.00 X 2.00, though ranging from 3.3') X 2.:2() down to 2.75 X 1-85; they are also tinged witli i)ale greenish or bluisli ratlier than creamy in the ground color, but in markings are indistinguishable from those of the other species; the number is 2 as a rule, rarely 1 or 3, and the period of dejiositiou runs from March to May.",
+     "text": "Nesting like that of C. aura; eggs similar, but averaging larger, or at any rate longer, being usually a little over 3.00 × 2.00, though ranging from 3.35 × 2.20 down to 2.75 × 1.85; they are also tinged with pale greenish or bluish rather than creamy in the ground color, but in markings are indistinguishable from those of the other species; the number is 2 as a rule, rarely 1 or 3, and the period of deposition runs from March to May.",
+     "differences": [
+      {
+       "text_layer": "over;3.00 X 2.00",
+       "scan": "over 3.00 × 2.00"
+      },
+      {
+       "text_layer": "3.3') X 2.:2()",
+       "scan": "3.35 × 2.20"
+      },
+      {
+       "text_layer": "2.75 X 1-85",
+       "scan": "2.75 × 1.85"
+      },
+      {
+       "text_layer": "witli i)ale",
+       "scan": "with pale"
+      },
+      {
+       "text_layer": "bluisli ratlier",
+       "scan": "bluish rather"
+      },
+      {
+       "text_layer": "dejiositiou",
+       "scan": "deposition"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     20
+    ],
+    [
+     185,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "Chiefly S. Atlantic and Gulf States, especially in maritime regions, there very numerous, outnumbering Turkey-Buzzards, and semi-domesticated in the towns, where their good offices are appreciated; N. regularly to North Carolina, thence straggling to Massachusetts and even Maine; and up the Mississipjii Valley to Ohio, Indiana, Illinois, Iowa, and Kansas, and casually South Dakota; not authenticated as occurring on Pacific side, but of general distribution in Central and South America.",
+     "text": "Chiefly S. Atlantic and Gulf States, especially in maritime regions, there very numerous, outnumbering Turkey-Buzzards, and semi-domesticated in the towns, where their good offices are appreciated; N. regularly to North Carolina, thence straggling to Massachusetts and even Maine; and up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas, and casually South Dakota; not authenticated as occurring on Pacific side, but of general distribution in Central and South America.",
+     "differences": [
+      {
+       "text_layer": "Mississipjii",
+       "scan": "Mississippi"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     29
+    ],
+    [
+     185,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "No one can fail to observe with interest the great difference in the form and general appearance of the Turkeybuzzard and Carrion-crow when he compares them sitting side by side sunning themselves upon chimney or house-top; and especially the discrepancy in their mode of flight as they wheel together overhead in endless inosculating circles.",
+     "text": "No one can fail to observe with interest the great difference in the form and general appearance of the Turkey-buzzard and Carrion-crow when he compares them sitting side by side sunning themselves upon chimney or house-top; and especially the discrepancy in their mode of flight as they wheel together overhead in endless inosculating circles.",
+     "differences": [
+      {
+       "text_layer": "Turkeybuzzard",
+       "scan": "Turkey-buzzard"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     35
+    ],
+    [
+     185,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "Comparing now the Carrion-crows, they are seen to be more thick-set, with less sweep of wing and shorter and more rounded tail, beyond which the feet may project; the front edge of the wing is almost straight, and the back border sweeps around in a regular curve to meet it at an obtuse point, where the ends of the quills are neither spread apart nor bent upward.",
+     "text": "Comparing now the Carrion-crows, they are seen to be more thick-set, with less sweep of wing and shorter and more rounded tail, beyond which the feet may project; the front edge of the wing is almost straight, and the back border sweeps around in a regular curve to meet it at an obtuse point, where the ends of the quills are neither spread apart nor bent upward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 185,
+   "page": "705",
+   "lines": [
+    [
+     185,
+     40
+    ],
+    [
+     185,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "705",
+     "text_layer": "And, finally, the Carrion-crows flap their wings five or six times in rapid succession, then sail a few momeuts; their flight appears heavy, and even laborious, beside the stately motion of their relatives.",
+     "text": "And, finally, the Carrion-crows flap their wings five or six times in rapid succession, then sail a few moments; their flight appears heavy, and even laborious, beside the stately motion of their relatives.",
+     "differences": [
+      {
+       "text_layer": "momeuts",
+       "scan": "moments"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "number1",
+     "number2",
+     "nest1",
+     "range1",
+     "habits1",
+     "size3",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 185,
+   "parts": [
+    [
+     "Tip of bill and",
+     "claws black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "number1",
+  "number2",
+  "nest1",
+  "range1",
+  "habits1",
+  "size3",
+  "habits2"
+ ]
+}

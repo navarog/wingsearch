@@ -1,0 +1,786 @@
+{
+ "bird": "Corvus corone",
+ "slug": "carrion-crow",
+ "name": "Carrion Crow",
+ "sources": {
+  "wikipedia": "Carrion_crow",
+  "wikidata": "Q26198"
+ },
+ "why": [
+  "The lead is the bird’s blackness: the article tells it apart from its hooded cousin by the black of its feathers, and the 1873 book begins its description with the saying “Black as a Crow”. A ruler sets its length against its own wings; the page has no picture, because the packet names no figure of the book.",
+  "The book is John Gould’s of 1873 on the birds of Great Britain. It stands beside the article where it has something of its own (the saying, a measure, the sheep and the leveret, the mussels dropped on a road), and it gives the map most of its fills: the article names only two wide regions and Japan. Habitat was thin after the cuts for length and stands with Range under “Where it lives”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black as a crow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its feathers are black, with a sheen of green or purple. Black, too, are its bill, its legs and its feet.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1873 book finds the saying “Black as a Crow” very descriptive of it.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "48–52",
+         "unit": "cm",
+         "as": "around 48–52 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "84–100",
+         "unit": "cm",
+         "as": "84–100 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The hooded crow, once counted as a subspecies, stands today as a separate species. The carrion crow’s black plumage tells the two apart.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "400–600",
+        "unit": "g",
+        "as": "400–600 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1873 book gives the total length as 17½ inches.",
+      "on": [
+       "number1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "A young crow can be told by its blue eyes and brownish feathers. Both darken with age, to brown and to black.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a rat for “small mammals”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats carrion of every kind, and much besides: earthworms, insects, seeds, nuts, fruit, grain, fish, amphibians, small mammals, scraps of people’s food, and eggs that it steals.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Crows hunt as well. Now and then several work together to make a kill, and at times they are seen catching ducklings.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1873 book says it will readily attack a stranded sheep, or peck a leveret or a Grouse to death.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Nesting/p1/s4",
+        "from": "three or four"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "quote": "nest6",
+         "from": "usually four or five in number",
+         "to": "usually four or five in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18–20",
+        "unit": "days",
+        "as": "18–20 days",
+        "on": [
+         "wp:Nesting/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bulky pile of sticks. Usually it is set in a tall tree; a cliff ledge, an old building or a pylon may serve too.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blue or greenish, speckled with brown. Only the female sits on them, and the male feeds her.",
+      "on": [
+       "wp:Nesting/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "help1",
+      "say": "Not uncommonly a young crow of the year before stays on, finds food and helps its parents to feed the new chicks.",
+      "on": [
+       "wp:Nesting/p2/s1",
+       "wp:Nesting/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a noisy bird. From a vantage point, a building or a treetop for instance, it calls three or four times quickly, then pauses a little.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "What marks it most is its voice. The crow croaks a guttural kraa, deeper and slightly vibrant; the rook’s kaaa is high-pitched.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-SCT"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "very general in England and the southern parts of Scotland",
+       "to": "very general in England and the southern parts of Scotland"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "in Ireland it is much less frequently seen",
+       "to": "in Ireland it is much less frequently seen"
+      }
+     },
+     {
+      "area": "su-DNK",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "is rare in Denmark",
+       "to": "is rare in Denmark"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "entirely absent from the Orkneys and Shetlands",
+       "to": "entirely absent from the Orkneys and Shetlands"
+      },
+      "why": "the book says the bird appears to be entirely absent from these islands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "found in all the middle, southern, and western countries",
+       "to": "found in all the middle, southern, and western countries"
+      },
+      "why": "a wide stretch of the continent of Europe, told by three directions; the words name no single country"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "entirely absent from Sweden and Norway",
+       "to": "entirely absent from Sweden and Norway"
+      },
+      "why": "according to Temminck, whom the book cites, the bird is entirely absent from both lands"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "It occurs in Algeria",
+       "to": "It occurs in Algeria"
+      },
+      "why": "the book does say that the bird occurs there; the map leaves this land of Africa unfilled all the same, and keeps the book’s words here"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "I am not aware of its having been found in South Africa",
+       "to": "I am not aware of its having been found in South Africa"
+      },
+      "why": "the book’s writer says he is not aware of the bird having been found there"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "it does not occur in Palestine",
+       "to": "it does not occur in Palestine"
+      },
+      "why": "Mr. Tristram, as the book reports, states that the bird does not occur there"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range3",
+       "from": "included it in the birds of India on the authority of Dr. Adams",
+       "to": "included it in the birds of India on the authority of Dr. Adams"
+      },
+      "why": "a listing that the book passes on: Mr. Jerdon included the bird on the authority of another man, Dr. Adams"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "range3",
+       "from": "it is common in Cashmere",
+       "to": "it is common in Cashmere"
+      },
+      "why": "the book does give Dr. Adams’s statement that the bird is common there; the map fills no area for the name Cashmere all the same, and keeps the book’s words here"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range3",
+       "from": "secured one of two examples seen by him on Naochow",
+       "to": "in China"
+      },
+      "why": "a record of two birds on one small island: Mr. Swinhoe saw two examples on Naochow, off a peninsula of China, and secured one"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-western-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "western Europe"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4",
+      "from": "Japan"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Scotland is filled whole, though the book has the bird very general only in its southern parts. Ireland and Denmark are filled, though it has the bird much less frequently seen in Ireland and, after Temminck, rare in Denmark.",
+    "on": [
+     "habitat1",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "From a book of 1873 the map fills England, Scotland, Ireland and Denmark (its main part); from sentences of Wikipedia’s, Western Europe and Japan. Not drawn for the book are its “all the middle, southern, and western countries” of the continent of Europe, words that name no single country; nor the Orkneys and Shetlands by themselves, from which it says the bird appears to be entirely absent; nor Sweden, Norway and Palestine, where it cites others that the bird is absent; nor South Africa, where its writer was not aware of its having been found; nor India, for which it gives a listing that one man made on another’s authority; nor Cashmere, where that authority states the bird to be common; nor China, of which it names one small island, where two examples were seen. Algeria, where the book says the bird occurs, is not filled: it is a land of Africa, and the lines below give the bird no land of Africa. The eastern Palearctic, named in the first of them, is not drawn: the words name no single land.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "nd6",
+     "nd7",
+     "nd9",
+     "nd8",
+     "rng1",
+     "rng1b",
+     "hab1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a native of the eastern Palearctic and of western Europe.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is found in Japan as well, in mountains, forests and cities.",
+      "on": [
+       "wp:Distribution_and_genetic_relationship_to_hooded_crows/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can often be found close to people: in cities, on farmland and moors, in woodland and on sea cliffs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and predators",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It has few natural predators. Yet powerful birds of prey readily hunt it, the golden eagle and the peregrine falcon among them.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A carrion crow can tell numbers apart up to 30, switch flexibly from one rule to another, and recognise faces, both people’s and crows’.",
+      "on": [
+       "wp:Intelligence/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Lord Hill told the writer of an 1873 book that at Hawkstone the crows often took mussels from the lake-side, flew up with them and dropped them on the hard road, never on the grass.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Carrion and hooded crows were found to be genetically identical, except that the hooded crow does not express a small portion of the genome, less than 0.28%. That gives its torso the lighter plumage.",
+      "on": [
+       "wp:Distribution_and_genetic_relationship_to_hooded_crows/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name, Corvus corone, is the original one: Carl Linnaeus described the species in 1758, in the tenth edition of his Systema Naturae.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Corvus is Latin for “raven”. Corone comes from a Greek word for “crow”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A raven is bigger: 63 cm long on average.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "it was a third row of the lead’s ruler; taken out for length before the first round"
+  },
+  {
+   "say": "Beside the American crow, which looks very much like it, it is the larger and the stockier bird.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book says the sexes are alike in colour, but the female is somewhat smaller than her mate.",
+   "on": [
+    "size4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book has it both along the flat muddy shores of the sea and in the park- and forest-lands of the interior.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "left out for length: Habitat had only this and one line of the article, which now stands with Range"
+  },
+  {
+   "say": "Near people it can grow tame.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book calls its appetite omnivorous: worms, snails, crustaceans, bits of dead fish and other garbage thrown up by the tide, and the farmer’s beans and potatoes too.",
+   "on": [
+    "food6"
+   ],
+   "why": "left out for length; the article’s list of foods stands, and the book’s sheep, leveret and Grouse beside it"
+  },
+  {
+   "say": "They also pester birds of prey, and even foxes, for what those have killed.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Crows scavenge by nature; so they tend to keep to places where people live, and feed on household waste there.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "left out for length; the line on where it lives says that it keeps close to people"
+  },
+  {
+   "say": "The young fledge at about 29–30 days.",
+   "on": [
+    "wp:Nesting/p1/s5"
+   ],
+   "why": "a third figure of Nesting; taken out for length before the first round"
+  },
+  {
+   "say": "An 1873 book has the crow build “a more concealed nest”, near the bole of an elm or an oak or on a spreading branch of a large Scotch fir.",
+   "on": [
+    "food2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Now and then a nest is on the ground or near it; the nest is like a raven’s, only less bulky.",
+   "on": [
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book has breeding begin in February, a month earlier than the Rook’s.",
+   "on": [
+    "nest2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book describes the eggs as pale bluish green, spotted and speckled with ash-colour and dove-brown, and now and then light blue and unspotted.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s colours stand in the line on the eggs; left out for length"
+  },
+  {
+   "say": "With every caw it may lift its shoulders and dip its head and neck.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A crow lives largely alone, where rooks generally keep company; yet at their winter roosts crows are often sociable.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "left out for length; the voice is the article’s chief mark against the rook, and that line stands"
+  },
+  {
+   "say": "The writer of an 1873 book often watched small parties pass over a park on their way to roost in great woods.",
+   "on": [
+    "voice1"
+   ],
+   "why": "it stood under the line on winter roosts, which was left out for length"
+  },
+  {
+   "say": "An 1873 book: male and female bravely repel birds much larger than themselves, such as the Raven, the Kite and the Buzzard.",
+   "on": [
+    "food5"
+   ],
+   "why": "left out for length; the article’s line on harassing and mobbing stands"
+  },
+  {
+   "say": "Predators and rivals that come into a crow’s territory are harassed, and the crows mob them as a group.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ],
+   "why": "the article gives it as a habit of the whole crow family; taken out for length before the first round"
+  },
+  {
+   "say": "Its wingbeats are slower than a rook’s, and more deliberate.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book calls it very general in England and the southern parts of Scotland, very uncommon farther north in Scotland, and much less often seen in Ireland; on the continent of Europe it has the bird in all the middle, southern and western countries.",
+   "on": [
+    "habitat1",
+    "range1"
+   ],
+   "why": "the legend shows the book’s own words for each land it fills, and the line under the map tells the rest; said once more in lines it made the part too long"
+  },
+  {
+   "say": "The same book says it occurs in Algeria, and that Dr. Adams states it is common in Cashmere.",
+   "on": [
+    "range2",
+    "range3"
+   ],
+   "why": "both stand under the map, among the places the book names and the map does not draw; a line of its own made the part too long"
+  },
+  {
+   "say": "The two can breed together, and occasionally do where they meet; but all-black crows mate almost only with all-black crows, and hooded with hooded.",
+   "on": [
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p2/s2"
+   ],
+   "why": "it stood under the fun fact on the genomes; left out for length"
+  },
+  {
+   "say": "The split into carrion and hooded crows might go back to the ice ages of the Pleistocene, which broke one parent population into isolated groups.",
+   "on": [
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p1/s2"
+   ],
+   "why": "the article gives it as a guess; left out for length"
+  },
+  {
+   "say": "There is some discussion whether the eastern form, the subspecies orientalis, should be a species of its own; it is slightly larger.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Distribution_and_genetic_relationship_to_hooded_crows/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book heads its account with the Latin name Corvus corone and the English name “Carrion-Crow”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same two names as today’s; left out for length"
+  },
+  {
+   "say": "The article calls the carrion crow very intelligent, as many corvids are.",
+   "on": [
+    "wp:Intelligence/p1/s1"
+   ],
+   "why": "the fun fact says what it can do, which is the livelier half"
+  },
+  {
+   "say": "Wikidata has a wingspan of 0.91 m and 19 days on the eggs.",
+   "on": [
+    "wd:P2050",
+    "wd:P7770"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the page"
+  },
+  {
+   "say": "The writer of an 1873 book took the measures of a fine old male early in February 1870.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage cannot be cited: the box behind the line would show the bill’s measure with the fraction one eighth as a single character, which no font of the page holds, and the generator makes no page with it; the total length stands on the page from the passage number1"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The length: the article gives about 48 to 52 cm; the 1873 book gives a total length of 17½ inches, which the data turns into 44.5 cm and which lies below the article’s span. The article’s figure stands on the ruler; the book’s stands as a line of Size and look, in the book’s own inches.",
+  "The book’s measures: the passage size2 says whose they are (a fine old male, taken early in February 1870) and gives bill, wing, tail and tarsi as well. It could not be cited: the box behind a line that rests on it shows the whole passage, and the bill’s measure is written with the fraction one eighth as one character (U+215B), which no font of the page holds; the generator makes no page with it. So the total length rests on the passage number1 (“Total length 17½ inches”) and the page does not say that it was one bird. Said in the hand-back.",
+  "The wings: the article has 84 to 100 cm; Wikidata has 0.91 m (from a paper on flight speeds) and the card prints 92. They agree; the article’s span stands and Wikidata’s figure is not shown.",
+  "The clutch: the article speaks of three or four eggs, the 1873 book of usually four or five. Both are shown, the book’s words under the article’s. Wikidata’s “litter size” is 4.5, by its look a mean, and may not be shown as a count.",
+  "Days on the eggs: the article has 18 to 20, Wikidata 19 (from the British Trust for Ornithology). They agree; Wikidata’s is not shown.",
+  "The gloss: the article finds the crow’s sheen a good deal greener than the rook’s; the 1873 book says the crow has none of the rook’s fine play of colours, though some parts are slightly glossed with purple and green. The page gives the sheen from the article and the saying from the book, and sets neither against the rook.",
+  "The map, Britain and Ireland: the book speaks of “our islands” and names England and the southern parts of Scotland, so the parts are filled (England, Scotland), not the United Kingdom, for which the set has no main part. Scotland is filled whole though the book has the bird very uncommon in its middle and north; the Orkneys and Shetlands, from which it has the bird apparently absent, lie inside the area and are not taken out (the set has no area for them): they stand under “named in the book, not drawn”, and the line under the map says “not drawn by themselves”. Wales is named by no source and is not filled.",
+  "The map, Ireland: the book has the bird much less frequently seen in Ireland than in Britain. A land the book calls less frequent or rare is filled (the ruled row on “rare”). The book’s Ireland of 1873 is the whole island, which holds two areas of the set, Ireland and Northern Ireland; both were filled at first, as one place. The second reader of round 601 passed the area Ireland and doubted Northern Ireland: the words do not show the bird in that part in particular. Not argued with: Northern Ireland was taken out and stays plain; the area Ireland is filled. No source names Northern Ireland, so the line under the map does not name it either. Said in the hand-back.",
+  "The map, Denmark: filled as its main part (the ruling on a European land), for Temminck’s word, which the book gives, that the bird is rare there (the ruled row on “rare”). Sweden and Norway, from which Temminck has it entirely absent, are not drawn.",
+  "The map, the Continent: the book’s words for the continent of Europe name three directions and no country. They are no area of the set (the set’s Western Europe and Southern Europe are other, narrower things than a book of 1873 means), so nothing is drawn for them and the line under the map says so. The lands of the Continent come from the article instead.",
+  "The map, the article’s part: the opening names two regions as the bird’s native home. The first is the name of an area of the set, “Western Europe” (Austria, Belgium, Switzerland, Germany, France’s main part, Liechtenstein, Luxembourg, Monaco, the Netherlands’ main part), and is filled by the clause “named”; the set’s area may be narrower than what the article means, and Spain, Portugal and Italy stay plain, since no source names them. The second, the eastern Palearctic, is no area of the set and is not drawn. Japan is filled whole for the sentence that names its mountains, forests and cities. Not filled: Eurasia, named in a sentence that sets this bird and the hooded crow together against another crow’s continent; Europe, named in a sentence about a diagram of the two crows’ ranges (nothing is read from a diagram, and a fill of Europe would paint over the book’s fills, which the generator refuses).",
+  "The map, Algeria: the book says in so many words that the bird occurs there. By the ruling of 7 Dec 2026 on a far land that only an old book names, it is not filled: Algeria lies in Africa, and every land the article names for the bird lies in Europe or Asia. The book’s words stand under “named in the book, not drawn” and in the line under the map, which gives the reason in terms of the lines below it. The reason shown beside the words in “About this map” was doubted in round 601 (it seemed to say that the book’s words could not carry a fill); it now says only that the book does say so and that the map leaves the land unfilled all the same, since its reader is given the passage alone and the ruling stands in no passage.",
+  "The map, India and Cashmere: the book tells that Mr. Jerdon included the bird in the birds of India on the authority of Dr. Adams, who also states that it is common in Cashmere. Both lie in Asia, where the article names Japan and the eastern Palearctic, so they are no far lands under the ruling of 7 Dec 2026 and are drawn as the guide says. India is not filled: the book gives it only as a listing made on another man’s authority, which I read as a report passed on and not as the book’s own word that the bird lives all through India. By the letter of the rule of names India could have been filled whole. I was not sure; said in the hand-back. Cashmere was filled at first, for the plain statement of a named man that the bird is common there, as the state “Jammu and Kashmir”, the smallest area that holds the name (in the map’s set it is no part of the area India). The second reader of round 601 doubted the fill: the area also holds Jammu, which the book’s words do not cover. Not argued with: the words now stand under “named in the book, not drawn”, and the map fills nothing for them. The line under the map says that Cashmere is not drawn and gives no reason: the true one (the set has the land only together with Jammu) stands in no source that the line’s reader is given.",
+  "The map, China: the book tells of two examples seen on one small island off a peninsula of China. A land named for one small spot is not filled (the guide; the ruling on a small part beside a large land allows it too), and the line under the map says which part the book names.",
+  "The map, the ruling on birds counted apart today: the article says that the hooded crow was once held a subspecies and is a species now, but it names no land where the bird of the book would be the hooded crow. So no fill of the book’s was taken out for that.",
+  "The status: Wikidata’s alone (Least Concern, the Red List’s edition of 2021). No sentence of the article speaks of a status, so status_read is empty; the article has no part on conservation, and the second tile of that part is what it says of the bird’s predators.",
+  "Not used from Wikidata: the range map image (no source of its own, and nothing is read from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The young bird: the article says its feathers are brownish and its eyes blue, and that the two turn black and brown with age. The page takes the feathers to turn black and the eyes brown, in the order the sentence has them.",
+  "Habitat: after the cuts for length one line of the article was left for it (the places near people where the bird is found). It stands in Range, which is titled “Where it lives”; the 1873 book’s shores and park-lands are under candidates.",
+  "Length: the first draft had 63 statements and 1,438 words on the face. Before the first round it was cut to 48 statements and about 920 words; what went stands under candidates. After round 601 the page has 48 statements and 905 words. Range alone has about 320 words: the legend’s five places, the line under the legend, and the line under the map, which has to name twelve lands or regions that the sources name and the map leaves out.",
+  "The rounds: round 601 read 53 items, 48 true, five doubt, none false. Doubted were the line on the voice (it said the voice sets the bird apart from the rook best, where the article calls the voice the most distinctive feature and no more), the fun fact on the genomes (it could be read as a difference in the DNA, where the article puts the difference in what is expressed), the reason beside Algeria’s words, and the fills of Northern Ireland and of Jammu and Kashmir. The two lines and the reason were reworded, the two fills taken out. Round 602 read the eight changed items true. No line was dropped after three rewordings."
+ ]
+}

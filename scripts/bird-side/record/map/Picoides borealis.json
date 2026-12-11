@@ -1,0 +1,35 @@
+{
+ "bird": "Picoides borealis",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "nowhere more numerous than in those of the Floridas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-GA",
+   "kind": "lives",
+   "words": "Georgia",
+   "fact": "map2"
+  },
+  {
+   "area": "US-SC",
+   "kind": "lives",
+   "words": "South Carolina",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Texas to New Jersey, and inland as far as Tennessee",
+   "why": "the two ends of a stretch (“from … to …”) and a limit (“as far as”): the words tell how far the bird was found, and fill nothing",
+   "fact": "nd1"
+  },
+  {
+   "words": "From Texas to New Jersey, along the Atlantic districts. Common. In the interior to Lower Mississippi",
+   "why": "the two ends of a stretch once more, a coast that the book does not name by a land, and a limit in the interior (“to”)",
+   "fact": "nd2"
+  }
+ ]
+}

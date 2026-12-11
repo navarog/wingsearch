@@ -1,0 +1,838 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Actitis macularius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small shorebird is known by the way it moves: as it walks its tail bobs up and down, and while it looks for food it keeps nodding and teetering.",
+   "key_sha256": "bce96a6d2f30a94f1eeac21550d0489797dd074449f54ce388cb9ba2d38c54e9",
+   "note": "Grounds: 'distinctive walk in […]' and 'As they forage […]'. The line says nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 says that as often as the bird stops running, “the tail bobs up with a jerk and is drawn down again with the regularity of clock work”.",
+   "key_sha256": "9d3b4a87f31b02b3131614f044871338c3aa9d541e2d68ef671d2fd4c1cc4a86",
+   "note": "The quote matches 'As often as the Teeter-tail stops running … the tail bobs up with a jerk and is drawn down again with the regularity of clock work'. The source is Coues, Key to North American Birds, 1903, which is a book.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is, the book goes on, “as if the tail were spring-hinged, always liable to fly up”.",
+   "key_sha256": "e8ec82e80b4dcd196fb931f842e0e69eb46db3bfc2a6c63c4f0ee941cf841c8b",
+   "note": "The quote 'as if the tail were spring-hinged, always liable to fly up' stands word for word in the same sentence of the 1903 book.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it the best known bird of its tribe, under familiar names that point to its see-saw movement. It lists Teeter-tail, Tip-up and Tilt-up.",
+   "key_sha256": "03c4d23362b1f24949557a05ce62b46ef45177c9d3f4242d95323fa706002815",
+   "note": "Grounds: 'the bird itself is the best known of its tribe, under the familiar names above given … alluding to its habit of balancing … with a see-saw movement'. The book's list includes Teeter-tail, Tip-up and Tilt-up; leaving out Sand-lark and Peet-weet is no fault.",
+   "rests_on": [
+    "habits2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "heavier",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much heavier a female tends to be: about […]%",
+   "key_sha256": "4282bb7e6bd9075b96db8e2eccae85d1105195c0b12af5bd7e07b78df0513778",
+   "note": "The sentence says 'females tend to […]'. The line keeps the figure, the 'about' and the 'tend to be'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is brown above and white below, with black spots. Its legs are short and yellowish, and its orange bill ends in a dark tip.",
+   "key_sha256": "263992beb8263b86b8a2c0a253390bff5c27ef88db375725632b91fc6d37a0a1",
+   "note": "Grounds: 'Adults have short […]' and 'brown on top […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spots change over a bird’s life. They show most around the breeding season; a bird that is not breeding has no spots below.",
+   "key_sha256": "44a208c39bcafd2da1d1c42eafdc6957c429094f36bfa067785f1cb1002e807e",
+   "note": "Grounds: 'vary in degree […]' and 'Non-breeding birds … do not have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "meas1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 gives measures of the male (♂) and of the female (♀), and names no unit. Her length begins where his ends.",
+   "key_sha256": "ec413453ae9e1652c3de1501fe47c566e9de1e686f318507bc404cd277c39879",
+   "note": "The book gives ♂ 'Length 7.25–7.60' and ♀ 'Length 7.60–7.90' and names no unit, so her span begins at 7.60, where his ends.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds near fresh water. The breeding grounds it picks tend to lie close to some water, where plants give a little cover.",
+   "key_sha256": "c3f2fff62818feea846efe7166574024242f1e767598771cee0c473d0da76f79",
+   "note": "Grounds: 'breeding habitat is […]' and breeding grounds 'tend to be […]'. The line keeps the hedges.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 calls it “extremely common everywhere near water”.",
+   "key_sha256": "5094a6e09c452901b39a49d7c9c4f64cd6d32752d1d25a3684dd2850d3e213a6",
+   "note": "The quote 'extremely common everywhere near water' stands in Coues's 1903 book, p. 835.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food by sight, in water or on the ground, and picks it up. It may also catch insects on the wing.",
+   "key_sha256": "79b9c07efc85cbb5d6705b3e5120a6be1ade3abe13b2eb8c8c4d183f16840359",
+   "note": "Matches \"forage on the […]\". The hedge \"may also catch […]\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats small fish, carrion, worms, spiders, crustaceans, and snails and other molluscs.",
+   "key_sha256": "825236387a04fedb54a758bce418cf82e8ad72ab431924c42317923ba226e471",
+   "note": "Every item listed (small fish, carrion, worms, spiders, crustaceans, snails, other molluscs) stands in the ground sentence.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 20–23 days",
+   "key_sha256": "fcbc37d63583fd44ad93404f90ed4131526d6a3a646abee87929cee78a9671c5",
+   "note": "\"incubate their eggs […]\" has the same figure, span, unit and hedge \"about\", and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 calls the nest “a slight affair of dried grasses, on the ground”, often in a field or an orchard but generally near water.",
+   "key_sha256": "f26912cb20f756cfcf39d8c78a3d2c72a12f3070ca4012935b55b154637c3068",
+   "note": "The quote and \"often in field or orchard, but generally near water\" match. The source is Coues's Key, vol. 2, 1903, a book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, by the same book, are pointed, and creamy, buffy or clay-coloured, with blackish blotches.",
+   "key_sha256": "dbc290cce3270f3d5d25f6840e19b4c9d827f7c433d3f8e8f6b64cd17aebc0db",
+   "note": "\"pointed, creamy, buffy, or clay-colored, blotched with blackish\" matches. Leaving out \"and neutral tint\" is only an omission.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gives their size as “about 1.30 × 1.00 or rather less” and names no unit.",
+   "key_sha256": "1687f36f2a8d8124edb98fc43b70787e8a90c1d1a97690518f478095e372bc91",
+   "note": "\"about 1.30 × 1.00 or rather less\" is quoted exactly, and the ground gives no unit.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The male cares for the young both before they hatch and afterwards. The female leaves the sitting on the eggs to him.",
+   "key_sha256": "fcc663e98aca81b62897242f4a118f4f57b8b15f4c710a12ac0792d11632f303",
+   "note": "The ground says females \"may mate […]\". The line states this flatly of the female and drops both the \"may\" and the context of several mates.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female that finds no further mate usually helps with the sitting and with rearing the chicks.",
+   "key_sha256": "219f4f53cb95e840d5d3c09d9eedbc6c8b87ede1cc973625aa988da18860fe46",
+   "note": "Matches \"Females that fail […]\", and the \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females usually reach the breeding grounds first and set up their territories; the males come later.",
+   "key_sha256": "14a18d532d20d00a23fa6a08eba7b7999c708c7df64814b10850e53b8c68c6fe",
+   "note": "Matches \"females usually arrive […]\" and \"Males arrive at […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Finding a mate is a much harder contest for a female spotted sandpiper than for a male.",
+   "key_sha256": "9ca75d42ba3fe12920b264664137989a116cd8b15e281f0ebda0021e3be6d73f",
+   "note": "\"much more competitive […]\" carries \"a much harder contest\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one summer a female may mate with more than one male. She lays a clutch of eggs for each and leaves the sitting to him. The name for this is polyandry.",
+   "key_sha256": "c6a7031d883b3cbc3e8b889d5538b3a70a76c4305c8d5401c86bc9b4e139e034",
+   "note": "Matches \"females may mate […]\" and \"This is called polyandry\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 found the male’s courting amusing to watch: he puffs up his plumage “till he looks twice as big as usual” and faces about this way and that.",
+   "key_sha256": "0c20b39b2c008a7d2b37d57b165e102967c9b8fd52f65f2171e7a463fdb41f69",
+   "note": "Coues 1903 says \"It is amusing to see the male perform\" and \"puffing up his plumage till he looks twice as big as usual, facing about this way and that\". The quote, the year and the kind of source are right.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no bird for company: one seldom sees a flock of them. It flies low over the water on stiff wings.",
+   "key_sha256": "deb6ec8d8a3e4cbb63c5325d71c2e4ebc8a11f9515a822ae8c47349b014c611b",
+   "note": "Rests on \"not gregarious birds […]\". The flight line rests on \"stiff-winged flight […]\", which is said of the genus Actitis and so covers this bird.",
+   "rests_on": [
+    "wp:Distribution/p1/s4",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "North America is filled whole for the book’s “North America at large”, as breeding land for its “breeding throughout the country”. The South of the United States is marked as winter land for the book’s “Southern States”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d0727c41363e1030cc35576fa498fee95aba2b934fdaaf22ca1317a9fdad1edd",
+   "note": "The line describes the legend and the \"Named in the book, not drawn\" list correctly. But the book says \"breeding throughout the country\", and it is unclear whether \"the country\" means all of North America, so filling North America whole as breeding land can read as more than the book carries.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding country is most of the United States and of Canada. Migrating, it goes to South America, the Caribbean and the south of the United States.",
+   "key_sha256": "43dbc777c897351c95a1263caf6b820b16cbff22f403cc3325352bd71460e34a",
+   "note": "Matches \"near fresh water […]\" and \"migrate to the […]\". Leaving out \"near fresh water\" is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A stray bird reaches western Europe only very rarely.",
+   "key_sha256": "10a6291bbc6c5184f8726a32e5768c8aa22275bc72dcdd5c097bc89a49dc9fdd",
+   "note": "Matches \"are very rare […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 has it winter “in the Southern States and beyond to Brazil”, and calls it “casual in Europe”.",
+   "key_sha256": "cf18b85a06318c5a3d086570d48574530ce9d694edd563820eedfde1e7bbd7ab",
+   "note": "Coues 1903 says \"winters in the Southern States and beyond to Brazil; casual in Europe\". The quotes and the year are right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their numbers have fallen somewhat, and the fall is not expected to slow down or stop.",
+   "key_sha256": "6dbe99f475e786ae28059a64d614c626ae8e832268bba7954f0992a264d06c9f",
+   "note": "Matches \"there has been […]\" and \"the decrease ... is not projected […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wildfires, which are on the rise, destroy the places where they live; that makes it harder to breed and to raise young. Slowly rising temperatures are a problem for the newly hatched.",
+   "key_sha256": "cbb4583ae5daa3a261bcafa8bc05bea14d349c15e8d1face1eb181bcbca909f8",
+   "note": "Matches \"destruction of their […]\" and \"the gradual increase […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main predators include birds of prey, gulls and mice. Most of them go after the chicks and the eggs.",
+   "key_sha256": "e2a65b06a0e835f3c8f94b3198e067a2e9c47237df9e864631b7c85041da28f5",
+   "note": "Matches \"main predators ... include raptors, mustelids […]\" and \"Most of these […]\". Leaving out mustelids is allowed, since \"include\" is kept.",
+   "rests_on": [
+    "wp:Predators/p1/s1",
+    "wp:Predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spots may be a sign of health. Females with more spots were generally healthier than females with fewer; for males nobody has worked it out yet.",
+   "key_sha256": "7066e1c4fede9505d5beaab5d0ee9c5e6eb60487ca727dfdba14e7de1f2267bb",
+   "note": "Matches \"may be suggested […]\" and \"The condition of males ... is yet to […]\"; the hedges \"may\" and \"generally\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 says that this bird’s eggs and the “Kildeer’s” were “the ones oftenest found in amateur cabinets, doing duty for those of most small waders”.",
+   "key_sha256": "b400f7dc11bd96d886e603f3e5ddab191a18412b206eb534c464d87961aa7ea7",
+   "note": "The quotation is word for word from Coues, Key to North American Birds, vol. 2, 1903, p. 835: \"These and Kildeer’s eggs are the ones oftenest found in amateur cabinets, doing duty for those of most small waders\". The kind of source and the year are right.",
+   "rests_on": [
+    "habits2",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since one female may have two mates or more, spotted sandpipers tend to have more young than other kinds of sandpiper.",
+   "key_sha256": "bc572a0afb474ef9335e0ad1d8860d37655ebe05531d590fae774049e1cca0c1",
+   "note": "Rests on \"females may mate […]\" and \"Due to their […]\". The \"may\" and \"tend to\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Macularius is Latin and means “spotted”. Actitis is made from aktites, an Ancient Greek word for “coast-dweller”.",
+   "key_sha256": "61010cf63581146940d07dcbec5b5c6c1abcc86d88cae91d8b85ea699d22e060",
+   "note": "Matches \"The genus name […]'\" and \"macularius is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus has just two birds: this one and the common sandpiper, which is its sister species. A stray of one may settle among breeders of the other and breed with them.",
+   "key_sha256": "314b1932c584fa586fd03bfe452f71e95379ed06013d3ab99c7dc21bd7fe719c",
+   "note": "\"Together with its […]\" carries \"just two birds\". \"stray birds may […]\" carries the second sentence, with the \"may\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 gives it more names: Sand-lark and Peet-weet.",
+   "key_sha256": "b159d74bf6baff527995712c683fe0d2f855749004cd99a029153b5defaa540a",
+   "note": "Coues 1903, p. 835 lists \"Spotted Sandpiper. Sand-lark. Peet-weet. Teeter-tail. Tip-up. Tilt-up.\" Naming only two of these is an omission, not a fault.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Spotted sandpiper”, the revision of 19 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. One sentence says by how much females tend to be heavier than males, which the page shows. Coues, 1903, vol. 2, pp. 835–836: none. Wikidata, item Q389691, as it stood on 15 October 2026: no mass.",
+   "key_sha256": "8339e46582992e884f00b58fccaeaeb849052c13e04d3deb885d0c8cacf72eea",
+   "note": "The weight stands only in the list under Description (\"Weight: 1.2-1.8 oz (34-50 g)\"), and Description/p2/s4 gives \"females tend to […]\". The Coues passages give no weight, and Wikidata has no P2067 statement."
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Spotted sandpiper”, the revision of 19 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 835: “extent 13.00–13.50” for the male and “extent 13.50–14.00” for the female, figures without a unit, which the page shows in the book’s own words. Wikidata, item Q389691, as it stood on 15 October 2026: one wingspan, whose only source is a work that this site links and never copies; it is not shown.",
+   "key_sha256": "ac3d3fb14cd930708ff790546e16b0fd0d610f556977aed23c5023a86a44f992",
+   "note": "The wingspan stands only in the Description list (\"Wingspan: 14.6-15.8 in (37–40 cm)\"). Coues [size2] gives \"extent 13.00–13.50\" (male) and \"13.50–14.00\" (female) with no unit. Wikidata P2050 gives 38.5, sourced to Handbook of the Birds of the World."
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "d8c2eaf29860969d82f4a85ab8fb349590012b87ffcb4551b65196fc0b176706",
+   "note": "\"insects\", \"flies\" and \"caterpillars\" all stand in Food_and_feeding/p1/s3. The picture under \"insects\" is a beetle, judged a stand-in, and beetles are among the insects that sentence names.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and beyond to Brazil”, and the map does not draw it: the far end of the winter range (“beyond to”), not a place of its own.",
+   "key_sha256": "24166b809aff3032b152daef8973fc1934e36e0e83bc1248b1c094c6a1373fc4",
+   "note": "Coues says \"winters in the Southern States and beyond to Brazil\". Brazil is named as the far limit of the winter range (\"beyond to\"), so the note's account of why the map leaves it undrawn matches the book's words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casual in Europe”, and the map does not draw it: named with “casual”, a straggler’s word; a land where the book has the bird only as a straggler is not filled.",
+   "key_sha256": "aa6da69fdcbbedfe843fad7cfb249c25930b05d6a4578c21fa86b8f3bee91e44",
+   "note": "The book says \"casual in Europe\", a straggler's word. The map's own summary lists it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1903, but for South America and the Caribbean, which a sentence of Wikipedia’s adds. North America is painted whole as breeding land; the first line below names most of the United States and of Canada. The South of the United States shows the winter colour alone, though the book has the bird “breeding throughout the country”. Not filled: Europe, where the book calls the bird “casual” and the lines below have a stray only very rarely; and Brazil by itself, the far end of the book’s winter range.",
+   "key_sha256": "54440762c52035d8c81195d99f3f427c8b0b71a967ab72469d5dceb1338ebd55",
+   "note": "Most of the note matches the grounds: South America and the Caribbean come from Wikipedia, and North America is under Breeds. But nothing given shows that the South of the United States has \"the winter colour alone\" when it lies inside the whole North America filled as breeding land, so that claim about the picture is not carried.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "range2",
+    "range2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Breeds”, for these words of the book: “North America at large”. The legend’s word rests on: “breeding throughout the country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ad8fecf7459b003d5d08601b9acfb5a3a852a57d9de472066c0be14b6f926988",
+   "note": "\"North America at large\" names the area, and \"breeding throughout the country\" carries Breeds if \"the country\" means that land. It may instead mean the United States, which would leave the Caribbean islands, Central America and Greenland in the whole fill without the breeding word.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in the Southern States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7cdce872dd56d49d61be588bc67c66bb8a98e62b3f85a9c7f532547c036b522c",
+   "note": "\"winters in the Southern States\" names the South of the United States and says the bird spends the winter there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d1742e0461fad27a0274c870ad2dd6446303ff5222947da62b6bc4a7b12a1a2e",
+   "note": "\"They migrate to […]\" names the Caribbean as where the bird goes outside the breeding season, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0b101b76f84cff5acd5b448cf710bf958b15f4fbf61c6b182bb80821480702d1",
+   "note": "The same sentence names South America as a migration destination with no hedge, which carries the winter fill.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6075ce5785dc795e2dd5f146d6192d3e43b394e0beeda82e597b84ebfbb13e0f",
+   "note": "The sentence says the status \"is currently […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bobbing tail",
+   "key_sha256": "3173753e9e456810a3bbf34b3c6d0d3a0f78ef47448e6a78ab141d4f52fec353",
+   "note": "\"their tails bob […]\" and the book's \"the tail bobs up with a jerk\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Food_and_feeding/p1/s4",
+    "habits4",
+    "habits4",
+    "habits2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f50cc42dfc71d82e1db4767ad09d3bddc446abc72c8c5772646363d41ae346a3",
+   "note": "Under the title stand the weight difference and the book's measures (size), and the brown-and-white plumage, spots, legs and bill (look).",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1db10e704bc7638b0ab846994affca6584ad8ae52482c0382f5c5eb35255eead",
+   "note": "The figure is \"eggs normally 4, exceptionally 2, 3, or 5\", said of the nest, which is the eggs of a clutch.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "5a7871eafee1761659efc2bd84996c96dcc45fcdf2be6bbf3cdd5842d4b6a811",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, and it says \"eggs normally 4, exceptionally 2, 3, or 5\". This matches the figure, and the source is rightly named as a 1903 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground.\" The label only introduces that value and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "care1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The males care for the young both before they hatch and afterwards. They sit on the eggs.",
+   "key_sha256": "f28d2cba273c9d7443a1490841d047cc66454dd12c55b152fbc5dc883fd0fee6",
+   "note": "'Male spotted sandpipers […]' carries the first sentence. 'They will incubate […]' follows that sentence of the males and carries 'They sit on the eggs'; the line drops the '20–23 days', which it may.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole for the book’s “North America at large”. The South of the United States is marked as winter land for the book’s “Southern States”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "ad55437215701e1707ec9a1a59d8d5e802aac6f5ac2ebf1b60967de3b7056225",
+   "note": "The legend fills North America for 'North America at large' and marks South (United States of America) as winter land for 'winters in the Southern States'. The map's account lists the book's words that are not drawn ('breeding throughout the country; and beyond to Brazil; casual in Europe').",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “breeding throughout the country”, and the map does not draw it: “the country” is no name of a land: the words can be read of North America or of a part of it, so no land is marked as breeding land for them.",
+   "key_sha256": "576e944a2ea51780228cd4463f3ee99c1f27fc1b0f3b35ec1ecda125e935d6fa",
+   "note": "The book says 'breeding throughout the country' without naming the country. Reading it of North America or of a part of it is fair, and the map draws no breeding land for it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America and the South of the United States are filled from a book of 1903; South America and the Caribbean for a sentence of Wikipedia’s. No land is marked “Breeds”: the book’s “breeding throughout the country” names no land, and the first line below has the bird breed in most of the United States and of Canada. Not filled: Europe, where the book calls the bird “casual” and the lines below have a stray only very rarely; and Brazil by itself, the far end of the book’s winter range.",
+   "key_sha256": "51f4e55b163bc5b49530a13e76ca00856024eaae0e4eaef689099a4edc6f4ccf",
+   "note": "Each part has its ground. The 1903 book gives 'North America at large' and 'winters in the Southern States'. Wikipedia gives 'the Caribbean, and […]'. Europe is 'casual' in the book and 'very rare vagrants […]' in Wikipedia. 'Beyond to Brazil' is the far limit of the book's winter range, so not filling Brazil by itself is right.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d8eee7b8508cc3874428e72410d2c4dbf74ec45f5fda4831fd39d998475be7b6",
+   "note": "The book's 'North America at large, extremely common everywhere' names the area and says the bird is found there, so 'Lives' fits. The book likely means mainly the United States and Canada, so it may mean only part of the area (e.g. not Greenland or the Caribbean); under the rule that is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "meas1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "A book of 1903 gives the length of the male (♂) as “7.25–7.60” and of the female (♀) as “7.60–7.90”. It names no unit.",
+   "key_sha256": "df80551267b918c28e12280e223adb6d7dc13a3cff3596bb1f5c0d4c7e6e4643",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, p. 835 gives \"♂: Length 7.25–7.60\" and \"♀: Length 7.60–7.90\". No unit stands with the figures, so \"It names no unit\" holds.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "604",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Spotted sandpiper”, the revision of 19 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 835: “extent 13.00–13.50” for the male (♂) and “extent 13.50–14.00” for the female (♀), figures without a unit; no source in hand says what “extent” measures, so the page does not show them as a wingspan. Wikidata, item Q389691, as it stood on 15 October 2026: one wingspan, whose only source is a work that this site links and never copies; it is not shown.",
+   "key_sha256": "bd15ef8ea2b502eb18e54e3fdb0fd2c39d1baede2b8d088a348547807ffdf44b",
+   "note": "The article has a wingspan only in the list under Description (\"Wingspan: 14.6-15.8 in (37–40 cm)\") and in no sentence. Coues gives \"extent\" figures without a unit, and Wikidata's one wingspan (38.5) cites Handbook of the Birds of the World. The site's policy of linking and not copying that work cannot be checked from the grounds."
+  },
+  {
+   "bird": "Actitis macularius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fcaa1628b1394672938cdd9024ccf98d87b98f9a29c199ce483e5aa05fe60b17",
+   "note": "Everything under the title is about size or look: the 20–25% weight difference, the 1903 lengths, the colours of body, legs and bill, and the spots. The title claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "size2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "bird": "Platalea ajaja",
+ "slug": "roseate-spoonbill",
+ "name": "Roseate Spoonbill",
+ "sources": {
+  "wikipedia": "Roseate_spoonbill",
+  "wikidata": "Q389664"
+ },
+ "why": [
+  "The lead is the colour: the article’s opening says that the pink comes with the bird’s food and names the pigment, and the book of 1888–89 names the shades of pink and carmine. The spoon of a bill, which the English name speaks of, stands beside it.",
+  "The article gives the length, the spread of the wings, the weight and the culmen in sentences, so Size and look has figures and one ruler; the book’s measures stand in the book’s own words. The book’s account is short, and each kept passage is used. The map is the book’s two continents; no place is added from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Pink from its food",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This wading bird is pink, and it gets the colour from what it eats. The pink is canthaxanthin, a pigment of the kind called carotenoids.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The American flamingo gets its pink the same way.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The pink can be anything from pale to bright magenta. That depends on the bird’s age, on the place, and on whether it is breeding.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its bill is shaped like a spoon, and with it the bird sifts through mud with ease.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "In a book of 1888–89 the pink is “pale rose-pink”, and the tail-coverts and the lesser wing-coverts are “intense carmine”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "71–86",
+        "unit": "cm",
+        "as": "71–86 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "120–133",
+        "unit": "cm",
+        "as": "120–133 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.2–1.8",
+        "unit": "kg",
+        "as": "1.2–1.8 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill (the culmen)",
+        "other": true,
+        "stat": {
+         "id": "culmen",
+         "fig": "14.5–18",
+         "unit": "cm",
+         "as": "14.5–18 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a bare head, greenish except when it breeds. Its neck, back and breast are white, the rest is deep pink, and the bill is grey. Male and female do not differ in any significant way.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "When it breeds, the head turns golden buff and the middle of the breast carries a pink tuft of feathers.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lookb",
+      "say": "A book of 1888–89 gives it a yellowish grey bill, pale pink feet and an orange-buff tail, and these measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 30·0 inches",
+      "to": "tail 5·0"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It looks for its food in shallow water, which may be fresh or lie by the coast.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Florida Bay the count of nests goes up and down with how much fresh water there is and how deep the sea water stands, while wetland is turning into open sea.",
+      "on": [
+       "wp:Distribution/p4/s1",
+       "wp:Distribution/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p2/s1",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior/p2/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans” and a beetle for “insects”. All four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats crustaceans, mollusks, frogs and newts, insects of the water and bits of plants. It also takes very small fish, minnows for example, which larger wading birds pass over.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Researchers in Brazil found seeds, mollusks, crustaceans, insects and fish in its diet there, all of it gathered in fresh water.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "To feed, it walks steadily through shallow water and sweeps its bill to the left and to the right. It often does so in a group.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "A book of 1888–89 tells of small flocks that feed near together, wading up to their knees and “sweeping their long flat beaks from side to side”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds its nest in a shrub or a tree, often a mangrove.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "Its eggs have brown markings on a whitish ground.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestb",
+      "say": "The writer of a book of 1888–89 was told that the bird breeds in the marshes of the pampas, but was never able to find a nest.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird has a white head with feathers on it, and its pink is paler.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "pred1",
+      "say": "Raccoons, bald eagles, turkey vultures and invasive fire ants sometimes kill the young in the nest.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a social bird. Apart from the way it looks for food, little is known of how it behaves.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A usual flock, in a book of 1888–89",
+       "stat": {
+        "id": "flock",
+        "word": "food1",
+        "from": "from half a dozen to twenty individuals",
+        "to": "from half a dozen to twenty individuals"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In flight a spoonbill holds its neck stretched out, which herons do not. It flaps in groups of stiff, shallow beats, with glides in between.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-north-america",
+       "con-south-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "North and South America",
+       "to": "North and South America"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "is found in both Americas",
+       "to": "is found in both Americas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "ranges south to the Straits of Magellan",
+       "to": "ranges south to the Straits of Magellan"
+      },
+      "why": "a limit (“south to”), and the limit is a strait: the book says how far south the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "in Patagonia it is, I think, rare",
+       "to": "on the Rio Negro I did not meet with it"
+      },
+      "why": "the map marks no place named Patagonia by itself, and the Rio Negro is a river; the book thinks the bird rare there, which is not missing"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "On the pampas it is abundant",
+       "to": "On the pampas it is abundant"
+      },
+      "why": "plains, which the map does not mark by themselves"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Both continents are filled whole for the book’s line “North and South America”; its account says that the bird “is found in both Americas”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range3",
+     "range1",
+     "nest1"
+    ]
+   },
+   "map_note": {
+    "text": "Both continents are filled whole from a book of 1888–89, for its line “North and South America”. That paints more than the lines below tell: in South America they place the bird for the most part on the eastern side of the Andes, and elsewhere they speak of regions by the coast. Wisconsin, where a fun fact of this page tells of a single sighting after 178 years without a record, is not set apart from the fill. The book’s Straits of Magellan, Patagonia, Rio Negro and pampas are a strait, a region where it thinks the bird rare, a river and plains: the map marks no such place by itself.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rngb",
+     "rngb2",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "As a rule it lives in South America, for the most part on the eastern side of the Andes, and also in regions by the coast: in Mexico, in Central America, in the Caribbean and along the United States’ Gulf Coast.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "On the Atlantic side it is found from the middle of Florida’s coast northward, at least as far as Myrtle Beach in South Carolina.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Florida, Texas and the south-west of Louisiana are the parts of the United States where it is locally common.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It is a resident that breeds in North America as well as South America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngb",
+      "say": "A book of 1888–89 says it is found in both Americas and ranges south to the Straits of Magellan.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rngb2",
+      "say": "The writer thinks it rare in Patagonia, having met with none on the Rio Negro, but calls it abundant on the pampas.",
+      "on": [
+       "range1",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People hunted it for its plumes in the 1700s and the 1800s, and that almost wiped the species out.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s1",
+       "wp:Distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "After decades of work to protect it, and with the climate changing, its range has grown a great deal in the twenty-first century.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "A banded bird found in 2022 was 18 years old: the oldest wild spoonbill known.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Egrets often trail a spoonbill that is looking for food. The spoonbill stirs up the bottom, and prey becomes easier for the egret to get.",
+      "on": [
+       "wp:Behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1888–89 tells of a spoonbill kept as a pet on an “estancia” for seven years. It was very docile and spent the day roaming the grounds with the poultry.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "At meal-time, the book says, it always came to the dining-room, stood at one end of the table and caught in its beak any morsel thrown to it.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In July 2023 a spoonbill was sighted in Wisconsin. Until then the state’s last known record was a dead bird of 1845, 178 years before.",
+      "on": [
+       "wp:Distribution/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He gave it the scientific name it still has, Platalea ajaja.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Latin, Platalea means “broad”: the name points to the bill’s striking shape. Ajaja goes back to what the Tupi language called the bird, as Georg Marcgrave, a German naturalist, reported it.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The bird is sometimes given a genus of its own, Ajaia.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A book of 1888–89 heads its account “Ajaja rosea”, and in English “Roseate Spoonbill”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its nearest relative is the yellow-billed spoonbill, and the other way round: so found a 2010 study of the spoonbills’ DNA.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A second carotenoid, astaxanthin, can also lie in the feathers of body and wing.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "a second hard word beside canthaxanthin; the lead keeps to the one pigment the opening names"
+  },
+  {
+   "say": "The article also gives the wing at 32.3–37.5 cm and the tarsus at 9.7–12.4 cm.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a first build drew them on the ruler; the page ran long, and “tarsus” is a word no ground in hand explains"
+  },
+  {
+   "say": "A bill may be yellowish or pinkish.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence follows the one on young birds and does not say whose bill it means"
+  },
+  {
+   "say": "In the breeding season the spoonbill and the great egret keep out of each other’s way: the one specialises in its habitat, the other is flexible in how it forages.",
+   "on": [
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "hard to say plainly, and the sentence does not make clear which habitat it means"
+  },
+  {
+   "say": "For its food it has to compete with other birds of fresh water, such as American white pelicans, tricolored herons and two kinds of egret.",
+   "on": [
+    "wp:Behavior/p2/s4"
+   ],
+   "why": "the page ran long; egrets come in the first fun fact"
+  },
+  {
+   "say": "The state of Georgia had its first record of breeding spoonbills in 2011.",
+   "on": [
+    "wp:Distribution/p2/s3"
+   ],
+   "why": "the page ran long; the line on the growing range stands without its example"
+  },
+  {
+   "say": "In South Carolina it has become much more present since the 1970s; Michigan has had one sighting.",
+   "on": [
+    "wp:Distribution/p2/s4"
+   ],
+   "why": "the page ran long; of the far sightings the fun fact keeps Wisconsin’s, which has the years"
+  },
+  {
+   "say": "Summer 2021 brought reports of sightings far from where the bird usually lives: New Hampshire, upstate New York and Washington, D.C.",
+   "on": [
+    "wp:Distribution/p3/s1"
+   ],
+   "why": "sightings, not homes; the fun fact on Wisconsin tells the same kind of thing, and the line under the map would have had three more lands to speak of"
+  },
+  {
+   "say": "A large flock seen in a park of Fairfax County, Virginia, drew many onlookers; New Jersey sees the bird more and more often.",
+   "on": [
+    "wp:Distribution/p3/s2",
+    "wp:Distribution/p3/s3"
+   ],
+   "why": "neither sentence gives a year; the page ran long"
+  },
+  {
+   "say": "In Florida the birds now choose nesting places further north and further inland; between 2006 and 2020 the places changed sharply.",
+   "on": [
+    "wp:Distribution/p4/s3"
+   ],
+   "why": "the page ran long; Habitat keeps the line on the nests of Florida Bay"
+  },
+  {
+   "say": "In Florida Bay the spoonbill counts as an indicator species.",
+   "on": [
+    "wp:Distribution/p4/s1"
+   ],
+   "why": "no ground in hand explains the term; the line on the nests of the bay says what the birds show"
+  },
+  {
+   "say": "In Florida, invasive snakes may eat spoonbills at some stage of the snakes’ growth; Burmese pythons, boa constrictors and green anacondas are among them.",
+   "on": [
+    "wp:Conservation_and_threats/p2/s1"
+   ],
+   "why": "a list of nine snakes under a “may”, of one state; the page ran long"
+  },
+  {
+   "say": "The article says that the bird is not counted as threatened now.",
+   "on": [
+    "wp:Conservation_and_threats/p1/s2"
+   ],
+   "why": "the status tile says as much in Wikidata’s word; the sentence is named among the status sentences"
+  },
+  {
+   "say": "Nothing is on record about what preys on grown birds.",
+   "on": [
+    "wp:Conservation_and_threats/p1/s3"
+   ],
+   "why": "a gap in what is known, not a fact about the bird"
+  },
+  {
+   "say": "Linnaeus gave South America as the place his bird came from; today that is narrowed to Brazil.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs the idea of a type locality explained; not for a child of ten"
+  },
+  {
+   "say": "Linnaeus drew largely on the “Aiaia” that Marcgrave had described and pictured more than a century before, in the book Historia Naturalis Brasiliae.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names tells Marcgrave’s part in the name ajaja"
+  },
+  {
+   "say": "Scientists divide it into no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs “subspecies” explained; the page ran long"
+  },
+  {
+   "say": "The study of 2010 found two ways of naming equally sound: all six spoonbills in Platalea, or this bird and the yellow-billed in genera of their own; the six are so alike in build that keeping a single genus was the more sensible course.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "a question of naming for grown-ups; Its names keeps the nearest relative and the genus Ajaia"
+  },
+  {
+   "say": "A book of 1888–89 adds a tuft of twisted plumes on the neck, light carmine, and sides of the breast of a pale creamy buff.",
+   "on": [
+    "size1"
+   ],
+   "why": "the page ran long; the lead and Size and look give the book’s main colours"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 71–86 cm; the book of 1888–89 gives “whole length 30·0 inches”, shown in the book’s own words. The packet gives the book’s measures as a quotation and not as numbers, so nothing is turned into centimetres; the book’s “wing 15·0” and “tail 5·0” carry no unit of their own.",
+  "The culmen: the article gives it as one of three measures and says after them that the legs, the bill and the neck look long. The ruler’s row names it as the bill, with the article’s word in brackets; no ground in hand says what a culmen is. The other two measures (wing, tarsus) are among the candidates.",
+  "The bill’s colour: the article calls the grown bird’s bill grey, the book yellowish grey. A sentence in the article’s part on breeding calls a bill yellowish or pinkish and does not say whose; it is not shown.",
+  "The head: the article has it bare and greenish, golden buff in the breeding season; the book has it bare and greenish, with orange round the eye. The page tells the article’s. A first wording gave the greenish head without the breeding season’s exception; a second reader doubted it, and the line now says “greenish except when it breeds”.",
+  "The sentence on plume hunting stands twice in the article, in two parts; the line cites both places.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the bird is not counted as threatened today, with no category and no year; that sentence is named in status_read and not shown as a line.",
+  "The book speaks as “I”; its passages name no writer, and the page says “the writer”. “Estancia” is the book’s word and stands in quotation marks, unexplained.",
+  "The task’s note for this bird speaks of a doubt of the book’s, whether the spoonbill of the pampas is the same bird as that of warmer lands. None of the six kept passages holds it, so the page does not tell it.",
+  "The book’s older name: the heading’s “Ajaja rosea” is told as the book’s heading and not explained. The article says only that the bird is sometimes given a genus of its own, spelt Ajaia.",
+  "The map, the continents: the book’s line of range names North and South America, and its account says that the bird is found in both Americas; both continents are filled as “Lives” (rule of names: a continent is filled where the book names the continent). The ruling of 7 Dec 2026 on a far land that only an old book names was held against the fill: the article’s second sentence names both continents for the bird, so neither is such a land.",
+  "The map paints more than the article tells: all of North America has the colour, where the article speaks of coasts in its south and of sightings farther north; all of South America, where the article says mostly on the eastern side of the Andes. The line under the map says so. Of the lands of the north it names Wisconsin alone, which the page itself names: its reader is not shown what the set’s continent holds.",
+  "The map, Patagonia: the book thinks the bird rare there. By the ruled row on a land that a book calls rare (rare is not a straggler) nothing is taken out of the filled continent for it. The map’s set has no area of that name, so the words stand under “About this map”, with the Rio Negro of the same clause, a river on which the writer met no bird.",
+  "The map, the Straits of Magellan and the pampas: the first is a limit after “south to”, and a strait; the second are plains. Neither is an area of the set; both stand under “About this map”.",
+  "The map, places from the article: none is added. Texas, Florida and Louisiana, where the article calls the bird locally common, lie inside the book’s fill and would carry the same word of the legend; the generator refuses a place that names a fill again. Georgia (a first breeding record in 2011) and Florida (nests) could have been marked “Breeds”; they are not, so that the map does not seem to say that the bird breeds in two states only, when the article has it breeding on both continents. That sentence of the article could turn both continents into “All year”, but a sentence does not paint over the whole of a book’s fill.",
+  "The map, the sightings: Wisconsin and Michigan (one sighting each), New Hampshire, the north of the state of New York and the city of Washington (sightings reported far outside the usual range), New Jersey and Virginia are named by the article with a hedge or for one event. By the rule of names such a land is not filled for a sentence, and none is marked. All lie inside the continent that the book fills and are not taken out: “not here” needs a sentence that says the bird is missing, and a second reader of an earlier page would not take a stray bird’s land for that. The page names Wisconsin alone, in a fun fact; the line under the map says that it is not set apart.",
+  "The food pictures: “insects” under a beetle and “seeds” under grain are pairs a reader has held. “Crustaceans” under a shrimp and “frogs” under a frog are new pairs for this page and wait for a reader of pictures. Fish and mollusks have no picture in the build and are said in the lines.",
+  "The card prints a wingspan of 127 cm, which lies inside the article’s 120–133 cm; only the article’s is shown.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 58 statements and about 1,200 words on the face, above the guides’ aim for the words; the map with its legend, its two lines and the lines of the range takes a large share. A first build had 69 statements; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_and_threats/p1/s2",
+   "why": "says the bird is not counted as threatened, which agrees with Wikidata’s Least Concern; it names no category and no year"
+  }
+ ]
+}

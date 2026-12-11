@@ -1,0 +1,25 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The ligature Æ stands in the print as in the words.",
+   "words": "363. CHAMÆPELIA TALPACOTI (Temm.). (TALPACOTI DOVE.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'rec-' / 'trices' is divided at a line end. A small raised speck stands between 'head' and 'plumbeous'; it looks like a spot on the paper, not a point of the type. The three decimal points are raised points.",
+   "words": "Description.—Above deep reddish vinaceous; head plumbeous; wings black; coverts and outer secondaries like the back, but the latter spotted with elongated black bands on the outer webs; tail black, tipped with vinaceous; middle rectrices like the back: beneath similar, but not so dark, and whitish on the throat; bill black; feet yellow: whole length 6·5 inches, wing 3·5, tail 2·5."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 6·5, as in the words.",
+   "words": "length 6·5 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before the words.",
+   "words": "Brazil, Paraguay, and Northern Argentina."
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "331. AJAJA ROSEA, Reichenb. (ROSEATE SPOONBILL.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 30·0, 15·0 and 5·0, as in the words; a full stop follows 5·0.",
+   "words": "Description.—Head bare; neck, back, and breast white; tail orange-buff, with the shafts deep pink and inner webs stained with pink; rest of plumage pale rose-pink; lesser wing-coverts and upper and lower tail-coverts intense carmine; neck with a tuft of twisted plumes, light carmine; sides of breast pale creamy buff; bill yellowish grey; head greenish, space round the eye and gular sac orange; feet pale pink: whole length 30·0 inches, wing 15·0, tail 5·0."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The t of the last 'it' is a damaged sort but reads as t.",
+   "words": "The Roseate Spoonbill is found in both Americas and ranges south to the Straits of Magellan, but in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "On the pampas it is abundant, and I have been told that it breeds in the marshes there, but I have never been able to find a nest."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It is usually seen in small flocks of from half a dozen to twenty individuals, which all feed near together, wading up to"
+  },
+  "food1-2": {
+   "same": true,
+   "note": "The last letter of the second 'side' in 'from side to side' is a broken sort: its left part is wanting, so that it looks like a reversed c with a bar; taken as e, but not fully certain. The t of 'to' has a weak cross-stroke and looks near to l; taken as t.",
+   "words": "their knees and sweeping their long flat beaks from side to side as they advance."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "North and South America."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "An English acquaintance of mine kept one of these birds as a pet on his estancia for seven years. It was very docile, and would spend the day roaming about the grounds, associating with the poultry, but invariably presented itself in the dining-room at meal-time, where it would take its station at one end of the table, and dexterously catch in its beak any morsel thrown to it."
+  }
+ }
+}

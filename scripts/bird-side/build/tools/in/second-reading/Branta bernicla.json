@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines read BERNICLA BRENTA. / Brent Goose. / Anas bernicla, Linn. Faun. Suec., p. 40.",
+   "words": "BERNICLA BRENTA. Brent Goose. Anas bernicla, Linn. Faun. Suec., p. 40."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "To see this species in a state of nature, the ornithologist must go down, during November and the three following months, to the embouchure of the Thames, visit the inland waters of Southampton, the low salt marshes of the coasts of Sussex, Suffolk, and Norfolk, or any locality of a similar character in other parts of England, in Scotland, and in Ireland."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print goes on after 'breeding-home' with a long dash; it lies after the last word given and was not compared. 'egg-collectors' and 'breeding-home' are hyphened within the line, as given.",
+   "words": "Companies of forty, fifty, or sixty individuals will there attract his attention as they wing their way from one part of the flat shallow estuary to another; or he may have an opportunity of seeing flights of hundreds or, speaking within bounds, of thousands; yet the London excursionist to Herne Bay, Margate, or Ramsgate will never see one, for the simple reason that, at the period of the year when those places are resorted to, the bird is far away, performing the duties of incubation in countries so distant that, with few exceptions, the hardiest of our mariners and the most enthusiastic of egg-collectors have failed to reach its breeding-home"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In the eastern parts of America it is as numerous in winter as in our islands, and equally scarce at other times, but, according to Dr. Baird, of Washington, has not yet been found on the Pacific side of that continent."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Faroe' is printed without any mark over the o, as given.",
+   "words": "During the summer months, the Brent Goose is to be met with at the Faroe Islands, and in Iceland, where, according to Faber, it arrives about the middle of April, but seems to be rare, as it is only met with occasionally here and there throughout the island."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Hudson’s' has a curly apostrophe in the print, as given.",
+   "words": "Dr. Richardson states that it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea, but is rarely seen in the interior."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Captain James C. Ross says that it did not remain near Felix Harbour, Boothia, to breed, but went still further north, and that it is to be met with in summer in the highest northern latitudes that have been visited."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print goes on after 'Islands' with ', in lat. 74° 75′.'; these lie after the last word given and were not compared.",
+   "words": "It was found breeding on Parry’s Islands"
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'lat. 80° 48′ N.,' reads with degree sign and a single slanting minute mark, as given. A thin upright hair-line stands close after the d of 'land' (before 'ever'); it looks like a scratch or a mark of the scan, not a letter or a point, but it cannot be told for certain.",
+   "words": "In Parry’s Expedition, on the 16th of June, a nest with two eggs was brought on board from Ross Islet, lat. 80° 48′ N., perhaps the most northern land ever visited by man."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'Spitsbergen' is spelt with ts, as given. The print goes on after 'east side' with a comma and more words, not compared.",
+   "words": "Mr. Newton informs us that it is numerous all round Spitsbergen, except perhaps on the east side"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "That the bird is confined to the northern regions there can be no doubt; and it would seem that the Mediterranean is the limit of its occurrence in a southern direction, since Loche states that it only occasionally appears in Algeria."
+  },
+  "food8-1": {
+   "same": true,
+   "note": "Colon after 'circumstances' as given; the three plant names are in italics. The print goes on after 'Ulva lactuca' with a semicolon and more words, not compared.",
+   "words": "It would seem that the food of this bird varies according to circumstances: thus on the coast of Northumberland it appears to feed on Ulva latissima, in Ireland and Scotland on Zostera marina, in Hudson’s Bay on Ulva lactuca"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The average weight of the two birds was three pounds and a quarter."
+  },
+  "food21-1": {
+   "same": true,
+   "words": "I cannot close this memoir of the Brent Goose without recording my obligations to the Earl of Enniskillen for his kindness in sending me a fine pair of these birds from Ireland, for the furtherance of this work, and that I might have an opportunity of testing the quality of their flesh as a viand, which I found juicy and excellent."
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Luscinia megarhynchos",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf157",
+   "kind": "alt",
+   "text": "An old engraving in black lines of a small bird perched on a thorny stem, seen from the side and facing left. It has a thin bill, a dark eye, a pale throat and belly and a long tail; leaves and a drooping sprig are drawn lightly behind it.",
+   "agrees": true,
+   "remark": "The figure is an uncoloured line engraving of one small bird in side view, facing left, gripping a slanting stem with large curved thorns; it has a thin pointed bill, a dark eye, a pale throat and underparts and a fairly long tail, and lightly drawn toothed leaves and a drooping sprig of buds stand behind it. Nothing the line says is absent from the picture. It leaves out that the head, back, wings and tail are evenly shaded darker and quite plain, with no streaks or spots, that a thin pale ring surrounds the eye, that both feet clasp the stem with the tail slanting down to the lower right, and that faint grasses are sketched below the tail.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-08",
+   "round": "604"
+  },
+  {
+   "figure": "saunders1899-leaf157",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 39, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head TURDINAE (printed with the AE ligature) and the page number 39, and the figure sits in the upper part of the page, directly under that head and above the heading THE NIGHTINGALE. I searched all four enlarged quarters and found no name, initials, monogram or title on the figure; the only stray marks, a few faint strokes at the left edge beside the breast, are sketchy foliage lines and not letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-08",
+   "round": "604"
+  }
+ ]
+}

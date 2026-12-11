@@ -1,0 +1,1948 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anhinga anhinga",
+ "common": "Anhinga",
+ "card": {
+  "id": 14,
+  "common": "Anhinga",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 114,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird is called “snakebird” – it swims with only head and neck above water.",
+  "power": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-6",
+   "leaf": 729,
+   "page": "443",
+   "lines": [
+    [
+     729,
+     1
+    ],
+    [
+     729,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 729,
+     "page": "443",
+     "text_layer": "AMERICAN ANHINGA OR SNAKE-BIRD. + Puiotus Anuinea, Linn.",
+     "text": "AMERICAN ANHINGA OR SNAKE-BIRD. Plotus Anhinga, Linn.",
+     "differences": [
+      {
+       "text_layer": "+ Puiotus Anuinea",
+       "scan": "Plotus Anhinga"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“American Anhinga or Snake-bird”, Plotus Anhinga: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n590/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name in capitals and small capitals (“PLOTUS ANHINGA”); it is set here with small letters. The mark the text layer has before it is a cross in pencil on the page, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 729,
+   "page": "443",
+   "lines": [
+    [
+     729,
+     4
+    ],
+    [
+     729,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 729,
+     "page": "443",
+     "text_layer": "The Snake-bird is a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia. Few remain during winter in South Carolina, or in any district to the eastward of that State; but some proceed as far as North Carolina in spring, and breed along the coast. I have found it in Texas in the month of May, on the waters of Buffalo Bayou, and the St. Jacinto river, where it breeds, and where, as I was told, it spends the winter. It rarely ascends the Mississippi beyond the neighbourhood of Natchez, from which most of the individuals return to the mouths of that great stream, and the numerous lakes, ponds, and bayous in its vicinity, where I have observed the species at all seasons, as well as in the Floridas.",
+     "text": "The Snake-bird is a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia. Few remain during winter in South Carolina, or in any district to the eastward of that State; but some proceed as far as North Carolina in spring, and breed along the coast. I have found it in Texas in the month of May, on the waters of Buffalo Bayou, and the St. Jacinto river, where it breeds, and where, as I was told, it spends the winter. It rarely ascends the Mississippi beyond the neighbourhood of Natchez, from which most of the individuals return to the mouths of that great stream, and the numerous lakes, ponds, and bayous in its vicinity, where I have observed the species at all seasons, as well as in the Floridas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n590/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 729,
+   "page": "443",
+   "lines": [
+    [
+     729,
+     27
+    ],
+    [
+     729,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 729,
+     "page": "443",
+     "text_layer": "Although this bird is occasionally seen in the immediate vicinity of the sea, and at times breeds not far from it, I never met with an individual fishing in salt water. It gives a decided preference to rivers, Jakes, bayous, or lagoons in the interior, always however in the lowest and most level parts of the country.",
+     "text": "Although this bird is occasionally seen in the immediate vicinity of the sea, and at times breeds not far from it, I never met with an individual fishing in salt water. It gives a decided preference to rivers, lakes, bayous, or lagoons in the interior, always however in the lowest and most level parts of the country.",
+     "differences": [
+      {
+       "text_layer": "Jakes",
+       "scan": "lakes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n590/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 733,
+   "page": "447",
+   "lines": [
+    [
+     733,
+     7
+    ],
+    [
+     733,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 733,
+     "page": "447",
+     "text_layer": "When it first observes an enemy, it immediately sinks its body deeper, in the manner of the birds just mentioned, and the nearer the danger approaches, the more does it sink, until at last it swims off with the head and neck only above the surface, when these parts, from ‘their form and peculiar sinuous motion, somewhat resemble the head and part of the body of a snake. It is in fact from this circumstance that the Anhinga has received the name of Snake-bird.",
+     "text": "When it first observes an enemy, it immediately sinks its body deeper, in the manner of the birds just mentioned, and the nearer the danger approaches, the more does it sink, until at last it swims off with the head and neck only above the surface, when these parts, from their form and peculiar sinuous motion, somewhat resemble the head and part of the body of a snake. It is in fact from this circumstance that the Anhinga has received the name of Snake-bird.",
+     "differences": [
+      {
+       "text_layer": "from ‘their",
+       "scan": "from their"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n594/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n594/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 733,
+   "page": "447",
+   "lines": [
+    [
+     733,
+     16
+    ],
+    [
+     733,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 733,
+     "page": "447",
+     "text_layer": "When fishing in a state of security it dives precisely like a Cormorant, returns to the surface as soon as it has procured a fish or other article of food, shakes it, if it is not too large often throws it up into the air, and receiving it conveniently in the bill, swallows it at once, and reeommences its search.",
+     "text": "When fishing in a state of security it dives precisely like a Cormorant, returns to the surface as soon as it has procured a fish or other article of food, shakes it, if it is not too large often throws it up into the air, and receiving it conveniently in the bill, swallows it at once, and recommences its search.",
+     "differences": [
+      {
+       "text_layer": "reeommences",
+       "scan": "recommences"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n594/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n594/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 733,
+   "page": "447",
+   "lines": [
+    [
+     733,
+     35
+    ],
+    [
+     733,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 733,
+     "page": "447",
+     "text_layer": "The quantity of fish consumed by this bird is astonishing; and what I am about to relate on this subject will appear equally so. One morning Dr. Bacuman and I gave to an Anhinga a Black Fish, measuring nine and a half inches, by two inches in diameter; and although the head of the fish was considerably larger than its body, and its strong and spinous fins appeared formidable, the bird, which was then about seven months old, swallowed it entire, head foremost.",
+     "text": "The quantity of fish consumed by this bird is astonishing; and what I am about to relate on this subject will appear equally so. One morning Dr. Bachman and I gave to an Anhinga a Black Fish, measuring nine and a half inches, by two inches in diameter; and although the head of the fish was considerably larger than its body, and its strong and spinous fins appeared formidable, the bird, which was then about seven months old, swallowed it entire, head foremost.",
+     "differences": [
+      {
+       "text_layer": "Bacuman",
+       "scan": "Bachman"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n594/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n594/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 735,
+   "page": "449",
+   "lines": [
+    [
+     735,
+     5
+    ],
+    [
+     735,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 735,
+     "page": "449",
+     "text_layer": "If they are courting on wing, however, in the manner of Cormorants, Hawks, and many other birds, they emit a whistling note, somewhat resembling that of some of our rapacious birds, and which may be expressed by the syllables eek, eek, eek, the first loudest, and the rest diminishing in strength. When they are on the water, their call-notes so much resemble the rough grunting cries of the Florida Cormorant, that I have often mistaken them for the latter.",
+     "text": "If they are courting on wing, however, in the manner of Cormorants, Hawks, and many other birds, they emit a whistling note, somewhat resembling that of some of our rapacious birds, and which may be expressed by the syllables eek, eek, eek, the first loudest, and the rest diminishing in strength. When they are on the water, their call-notes so much resemble the rough grunting cries of the Florida Cormorant, that I have often mistaken them for the latter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n596/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits14",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 735,
+   "page": "449",
+   "lines": [
+    [
+     735,
+     12
+    ],
+    [
+     735,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 735,
+     "page": "449",
+     "text_layer": "The flight of the Anhinga is swift, and at times well sustained; but like the Cormorants, it has the habit of spreading its wings and tail before it leaves its perch or the surface of the water, thus frequently affording the sportsman a good opportunity of shooting it.",
+     "text": "The flight of the Anhinga is swift, and at times well sustained; but like the Cormorants, it has the habit of spreading its wings and tail before it leaves its perch or the surface of the water, thus frequently affording the sportsman a good opportunity of shooting it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n596/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 735,
+   "page": "449",
+   "lines": [
+    [
+     735,
+     35
+    ],
+    [
+     735,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 735,
+     "page": "449",
+     "text_layer": "The nest of the Snake-bird is varicusly placed in different localities; sometimes in low bushes, and even on the common smilax, not more than eight or ten feet above the water, if the place be secluded, or on the lower or top branches of the highest trees, but always over the water.",
+     "text": "The nest of the Snake-bird is variously placed in different localities; sometimes in low bushes, and even on the common smilax, not more than eight or ten feet above the water, if the place be secluded, or on the lower or top branches of the highest trees, but always over the water.",
+     "differences": [
+      {
+       "text_layer": "varicusly",
+       "scan": "variously"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n596/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 500 %, the fifth letter of “variously” is round and is closed on its right side by a thin, worn stroke; it has not the ball that ends the c of “placed” in the same line; it is an o, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "is variously placed",
+        "picture_has": "is varicusly placed (fifth letter looks like c; perhaps a damaged o)",
+        "class": "letter"
+       }
+      ],
+      "note": "Uncertain reading, not a certain difference: the fifth letter of 'variously' is open on its right side in the print and looks like a 'c' rather than an 'o'. It may be a worn or broken 'o', but I cannot read it for certain as 'o'. Every other letter and mark agrees.",
+      "words": "The nest of the Snake-bird is variously placed in different localities; sometimes in low bushes, and even on the common smilax, not more than eight or ten feet above the water, if the place be secluded, or on the lower or top branches of the highest trees, but always over the water.",
+      "then": "kept: enlarged to 500 %, the fifth letter of “variously” is round and is closed on its right side by a thin, worn stroke; it has not the ball that ends the c of “placed” in the same line; it is an o, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 736,
+   "page": "450",
+   "lines": [
+    [
+     736,
+     7
+    ],
+    [
+     736,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 736,
+     "page": "450",
+     "text_layer": "It measured fully two feet in diameter, and was of a flattened form, much resembling that of the Florida Cormorant. The first or bottom layer was made of dry sticks of different sizes, some nearly half an inch in diameter, laid crosswise, but in a circular manner. Green branches with leaves on them, of the common myrtle, Myrica cerifera, a quantity of Spanish moss, and some slender roots, formed the upper and inside layer, which was as solid and compact as that of any nest of the Heron tribe.",
+     "text": "It measured fully two feet in diameter, and was of a flattened form, much resembling that of the Florida Cormorant. The first or bottom layer was made of dry sticks of different sizes, some nearly half an inch in diameter, laid crosswise, but in a circular manner. Green branches with leaves on them, of the common myrtle, Myrica cerifera, a quantity of Spanish moss, and some slender roots, formed the upper and inside layer, which was as solid and compact as that of any nest of the Heron tribe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n597/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size13",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 736,
+   "page": "450",
+   "lines": [
+    [
+     736,
+     21
+    ],
+    [
+     736,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 736,
+     "page": "450",
+     "text_layer": "The eggs average two inches and five-eighths in length, by one and a quarter in diameter, and are of an elongated oval form, of a dull uniform whitish colour externally, being covered with a chalky substance, beneath which the shell, on being carefully scraped, is of a light blue, precisely resembling in this respect the eggs of the different species of American Cormorants with which I am acquainted.",
+     "text": "The eggs average two inches and five-eighths in length, by one and a quarter in diameter, and are of an elongated oval form, of a dull uniform whitish colour externally, being covered with a chalky substance, beneath which the shell, on being carefully scraped, is of a light blue, precisely resembling in this respect the eggs of the different species of American Cormorants with which I am acquainted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n597/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food12",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 738,
+   "page": "452",
+   "lines": [
+    [
+     738,
+     3
+    ],
+    [
+     738,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 738,
+     "page": "452",
+     "text_layer": "The substances which I have found in many individuals of this species were fishes of various kinds, aquatic insects, crays, leeches, shrimps, tadpoles, eggs of frogs, water-lizards, young alligators, water-snakes, and small terrapins.",
+     "text": "The substances which I have found in many individuals of this species were fishes of various kinds, aquatic insects, crays, leeches, shrimps, tadpoles, eggs of frogs, water-lizards, young alligators, water-snakes, and small terrapins.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n599/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-6",
+   "leaf": 740,
+   "page": "454",
+   "lines": [
+    [
+     740,
+     4
+    ],
+    [
+     740,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 740,
+     "page": "454",
+     "text_layer": "Length to end of tail 352 inches",
+     "text": "Length to end of tail 35¾ inches",
+     "differences": [
+      {
+       "text_layer": "352",
+       "scan": "35¾"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n601/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n601/mode/1up"
+   ],
+   "label": "Length to end of tail, adult male",
+   "value": "35¾",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "90.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "audubon1840-6",
+   "leaf": 740,
+   "page": "454",
+   "lines": [
+    [
+     740,
+     4
+    ],
+    [
+     740,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 740,
+     "page": "454",
+     "text_layer": "Length to end of tail 352 inches, to end of wings 304, to end of claws 28k, to carpus 174; extent of wings 44",
+     "text": "Length to end of tail 35¾ inches, to end of wings 30¼, to end of claws 28½, to carpus 17½; extent of wings 44",
+     "differences": [
+      {
+       "text_layer": "352",
+       "scan": "35¾"
+      },
+      {
+       "text_layer": "304",
+       "scan": "30¼"
+      },
+      {
+       "text_layer": "28k",
+       "scan": "28½"
+      },
+      {
+       "text_layer": "174",
+       "scan": "17½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n601/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n601/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "44",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "111.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size22",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 740,
+   "page": "454",
+   "lines": [
+    [
+     740,
+     9
+    ],
+    [
+     740,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 740,
+     "page": "454",
+     "text_layer": "Adult Female.",
+     "text": "Adult Female.",
+     "differences": []
+    },
+    {
+     "leaf": 740,
+     "page": "454",
+     "text_layer": "Length to end of tail 34 inches, to end of wings 29%, to end of claws 274; to carpal joint 163; extent of wings 43. Weight 2 lbs. 15 oz.",
+     "text": "Length to end of tail 34 inches, to end of wings 29¼, to end of claws 27½; to carpal joint 16¼; extent of wings 43. Weight 2 lbs. 15 oz.",
+     "differences": [
+      {
+       "text_layer": "29%",
+       "scan": "29¼"
+      },
+      {
+       "text_layer": "274",
+       "scan": "27½"
+      },
+      {
+       "text_layer": "163",
+       "scan": "16¼"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n601/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n601/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat3",
+     "name1",
+     "food5",
+     "size5",
+     "voice7",
+     "habits14",
+     "size10",
+     "size11",
+     "size13",
+     "food12",
+     "number1",
+     "number3",
+     "size22"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 729,
+   "parts": [
+    [
+     "Few remain during",
+     "the coast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 729,
+   "parts": [
+    [
+     "I have found",
+     "the winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 729,
+   "parts": [
+    [
+     "It rarely ascends",
+     "the Floridas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 729,
+   "parts": [
+    [
+     "Being a bird",
+     "various names."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 729,
+   "parts": [
+    [
+     "The Creoles of",
+     "“Water Crow.’?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 729,
+   "parts": [
+    [
+     "In the southern",
+     "of “Cormorant.’?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 729,
+   "parts": [
+    [
+     "Yet im all these",
+     "adult male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 729,
+   "parts": [
+    [
+     "Sometimes indeed I",
+     "taken by"
+    ],
+    {
+     "leaf": 730,
+     "p": "surprise on seeing them.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 730,
+   "parts": [
+    [
+     "The Floridas therefore",
+     "almost unparalleled."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 730,
+   "parts": [
+    [
+     "Wherever similar situations",
+     "favourable localities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 730,
+   "parts": [
+    [
+     "It is very seldom",
+     "have observed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 730,
+   "parts": [
+    [
+     "Wherever you may",
+     "good time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 730,
+   "parts": [
+    [
+     "Unlike the Fish-hawk",
+     "does so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 730,
+   "parts": [
+    [
+     "The Black-bellied Darter,",
+     "breeding season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 730,
+   "parts": [
+    [
+     "On a few occasions,",
+     "same lake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 730,
+   "parts": [
+    [
+     "While exploring the",
+     "hundreds together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 730,
+   "parts": [
+    [
+     "I procured a",
+     "the Peninsula."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 730,
+   "parts": [
+    [
+     "The Anhinga is",
+     "by molestation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 730,
+   "parts": [
+    [
+     "At times I have",
+     "miles off,"
+    ],
+    {
+     "leaf": 731,
+     "p": "succeeded in establishing themselves among them.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 731,
+   "parts": [
+    [
+     "At such times",
+     "the branches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 731,
+   "parts": [
+    [
+     "In rainy weather",
+     "their plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 731,
+   "parts": [
+    [
+     "Now and then,",
+     "singular position."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 731,
+   "parts": [
+    [
+     "Their disposition to",
+     "some care."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 731,
+   "parts": [
+    [
+     "Whilst at Mr.",
+     "with Anhingas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 731,
+   "parts": [
+    [
+     "There the Otter,",
+     "dead tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 731,
+   "parts": [
+    [
+     "Alas! it was",
+     "other parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 731,
+   "parts": [
+    [
+     "I may here at",
+     "shore or"
+    ],
+    {
+     "leaf": 732,
+     "p": [
+      "in the midst",
+      "fly off."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 732,
+   "parts": [
+    [
+     "There, trusting to",
+     "and bendings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 732,
+   "parts": [
+    [
+     "With what anxiety",
+     "for hours!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 732,
+   "parts": [
+    [
+     "The peculiar form,",
+     "these parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 732,
+   "parts": [
+    [
+     "With habits like",
+     "procure it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 732,
+   "parts": [
+    [
+     "When shot at",
+     "rarely obtained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 732,
+   "parts": [
+    [
+     "Should you, however,",
+     "is extinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits10",
+   "leaf": 733,
+   "parts": [
+    [
+     "They have the",
+     "by putrefaction."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 733,
+   "parts": [
+    [
+     "This habit is",
+     "of Charleston."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 733,
+   "parts": [
+    [
+     "When it swims",
+     "or alternately."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 733,
+   "parts": [
+    [
+     "The quantity of",
+     "equally so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 734,
+   "parts": [
+    [
+     "At another time,",
+     "in succession."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 734,
+   "parts": [
+    [
+     "It would devour",
+     "half long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 734,
+   "parts": [
+    [
+     "On several occasions",
+     "the stomach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 734,
+   "parts": [
+    [
+     "It did not appear",
+     "master them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 734,
+   "parts": [
+    [
+     "When taken to",
+     "same operation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits11",
+   "leaf": 734,
+   "parts": [
+    [
+     "While residing near",
+     "the bayou."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 734,
+   "parts": [
+    [
+     "One day, on entering",
+     "the river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits12",
+   "leaf": 734,
+   "parts": [
+    [
+     "They were perfectly",
+     "they went."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 734,
+   "parts": [
+    [
+     "They fed with",
+     "to them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 734,
+   "parts": [
+    [
+     "I was afterwards",
+     "the house."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits13",
+   "leaf": 734,
+   "parts": [
+    [
+     "Both birds were",
+     "for awhile."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 734,
+   "parts": [
+    [
+     "Soon after, the",
+     "curious affair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 735,
+   "parts": [
+    [
+     "When they are",
+     "the latter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 735,
+   "parts": [
+    [
+     "During their migratory",
+     "of water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 735,
+   "parts": [
+    [
+     "As they find",
+     "to settle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 735,
+   "parts": [
+    [
+     "In Louisiana and",
+     "borders of Vor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 735,
+   "parts": [
+    "VI. 61",
+    {
+     "leaf": 736,
+     "p": "lagoons, bayous, or rivers, distant from inhabited places.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 736,
+   "parts": [
+    [
+     "They are frequently",
+     "alba and 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 736,
+   "parts": [
+    [
+     "As however in",
+     "friend Bacuman."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 736,
+   "parts": [
+    [
+     "The first or",
+     "circular manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 736,
+   "parts": [
+    [
+     "Green branches with",
+     "Heron tribe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 736,
+   "parts": [
+    [
+     "This nest contained",
+     "to Witson."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 736,
+   "parts": [
+    [
+     "Mr. AxszotTrT is",
+     "wont to do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 736,
+   "parts": [
+    [
+     "The young when",
+     "different colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 736,
+   "parts": [
+    [
+     "The birds in",
+     "the smallest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 736,
+   "parts": [
+    [
+     "At this age they",
+     "very widely."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits15",
+   "leaf": 736,
+   "parts": [
+    [
+     "This habit is",
+     "the Ripley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 736,
+   "parts": [
+    [
+     "At an early age",
+     "smaller species"
+    ],
+    {
+     "leaf": 737,
+     "p": "of Herons.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 737,
+   "parts": [
+    [
+     "I have not been",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 737,
+   "parts": [
+    [
+     "Young Anhingas when",
+     "easily captured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 737,
+   "parts": [
+    [
+     "When they are",
+     "nearly black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 737,
+   "parts": [
+    [
+     "Like all other",
+     "much incommoded."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 737,
+   "parts": [
+    [
+     "One which had",
+     "thirty paces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 738,
+   "parts": [
+    "I never observed any sand or gravel in the stomach."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 738,
+   "parts": [
+    [
+     "Its excrements are",
+     "of prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 738,
+   "parts": [
+    [
+     "The fiesh of",
+     "and delicate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 738,
+   "parts": [
+    [
+     "The crimpings of",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 738,
+   "parts": [
+    [
+     "Constant resident from",
+     "to Natchez."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 738,
+   "parts": [
+    "Feet very short and stout."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 739,
+   "parts": [
+    [
+     "On each side",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 739,
+   "parts": [
+    [
+     "The five inner",
+     "white band,"
+    ],
+    {
+     "leaf": 740,
+     "p": [
+      "occupying the inner",
+      "inner web."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 740,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size20",
+   "leaf": 740,
+   "parts": [
+    [
+     "The bill is lighter",
+     "the feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size21",
+   "leaf": 740,
+   "parts": [
+    [
+     "The upper part",
+     "less distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 740,
+   "parts": [
+    "tail 34 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits16",
+   "leaf": 740,
+   "parts": [
+    [
+     "In external appearance",
+     "the Cormorants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size23",
+   "leaf": 740,
+   "parts": [
+    [
+     "The structure of",
+     "the neck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size24",
+   "leaf": 740,
+   "parts": [
+    [
+     "If one might",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size25",
+   "leaf": 740,
+   "parts": [
+    [
+     "Both mandibles are",
+     "and a half."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size26",
+   "leaf": 741,
+   "parts": [
+    [
+     "There is a small",
+     "the Cormorants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size27",
+   "leaf": 741,
+   "parts": [
+    [
+     "The cesophagus a",
+     "and dilatable,"
+    ],
+    {
+     "leaf": 742,
+     "p": [
+      "with external longitudinal",
+      "lower parts."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size28",
+   "leaf": 742,
+   "parts": [
+    [
+     "Its diameter when",
+     "greater extent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size29",
+   "leaf": 742,
+   "parts": [
+    [
+     "The proventricular glands,",
+     "stomach, d."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size30",
+   "leaf": 742,
+   "parts": [
+    [
+     "For two inches",
+     "or crypts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 742,
+   "parts": [
+    [
+     "The proventriculus itself,",
+     "muscular fibres."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size31",
+   "leaf": 742,
+   "parts": [
+    [
+     "The stomach, d",
+     "and smooth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size32",
+   "leaf": 742,
+   "parts": [
+    [
+     "It opens by an",
+     "the stomach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size33",
+   "leaf": 742,
+   "parts": [
+    [
+     "The pylorus has",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size34",
+   "leaf": 742,
+   "parts": [
+    [
+     "The intestine, g",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size35",
+   "leaf": 742,
+   "parts": [
+    "The cloaca globular, 14 inches in diameter."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 742,
+   "parts": [
+    [
+     "There are no",
+     "the Herons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size36",
+   "leaf": 742,
+   "parts": [
+    [
+     "The trachea is",
+     "24 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size37",
+   "leaf": 742,
+   "parts": [
+    [
+     "In a young bird",
+     "and stomach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size38",
+   "leaf": 743,
+   "parts": [
+    [
+     "The stomach is",
+     "oval shape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 743,
+   "parts": [
+    [
+     "The proventriculus is",
+     "comes off."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 743,
+   "parts": [
+    [
+     "Even at this",
+     "substances intermixed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat3",
+  "name1",
+  "food5",
+  "size5",
+  "voice7",
+  "habits14",
+  "size10",
+  "size11",
+  "size13",
+  "food12",
+  "number1",
+  "number3",
+  "size22"
+ ]
+}

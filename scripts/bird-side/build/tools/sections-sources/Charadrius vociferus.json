@@ -1,0 +1,26 @@
+{
+ "bird": "Charadrius vociferus",
+ "files": {
+  "sections/wikipedia/Killdeer.html": {
+   "url": "https://en.wikipedia.org/wiki/Killdeer",
+   "fetched": "2026-12-07T15:17:10Z",
+   "bytes": 327338,
+   "sha256": "d9f99b2636e28d1bff674326125dd881d20620851433d10a2c60eac082454f42",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q755737.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q755737.json",
+   "fetched": "2026-12-05T02:43:01Z",
+   "bytes": 158770,
+   "sha256": "f334cedef11818f015830a95aebfbdf0adbbbdf7079bb4c04acd9ded447623b1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q755737.html": {
+   "url": "https://www.wikidata.org/wiki/Q755737",
+   "fetched": "2026-12-07T15:17:15Z",
+   "bytes": 585756,
+   "sha256": "c60b6ee52b2d66c7f217a7ee569dcca40983ef2b7bd01de33ccc76f5b99ea521",
+   "licence": "CC0 1.0"
+  }
+ }
+}

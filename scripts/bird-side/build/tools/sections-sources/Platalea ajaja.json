@@ -1,0 +1,26 @@
+{
+ "bird": "Platalea ajaja",
+ "files": {
+  "sections/wikipedia/Roseate_spoonbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Roseate_spoonbill",
+   "fetched": "2026-12-07T14:42:40Z",
+   "bytes": 254812,
+   "sha256": "275b107ba6d23a762390fbff350288d55f8cc3f6a8b66292b4f9df9165e49e7b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q389664.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q389664.json",
+   "fetched": "2026-12-05T02:46:17Z",
+   "bytes": 149777,
+   "sha256": "23803731f9b5815b1b3aa9e66285dd86be0250801ced0f75539c7fb2f5bfad72",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q389664.html": {
+   "url": "https://www.wikidata.org/wiki/Q389664",
+   "fetched": "2026-12-07T14:42:46Z",
+   "bytes": 541132,
+   "sha256": "860252151658feab9ee3051063a77931cd8cba15f0e44ced01d47eb38ca0de6e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tigrisoma lineatum",
+ "common": "Rufescent Tiger-Heron",
+ "card": {
+  "id": 669,
+  "common": "Rufescent Tiger-Heron",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 115,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This heron has been observed using tiny pieces of bread as bait for small fishes.",
+  "power": "Reset the birdfeeder. Cache 1 [invertebrate], [fish], or [rodent] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Tigrisoma lineatum.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 24,
+  "lines_to_read": 49,
+  "read_by_a_person": "Read on the text layer, 8 Dec 2026, every leaf the look and the bird’s row name. No volume of the build has an account of this bird. In Sclater and Salvin’s Exotic Ornithology (1869) the name stands under the accounts of two other Tiger-bitterns (“TIGRISOMA CABANISI”, leaf 203; “TIGRISOMA FASCIATUM”, leaves 379 and 380) and of a Bittern (leaf 375, where “Ardea lineata” is named in passing): on leaf 380 a synopsis of the three American Tiger-bitterns gives this bird as “1. TIGRISOMA BRASILIENSE”, with older names and a Latin diagnosis. Sclater and Hudson’s Argentine Ornithology, vol. 2 (1889), leaves 144 and 145, has the entry “322. TIGRISOMA MARMORATUM (Vieill.). (MARBLED TIGER-BITTERN.)”, read by the one who read the leaves and not named by the look: older names, plumage, measures, one line of where it is found and a note on which form the Argentine bird may be; it tells nothing of how the bird lives. The other headings the look names are other birds’ (a hawk, woodpeckers, herons of the genus Ardea). Both entries are of a catalogue’s kind (older names, plumage, measures, a line of where the bird is found), and such an entry is no account: the bird is written without a book. An account under the bird’s own name (“1. Tigrisoma lineatum.”) stands in a held text that is no volume of the build, Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaf 187."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

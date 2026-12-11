@@ -1,0 +1,893 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small tropical dove of the Americas is a very common bird of scrub and of open land of other kinds, farmland, towns and cities among them.",
+   "key_sha256": "401e4801920c4e58ca882d88fd01b420de3e023f2c99d56bf506b2509e83749e",
+   "note": "'small New World […]' and 'very common in […]' carry the line; New World is the Americas, cultivated land is farmland, urban centers are towns and cities.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, as a span: 12–18 cm",
+   "key_sha256": "1dc654c6e092c7cc4aa11743c70bc7b283ffa6fe3966f234362218013c92dc9e",
+   "note": "'It measures 12 […]': the number, unit and span match, and the name 'length' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "len17",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, as one figure: 17 cm",
+   "key_sha256": "66a6d0c6bc15bb927128043429e456039c898ffb01a0a23fe6d8c675bc093120",
+   "note": "'17 cm (6.7 […]': a single length figure, as the line gives it.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns it can be seen eating grain next to feral pigeons.",
+   "key_sha256": "e8f5f097d2fc675e94e7519029a6661997251bf2105f0b2b856614f23c4e6b57",
+   "note": "'including cultivated land […]' carries eating grain next to feral pigeons in towns.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be quite easy to get near.",
+   "key_sha256": "78249e1bde1887b71ab1a78eccaec7017780cd2ea5f5e552978479770c3fa1e5",
+   "note": "'This species can […]' matches 'can be quite easy to get near', and the 'can' is kept.",
+   "rests_on": [
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a friendly and even naive bird.",
+   "key_sha256": "996aedfb9bc41f00c5a573f28a028f0b839f15ad66872b21fec297de0ad86b40",
+   "note": "The article's sentence says 'this friendly and […]'. The grounds give it as the article's words.",
+   "rests_on": [
+    "wp:Habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 35–56 g",
+   "key_sha256": "e2f0980705251329b1dfa6d5a9d035b58b28cc18d9f5a9d5146fc7a5bd4261fb",
+   "note": "'weighs about 35 […]': the hedge 'about', the span and the unit are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "weight47",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy normally: about 47 g",
+   "key_sha256": "df9ab1de1883ddc967ed2d5c0717d9f746bbafe3ad626b50dabfd4addb2ae748",
+   "note": "'a weight normally […]': both 'normally' and 'about' are kept.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is reddish brown, a rich rufous above, with black spots on the wing. His head is grey: one sentence of the article says pale grey, another bluish grey.",
+   "key_sha256": "55e191d2b6cd47c6363955dd24d9b8088aeda6c01b99eaac02310917bf3c3bbe",
+   "note": "'rich rufous upperparts […]' and the head as 'pale grey' and 'bluish gray' in the two sentences carry the line.",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are grey-brown where males are rufous, and a female’s head stands out less from her body than a male’s does.",
+   "key_sha256": "b0f347f65d407358af6fcb7b08ec227be52bfc7e82fd56c3c0c82d759d052aa4",
+   "note": "'The female is […]' is restated faithfully.",
+   "rests_on": [
+    "wp:lead/p4/s4"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives the bird a black bill and yellow feet, and these measures:",
+   "key_sha256": "e472b1b49affd1a6f122cb50a77f1402cb2d2edb559f7aab7072e310c99a86b8",
+   "note": "The 1888–89 Argentine Ornithology says \"bill black; feet yellow\", and the measures follow.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open areas, and it gets used to surroundings that people have made.",
+   "key_sha256": "aec76c154f7021d106645055751bac515d6bd16170dd484c4da1ec2f5027357b",
+   "note": "\"Lives in open areas\" and \"Adapts to artificial […]\" carry the line.",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The clearing of forest helped it to spread, above all where the land became pasture or grain fields.",
+   "key_sha256": "971e12ad2515d8d4c899f5526db2e38411fc9f35556056cf8d57f346b36dde18",
+   "note": "\"the deforestation facilitated […]\": the line is a plain rewording.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil it has moved into the big cities of two regions, the southeast and the midwest.",
+   "key_sha256": "d54a4b301306dd9c4e1badcae9065464e7a21e5df86d0468e2cac76a3a8fa672",
+   "note": "\"They entered the […]\" names the same two regions.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are its main food. Sometimes it also eats snails and small insects.",
+   "key_sha256": "fdd5cfa00f2e0e19a55cef7b76b4af934544fd429d332fe4a50a7af6177a055f",
+   "note": "\"feed mainly on […]\": both hedges, \"mainly\" and \"sometimes\", are kept.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "5730fda94dcea4fd483c8bac4e5bb5e8283256b28148fe87d9e12e8c85e210a5",
+   "note": "\"Laying of 2 eggs\" gives the same figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 12–13 days",
+   "key_sha256": "1f05f48a55e2f88c4066ab59e471b0ffcd72a639111e9fd6e28632882b3f23d3",
+   "note": "\"Incubation is 12 […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 12–14 days",
+   "key_sha256": "6aed71998fd5d3d4c4f00b4cf54fe9b98ae2093256dbf94e5d217e35770bfa5b",
+   "note": "\"another 12–14 […]\" after incubation is the time from hatching to fledging.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "incub2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pair hatching the eggs: 11–13 days",
+   "key_sha256": "97c45d5a50dc078532b49f6af7fc4490257d4a375e764efcfb9e09d108fb00ec",
+   "note": "\"hatched by the […]\": the span and the pair as the ones hatching match. The name is awkward but claims no more than the sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small, solid bowl of sticks with little lining. It is built in a tree, between vines or branches.",
+   "key_sha256": "ff0db5894cf9e8554564decfb5b44eca5ffdebd23f48d181ad60779067a54ec6",
+   "note": "\"solid but sparsely […]\" together carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tree may be a low one or a tall one.",
+   "key_sha256": "4206416dfa2f04087e7e0f1f9ae179fb714ec28ae281a2c3fd821df2d1bfc9c3",
+   "note": "The ground says \"built in low […]\"; the line keeps this and leaves out the banana clusters and roofs, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two eggs are white. The pair hatch them together.",
+   "key_sha256": "6ec6e01b37f778ba4a4235775eaa0b5973710a83b2057f8a6cb83da07b8c4763",
+   "note": "The grounds say \"lays two white eggs\" and \"hatched by the couple\"; \"the pair hatch them together\" says no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks are at most two weeks old when they leave the nest.",
+   "key_sha256": "765201ddd938389bcafd531a7d0235a659e422bab807df112413aa8c112646f4",
+   "note": "The ground says \"leave the nest […]\", and the line keeps the \"at most\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These doves are very aggressive with one another, though they can gather in groups. They defend territories and compete for food, and they strike a rival hard with one wing.",
+   "key_sha256": "32c427225b38333ac1f22db9c73a6a63e300f88b5bfeb911e8f49523a4ea8da4",
+   "note": "The ground says \"Very aggressive with […]\"; the line adds nothing to this.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males are the more warlike.",
+   "key_sha256": "31a70b3d813135869d1cf267378b7da06ab1c74b5641b5c49b482eacc020027a",
+   "note": "\"The males are […]\" means the same as \"more warlike\".",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males often threaten each other: one jumps and lifts a wing. Short clashes may follow.",
+   "key_sha256": "a7c616a19dff62af9f7e32caeddf2269e00ae46a917d13780332724a811bed6d",
+   "note": "The ground says \"frequently threaten each […]\"; the line keeps both \"often\" and \"may\".",
+   "rests_on": [
+    "wp:lead/p5/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls with a soft coo that the article writes “cur-WOO”.",
+   "key_sha256": "147c02ed08ca75fcd225deba2ccc639daa9fd9bbccc6bbd7024d3a8c13ab1b78",
+   "note": "The ground says \"Their call is […]\", and the line gives this spelling as the article's.",
+   "rests_on": [
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s song is monotonous: a pair of low, quick calls that he repeats without a break for several seconds.",
+   "key_sha256": "e3ebf736b6a6f74e59c3a15f17caf0b625b283b73b1a1f4e1a8afa71d6cfb762",
+   "note": "The ground says \"monotonous chant, of […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "flight1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and straight, with even wingbeats, and now and then the wings give a sharp flick. Pigeons in general fly like this.",
+   "key_sha256": "c29c583412449652ae0d6f89a9a7532bd1355aacb6bd72e6efc15c17caaf9a22",
+   "note": "The ground says \"fast and direct […]\"; the line keeps \"occasional\" as \"now and then\" and keeps the point about pigeons.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina is filled whole, though the book names only its north. Brazil and Paraguay are filled as the book names them.",
+   "key_sha256": "44c750b69c49d476fa239c5606a36b414809375ad55b1ea5a75bb7fa4be24b98",
+   "note": "The book (Argentine Ornithology, 1888–89) lists \"Brazil, Paraguay, and Northern […] the legend fills Argentina whole from \"Northern Argentina\". The line itself says the book names only the north, and filling the whole land for a part is allowed under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year and breeds from Mexico southward to Peru, Brazil, Paraguay and the north of Argentina. It does so on Trinidad and Tobago too.",
+   "key_sha256": "ba3181bd077d71c65aa73f8632d09780215bc032f20437c0af1f4e2bd657cf9f",
+   "note": "\"resident breeder from […]\" is fairly rendered as staying all year and breeding there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Single birds are sometimes seen in the south-west of the United States, between southern Texas and the far south of California, mostly in winter.",
+   "key_sha256": "35e663d7e68e60421561d9cfd49f592d8d991cd83f2f6aa5e1c594209aeecf7d",
+   "note": "\"Individual birds can […]\": the hedges 'sometimes' and 'mostly' are kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of its 4 subspecies, just one is found in Brazil.",
+   "key_sha256": "eccb078a6d4e01aa72806c326c8d276471b20cb8b97e547503a54b61734352ec",
+   "note": "\"It has 4 […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says the bird is far from vanishing from back yards, city squares and gardens.",
+   "key_sha256": "2da1ce7bb92e0ade11187d0759b0f6e099d8f3d8df9065d8b1f92b41a00cc5cf",
+   "note": "The ground is a Wikipedia sentence: \"far from disappearing […]\". The line only leaves out the clause about large buildings.",
+   "rests_on": [
+    "wp:Habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another pigeon, Zenaida auriculata, has been taking over towns more and more, and it seems to be competing with this dove.",
+   "key_sha256": "58c7c17e3d805aae01e4e9e1e3bc3becc0a9e588d77738d11cff0d2428601778",
+   "note": "\"conquering the urban […]\": 'apparently' is kept as 'seems to be'.",
+   "rests_on": [
+    "wp:Habitat/p3/s1",
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many chicks die. Some are taken by predators, others fall out of the nest.",
+   "key_sha256": "5e543d48d254edc3c0aee157255f3000e55ad8f290cb2b4df91e951260ea6431",
+   "note": "\"Chick mortality through […]\" is carried by 'Many chicks die' and the two causes.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes a nest is built in a bunch of bananas, in the gutter of a house or on a roof.",
+   "key_sha256": "885ab9e3e24833c81eb15d7c59004111bd079938a4af59af59e02278c3844b66",
+   "note": "\"sometimes in banana […]\": the 'sometimes' covers all three sites.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it sunbathes, lying on its side on the ground with a wing stretched up, it shows a large black patch of feathers under the wing.",
+   "key_sha256": "0e164fa6613469ffc2d69bca1b19a6843e8dcd376e3874211dcf308ce386e9ed",
+   "note": "\"when they sunbathe […]\" matches the line.",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It shows the patch in quarrels too.",
+   "key_sha256": "46c4325da13cc01c81f221cb60da99cfe65491765075c016da87aef29bebe61b",
+   "note": "\"In disputes or […]\": the bird shows the patch in disputes too.",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, two days after its chicks have left the nest, a pair is already starting a new brood, when conditions allow.",
+   "key_sha256": "106b241e7f702c56be568a4a3f218e7e860194f9ade9a5641b5bfd3ba72786e2",
+   "note": "\"The chicks leave […]\": 'later' most naturally refers back to the chicks leaving, and 'sometimes' and the condition are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A second brood may follow, or a third.",
+   "key_sha256": "fabb11f334ee87fa6ef668e8480bafefaee0757f835d0e415ef7d6c0668223b1",
+   "note": "The ground says \"There may be […].\" The line keeps the \"may\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Talpacoti Dove” and gives the scientific name “Chamæpelia talpacoti”.",
+   "key_sha256": "a3da69aa6e2d915f920d3df0bc0640bd8d751dd5d709e9986ca99c87557eada5",
+   "note": "The ground gives \"CHAMÆPELIA TALPACOTI (Temm.). (TALPACOTI DOVE.)\" in Sclater & Hudson, Argentine Ornithology, vol. 2, 1888–89, p. 144. The book, the year, the heading and the name all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Wikipedia’s article the scientific name is Columbina talpacoti: its first word differs from the old book’s, its second is the same.",
+   "key_sha256": "ad858de2b0cfcb734d7503a4fe4859b7b1c648bf5d078870255dd830cd5fa5d0",
+   "note": "Wikipedia gives \"Columbina talpacoti\" and the book gives \"CHAMÆPELIA TALPACOTI\". The first word differs and the second is the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Ruddy ground dove”, the revision of 15 November 2025: no sentence gives one, and neither do its lists, captions or box. Wikidata, item Q1386698, as it stood on 21 August 2026: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 144: the length of one wing only (“wing 3·5”); no spread of the wings.",
+   "key_sha256": "d8778e88fbfe427d9e3ca8fb723da2e5d71c5cf0373f1730bae532e7bccbe471",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050. The book gives only \"wing 3·5\" with no spread of the wings."
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives the length twice: once as a span, once as one figure. The book’s 16.5 cm is its 6·5 inches, said in centimetres.",
+   "key_sha256": "b1ac7d677849e8c4b7cfb8cb2e7ff2dd45adac357bd3d89cbb85920068a653d8",
+   "note": "The article has \"12–18 cm\" in Description and \"17 cm (6.7 […]\" in the lead. The book's \"whole length 6·5 inches\" is about 16.5 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p4/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Seeds” and “grain” are Wikipedia’s words.",
+   "key_sha256": "c9fedc779a3f4d7020538b59c7f42df03940fd899ad968ffe6747d57a2727ec5",
+   "note": "\"feed mainly on seeds\" and \"feeding on grain […]\" are both sentences of the article.",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives the days on the eggs in two places, and the two spans are not the same.",
+   "key_sha256": "34c0fa2f8cd89e4ccd050f428927e6ff83bc5dde889478cc22d9a92298597d7d",
+   "note": "\"Incubation is 12 […]\" and \"hatched by the […]\" give two different spans for the days on the eggs.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding/p1/s4",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Brazil, Paraguay and Argentina are filled from a book of 1888–89; the book names only the north of Argentina, and the land is filled whole. Peru and Trinidad and Tobago are filled for a sentence of Wikipedia’s. Mexico is not filled: that sentence names it as the northern end of the range, the lands between it and the fills are not named, and it would stand apart. The United States, with Texas and California, is not filled: only single birds are sometimes seen there.",
+   "key_sha256": "376821ba40e0e2b3b6cafccaa2f89bd97990a6a125719c140ddd269d389c0242",
+   "note": "The fills match the map and the grounds, and \"Individual birds can […]\" carries the USA part. But \"the lands between it and the fills are not named\" holds only for the lead sentence: the article's subspecies list names \"Central America to Colombia and Northern Venezuela\" and \"Eastern Ecuador\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "89c3e337350ffa390fbb371635b204d514d0c3d5c574aeeb821b1236fa7ce8cb",
+   "note": "The book's range line \"Brazil, Paraguay, and Northern Argentina\" names Brazil as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aac91fd13fa849cf771cc8fd35c974b3e68708a3b82d473fb7d9796f9fc31889",
+   "note": "The book's range line \"Brazil, Paraguay, and Northern Argentina\" names Paraguay as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Northern Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b665a9745a03889b0bfe477b96b65e1ce33c8552ac33a52ccf670de1b50eec24",
+   "note": "The book gives the range as \"Brazil, Paraguay, and Northern Argentina\", which says the bird is found in Argentina. The book means only the north of the country, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “All year”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4d6fb2312e8fbf82451b7cace15e3f9d8d19f551dd71163426222b3a439daf03",
+   "note": "\"It is a […]\" places Peru within the range of a resident breeder, which carries \"All year\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “All year”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b89e5836f37782da6becb25125df401f07d69c076b2517fef2522140f1838f73",
+   "note": "\"It is a […]\" names the land outright, with no hedge, as a place where the bird stays all year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a book of 1888–89",
+   "key_sha256": "56ee979f17d3f918b6b2cd535507706f3e891d038160819b2719c43c018dbbb7",
+   "note": "The 1888–89 book gives \"length 6·5 inches\", which is the 16.5 cm shown under the row.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small dove of farm and town",
+   "key_sha256": "23700e877a6b87b3087a72eb9c7c3519c0969cbf0753935cf7d8f6362143a43b",
+   "note": "The article calls it \"a small New […]\" that is \"very common in ... open country, including […]\". \"Farm and town\" plainly renders those words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p4/s1",
+    "number1",
+    "wp:lead/p2/s1",
+    "wp:lead/p5/s2",
+    "wp:Habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9dd3022f0f4f0b300cbae164fd54232503559761a249b56617104cd6304a333f",
+   "note": "The part holds measures of length and weight and descriptions of plumage, bill and feet, which is what \"Size and look\" names.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:lead/p4/s4",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "31a03bfb9a0d605873392d620e6f51b281197c48d4d0d95384e1c70462949a8f",
+   "note": "\"Incubation is 12 […]\" is the time spent sitting on the eggs.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging",
+   "key_sha256": "5d2d0e69efb04cefc689d1288cde76dd5e1d29d5175dd7590806f68a5ca25f9c",
+   "note": "\"another 12–14 […]\" counts on from the end of incubation, that is, from hatching.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9b6ab0f762115a38812c903afad63eda2a7a0a547fb180db47304a52f8b466c4",
+   "note": "The part covers aggression, territory and threats (behaviour), the call and song (voice), and flight, which is behaviour.",
+   "rests_on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2",
+    "wp:lead/p5/s3",
+    "wp:lead/p5/s2",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Brazil, Paraguay and Argentina are filled from a book of 1888–89; the book names only the north of Argentina, and the land is filled whole. Peru and Trinidad and Tobago are filled for a sentence of Wikipedia’s. Mexico is not filled: that sentence names it as the northern end of the range and names no land between it and the fills, so on the map it would stand apart. The United States, with Texas and California, is not filled: only single birds are sometimes seen there.",
+   "key_sha256": "151cdd118604da45210488876ba416ddbf2c1b10f711a1d3e78f9a0415fb2e25",
+   "note": "Most of the note matches its grounds. The book reads \"Brazil, Paraguay, and Northern […] the map gives Lives: Brazil, Paraguay, Argentina, with Argentina filled whole. Wikipedia's sentence gives Peru and Trinidad and Tobago as resident breeder, mapped All year, and names Mexico only as the start of \"from Mexico south to\". The doubt is the US clause: the grounds say \"Individual birds can […] ... primarily during winter\", but nothing given carries the note's \"only single birds\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Brazil, Paraguay and Argentina are filled from a book of 1888–89; the book names only the north of Argentina, and the land is filled whole. Peru and Trinidad and Tobago are filled for a sentence of Wikipedia’s. Mexico is not filled: that sentence names it as the northern end of the range and names no land between it and the fills, so on the map it would stand apart. The United States, with Texas and California, is not filled: the article says of it that single birds are sometimes seen there, mostly in winter.",
+   "key_sha256": "bf12c6f03ccffd078b011550849b37f7c61c289e6354dd631c734a0043f97a51",
+   "note": "The map lists 'Lives: Brazil, Paraguay, Argentina' from Sclater and Hudson 1888–89, whose words 'Brazil, Paraguay, and Northern Argentina' name only the north of Argentina, and it lists 'All year: Peru, Trinidad and Tobago' from 'resident breeder from […]'. In that sentence Mexico is named only as the start of the range, and the United States rests on 'Individual birds can […] … primarily during winter', which the note keeps.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "This small tropical dove is a very common bird of scrub and of open land of other kinds, farmland, towns and cities among them.",
+   "key_sha256": "7a4ed4195d608d77517420affd477bb9034ae1187eacc5f7f2c32cf44ade6b2b",
+   "note": "The grounds say \"a small New […]\" and \"very common in […]\". The line keeps all of this in plainer words and only leaves out \"New World\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columbina talpacoti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "A small dove of farm and town",
+   "key_sha256": "27c6f743a04636047dd0b78062cc9779ac58fd7976783c9291f7dba5ba43c275",
+   "note": "\"small dove\" rests on \"a small New […]\", and \"of farm and town\" rests on \"including cultivated land […]\" and \"feeding on grain […]\". The title leaves out scrub but claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p4/s1",
+    "number1",
+    "wp:lead/p2/s1",
+    "wp:lead/p5/s2",
+    "wp:Habitat/p4/s1"
+   ]
+  }
+ ]
+}

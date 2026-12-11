@@ -1,0 +1,896 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, sibilatrix, means “whistler”. The name was given for the call this duck makes.",
+   "key_sha256": "f4fb84eef77100f65885a9a9b23c9b4017589143dc3e6b7f460bb8399b08699b",
+   "note": "The ground says \"specific epithet, sibilatrix […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the cry: three or four long, clear whistles, then one more, given with great force and ending in a kind of flourish.",
+   "key_sha256": "f9b23bd80dc49fe4393a88b9d7d2bc96167a99785e733fdef38c6457efe3f9d0",
+   "note": "This matches \"three or four long, clear, whistling notes, followed by another uttered with great emphasis and concluding with a kind of flourish\". The book's year 1888–89 is as given.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says the birds call like this all the time while they fly or swim about, and that the cry carries far.",
+   "key_sha256": "edfcf2caf64cb2b6da25fce492f40d3552087fabd4a2f5465da9137f8896feb8",
+   "note": "\"While flying or swimming about they constantly utter their far-sounding cry\" carries both \"all the time\" and \"carries far\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the pampas, the book says, country people named the duck “Chiriví” after its cry. They also called it “Pato picaso” or “Pato overo”, which the book gives as “piebald duck”.",
+   "key_sha256": "ed670d63b94975f9e6b4a507486afee6845461521bec87c54f08fdcfba023b2c",
+   "note": "The book says \"on the pampas, where it is called by the country people Pato picaso or Pato overo (piebald […] Chiriví from its cry\", as the line gives it.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 46–56 cm",
+   "key_sha256": "76850a1b48af7ff5f6cee8557503dbeea5dd1c43cf8d8e81ab521add101af2d8",
+   "note": "The sentence gives \"a body length […]\". Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 75–86 cm",
+   "key_sha256": "5f13f34c0507d7b8ed9909b01477bb190e57ecc2523b3f69fba9823c654bab65",
+   "note": "The sentence gives \"a wingspan of […]\". The line names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 800 g",
+   "key_sha256": "715c5f521c8e4ff2187c336104099110fce4a9d5ab12e6aeb274cb0bd0c82693",
+   "note": "The sentence says \"the weight is […]\", and the line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On top of its head sits a shimmering cap of green-blue. The forehead and both cheeks are white, with one more white patch by the ear. Its neck is black, and so is the back of the head; it has dark brown eyes.",
+   "key_sha256": "4d0419bafcecb7f8954981bc403b9a9da3cecaa6690338209283dc6fb0a152e5",
+   "note": "The grounds give \"iridescent green-blue cap\", \"cheeks and forehead […]\", \"white auricular patch\", \"eyes are dark […]\". All are rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is bluish grey and ends in a black tip. Bars of black and white cross the breast, the wing feathers are grey and white, and legs and feet alike are grey. A male’s flanks are the colour of rust; a female’s are light brown.",
+   "key_sha256": "ccd3e794712671bdda39ca730203dd41c2bda6751bc334b988b245b9f122a892",
+   "note": "The grounds give \"bluish gray bill […]\" and \"flanks of males […]\". All match.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be hard to tell male from female. Males are usually a little bigger and heavier, with feathers a little brighter and a cap that shimmers more strongly. Young birds look like the grown ones, but with less rust on the flanks, or none.",
+   "key_sha256": "7dc4c10e69e1b3cde4944da443e42355e1f53d0c7ea04d29b190ddea43fc1492",
+   "note": "The grounds say \"it can be […]\" and \"Males are usually […]\", with the hedges kept. They also say \"rust coloring on […]\" in juveniles.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the top of the head and the cheeks as pure white, the nape and the back of the neck as “shining greenish purple”, the flanks as “stained with rusty rufous”, and bill and feet as black.",
+   "key_sha256": "db14b7e46e1f9ea33fb72fa9126e74c92b8e9cc90eace2779e4536da7f60c422",
+   "note": "The book's words carry each part: \"head above and cheeks pure white; nape and back of the neck shining greenish purple … flanks stained with rusty rufous; bill and feet black\". The year 1888–89 matches the citation.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It lives on fresh water: on slow rivers, shallow lagoons, marshes and lakes.",
+   "key_sha256": "11d10cbf1aa0dca33aed5880a91ae27a536fe86b2cb443590f6d7d2eb14e2ca9",
+   "note": "The source says \"freshwater lakes, marshes […]\". There \"freshwater\" may qualify only the lakes, but the line makes fresh water true of all four places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it behaves depends on the kind of place it lives in.",
+   "key_sha256": "8f0f97d5ebb8457ef48b42c29060ddff5cb39ebd5d62ae98d609050f098e60a7",
+   "note": "\"displays a variety […]\" is restated plainly.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore, an animal that eats many kinds of food. Mostly, though, it feeds on water plants and grass.",
+   "key_sha256": "adb937858c399c283c28e83393bafe3d3adda4d8b23ec2da4d91c777fd0e4076",
+   "note": "\"It is an […]\": the gloss of omnivore adds no claim about this bird, and \"Mostly\" keeps \"predominantly\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it eats algae of the coast.",
+   "key_sha256": "28defac49ec9e2fb20e235ec8095096ea4919d94a0d17fb3a266606e0ecf098e",
+   "note": "\"and occasionally coastal algae\": \"Now and then\" keeps the hedge.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–10 eggs",
+   "key_sha256": "f1c720a1922cba70a5dfecadc054ad040bfa902d59e5a71539333e5134f5884d",
+   "note": "\"The female lays […] … eggs\" gives 8–10, and these are the eggs a female lays.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair keeps a very small territory for breeding. The nest is built among grass or under a bush.",
+   "key_sha256": "add74af219c8bd80099e659523208108036e2b83073ff89097ba770241ec9c10",
+   "note": "\"Pairs inhabit very […]\" is restated without additions.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has the nest made among the rushes in marshes.",
+   "key_sha256": "0d9cb4f69151e8591ea6228c97916610921889e5bbc085b9dc791afb1f1c954a",
+   "note": "\"The nest is made amongst the rushes in the marshes\" is cited to the 1888–89 Argentine Ornithology.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white or cream-coloured. The 1888–89 book calls them pure white.",
+   "key_sha256": "bcb126a44b3fc1f421a36a8c967c5341de4228a4bedf90d9322a124a20018d7a",
+   "note": "The article says \"white or cream […]\" and the 1888–89 book says \"the eggs are pure white\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ducklings are born after about 24 to 25 days.",
+   "key_sha256": "4d8e5806f0170d5ccb31bbe1c4ad60ec5aa3657ceefee8be3158c4d067ae30e0",
+   "note": "\"approximately 24–25 days\" is kept as \"about 24 to 25 days\", with the hedge preserved.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the southern spring, from September to December, and each bird keeps to one mate.",
+   "key_sha256": "1943a9fd7183c6e83e35b0b71fba7571e0f87f1cf8cee52eb505be9555920904",
+   "note": "The grounds say \"This monogamous species […].\" The line is a plain rendering of that.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "breed1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The father helps to bring up the ducklings, but he goes away from the family once the young have moulted.",
+   "key_sha256": "29b363b4ce41af6cb5a54bee602eb6f6055df0d7d1b9cfe5b4ab3fedc8e66fa6",
+   "note": "The grounds say \"The father helps […].\" The line follows this closely.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is usually seen in small flocks, of a dozen to twenty birds.",
+   "key_sha256": "22ad801ff998b6391dd4fb0f25e732da83e7203d5b2b1e6773303591dc3707bc",
+   "note": "The grounds give \"usually seen in small flocks of from a dozen to twenty birds\" from Sclater and Hudson, Argentine Ornithology, 1888–89. The hedge \"usually\" is kept, and the source kind and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, the book adds, as many as one or two hundred come together.",
+   "key_sha256": "fa3fb0a93f5f16dc04dbc75095e10cbfb2964f2a49df8a65c5acbb160b02f8f3",
+   "note": "The grounds say \"but sometimes as many as one or two hundred congregate together.\" The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book tells of a small flock rising to a vast height, often until the birds look like mere specks in the sky, or cannot be seen at all.",
+   "key_sha256": "fe148c3cc2885be01c9a530ca940aefbd0beab8d39ab85f5ff90f55964df0355",
+   "note": "The grounds say \"A small flock will rise to a vast height, often until they seem mere specks on the sky, or disappear from sight altogether.\" The hedge \"often\" is kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So high up they go on hovering or flying, sometimes nearly in one place for an hour or more, parting and closing in turn.",
+   "key_sha256": "a8c4d4987d15b7b2620f336897a6583917887b69a4a9e7f63c63d9eddb73e7ff",
+   "note": "The grounds say \"at that great altitude they continue hovering or flying, sometimes keeping very nearly in the same place for an hour or more, alternately separating and closing.\" The hedges \"sometimes\" and \"nearly\" are kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Paraguay and Argentina are filled as the book’s list names them, and Chile is filled for its “Chili”. The fourth name of the list, “Patagonia”, is not drawn: the map marks no such place. “About this map” lists what else the book names that is not drawn.",
+   "key_sha256": "c758186e9e8fd3d9e6e90237036902867420084d0b4bda29069616a5c3cb7789",
+   "note": "The book lists \"Paraguay, Argentina, Chili, and Patagonia\", and the map's Lives row is Paraguay, Argentina, Chile. The map's record says \"Named in the book, not drawn: Patagonia; on the pampas; found in South America; acclimatization in England.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in Chile, Uruguay and Argentina. In small numbers it breeds on the Falkland Islands as well.",
+   "key_sha256": "dc0c4c917799a4bfd5df137db1320b03e958bf7c55015dcf093e11a12001c393",
+   "note": "\"Mainly\" matches \"primarily in Argentina […]\", and \"in small numbers\" matches \"also breeds sparingly […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range reaches no further north than 36° S in Argentina, or 40° S in Chile.",
+   "key_sha256": "7a5a7b7a873e288318b90c1d43560e6c488eb1d4b06bf2ea056f582e4ac8150b",
+   "note": "The grounds say \"The northern border […].\" The line restates this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to the south of South America, where the Chiloé Archipelago is part of its range. In winter it migrates to the south-east of Brazil.",
+   "key_sha256": "665260fa7879ccbc1eef48355037216927df9b015f0ea873479cbdfc98eee684",
+   "note": "The grounds say \"indigenous to the […]\" and \"It migrates to […].\" The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vagrants, birds that have strayed, have been seen on the South Shetland Islands, on South Orkney and on South Georgia.",
+   "key_sha256": "fdd9282faadc09202433308cf5dda065d692bc99d910a89d16a68b67a192e590",
+   "note": "The grounds say \"Vagrants have been […]\"; the line names the same three places and only adds a gloss of \"vagrants\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the bird resident: one that stays the whole year.",
+   "key_sha256": "cc92ce0336aa9fa6f8ffed2879e8b66b5b54f88ee2bbb2044f5207f57bcc1728",
+   "note": "The 1888–89 book (Sclater and Hudson) says \"It is resident\"; the line glosses this as staying the whole year, which is the plain sense of the word.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives the reasons for that status: the bird is found over a wide area, and its numbers in the wild are large and steady.",
+   "key_sha256": "9b6e60f42e4e1780684bb7e050e19c00024b20bfecc8532cc28b04339d4a30e7",
+   "note": "\"Because the Chiloé […]\": the article gives these as the reasons, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of ducks slapping each other on the wing high in the sky, so smartly that the sound could be heard when the flock had flown out of sight.",
+   "key_sha256": "26daa1b4b8cb50254f0b98bbbdade6d01707e19697af8c440c3a6d7da58edf9b",
+   "note": "The book says the birds at a vast height \"slap each other on the wing so smartly that the sound may be heard distinctly even when the birds are no longer visible\". The line's \"could\" keeps the hedge, and \"out of sight\" matches their rising until they \"disappear from sight\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many kinds of parasites live on or in this duck: lice that chew, mites in the feathers and even in the nose, and tapeworms, among others.",
+   "key_sha256": "036e5611ce6f8a94ac0b4b3a6763a5f8729c7aab4d89930cf10bc914ec8b7a9a",
+   "note": "The grounds list \"chewing lice, feather […]\"; the line names some of these and covers the rest with \"among others\".",
+   "rests_on": [
+    "wp:Parasites/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity it has bred with the Philippine duck: hybrids of the two have been described.",
+   "key_sha256": "87b302a75d6c1b95144aed3819026fa268ba13bbf6a2027a000e3c6b7c7ea525",
+   "note": "\"Captive hybrids with […]\" carries both breeding in captivity and the described hybrids.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named for the Chiloé Archipelago. Another name for it is the southern wigeon.",
+   "key_sha256": "8877530c691eef84eed314548790acaa3ee3563ec2bb4271c343733f54b7f350",
+   "note": "The grounds say \"the Chiloé Archipelago […]\" and \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three kinds of wigeon live today, and this is one of them. All three are dabbling ducks of the genus Mareca.",
+   "key_sha256": "0f40fa6e285186d497b20d79e087bdebf92d15a5c29812e7b6ce7e3665e79230",
+   "note": "The grounds say \"one of three […]\"; the line keeps \"extant\" as \"live today\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the lands where it lives it is known as pato real, which means “royal duck”, or as pato overo, “piebald duck”.",
+   "key_sha256": "af6a80ece2265a069c8fd1c26f00959ba6f9763660cf30a279762896f07ae708",
+   "note": "The grounds say \"In its native […]\")\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name pato real is also used for the wild Muscovy duck.",
+   "key_sha256": "b5baac6469778aa2daf08b8b083baf4b05ed1a689d7e733269f588a64fe383d7",
+   "note": "The grounds say \"the latter name […]\", and the latter name is pato real.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the duck has usually been called the Chiloe Wigeon since it was brought to England and settled there. The book adds that no other bird of its genus is found in South America.",
+   "key_sha256": "0c0b61d38bb610d6aedb5a9f5376dd8cc97a65a7b8750aa0428eb2cbbcd1e4e6",
+   "note": "The book says \"as this Duck has been usually called since its introduction and acclimatization in England, is the only species of the genus found in South America\". The line keeps the \"usually\" and restates the rest plainly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the article, people first brought the bird to Europe in 1870, and it was soon breeding in zoos.",
+   "key_sha256": "f17db7c79f2cbd9d35e70bf8b3b7343d4672923c191a71f2ee801c9ed3cd11b8",
+   "note": "The article says \"It was first […].\" The line matches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives its length as 20·0 inches, shown here in centimetres.",
+   "key_sha256": "929939954aa63507fb230cb7cd1f8a0083648d1971c7c8856c508f8d680c6ef3",
+   "note": "The book gives \"length 20·0 inches\", and the page shows 50.8 cm, which is the exact conversion.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Patagonia”, and the map does not draw it: a region; the map marks no such place.",
+   "key_sha256": "dcbecf7a0c2e73dffbc6693aabe8bf9148c23b892b4b59d254b9fe68efe1a98e",
+   "note": "The book lists \"Paraguay, Argentina, Chili, and Patagonia\". Patagonia is a region, not one of the map's areas, so it is rightly left undrawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the pampas”, and the map does not draw it: a region of plains; the map marks no such place.",
+   "key_sha256": "9adf2e17d7d738034e271765e257a88172161e76aad5d6fff42bd396f6d35d39",
+   "note": "The book says \"most abundant on the pampas\", which is plains rather than an area of the map. Leaving it unfilled is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “found in South America”, and the map does not draw it: the book says here that no other bird of the genus is found on the continent, not that this one lives all over it; only the lands of the book’s own list are filled.",
+   "key_sha256": "e2800403afa10d4d450556b539594d098b2432ca526a758b1067de9f89974c50",
+   "note": "\"Is the only species of the genus found in South America\" says only that no other bird of the genus is there. It does not say this bird lives across the continent, so the note reads it correctly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “acclimatization in England”, and the map does not draw it: the book tells of birds brought to England and settled there by people, not of where the wild bird lives.",
+   "key_sha256": "31c804c736c82d2a6b7e7e2924160885ad83fb373efff77b715cfe0624ac21c8",
+   "note": "\"Since its introduction and acclimatization in England\" is about birds people brought there, not the wild range. The note says exactly that.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Paraguay, Argentina and Chile are filled from a book of 1888–89, which says only that the bird is found there; the first line below has it breeding mainly in Argentina and Chile. Uruguay and the Falkland Islands, as “Breeds”, and Brazil, as “Winters”, are filled for sentences of Wikipedia’s. Brazil is painted whole, though its sentence names only the south-east. The map does not draw the northern edge of the breeding range, which lies at 36° S in Argentina and at 40° S in Chile. Not filled: the book’s “Patagonia” and its pampas, a region and plains for which the map marks no place; South America as a whole, of which the book says only that no other bird of the genus is found there; the Chiloé Archipelago by itself, for the map marks no such place; the South Shetland Islands, South Orkney and South Georgia, where only stray birds were seen; and England and Europe, where the bird was brought by people.",
+   "key_sha256": "5feef16fd6a7163a84c8f004d5da13a7107a52a5f00f3b0bac1c6c437efa6fdf",
+   "note": "Each part matches its ground: the book's list and the article's breeding lands (\"primarily\" kept as \"mainly\"). The Falklands (\"sparingly\"), south-eastern Brazil in winter (the note admits Brazil is painted whole), and the 36° S / 40° S limits also match. So do the vagrants on the South Shetland Islands, South Orkney and South Georgia, and the introductions to England and Europe.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range1",
+    "voice1",
+    "voice1",
+    "voice1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, Argentina, Chili”. The legend’s word rests on: “is the only species of the genus found in South America, and is most abundant on the pampas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c207ac77ce78db6752a35aa1b22cb3b14d0eca62dcaaa409315ce3dccfb76304",
+   "note": "The book's range list \"Paraguay, Argentina, Chili, and Patagonia\" names Paraguay as a land where the bird is found, which carries \"Lives\". The quoted legend basis (\"found in South America … pampas\") is itself not about Paraguay, but the list carries the fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, Argentina, Chili”. The legend’s word rests on: “is the only species of the genus found in South America, and is most abundant on the pampas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b5a12da3494bdea37c4fb36ecf5cc764cb8ac8bf3f5931496f27a8f8231d0db8",
+   "note": "Argentina stands by name in the book's range list \"Paraguay, Argentina, Chili, and Patagonia\". The book also says the bird is \"most abundant on the pampas\", which lie in Argentina, so \"Lives\" is carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, Argentina, Chili”. The legend’s word rests on: “is the only species of the genus found in South America, and is most abundant on the pampas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe98041f9032908331838537cfe2a18bff9dc179c4f87d37d6bee1da17e8cfe2",
+   "note": "The book lists \"Paraguay, Argentina, Chili, and Patagonia\" as where the bird is found, and \"Chili\" is an older spelling of Chile. That supports \"Lives\"; the book may mean only part of the country, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9bf3a4e00122ea83fbb36eb76426af3625a88c5714b434443846a0a4540e2463",
+   "note": "\"It breeds primarily […]\" names Uruguay as a breeding land. \"Primarily\" limits the range to these lands; it does not hedge breeding in Uruguay.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Falkland Islands (Malvinas)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Falkland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6e51715bde39db95bdfe2564a83612b2f9d7e290f01f1be590ea19e5f09240f4",
+   "note": "\"It also breeds […]\" says it breeds there. \"Sparingly\" speaks of how many, not whether it breeds, so \"Breeds\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Winters”, for these words of Wikipedia’s: “southeastern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "77d4fc8fe5e4b15ee54010731c3d6ebc9a0163a9201c47ebf1e131118988589e",
+   "note": "\"It migrates to […]\" says it winters in part of Brazil. Under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1151aebc53418c0e592ac67f8edb7a412d0e926451deb4f7503e706e8716c8db",
+   "note": "The sentence says only \"categorized as least […]\". It states no other status and no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whistler",
+   "key_sha256": "c8f14265f84a3485f56fb7a5e5257dc0d9a5d00a8ff254e1aacb7d5080907ef7",
+   "note": "\"sibilatrix, means 'whistler […]\" and the book's \"long, clear, whistling notes\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "voice2",
+    "voice2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in the 1888–89 book",
+   "key_sha256": "437cda62b520d877a4fde7a063636b21f4672ec70af882244c8e43f3c4ddbce1",
+   "note": "The book of 1888–89 gives \"length 20·0 inches\", which is 50.8 cm. The row name matches the source and the year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "281d4d6aa5ecbd7ae08cbd9504028ba4b30b8f425aec0319976c983fc3cf1486",
+   "note": "Everything under this title is about size (length, wingspan, weight) and look (plumage, bill, legs, sexes, juveniles). It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Home and food",
+   "key_sha256": "0da00f8aa9b2a9d570511e620a6cfc9bf5f93518b6d5eeb94c081d510e13c976",
+   "note": "The part covers habitat (\"freshwater lakes, marshes […]\") and diet (\"aquatic plants and grass\"). The title fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "390eba30bc7d6a5a2fefa54eacd5e39ab78f1fee7a00fa21d5c80d50227855fd",
+   "note": "The quotation \"eight or nine in number\" comes from Sclater and Hudson's book, dated 1888–89.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\" and the page shows \"ground\" under the words \"On the game card, the nest is:\", so the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and flocks",
+   "key_sha256": "eb9b7fb6dcf5d3cd4bb5eca49b81de2a8e0c4ee2bc524311c8125fa0c0a19f0a",
+   "note": "The lines under it tell of flock size (\"small flocks of from a dozen to twenty birds\", \"one or two hundred\") and of flight behaviour (\"rise to a vast height\", \"hovering or flying\"), so \"Behaviour and flocks\" fits what stands under it.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives on freshwater lakes, and on marshes, on slow rivers and on shallow lagoons.",
+   "key_sha256": "c292d81aab40c299fe79101c1c347a022bcc4218afcf5ef1c21bb69baceab829",
+   "note": "The grounds say it is \"found […]\". The line gives the same four places, only in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca sibilatrix",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Home and food",
+   "key_sha256": "c9743d655b6bd29819c6f2cd0b2bad29399236be2a3af2e25495aab202b4ee92",
+   "note": "The title stands over lines on where it lives (\"found on freshwater […]…\") and what it eats (\"an omnivore, feeding […]\"). \"Home and food\" claims nothing beyond these; the line on behavior is not named in the title, but that is only something left out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  }
+ ]
+}

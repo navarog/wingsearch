@@ -1,0 +1,39 @@
+{
+ "bird": "Tadorna variegata",
+ "fills": [
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "spread all over the South Island",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "in the North Island",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "abundant in the Wairarapa and in the Ruataniwha plains",
+   "why": "the book names these two districts as parts of the North Island, where it found the bird abundant, not as lands of their own",
+   "fact": "nd1"
+  },
+  {
+   "words": "its range does not extend beyond lat. 39° S., or, in other words, it ceases to be met with after passing the Petane district",
+   "why": "a limit: the latitude, and the district on the east coast, where the book says the bird’s range ends",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Upper Manawatu",
+   "why": "named for one instance, a single pair nesting in a cliff over the river there; a river’s upper country is not filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the Upper Waimakariri",
+   "why": "named for one brood met with there; a river’s upper country is not filled",
+   "fact": "nd4"
+  }
+ ]
+}

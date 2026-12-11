@@ -1,0 +1,51 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Psarocolius decumanus",
+ "common": "Crested Oropendola",
+ "card": {
+  "id": 623,
+  "common": "Crested Oropendola",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 50,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "In courtship displays male oropendolas hang upside down on a branch, calling loudly.",
+  "power": "Move 1 hummingbird marker down 1 space to tuck 2 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Psarocolius decumanus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 5,
+  "read_by_a_person": "No account of this bird stands on the leaves the look names. Sharpe’s Wonders of the Bird World (1921) has the name “Ostinops decumanus” in two lines of its index (leaves 404 and 411), which point to p. 321; there (leaf 340) the bird is named once, in passing, as one of the Hang-nests in whose nests another Hang-nest lays its egg near Rio de Janeiro. The other lines are of catalogues."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

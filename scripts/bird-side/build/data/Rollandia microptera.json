@@ -1,0 +1,448 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rollandia microptera",
+ "common": "Titicaca Grebe",
+ "card": {
+  "id": 691,
+  "common": "Titicaca Grebe",
+  "set": "americas",
+  "points": 7.0,
+  "wingspan_cm": "*",
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This endangered, flightless grebe regularly gets caught in fishing nets while diving.",
+  "power": "Draw new bonus cards equal to the number of players + 1. Starting with you, each player keeps 1 bonus card, and you also keep the last bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 391,
+   "page": "189",
+   "lines": [
+    [
+     391,
+     2
+    ],
+    [
+     391,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "189",
+     "text_layer": "CENTROPELMA MICROPTERUM. (LITTLE-WINGED GREBE).",
+     "text": "CENTROPELMA MICROPTERUM. (LITTLE-WINGED GREBE).",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Centropelma micropterum, “Little-winged Grebe”: the card's bird, the grebe of Lake Titicaca, under an older genus name",
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 391,
+   "page": "189",
+   "lines": [
+    [
+     391,
+     12
+    ],
+    [
+     391,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "189",
+     "text_layer": "This very remarkable Grebe was discovered by Mr. David Forbes, F.R.S., on the Lake of Titicaca some years ago, and described by Mr. Gould at a meeting of the Zoological Society ot London on the 26th of March, 1868.",
+     "text": "This very remarkable Grebe was discovered by Mr. David Forbes, F.R.S., on the Lake of Titicaca some years ago, and described by Mr. Gould at a meeting of the Zoological Society of London on the 26th of March, 1868.",
+     "differences": [
+      {
+       "text_layer": "Society ot London",
+       "scan": "Society of London"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 391,
+   "page": "189",
+   "lines": [
+    [
+     391,
+     24
+    ],
+    [
+     391,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "189",
+     "text_layer": "The general size of this bird.is rather less than that of the well-known Podiceps erestatus of Europe.",
+     "text": "The general size of this bird is rather less than that of the well-known Podiceps cristatus of Europe.",
+     "differences": [
+      {
+       "text_layer": "bird.is",
+       "scan": "bird is"
+      },
+      {
+       "text_layer": "Podiceps erestatus",
+       "scan": "Podiceps cristatus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 391,
+   "page": "189",
+   "lines": [
+    [
+     391,
+     32
+    ],
+    [
+     392,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "189",
+     "text_layer": "Although, as we have already said, the bird is nearly of the size of P. cristatus, the wings are hardly larger",
+     "text": "Although, as we have already said, the bird is nearly of the size of P. cristatus, the wings are hardly larger",
+     "differences": []
+    },
+    {
+     "leaf": 392,
+     "page": "190",
+     "text_layer": "than those of our common Dabchick (Sylbeocyclus minor), and can hardly, we should think, be available for flight.",
+     "text": "than those of our common Dabchick (Sylbeocyclus minor), and can hardly, we should think, be available for flight.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+    "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 392,
+   "page": "190",
+   "lines": [
+    [
+     392,
+     11
+    ],
+    [
+     392,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "190",
+     "text_layer": "The only other individual we have met with, which is in the Gallery of the British Museum, was also obtained by Mr. Forbes on Lake Titicaca.",
+     "text": "The only other individual we have met with, which is in the Gallery of the British Museum, was also obtained by Mr. Forbes on Lake Titicaca.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 392,
+   "page": "190",
+   "lines": [
+    [
+     392,
+     13
+    ],
+    [
+     392,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "190",
+     "text_layer": "The species is, in all probability, exclusively confined to this enormous Alpine lake, which ig situated among the Bolivian and Peruvian Andes at an elevation of upwards of 12,800 feet above the level of the sea.",
+     "text": "The species is, in all probability, exclusively confined to this enormous Alpine lake, which is situated among the Bolivian and Peruvian Andes at an elevation of upwards of 12,800 feet above the level of the sea.",
+     "differences": [
+      {
+       "text_layer": "which ig situated",
+       "scan": "which is situated"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 391,
+   "page": "189",
+   "lines": [
+    [
+     391,
+     31
+    ],
+    [
+     391,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "189",
+     "text_layer": "The wings of this Grebe, although perfectly formed, are remarkably diminutive, so as to render the specific name which Mr. Gould has bestowed upon it particularly apposite.",
+     "text": "The wings of this Grebe, although perfectly formed, are remarkably diminutive, so as to render the specific name which Mr. Gould has bestowed upon it particularly apposite.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name21",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 392,
+   "page": "190",
+   "lines": [
+    [
+     392,
+     3
+    ],
+    [
+     392,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "190",
+     "text_layer": "The tarsus of this Grebe is considerably shorter than the middle toe without the nail. As in all species of the genus, it is excessively compressed, and terminates posteriorly in a double series of scales, which, however, are much more prominent than in any other Grebe we are acquainted with, so as to constitute two rows of projecting spines, which run up the back of the tarsus and are particularly well developed at the proximal extremity. This striking peculiarity has induced us to bestow upon the bird the generic name Centropelma.",
+     "text": "The tarsus of this Grebe is considerably shorter than the middle toe without the nail. As in all species of the genus, it is excessively compressed, and terminates posteriorly in a double series of scales, which, however, are much more prominent than in any other Grebe we are acquainted with, so as to constitute two rows of projecting spines, which run up the back of the tarsus and are particularly well developed at the proximal extremity. This striking peculiarity has induced us to bestow upon the bird the generic name Centropelma.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n391/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range2",
+     "habits1",
+     "habitat3",
+     "size1",
+     "size21",
+     "name21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 391,
+   "parts": [
+    [
+     "It was referred",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 391,
+   "parts": [
+    [
+     "“T found this",
+     "hundred each."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 391,
+   "parts": [
+    [
+     "On the 17th ot",
+     "this country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 391,
+   "parts": [
+    [
+     "The Aymaras call",
+     "the lake.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range2",
+  "habits1",
+  "habitat3",
+  "size1",
+  "size21",
+  "name21"
+ ]
+}

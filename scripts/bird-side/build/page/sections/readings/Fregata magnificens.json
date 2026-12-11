@@ -1,0 +1,1553 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fregata magnificens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male has a bright red pouch on his throat. He blows it up like a balloon to win a mate.",
+   "key_sha256": "20d18b1896a9747c582b5601d0789924d627dbb3d3917df74fbc2dff31be30b2",
+   "note": "The grounds say 'striking red gular […]' and 'scarlet throat pouch […]'. 'Bright red' and 'to win a mate' are plainer words for these.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He shows it off in the breeding season. A female then comes down to the male she has picked.",
+   "key_sha256": "67fb0b5e7e1898299a2a0f32a2c31f9b904f25b30b12dc177d236356b51487d5",
+   "note": "The grounds say 'inflated like a […]', 'displays … to attract a […]' and 'The female descends […]'. The 'then' only follows the order of display and choosing that the grounds give.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 2.17–2.44 m",
+   "key_sha256": "bf81d88ff8995613d4c0b5dc5de362d8dbb0b69e5b3adc18acaab694e7fb15e6",
+   "note": "The sentence says 'has a wingspan […]'. The number, unit and span match, and the label 'tip to tip' is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 89–114 cm",
+   "key_sha256": "7443451ef8e48e298039b39a9abd0861fc075f1cec2c2b0274c1ef551c7d7ae5",
+   "note": "The sentence says 'It measures 89 […] … in length'. The figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other frigatebird is as big.",
+   "key_sha256": "6513dc8cced90e588f7f72cbdf2b8136784f07bf00e07a43e3b4235fe6ba73aa",
+   "note": "The ground says 'the largest species […]', which carries 'No other frigatebird is as big'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.1–1.59 kg",
+   "key_sha256": "f83d0a8daba9b130ba763c86b3ec20319f3fa72794a76da0954c73aa9caee7df",
+   "note": "The sentence says 'weighs 1.1–1.59 kilograms'. The figure, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For so large a seabird it is lightly built. Its wings are long and narrow, its tail is deeply forked, and its feathers are brownish-black.",
+   "key_sha256": "7fd0785113af592017a280c2a0d62cc1fd15c5f577c0cd151a7c8827b114818c",
+   "note": "The ground says 'a large, lightly […]'. All parts are carried.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When sunlight falls on the male’s black shoulder feathers, they shine purple.",
+   "key_sha256": "670760a2c03a6a3b2568f789213755e02392dea9f661873bb74edb362146fcb6",
+   "note": "The grounds say the male is 'all-black' and 'the scapular feathers […]'. 'Shoulder feathers' is a plain word for scapulars.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is black all over. The female is black too, but her breast and the sides of her lower neck are white.",
+   "key_sha256": "e7008530fe09879a402dc7469e814a062265f369f588461a979f26585138de6a",
+   "note": "The grounds say 'Males are all-black' and 'Females are black […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She is a little bigger than he is. Her wings have a brown band, and there is a blue ring round her eye.",
+   "key_sha256": "f0e70f8e177e3e7f1e9274e58a7f94f379ca80744727100fd2b57c86564d3a09",
+   "note": "The grounds say 'The female is […]'.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has a white head and is white underneath.",
+   "key_sha256": "b4b932a97770de3f5ccfb0bf7bb52daa29c0eb600ea6db28f1edc17995309868",
+   "note": "The ground says \"Immature birds have […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives over warm seas off America: in the tropics and the subtropics.",
+   "key_sha256": "ee463b233dc9c167bcc6e388381ad98c96e04052d4a9dcd9783cf864d0ac9c60",
+   "note": "The ground says \"occurs over tropical […]\". The line adds nothing to that.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on islands and cays where mangroves grow.",
+   "key_sha256": "405061d621a6be09a7a90adb5574e9c108b54ab06847e1bc876662958ff41d58",
+   "note": "The ground says the nest is built \"on islands and […]\". The line does not claim the nest is in the mangroves themselves.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in colonies, in trees.",
+   "key_sha256": "aed3e75a77f4b1e3081dd867df7819682a82ad1ea20f308f0ca0d24ccd75312a",
+   "note": "The ground says \"breeding colonially in trees\". The line leaves out the places, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are squid, fish, crustaceans and jellyfish.",
+   "key_sha256": "82859854ed657b652a1912d0ca9c4b23d3ed83397b040c8999a7e32a47873c74",
+   "note": "The ground says \"feeds mainly on […]\". \"Main foods\" keeps the hedge \"mainly\", and the order of the list does not matter.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes fish from the surface of the sea while it flies. Often they are flying fish.",
+   "key_sha256": "834ce6c6095f2dcb775aa124c976b96521ed23e67122f2ce3226aea1efb557f9",
+   "note": "The ground says \"fish taken in […])\". This is said of frigatebirds as a group, and this bird is one, so the line holds. The line keeps \"often\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a robber too. It pecks at other seabirds until they bring up the meal they have eaten.",
+   "key_sha256": "167d6ff5273ebcedb3aaefc75be235586750ff20200f0ec6c0e24b94fa186974",
+   "note": "The ground says \"a kleptoparasite, pecking […]\". \"Robber\" and \"bring up the meal\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then it dives and catches the food before it can hit the water.",
+   "key_sha256": "344332308c65500f408beba27fc8d66a38f4e88359a26aec954667040610e194",
+   "note": "The ground says \"will dive and […]\", which matches the line.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: 50–60 days",
+   "key_sha256": "cb309daf03c197b6699f3f3d434ac42359ae068da706e01b0ce174b7e8ecef59",
+   "note": "The ground says \"incubated by both […]\". The number, unit and span all match, and \"sat on\" means incubated.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow platform of twigs and branches. It is built on the tops of bushes and trees.",
+   "key_sha256": "3a30989ff44a247e5acb7864252570f6712a687cd429f46b8f0f4f9d5a803364",
+   "note": "The grounds say \"A shallow platform […]\" and \"made of branches […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average the egg measures 68 mm by 47 mm.",
+   "key_sha256": "8e9e3862c0cf8eaa7e96424259da46fc1d99a00c300012de98fa290373178007",
+   "note": "The ground says the egg \"measures 68 by […] ... on average\". The line gives the same figures with the same hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male and the female both sit on the egg.",
+   "key_sha256": "b229979395a0d4ecb2ed89eaa9589d6186bc8e947856e8006f0e1f10faf936d9",
+   "note": "The ground says the egg \"is incubated […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the chick is out of the egg, the father leaves. The mother stays and feeds the young bird for almost a year.",
+   "key_sha256": "46b6fd598e28d7e5b4510978602da7313ab1f13dc75d9dcf1cc22c1f3938a31e",
+   "note": "The ground says \"the male parent […]\". The line matches this, keeping \"almost a year\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Day and night it stays in the air.",
+   "key_sha256": "f408de4d3bf92686ef78274957344b4a9f3fd73a0e95a1c4afc0f2beb45ba54a",
+   "note": "The ground says it \"spends days […]\". The line's \"day and night it stays in the air\" is a plain rewording, and the ground itself goes on to speak of landing.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rides up on rising warm air, then comes down close to the sea, again and again.",
+   "key_sha256": "c12ca622f7e0d24dd7a084f0c5a4da0981a136d23d6b4cf6f4e0382120f9ccb0",
+   "note": "The ground says \"alternately climb in thermals ... and descend to […]\". \"Rising warm air\" is a plain word for thermals, and \"again and again\" renders \"alternately\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high, now and then: up to 2,500 m",
+   "key_sha256": "46d622a93966b27861c5bed84c69febd69f580096d718faf2a3b8b774b5e7069",
+   "note": "The ground says \"altitudes occasionally as […]\". The line keeps the hedge as \"now and then\" and the limit as \"up to\", with the same number and unit.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "dist",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far before it lands: up to 223 km",
+   "key_sha256": "cdd10dc0ab9939eac0f15bbef882aa137f95276b9250a46dddf5d09300941c79",
+   "note": "The ground says \"covering up to […]\". The figure, unit, hedge and name all match.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the air it is silent. At its nest it makes rattling sounds of several kinds.",
+   "key_sha256": "3141a26c8074ce638002a3741c9db5e16336e4bec81accf3cb9078be137c5e30",
+   "note": "The ground says it \"is silent in […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the sentence speaks only of its Pacific coast, as one end of a stretch that reaches to Ecuador. Florida and the Caribbean are filled whole too: the sentence names no part of them.",
+   "key_sha256": "8db48848c484087b99fc7f21efa038c3b1954cf76d93f9e4c073928889c0c797",
+   "note": "The sentence says \"along the Pacific […]\" and names Florida and \"the Caribbean\" without naming any part of them. The map grounds show all three filled as Breeds, so the line describes the map and the sentence correctly.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific side its range runs from Peru north to northern Mexico; on the Atlantic side from Florida to the south of Brazil.",
+   "key_sha256": "9d62a450f2c84f181ca9cab34a67f11c47e90225ab247ca9cca261a263d88191",
+   "note": "The ground says \"between northern Mexico […]\". The line gives the same ends in reverse order.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two groups of islands have populations too: Cape Verde, out in the Atlantic, and the Galápagos, in the Pacific.",
+   "key_sha256": "f28abf9a270c57fadf48668774089884c5fb5436b5fe6062dd90b47ca9971359",
+   "note": "The grounds say 'also populations on […]'; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places: the Caribbean and Florida; and, on the Pacific side, the coast between Ecuador and Mexico, with the Galápagos Islands.",
+   "key_sha256": "05e481a8daa49d7ae87d40c3e4d6d814fcf9ab1dd5548d4b43cfee3b153b51e3",
+   "note": "The grounds say it breeds 'in Florida, the […]'. The line gives the same places.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Codrington Lagoon, on Barbuda, holds a colony that is among the largest in the world.",
+   "key_sha256": "89ca2f0d069e01700873a11d65372936893ff29f90dce9275980c184b22ac01c",
+   "note": "'One of the […]' carries 'among the largest in the world'.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Strays have turned up far outside its usual range: in England, Spain and Denmark, on the Isle of Man, and in British Columbia, Nova Scotia and the Magdalen Islands.",
+   "key_sha256": "41e47cbd2a5b3c421fa7a874f35c2f6ef84095e515cd39d0fe157f0c6992a3ab",
+   "note": "The line names the same seven places as the grounds, and 'as a vagrant […]' carries 'strays … far outside its usual range'.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About two thousand of these birds have their nests on the Galápagos Islands. They differ from the other birds of their species in their genes and in their build.",
+   "key_sha256": "e353a6f16c3776cfbba08c7a8c4600d0a425a2b07cc4db3c5c1125b2911d6a26",
+   "note": "'approximately two-thousand … that nest on […]' carries 'about two thousand', and 'genetically and morphologically distinct' carries 'differ … in their genes and in their build'.",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Taxonomy/p3/s6"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "con1c",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One disaster, or harm done by people, could wipe them out.",
+   "key_sha256": "193aa73c68d69d63e61f0f9d504d59e4511e8fa021d91fbb4511c65490c7aec3",
+   "note": "'Any catastrophic event […]' carries the line; 'them' stands for the Galápagos birds of the line before.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because the Galápagos birds are so different, the article says, the bird’s status may have to be looked at again.",
+   "key_sha256": "5b5de0b7086cac51f91e8e6f50730fa220d0a889d511adbb6741762d4dfb9e8e",
+   "note": "'because of the […]' carries the line. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of Cape Verde are thought to be very few, and close to dying out.",
+   "key_sha256": "729f3d7197f3a7c033cb70add7e6f07593366060ecc2ad52eb83c365ad818508",
+   "note": "'thought to be […]' carries the line, and the hedge 'thought' is kept.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elsewhere the article says that they once bred there and are probably gone by now.",
+   "key_sha256": "1758d83a2a5376a186e781b3c49b4eefa3cef11ea4fe065a1381f56669cdc9c2",
+   "note": "'once bred on […]' carries the line, and the hedge 'probably' is kept.",
+   "rests_on": [
+    "wp:History_and_etymology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1492, on his first crossing of the Atlantic, Christopher Columbus sailed past the Cape Verde Islands and met these birds there.",
+   "key_sha256": "e780069e0de1f9e21d37b39d75578c8e7ad4dfa72c974b629a525645a4edd529",
+   "note": "'encountered magnificent frigatebirds […]' carries the line.",
+   "rests_on": [
+    "wp:History_and_etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His journal says of the frigatebird that it makes boobies throw up their food, and then eats it.",
+   "key_sha256": "300ceed80fd2b2826a03cb1b055d40a029e6db5709c11256a1e2b9bc13ea38b3",
+   "note": "Grounds: 'makes the boobies […]'. The line drops 'does not sustain […]', which is an allowed omission.",
+   "rests_on": [
+    "wp:History_and_etymology/p1/s2",
+    "wp:History_and_etymology/p1/s3",
+    "wp:History_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At up to 153 kilometres an hour, it is among the fastest of all the world’s birds.",
+   "key_sha256": "f5a9119868094f5eff8a4441de0abc8a64899897d6dcb1f8149737979508568b",
+   "note": "Grounds: 'one of the […]'. The hedge 'up to' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is a seabird, yet the journal of Columbus’s voyage says it does not settle on the sea.",
+   "key_sha256": "741c45b634a8112fd9b690fdeb53d95f6349772ff061b960ecb2b56408a7af57",
+   "note": "Grounds: 'It is a […]', which carries the claim itself. But the grounds say only 'His journal for […]'; they never name Columbus, so the line's attribution is not carried by them.",
+   "rests_on": [
+    "wp:History_and_etymology/p1/s2",
+    "wp:History_and_etymology/p1/s3",
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Dampier, an explorer from England, wrote in a book of 1697 that it lives on fish and yet never lands on the water.",
+   "key_sha256": "9b14a4eb9ccab2f1785e370fd4750dcb4a5a88cfafc076c874d87fb7be4d3eb0",
+   "note": "Grounds: 'English explorer William Dampier ... published in 1697' and 'It lives on […]'.",
+   "rests_on": [
+    "wp:History_and_etymology/p4/s4",
+    "wp:History_and_etymology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "French sailors called the bird La Frégate, the frigate: a fast warship. The word frigatebird comes from that.",
+   "key_sha256": "83fa7b00ea5bf55942691319c732a83365df12d813de034b8415742fec867964",
+   "note": "Grounds: 'The word frigatebird […].'",
+   "rests_on": [
+    "wp:History_and_etymology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jean-Baptiste du Tertre, a naturalist from France, explained the name in 1667, when he described this bird.",
+   "key_sha256": "86bc588efcca668d648f34aa2b03b248ddf75c809cda622bd82156d689c7ef2c",
+   "note": "Grounds: 'given by French […]'.",
+   "rests_on": [
+    "wp:History_and_etymology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To English sailors frigatebirds were Man-of-War birds; William Dampier used that name in his book of 1697.",
+   "key_sha256": "7d8071a34fca6ab8b05e8ce517c946eb6b368a5edae78602a7cd026f7884b13f",
+   "note": "Grounds: 'English mariners referred […]' and 'This name was […] ... published in 1697'.",
+   "rests_on": [
+    "wp:History_and_etymology/p4/s3",
+    "wp:History_and_etymology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two other names for this bird: man o’ war, and frigate petrel.",
+   "key_sha256": "355c74290b89f455736d9c1735720232efff0ac0a5d8f110dbc076cff1c6d5ff",
+   "note": "Grounds: 'The magnificent frigatebird […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first it was held to be the same species as Fregata aquila. In 1914 Gregory Mathews, an ornithologist from Australia, proposed counting it as a species of its own, Fregata magnificens.",
+   "key_sha256": "5e57b8f52181b67391ee23859912b79fcbbe1335cdd0dedef7c92908ee852e88",
+   "note": "Grounds: 'originally considered to […] ... a separate species ... Fregata magnificens'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of that name is Latin. It means “splendidly” and comes from magnificus, “grand”.",
+   "key_sha256": "b06d537e40fd9b93a4d09a52cc33e85759f7bde62ee67546681110f0216aba91",
+   "note": "Grounds: 'magnificens is Latin […]\"'.",
+   "rests_on": [
+    "wp:History_and_etymology/p7/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1738 Eleazar Albin, an English naturalist and illustrator, used the name Frigate Bird in a book of his. It had a picture of the male with his red pouch.",
+   "key_sha256": "bf8c21e760d603b32708cd483f56778e7bc0f37ab5dcedfc09c3c8acf046df0f",
+   "note": "The source says the name was \"used in […]\". It also says the book \"included […]\". Leaving out \"modern\" is no fault.",
+   "rests_on": [
+    "wp:History_and_etymology/p6/s1",
+    "wp:History_and_etymology/p6/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Spanish today the name of a frigatebird is rabihorcado: “forked tail”.",
+   "key_sha256": "e912d615a495b517ba9dc33b31f1cec7ac479c4ebc53606d5ddd6d0474dcdf09",
+   "note": "The line matches \"The modern Spanish […]'\".",
+   "rests_on": [
+    "wp:History_and_etymology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which tells where the bird breeds. Left plain: the lands between Mexico and Ecuador, which are not named one by one; Peru, Brazil (only its south is named) and the mainland of Ecuador, far ends of the range that would stand apart from the other fills; the Cape Verde Islands, which lie by themselves far out in the Atlantic; and the places where only strays were seen: England, Spain, Denmark, the Isle of Man, British Columbia, Nova Scotia and the Magdalen Islands.",
+   "key_sha256": "6bcef6f78c48c0c5a5f97bbfb6124c731fca4073c636b8116fc913a52462a8cc",
+   "note": "The map fills only the four breeding places from the sentence \"breeding colonially in […]\". Peru and southern Brazil come from the \"occurs\" sentence, Cape Verde from the populations sentence, and the strays are named as in the vagrant sentence. The reasons the note gives for leaving lands plain are the page's own and claim nothing of the sources.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d6404e4c9dd083b345da633519d8252608e3d00efa3a7176c980b6be8cbfe487",
+   "note": "The sentence names Florida as a breeding place: \"breeding colonially in […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e87de286c0622331357bef704153d54e24406a774ac2078f38162a04ab42f72c",
+   "note": "The sentence names the Caribbean as a breeding place: \"breeding colonially in […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "c5c37103d5017284db3d53fb148d36365ef52be1485ce9acdf6ec557f913d56e",
+   "note": "The sentence says it breeds \"along the Pacific […]\", which carries breeding in Mexico. The words cover only Mexico's Pacific coast, but naming an end of a breeding range still says it breeds there.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Galápagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "43079838b56363600db2310255a33bb937db6788630f8315b49e510f5e099b55",
+   "note": "The breeding sentence includes the Galápagos: \"from Mexico to […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b1e1e9eb539e48a52545bc0a99fe42afb3fcc3eb66378b86ecb9f896ad490394",
+   "note": "The sentence states only \"currently classified as […]\" with no year. \"May need to […]\" states no other status.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f214c2247ca8776a3d713e1e6c714ad80094d50249a431bae005deb057b54c76",
+   "note": "\"May warrant a […]\" states no Red List status and no year. It also speaks of the Galápagos population only, not the whole bird.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red balloon",
+   "key_sha256": "cdf66dc43013289c1d9a1388c9bfed731d1902f08ad572888e603052d8621954",
+   "note": "The title rests on \"a scarlet throat […]\" and \"striking red gular […]\". It claims nothing more of what stands under it.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2da491fd1f5c1f5ba43514f12cce671741541fccabf91b96a491c67e4b433948",
+   "note": "The title stands over a weight (1.1–1.59 kg), the build ('large, lightly built', 'long narrow wings', 'deeply forked tail') and the plumage of male, female and young. All of that is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "9bfe8f2595ccb7e92073a07ea2c9f035a36da611db51adb041c6db665d43c274",
+   "note": "The grounds say 'The bird lays […]'. So 'Eggs in a clutch' fits the figure 'one clear white egg'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', so 'On the game card, the nest is:' claims only what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is a seabird, yet the journal of Columbus’s voyage says it does not settle on the sea.",
+   "key_sha256": "24c6dca929940f37dbabea563d75b9224f7257cc54be98410c0857f3811d405f",
+   "note": "The entry for […]\", and the grounds call it his journal for […]. The line fairly says \"does not settle on the sea\"; it leaves out that the journal survives only in las Casas's 1530s version, which is an omission, not a fault.",
+   "rests_on": [
+    "wp:History_and_etymology/p1/s1",
+    "wp:History_and_etymology/p1/s2",
+    "wp:History_and_etymology/p1/s3",
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "It rides up on rising warm air, now and then as far up as 2,500 m, then comes down close to the sea, again and again.",
+   "key_sha256": "6c1b94219f70102e4ea5f2dda2fd5a513f0bc8e4e113e7b3e54204ed4d12eae9",
+   "note": "The grounds say \"alternately climb in […]\". \"Now and then\" keeps the hedge \"occasionally\", and \"rising warm air\" is a plain word for thermals.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "dist",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "true",
+   "line": "A flight before it lands: up to 223 km",
+   "key_sha256": "506d05e4e56c0cef2a29708992e13651fdd976bcf0cedee7d4f7af81dd90b66d",
+   "note": "The grounds say \"covering up to […]\". The number, the unit, the hedge \"up to\" and the name all match.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "leagues",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Farthest from land: 97 km",
+   "key_sha256": "226a866c5cfcfc550c2e49201064d37b207923996243b97b7ae5d9bb30aaef3c",
+   "note": "The sentence says the bird does \"not … depart from land […]]\", which sets a limit it does not reach. \"Farthest from land: 97 km\" can be read as a distance it does reach, and the page gives as plain fact a claim from Columbus's journal.",
+   "rests_on": [
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "jrn1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "That second figure is an old one. It comes from the journal of Columbus’s voyage of 1492, which says the bird does not go further from land than 20 leagues.",
+   "key_sha256": "92c58f1bc0fbab8d512ca2851ebf634813147832124cfd1ffaaf5f3cd4d458c6",
+   "note": "The grounds name Columbus's \"first voyage across […]\" and \"His journal for […]\", which says it does \"not … depart from land […]\". The line leaves out that the journal survives only in las Casas's 1530s version, which is an omission, not a fault.",
+   "rests_on": [
+    "wp:History_and_etymology/p1/s1",
+    "wp:History_and_etymology/p1/s2",
+    "wp:History_and_etymology/p1/s3",
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The second figure stands in the article as 20 leagues, with 97 km beside it in brackets.",
+   "key_sha256": "415a09f922c628fe26b66a5a13831cd1de7470bd043b902e8b8a9f5a54081767",
+   "note": "The sentence reads \"20 leagues [97 […]]\", so 97 km stands beside the leagues in brackets, as the note says.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "leagues",
+   "kind": "fig",
+   "round": "605",
+   "verdict": "true",
+   "line": "Said to go no further from land than: 97 km",
+   "key_sha256": "bf7d33eb2b366ed3a9ff1c21fea5a2867e09e37d84caaec0f49a6abdef31aa9d",
+   "note": "The sentence says it does not \"depart from land […]]\". The number and unit match the bracketed 97 km, and \"Said to\" adds a hedge rather than dropping one.",
+   "rests_on": [
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The second figure stands in the article as 20 leagues, with 97 km beside it in brackets.",
+   "key_sha256": "e068d3d2545862bf634b182cd397a6e6d6e8e95647b4a9369aa683f083d8c16b",
+   "note": "The second figure on the page is the 97 km one. Its sentence reads \"20 leagues [97 […]]\", so 97 km does stand beside 20 leagues in brackets.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:History_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book, which calls the bird the Frigate Pelican or Man-of-War-Bird, gives its measures in inches:",
+   "key_sha256": "986eeee4857f1cb2dc4c73f0095301cf79c908056c7953723fe0b8d9c37930e0",
+   "note": "The 1840–44 book's heading reads \"THE FRIGATE PELICAN.—MAN-OF-WAR-BIRD.\" Its measures are given in inches (\"Length to end of tail 41 inches…\").",
+   "rests_on": [
+    "H:s",
+    "size13"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "hab2c",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book saw them gather on the Florida Keys about the middle of May, in flocks of fifty to five hundred pairs or more.",
+   "key_sha256": "e4bd2d484c7055edb838b759ca0787d3862ee678dd2c6c687452e6b256d56cb3",
+   "note": "The book says \"About the middle of May… as that of the Florida Keys, the Frigate Pelicans assemble in flocks of from fifty to five hundred pairs or more.\" The Keys are named as the setting of this gathering.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "eat2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "For a dead fish or a crab, an 1840–44 book says, it comes down to the water as gulls do, wings held high and beating until its bill has done the work. Then it rises at once into the air and devours its prey.",
+   "key_sha256": "18494627da2e2de1e626e21bedb82091cef8ab893bbb0f909aa1ca724f740227",
+   "note": "The book says \"in want of a dead fish, a crab… approaches the water in the manner of Gulls, holding its wings high, and beating them until the bill has performed its duty… immediately rises in the air and devours its prey\". The line only leaves out the garbage.",
+   "rests_on": [
+    "food13"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "chase1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book names the birds that must feed it: the Cayenne Tern, other terns and several small gulls. It forces them to drop the fish they have just caught, or to bring it up.",
+   "key_sha256": "d6c03a372b3d7effe8f927e54728802a41ee736a529f09d2498bd36efd40ef38",
+   "note": "The book says \"The Cayenne Tern, and other species of that genus, as well as several small Gulls… are its purveyors, and them it forces to disgorge or drop their prey.\" It also says \"forces it to drop or disgorge the fish which it has just caught.\"",
+   "rests_on": [
+    "food17",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book says the nests are usually on trees that hang over the water. They are flattish and not very large: sticks laid across each other, about two inches high.",
+   "key_sha256": "a2b7b53019ad22212870bbfabb02624767d7c680376be19833dcf7e8bde6b45e",
+   "note": "The book says \"usually placed… on such trees as hang over the water\" and \"sticks crossing each other to the height of about two inches, and are flattish, but not very large.\" The line keeps both the \"usually\" and the \"about\".",
+   "rests_on": [
+    "nest4",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book says the young are covered with yellowish-white down and look at first as if they had no feet. They do not leave the nest until they can follow their parents on the wing.",
+   "key_sha256": "f3f95fee9aff1789815ee8af86104176af51edd637a5b82c8de24c26f66a62d5",
+   "note": "The book says \"covered with yellowish-white down, and look at first as if they had no feet\" and \"do not leave the nest until they are able to follow their parents on wing.\"",
+   "rests_on": [
+    "size3",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book held its power of flight to be greater than that of perhaps any other bird. On the ground, the same book says, these birds move with great difficulty.",
+   "key_sha256": "8c6e6090ccf785e488a299be9c212244d4769f7bfd32eba1887feef7edd545fb",
+   "note": "The book says \"a power of flight which I conceive superior to that of perhaps any other bird\" and \"they move with great difficulty on the ground.\" The line keeps the hedge \"perhaps\".",
+   "rests_on": [
+    "habits12",
+    "habits8"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "snd1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "In the air it is silent. At its nest it makes rattling sounds of several kinds. The only note the 1840–44 book’s writer heard from these birds was a rough croak.",
+   "key_sha256": "cf6df3940775c20650274da82bd84e97c89d362804849a4499595ae908866bed",
+   "note": "Wikipedia says \"silent in flight […]\". The book says \"the only note which I heard them utter was a rough croaking one.\"",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Florida is filled whole for the Florida Keys, and Texas for its bays; the Gulf of Mexico is a gulf, not a land, and is not filled. Nor are South Carolina and North Carolina: the book names them as limits that the bird rarely passes.",
+   "key_sha256": "fac1bbb1376b11756acc57aeeea837a2a94b7f7df4a40dc48a3a598e5e5c1eab",
+   "note": "The map fills Florida (Breeds) for \"Resides constantly on and about the Florida Keys\" and Texas (Lives) for \"Bays of Texas\". It does not draw the Carolinas, which the book gives only as limits: \"rarely seen to the eastward of North Carolina\" and \"rarely travels farther eastward than the Bay of Charleston in South Carolina\".",
+   "rests_on": [
+    "range4",
+    "range5",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book had it all year about the Florida Keys and ranging over the Gulf of Mexico, but rarely seen east of North Carolina.",
+   "key_sha256": "3838d7960fc9d20897859d2bdc60903b8a5b8fc49f93a9195090d84c2fe41522",
+   "note": "The book says \"Resides constantly on and about the Florida Keys\" and \"Ranges over the Gulf of Mexico… but rarely seen to the eastward of North Carolina.\" \"Resides constantly\" carries \"all year\".",
+   "rests_on": [
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "About two thousand of these birds have their nests on the Galápagos Islands. One study, of 2011, found that they differ from the other birds of their species in their genes and in their build.",
+   "key_sha256": "5f52d5ae0ae443e74661cf90eb11c518a92f04b2ad0f45a30ab8f93a84b810dd",
+   "note": "The grounds give \"approximately two-thousand […]\" and a \"2011 study\" that found the Galápagos bird \"genetically and morphologically distinct\".",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s6"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ffm",
+   "kind": "say",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "An 1840–44 book tells of one that was fifty yards above the sea when it spied a porpoise in full chase, shot down, and in passing seized the mullet that had escaped.",
+   "key_sha256": "71272e87fe97a5f70ae82ac8dafd5acfafa599a08ebadf27011c3af77bd39e96",
+   "note": "The book says the bird \"launches towards the spot\", not that it shot down. The downward direction is implied by \"fifty yards above the sea\" but is not stated; the rest matches \"in passing seizes the mullet that had escaped\".",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ffmb",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The fish was too large for its gullet, and the bird rose with it, munching it all the while.",
+   "key_sha256": "fc863f07a15a76ed3c0bbef3f8744e95ecff2998fe9de1fd9c51819cfb8d3cdd",
+   "note": "The book says \"having obtained a fish too large for his gullet, he rises, munching it all the while\".",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ff4",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book says these birds rob each other’s nests of what they are made of, and snap dry twigs off the trees as they fly swiftly past, with a single grasp of the bill.",
+   "key_sha256": "602e2677e91fce95fff6699beda7f5ff5dca36e39c2de66cb2fd47b3a122d705",
+   "note": "The book says \"pillage each other’s nests of their materials\" and \"break the dry twigs of trees ... passing swiftly on wing, and snapping them off by a single grasp of their powerful bill\"; the year 1840–44 matches.",
+   "rests_on": [
+    "nest2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “rarely travels farther eastward than the Bay of Charleston in South Carolina”, and the map does not draw it: a limit: the book says the bird rarely goes beyond it.",
+   "key_sha256": "8e8cad4550c6e15859a8a9838569479a2ceb70e2775127077d26357ab33f4c6f",
+   "note": "The book says \"rarely travels farther eastward than the Bay of Charleston in South Carolina\", which is a limit, and the map lists it as named, not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “rarely seen to the eastward of North Carolina”, and the map does not draw it: a limit: the book says the bird is rarely seen beyond it.",
+   "key_sha256": "605477d762c5e8dcb5d9659db50247c0da37b88c2cfdf7e3d16c487ec0a6b40b",
+   "note": "The book says \"rarely seen to the eastward of North Carolina\", which is a limit, and the map lists it as not drawn.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. Mexico, Peru and Brazil are filled for a sentence of Wikipedia’s that gives the ends of the range on the two coasts; it names the north of Mexico and the south of Brazil, and no land between the ends. The Galápagos Islands are filled for another sentence. Left plain: the Caribbean and the mainland of Ecuador, breeding places in the second line below; Barbuda, with its colony; Cape Verde, where the birds are thought to be very few; and North Carolina, the book’s limit.",
+   "key_sha256": "074ab54fa80afb00174b8c460acf5c21f2e43dc5778517378c5873ddd3c61004",
+   "note": "The map's fills (Lives: Texas, Mexico, Peru, Brazil; Breeds: Florida, Galapagos Islands) match the book's \"Florida Keys\" and \"Bays of Texas\", the range sentence \"between northern Mexico […]\", and the Galápagos nesting sentence. The places left plain (Caribbean, Ecuador, Barbuda, Cape Verde, North Carolina) are unfilled and are described as their sentences say.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "range4",
+    "range5",
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Resides constantly on and about the Florida Keys, where it breeds in vast numbers on trees”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f7d9d59de9baba33e8d03cdd8cfaa042c3817aed1abaab4a8e0d01c9f76fe98f",
+   "note": "\"Resides constantly on and about the Florida Keys, where it breeds in vast numbers\": the Keys are only a part of Florida, which the rule allows, and \"breeds\" carries the Breeds fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Ranges over the Gulf of Mexico, Bays of Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81af9432b68317c687392b3ae0d9fe74655a1629fd0f8cc39c1a6b6585c5aa43",
+   "note": "\"Ranges over the Gulf of Mexico, Bays of Texas\" names Texas as a place the bird is found. The bays are only a part of Texas, which the rule allows, and the Lives fill fits.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "732bec4a29cc8d21163a6abbd2ce8725c55053ae04a7f9527d3e1d24d3f7c2e5",
+   "note": "\"occurs over tropical […]\" names northern Mexico as an end of a range that runs along Mexico's coast, so the bird is said to occur off Mexico. Strictly the sentence speaks of waters off the land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "0d4fa36288f4b36994057073d272d5a1c6ad546c6cfafbfc1dd9be3c12b63ef9",
+   "note": "The sentence says “between northern Mexico […]”. Peru is named only as the limit of a stretch of waters, so it is unclear whether the range reaches into Peru or stops at it.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6dd874b1355e6bf5e6d232c59f76034a29dabc4d99f3caac30f9071a2c5eec6d",
+   "note": "“between Florida and […]” ends the range inside Brazil, so the Brazilian coast north of that end lies within the range and the bird occurs there.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Galápagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "38fd40f69089e7fd96db22ae86262a13c7de87e04d22bfb96f739c49cb44ea50",
+   "note": "“approximately two-thousand […]” says the bird breeds there, which carries the “Breeds” fill.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "An 1840–44 book says:",
+   "key_sha256": "a051f99561ecc90617787218a736e29a0ddcef174bafe55ba5fd629b1d089675",
+   "note": "The ground is Audubon, The Birds of America, vol. 7, 1840–44, p. 17, “Weight 3 lbs. 6 oz.” The kind of source and the years are right.",
+   "rests_on": [
+    "size30"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5983cdda520eee647d631c720590b758ed161b13f377e30c2803d3479bda2b6e",
+   "note": "What stands under the title is all size and look: Audubon’s and the article’s measures and weights, “lightly built… brownish-black plumage […]”, and the colours of male and female.",
+   "rests_on": [
+    "H:s",
+    "size13",
+    "size13",
+    "wp:Description/p1/s2",
+    "size30",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "which",
+   "kind": "say",
+   "round": "622",
+   "verdict": "true",
+   "line": "Florida is filled whole for the Florida Keys, and Texas for its bays; the Gulf of Mexico is a gulf, not a land, and is not filled. Nor are South Carolina and North Carolina: the book names them as limits that the bird rarely passes.",
+   "key_sha256": "0805c9bf7430d9a23e73c8704aa0b973e5d92bad3d321c62b23c2943bb7e1f84",
+   "note": "The legend fills Florida (Breeds) for \"Resides constantly on and about the Florida Keys, where it breeds\" and Texas (Lives) for \"Bays of Texas\". The book names North Carolina and South Carolina only as limits: \"rarely seen to the eastward of North Carolina\" and \"rarely travels farther eastward than the Bay of Charleston in South Carolina\".",
+   "rests_on": [
+    "range4",
+    "range5",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "ffm",
+   "kind": "say",
+   "round": "622",
+   "verdict": "true",
+   "line": "An 1840–44 book tells of one that was fifty yards above the sea when it spied a porpoise in full chase, launched itself towards the spot, and in passing seized the mullet that had escaped.",
+   "key_sha256": "e797e692a9a3b835507de59c3b9640a7db959f775f447ca51067e0d979cf12ed",
+   "note": "The source says \"Already fifty yards above the sea, he spies a porpoise in full chase, launches towards the spot, and in passing seizes the mullet that had escaped\". The line keeps these words and the book's years 1840–44.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "622",
+   "verdict": "true",
+   "line": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. Mexico and Brazil are filled for a sentence of Wikipedia’s that gives the ends of the range on the two coasts; it names the north of Mexico and the south of Brazil, and no land between the ends. Peru, the other end on the Pacific side, is given there only as a limit and is left plain. The Galápagos Islands are filled for another sentence. Left plain too: the Caribbean and the mainland of Ecuador, breeding places in the second line below; Barbuda, with its colony; Cape Verde, where the birds are thought to be very few; and North Carolina, the book’s limit.",
+   "key_sha256": "c6fa2ebae7cb20647bab42ac393cd7c297f8b22f3308937e57e8a5f6795eb8e7",
+   "note": "The note matches the legend and its sentences: Florida and Texas from the book, and Mexico and Brazil from \"between northern Mexico […]\", where Peru is only a limit. The Galápagos rest on \"nest on the […]\"; Barbuda, Cape Verde (\"extremely low\") and North Carolina are rightly described as not drawn.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "range4",
+    "range5",
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "622",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "418f27ddac87b95849987815d04a5e3a23dc342ae0c3570e5ac3ccc0ac94dd55",
+   "note": "The title stands over the book's measures and weight, the article's weight and plumage (\"brownish-black plumage […]\") and the differences between the sexes (\"slightly larger than […]\"). It claims nothing beyond these.",
+   "rests_on": [
+    "H:s",
+    "size13",
+    "size13",
+    "wp:Description/p1/s2",
+    "size30",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "which",
+   "kind": "say",
+   "round": "626",
+   "verdict": "true",
+   "line": "Florida is filled whole for the Florida Keys, and Texas for its bays; the Gulf of Mexico is a gulf, not a land, and is not filled. Nor are South Carolina and North Carolina: the book names them as limits that the bird rarely passes.",
+   "key_sha256": "3072dc3669232da5f615f02756483b02b9b8ed564ff01c261df3994f581e561a",
+   "note": "The book says the bird \"breeds in vast numbers\" on the Florida Keys and \"Ranges over the Gulf of Mexico, Bays of Texas\". Under the rule, filling the whole area for only a part of it is no fault. North and South Carolina appear only as limits: \"rarely seen to the eastward of North Carolina\" and \"rarely travels farther eastward than the Bay of Charleston in South Carolina\".",
+   "rests_on": [
+    "range4",
+    "range5",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "626",
+   "verdict": "doubt",
+   "line": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. The Caribbean, Mexico, the mainland of Ecuador and the Galápagos Islands are filled as breeding places for sentences of Wikipedia’s. Mexico and Ecuador are the two ends of a stretch of Pacific coast: each is filled whole, and the lands between, which the sentence does not name, stay plain. Brazil is filled for another sentence, which names its south as the end of the range on the Atlantic side; Peru, its end on the Pacific side, is given there only as a limit and is left plain. Plain too: Cape Verde, where the birds are thought to be very few, and North Carolina, the book’s limit.",
+   "key_sha256": "e6e01544b984f3defbf182f73d8defbec33cb9220cd03d7a38cae245bd6ba107",
+   "note": "Most of the note is carried by its grounds: the 1840–44 book, \"breeding colonially ... from Mexico to […]\", and Cape Verde \"thought to be […]\". But in \"between northern Mexico […]\", Peru and southern Brazil stand alike as ends of the range. The note calls Peru \"only a limit\" while Brazil is filled, so that line claims a difference the sentence does not make.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Status/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s1",
+    "range4",
+    "range5",
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "626",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6cf32d0b5fc5542e1bbcfcf6adb59bae5fb9cbee35dc41286394c315fcb45cf7",
+   "note": "The sentence says \"breeding ... along the Pacific […]\", which names Ecuador as an end of the breeding coast. That carries \"Breeds\" for its mainland under the clause the page gives.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "627",
+   "verdict": "true",
+   "line": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. The Caribbean, Mexico, the mainland of Ecuador and the Galápagos Islands are filled as breeding places for sentences of Wikipedia’s. Mexico and Ecuador are the two ends of a stretch of Pacific coast: each is filled whole, and the lands between, which the sentence does not name, stay plain. Brazil is filled for another sentence, which gives the south of Brazil as the end of the range on the Atlantic side. Peru, the end on the Pacific side in that sentence, is not filled. Plain too: Cape Verde, where the birds are thought to be very few, and North Carolina, the book’s limit.",
+   "key_sha256": "aa9bd3926fc4cf64058aca9b36a17a4945bf363168101fe6293904dc3f6413e9",
+   "note": "The note matches the map: Texas and Brazil are under Lives; Florida, the Caribbean, Mexico, Ecuador (main part) and the Galápagos are under Breeds; Peru, Cape Verde and North Carolina are not filled. Each part rests on its grounds: Audubon's 1840–44 'Florida Keys' and 'Bays of Texas', Wikipedia's 'from Mexico to […]', and the book's 'rarely seen to the eastward of North Carolina'. Ecuador 'filled whole' fits 'main part', since the note means the mainland as one area apart from the Galápagos.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Status/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s1",
+    "range4",
+    "range5",
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "632",
+   "verdict": "doubt",
+   "line": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. The Caribbean, Mexico, the mainland of Ecuador and the Galápagos Islands are filled as breeding places for sentences of Wikipedia’s. Mexico and Ecuador are the two ends of a stretch of Pacific coast: each is filled whole, and the lands between, which the sentence does not name, stay plain. Another sentence tells the whole range by its ends. On the Atlantic side it ends in the south of Brazil: that is a part of Brazil, and Brazil is filled whole for it. On the Pacific side it ends at Peru: the sentence gives that land’s name alone and does not say whether the range reaches into Peru, so Peru is not filled. Plain too: Cape Verde, where the birds are thought to be very few, and North Carolina, the book’s limit.",
+   "key_sha256": "1b0dc14495bd326cf95ea657f168ce7e2999e79fcbf41baf1356476cee4a026e",
+   "note": "Most of the note matches the map and the sources: Texas \"Lives\", Florida, Caribbean, Mexico and Galápagos \"Breeds\", Brazil \"Lives\", and Peru, Cape Verde and North Carolina unfilled. But it says Mexico and Ecuador are \"each filled whole\", while it also says \"the mainland of Ecuador\" and the map gives \"Ecuador (main part)\". The note's reasoning also fills Brazil from a range end (\"between Florida and […]\") while refusing Peru from a range end of the same sentence.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Status/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s1",
+    "range4",
+    "range5",
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "632",
+   "verdict": "doubt",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7dc60dec131053524ee59a12354445d47435006451e15bcc25dc41bbf861d7a0",
+   "note": "The sentence says the bird \"occurs over tropical […]\". \"Southern Brazil\" is the limit of a range over waters off the coast, and it is unclear that this says the bird lives in Brazil. The page treats the Peru end of the same sentence as not carrying a fill.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "which",
+   "kind": "say",
+   "round": "633",
+   "verdict": "true",
+   "line": "Florida is filled whole for the Florida Keys, and Texas for its bays; the Gulf of Mexico is a gulf, not a land, and is not filled. Nor are South Carolina and North Carolina: the book names them as limits that the bird rarely passes.",
+   "key_sha256": "aa2ff648831715010a6846b011615e80c0411f187d1ce10cdd7d9fa54df77ac9",
+   "note": "The book has the bird residing on and about the Florida Keys and ranging over the 'Bays of Texas', each a part of its area, which the rule allows. It names South Carolina ('rarely travels farther eastward than the Bay of Charleston') and North Carolina ('rarely seen to the eastward of') only as limits, and the Gulf of Mexico is a sea.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fregata magnificens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "633",
+   "verdict": "true",
+   "line": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. The Caribbean, Mexico, the mainland of Ecuador and the Galápagos Islands are filled as breeding places for sentences of Wikipedia’s. Mexico and the mainland of Ecuador are the two ends of a stretch of Pacific coast: both are filled, and the lands between, which the sentence does not name, stay plain. Another sentence tells the whole range by its ends, as a range over the sea off the two coasts; its ends in the south are Peru and the south of Brazil. It does not say that the bird lives in either land, and neither Peru nor Brazil is filled. Plain too: Cape Verde, where the birds are thought to be very few, and North Carolina, the book’s limit.",
+   "key_sha256": "7fcf406a9745327267e966eea1e8e2d4daa23a3972ba843f6219be463df985d3",
+   "note": "The 1840–44 book names the Florida Keys and the Bays of Texas. Wikipedia's 'breeding colonially in […]' carries the breeding fills. 'between northern Mexico […]' gives only the range's ends over the waters, and Cape Verde is […]'; the note says all of this rightly.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Status/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s1",
+    "range4",
+    "range5",
+    "wp:Status/p2/s1"
+   ]
+  }
+ ]
+}

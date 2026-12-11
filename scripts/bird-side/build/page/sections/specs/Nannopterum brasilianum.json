@@ -1,0 +1,715 @@
+{
+ "bird": "Nannopterum brasilianum",
+ "slug": "neotropic-cormorant",
+ "name": "Neotropic Cormorant",
+ "sources": {
+  "wikipedia": "Neotropic_cormorant",
+  "wikidata": "Q117254632"
+ },
+ "why": [
+  "The lead is the bird’s reach: Wikipedia’s article opens with a cormorant of middle size that lives all over the tropics and subtropics of the Americas. The page has no picture, so the lead carries a ruler: the article’s length beside the 1888–89 book’s, and the spread wings.",
+  "The book’s own passages (how the bird swims, sits, flies and calls at night) carry Behaviour; the article carries Food, Nesting and the story of the names. Habitat was thin (one sentence on coasts and inland waters) and is told in the lead’s first line; Range is titled “Where it lives”. The article has no part on conservation, so that part holds Wikidata’s status and what the book reports of how common the bird was."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A cormorant of the American tropics",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This medium-sized cormorant is found all through the tropics and subtropics of the Americas, on coasts (some mangrove areas among them) and on inland waters.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "64",
+         "unit": "cm",
+         "as": "64 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its length in an 1888–89 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "100",
+         "unit": "cm",
+         "as": "100 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "You can often see it perched on wires, which sets it apart from other cormorants.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "An adult male’s weight",
+       "stat": {
+        "id": "weight",
+        "fig": "1.1–1.5",
+        "unit": "kg",
+        "as": "1.1 to 1.5 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "Beside the double-crested cormorant, which is larger and looks heavier, it is slender and small. Its tail is long, and its neck is often bent like an S.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "size2b",
+      "say": "Adult females weigh 50 to 100 g less than adult males. Southern birds tend to be larger than northern ones.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird is mostly black. Its throat patch is yellow-brown, and its upper wings are a little greyer than the body. Young birds are brownish.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "A book of 1888–89 describes it as black, the feathers edged with metallic green, the bill and the bare skin of the face yellow. Its measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 30·0 inches",
+      "to": "tail 6·0"
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "shrimp"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small fish are its main food. It also takes shrimp, frogs, tadpoles and water insects, dragonfly nymphs for example.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Little is known of its prey. Inland birds seem to eat plentiful small fish of ponds and sheltered inlets, such as the sailfin molly: fish under 10 cm long that weigh a gram or two.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It hunts by diving, and drives itself along under water with its feet. A dive is short: 5 to 15 seconds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5",
+        "unit": "eggs",
+        "as": "Up to five chalky, bluish-white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25–30",
+        "unit": "days",
+        "as": "about 25–30 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "birthw",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are chalky and bluish-white, and soon get stained in the nest. Most pairs lay three, but on average fewer than two hatch.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Sticks are built into a platform for the nest. A hollow in its middle is ringed with twigs and grass.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It stands in a bush or a tree, a few metres above the ground or the water. The birds are monogamous and nest in colonies.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents sit on the eggs and feed the young until about the 11th week; by week 12 the young are independent. A pair raises one brood a year.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 says it is always seen swimming, or else sitting. When approached on the water it sinks its heavy body lower and lower,",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "beh1q",
+      "quote": "habits2",
+      "from": "until only the slanting snake-like head and neck are visible",
+      "to": "until only the slanting snake-like head and neck are visible"
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On the bank or on a dead branch, the same book says, it sits erect with raised beak, and never moves from this pose until forced to fly.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It always rises reluctantly and with great labour, the book adds; its flight is straight and rapid, the wings beating without a pause.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "By day it is a silent bird, the 1888–89 book says. But many birds roosting together on a dead tree over the water keep up deep, harsh, powerful notes all night long.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      }
+     },
+     {
+      "area": "PRY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "not uncommon in Paraguay",
+       "to": "not uncommon in Paraguay"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "at Concepcion in Entrerios",
+       "to": "at Concepcion in Entrerios"
+      },
+      "why": "one place where an observer found the bird, named with the district it lies in; the map marks no single place of that kind"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "In the vicinity of Buenos Ayres",
+       "to": "resident in Chupat"
+      },
+      "why": "the first is the country round one place, and the map marks no single place of that kind; “Chupat” is the book’s name for where one observer found the bird, and the map marks nothing under that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "name2",
+       "from": "very abundant in La Plata",
+       "to": "the Patagonian rivers"
+      },
+      "why": "“La Plata” is the book’s own name for a region, which the map does not mark under that name; the Patagonian rivers are rivers, and the map marks no river"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole for the book’s “Central and South America”, though the book speaks of sea-coasts and inland waters. Central America is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range1",
+     "range3",
+     "range4",
+     "name2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Mexico and Central America"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Californian coasts"
+     }
+    },
+    {
+     "area": [
+      "CUB",
+      "BHS",
+      "su-TTD"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bahamas",
+      "to": "Trinidad"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1888–89, but for Central America (listed under Wikipedia’s words “Mexico and Central America”), California, Cuba, the Bahamas and Trinidad, which sentences of Wikipedia’s add. California is filled whole for its coast. The rest of the United States is not filled: the Gulf coast and the middle Rio Grande of the first line below are a coast and a river, which the map does not mark. Nor does it mark the book’s “Concepcion in Entrerios”, “Buenos Ayres”, “Chupat”, “La Plata” and Patagonian rivers.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "nd1",
+     "nd2",
+     "nd3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the north its range starts in the United States: on the coasts of the Gulf and of California, and on the middle Rio Grande. From there it takes in Mexico and Central America and reaches the south of South America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The bird also breeds on Cuba, on Trinidad and in the Bahamas.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It mostly stays all year where it lives. Now and then some birds wander north during the warmer months.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of 1888–89 passes on what observers found: the bird “not uncommon” in Paraguay, an “abundant resident” at “Concepcion in Entrerios”, and common and resident in “Chupat”.",
+      "on": [
+       "range3",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Peru the Uru people fish with the help of this cormorant.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Anyone who did not know the night calls of a roost, a book of 1888–89 says, would imagine numerous pigs or peccaries grunting close by.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is known to hunt in groups, too. Several birds beat their wings on the water, and so drive fish ahead of them into the shallows.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the olivaceous cormorant. In southern South America it goes by an indigenous name, biguá.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1888–89 book heads its account “Brazilian Cormorant”, yet calls that name “certainly inappropriate and misleading”, since the bird is very abundant in “La Plata”, where its native name is “Viguá”.",
+      "on": [
+       "H:s",
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A Dutch naturalist, Willem Piso, documented the bird in 1658 after travels in Brazil. From that record Johann Friedrich Gmelin described and named the species in 1789, placing it among the petrels.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "Its genus used to be Phalacrocorax. After a study of 2014 it was moved, together with the double-crested and the flightless cormorant, to the genus Nannopterum.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam5b",
+      "say": "Nannopterum, from Ancient Greek words for “dwarf” and “wing”, was first made in 1899 for the flightless cormorant.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Many authors long preferred a description of 1805, under the name Pelecanus olivaceus, because they held it uncertain which birds Piso had seen.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a turn in the history of the scientific name that needs more explaining than a child of ten wants; Its names has four tiles already"
+  },
+  {
+   "say": "Later the name Phalacrocorax brasilianus came into use, after it was argued that Piso’s account and paintings do show this bird.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the same history of names; the page says only that the genus used to be Phalacrocorax"
+  },
+  {
+   "say": "The group of three cormorants is the nearest relative of another genus, Leucocarbo.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “clade” and “sister” explained; not for a child of ten"
+  },
+  {
+   "say": "The genus Nannopterum was the work of Richard Bowdler Sharpe, an ornithologist from England.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the line on the genus keeps the year and the bird the name was made for"
+  },
+  {
+   "say": "In the breeding season thin white feathers are also scattered over head and neck, at the sides.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the article’s word for them is a hard one; the line keeps the white tufts and the white edge of the throat patch"
+  },
+  {
+   "say": "The little fish that inland birds seem to eat belong to a group called Poecilia.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "a genus name; the line names the sailfin molly, which the sentence singles out"
+  },
+  {
+   "say": "A figure for the fish (under 10 cm) and a figure for the broods in a year (one).",
+   "on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the article is short and the page may show only 34 of Wikipedia’s own words; both are said in a line"
+  },
+  {
+   "say": "Near “Buenos Ayres”, the 1888–89 book says, several well-known authorities had met with the bird.",
+   "on": [
+    "range4"
+   ],
+   "why": "a report that does not say how common the bird was; the line keeps the three places for which the book does"
+  },
+  {
+   "say": "The 1888–89 book also calls it very common in the Patagonian rivers.",
+   "on": [
+    "name2"
+   ],
+   "why": "the page ran long; the line on the old name keeps the first of the book’s two reasons"
+  },
+  {
+   "say": "Gmelin’s name for it was Procellaria brasiliana.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; the line says that he put it among the petrels"
+  },
+  {
+   "say": "In the breeding season it grows white tufts at the sides of its head, and the throat patch gets a white edge.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; Size and look keeps the colours of the grown bird and of the young"
+  },
+  {
+   "say": "Scientists tell apart at least two subspecies. One lives from Nicaragua northwards, the other further south.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the page ran long, and “subspecies” is a hard word; Range keeps the lands and the islands"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Neotropic cormorant”, the revision of 26 January 2026: no sentence speaks of either. Wikidata, item Q117254632: the status, and nothing on either. Sclater & Hudson, 1888–89, vol. 2, pp. 91–92: how common the bird was in some places, and nothing on either."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 64 cm, the 1888–89 book 30 inches, which is 76.2 cm. Both stand on the ruler of the lead, each named for its source. The article says that southern birds tend to be bigger, and the book is about the birds of Argentina; the page does not draw that link, since no source in hand does.",
+  "The wingspan: Wikipedia’s 100 cm stands alone. Wikidata’s 101 cm rests on a work this site links and never copies, and is not shown; the card prints 102.",
+  "The clutch: the article has up to five eggs, and most pairs laying three. Wikidata’s “litter size” is 3.5, by its look a mean, and is not shown.",
+  "Wikidata’s only mass is 42 gram, marked “birth weight”. It is shown under Nesting as Wikidata’s figure and named “Weight at birth”; no source in hand says whether it was taken at hatching. The adult’s weight is Wikipedia’s, and it is the male’s; the female’s is told as a difference.",
+  "The article calls the bird medium-sized in its opening and small and slender in its description, where it is held against the double-crested cormorant. The page says both, the second with the bird it is compared with.",
+  "The dive of 5 to 15 seconds is said in a line: the build has no unit for seconds.",
+  "The voice and the way it swims, sits and flies are the 1888–89 book’s alone; the article says nothing of calls. Each line names the book.",
+  "The native name: the article writes biguá, the book “Viguá”. Both are shown, each with its source.",
+  "The book’s older names of places (“Buenos Ayres”, “Chupat”, “Entrerios”, “La Plata”) stand in quotation marks as the book writes them and are not explained: no source in hand explains them. The book’s scientific name for the bird, Phalacrocorax brasilianus, is not shown; the article says the genus used to be Phalacrocorax.",
+  "The map, South America: the book’s line names the sea-coasts and inland waters of Central and South America. South America is filled whole for it (the rule of names: the book names the continent; a part fills the whole). The article names the south of South America as the far end of the range, so the fill does not rest on the old book alone. Paraguay, which the book names outright (“not uncommon”), is listed as a fill of its own inside the continent.",
+  "The map, Central America: not filled for the book’s words, which name a region and no land (on earlier pages a second reader would not take the map’s area, which also holds Mexico, for the book’s words). It is filled for the article’s sentence, which carries the range across Mexico and the lands of Central America (clause “named”).",
+  "The map, the United States: the article’s sentence starts the range on the Gulf coast, on the coast of California and on the middle Rio Grande. California is a state of the map’s set and joins the filled Mexico: it is filled whole (clause “end”). The Gulf coast and the Rio Grande are a coast and a river with no area of their own, and small beside the land; the United States is not filled whole for them, and the line under the map says so.",
+  "The map, the islands: Cuba, the Bahamas and Trinidad are filled as “Breeds” for the article’s sentence that names the three as breeding lands (clause “named”). Trinidad is drawn as the island alone, without Tobago.",
+  "The map, places not drawn: the book’s “Concepcion in Entrerios”, “Buenos Ayres”, “Chupat”, “La Plata” and the Patagonian rivers. The map’s set has no province of Argentina, and no source in hand says which land “La Plata” is; all lie, as far as this writer knows, inside the filled South America. Peru (the Uru people) is named in a line of the page and lies inside the filled South America; Brazil is named only for a naturalist’s travels.",
+  "The map, what a reader of the page may miss: the legend lists the area Central America under Wikipedia’s words for Mexico and Central America; in the map’s set that area holds Mexico too, so Mexico is filled. The line under the map does not say so in so many words: a second reader doubted a wording that did, since nothing shown to the reader says what the area holds.",
+  "Conservation: the article has no sentence on a status, a threat or a trend. The part holds Wikidata’s status (Least Concern, looked up in 2026) and what the 1888–89 book reports of how common the bird was in its day, which is no statement about today.",
+  "The lead: the bird’s wide range over tropical America is taken as what it is known for; the perching on wires, which the article sets against other cormorants, stands beside it.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Food: small fish, the main food, have no picture in the build and are said in a line. The pictures under “frogs” and “shrimp” are new pairs that no reader of pictures has held yet; the beetle under “insects” is a stand-in a reader has held, and the line under the pictures names it.",
+  "The second readings: two notes were reworded after the first round. The reason why “Buenos Ayres” and “Chupat” are not drawn first called Chupat a second place; a reader doubted that the book shows what Chupat is, and the reason now says only that it is the book’s name for where an observer found the bird. The line under the map first spoke of Mexico with Central America; it now names the area as the legend does.",
+  "Length: 53 statements and about 1,060 words on the face, a little above the guide’s 900 to 1,000 for a page with a map; the map with its legend and its two lines takes about 270 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

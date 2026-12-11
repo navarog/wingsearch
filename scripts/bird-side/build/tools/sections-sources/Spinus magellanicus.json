@@ -1,0 +1,26 @@
+{
+ "bird": "Spinus magellanicus",
+ "files": {
+  "sections/wikipedia/Hooded_siskin.html": {
+   "url": "https://en.wikipedia.org/wiki/Hooded_siskin",
+   "fetched": "2026-12-08T00:07:02Z",
+   "bytes": 187001,
+   "sha256": "4c13104d086575f8723d6e45d8d1904fda4d56039830b3533e806aee31441656",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075872.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075872.json",
+   "fetched": "2026-12-05T05:32:22Z",
+   "bytes": 113955,
+   "sha256": "cb25bf7bfa5a2d6ea499a88a7e61cfe5ede9e437eb624f63901f104815b85482",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075872.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075872",
+   "fetched": "2026-12-08T00:07:13Z",
+   "bytes": 414058,
+   "sha256": "3f90c112c24a6fc8b93f3dd8bf412895efdcd7235a5bb267248d646d92515ea6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

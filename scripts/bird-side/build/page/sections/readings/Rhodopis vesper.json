@@ -1,0 +1,924 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To attract a mate, a male hovers before a female and swings up and down and from side to side, in the shape of a U.",
+   "key_sha256": "aba75e92593f7ecdcf460921120dfd3921e772a1f001a17f2ed169a73df1f1b0",
+   "note": "The grounds say only \"they\" hover before a female in a \"U […]\"; they never say the displaying bird is the male, though the gorget flaring suggests it. Reading the motion itself as tracing a U is a fair reading of \"U-shaped\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "hover",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How close to her he hovers: about 10–15 cm",
+   "key_sha256": "2abf776ef72129944271cd78119b3b06602ea804c70f83821726dc164c789df2",
+   "note": "\"hover about 10 […]\": the number, the unit, the span and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the while he sings and flares his bright gorget: a patch of shimmering colour that only males have.",
+   "key_sha256": "4e8f432da527fed47f20f067b935e1feb00a4f9a6b4244cc99268ad640fed883",
+   "note": "\"sing, flare their […]\" carries \"only males have\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He also spreads his tail feathers and waves them from side to side.",
+   "key_sha256": "e1e51588b6f874f1b595a2fdbe06e7f3f7fdfb4b9cbaf830c38622111a848a02",
+   "note": "\"They spread their […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In ordinary flight these birds beat their wings without a break, at a fairly even rate. But high-speed video of the display shows a trick: for a tiny part of a second the male stops flapping and tucks his wings in.",
+   "key_sha256": "2ca7d0e45e49cd9a37ba4ce594dd92f1135cc4f009e5e67cbdb9bf602018d978",
+   "note": "\"During normal flight […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He sinks a little before he flaps again, so he seems to bounce on the spot.",
+   "key_sha256": "5d81cf3d9baeb371f67de41a48d37f284b156caf7e57bf75a83c5fecdf3979fd",
+   "note": "\"causing them to […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–13.5 cm",
+   "key_sha256": "4969e510ffaeed44dddce3581ccb18fd4c050c00198cafe2759a7e46fa61db04",
+   "note": "\"11 to 13.5 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 4 g",
+   "key_sha256": "7c6b46b7004b3a1d2144c2ea26ebbb6115dda4c9695c543ed2c18cc7777bd972",
+   "note": "\"weighs about 4 […])\", and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In male and female alike the bill is long and black and curves downward. Above, the birds are olive green, with a cinnamon rump.",
+   "key_sha256": "26ec12cd84d933dcf4f834f89bbc359140db160927285f28abfdfbeadaa27f89",
+   "note": "\"Both sexes have […]\". Leaving out the uppertail coverts is only an omission.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behind the eye a female has a little white dot, a male a longer white stripe.",
+   "key_sha256": "4e6866967f842a64425a4196e143acff6b03f6b77fd5bd1c9b95301d3b7d4f7e",
+   "note": "\"Females have a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s gorget shimmers in colours that run from a rosy violet to purple, and it is turquoise at the back. His tail is deeply forked.",
+   "key_sha256": "eda89fe971ebd5ba9d75ee8e61172ddc249528302f209b4f34f539d628e0e701",
+   "note": "The gorget matches \"ranges from rosy […]\" is set against the female's \"only slightly forked\" tail, so it is the male's.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has no such bright patch. Her tail is shorter than his, with only a slight fork.",
+   "key_sha256": "870e5a81760b022f3d1007505d8d1035b22e3b3fd625218c53df73822c7d0906",
+   "note": "The grounds say \"Females do not […]\" and \"Their tail is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in dry scrubland and in the oases there.",
+   "key_sha256": "50aa39a33c35e474f6acd47e4ad97fb166198137a2dc9bffae6d5edc07878171",
+   "note": "The grounds say \"arid scrublands and […]\". Leaving out \"coastal and near-coastal\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Riversides, farmland and gardens are home to it too.",
+   "key_sha256": "ce7203ff0fbea1a157450aa9cdc6e9fc998f03e5f4aab367774a60be2a860f14",
+   "note": "The grounds name \"riparian zones, agricultural […]\" in the same list of habitats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "alt-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The highest it goes: 3,800 m",
+   "key_sha256": "49f7022cb506dbb4bb086f6c810331809873832e49560560cac0d228eef1c0a4",
+   "note": "The grounds say \"ranges from near […]\". The figure and unit match, and it is named as the top of its range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "alt-peru",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across most of Peru, mostly under: 2,600 m",
+   "key_sha256": "dea6c8b318eeb19b76cd4ba25c066a97ecbff72cec8e62620756253a21da80e8",
+   "note": "The grounds say \"in most of […]\". The line keeps both hedges and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It searches for nectar at every height in the plants.",
+   "key_sha256": "b20f6a154ec8412d5fbe031dd3541b9aa303b66164ea1b98231f03227cce3f88",
+   "note": "The grounds say \"forages for nectar […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small arthropods are part of its food as well.",
+   "key_sha256": "23da2f2999001ef626bdfa3e4d76492a4dadfb0d8fa63f6407f696549b8a84f6",
+   "note": "The grounds say \"also eats small arthropods\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What exactly it eats is not known in detail.",
+   "key_sha256": "34e0a3fd103f0f2d1d103f098dc1db21b5022d14af351f834a75a6ebab42936d",
+   "note": "The grounds say \"details of its […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "The grounds say \"The clutch size […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days captive females sat on the eggs: about 16 days",
+   "key_sha256": "50332ee4348c4d05ba5e8ec1161bb10159fa66dcea33983baa351ebd23ba8247",
+   "note": "The grounds say \"Captive females have […]\". The line keeps both the captive females and the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "From hatching to fledging: about 27 days",
+   "key_sha256": "5fc4dcf4267672124e42585ba919dfdb34503fb8e33cc587988b8198d69fca80",
+   "note": "The 27 days come from the same sentence about captive females: \"fledging occurred about […]\". The line drops the captive setting, so it can be read as true of wild birds.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup that hangs from a branch of a tree or a shrub.",
+   "key_sha256": "cfc8fa1d35416e8636ffe913882297e18d9033e5f703b0e167be028345e47939",
+   "note": "The grounds say \"The cup nest […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Chile, eggs have been found in nests only from September to December. Still, the bird possibly nests the whole year round.",
+   "key_sha256": "117b7d89ceae810600038d640fbe20069a02d4fa1dc8dfa6faa79987bc549ceb",
+   "note": "The grounds say \"possibly nests throughout […]\". The line keeps both the hedge \"possibly\" and the limit to Chile.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Of the rest of its breeding, not much is known.",
+   "key_sha256": "c965441e5ac7ee67fb3d8facebe4a60b4d00fa145d87a283d28c26184f134a08",
+   "note": "The grounds say \"Little else is […]\", which is about the timing of breeding. The line's \"the rest of its breeding\" widens this to all of its breeding.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male holds a territory of his own, at least against other oasis hummingbirds.",
+   "key_sha256": "61697e9a8b237aa6ff3aad3f8ca4a74617f99f89f4b2e281f9a9a49cf2ac8914",
+   "note": "The grounds say \"Male oasis hummingbirds […]\". The line keeps the hedge \"at least\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rich “chew”, a quick thin chatter, and a tuneful run of ticks and tzees at changing speeds are among its calls.",
+   "key_sha256": "eaa11538536b9a980a78bf50041d2f2fbcd29dee5fa36b78daed595a562d60d0",
+   "note": "The grounds say \"Calls include\" the tick and tzee series \"at variable speeds […]\". The line's \"among its calls\" matches \"include\", and leaving out \"tone\" is only an omission.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not many recordings of its voice have been made.",
+   "key_sha256": "e429093d4b37cf758c151bf1c0e3a82f7df1d6d55d00cc714679110fe408400b",
+   "note": "The grounds say \"have not been […]\", which the line renders plainly.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "move1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No migration is known for this bird, nor any other long journey. Yet it has settled oases and valleys that lie apart from others, so it must at least make trips to explore.",
+   "key_sha256": "580bc06035faa201e0ff7966020b5646bed973f6e06d77f6147cbd8224c979e5",
+   "note": "The grounds say \"not known to […]\" and \"because it has […]\". The line keeps this faithfully.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "move1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With the seasons it might move up or down the slopes as well.",
+   "key_sha256": "cc250645a378e1c9e7ca3b2c219b553540178818d37b2ed6e0254dca3f71d96c",
+   "note": "The grounds say \"It might also […]\". The line keeps the hedge \"might\".",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru and Chile are each filled whole, for a sentence that gives the two lands by name and no part of them. Other sentences name parts for which the map has no area: Peru from the Department of Piura southward, and in Chile the Tarapacá Region and the stretch from the Atacama region to the Santiago Metropolitan one.",
+   "key_sha256": "0beb2aa6c196183f57c70c57cb4b063227edf06fb711e244740965d589f22b54",
+   "note": "\"It is found […]\" names the two lands whole. The subspecies sentences name Piura (\"from just south […]\"), Tarapacá, and \"between the Atacama […]\", which are parts the map does not fill.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in two countries, Peru and Chile, in landscapes on the coast and near it.",
+   "key_sha256": "5620c40a35643c70db8fd085079b994a009cb82110bb79273caf95b5b7dc0818",
+   "note": "\"It is found […]\" and \"a variety of […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, koepckeae, is known only from one place in the Department of Piura, in north-western Peru.",
+   "key_sha256": "dadb7b318021507b160caaf82fb888b6dcaacdadba20ffa9bcc600245da70cdd",
+   "note": "\"known only from […]\"; \"one place\" is a plain word for the type locality.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A second, vesper, starts just to the south of that place and reaches through Peru into the Tarapacá Region of Chile.",
+   "key_sha256": "64a090220376519498195bed749193aaf45087dfdb59389179c80a84ddd059ca",
+   "note": "\"found from just […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The third, atacamensis, lives in Chile further south, from the Atacama region to the Santiago Metropolitan one. The spread to the south of Atacama has come about since the 1960s.",
+   "key_sha256": "6a04a9203a118a5698dd2a4be6289039c5a9a81e2a93e1b9b916260cb90ad363",
+   "note": "\"further south in […]\" and \"Their range expansion […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large. How many birds there are is not known, but the number is believed to be steady.",
+   "key_sha256": "adba4662c2dd9b665e843b7a76caddcc63b67d4dab63c371641daf2f6b7630e8",
+   "note": "\"It has a […]\" keeps the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have lived in its range and habitat for thousands of years. So, for the near future at least, human activity seems to trouble it little.",
+   "key_sha256": "7dcd1eb02a2b7ffe7bda5837d6f7d05336bf05ba5fa5d80d0191af3a25f7661c",
+   "note": "\"supported humans for millennia\" and \"at least in […]\" keep both the hedge and the cause.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The male can whistle with his tail. In a dive display he soars up and swoops down past the females, and his tail feathers make a sharp whistling sound.",
+   "key_sha256": "387d2c4a6bed5c1674b5116f831078a42cc558075b19f246b936d8a2dd5e4f76",
+   "note": "The grounds say only \"They\" have a dive display \"by the females\". They never name the male, so \"The male ... his tail\" can only be inferred from them.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus Rhodopis holds this one species and no other.",
+   "key_sha256": "7c753129cc4424334a11203e107aad6cab21bcebe8afac9d542d318331e69c89",
+   "note": "\"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the hummingbirds it belongs to the group called the “bee hummingbirds”.",
+   "key_sha256": "4e7825ff566b1ac130e1d597789224b4acc3bca9708e52c61fa99cf9923a0a11",
+   "note": "The bird is in \"tribe Mellisugini […]\\\"\"; the line names the group without adding to it.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies are three: atacamensis, koepckeae and vesper.",
+   "key_sha256": "6630bdbd4a540b1d0debfb9195ea20bd0cec23711437e8898b0adcb66189ad4a",
+   "note": "\"has three subspecies […]\": the same three, only listed in another order.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first of these, atacamensis, was once treated as a species of its own. Since the middle of the twentieth century it has been counted as a subspecies.",
+   "key_sha256": "c9c06381ae444c6b7b7b2e5609c20c041c8493f601128f96f1d6887f9a2387e8",
+   "note": "\"The last was […]\": the source's \"last\" is atacamensis, which comes first in the page's own list.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies vesper is bigger than the other two, and its bill is stouter and longer. In everything else the three are alike.",
+   "key_sha256": "144163dc592cc9633df42fb6efba25dfffcb2301b586cedac0159526630518bf",
+   "note": "\"The nominate subspecies […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Oasis hummingbird”, the revision of 10 June 2026: no sentence gives one. Wikidata, item Q593018, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "9566ade1047bb8c4d63be89d35bbbaf4c97348a3b44194ef7a980623e83b54c9",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan, and Wikidata has no P2050 statement among those read."
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his display the male hovers about as far from the female as the bird is long.",
+   "key_sha256": "ff9f653fc5ecd09e9885ea795cdf172f40fc3196f6e269761fb121b26a4b6722",
+   "note": "The bird is \"11 to […]\" long and in the shuttle display males \"hover about 10 […]. The two spans roughly match, so \"about as far\" holds; \"his display\" is the U-shaped shuttle display the figure beside it names.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest places it lives in are near sea level.",
+   "key_sha256": "2bbb6be2a47ea72fd5eaa27873c1f99e7563d5e06e3748882f399f8862e89066",
+   "note": "\"In elevation it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Both were counted in captivity.",
+   "key_sha256": "5d5a895fa3dbde0f823c8c47c5b3c4b93302046ab20e642800e5cb4890059ad9",
+   "note": "\"Captive females have […]\": only the incubation is said outright to be in captivity. The fledging clause most likely means the same birds, but the sentence does not say so.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s that names Peru and Chile; each is filled whole. The lines below place the bird in parts only: on the coast and near it, in Peru from Piura southward, and in Chile they name nothing south of the Santiago Metropolitan region. The map has no area for these parts, so the rest of both lands is filled too.",
+   "key_sha256": "6bb6f72d1d142a6776e0512a280703f8038f7cea9e55b27ccf80bebe990f4e1a",
+   "note": "\"It is found […]\" fills both lands. The lines beside the map place the bird \"coastal and near-coastal\", koepckeae in Piura with vesper \"from just south […]\", and atacamensis \"between the Atacama […]\". Nothing south of Santiago Metropolitan is named, as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "da4471852821d32d7eac06d0e721da589d2626c48977a1e59eeea959af782384",
+   "note": "\"It is found […]\" names Peru as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chile”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "86a2a93efa97c883756f4f2c4195bef4e824233d2d2ca98c33a797aa6c39c26e",
+   "note": "\"It is found […]\" names Chile as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "50ec40d1e9b8060bf22ca7087988a30ae16b42b5ea5f7ecce2fe2883a3aaa72b",
+   "note": "The sentence says only \"assessed ... as being of […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dance in the air",
+   "key_sha256": "b8fdd9122fcc8eace5e2a24f0ff5a4de6cc754afb6598835afae2c0823fe7b71",
+   "note": "The title fits the grounds on the U-shaped shuttle display: the male \"hover[s] ... move[s] up, down, left […]\" and \"appear[s] to bound in place\". \"Dance in the air\" is a plain word for that display and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "eee396a18b7340344c75de4c361daa05d0c06573069c739cd91901012fba0fc7",
+   "note": "The row stands beside 11–13.5 cm, which the sentence gives as how \"long\" the bird is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "His distance from the female",
+   "key_sha256": "181974c58df51950f48b58c086415a2f088b0f052bd96111834b3fab61fe32c2",
+   "note": "The display sentence has them \"hover about 10 […]\". Since it speaks of courting a female and flaring the gorget, which only males have, \"His\" is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d96937cac169acef81eb515bb48e2d6665adc99148024cc6b5c49364d6a1446a",
+   "note": "Everything under the title is size (length, weight) or plumage and bill, all taken from the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "63641447e7c205c34bd929e06d3b94d7dcf72fb23e36e084ba434e8270eaf550",
+   "note": "The words stand over Wikidata's own statement \"litter size: 2\", so they claim nothing beyond it.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "af84cde6ac5f0ecafc633e485958debcef8f1a147c673e8d26bbdcad484f8d29",
+   "note": "The row names the time the eggs were incubated, \"about 16 days\". The sentence says this of \"Captive females\", but the label claims nothing against that.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", and the words only introduce that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What seems to be its song, in Wikipedia’s words",
+   "key_sha256": "1df66d04b1a1ed9a0e21640ffdd90e1abe098fe0cbbaeabec1d606bc7c053b33",
+   "note": "The label keeps the hedge of \"What appears to […]\" and quotes Wikipedia's words exactly.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To attract a mate, a male hovers before a female and swings up and down and from side to side, in the shape of a U.",
+   "key_sha256": "35fc91187e5261cf0833dcbd7ea4e9e715dd9202e772d89dcfe9628401dfe946",
+   "note": "The grounds say they perform displays 'in order […]' and in a 'U […]'. The line keeps to this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Not much else is known about when it breeds.",
+   "key_sha256": "08b29fa19bfb1edc377589416b48a8d7786d2e0e4db04d971138d77962e7e3f2",
+   "note": "This plainly restates 'Little else is […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male can whistle with his tail. In a dive display he soars up and swoops down past the females, and his tail feathers make a sharp whistling sound.",
+   "key_sha256": "99e2ec45c94ef28c4e5a80cee0f1ae074c404d02fae8475468b23b80a7a07f08",
+   "note": "The grounds say that in 'a dive display' males 'soar into the […]'. The line adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The dance in the air",
+   "key_sha256": "9061d909de48d2a7b1269cb4bb6221c81b24d87b8c346706f061ed8b64d59f66",
+   "note": "The title fits the shuttle display beneath it: hovering in front of the female, moving up, down, left […], and the wing-tuck that makes them 'appear […]'. 'Dance' is only a plain figure for that courtship display, and it claims no fact beyond it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The article adds: fledging came about 27 days after hatching.",
+   "key_sha256": "592978d1b1a0884a993c4b67ff7ddd685dbdb26c2bfdc8209db3305b18ac325c",
+   "note": "The sentence says 'Captive females have […].' The line keeps the 'about'. It stands under the figure about captive birds, so the captive setting is still clear.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "song1",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "What seems to be its song goes up in pitch and comes down afterwards.",
+   "key_sha256": "a06991b62f263c2a9974c65807da3b6fa00b0a7fce6618f0b7c6551ca05d7127",
+   "note": "The grounds say \"What appears to […]\" and \"first ascending, then descending\". The line keeps the hedge (\"What seems to be\"), and reading ascending/descending as pitch is the plain sense.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodopis vesper",
+   "fact": "call1",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "A rich note, a quick thin chatter, and a tuneful run of notes at changing speeds are among its calls.",
+   "key_sha256": "8773bea76ec8c96e1301fcb2313c3c7dcec84c68e683710b43bd514c454635d8",
+   "note": "The grounds say \"Calls include\" a \"rich chew note\", \"a rapid, thin […]\". The line keeps \"among\" for \"include\" and only leaves details out.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  }
+ ]
+}

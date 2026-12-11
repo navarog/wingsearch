@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "ve'tula maccal'li.",
+     "picture_has": "ve′tula maccal′li.",
+     "class": "accent"
+    }
+   ],
+   "note": "Both stress marks stand at the same places in both (after ve and after maccal), but the print has slanted prime-like strokes where the words have straight upright apostrophes; a difference of form only. The English names are printed in capitals and small capitals (type style, not counted). All letters, brackets and full stops agree.",
+   "words": "O. ve'tula maccal'li. (Lat. vetula, a little old woman. To Geo. A. McCall.) Texan Guan. Chachalaca.",
+   "then": "kept: enlarged to 220 %, the marks after “ve” and after “maccal” are the book's stress marks, short slanted strokes after the stressed syllables; they stand in the same places in the words, where they are set as ' as in every heading of this book on the pages before this one; only their form differs, and the first reading stands"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Not certain: the mark after lustrous green is faint and small; it reads as a comma, as the words have it, but could be taken for a full stop.",
+   "words": "Dark glossy olivaceous, paler and tinged with brownish-yellow below, plumbeous on head; tail lustrous green, tipped with grayish-white except on middle pair of feathers; bill and feet plumbeous; iris brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The dashes between the figures are short dashes in the print, as in the words; decimal points are on the line.",
+   "words": "Length 22.00–24.00; extent 24.00–28.00; wing 7.50–9.00; tail 9.00–11.00; tarsus 2.00 or more; middle toe and claw about the same."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Mexico to Texas in the Lower Rio Grande Valley, abounding in some localities."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Very noisy in the breeding season, April–June, reiterating the syllables cha-cha-lac in a loud hoarse tone."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The apostrophe in Fowl’s is curly in the print, as in the words; 2.35 × 1.65 agrees.",
+   "words": "Nest in bushes, a slight structure; eggs 3–4, rarely 5, with a thick, granular, and very hard shell, like a Guinea Fowl’s, oblong-oval, buff-colored or creamy-white, large for the bird, averaging 2.35 × 1.65."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "A notable bird, unlike anything else in this country. Easily domesticated, said to be used as a game fowl."
+  }
+ }
+}

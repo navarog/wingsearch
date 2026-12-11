@@ -1,0 +1,1034 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rhea americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The greater rhea cannot fly. Of all the birds native to the Americas it is the largest.",
+   "key_sha256": "dc8f460ce2ccf53103a540380998f3c92a63dcc7d44d90d45efba95df7fe3ad4",
+   "note": "The grounds say \"species of flightless bird\" and \"the largest native […]\"; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One rhea, running ahead of a car: over 60 km/h",
+   "key_sha256": "63ff6855f2fd625cbe75200b7891e8976ba8aa8ad70eeb146ceb24649c5530b1",
+   "note": "\"In one instance […]\": the figure, the hedge \"over\" and the single bird all match.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it was faster than every other animal of its country.",
+   "key_sha256": "a19f58de493cbda286521a3d6db2b2d2797098ddbc56bae3602f2caeae809320",
+   "note": "Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89: \"its speed exceeded that of all other animals inhabiting the same country.\" The source kind and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are rather long, though. They help a running rhea keep its balance in tight turns, and they are used in courtship displays.",
+   "key_sha256": "6cd2c3823fd173fa5b9975e00b88c47f8eae8748f936195549e739ede00593fa",
+   "note": "\"The wings ... are rather long […].\"",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults’ average weight: 20–27 kg",
+   "key_sha256": "deadf870d66d8ce171a402f1cf1d817a8021d01e1388c7a2714aad75b2118c7a",
+   "note": "\"The adults have […]\": the figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beak to tail, often: 127–140 cm",
+   "key_sha256": "17a95e283747ff15df1995fd4111983ae64c4cfb64b9ea202acc42d9a3e4b945",
+   "note": "\"often measure 127 […]\": the hedge \"often\" and the span are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How tall it stands: usually 1.4–1.7 m",
+   "key_sha256": "7751fe2ff57529df278e9aac61b074e7c924c0d63ed61158fb126749e6ac9842",
+   "note": "The sentence puts \"usually\" on \"about 1.5 m\" and calls 1.4 to 1.7 m a \"typical range\". The line moves \"usually\" onto the range, so the hedge is not quite the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is generally the bigger bird, and in general the darker one.",
+   "key_sha256": "26a656a09b1e680b8098168be7c35f4ea4d12fa907b2c88e653c0f744b8069d0",
+   "note": "\"The males are […]\" and \"In general, males […]\": both hedges are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes a blackish head and a whitish neck that turns black at its base and between the shoulders; the rest of the upper side is slaty grey.",
+   "key_sha256": "5d659fc5af1fb10e76a33176f214f1eda8edf91fc2c5c4777d79717487a2fa4c",
+   "note": "The 1888–89 book: \"Above, head blackish; neck whitish, becoming black at the base of the neck and between the shoulders; rest slaty grey\". The source and year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country of many kinds: grassland, savanna, scrub forest, grassy wetlands, even desert. It prefers places with some tall plants, at least, and keeps near water while it breeds, in spring and summer.",
+   "key_sha256": "d44146b4e99366c511a4392330b5a23ad8532a59fa6db6ed166edbb64556e580",
+   "note": "The grounds name \"grasslands, savanna or […]\", \"scrub forest ... and even desert\" and \"prefers areas with […]\", and say \"During the breeding […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it peculiarly well fitted to level, woodless country: tall enough to see far, and dim grey like the haze, which made it almost invisible at a distance.",
+   "key_sha256": "53cf902a1da1bef03e66bc6ae8d58d890052e78440b82a554c08d1843ed59364",
+   "note": "Grounds: 'peculiarly well adapted… to the conditions of the level woodless country', 'lofty stature… enables it to see far', and 'dim grey plumage, the colour of the haze, made it almost invisible to the eye at a distance'. The source and its years (1888–89) match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Mostly it eats the leaves of broad-leaved plants, and above all seed and fruit when those are in season. Small birds, fish and scorpions are on its list too.",
+   "key_sha256": "8c4cb0edc05a19fd68a0bf9abdf97e3dfe0014aea5488abe655e78a5ad0da311",
+   "note": "The source has 'particularly seed and […]'. 'Above all' is stronger than that, and after 'Mostly… leaves' it can be read to rank seed and fruit above the main diet. The source does list scorpions, fish and small birds.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like many birds that live on tough plants, it swallows pebbles; they help to grind its food down.",
+   "key_sha256": "a3468103e234778252bcff04b991bfbda284f1010bd616772120dc0f13e44809",
+   "note": "Grounds: 'Like many birds […]'.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sparkling things attract it strongly, and now and then it swallows a metal or glossy object by accident.",
+   "key_sha256": "7485ea150ce8361ed89ddaa029e9e48041dfdfe1dceba7871591b566f85c2b50",
+   "note": "Grounds: 'much attracted to […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch, on average: 26 eggs",
+   "key_sha256": "3332cff655c72b4fa0178fdb04bbe77e2e77b3a2a47b9e60c3ec9722f27315b5",
+   "note": "The source has 'the average clutch […]'. The name 'Eggs in a clutch' drops that this is a shared nest's eggs from seven females, so it can be read as one female's clutch.",
+   "rests_on": [
+    "wp:Reproduction/p4/s7"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 29–43 days",
+   "key_sha256": "0a3a7d34b92f689be0cb075a559a070f64b4fe14971f6f4dfa828410ec82d964",
+   "note": "Grounds: 'The incubation period […].' The number, unit and span match.",
+   "rests_on": [
+    "wp:Reproduction/p5/s4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "clutch-one",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One female’s own clutch, some: 5–10 eggs",
+   "key_sha256": "3881f77522b7ea34d234ba836cfe50520cb17c426d12325139850ff5875ebbe7",
+   "note": "Grounds: 'each individual female's […]'. The hedge 'some' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "clutch-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest shared by twelve females: up to 80 eggs",
+   "key_sha256": "69296f2b0bfac883e35e5e28cded6312974d8bae00718ede10b3c3278f069b28",
+   "note": "Grounds: 'can contain as […]'. 'Up to' matches 'as many as', and twelve is a dozen.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest: a plain scrape, wide and shallow, hidden away.",
+   "key_sha256": "025c4ba030726d645c73384f8d45918bbdbc7e86547aee92471d00ab68a6d24a",
+   "note": "Grounds: 'The nest is […]'.",
+   "rests_on": [
+    "wp:Reproduction/p5/s3"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has all the hens of a flock laying together in a natural hollow of the ground, with nothing to hide it, each a dozen eggs or more.",
+   "key_sha256": "13b8565d993d7921ba4aeb94df405d2b12f0e7f3637faa5089a59b6ec63a4bd4",
+   "note": "Grounds: 'The females of a flock all lay together in a natural depression in the ground, with nothing to shelter it from sight, each hen laying a dozen or more eggs.' The source is the 1888–89 Argentine Ornithology, as the line says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fresh egg has a greenish-yellow shell. Out in the light it soon fades to a dull cream.",
+   "key_sha256": "75b7e19dec6ddcbc439c154c4340159fa6a476cbcaf633fde9ea09779a171252",
+   "note": "Matches \"greenish-yellow when […]\"; \"out in the light\" is a plainer way of saying \"exposed to light\".",
+   "rests_on": [
+    "wp:Reproduction/p5/s2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "egg1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the fresh egg a fine golden yellow that pales day by day and fades at last to parchment-white.",
+   "key_sha256": "8004877295cdd165323c1d5894fea4f8fbefae5e0feaa49880f5c9cd950c8296",
+   "note": "Matches \"fine golden yellow … grows paler from day to day, and finally fades to a parchment-white\", and the source is the 1888–89 Argentine Ornithology.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock outside the breeding season: 10–100 birds",
+   "key_sha256": "dbaf61f12904109f5dd9104ba9534936dba2af84496f54ca477844efb2a0f0c0",
+   "note": "\"During the non […]\": the span and the name of the figure agree.",
+   "rests_on": [
+    "wp:Individual_and_flock_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male stays put and does the work alone: he tends the nest, sits on the eggs and looks after the chicks.",
+   "key_sha256": "201466d69218394346a868898074fdf397d4d0aa16ec5efdecd017ffe886b31a",
+   "note": "\"Males … are sedentary, attending […]\" carries each part of the line.",
+   "rests_on": [
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that when an eagle flies over while the chicks are small, he crouches with a loud snorting cry, and the scattered young run in terror to shelter under his wings.",
+   "key_sha256": "888df9e7201db6e13b76d7e119db27b085910ee39fd2aad67ff55cd1de09a9cc",
+   "note": "\"at the sight of one flying overhead he crouches down and utters a loud snorting cry, whereupon the scattered young birds run in the greatest terror to shelter themselves under his wings\". Leaving out the Polyborus is only an omission.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown rhea is silent outside the mating season; then it makes low booming sounds. Chicks give a mournful whistle.",
+   "key_sha256": "16f0777e887f79238279bf74403703a337cae1c348f71a7828e1b713cc95fdd5",
+   "note": "\"silent bird except […]\". The line keeps both exceptions.",
+   "rests_on": [
+    "wp:Individual_and_flock_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "flee1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rhea that is chased runs away in a zigzag, lifting one wing and then the other.",
+   "key_sha256": "6c132e272e44c56a8ddd5e1d783d732b5a0d83e8fa00410e63aefd4782f65a29",
+   "note": "\"When chased they […].\"",
+   "rests_on": [
+    "wp:Individual_and_flock_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "flee1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says hunted rheas soon grow wary: they run almost before the enemy has sight of them, or crouch in long grass until almost trodden on.",
+   "key_sha256": "0e455b3ed8755613b16a129f4d297b1cc954a6d20f58094e27b40391eec4b5fb",
+   "note": "\"soon acquire a wary habit … running almost before the enemy has caught a sight of them; or else crouch down … in the long grass … will not rise until almost trodden on\".",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina is filled whole for the book’s “Argentine Republic”, though south of the Rio Negro the book has the bird only in decreasing numbers. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "21dc1a3fa49f08fd632ebe3fde3361b6f5522bd522d7b3946184a542b270bdec",
+   "note": "The legend fills Argentina under Lives for \"found throughout the Argentine Republic\", and \"Named in the book, not drawn\" holds the Rio Negro words. The book's \"in decreasing numbers … to a considerable distance south of that river\" carries the caveat; the line leaves out the \"considerable distance\" limit, which is only an omission.",
+   "rests_on": [
+    "voice1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the east of South America: Brazil, Bolivia, Paraguay, Uruguay and Argentina.",
+   "key_sha256": "475e6206812d37b48babdd540be9ae927e9634c705d79789690d17ce231a9103",
+   "note": "\"native to eastern […]\" and \"native to Argentina […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is missing from the wet tropical forests and the uplands along Brazil’s coast. Southward it goes as far as latitude 40°.",
+   "key_sha256": "b2702f20e54b6996205d33c3c385f622a2acf1de14758e4c130ecf07c39cef20",
+   "note": "The grounds say \"absent from the […]\". The line gives this in plainer words, and \"along Brazil's coast\" still limits both the forests and the uplands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ger1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and five females got away from a farm in the north of Germany in August 2000. They lived through the winter, bred, and their small population settled in for good.",
+   "key_sha256": "217acea65899f68c7aef0a4deda439cdb9ef70bcdcccb089013787e39a9a8d48",
+   "note": "The grounds give \"One male and […]\", and \"A small non […] … established itself\" and \"was settling […]\". Together these carry \"settled in for good\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ger-2017",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population, early 2017: about 220 birds",
+   "key_sha256": "0b1abbd886a4cbbddc4436d5cf2048be6a2923cb6434dc4592bb2132795b7b65",
+   "note": "The grounds say \"In early 2017 […]\". The number, the time and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ger-2018",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Germany, autumn 2018: 566 birds",
+   "key_sha256": "d622bfc28243befbca487a9a66b0ef53dfebafffed4651f01837ccb638dfa28c",
+   "note": "The grounds say \"In the autumn […]\". The place, the time and the number all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s10"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed to be in decline, through more hunting and the turning of grasslands in central South America into farms and ranches. The birds of Uruguay and Argentina are hit hardest.",
+   "key_sha256": "cf6b14b47a5e19261d3a656218a6a65badc73e3dae48945fef346474a2f0b615",
+   "note": "The grounds say \"believed to be […]\" and \"populations of Argentina […]\". The hedge \"believed\" is kept, and \"hit hardest\" matches \"most seriously affected\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that until very recent times it was very abundant on the pampas; its writer could remember it common within forty miles of “Buenos Ayres city”.",
+   "key_sha256": "0c181ff14ba4186d44d50454ac25d9a266db70a320ea9dd0afa61c228f23c9f7",
+   "note": "The book's words \"Until within very recent times it was very abundant on the pampas, and I can remember the time when it was common within forty miles of Buenos Ayres city\" are rendered faithfully. The source is the right kind: a book of 1888–89 (Sclater and Hudson).",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmers sometimes count it a pest, since it eats broad-leaved crops such as chard and cabbage. Where it is one, they are apt to hunt and kill it.",
+   "key_sha256": "9c265a2cfd6e8d8d80ad3f1bb8d1d50a600abf43d7bcac34486c9bd3b947c333",
+   "note": "The grounds say \"Farmers sometimes consider […]\" and \"Where they occur […]\". The hedges \"sometimes\" and \"tend to\" (\"apt to\") are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells how two old males fight for the hens: they twist their long necks together like a couple of snakes and bite viciously at each other’s heads.",
+   "key_sha256": "30f5ce81bfdcb9f0f98319dae6805bcf9ff92b07a200215f6cb1f1404b8dccf5",
+   "note": "The book says \"when there are two old males they fight for the hens\" and \"twisting their long necks together like a couple of serpents, and then viciously biting at each other's heads\". The source is a book of 1888–89.",
+   "rests_on": [
+    "habits4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As they turn round and round, the book goes on, their pounding feet tread a round trench where the soil is wet or soft.",
+   "key_sha256": "279bfcc035d48c341f1160550be9b8f7b214b996c796a1560b43487eff5f1480",
+   "note": "The book says \"they turn round and round in a circle, pounding the earth with their feet, so that where the soil is wet or soft they make a circular trench where they tread\". The line keeps this faithfully.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 warns riders off a father with chicks: he charges suddenly, neck stretched out level and wings spread, a figure so huge and strange that the tamest horse goes wild with terror.",
+   "key_sha256": "94cde9caa0f8ea264e012dfc0e078097954a331b95f5279e9970d639e759c48a",
+   "note": "The book says that after hatching \"the young are … watched over by the cock, and it is then dangerous to approach the Rhea on horseback … charges suddenly … so huge and grotesque a figure that the tamest horse becomes ungovernable with terror\". \"Goes wild with terror\" is a plain rendering of \"ungovernable with terror\".",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every egg in a nest hatches inside the same 36 hours, even though the eggs were laid up to two weeks apart, perhaps.",
+   "key_sha256": "ba15a482cec8a933e3fb17b2ceb26d3cfe7d756335d005d971eb0dccc0eb98bb",
+   "note": "The grounds say \"All the eggs […]\". The line keeps the hedge \"perhaps\", and \"up to\" matches \"as much as\".",
+   "rests_on": [
+    "wp:Reproduction/p5/s5"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it the Common Rhea. It gives three more names: “Ñandú” in the Guarani language, “Chueké” among “the pampas Indians”, and “Ostrich” among Europeans.",
+   "key_sha256": "19190aff5a4072b82e20094b8f48851185f55850ef3ca665e6fc727bc80d3215",
+   "note": "The grounds give \"(COMMON RHEA.)\" and \"called “Ñandú” in the Guarani language, “Chueké” by the pampas Indians, and “Ostrich” by Europeans\" from Sclater and Hudson, 1888–89, which is the right kind of source and year.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rhea was a Greek goddess, the mother of six of the Olympians. The bird’s common name and the name of its genus come from her.",
+   "key_sha256": "f99df95395d04e8d19496030551c07c161190bf186240e1ae48398932869c5db",
+   "note": "The grounds say \"The common name […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described the bird formally in 1758. He put it with the ostriches and named it Struthio americanus.",
+   "key_sha256": "b72ea24d680a39baf2f02526dab1a22e334cf6b1d23e7dddea512c2c01979ee0",
+   "note": "The grounds say \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a mouse or rat for “rodents”. All three words are Wikipedia’s.",
+   "key_sha256": "37fb1fb09756445e750826308c3946d33c94421eff805d55e93df6ee57b45872",
+   "note": "The pictures are described as a scarab beetle under \"insects\" and a mouse or rat under \"rodents\". \"cabbage\", \"insects\" and \"rodents\" all appear in Wikipedia's sentences.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Feeding_and_diet/p1/s1",
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several females lay in the same nest.",
+   "key_sha256": "2b861a3887e3bff37c92b7d42a7ce49b801297a542801fdf77c85d5fa613e21c",
+   "note": "The grounds say \"The nests are […]\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s7",
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Pampas of S. America north of Rio Negro”, and the map does not draw it: the Pampas are a part of a continent, and the river is a limit (“north of”); no area of the map’s set has either name.",
+   "key_sha256": "868745f4080a8b331a7f24babb9f55003b0795288c5ca2a4400b3172e43cace8",
+   "note": "The book's words are \"Pampas of S. America north of Rio Negro\": the Pampas are a region, and the river is named only as a limit with \"north of\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Rio Negro in Patagonia, and, in decreasing numbers, and associating with Darwin’s Rhea, to a considerable distance south of that river”, and the map does not draw it: a limit (“down to”) set by a river, and a stretch told only by its distance south of that river; no area of the map’s set is named Rio Negro or Patagonia.",
+   "key_sha256": "7c6d7d0884b7a4a035ed5109b4615dd4aac15595b01b7a277bbe8de87bf7594b",
+   "note": "The book's words \"down to the Rio Negro in Patagonia ... to a considerable distance south of that river\" give a limit set by a river and a distance, not an area of the map's set.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina is filled from a book of 1888–89; Brazil, Bolivia, Uruguay and Paraguay for a sentence of Wikipedia’s. Brazil is filled whole, though the bird is missing from wet forests and uplands along its coast. Germany is not filled: its rheas are a small population cut off from the rest. Nor are the book’s Pampas and Patagonia, for which the map has no area.",
+   "key_sha256": "d10c7d8ea13b00d836889d8c21be50275bb0c36d5f1ea97ff1ee1c8cbae8f90a",
+   "note": "The grounds call the German birds \"A small non […]\" escaped from a farm. They never say it is \"cut off from the rest\", so the line adds a reason the grounds do not give. The other parts match the map's rule and the grounds.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s5",
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found throughout the Argentine Republic”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8531a033fb42b30ec82b781876a0919779110715263338398d1cf6a41cea41d9",
+   "note": "The book says the bird \"is found throughout the Argentine Republic\". \"Argentine Republic\" is a name for Argentina, and \"found\" fits \"Lives\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Bolivia”, “Brazil”, “Paraguay” and “Uruguay” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia, Brazil, Paraguay, and Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b5a35924bcd2411999238a4320a196f7d0738020b85195880ecdc12baf808ccf",
+   "note": "\"The greater rhea […]\" names each of the four lands as where the bird is native, with no hedge. That carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7dd09b1447f6819fe433a67f0dae3b604f6aae5f547412608f08365e105b9bc8",
+   "note": "\"listed as Near […]\" gives the same Red List status as the line and names no year, so it states no newer one.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e341ddcfcfab5e8c74fc731a6b5bd9de6368267bec186727b2e9bff3be7c1d0a",
+   "note": "\"considered a Near […]\" gives the same status and no year. The range figure is not a status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flightless giant",
+   "key_sha256": "16726a8f54b7feedec600ce5d5da7288cc04f8332720f048dacfe29ead82cb36",
+   "note": "\"a species of […]\" and \"the largest native […]\" carry both \"flightless\" and \"giant\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s3",
+    "habitat1",
+    "wp:Description/p3/s4",
+    "cap1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives:",
+   "key_sha256": "bc840b3108b2806596206b25d3a0bcfc9c8086572add1cf27666d7b3ee8ff5b3",
+   "note": "The 1888–89 book gives \"whole length about 52·0 inches\". The label claims only that the book gives a figure, and the year matches the citation.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b3ccb86b73884d3ee0ad7f224fb1a0a0dcea7902969cfe81bb56fa6af9e4fafd",
+   "note": "Everything under the title is weight, length, height, size difference and plumage colour (\"head blackish; neck whitish…\"). That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p4/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is common to find:",
+   "key_sha256": "6a2b840f29904f96e3719aa11e84b540c010cf4dc6165cd7af2ffacb9891a520",
+   "note": "The label repeats the book's words \"It is common to find from thirty to sixty eggs in a nest\". The book is of 1888–89.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average clutch, from seven females",
+   "key_sha256": "37fa85f6f04366917b7177d1ddad5d24c3ca8562a495b763712f0995e3067e15",
+   "note": "\"the average clutch […]\" carries both \"average clutch\" and \"from seven females\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s7"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has bands of:",
+   "key_sha256": "e22bfeb456656d96be1b625d5654e1dcfde411156688380f4395006065347643",
+   "note": "The book says \"The Rhea lives in bands of from three or four to twenty or thirty individuals\". The label claims only what the book has, and the year matches.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "626a2313a431a029777e155db260bc924485b80b868aa450303ca28ee442b793",
+   "note": "Everything under the title is behaviour or voice: flocking ('flocks of between […]', 'bands of ... individuals'), the male's care of nest and young, crouching and fleeing ('flee in a zigzag', 'crouch down to conceal themselves'), and calls ('low booming noises', 'mournful whistle'). The title claims nothing more than these grounds.",
+   "rests_on": [
+    "wp:Individual_and_flock_behavior/p1/s2",
+    "habits6",
+    "wp:Reproduction/p4/s3",
+    "voice2",
+    "wp:Individual_and_flock_behavior/p1/s1",
+    "wp:Individual_and_flock_behavior/p1/s4",
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How tall it usually stands: about 1.5 m",
+   "key_sha256": "0040f4d75ceddb32ccc3253104149c275b9c73edd5cfcd979b2958ceac602efd",
+   "note": "The sentence says \"they usually stand […] ... tall\". The hedge, the figure and the name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It feeds mainly on the leaves of broad-leaved plants, especially seed and fruit when these are in season. Small birds, fish and scorpions are on its list too.",
+   "key_sha256": "2a40d950dd914caed8e41a2c4ecedca8efadc88aa936865bbf8c4baea59e18f8",
+   "note": "The source says the diet \"mainly consists […] ... scorpions, fish ... and small birds\". The line keeps \"mainly\" and the seasonal hedge, and its oddly worded \"leaves ... especially seed and fruit\" only follows the source.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average, from seven females: 26 eggs",
+   "key_sha256": "344bf16eb701ed76afb07ccfbd2af7ff2069aa6457f600a9c0b44423c2e5c4f8",
+   "note": "The source says \"the average clutch […]\". The number, the hedge and the name agree.",
+   "rests_on": [
+    "wp:Reproduction/p4/s7"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Several females lay in the same nest.",
+   "key_sha256": "46167a5a6101ae297e9d7f5124ba330a0561abde5c93be11ccfee30dc001ae27",
+   "note": "The source says \"The nests are […]\". This matches the figures beside the note.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s7",
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina is filled from a book of 1888–89; Brazil, Bolivia, Uruguay and Paraguay for a sentence of Wikipedia’s. Brazil is filled whole, though the bird is missing from wet forests and uplands along its coast. Germany is not filled: its rheas are a small, non-native population that began with birds escaped from a farm. Nor are the book’s Pampas and Patagonia, for which the map has no area.",
+   "key_sha256": "aeda438deb98af9075427e6b1e72a956073fad2ed4ee75781718c30d25dd083c",
+   "note": "Argentina rests on the 1888–89 book's \"found throughout the Argentine Republic\", and the other four lands on \"native to Argentina […]\". Brazil's coastal gap (\"absent from the […]\"), Germany's \"small non-indigenous population\" from birds that \"escaped from a farm\", and the Pampas/Patagonia listed as named but not drawn all match the grounds.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s5",
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b01be5c0fce64b22ab8450e64e23c36d1e750aa247b7342426570765e099e16e",
+   "note": "The title stands over the weight, length and height figures, the male–female differences in size and darkness, and the book's plumage description. Its claim of size and look is carried by all of these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p4/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is common to find:",
+   "key_sha256": "ef789d570d320d2180f8a4fdbc1f2b87a0f70746548ed5cd7ab82740ff47c22b",
+   "note": "The book is Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, and it says \"It is common to find from thirty to sixty eggs in a nest\". The kind of source, the year and the words match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "As they turn round and round, the book of 1888–89 goes on, their pounding feet tread a round trench where the soil is wet or soft.",
+   "key_sha256": "24ec7033e03fc09e89939f78ce31ac2c402522050e7e5372e7b8b4915258b5cf",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) says \"they turn round and round in a circle, pounding the earth with their feet, so that where the soil is wet or soft they make a circular trench where they tread\"; the line keeps the condition \"where the soil is wet or soft\", and \"goes on\" fits, as the turning comes after the fighting in the same sentence.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a mouse or rat for “rodents”. All three words are Wikipedia’s.",
+   "key_sha256": "2eadcd2b03ce7bff8ac629bdfdf582e33c20d98d70057d37a3328b36c9959bc2",
+   "note": "Both pictures are marked as stand-ins (a scarab beetle for \"insects\", a mouse or rat for \"rodents\"). \"Cabbage\", \"insects\" and \"rodents\" (from \"small rodents\") all appear in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Feeding_and_diet/p1/s1",
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It is missing from the wet forests called the Mata Atlântica and from the uplands along Brazil’s coast. Southward it goes as far as latitude 40°.",
+   "key_sha256": "42aeb13483f87d1ba98d83d9ed3051ac3646bc3ada2fe5cead25dd4c04aec1dd",
+   "note": "The line restates \"absent from the […]\" in plainer words, adding nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "ger2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Early in 2017 the rheas living wild in Germany numbered about 220.",
+   "key_sha256": "dd912a2c818f40f8ec2ef76452d011a58c574189ecb5f7c523d4f7e33cbb0181",
+   "note": "\"In early 2017 […]\" refers to the \"non-indigenous population […]\" in Germany. The line keeps the hedge \"about\" and the time \"early 2017\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Rhea americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "Argentina is filled from a book of 1888–89; Brazil, Bolivia, Uruguay and Paraguay for a sentence of Wikipedia’s. Brazil is filled whole, though the bird is missing from wet forests and uplands along its coast. Germany is not filled: its rheas are a small, non-native population that began with birds escaped from a farm. Nor are the book’s Pampas and Patagonia, for which the map has no area.",
+   "key_sha256": "a4a8a76e4da9583f91c16a1be9c89e53c44c9fafe3bcad4525eec6e3c5b63474",
+   "note": "Each part has its grounds: Argentina rests on the 1888–89 book's \"found throughout the Argentine Republic\" and the other four lands on \"native to Argentina […]\". Brazil's coastal absence, Germany's \"small non-indigenous population\" from birds that \"escaped from a farm\", and the Pampas and Patagonia phrases \"Named in the book, not drawn\" are all in the grounds.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s5",
+    "range1",
+    "voice1"
+   ]
+  }
+ ]
+}

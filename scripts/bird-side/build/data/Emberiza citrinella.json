@@ -1,0 +1,486 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Emberiza citrinella",
+ "common": "Yellowhammer",
+ "card": {
+  "id": 262,
+  "common": "Yellowhammer",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 26,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The yellowhammer’s song influenced works by Robert Burns and Beethoven.",
+  "power": "If you used all 4 types of actions this round, play another bird. Pay its normal food and egg cost.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     0
+    ],
+    [
+     107,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "YELLOW BUNTING. Emberiza citrinella, Lznn. Le Bruant jaune.",
+     "text": "YELLOW BUNTING. Emberiza citrinella, Linn. Le Bruant jaune.",
+     "differences": [
+      {
+       "text_layer": "Lznn.",
+       "scan": "Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Yellow Bunting”, Emberiza citrinella, Linn.: the card's bird under an older English name",
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     3
+    ],
+    [
+     107,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Wurtz perched on the topmost branch of the roadside hedge displaying its richly coloured tints, this wellknown bird would, were it less common, excite great interest in the passing traveller, as well as in those who lead exclusively a country life, and who therefore have it under their observation during all seasons of the year.",
+     "text": "While perched on the topmost branch of the roadside hedge displaying its richly coloured tints, this well-known bird would, were it less common, excite great interest in the passing traveller, as well as in those who lead exclusively a country life, and who therefore have it under their observation during all seasons of the year.",
+     "differences": [
+      {
+       "text_layer": "Wurtz perched",
+       "scan": "While perched"
+      },
+      {
+       "text_layer": "wellknown",
+       "scan": "well-known"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     8
+    ],
+    [
+     107,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Now, being mated, he may be seen mounted on the most slender twig pouring forth his simple song, which, although neither melodious nor varied, nevertheless has a natural simplicity which cannot fail to please, and it is doubtless cheerfully listened to by his less gaily attired mate, who prefers the more secluded bush or more dense parts of the hedge-row.",
+     "text": "Now, being mated, he may be seen mounted on the most slender twig pouring forth his simple song, which, although neither melodious nor varied, nevertheless has a natural simplicity which cannot fail to please, and it is doubtless cheerfully listened to by his less gaily attired mate, who prefers the more secluded bush or more dense parts of the hedge-row.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     13
+    ],
+    [
+     107,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "The shelving side of a bank or tuft of grass is generally selected for the situation of the nest, which is most neatly constructed of dried grasses and moss, lined with finer grasses and hair: the eggs are four or five in number, of a pale bluish white, marked with spots and lines of chocolate red.",
+     "text": "The shelving side of a bank or tuft of grass is generally selected for the situation of the nest, which is most neatly constructed of dried grasses and moss, lined with finer grasses and hair: the eggs are four or five in number, of a pale bluish white, marked with spots and lines of chocolate red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     19
+    ],
+    [
+     107,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "It is, we believe, indigenous in every part of Europe, to which quarter of the world it appears to be strictly confined, as we have never seen any examples of it in collections from any other locality.",
+     "text": "It is, we believe, indigenous in every part of Europe, to which quarter of the world it appears to be strictly confined, as we have never seen any examples of it in collections from any other locality.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     23
+    ],
+    [
+     107,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "The male has the crown of the head, throat, chest, and under surface rich gamboge yellow, the flanks and under tail-coverts streaked with reddish chestnut; the upper surface rich brown inclining to olive, the centre of each feather being darker; primaries blackish brown with lighter edges; rump brownish orange; tail brownish black, the outer edges of the feathers yellow, and the inner web of the outer feather on each side largely blotched with white; legs and feet yellowish brown.",
+     "text": "The male has the crown of the head, throat, chest, and under surface rich gamboge yellow, the flanks and under tail-coverts streaked with reddish chestnut; the upper surface rich brown inclining to olive, the centre of each feather being darker; primaries blackish brown with lighter edges; rump brownish orange; tail brownish black, the outer edges of the feathers yellow, and the inner web of the outer feather on each side largely blotched with white; legs and feet yellowish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits21",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     7
+    ],
+    [
+     107,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "The male is most attractive in the early months of spring, his energies at this period having by the natural impulse warned him of the approaching breeding-time.",
+     "text": "The male is most attractive in the early months of spring, his energies at this period having by the natural impulse warned him of the approaching breeding-time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest21",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     12
+    ],
+    [
+     107,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "The Yellow Bunting is rather a late breeder, seldom commencing until the herbage is sufficiently grown to afford it a complete shelter from observation.",
+     "text": "The Yellow Bunting is rather a late breeder, seldom commencing until the herbage is sufficiently grown to afford it a complete shelter from observation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits22",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     17
+    ],
+    [
+     107,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "In winter the Yellow Bunting associates in considerable flocks, often in company of other granivorous birds, and spreads over fields and arable lands; in severe weather resorting to farm-yards and similar situations.",
+     "text": "In winter the Yellow Bunting associates in considerable flocks, often in company of other granivorous birds, and spreads over fields and arable lands; in severe weather resorting to farm-yards and similar situations.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     28
+    ],
+    [
+     107,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "The upper surface of the female resembles that of the male, but the tints are less brilliant; the under surface also is not so bright, and is destitute of the rich chestnut streaks which adorn the male, these markings being brown.",
+     "text": "The upper surface of the female resembles that of the male, but the tints are less brilliant; the under surface also is not so bright, and is destitute of the rich chestnut streaks which adorn the male, these markings being brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "voice1",
+     "nest2",
+     "range1",
+     "size1",
+     "habits21",
+     "nest21",
+     "habits22",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "nest1",
+  "voice1",
+  "nest2",
+  "range1",
+  "size1",
+  "habits21",
+  "nest21",
+  "habits22",
+  "size21"
+ ]
+}

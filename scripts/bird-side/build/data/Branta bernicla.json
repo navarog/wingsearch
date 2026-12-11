@@ -1,0 +1,936 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Branta bernicla",
+ "common": "Brant",
+ "card": {
+  "id": 49,
+  "common": "Brant",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 114,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Brants can migrate the 5300 kilometers from Alaska to Mexico in 54 hours.",
+  "power": "Draw the 3 face-up [card] in the bird tray.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     0
+    ],
+    [
+     37,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "BERNICLA BRENTA. Brent Goose. Anas bernicla, Linn. Faun. Suec., p. 40.",
+     "text": "BERNICLA BRENTA. Brent Goose. Anas bernicla, Linn. Faun. Suec., p. 40.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Bernicla brenta, “Brent Goose”: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     9
+    ],
+    [
+     37,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "To see this species in a state of nature, the ornithologist must go down, during November and the three following months, to the embouchure of the Thames, visit the inland waters of Southampton, the low salt marshes of the coasts of Sussex, Suffolk, and Norfolk, or any locality of a similar character in other parts of England, in Scotland, and in Ireland.",
+     "text": "To see this species in a state of nature, the ornithologist must go down, during November and the three following months, to the embouchure of the Thames, visit the inland waters of Southampton, the low salt marshes of the coasts of Sussex, Suffolk, and Norfolk, or any locality of a similar character in other parts of England, in Scotland, and in Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     12
+    ],
+    [
+     37,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "Companies of forty, fifty, or sixty individuals will there attract his attention as they wing their way from one part of the flat shallow estuary to another; or he may have an opportunity of seeing flights of hundreds or, speakmg within bounds, of thousands; yet the London excursionist to Herne Bay, Margate, er Ramsgate will never see one, for the simple reason that, at the period of the year when those places are resorted to, the bird is far away, performing the duties of incubation in countries so distant that, with few exceptions, the hardiest of our mariners and the most enthusiastic of egg-collectors have failed to reach its breeding-home",
+     "text": "Companies of forty, fifty, or sixty individuals will there attract his attention as they wing their way from one part of the flat shallow estuary to another; or he may have an opportunity of seeing flights of hundreds or, speaking within bounds, of thousands; yet the London excursionist to Herne Bay, Margate, or Ramsgate will never see one, for the simple reason that, at the period of the year when those places are resorted to, the bird is far away, performing the duties of incubation in countries so distant that, with few exceptions, the hardiest of our mariners and the most enthusiastic of egg-collectors have failed to reach its breeding-home",
+     "differences": [
+      {
+       "text_layer": "speakmg",
+       "scan": "speaking"
+      },
+      {
+       "text_layer": "Margate, er Ramsgate",
+       "scan": "Margate, or Ramsgate"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     20
+    ],
+    [
+     37,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "In the eastern parts of America it is as numerous in winter as in our islands, and equally scarce at other times, but, according to Dr. Baird, of Washington, has not yet been found on the Pacific side of that continent.",
+     "text": "In the eastern parts of America it is as numerous in winter as in our islands, and equally scarce at other times, but, according to Dr. Baird, of Washington, has not yet been found on the Pacific side of that continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     23
+    ],
+    [
+     37,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "During the summer months, the Brent Goose is to be met with at the Faroe Islands, and in Iceland, where, according to Faber, it arrives about the middle of April, but seems to be rare, as it is only met with occasionally here and there throughout the island.",
+     "text": "During the summer months, the Brent Goose is to be met with at the Faroe Islands, and in Iceland, where, according to Faber, it arrives about the middle of April, but seems to be rare, as it is only met with occasionally here and there throughout the island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     25
+    ],
+    [
+     37,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "Dr. Richardson states that it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea, but is rarely seen in the interior.",
+     "text": "Dr. Richardson states that it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea, but is rarely seen in the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     27
+    ],
+    [
+     37,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "Captain James C. Ross says that it did not remain near Felix Harbour, Boothia, to breed, but went still further north, and that it is to be met with in summer in the highest northern latitudes that have been visited.",
+     "text": "Captain James C. Ross says that it did not remain near Felix Harbour, Boothia, to breed, but went still further north, and that it is to be met with in summer in the highest northern latitudes that have been visited.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     29
+    ],
+    [
+     37,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "It was found breeding on Parry’s Islands",
+     "text": "It was found breeding on Parry’s Islands",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     29
+    ],
+    [
+     37,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "In Parry’s Expedition, on the 16th of June, a nest with two eggs was brought on board from Ross _ Islet, lat. 80° 48’ N., perhaps the most northern land ever visited by man.",
+     "text": "In Parry’s Expedition, on the 16th of June, a nest with two eggs was brought on board from Ross Islet, lat. 80° 48′ N., perhaps the most northern land ever visited by man.",
+     "differences": [
+      {
+       "text_layer": "Ross _ Islet",
+       "scan": "Ross Islet"
+      },
+      {
+       "text_layer": "48’ N.",
+       "scan": "48′ N."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     32
+    ],
+    [
+     37,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Newton informs us that it is numerous all round Spitsbergen, except perhaps on the east side",
+     "text": "Mr. Newton informs us that it is numerous all round Spitsbergen, except perhaps on the east side",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 37,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     37,
+     36
+    ],
+    [
+     37,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "unnumbered page",
+     "text_layer": "That the bird is confined to the northern regions there can be no doubt; and it would seem that the Mediterranean is the limit of its occurrence in a southern direction, since Loche states that it only occasionally appears in Algeria.",
+     "text": "That the bird is confined to the northern regions there can be no doubt; and it would seem that the Mediterranean is the limit of its occurrence in a southern direction, since Loche states that it only occasionally appears in Algeria.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 38,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     38,
+     34
+    ],
+    [
+     38,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "unnumbered page",
+     "text_layer": "It would seem that the food of this bird varies according to circumstances: thus on the coast of Northumberland it appears to feed on Ulva latissima, in Ireland and Scotland on Zostera marina, in Hudson’s Bay on Ulva lactuca",
+     "text": "It would seem that the food of this bird varies according to circumstances: thus on the coast of Northumberland it appears to feed on Ulva latissima, in Ireland and Scotland on Zostera marina, in Hudson’s Bay on Ulva lactuca",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n37/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 38,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     38,
+     52
+    ],
+    [
+     38,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "unnumbered page",
+     "text_layer": "The average weight of the two birds was three pounds and a quarter.",
+     "text": "The average weight of the two birds was three pounds and a quarter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n37/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food21",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 38,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     38,
+     49
+    ],
+    [
+     38,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "unnumbered page",
+     "text_layer": "I cannot close this memoir of the Brent Goose without recording my obligations to the Earl of Enniskillen for his kindness in sending me a fine pair of these birds from Ireland, for the furtherance of this work, and that I might have an opportunity of testing the quality of their flesh as a viand, which I found juicy and excellent.",
+     "text": "I cannot close this memoir of the Brent Goose without recording my obligations to the Earl of Enniskillen for his kindness in sending me a fine pair of these birds from Ireland, for the furtherance of this work, and that I might have an opportunity of testing the quality of their flesh as a viand, which I found juicy and excellent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n37/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "nest1",
+     "range1",
+     "range2",
+     "range3",
+     "range4",
+     "nest2",
+     "nest3",
+     "nest4",
+     "range5",
+     "food8",
+     "size2",
+     "food21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 37,
+   "parts": [
+    "Deutschl., tom. u. p. 156. brenta, Leach, Syst."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 37,
+   "parts": [
+    "Hist., Orn., vol. ii. p. 151 brenta, Steph."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 37,
+   "parts": [
+    [
+     "It was at the",
+     "Table Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 37,
+   "parts": [
+    [
+     "Evans and Sturge",
+     "Round Island.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 37,
+   "parts": [
+    [
+     "Let us return",
+     "the tide."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 37,
+   "parts": [
+    [
+     "In this locality,",
+     "be completed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 37,
+   "parts": [
+    [
+     "This part of",
+     "marine vegetables."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 37,
+   "parts": [
+    [
+     "This I have frequently",
+     "(Ulva Jatissima)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 37,
+   "parts": [
+    [
+     "These were mixed",
+     "bivalve mollusca."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 37,
+   "parts": [
+    [
+     "In this haunt",
+     "have disappeared."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 37,
+   "parts": [
+    [
+     "When they depart,",
+     "then moves"
+    ],
+    {
+     "leaf": 38,
+     "p": "off seaward in a northerly direction.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 38,
+   "parts": [
+    [
+     "When feeding, which",
+     "being concealed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 38,
+   "parts": [
+    [
+     "This is effected,",
+     "a swivel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 38,
+   "parts": [
+    [
+     "In this boat",
+     "they rise."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 38,
+   "parts": [
+    [
+     "Upon Holy Island",
+     "of 1831."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 38,
+   "parts": [
+    [
+     "Previously to this",
+     "of feeding-places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 38,
+   "parts": [
+    [
+     "The nest is formed",
+     "eggs. . . ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 38,
+   "parts": [
+    [
+     "When captured alive,",
+     "of water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 38,
+   "parts": [
+    [
+     "No steady attempts,",
+     "and down."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 38,
+   "parts": [
+    [
+     "When tame, it",
+     "vegetable diet.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 38,
+   "parts": [
+    [
+     "Mr. Thompson, who",
+     "ii. p. 54)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 38,
+   "parts": [
+    [
+     "Strictly marine, they",
+     "same place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 38,
+   "parts": [
+    [
+     "They are very",
+     "not familiar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 38,
+   "parts": [
+    [
+     "Two eggs, from",
+     "half eighths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 38,
+   "parts": [
+    [
+     "Mr. Hewitson, on",
+     "their existence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "nest1",
+  "range1",
+  "range2",
+  "range3",
+  "range4",
+  "nest2",
+  "nest3",
+  "nest4",
+  "range5",
+  "food8",
+  "size2",
+  "food21"
+ ]
+}

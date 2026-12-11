@@ -1,0 +1,26 @@
+{
+ "bird": "Troglodytes troglodytes",
+ "files": {
+  "sections/wikipedia/Eurasian_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_wren",
+   "fetched": "2026-12-07T15:16:49Z",
+   "bytes": 353757,
+   "sha256": "0063d4ccc073a7aef7a53e5986827fa3d8d1a32d0a43af29ef737e8578fbed24",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25740.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25740.json",
+   "fetched": "2026-12-05T05:45:30Z",
+   "bytes": 194353,
+   "sha256": "b13e59a4903c4d87349ede25007d048821a4e6963d16f8798a71993664478cdf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25740.html": {
+   "url": "https://www.wikidata.org/wiki/Q25740",
+   "fetched": "2026-12-07T15:16:55Z",
+   "bytes": 693477,
+   "sha256": "bea248fd3e051914a927ee66d6c4295e5ce632fdcb9542da0156a3d56285ebfc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,985 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This very small wren is feisty: for so tiny a bird, it is quick to pick a fight.",
+   "key_sha256": "7a96a6bd1e5f9613c4ed776ea4f34a502966650975decd2e94cc8f0f0c2ce35c",
+   "note": "\"very small passerine […]\" and \"feisty and pugnacious […]\" carry the line; \"quick to pick a fight\" is a plain rendering of \"pugnacious\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: about 11–13 cm",
+   "key_sha256": "0d5c729fe00046cac0cc298ba38952537ee763fb237261175663f45c4ca3d448",
+   "note": "\"about 11 to […]\": the figure, unit, span and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 15 cm",
+   "key_sha256": "4327677f69b5d063a062de9210ed8f9e79d36481741522559141e15eee799636",
+   "note": "\"a 15 cm […]\": the figure is the wingspan and has no hedge in the source.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "fight1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to destroy, now and then, the eggs of birds nesting on its territory by holing the shell, and to cram their nests with sticks until they are useless.",
+   "key_sha256": "6f0f05ff0106071a651f22e5bb0666c8a0986569d066137460f88fc4c69f6b94",
+   "note": "\"occasionally destroy the […]\" and \"fill up other […]\"; \"now and then\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "war",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book by John James Audubon, who calls it the House Wren, says it “makes war on the Martin, the Blue Bird and the House Swallow” and takes over their nests whenever it can.",
+   "key_sha256": "812a6c9a7966f8fb1cd08d99a81dd587594c44a603a948bd034513716007b5a4",
+   "note": "The quote matches p. 126, and \"does not scruple to appropriate ... whenever occasion offers\" carries \"takes over their nests whenever it can\". The book is Audubon's vol. 2 of 1840–44, headed \"THE HOUSE WREN\".",
+   "rests_on": [
+    "nest4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown bird: about 10–12 g",
+   "key_sha256": "5cfddfa56e06986c5e58ca14be4325afc4aac9c8362b61efe75b1afee1ab4b1f",
+   "note": "\"Adult northern house wrens ... weigh about 10 […]\": the hedge, span and unit all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of one egg: about 1.4 g",
+   "key_sha256": "6cfa519c2b9f768b739b91ee5e09588ae871b9435f182d11626b9d8335cd132a",
+   "note": "\"eggs, weighing about […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies differ a great deal: above, anything from dull grey-brown to a rich reddish brown; below, brown, buff, pale grey or pure white.",
+   "key_sha256": "382586c71f02b707580f1caeda209f7522ae85cc297b052d0bf24c77bcc45989",
+   "note": "\"The subspecies vary […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All have blackish bars on wings and tail, and a long, thin bill.",
+   "key_sha256": "29a6c1452603a7d3ea15fb123cf336f560b4e3676d4fc55526a6aaef3a88108e",
+   "note": "\"All subspecies have […] \"All subspecies ... have a long […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically holds its short tail cocked up.",
+   "key_sha256": "f490b489de43ff038b70d014a70f1f5bf67873dc570a876469d4b89c52796c46",
+   "note": "\"The short tail […]\" matches, and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "tail1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the tail is generally seen erect, but always lowered while the bird sings.",
+   "key_sha256": "1b9bb08631da3c3b76f4a53eb1530e152d93c76d6bcca1387681035a24b0a3ed",
+   "note": "The source says the tail \"is generally seen erect, unless when the bird is singing, when it is always depressed.\" The 1840–44 volume fits \"an 1840s book\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Throughout its range, most suburbs have it.",
+   "key_sha256": "9e715ca0a9e23847211f958742b43be40323cb3d870f7488a40fe70c99e91543",
+   "note": "The line matches \"It occurs in […]\" and keeps the hedge \"most\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: it “delights in being near and about the gardens, orchards, and the habitations of man”; in eastern cities, many little boxes were put up for it.",
+   "key_sha256": "f41e3b388a61365f660cffbc259dec3c283c5dbba0f4d9355aa4bf0f9c4f30c4",
+   "note": "The quote is exact. The source also says it is found \"in the very centre of our eastern cities, where many little boxes are put up … for its accommodation\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "hole1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a hollow, natural or made by people, and often in a bird house.",
+   "key_sha256": "982641eb1f11058c05d317abc74df82daed3e43dd124b9f129dbcf39389699d3",
+   "note": "The source says nest cavities \"may be natural […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "hole1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: it is satisfied with “any crevice or hole in the walls, the sill of a window, the eaves, the stable, the barn”.",
+   "key_sha256": "de22f258d716d36e47bf8a3c838355803441a3c5b6d4634fea6a9e19022b5668",
+   "note": "The quote is exact from \"it being satisfied with any crevice or hole in the walls, the sill of a window, the eaves, the stable, the barn\". Leaving out the rest of the list is allowed.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It searches busily for food among plants. It eats mainly insects (bugs, beetles, the caterpillars of butterflies), and spiders and snails as well.",
+   "key_sha256": "00f2e85905721e9784d67578d353ce7ee00019fed1b03f3acd3bd58e4f5853d7",
+   "note": "The source says they \"forage actively in vegetation\" and \"mainly eat insects […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Behavior_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12–19 days",
+   "key_sha256": "f509918886a05bf59bc8fef309a9c55bde2e103bb2304623b94d63ff7e4e76af",
+   "note": "The source says the female incubates \"for around 12 […]\". The line's \"about\" keeps that hedge and the span matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days more in the nest, or so: 15–19 days",
+   "key_sha256": "ab8201cde49c0b64bcad1e103a04bc63bde53a6bae4bcc905fa3d5cc169d5310",
+   "note": "The source says the young \"take another 15 […]\". The span matches and the hedge \"or so\" is kept in the figure's name.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a large cup of small dry sticks, usually in a hole or hollow of some kind. Building it takes about a week.",
+   "key_sha256": "82fb528c6dfe937d27e3b21e7c5d570f6603c3ded3c32789056713cd3df0a0b6",
+   "note": "The source says they \"usually construct […]\" and \"The nest is […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the dry, crooked twigs are “so interwoven as scarcely to admit entrance to any other bird”, and the inside is warmly lined with feathers.",
+   "key_sha256": "6e04e269e91b0951e6c0fa4c7d1b2a0f783cbd208b13c22252f2b820b505553c",
+   "note": "The source says \"dry crooked twigs, so interwoven as scarcely to admit entrance to any other bird\" and \"the whole is warmly lined with feathers and other equally soft materials\". Leaving out the other materials is allowed.",
+   "rests_on": [
+    "nest5",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The eggs are cream-white with red blotches; how many there are depends on the population. One measures about 17 mm by 13.4 mm at its widest.",
+   "key_sha256": "b55a8ed4fda42337db2e539f6abb449e5d72a9e42374f2f7fa289b74dbfab289",
+   "note": "The grounds give the red-blotched cream […] and the c.17 × 13.4 mm size for \"the northern house […]. The line drops \"northern\" and so may say it of the whole species; the rest (\"Depending on the […]\", \"c.\", \"at the widest points\") is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls them regularly oval and of a “uniform pale reddish colour”, five-eighths of an inch long.",
+   "key_sha256": "05dac2fcb95956f679982228da21212569c584505d2d298afb87181178b3dba0",
+   "note": "Audubon, 1840–44, says \"of a regularly oval form, and uniform pale reddish colour\" and \"five-eighths of an inch in length\". \"An 1840s book\" fits.",
+   "rests_on": [
+    "nest6",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "broods",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Migrating birds start to nest inside six weeks of their return. In theory there is time to raise a second brood.",
+   "key_sha256": "f375122dd355c182c3f13a0abd9e771be075d01d5ed9c1c762d1dd0e91f920a4",
+   "note": "\"Migrant populations are […]\" carries both sentences, hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "broods-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says outright: “Two broods are raised in the season.”",
+   "key_sha256": "52ae07d9bb8f8af750e341a48aae1a379d9f6eb247da9d214ff807a58d40360a",
+   "note": "The quote \"Two broods are raised in the season.\" stands verbatim in Audubon, 1840–44, p. 126.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is rich and bubbly. While the birds are nesting it is commonly heard; after that, rarely.",
+   "key_sha256": "2c6c29cb8210c1655504b0ad7bc5b912a71e728dabbab0964f7d97bb26e9ecc8",
+   "note": "\"rich bubbly song […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: while its mate is sitting, it flutters more slowly still from place to place, “singing all the while”.",
+   "key_sha256": "73fb9b18d83ca284aadfdcaf968538acb179cdf0a726367cd295cf8222258287",
+   "note": "\"whilst its mate is sitting, this sweet little bird flutters still more slowly through the air, singing all the while\". The quote is exact, and \"from place to place\" is a close paraphrase of the sentence.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "flight",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: its flight is short and generally low, “performed by a constant tremor of the wings”.",
+   "key_sha256": "d506d8414182f218a1b59664f8fd43cee3f3ed609bd2d150c4b9c72be2b52926",
+   "note": "\"Its flight is short, generally low, and performed by a constant tremor of the wings\", Audubon 1840–44.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs, leaving the nest now and then. While she sits, the male brings her food.",
+   "key_sha256": "da95fa79fe9a01645aaf54566c13c3ee76d573fcc8502495ea64c5425e3617bc",
+   "note": "\"Only the female […]\" and \"the male provisions […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are helpless and almost naked at hatching. Both parents feed them; tiny as they are, they need plenty of food.",
+   "key_sha256": "51c501dd18914c8233336d9477813b8b8da9a627238480f16461e8ed6567ee96",
+   "note": "\"hatch almost naked […]\" and \"fed by both […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "fsong",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females sing too, not only males. Their song is thought to help them compete: in a test with played-back wren song, females that sang more lost fewer eggs to other wrens.",
+   "key_sha256": "6e58faffefbfff13f24ecacc75e2378c1f14dd69d23c7732ffebef7da7930d8a",
+   "note": "\"Females that sang […]\" and \"thought to have […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the four states is filled whole; the book has the bird there from the middle of April until the beginning of October. Its “southward of the United States”, for the winter, is a direction and is not drawn.",
+   "key_sha256": "a642e1a34df5b25737aaa494fc7df4826c911724e376adc6869774b11401c6fd",
+   "note": "The book's \"extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland, from the middle of April until the beginning of October\" names all four states, and the map fills them as Lives. The map lists \"passes southward of the United States\" as \"Named in the book, not drawn\", which matches the line.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the south of Canada, in the USA and in Mexico.",
+   "key_sha256": "0f8a6bbbd945275fca0cb28d5b1723278bfb7201320742f465888f4651687966",
+   "note": "This restates \"It is found […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter the birds move to the south of the United States and to Mexico. Most come back between late April and May, and leave again from about September until early October.",
+   "key_sha256": "13679d2868873d341b84b0d56689fb4254658144a3e296beae4d8e02765fd4fe",
+   "note": "This restates \"migrate to the […]\" and \"Most return ... in late April […]\". \"Most\" and \"around\" are kept as \"Most\" and \"about\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1840s book was never able to trace its movements. He believed, “if I am not greatly mistaken”, that it passes south of the United States for the winter.",
+   "key_sha256": "db9c9c647b8f665ce9fbaf37bf4db22303aa7592b77296ec04f97c16a23e0eb8",
+   "note": "The grounds give the years 1840–44, so \"1840s\" is right. \"I have never been able to trace its motions\" and \"if I am not greatly mistaken, passes southward of the United States, to spend the winter\" are kept with the hedge.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many wrens of South America and the Caribbean were once counted as subspecies of this bird. Now they are considered species of their own.",
+   "key_sha256": "3d0a0724aebaa8930ba90b9b7e58fad20e337f34e50bd68c5d630c69c4b8ae05",
+   "note": "This restates \"formerly included many […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The house sparrow was introduced, and may have pushed the wren out somewhat in some of the north of its range. Still, the wren is common and widespread across most of North America.",
+   "key_sha256": "5d528789d736b4d05befeb19c9a4a5fe09a5245e7e9e300a97e664a710e9d7f3",
+   "note": "The line keeps the hedges \"may have been […]\" and \"common and widespread […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Known enemies at the nest include owls, snakes, squirrels, raccoons, foxes, woodpeckers, opossums, rats and cats.",
+   "key_sha256": "ed32a6ae73ce7e51f6df628d504f1a4bb6f0c132c2ca37455ae77eb642a7ff2d",
+   "note": "This is the same list as \"Known predators of […]\", in reverse order.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The male gathers dry sticks for the nest. Then the female inspects it, and throws to the ground any stick she does not want.",
+   "key_sha256": "34cd8c000a180691c19595ab135681a3ff22cac371125476b3a2ec891588c429",
+   "note": "The source has the condition \"if she does […]\". The line drops the \"if\" and so reads as if she always throws some sticks out.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of King Friday the XIII’s two pets in Mister Rogers’ Neighborhood bore this bird’s scientific name: Troglodytes Aedon.",
+   "key_sha256": "d9e15f98e873af4483f154b1ed0ddb4995cd9b53d858cfaa95831d0433ec9430",
+   "note": "This restates \"Troglodytes Aedon was […].\"",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The King’s name for him was Trog: a wren made of wood, on a stick, with a song of his own.",
+   "key_sha256": "890868e0d99fdad17cec144e90f309976fed8c54a4c26973d06c6d218ca291e2",
+   "note": "This restates \"Trog, as the […].\"",
+   "rests_on": [
+    "wp:In_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Hole dweller” is what Troglodytes means. When it hunts insects or wants shelter, the bird tends to vanish into crevices.",
+   "key_sha256": "750fcbaf5e48c27a8628c6d572f5402a08c99af4dbba2e12704a268a52445ac7",
+   "note": "The source says \"troglodytes means 'hole […] speaks of \"the bird's tendency […]\". The line keeps both the meaning and the hedge \"tendency\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aedon, the second word of its scientific name, comes from aēdōn, Ancient Greek for “nightingale”.",
+   "key_sha256": "8bb5733a943fb4f34119f488c586af63ee6067c80549c030c06e7ab8afc681f0",
+   "note": "The source says \"The specific epithet […]'\", and the binomial Troglodytes aedon shows that aedon is the second word.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot, a French ornithologist, formally described it in 1809, under the scientific name it still has.",
+   "key_sha256": "c845d0ef2dc56dc8adec8d0384f23cf295d6d22fb49815ae20c0390b014192e0",
+   "note": "The source says it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it the northern house wren. The 1840s book writes its scientific name Troglodytes ædon.",
+   "key_sha256": "46295507b352da4ede30295cc61ece0ab9741f174d3243a97aeb6d2db002b94e",
+   "note": "The article opens \"The northern house […])\". Audubon's Birds of America, dated 1840–44, prints \"Troglodytes ædon\", so \"the 1840s book\" is right.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "dfff7bc7627bc312d68caa188d7c78ec0c2c8e94997bbb0469322e797f5819ab",
+   "note": "The picture under \"beetles\" is delapouite/flying-beetle, and the reader who saw it describes a beetle with wings spread, judged a stand-in. \"They mainly eat […] … beetles\" carries the word.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s5",
+    "wp:Behavior_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “passes southward of the United States”, and the map does not draw it: a direction (“southward of”), given as the writer’s belief: it tells which way the bird goes for the winter and names no land where it is found.",
+   "key_sha256": "c5e635dde6558f32fa2d0d82953fabc0289c730ea78eac44024b62120c597b62",
+   "note": "The book says \"if I am not greatly mistaken, passes southward of the United States, to spend the winter\". That is a hedged direction for the winter and names no land where the bird is found.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four states are filled from a book of 1840–44; Canada, Mexico and the South of the United States for sentences of Wikipedia’s. Canada is filled whole, though its sentence names only the south. Of the USA, which the first line below names as a whole, only the four states and, as a winter land, the South are filled. Mexico, a winter land too, is drawn as “Lives”. South America and the Caribbean stay plain: their wrens now count as other species.",
+   "key_sha256": "3855c3e573d88d7e82b14c515a405a89ebc3d4b50b6f8a83e821a42237498ba0",
+   "note": "The map lists Lives: the four states, Canada and Mexico, and Winters: South (USA), matching \"found in southern […]\" and \"migrate to the […]\". The point that South America and the Caribbean stay plain rests on \"subspecies resident in […]\".",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pennsylvania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3de361186bc3730dc609ae7e7bc2ac0178cf3e07729ff670de635388f0d6dc25",
+   "note": "\"extremely abundant in the States of Pennsylvania\" names the area and says the bird is found there, which carries \"Lives\". The book says this holds \"from the middle of April until the beginning of October\", which does not go against \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Jersey” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6bfa519b58d9600fe9a49c565a78cd38550f98cf2442b0c4d7fc1f1408a97e97",
+   "note": "\"extremely abundant in the States of … New Jersey\" names the area and says the bird is found there, which carries \"Lives\". The book gives this for April to October.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Virginia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "10e144416f384ca7955a970e5b33d1b28213dc5f7ffb699ac118d10886c4d511",
+   "note": "\"extremely abundant in the States of … Virginia\" names the area and says the bird is found there, which carries \"Lives\". The book gives this for April to October.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maryland” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71561957a3328773997b729c462325afaa3bbb685d4ef1e05fe6fa3a41a1660f",
+   "note": "The book says the bird is \"extremely abundant in the States of ... Maryland\", so it is found there, and Maryland is named outright. The months given (\"from the middle of April until the beginning of October\") do not go against the word \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c9b6c262033a68b0d07e97619034fbd1ea08758c8964965a567353767711e0e9",
+   "note": "\"It is found […]\" names a part of Canada as a place of the bird. Under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c6f1bceee3e845eca7f2e77b76d585c670029667d2e09ca72a75679a4d18de19",
+   "note": "\"It is found in ... Mexico\" names Mexico as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b25db86df26f7cd5d0ef7330f77b92c7213f80db8de6161278c9b0ecaaad566a",
+   "note": "\"The birds migrate […] ... for winter\" names that area as a winter place, with no hedge.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "53979d2a68f4e44949aa79d31bbd6831854f33271378b50041b386c8a74c77d9",
+   "note": "\"It is not […]\" names no other Red List category and no year. It fits \"least concern\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tiny, and quick to fight",
+   "key_sha256": "5823c271e207ea106f8d333795a0598a4998b2fafc12bb43891c7856ed25071e",
+   "note": "The grounds carry both parts of the title: \"very small passerine\" and \"feisty and pugnacious […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s5",
+    "nest4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "83cef42682d5f28100923c205cd6049e93227ea97bb45ac77032bdb79100afec",
+   "note": "\"Size and look\" claims to be about the bird, but one figure under it, \"about 1.4 g\", is the weight of each egg (\"weighing about 1.4 […]\"), not of the bird. The title can therefore be read to say more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "48f519678fe3574d3c8d38b0b9498f1a84f39e49b5b653ee68ff0a499bf2528d",
+   "note": "The figure under it is the sentence's \"the northern house […] ... eggs\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says:",
+   "key_sha256": "0b7bb011bb5c55ba6d32ba9bce168c44977fb761da0ae711f599b2acba1df86b",
+   "note": "The quotation \"The eggs are five or six\" comes from Audubon's The Birds of America, vol. 2, dated 1840–44, so it is an 1840s book.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How heavy: about 10–12 g",
+   "key_sha256": "743840888675ef9ebb612e122ae00bd099fd69956fb21a43e88dee21556ee95a",
+   "note": "The source says the birds \"weigh about 10 […]\". The number, the unit, the span and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A northern house wren’s eggs are cream-white with red blotches; how many there are depends on the population. One measures about 17 mm by 13.4 mm at its widest.",
+   "key_sha256": "f709d90e7cee22738c87e9287fd580cae952f5efe09888ec294754aa21747b9d",
+   "note": "The source has \"red-blotched cream […]\" and \"c.17 and […] … at the widest points\". The line leaves out the usual clutch of two to eight, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1840s book calls them regularly oval and of a “uniform pale reddish colour”, five-eighths of an inch long, and says: “Two broods are raised in the season.”",
+   "key_sha256": "d8cd84122f0d1a8704a897e908c417e6c36cb9c49a4c2b4ce3761ebbf12d28af",
+   "note": "Audubon's Birds of America, 1840–44, says \"regularly oval form, and uniform pale reddish colour\", \"five-eighths of an inch in length\" and \"Two broods are raised in the season.\" The quotes, the figure and the dating as an 1840s book all match.",
+   "rests_on": [
+    "nest6",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male gathers dry sticks for the nest. Then the female inspects it; should she not approve of his work, she throws to the ground whatever sticks she does not want.",
+   "key_sha256": "dc632fb8c83455f6e5527214296e584e327c5b3fd5ee43dc667c3cb451064ea4",
+   "note": "The source says \"The male wren […]\" and \"if she does […].\" The line restates this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8e3feb574099792045f89b132a896c991f9e27aead5f811a671220f2ff2170cb",
+   "note": "The rows under the title give weight, plumage, barring, bill, tail carriage and Audubon's note on the tail, which are all size and appearance. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Weight of a grown bird",
+   "key_sha256": "e9676d2af5ef8a0054e23dc972e7530d0334780d7be1f440ae8355bd3eefa411",
+   "note": "The ground says \"Adult northern house wrens … weigh about 10 […]\", so \"Weight of a grown bird\" names the figure correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Four states are filled from a book of 1840–44; Canada, Mexico and the South of the United States for sentences of Wikipedia’s. Canada is filled whole, though its sentence names only the south. Of the USA, which the first line below names as a whole, only the four states and, as a winter land, the South are filled. Mexico, a winter land too, is drawn as “Lives”. South America and the Caribbean stay plain: their wrens now count as other species. Nor is North America filled as a whole, though a line under Conservation has the bird across most of it.",
+   "key_sha256": "e80bd852ac85b72ec41d0488de26a16775fef513f4045cb26bf7c37b22ef90a5",
+   "note": "Most of the note matches the map and its grounds: the four states as Lives from the 1840–44 book, Canada filled whole from 'southern Canada', the USA named whole in 'in the southern Canada, the USA' but only the South filled as Winters, Mexico as Lives though 'migrate to the […]', and 'throughout most of […]'. But 'their wrens now count as other species' can be read as all wrens there, while the source says only that 'many subspecies resident […]'.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "Four states are filled from a book of 1840–44; Canada, Mexico and the South of the United States for sentences of Wikipedia’s. Canada is filled whole, though its sentence names only the south. Of the USA, which the first line below names as a whole, only the four states and, as a winter land, the South are filled. Mexico, a winter land too, is drawn as “Lives”. South America and the Caribbean stay plain: the many subspecies once counted there are now considered separate species. Nor is North America filled as a whole, though a line under Conservation has the bird across most of it.",
+   "key_sha256": "cb0d755641ceff0171fc322ba9eb319230d362ab96f6c9a680fa35d1cad19f94",
+   "note": "Most of the note matches the grounds and the map's list. The four states are filled as Lives from Audubon's 1840–44 book, Canada is filled whole from \"southern Canada\", Mexico is drawn as Lives though the Wikipedia sentence has it as a winter land, and the South is filled as Winters. The subspecies reason (\"formerly included many subspecies… now considered as […]\") and \"throughout most of […]\" are also borne out. But nothing in the grounds shows that the North America sentence stands under a Conservation heading, so that placement is not carried.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Four states are filled from a book of 1840–44; Canada, Mexico and the South of the United States for sentences of Wikipedia’s. Canada is filled whole, though its sentence names only the south. Of the USA, which the first line below names as a whole, only the four states and, as a winter land, the South are filled. Mexico, a winter land too, is drawn as “Lives”. South America and the Caribbean stay plain: the many subspecies once counted there are now considered separate species. Nor is North America filled as a whole, though another line of this page has the bird across most of it.",
+   "key_sha256": "1ffd8d9e074c1cd2b6f3be89f9d2a353188e877297ce28b4976f5f8e39b6e45f",
+   "note": "The map's own words list Pennsylvania, New Jersey, Virginia, Maryland (from Audubon's 1840–44 book), Canada and Mexico under Lives and the South (USA) under Winters, matching \"found in southern […]\" and \"migrate to the […]\". The South America/Caribbean line follows \"formerly included many subspecies… now considered as […]\", and the North America line follows \"widespread throughout most […]\".",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes aedon",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "8aed90d090f3e8b6acfcda19d8c1c2d145295d2f1809052ed4faea94606a8f2a",
+   "note": "The picture under “beetles” is delapouite/flying-beetle, which the reader saw as “A beetle seen from above with wings spread out”, and it is judged a “stand-in”. “Stands for” marks it as such, and the article's words list “beetles” among what they mainly eat.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s5",
+    "wp:Behavior_and_ecology/p1/s5"
+   ]
+  }
+ ]
+}

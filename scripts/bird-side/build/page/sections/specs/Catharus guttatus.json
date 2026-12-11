@@ -1,0 +1,680 @@
+{
+ "bird": "Catharus guttatus",
+ "slug": "hermit-thrush",
+ "name": "Hermit Thrush",
+ "sources": {
+  "wikipedia": "Hermit_thrush",
+  "wikidata": "Q846350"
+ },
+ "why": [
+  "The lead is the song: the article gives it a part of its own, with praise that no other part of the bird gets, and a child can go and listen for it. The song has no figures, so the ruler stands in the next part: the bird against its bill and its spread wings.",
+  "The page has no picture: the packet names no figure of the book. Where the book of 1840–44 and the article disagree on range, nest or food, the page follows the article; of the book it keeps the length, the hop, the two states of its summer months and the heading. The article has too little for a Habitat and a Nesting of their own, so home and nest stand as one part."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The song of this thrush has been called the finest of all sounds in nature.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It sounds like a flute. After one opening note come several musical phrases that go down, in a minor key, and are repeated at different pitches.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Often it picks a high, open place to sing from.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A study of its song’s notes points to simple whole-number ratios between their pitches, as in many sorts of human music.",
+      "on": [
+       "wp:Song/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Other birds’ songs, looked at in the same way, are not like that.",
+      "on": [
+       "wp:Song/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15–18",
+        "unit": "cm",
+        "as": "15 to 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "25–30",
+        "unit": "cm",
+        "as": "25 to 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "18–37",
+        "unit": "g",
+        "as": "18 to 37 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "1.6–1.9",
+         "unit": "cm",
+         "as": "1.6 to 1.9 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are mostly brown above, with a reddish tail. Below they are white; the breast has dark spots, and the flanks are grey or brownish.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its legs are pink, and it has a white ring round the eye.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In the east the upper side is a more olive brown, in the west a greyer brown.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Home and nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in woods of conifers or in mixed woods.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Forests are its usual breeding places.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is cup-shaped and sits on the ground, or in a tree, fairly low down.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly insects and berries.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It searches for food on the floor of the forest, and up in trees or shrubs too.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A book of 1840–44 says it is most often seen on the ground, where it hops with the same movements as the little redbreast of Europe.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Before a hop its breast almost touches the ground, the tail a little raised, the wings drooping. After it, the bird runs a few steps, lifts its head and looks around.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-NJ",
+       "US-NY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat6",
+       "from": "the States of New Jersey and New York",
+       "to": "the States of New Jersey and New York"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "habitat6",
+       "from": "there spends the summer months",
+       "to": "there spends the summer months"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "Red-breast of Europe",
+       "to": "Red-breast of Europe"
+      },
+      "why": "the home of another bird, whose way of hopping the book likens this bird’s to"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Alaska is filled whole; the sentence names its south. The north-east and the west of the United States are filled as the states that the map’s set counts to them, the west without Hawaii; in the north-east, New Jersey and New York are filled for a book of 1840–44.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "habitat6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Alaska"
+     }
+    },
+    {
+     "area": [
+      "US-CT",
+      "US-MA",
+      "US-ME",
+      "US-NH",
+      "US-PA",
+      "US-RI",
+      "US-VT"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northeastern"
+     }
+    },
+    {
+     "area": [
+      "US-AZ",
+      "US-CA",
+      "US-CO",
+      "US-ID",
+      "US-MT",
+      "US-NM",
+      "US-NV",
+      "US-OR",
+      "US-UT",
+      "US-WA",
+      "US-WY"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western United States"
+     }
+    },
+    {
+     "area": "US-region-south",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "southern United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New Jersey and New York are filled from a book of 1840–44, which has the bird there in the summer months; they are marked “Lives”. Every other fill is from a sentence of Wikipedia’s. Alaska is filled whole, though the first line below names its south. Hawaii, which the map’s set counts to the west, is not filled: no line names it. Central America, the far end of the winter journeys in the second line below, is not filled: no line names Mexico, which lies between, so the fill would stand apart from the others. The northern states on the coast and southern Ontario, where some stay the winter, are not marked as winter land: “some” is too little for a fill; Ontario lies in Canada, which is breeding land on the map. Europe, the redbreast’s home, is not filled.",
+    "of": [
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "beh2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Canada, in southern Alaska, and in the north-east and the west of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most migrate for the winter to the south of the United States and on as far as Central America. Some stay in northern states on the coast and in southern Ontario.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In winter it will sometimes live in parks and in wooded suburbs.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Vermont’s state bird is the hermit thrush.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A former indie-rock band from Canada took the bird’s name, turned it round, and became Thrush Hermit.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Two American bands share the bird’s name as well: Hermit Thrush and Hermit Thrushes.",
+      "on": [
+       "wp:In_culture/p3/s1",
+       "wp:In_culture/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the poem that Walt Whitman wrote to mourn Abraham Lincoln, the hermit thrush stands for the American voice.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Guttatus, the second word of its scientific name, is Latin and means “spotted”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Over the years writers gave this one species 17 more names; today all are treated as other names for it.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1840–44 heads its account “Hermit Thrush” and gives the scientific name Turdus solitarius.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata calls its daily rhythm diurnal: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "says little of this bird that a child would keep; Wikidata names its source only by an item number"
+  },
+  {
+   "say": "Very rarely one strays as far as western Europe or north-east Asia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "strays, not the range: such a land is not filled, and the line would name two more lands that the map leaves out"
+  },
+  {
+   "say": "In winter no other spotted thrush is normally in North America, which makes it easier to tell.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "needs the other spotted thrushes, which the page does not describe"
+  },
+  {
+   "say": "Beside the other thrushes of its genus in North America it is stockier and more compact, with wings that are longer for its size.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a comparison with birds the page does not show"
+  },
+  {
+   "say": "Under the wing it shows a band of white, one of dark and one of white again, as the thrushes of its genus do.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a mark of the whole genus, not of this bird alone"
+  },
+  {
+   "say": "The folded wing measures 7.8 to 11.1 cm and the lower leg 2.7 to 3.3 cm.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "measures of parts that a child cannot picture; the bill, from the same sentence, stands on the ruler"
+  },
+  {
+   "say": "Its kinship with the other migrant thrushes of its genus in North America is not very close; it is nearer to a Mexican bird, the russet nightingale-thrush.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "needs the genus explained; not for a child of ten"
+  },
+  {
+   "say": "Amy Clampitt, an American poet, wrote a poem named “A Hermit Thrush”.",
+   "on": [
+    "wp:In_culture/p2/s2"
+   ],
+   "why": "another poem; the fun fact keeps one"
+  },
+  {
+   "say": "A hermit thrush also turns up in The Waste Land, a poem by T. S. Eliot, in its fifth section.",
+   "on": [
+    "wp:In_culture/p2/s3"
+   ],
+   "why": "Fun facts has its three; the one on a poem keeps the poem for Lincoln"
+  },
+  {
+   "say": "A book of 1840–44 calls the upper parts light yellowish-brown, changing to a dull yellowish-red on the rump and tail.",
+   "on": [
+    "looks1"
+   ],
+   "why": "the article’s colours stand, and the book’s are close to them; the page takes no new line from the book"
+  },
+  {
+   "say": "The book of 1840–44 has it spend the summer months in New Jersey and New York deep in the forests, in the lowest and shadiest thickets.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "the two states stand in the map’s legend with the book’s words on the summer months; the page takes no new line from the book"
+  },
+  {
+   "say": "The book of 1840–44 has it reach New Jersey and New York between the end of April and the middle of May.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "dates of arrival in two states; the page takes no new line from the book"
+  },
+  {
+   "say": "The book of 1840–44 has it in the lower parts of Kentucky, Indiana and Tennessee in spring and summer.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "rests on a passage that is at odds with the article on where the bird breeds; not shown"
+  },
+  {
+   "say": "A book of 1840–44 found every one of its nests on the branches of trees, some so low that the writer could easily look into them.",
+   "on": [
+    "size1"
+   ],
+   "why": "rests on a passage about the nests the book places in the South, at odds with the article on where the bird breeds; not shown"
+  },
+  {
+   "say": "The title of Whitman’s poem for Lincoln begins “When Lilacs Last”.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "a long title; the fun fact says whose poem it is and for whom"
+  },
+  {
+   "say": "A book of 1840–44 gives the under parts as greyish-white, with dark brown spots on the neck and breast.",
+   "on": [
+    "looks2"
+   ],
+   "why": "the article’s line on the underside says nearly the same; the page takes no new line from the book"
+  },
+  {
+   "say": "A book of 1840–44 says it grows scarcer towards the Middle Districts, where a few are seen now and then in low woods near the Atlantic shores.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "rests on a passage that is at odds with the article on where the bird breeds; not shown"
+  },
+  {
+   "say": "The book of 1840–44 says it comes to New Jersey and New York in a straggling manner.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "the book’s word is “desultory”, hard to put plainly without adding to it"
+  },
+  {
+   "say": "The book of 1840–44 found here and there a withered leaf on the outside of the nest.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "rests on a passage about the nests the book places in the South, at odds with the article on where the bird breeds; not shown"
+  },
+  {
+   "say": "It is a thrush of North America, of middling size.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the figures and the map say both more exactly"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Hermit thrush”, the revision of 25 October 2026: no sentence speaks of either. Wikidata, item Q846350, revision 2569470996: the status alone. Audubon, 1840–44, vol. 3, pp. 29–31: nothing on a threat or on a rise or fall."
+  }
+ ],
+ "doubts": [
+  "Where it lives: the article has it breeding in Canada, the south of Alaska and the north-east and west of the United States, and wintering from the south of the United States to Central America. The book of 1840–44 calls it a constant resident of the Southern States that breeds in cane-brakes beside the Mississippi and raises two broods in Lower Louisiana. The two do not agree. The page follows the article, and the book’s account of the range is not shown. Of the book’s places only New Jersey and New York stand on the map: there book and article both have the bird in summer.",
+  "The food: the article says mainly insects and berries; the book says the food is fruits and berries and nothing else. The article’s line stands under Food, with one picture, a beetle for the insects; the book’s is not shown. The article’s word for the berries is not set under a picture: it would be the 28th word of Wikipedia’s on a page that may show 27, and the line under the picture says the berries.",
+  "The nest’s place: the article has it on the ground or low in a tree; the book’s writer found every nest on the branches of trees, and places those nests in the South, where the article has no breeding birds. The article’s line stands, in the part on home and nest; the book’s finding is not shown.",
+  "The length: the article gives 15 to 18 cm; the book’s 7 inches are 17.8 cm and lie inside that span. The article’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article’s 25 to 30 cm stands; the card prints 30 cm, the top of that span.",
+  "The clutch: no sentence of the article gives a number of eggs. The book gives four to six, for the nests it places in the South; that is not shown. A part Nesting must show a clutch or a note that none was found, so the page has no such part: the article’s line on the nest and the card’s nest stand with the home, under “Home and nest”.",
+  "The height of the nests: the book says its nests sat seldom above seven or eight feet from the ground. They are the nests it places in the South; the figure is not shown.",
+  "The book’s year: the citation gives 1840–44 for the volume, so the page says “a book of 1840–44”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, of a threat or of numbers; a note in the sources says what was looked for. Beside the status Conservation has one line of the article’s: in winter the bird will sometimes live in parks and wooded suburbs. The book’s words on where the bird was plentiful in its day belong to its account of the South and are not shown.",
+  "The map, the book’s Southern States, Kentucky, Indiana and Tennessee: the book has the bird all year in the South, above all in Mississippi and Louisiana, and in spring and summer in the lower parts of the three states. The article has the south of the United States as winter land and names no breeding there. The book’s fills are not on the map; the South is filled as winter land for the article’s words.",
+  "The map, New Jersey and New York: the book has the bird arrive in spring and spend the summer months there, and the article counts the north-east of the United States to the breeding land, so the two do not disagree here and the book’s fill stays. A first form marked the two states “Breeds” with the book’s words on the summer; the second reader called it false for both, since the book does not say that the bird nests there. They are “Lives”, and the legend keeps the book’s words on the summer months in brackets.",
+  "The map, the states of the north-east and the west: the article’s sentence names the north-east and the west of the United States as breeding land. The map’s set has both as regions, so the parts are filled and not the whole land. The set’s Northeast is Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island and Vermont; New Jersey and New York carry the book’s fill, and the generator refuses a fill of Wikipedia’s that would paint over the whole of a book’s, so the place lists the other seven states. The set’s West is thirteen states: Alaska has a fill of its own, and Hawaii is named by no source, so the set’s region is not used and the place lists the other eleven. Both places have the clause “named”.",
+  "The map, the South as winter land: the article sends most birds for the winter to the south of the United States. The set’s area “South (United States of America)” is filled as “Winters” (clause “named”): seventeen areas, from Texas and Oklahoma in the west to Delaware and Florida in the east. Which states the article counts to the south it does not say; the set’s region is the area for the words.",
+  "The map, Alaska: filled as “Breeds” for the article’s words on its south (clause “part”). Canada: “Breeds”, named outright.",
+  "The map, Central America: named by the article as the far end of the winter journeys. An end of a range is filled only where it joins the map’s other fills. Taken as a whole the land is the seven countries from Belize to Panama, without Mexico; no line names Mexico, which lies between them and the South, so the fill would stand apart. The set’s area of that name holds Mexico and is not used. A first form of the page filled that area as “Winters” by the clause “end”, and the second reader doubted it: the words can be read as a limit. The land is not filled, and the line under the map says so.",
+  "The map, the northern coastal states and Ontario: the article says that some birds stay there for the winter. “Some” is a hedge, and a land named with a hedge is not filled: neither has a winter mark. The sentence does not say which states are meant, and Ontario lies inside Canada, which is breeding land on the map. The line under the map says so.",
+  "The map, not filled: western Europe and north-east Asia (very rare strays; no line of the page names them), Hawaii (the set counts it to the West of the United States, and no source names it) and Europe (the home of the redbreast in the book’s comparison). Vermont, named among the fun facts as the state whose bird it is, is filled as one of the states of the north-east, not for that line.",
+  "The lead: the song is taken as what the bird is known for. The words of praise are told as something that has been said, as the article tells them; who said them the article does not say.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The article’s “minor key” is not explained on the page: no source in hand explains it.",
+  "Wikipedia’s own words on the page: 27, the most this page may show (5 % of the article’s 544 words): the figures as their sentences write them (16), “insects” under the beetle (1) and the names of lands in the map’s legend (10).",
+  "Length: 43 statements and 822 words on the face. The form of this page that showed the book’s account of range, nest and food beside the article’s had 55 statements and 987 words."
+ ]
+}

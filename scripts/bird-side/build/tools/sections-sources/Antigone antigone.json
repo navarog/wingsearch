@@ -1,0 +1,40 @@
+{
+ "bird": "Antigone antigone",
+ "files": {
+  "sections/wikipedia/Sarus_crane.html": {
+   "url": "https://en.wikipedia.org/wiki/Sarus_crane",
+   "fetched": "2026-12-07T21:33:08Z",
+   "bytes": 712398,
+   "sha256": "f5b7a0820ceaf411e67c7170f1cb07b586abe03ad2cfed182e90a4020187539c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28114126.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28114126.json",
+   "fetched": "2026-12-05T05:27:39Z",
+   "bytes": 91873,
+   "sha256": "e4eb3fab425b821d2aaeb4bb463d0d75efdfe0f67e1906e80807d63d2d61f699",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28114126.html": {
+   "url": "https://www.wikidata.org/wiki/Q28114126",
+   "fetched": "2026-12-07T21:33:14Z",
+   "bytes": 354045,
+   "sha256": "76cb4afa92f32dfe0baf3e391038617306006d49a7cab677a1c03344de9eb04d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q333166.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q333166.json",
+   "fetched": "2026-12-06T13:15:49Z",
+   "bytes": 72961,
+   "sha256": "47fc5e302dc6aaf35763966a938e6911703a40a8dd0b3a8314f22f36addce348",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q333166.html": {
+   "url": "https://www.wikidata.org/wiki/Q333166",
+   "fetched": "2026-12-07T21:33:19Z",
+   "bytes": 299309,
+   "sha256": "fdfb6f9cb2e09af2bb6b6f8991b1b2f68fdb5e43461e994416fcf5c6c66baa1b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

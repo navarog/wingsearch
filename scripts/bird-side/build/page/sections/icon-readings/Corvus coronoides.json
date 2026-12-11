@@ -1,0 +1,14 @@
+{
+ "bird": "Corvus coronoides",
+ "readings": [
+  {
+   "icon": "delapouite/rabbit",
+   "word": "young rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit crouching, seen from the side, head to the right: two long ears laid back, round eye, rounded back, folded hind leg, small tail (could also be: a hare; rabbit is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a rabbit; its age cannot be read from a black shape.",
+   "round": "9a-1"
+  }
+ ]
+}

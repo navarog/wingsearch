@@ -1,0 +1,25 @@
+{
+ "bird": "Chlidonias niger",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf953",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two slender birds standing on grassy ground at the edge of water, both seen from the side. The nearer bird is dark all over, with a thin pointed bill and long pointed wings; the one behind it has a white face and underside and a dark cap, and a bush stands in the distance.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of two slender terns standing on tufted grassy ground with water behind them, both in side view; the front bird is black on head and breast and dark grey on body and wings, with a thin pointed bill and long pointed wings crossing past the tail, and the bird behind has a white forehead, throat and underside and a dark cap, with a bush at the far water's edge. Everything the line says can be seen and it names nothing that is not there. It leaves out that both birds face left, that the dark cap of the rear bird comes down around the eye, that the rear bird has grey upperparts and stands a little higher with its wing tips and forked tail slanting upward, that both have short legs with small webbed feet, and that no lettering stands on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf953",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 633, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the running head LARIDAE and the printed page number 633, and the figure sits in the upper part of the page, above the heading THE BLACK TERN. I searched all four quarters and found no name, initials or monogram; the small squiggles in the lower foreground are grass strokes, a clod and pebbles, not letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

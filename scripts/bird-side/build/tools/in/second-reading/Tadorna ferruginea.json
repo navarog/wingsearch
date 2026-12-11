@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Scientific name in capitals and small capitals with an acute accent on the second a of casárca; Linnæus with the ligature, as given.",
+   "words": "THE RUDDY SHELD-DUCK. Tadorna casárca (Linnæus)."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "This emigration in 1892 did not stop at the British Islands, for some wanderers actually found their way to Iceland and even to Greenland; while solitary examples have been recorded from Norway, Sweden, Bornholm in the Baltic, and Lake Ladoga; but"
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "as a rule the Ruddy Sheld-Duck is almost unknown to the north of the Alps and the Carpathians."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A faint speck stands between the and Mediterranean in the third line; it is a blemish, not a mark of punctuation.",
+   "words": "Individuals have been obtained near Toulouse in France, and a few breed in the extreme south of Spain, but otherwise the Ruddy Sheld-Duck is rare in the Mediterranean to the west of the Adriatic."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Eastward it becomes more abundant, nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet and other elevated districts of Asia up to 16,000 ft., and as far as Japan and China."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "Double quotation marks are curly in the print, as given; the print sets a space after the opening mark (spacing only).",
+   "words": "In India, where it is known as the “Brahminy Duck,” it is very common during the cold season; while it is resident in suitable localities throughout Northern Africa from Egypt to Morocco."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The apostrophe in marmot’s is curly in the print, as given.",
+   "words": "The nest, well lined with down, is placed in almost any sort of hole: sometimes in the middle of a corn-field, or in a marmot’s burrow on the plains, sometimes in clefts of precipitous rocks, the deserted abodes of birds of prey, hollow trees, the fireplaces of abandoned Mongol villages, &c."
+  },
+  "nest2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "9-16 in number",
+     "picture_has": "9–16 in number",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Between 9 and 16 the print has a long (en) dash, clearly longer than the hyphens of corn-field and Sheld-Duck on the same page; the words give a short hyphen. The decimal points in 2·6 and 1·8 are raised in the print, as given.",
+   "words": "The eggs, 9-16 in number, are similar to those of the preceding species, but a trifle smaller: measurements 2·6 by 1·8 in.",
+   "then": "corrected: the dash between 9 and 16 is now set as an en dash, as the print has it, and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Three printed lines, clean and sharp; the words begin after '&c.' on the first line and end at 'in.' on the third. Both decimal points are raised points in the print (2·6 and 1·8), as in the words; the dash in 9–16 is a short dash of en width; the figures are old-style (the 1 has the form of a small capital I), which is type style. The print sets a thin space before the colon after 'smaller' (width of spaces, not counted). A faint speck stands after the full stop of 'in.', outside the words given. Nothing was unreadable.",
+    "words": "The eggs, 9–16 in number, are similar to those of the preceding species, but a trifle smaller: measurements 2·6 by 1·8 in."
+   }
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The accent on the italic à of à-oung is small; it slopes down to the right and reads as a grave, as given.",
+   "words": "When uttered on the wing the call may be syllabled as à-oung, but the usual note is kark or kape, several times repeated."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Though usually found in pairs during the summer, it is gregarious at other seasons, thousands being mentioned by Jerdon as frequenting the Chilka Lake in April."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "In its style of walking it resembles a Goose; and it feeds in a similar manner, grazing in fields of young corn and eating grass freely, as well as molluscs and crustaceans."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon and wing after in., beyond the words given.",
+   "words": "Length 25 in."
+  }
+ }
+}

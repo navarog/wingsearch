@@ -1,0 +1,645 @@
+{
+ "bird": "Oxyura leucocephala",
+ "slug": "white-headed-duck",
+ "name": "White-Headed Duck",
+ "sources": {
+  "wikipedia": "White-headed_duck",
+  "wikidata": "Q241399"
+ },
+ "why": [
+  "The lead is the duck’s life on the water, which both sources dwell on: the article has it diving, swimming below the surface and swimming off sooner than flying, and the 1837 book reads a wholly water-bound life from its build. The page has no picture, because the packet names no figure of the book.",
+  "The article’s weight span stands on one ruler with Wikidata’s grown male and grown female. No source in hand gives a clutch, so Nesting has the book’s floating nest and a note in the sources. The map joins the four lands of eastern Europe that the 1837 book names with the land and the regions that the article names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Rather swim than fly",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small duck dives, and it swims under water. It is unwilling to fly: for cover it would rather swim.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "When it thinks something is a danger, it is likelier to swim off than to fly.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1837 book took its shape, its feathers, its tail of stiff, springy feathers and its large feet as signs that it is wholly a bird of the water.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "43–48",
+        "unit": "cm",
+        "as": "43–48 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "580–750",
+        "unit": "g",
+        "as": "580–750 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy"
+       },
+       {
+        "label": "A grown male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        },
+        "other": true
+       },
+       {
+        "label": "A grown female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ],
+      "note": "The top row is the span Wikipedia gives. The two rows under it are Wikidata’s weights for a grown male and a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A grown male’s bill is blue. Most of his head is white, but the cap and the neck are black; the body is reddish and grey.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look-mb",
+      "say": "An 1837 book calls the beak a fine bluish lead colour, the forehead, cheeks and throat pure white, and the irises of the eyes a fine yellow.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "A grown female has a grey-brown body and a white face. Bill, cap and a stripe across the cheek are darker.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look-fb",
+      "say": "An 1837 book says she differs from the male less by any clear contrast than by fainter markings and a general dullness of colour.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it uses large stretches of open water, for example lakes and ponds, some of them made by people.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Thick stands of water plants grow there, dense along the edge, and give it shelter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1837 book says that in its home countries it lives chiefly on large salt waters and on arms of the sea.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals, and plants make up the larger share.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It dives. It feeds on water plants, with some animal food as well.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1837 book says it is said to feed on molluscs and fishes.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1837 book was told by M. Temminck that its nest is made to float on the water, and is built of reeds and other water plants.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The thick stands of water plants on its breeding waters give it places to nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1837 book gives an opinion, which it says the stiff, springy tail and waterproof feathers tend to support: that this duck swims like the cormorant and the darters, almost wholly under the surface.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It breeds with other species of its genus too, the ruddy duck for one. The young of such pairs are fully fertile and can have young of their own with either parent species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-RUE",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the eastern countries of Europe",
+       "to": "very abundant in Russia"
+      }
+     },
+     {
+      "area": [
+       "POL",
+       "HUN",
+       "AUT"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Poland, Hungary",
+       "to": "Austria"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "in Germany, France, and Holland",
+       "to": "considered unknown"
+      },
+      "why": "the book says the bird may be considered unknown in these three lands, and a land where the bird is missing is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia is filled in its European part alone, for the book speaks of the eastern countries of Europe; Poland, Hungary and Austria are filled whole. Germany, France and Holland stay plain: the book says the bird may be considered unknown there.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ESX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Spain"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "North Africa"
+     }
+    },
+    {
+     "area": "sub-western-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s7",
+      "from": "Western Asia"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s7",
+      "from": "Central Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Russia in Europe, Poland, Hungary and Austria are filled from a book of 1837; the line below that rests on Wikipedia names none of them. Wikipedia’s sentences fill Spain, as its main part, and three whole regions: Central Asia, Western Asia and Northern Africa. A fun fact names western Europe for another duck; nothing is filled for that.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in North Africa and in Spain; the larger population, though, is in Central and Western Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1837 book says it keeps almost wholly to the eastern countries of Europe: very abundant in Russia, Poland, Hungary and Austria, while in Germany, France and Holland it may be counted as unknown.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down. Lost habitat, pollution and hunting are named as the causes of most of the fall.",
+      "on": [
+       "wp:lead/p1/s8",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A more recent danger is that the birds of Spain interbreed with the ruddy duck, a species that was brought in.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "AEWA, an agreement on conserving migratory waterbirds, covers this duck.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Because the two interbreed, people have tried to wipe out the ruddy duck, an American species, in western Europe.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1837 book admits it had no account of how this duck dives. Its short, hollow wings and broadly webbed feet made the writer sure all the same that at diving it is second to none.",
+      "on": [
+       "habits1",
+       "size2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Birds are reported fairly often well to the north of where the species breeds. Some may be escapes from collections, as happens with many wildfowl, so these records stay unclear.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is made of Greek words: Oxyura from the words for “sharp” and “tail”, leucocephala from those for “white” and “head”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The English name, too, points at the white head.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was first described in 1769, by Giovani Antonio Scopoli, who named it Anas leucocephala.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1837 book’s heading calls the bird Undina leucocephala, and sets “Linn.” after the name Anas leucocephala.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Oxyura. The article lists seven genus names used for it in the past, Undina among them.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1837 book says it comes so near the genus of the Lobated Duck that it forms the type of a closely allied genus.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Maccoa duck, of the same genus, is generally held to be its nearest relative; but how the Oxyura ducks are related to each other is unresolved.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p4/s1",
+       "wp:Taxonomy_and_systematics/p4/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Some studies found the western birds larger and darker underneath than the others, their males with more yellow feathers on the back; dark-phase birds are known from the west alone.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s3",
+    "wp:Taxonomy_and_systematics/p3/s4"
+   ],
+   "why": "hard to picture without the plumages explained, and Size and look has its four tiles"
+  },
+  {
+   "say": "It has no subspecies, and its populations show no significant genetic differences.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Some studies put it and the Maccoa duck in one group with a third duck, the blue-billed; that is disputed.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s2"
+   ],
+   "why": "the line on its nearest relative says that the relations are unresolved; a third duck adds little"
+  },
+  {
+   "say": "Four more Latin names of the species are listed as junior synonyms.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "a list of Latin names; Its names has its four tiles"
+  },
+  {
+   "say": "The article opens with a single length of some 45 cm.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "it lies inside the span of the Description, which is shown"
+  },
+  {
+   "say": "A large drop in numbers within ten years is given as the reason for the status.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the sentence names no dates for its ten years; the status stands as Wikidata’s, and the line on the falling numbers says the rest"
+  },
+  {
+   "say": "An 1837 book: chest, flanks and upper parts a fine reddish brown crossed by zigzag lines of blackish brown, quills and tail black, the underside a dull russet brown, legs and feet brownish.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s colours stand on the face; three of the book’s colours stand in the small line under the male"
+  },
+  {
+   "say": "An 1837 book sees in the female’s dull colouring one more likeness to the duck of New Holland.",
+   "on": [
+    "look1"
+   ],
+   "why": "about another bird more than about this one"
+  },
+  {
+   "say": "An 1837 book could not doubt that it has every means for active and vigorous movement in the water.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the fun fact on its diving says as much, with what the book admits it did not know"
+  },
+  {
+   "say": "An 1837 book names the hind toe too, lobed and set high, among the signs of a water bird.",
+   "on": [
+    "size1"
+   ],
+   "why": "a detail of the foot that needs explaining; the lead keeps four signs"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays in a clutch.",
+   "looked": "Wikipedia, “White-headed duck”, the revision of 3 December 2026: no sentence gives a number of eggs, and nothing else in the article does. Gould, 1837, vol. 5, the unnumbered page of the bird’s account: none. Wikidata, item Q241399, as it stood on 3 December 2026: no clutch; one “litter size”, 6.3, which is no whole number and by its look a mean, so this page does not show it as a count."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan that this page may show.",
+   "looked": "Wikipedia, “White-headed duck”, the revision of 3 December 2026: no sentence gives one, and nothing else in the article does. Gould, 1837, vol. 5, the unnumbered page of the bird’s account: none. Wikidata, item Q241399, as it stood on 3 December 2026: one wingspan, whose only source is a work that this site links and never copies; so the figure is not shown."
+  }
+ ],
+ "doubts": [
+  "Food: the article has plants as the larger share of its food; the 1837 book says its food is said to be molluscs and fishes. Both are shown, each as its source’s; the book’s own hedge (“is said to”) is kept.",
+  "The nest: the 1837 book has it from Temminck that the nest floats on the water; the game card prints “ground”. Both are shown, each as its source’s. No sentence of the article describes the nest; it speaks only of nesting sites among the water plants.",
+  "The waters: the article has lakes and ponds with thick plants as the breeding habitat; the 1837 book has large salt waters and arms of the sea as its chief home. Both are shown, and the page does not say which is right.",
+  "Who described it first: the article says Scopoli, in 1769, as Anas leucocephala; the 1837 book’s heading sets “Linn.” after that name. Both are shown under Its names.",
+  "Why the numbers fall: the opening of the article names lost habitat and pollution for most of the fall, its Conservation section lost habitat and hunting. The page names all three as the causes of most of the fall.",
+  "Weight: Wikipedia’s span is 580–750 g; Wikidata’s grown male (737 g) and grown female (593 g) lie inside it and stand on the same ruler. Wikidata’s third mass, 96 gram, is marked “birth weight” and is not shown.",
+  "Length: the article’s opening says some 45 cm, its Description 43–48 cm. The span is shown.",
+  "Wingspan: no sentence of the article gives one. Wikidata’s wingspan names the Handbook of the Birds of the World as its source, the printed forerunner of a site that this site links and never copies, so it is not shown; the card prints 66. A note in the sources says so without the figure.",
+  "Clutch: neither the article nor the book gives one. Wikidata’s “litter size” is 6.3, a number with a fraction, which the rule does not let a page show as a count. A note in the sources says so.",
+  "The status: Wikidata’s endangered is of the Red List’s edition 2021.3. Three sentences of the article give the same status and no year; one of them speaks of ten years of falling numbers without dating them.",
+  "The 1837 book on swimming and diving: its writer says he had no account of either and reasons from the bird’s build. The page tells both as his opinion (Behaviour, the second fun fact), never as things seen.",
+  "The map, the book’s lands: Russia is filled as Russia in Europe (ruling 1 of 7 Dec 2026: the book speaks of the eastern countries of Europe). Poland, Hungary and Austria are filled whole under today’s names; the page cannot say from its sources how far the lands of those names reached in 1837. The article names none of the four lands; they lie in Europe, where the article names Spain, and Russia in Europe borders the article’s Western and Central Asia, so ruling 2 does not take them out. Germany, France and Holland are not filled: the book calls the bird unknown there.",
+  "The map, the article’s lands: Spain is filled as its main part (ruling 1) and Northern Africa as “Breeds”, for the sentence on where it breeds; Central Asia and Western Asia as “Lives”, for the opening’s sentence that names them, since the other sentence gives them a larger population without the word “breeds”. The three regions are areas of the map’s set and are filled whole, which is far more land than the bird can hold; the line under the map says that they are regions filled whole.",
+  "The map, one place for three lands: the book’s passage on the range begins with the bird’s name and the word “is”, a row of five words that the article has too, and the box behind every statement that rests on the passage shows it whole. The checker counts each such row, so Poland, Hungary and Austria stand as one place of the legend with three areas, not as three places. Each of the three areas was read by itself all the same.",
+  "Lands named in passing: western Europe stands in the first fun fact as the place where another duck was to be removed, and the line under the map says that nothing is filled for it. Two lines were shortened so that they name no land the map leaves out: the agreement’s line no longer names the two continents of its title, and the line on the Lobated Duck no longer names that duck’s land, New Holland.",
+  "“Undina leucocephala, Mihi” in the book’s heading: the page says only that the heading calls the bird so; that “Mihi” marks the name as the writer’s own is not in the passages and is not said.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s8",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); it speaks of ten years of falling numbers and names no year of listing"
+  },
+  {
+   "on": "wp:Conservation/p2/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  }
+ ]
+}

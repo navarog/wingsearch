@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "262. CERYLE AMAZONA (Lath.). (AMAZONIAN KINGFISHER.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (11·0, 5·3, 3·4) are raised points in the print, as in the words. The line goes on with 'Female without ...', after the last word given.",
+   "words": "Description.—Above dark green, with a white neck-band: beneath white, with a broad chestnut pectoral band; flanks striped with green; under surface of wings white; tail beneath slaty, with white bars on the inner webs: whole length 11·0 inches, wing 5·3, tail 3·4."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides 'brush-' / 'wood' at a line end; the words give 'brushwood' as one word. The print cannot settle whether the word would carry a hyphen when not divided.",
+   "words": "These canals are in places bordered with brushwood and trees, and are tolerably deep, with a swiftly flowing current, and abound in small fishes, so that this bird seems to prefer them as hunting-grounds to the rocky river-bed."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "C. amazona is also found as far south as Buenos Ayres, where I have always seen them singly or in pairs."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'resem-' / 'bling' is divided at a line end. The apostrophe in policeman’s is a curly one in the print, as in the words.",
+   "words": "Its usual cry is exceedingly loud, hard, and abrupt, and so rapidly reiterated as to give it a sound resembling that of a policeman’s rattle."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "But this is not its only language, and I was greatly surprised one day at hearing one warbling long clear notes, somewhat flute-like in quality, as it flew from tree to tree along the borders of a stream."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "The print goes on after 'sing' with a comma and 'much to his surprise.'; that lies after the last word given and was not compared.",
+   "words": "It seems very strange that there should be a melodious Kingfisher; but Mr. Barrows also heard the allied Ceryle americana sing"
+  },
+  "voice5-1": {
+   "same": true,
+   "words": "My belief is, that the birds of this group possess a singing faculty, but very rarely exercise it; with C. americana I am well acquainted, yet I never heard it utter any note except its hard, rattling cry, resembling that of C. amazona, but less powerful."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before the words.",
+   "words": "South America."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "This Kingfisher was found by White at Cosquin, where it is usually met with along the acequias, or canals made for the purpose of irrigating the cultivated lands."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "A small speck stands under the 's' of 'is' in 'which is'; it is a spot on the paper, not a mark of the type.",
+   "words": "Female without the red pectoral band, which is incompletely replaced by dark green."
+  }
+ }
+}

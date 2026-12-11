@@ -538,6 +538,7 @@ and the frame's six words following the language.
 to handing the part both answers once both are known,
 to waiting for a map no longer than the page's own three seconds,
 and to a map that stands alone at the end of the sheet of a bird without the part.
+Its specs of the part go by a list of their own of the birds that have it, with one bird in it, as the specs of the two forms do, so none of them changes when a bird gets its page.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
 or it writes to the address of the page the specs run in.
@@ -2182,7 +2183,8 @@ where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
-in a test for every five birds;
+in a test for every five birds,
+and for every four at the phone's size;
 that the picture of a map which that measure is handed begins on the map's first row as the browser paints it,
 read from the rows of the box's border above the picture;
 that the measure of a map's pixels sees a land a shade off its colour,
@@ -3157,7 +3159,9 @@ and a red shard uploads its report as `playwright-report-shard-<n>`.
 They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes.
 They were six shards until 7 Dec 2026, when the slowest shard's job took 19 min 38 s of its 20 minutes on master and was cancelled at the limit on the next pull request.
 They were nineteen until 8 Dec 2026, when the three slowest jobs took 12 min 14 s, 12 min 6 s and 11 min 22 s with the part about the bird on 193 birds.
-They are thirty-eight now, and a shard's limit is 40 minutes.
+They were thirty-eight until the list of 10 Dec 2026 with 568 birds,
+by which the slowest of them came to 17.9 minutes of tests on one machine and about 25 by the most the workflow's machines were measured to take over such tests.
+They are a hundred and forty now, and a shard's limit is 40 minutes.
 `test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite:
 the list is 1 to its length with none left out,
 the command divides by that length,
@@ -3181,7 +3185,7 @@ and some go on from one look to the next inside an open page (`e2e/open-page.ts`
 where that was measured to be the same look as a load.
 By the same runs' times the slowest of nineteen shards took a little over 7 minutes of tests and most of the others under 5.
 That was with the part about the bird on twenty birds.
-The list grows with the birds that have the part: with 110 it was a quarter longer, with 193 a fifth longer again, and with 392 it is a third longer again.
+The list grows with the birds that have the part: with 110 it was a quarter longer, with 193 a fifth longer again, with 392 a third longer again, and with 568 it is a sixth longer again.
 One machine's times laid on the lists made the slowest of nineteen shards longer by a quarter and then by half on that machine.
 By the most the workflow's machines were measured to take over such tests,
 that was about 11 minutes of tests with 193 birds,
@@ -3190,18 +3194,38 @@ its slowest job took 12 min 14 s.
 With 392 birds one machine's times of the list of 8 Dec 2026 made the slowest of nineteen shards about 19 minutes of tests by that most,
 and the slowest of thirty-eight about 12 and a half,
 with four more shards over 10.
-The list of 9 Dec 2026 is about a tenth longer again,
+The list of 9 Dec 2026 was about a tenth longer again,
 by the tests of other changes,
-and its cuts fall another way:
-one of the thirty-eight shards holds every test of the maps on the phone,
+and its cuts fell another way:
+one of the thirty-eight shards held every test of the maps on the phone,
 where the cuts of the day before had dealt them over two.
-By one machine's times of a run of that list that shard takes 12.8 minutes of tests on that machine and about 17 by that most,
-with three more shards over 10 (`e2e/README.md` has both reckonings, which no run of the workflow has timed).
-Three of those four hold short tests of `e2e/bird-side.spec.ts` and nothing else,
+By one machine's times of a run of that list that shard took 12.8 minutes of tests on that machine and about 17 by that most, with three more shards over 10.
+Three of those four held short tests of `e2e/bird-side.spec.ts` and nothing else,
 the maps on either screen and the late credit in a language on the phone,
-so they are slow by the number of those tests and get shorter with more shards,
+so they were slow by the number of those tests and get shorter with more shards,
 as the cuts fall;
-the fourth holds the desktop tests of `e2e/plate-large.spec.ts` and of the files beside it in the list.
+the fourth held the desktop tests of `e2e/plate-large.spec.ts` and of the files beside it in the list.
+By one machine's times of a run of the list of 10 Dec 2026,
+with 568 birds,
+the slowest of thirty-eight shards takes 17.9 minutes of tests on that machine and about 25 by that most,
+with fourteen more shards over 10:
+it holds tests of the maps on the phone and nothing else.
+The slowest of a hundred and forty,
+by the runner's own cut,
+takes 7.2 minutes on that machine and 9.4 by that most,
+with three more shards over 8 and a hundred under 3 (`e2e/README.md` has the reckonings, which no run of the workflow has timed).
+A shard of the maps' tests on the phone is as long as its tests are many,
+about 21 seconds each on that machine and 27 by that most,
+two at a time:
+it gets shorter with more shards,
+as the cuts fall,
+and cut plainly it comes to 10 minutes by that most with a hundred and thirty shards and under 10 with a hundred and thirty-six.
+A cut of tests of `e2e/bird-side.spec.ts` made the list about a twentieth longer again on 11 Dec 2026, most of what it brought being tests of the maps at the phone's size, which hold four maps a test.
+By one machine's times of runs of 10 and 11 Dec 2026 the slowest of a hundred and forty shards of that list,
+by the runner's own cut,
+takes 6.7 minutes of tests on that machine and 8.7 by that most,
+with two more shards over 8 and sixty-six under 3,
+which no run of the workflow has timed either.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -3214,7 +3238,8 @@ The checks of `test/bird-side.test.mjs` that run Python (the pages against their
 which starts with the build job and needs nothing of it.
 They read every page of the part,
 so they take longer with every bird that has one:
-on one machine about 4 and a half minutes with 193 birds and 11 and a half with 392,
+on one machine about 4 and a half minutes with 193 birds,
+11 and a half with 392 and 20 and a half with 568,
 which no run of the workflow has timed.
 They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
 The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
@@ -3228,18 +3253,30 @@ nothing lets that job pass red or skip its step,
 the deploy needs it,
 and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
 **When that job takes longer than the slowest shard, the check is what to cut, by bird.**
+With 568 birds it does,
+by those times:
+20 and a half minutes on one machine,
+which is half the job's limit of 40 minutes,
+where the slowest shard is expected to take 8 to 10 and a half,
+so the deploy can wait for this job after the last shard has passed.
+The check has not been cut.
 On master the `deploy` job runs as soon as the build job,
 the job `bird-pages` and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 11 to 18 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 to 10 and a half minutes, then the deploy):
 nothing in the workflow waits for an approval.
 **Those times are for jobs that run side by side.**
 Once the build job has passed,
-the run of a pull request has 40 jobs that want a machine at once,
-the 38 shards,
+the run of a pull request has 142 jobs that want a machine at once,
+the 140 shards,
 the job `bird-pages` and the visual comparison,
-where it had 20 with nineteen shards,
-and a push to master has 39.
+where it had 40 with thirty-eight shards and 20 with nineteen,
+and a push to master has 141.
 Whether GitHub gives this repository that many machines at once was not checked: where it gives fewer, shards wait for a machine and the deploy comes that much later.
+By the same times and a minute's set-up a shard,
+with twenty machines at once the last of a hundred and forty shards would end about 31 minutes after the build job and the last of thirty-eight about 34;
+with a machine for each,
+about 10 and a half minutes after it and about 26.
+By the times of the list of 11 Dec 2026 those are about 34 minutes and 35, and about 10 and 22.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
 Every run also uploads the built site as a downloadable artifact for local inspection.
@@ -6458,8 +6495,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 392 birds it is 17.2 kB,
-  and the first load is 8.2 kB more than it was at 193 birds (3.1 kB gzipped),
+  at 568 birds it is 24.9 kB,
+  and the first load is 7.0 kB more than it was at 392 birds (2.6 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
@@ -6539,6 +6576,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   One box that scrolls is behind another statement:
   on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
   and its box scrolls sideways by 47px at 390px.
+  The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind (49 and 51px).
+  A third kind is the box of a passage of a book that runs over two pages of its scan:
+  the line under the passage that leads to the two pages does not break,
+  and the box scrolls sideways by 85px at 390px (one box of the Emu's page, two of the Twite's, one of the Green Pheasant's).
   That is the pages' own style,
   so it is not mended on the site:
   `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
@@ -6617,7 +6658,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 392 birds of 8 December 2026,
+  For all 568 birds of 10 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   13 to 26 kB;
@@ -6626,7 +6667,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   with a book's picture of up to 134 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 392 birds as with 193: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 568 birds as with 392: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -6843,7 +6884,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 392 birds is 6.6 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 568 birds is 9.1 kB gzipped.
   Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).

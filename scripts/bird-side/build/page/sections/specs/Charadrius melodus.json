@@ -1,0 +1,898 @@
+{
+ "bird": "Charadrius melodus",
+ "slug": "piping-plover",
+ "name": "Piping Plover",
+ "sources": {
+  "wikipedia": "Piping_plover",
+  "wikidata": "Q1351070"
+ },
+ "why": [
+  "The article and the book of 1840–44 agree on the one thing this bird is known for: its soft whistles reach the ear before the small, sand-coloured bird is seen. So the lead is the voice and the hiding. The packet names no figure of the book, so the page has no picture.",
+  "The article is long (151 sentences), and much of it is about protection and climate: the page is a choice, and most of what was weighed stands under candidates. The old book stands beside the article where its writer watched the bird himself (the squatting young, the notes), and where the two differ (inland or never inland; who warms the eggs) each is told as its source’s. The map fills the states that the book names by themselves and the lands that sentences of the article name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Often heard before it is seen",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its name comes from its plaintive whistles, which sound like a bell. Often they are heard before the bird comes into view.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead-look",
+      "say": "Small and sand-coloured, it is hard to see on an open, sandy beach when it stands still.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-call",
+      "say": "Its light call sounds like “peep peep”, whistled softly. Its alarm call, heard often, is like a soft “pee-werp”.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead-notes",
+      "say": "A book of 1840–44 says its notes, “so soft and mellow”, reach the ear long before the bird is spied.",
+      "on": [
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "15–19",
+         "unit": "cm",
+         "as": "15–19 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "35–41",
+         "unit": "cm",
+         "as": "35–41 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "mass",
+        "fig": "42–64",
+        "unit": "g",
+        "as": "42–64 g",
+        "on": [
+         "wp:Description/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look",
+      "say": "A grown bird has yellow-orange legs and an orange bill tipped with black. In the breeding season a bold black band crosses the male’s forehead; the female’s is much fainter.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Most of its life passes on rocky shores or open sandy beaches, often on high, dry parts away from the water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab-book",
+      "say": "A book of 1840–44 says they never go any distance inland, and are not seen on very rocky shores or deep mud.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A nest site must stay dry yet be open sand: often only places that are thoroughly flooded once in a few years offer both.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p4/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "eat-line",
+      "say": "Its main foods are insects, sea worms and crustaceans.",
+      "on": [
+       "wp:lead/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt",
+      "say": "It usually hunts by sight, in short bursts across the beach, generally near the wrack the high tide leaves and at the water’s edge.",
+      "on": [
+       "wp:lead/p4/s3",
+       "wp:lead/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "four-egg nests"
+       },
+       "whose": "Most first nests of a season."
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "27",
+        "unit": "days",
+        "as": "generally 27 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days until chicks fly",
+       "stat": {
+        "id": "fly",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:Breeding/p4/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest",
+      "say": "The nest is a scrape: a small hollow kicked into the sand. The male digs several; the female picks one and decorates it with shells and debris.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs",
+      "say": "The female lays one egg every second day. Both parents sit, and usually every egg hatches on the same day.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks",
+      "say": "Chicks can walk within hours of hatching, and they match the sand.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s6"
+      ]
+     },
+     "more": {
+      "id": "chicks-book",
+      "say": "A book of 1840–44 says that at a parent’s note of danger the young squat so closely on the sand that one may walk over them unseen.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh2",
+      "say": "If a predator seems a danger to the chicks, an adult will often act as if its wing were broken, drawing the eye to itself and away from them.",
+      "on": [
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Courting males toss stones and make flights with dive after dive.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "on the coast of Florida, in the winter months",
+       "to": "on the coast of Florida, in the winter months"
+      }
+     },
+     {
+      "area": [
+       "US-MD",
+       "US-NJ",
+       "US-NY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "Maryland, New Jersey, and New York",
+       "to": "Maryland, New Jersey, and New York"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "from the southern point of the Floridas to the confines of Maine",
+       "to": "from the southern point of the Floridas to the confines of Maine"
+      },
+      "why": "the two ends of a stretch of coast (“from … to …”): limits, with no land named between them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "towards Labrador",
+       "to": "as far as the Magdeleine Islands"
+      },
+      "why": "“towards Labrador” is a direction; “as far as” makes the Magdeleine Islands the end of a stretch, and they are a group of islands, though the writer saw pairs with eggs on their sands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "It breeds on all parts of the eastern coast",
+       "to": "It breeds on all parts of the eastern coast"
+      },
+      "why": "the words speak of the United States’ eastern coast, and name no state of it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest10",
+       "from": "From Texas, along the whole coast, to the Magdeleine Islands",
+       "to": "From Texas, along the whole coast, to the Magdeleine Islands"
+      },
+      "why": "the two ends of a stretch of coast (“From … to …”); the book has the bird breeding everywhere along it, but it names Texas only as the place where the stretch begins, and no land between the ends"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "from South Carolina to the mouths of the Mississippi",
+       "to": "from South Carolina to the mouths of the Mississippi"
+      },
+      "why": "the two ends of a stretch where the birds winter (“from … to …”), one of them the mouths of a river: limits"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p4/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": [
+      "US-SD",
+      "US-ND"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Inland_habitat_water_level_rise/p1/s1",
+      "from": "South Dakota, North Dakota"
+     }
+    },
+    {
+     "area": "BHS",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "The Bahamas"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Florida is filled whole, as a winter land, for the book’s words on its coast; the same book has eggs found on the Keys of the Floridas.",
+    "on": [
+     "habitat1",
+     "nest2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1840–44 and from sentences marked “Wikipedia”: Canada whole for its mid-west, the Dakotas for their prairie potholes. The United States is not filled as a whole, nor the Caribbean beyond the Bahamas: only their named parts. Maine, Texas, South Carolina, Labrador and the Magdeleine Islands are not filled for the book’s words: it names them as ends of a stretch or, “towards Labrador”, as a direction. The Atlantic coast, the Great Lakes, the Gulf of Mexico and the Mississippi’s mouths are not drawn as such: none is a single land.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests beside the Great Lakes, on Atlantic beaches, and in the middle west of Canada as well as the United States.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters on the Gulf of Mexico, in the Caribbean with the Bahamas, and on the southern Atlantic shore of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It flies north from mid-March; by mid-September most have gone south.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3",
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Globally the bird is threatened and endangered. The United States listed it in 1986: endangered at the Great Lakes, threatened elsewhere. A committee in Canada declared it endangered in 1985.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:lead/p3/s1",
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated birds in all, 2020",
+       "stat": {
+        "id": "pop",
+        "fig": "7,600–8,400",
+        "unit": "birds",
+        "as": "between 7600 and 8400 individuals",
+        "on": [
+         "wp:lead/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the 1800s and early 1900s its feathers decorated women’s hats; that practice led to its first decline.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many conservationists fence a nest in, for instance with a round wire cage with a screened top: adults slip in and out, predators cannot reach the eggs.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Intensive work has brought slow growth; it is expected to turn back if that work stopped.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:lead/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 2019 a pair nested on a Chicago beach, the first on record in the city. Locals named them Monty and Rose.",
+      "on": [
+       "wp:Status_and_conservation/p8/s1",
+       "wp:Status_and_conservation/p8/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Chicks spend less time feeding at weekends, when beaches tend to be busiest.",
+      "on": [
+       "wp:Status_and_conservation/p6/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1840–44 says the sun-warmed sand largely hatches the eggs; the female sits on them always by night, and in rough weather.",
+      "on": [
+       "nest7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "George Ord, an American ornithologist, named it Charadrius melodus in 1824.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two subspecies are named: the eastern birds are melodus, those of the mid-west circumcinctus.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "listings by thirteen states of the United States, each a state’s own, beside the federal one that the status tile’s second line tells: not the Red List, and no year"
+  },
+  {
+   "on": "wp:In_popular_culture/p1/s1",
+   "why": "the name of a set of postage stamps of 2023 in which the bird has a stamp: not a status of the bird on any list"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is a stout bird about as big as a sparrow, with a large round head, a stubby bill and a neck both short and thick.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length; the lead already calls it small and sand-coloured"
+  },
+  {
+   "say": "In the breeding season the band on a male’s chest is usually the thicker, and nothing else reliably tells male from female; outside that season the black bands are less marked, and a female’s brow band is much fainter.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1840–44 gives these measures: length to end of tail 7¼ inches; extent of wings 15½; weight 3 oz.",
+   "on": [
+    "size21",
+    "size22"
+   ],
+   "why": "left out for length. The book’s 3 oz. is well above the article’s 42–64 g, and a page does not turn the book’s ounces into grams to say so"
+  },
+  {
+   "say": "Wikidata gives an adult weight of 55 g.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside Wikipedia’s span, which stands as the figure"
+  },
+  {
+   "say": "Where people worked to stop sudden floods on the coast, its old grounds often grew over and its numbers fell; it is known to nest on heaps of waste sand that nearby mines pile up, which stand in for sand bars.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length; the line on nest sites that need a flood now and then says the main thing"
+  },
+  {
+   "say": "On the Platte and the Missouri the best rhythm of great floods for this bird is one in four years; works to steady the banks cut it to one in twenty, and army engineers now clear shoals by hand.",
+   "on": [
+    "wp:Inland_habitat_water_level_rise/p2/s2",
+    "wp:Inland_habitat_water_level_rise/p2/s3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "left out for length; said of one river system"
+  },
+  {
+   "say": "A book of 1840–44 lists its food as “marine insects, minute shell-fish, and small sand-worms”.",
+   "on": [
+    "food1"
+   ],
+   "why": "much the same three foods as the article’s line; left out for length"
+  },
+  {
+   "say": "New chicks need to reach feeding grounds, where they eat small sea animals without backbones.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1840–44 says there are four eggs, lying with their points together, and gives their measure as “one inch and one-eighth by seven and a half eighths”.",
+   "on": [
+    "size1",
+    "nest7"
+   ],
+   "why": "the book’s four agrees with the article’s figure, which stands; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 says a cavity is “merely scooped out in the soil”, sometimes at the foot of a tuft of withered grass and sometimes in the open; its favourite breeding places are low sandy islands, with nests thirty or forty yards apart.",
+   "on": [
+    "nest7",
+    "nest6",
+    "nest4",
+    "nest5"
+   ],
+   "why": "the article’s line on the scrape says the same of the nest; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 says only one brood is raised in a season.",
+   "on": [
+    "nest9"
+   ],
+   "why": "the article speaks of later nesting tries in a season, up to a fourth, which are tries and not broods: the two cannot be set side by side without a guess"
+  },
+  {
+   "say": "A second, third or sometimes fourth nest of a season may hold just two or three eggs.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "left out for length; the small line under the clutch says that the figure is of most first nests"
+  },
+  {
+   "say": "The males arrive in the middle of March as a rule, claim territories late that month, and dig their scrapes high on the shore near the edge of the beach grass, often where least terns settle too.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In a mating ritual the male stands upright and “marches” at the female, puffed up and stamping his legs fast.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "left out for length; the courtship line has the stones and the dives"
+  },
+  {
+   "say": "A young bird counts as fledged only when it can fly at least 46 m.",
+   "on": [
+    "wp:Breeding/p4/s8"
+   ],
+   "why": "left out for length; the figure of days until chicks fly stands"
+  },
+  {
+   "say": "Typically it dashes a little way, fast, and then stands still.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the food line already has it moving in short bursts"
+  },
+  {
+   "say": "A book of 1840–44 calls its flight “extremely rapid, as well as protracted”, and says that in autumn the birds go in flocks of twenty or thirty, at times with other species, the Turnstone in particular.",
+   "on": [
+    "habits2",
+    "habitat1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1840–44 says that towards autumn it grows almost mute and its colours fade, so that one a few yards off is very hard to make out until it runs or flies.",
+   "on": [
+    "habits3"
+   ],
+   "why": "left out for length; the lead has the article’s line on how hard it is to see"
+  },
+  {
+   "say": "The acting of a broken wing is also used in nesting time, to lead predators off the nest.",
+   "on": [
+    "wp:Breeding/p4/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One main part of its range is the region of prairie potholes that North Dakota, South Dakota and Canada share; birds breeding there need the water of the shallow wetlands to drop and bare the shores.",
+   "on": [
+    "wp:Inland_habitat_water_level_rise/p1/s1",
+    "wp:Inland_habitat_water_level_rise/p1/s3"
+   ],
+   "why": "the map’s legend and the line under the map carry it (the two Dakotas are filled for this sentence); said a third time it only made the Range longer"
+  },
+  {
+   "say": "Its breeding grounds run from the south of Newfoundland down to the north of South Carolina.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "two ends of a range, neither filled by itself: Newfoundland lies in Canada, which is filled whole, and South Carolina would stand apart from the other fills. A line naming them would have to be answered under the map"
+  },
+  {
+   "say": "There are records all over Cuba, rarer ones elsewhere in the West Indies, and some even in Ecuador and Venezuela.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "records and rarer occurrences, not regular winter lands: none is filled, and the page does not name them"
+  },
+  {
+   "say": "The writer of a book of 1840–44 saw many pairs with eggs on the sands of the Magdeleine Islands on the 11th of June, 1833, and held the species to be resident “with us”, wintering from South Carolina to the western coast of the Floridas.",
+   "on": [
+    "nest1",
+    "range3",
+    "range2"
+   ],
+   "why": "the box of the map quotes the islands’ passage, and the line under the map tells of the ends; left out for length"
+  },
+  {
+   "say": "The Great Lakes birds shrank in the end to only about two dozen; on the sandbars of the Missouri the breeding birds rose from 2012 to 2017 after new habitat was made.",
+   "on": [
+    "wp:Status_and_conservation/p3/s6",
+    "wp:Status_and_conservation/p3/s7"
+   ],
+   "why": "left out for length; the first gives no unit (birds or pairs)"
+  },
+  {
+   "say": "A law of 1918 on migratory birds helped its numbers back through the 1930s; a second decline followed the Second World War, put down to building, steadied shorelines, lost habitat and people near its nests.",
+   "on": [
+    "wp:Status_and_conservation/p3/s4",
+    "wp:Status_and_conservation/p3/s5"
+   ],
+   "why": "left out for length; the first decline and today’s slow growth stand"
+  },
+  {
+   "say": "Foxes, raccoons, cats and crows threaten nests; wind, storm and unusually high tides endanger eggs and chicks, and people can make the birds give up a nest. A study on Long Island found the red fox, not people, to be the chief cause of failed nests.",
+   "on": [
+    "wp:Breeding/p5/s4",
+    "wp:Breeding/p5/s6",
+    "wp:Status_and_conservation/p6/s5"
+   ],
+   "why": "left out for length; the line on the wire cages names predators as the danger to the eggs"
+  },
+  {
+   "say": "On beaches from Cape Cod to the Outer Banks, and on an island in Lake Michigan, walkers and vehicles are kept away while the birds breed.",
+   "on": [
+    "wp:Status_and_conservation/p5/s1"
+   ],
+   "why": "a long row of place names, each of which the line under the map would have to answer for; left out"
+  },
+  {
+   "say": "Ontario once had many, and they are gone; since 2008 a few nests have been found again on its lake shores.",
+   "on": [
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s4"
+   ],
+   "why": "left out for length; Ontario gets no fill of its own for a population that disappeared and a few nests since (it lies in Canada, which is filled whole for another sentence)"
+  },
+  {
+   "say": "Research of the United States’ geological survey puts the risk that the scattered groups of the northern Great Plains vanish towards the century’s end at 8–37%.",
+   "on": [
+    "wp:Status_and_conservation/p4/s3"
+   ],
+   "why": "left out for length; a forecast for one region"
+  },
+  {
+   "say": "Hotter sand harms it: in North Dakota birds sat less on their nests and shaded them more often and longer as the sand grew hotter. Rising seas are expected to shrink its breeding beaches, and a great hurricane on higher seas could put as much as 95% of the habitat on the islands studied under water.",
+   "on": [
+    "wp:Increasing_sand_temperatures/p1/s5",
+    "wp:Coastal_habitat_sea_level_rise/p1/s2",
+    "wp:Coastal_habitat_sea_level_rise/p1/s5"
+   ],
+   "why": "the article’s long part on climate: forecasts and single studies; left out for length"
+  },
+  {
+   "say": "A music festival planned for the Chicago beach was called off to keep the pair safe. Monty died in May 2022 and Rose did not come back that year; their offspring Imani has returned since.",
+   "on": [
+    "wp:Status_and_conservation/p8/s3",
+    "wp:Status_and_conservation/p8/s5",
+    "wp:Status_and_conservation/p8/s6",
+    "wp:Status_and_conservation/p8/s7"
+   ],
+   "why": "left out for length; the fun fact has the pair and their names"
+  },
+  {
+   "say": "In May 2023 the postal service of the United States put the bird on a Forever stamp, after a photograph.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "Alexander Wilson had described and pictured a bird in 1812, one collected at Great Egg Harbour in New Jersey; Ord’s name of 1824 came when Wilson’s work was revised.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The western subspecies is on average darker, with cheeks that contrast more darkly; breeding males show more black on the forehead and more often a complete breast band. The two overlap somewhat.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1840–44 heads its account with today’s English name and today’s scientific name, followed by “Ord”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same two names as today’s; it adds nothing to the line on Ord"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture was opened.",
+  "The map, the plan: the book’s fills are the states it names by themselves (Florida; Maryland, New Jersey and New York), not the United States whole. The book also says the bird breeds on all parts of the eastern coast of that country; by the rule of names that could fill the main part of the United States. It is not filled so: a fill of the whole land would swallow the four states the book names with their seasons, would paint the land from sea to sea for words on one coast, against the same book’s “never proceed to any distance inland”, and would leave no room for the states that sentences of the article name (the generator refuses a sentence’s fill over the whole of a book’s fill, and a fill of the land whole and fills of its states cannot both say more). The words stand under not_drawn, and the line under the map says the United States is not filled as a whole.",
+  "The map, Florida: one area has one legend word. The book has the bird there in winter (“abundantly on the coast of Florida, in the winter months”, the writer’s own sighting, with the land’s name as the set has it) and found with eggs on “the Keys of the Floridas” on the 3d of May. Florida is filled as “Winters”, which the fill’s own words carry and which agrees with the article (a winter land of about three months); the line under the legend tells of the eggs. “All year” would need the two passages read together, and “Breeds” would rest on a passive report that the article of today does not bear out (it ends the breeding grounds in the north of South Carolina).",
+  "The map, Maryland, New Jersey and New York: filled as “Lives”, because the book’s words on them are “you may meet with it”; that the bird nests there rests on the book’s wider words on the whole coast and is not taken into the legend.",
+  "The map, the book’s limits: four passages give the range by its two ends (the Floridas to Maine; Texas to the Magdeleine Islands; in winter South Carolina to the western coast of the Floridas, and South Carolina to the mouths of the Mississippi), and one gives a direction and an end (towards Labrador, as far as the Magdeleine Islands). None is filled. Five stand under not_drawn; the sixth (range2) names the same two lands as others and is not used on the page.",
+  "The map, the places from sentences (three): Canada, whole, as “Breeds”, by the clause “part”, for the sentence on breeding habitat, which names Canada’s mid-west beside that of the United States; South Dakota and North Dakota as “Lives”, by the clause “part”, for the sentence that puts a chief part of the range in their region of prairie potholes; the Bahamas as “Winters”, by the clause “named”. The United States is not filled for the same sentences: the land is filled in its parts only. The Caribbean is filled in the Bahamas only, the one land of it that the sentence names; Cuba, the rest of the West Indies, Ecuador and Venezuela have only records and rarer occurrences and are not named on the page.",
+  "The map, eastern Canada: one sentence has the bird in eastern Canada only on coastal beaches, and the set has an area of that name. Canada is filled whole all the same, for the sentence on its mid-west (a part the set does not have), since a fill of the east alone would leave out the prairie birds that another sentence calls a chief part of the range. Newfoundland (an end of the breeding grounds) and Ontario (a population that disappeared, and a few nests since 2008) get no fill of their own.",
+  "The map shows less than the lines say: the Atlantic coast between New York and Florida, New England, the Great Lakes’ shores in the United States, the Gulf coast and the Great Plains outside the Dakotas are plain, because no kept passage and no sentence used names a land of the set there as a place of the bird in a way the rule fills. Nebraska, Massachusetts, Delaware and North Carolina are named in sentences on floods, refuges and closed beaches; the page does not name them and they are not filled (kept to the few places that matter).",
+  "Inland or not: the book of 1840–44 says the birds never go any distance inland; the article has them in both countries’ mid-west and beside the Great Lakes. Both are told, each as its source’s (Habitat, Range). The same holds for rocky shores: the book says they are not seen on very rocky ones, the article names rocky shores beside sandy beaches.",
+  "Who warms the eggs: the book says the heat of the sand does much of it and the female sits by night and in rough weather; the article says both parents share the sitting. The book’s account stands as a fun fact, told as the book’s.",
+  "Weight: Wikipedia has 42–64 g (its sentence gives 1.5–2.3 oz beside it), Wikidata an adult weight of 55 g, the book 3 oz. The article’s span is the figure; the other two are under candidates.",
+  "Wingspan: Wikipedia has 35–41 cm; the game card has 38 cm; Wikidata’s 36 cm cites a handbook that this site links and never copies (the packet marks it so) and is not shown; the book gives an extent of wings of 15½ (inches).",
+  "The clutch: the article gives it only as what most first nests of a season are (nests of four eggs) and says later ones may hold three or two. The figure stands in the article’s own words, with a small line that keeps the hedge; the book’s “four eggs” agrees.",
+  "Legs: the opening has them yellow, orange and red in one word, the description yellow-orange; the page says yellow-orange. The band over the forehead: the opening gives it to the adult, the description gives a bold one to the male and a faint one to the female; the page follows the description (a reader doubted the wider wording in round 601).",
+  "S3: Wikidata’s status is Near Threatened (Red List edition of 2021). Three sentences of the article say more and are shown under “also”: one calls the bird globally threatened and endangered, one gives the listing by the United States in 1986, one the Canadian committee’s of 1985. Two more are under status_read: the listings of thirteen states, and the name of a set of stamps.",
+  "Food pictures: only the beetle under “insects” stands (a pair read before, a stand-in, named under the picture). A shrimp under “crustaceans” would be a new pair that no reader of pictures has held; the crustaceans and the worms are said in the line instead.",
+  "Length: 49 statements and 899 words on the face. The line under the map is long because it has to answer for eleven names that the book’s passages and the lines give and the map does not fill. Thirty-five further facts stand under candidates."
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chrysolophus amherstiae",
+ "common": "Chinese Copper Pheasant",
+ "card": {
+  "id": 453,
+  "common": "Chinese Copper Pheasant",
+  "set": "promoAsia",
+  "points": 2.0,
+  "wingspan_cm": 78,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Also called Lady Amherst’s pheasant, this colorful bird nests on the ground but roosts in trees.",
+  "power": "In each filled column, lay 1 [egg] on any bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "THAUMALEA AMHERSTIA. Lady Ambherst’s Pheasant.",
+     "text": "THAUMALEA AMHERSTIÆ. Lady Amherst’s Pheasant.",
+     "differences": [
+      {
+       "text_layer": "AMHERSTIA.",
+       "scan": "AMHERSTIÆ."
+      },
+      {
+       "text_layer": "Lady Ambherst’s",
+       "scan": "Lady Amherst’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Lady Amherst’s Pheasant”, Thaumalea amherstiæ: the card’s bird under an older scientific name and the book’s English name (the card’s “Chinese Copper Pheasant”, whose fact line says “Also called Lady Amherst’s pheasant”)",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     30
+    ],
+    [
+     89,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "Mr. B. H. Hodgson, formerly the British resident in Nepaul, and so well known for his devotion to natural history, obtamed two specimens which had been brought into the Napaulese territory, from some distant country to the eastwards; they are now in the British Museum, and two more have, I believe, been sent to Paris.",
+     "text": "Mr. B. H. Hodgson, formerly the British resident in Nepaul, and so well known for his devotion to natural history, obtained two specimens which had been brought into the Napaulese territory, from some distant country to the eastwards; they are now in the British Museum, and two more have, I believe, been sent to Paris.",
+     "differences": [
+      {
+       "text_layer": "obtamed two",
+       "scan": "obtained two"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     34
+    ],
+    [
+     89,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "It would give me great pleasure to see a female of this fine bird, and every ornithologist would be truly gratified by the arrival of any information respecting the part of the celestial empire in which it dwells, and any details as to its habits.",
+     "text": "It would give me great pleasure to see a female of this fine bird, and every ornithologist would be truly gratified by the arrival of any information respecting the part of the celestial empire in which it dwells, and any details as to its habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     39
+    ],
+    [
+     89,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "Irides white; naked skin surrounding the eyes light verditer-blue; feathers of the crown green; crest crimson; pendent tippet white, each feather tipped with a narrow, crescentic, dark green band, with an interior edging of a lighter tint and a straight band of the same kind about three-eighths of an inch from the tip; neck, back, shoulders, chest, and wing-coverts beautiful metallic green, each feather tipped with a broad zone of velvety black; primaries dark brown, with lighter shafts and white edgings; greater wing-coverts and secondaries bluish black; breast and belly white; thighs and under tail-coverts mottled dark brown and white; legs light blue; feathers of the ramp brown at the base, green in the middle, and the exposed portion bright saffron-yellow; tail-coverts brown at the base, barred with green and white in the middle, and ending in scarlet; two broad middle tail-feathers olive-grey, crossed with curved bars of green about three-quarters of an inch apart, between which a series of oblique wavy lmes of a blackish brown; the remaining feathers have the inner web narrow and mottled black and white, the outer web with curved brownish green bars, about three-quarters of an inch apart, on a ground the inner portion of which is greyish white, the outer light chestnut-brown.",
+     "text": "Irides white; naked skin surrounding the eyes light verditer-blue; feathers of the crown green; crest crimson; pendent tippet white, each feather tipped with a narrow, crescentic, dark green band, with an interior edging of a lighter tint and a straight band of the same kind about three-eighths of an inch from the tip; neck, back, shoulders, chest, and wing-coverts beautiful metallic green, each feather tipped with a broad zone of velvety black; primaries dark brown, with lighter shafts and white edgings; greater wing-coverts and secondaries bluish black; breast and belly white; thighs and under tail-coverts mottled dark brown and white; legs light blue; feathers of the rump brown at the base, green in the middle, and the exposed portion bright saffron-yellow; tail-coverts brown at the base, barred with green and white in the middle, and ending in scarlet; two broad middle tail-feathers olive-grey, crossed with curved bars of green about three-quarters of an inch apart, between which a series of oblique wavy lines of a blackish brown; the remaining feathers have the inner web narrow and mottled black and white, the outer web with curved brownish green bars, about three-quarters of an inch apart, on a ground the inner portion of which is greyish white, the outer light chestnut-brown.",
+     "differences": [
+      {
+       "text_layer": "of the ramp brown",
+       "scan": "of the rump brown"
+      },
+      {
+       "text_layer": "wavy lmes of",
+       "scan": "wavy lines of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     20
+    ],
+    [
+     89,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "When Lady Amherst brought home the two examples from which Mr. Leadbeater’s characters were taken, nothing certain was known of their history, of the locality whence they came, or of the country of which they were natives; and the time which has since elapsed has not enabled us to acquire this very desirable information.",
+     "text": "When Lady Amherst brought home the two examples from which Mr. Leadbeater’s characters were taken, nothing certain was known of their history, of the locality whence they came, or of the country of which they were natives; and the time which has since elapsed has not enabled us to acquire this very desirable information.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     23
+    ],
+    [
+     89,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "It is now, however, believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet.",
+     "text": "It is now, however, believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     24
+    ],
+    [
+     89,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "It was seen by the preceding éxtract from the sixteenth volume of the ‘ Transactions of the Linnean Society’ how Lady Amherst became possessed of her two specimens: one of them, I believe, is still in the possession of her family, the other, which was presented to Mr. Leadbeater by Lady Amherst, passed into the possession of the late Earl of Derby, and now forms part of the fine collection bequeathed by his lordship to the town of Liverpool; it is from this specimen that my figure was taken, and I am much indebted to the Trustees of the Derby Museum for their kindness in permitting me to make a drawing of it.",
+     "text": "It was seen by the preceding extract from the sixteenth volume of the ‘Transactions of the Linnean Society’ how Lady Amherst became possessed of her two specimens: one of them, I believe, is still in the possession of her family, the other, which was presented to Mr. Leadbeater by Lady Amherst, passed into the possession of the late Earl of Derby, and now forms part of the fine collection bequeathed by his lordship to the town of Liverpool; it is from this specimen that my figure was taken, and I am much indebted to the Trustees of the Derby Museum for their kindness in permitting me to make a drawing of it.",
+     "differences": [
+      {
+       "text_layer": "preceding éxtract",
+       "scan": "preceding extract"
+      },
+      {
+       "text_layer": "‘ Transactions",
+       "scan": "‘Transactions"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     33
+    ],
+    [
+     89,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "The six specimens enumerated, all of which are males, are probably all that have yet been collected.",
+     "text": "The six specimens enumerated, all of which are males, are probably all that have yet been collected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     36
+    ],
+    [
+     89,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "The bird would, doubtless, be as easily kept in our aviaries as its near ally the Golden Pheasant; and it is my ardent wish to see it thus located before I leave this lower world for the higher and brighter one, which is the end of our hopes and desires.",
+     "text": "The bird would, doubtless, be as easily kept in our aviaries as its near ally the Golden Pheasant; and it is my ardent wish to see it thus located before I leave this lower world for the higher and brighter one, which is the end of our hopes and desires.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     52
+    ],
+    [
+     89,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "The figure of the bird is about two-thirds of the natural size. The accompanying ferns are the two varieties of the Pteris guadriaurita—argyrea and tricolor. ‘The beautiful butterfly is the Papilio Paris.",
+     "text": "The figure of the bird is about two-thirds of the natural size. The accompanying ferns are the two varieties of the Pteris quadriaurita—argyrea and tricolor. The beautiful butterfly is the Papilio Paris.",
+     "differences": [
+      {
+       "text_layer": "Pteris guadriaurita",
+       "scan": "Pteris quadriaurita"
+      },
+      {
+       "text_layer": "‘The beautiful",
+       "scan": "The beautiful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "range3",
+     "name5",
+     "range1",
+     "name6",
+     "habits1",
+     "habits2",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 89,
+   "parts": [
+    "Trans., vol. xvi. p. 129."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 89,
+   "parts": [
+    [
+     "Gen. of Birds,",
+     "in Coll."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 89,
+   "parts": [
+    "Mus., part iti. p. 24.—Blyth, Cat. of Birds in Mus."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 89,
+   "parts": [
+    [
+     "Her ladyship retained",
+     "Golden Pheasant.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "range3",
+  "name5",
+  "range1",
+  "name6",
+  "habits1",
+  "habits2",
+  "size1",
+  "size2"
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leucophaeus pipixcan",
+ "common": "Franklin's Gull",
+ "card": {
+  "id": 127,
+  "common": "Franklin's Gull",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 91,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These gulls make floating nests of plant material on prairie marshes.",
+  "power": "Discard 1 [egg] to draw 2 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     1
+    ],
+    [
+     476,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "C. frank'lini. (To Sir John Franklin.) Franklin's Rosy Gull. \"Prairie Pigeon.\"",
+     "text": "C. frank'lini. (To Sir John Franklin.) Franklin’s Rosy Gull. “Prairie Pigeon.”",
+     "differences": [
+      {
+       "text_layer": "\"Prairie Pigeon.\"",
+       "scan": "“Prairie Pigeon.”"
+      },
+      {
+       "text_layer": "Franklin's",
+       "scan": "Franklin’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. franklini, “Franklin's Rosy Gull”, “Prairie Pigeon”: the card's bird under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     2
+    ],
+    [
+     476,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Adult (J 9 , in breeding plumage:",
+     "text": "Adult ♂ ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 , in breeding plumage:",
+       "scan": "Adult ♂ ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Bill red (carmine, lake, or vermilion), crossed with black near end.",
+     "text": "Bill red (carmine, lake, or vermilion), crossed with black near end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     2
+    ],
+    [
+     476,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Adult (J 9 , in breeding plumage:",
+     "text": "Adult ♂ ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 , in breeding plumage:",
+       "scan": "Adult ♂ ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Hood deep slaty or plumbeous-black, encircling upper part of neck as well as head, and extending farther on throat than on nape.",
+     "text": "Hood deep slaty or plumbeous-black, encircling upper part of neck as well as head, and extending farther on throat than on nape.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     2
+    ],
+    [
+     476,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Adult (J 9 , in breeding plumage:",
+     "text": "Adult ♂ ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 , in breeding plumage:",
+       "scan": "Adult ♂ ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Neck all around, rump, broad tips of secondaries, and whole under parts white, the latter rosy.",
+     "text": "Neck all around, rump, broad tips of secondaries, and whole under parts white, the latter rosy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     25
+    ],
+    [
+     476,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Winter plumage: As in summer; hood wanting or indicated by a few slaty feathers about eyes, on auriculars and nape; no rosy tint; bill and feet duller-colored.",
+     "text": "Winter plumage: As in summer; hood wanting or indicated by a few slaty feathers about eyes, on auriculars and nape; no rosy tint; bill and feet duller-colored.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     32
+    ],
+    [
+     476,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Length about 14.00; extent 35.00; wing 11.25; tail about 4.50; culmen 1.30; gape ].75; height of bill at nostril 0.35; tarsus 1.60; middle toe and claw the same.",
+     "text": "Length about 14.00; extent 35.00; wing 11.25; tail about 4.50; culmen 1.30; gape 1.75; height of bill at nostril 0.35; tarsus 1.60; middle toe and claw the same.",
+     "differences": [
+      {
+       "text_layer": "gape ].75",
+       "scan": "gape 1.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     35
+    ],
+    [
+     476,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Winters to South and Central America; in North America migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts. to the Arctic regions; abundant; has never been observed in the Atlantic States.",
+     "text": "Winters to South and Central America; in North America migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts. to the Arctic regions; abundant; has never been observed in the Atlantic States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     37
+    ],
+    [
+     476,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Breeds from southern Minnesota northward, chiefly in British America; nests on the ground about lakes and along rivers, and in marshes and sloughs where it builds of rushes and grasses among standing rushes and grass in shallow water; nest often afloat.",
+     "text": "Breeds from southern Minnesota northward, chiefly in British America; nests on the ground about lakes and along rivers, and in marshes and sloughs where it builds of rushes and grasses among standing rushes and grass in shallow water; nest often afloat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     40
+    ],
+    [
+     476,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Eggs usually 3, averaging 2.05 X 1-45, with great variation in size, shape, and coloration, closely resembling those of the Eskimo Curlew.",
+     "text": "Eggs usually 3, averaging 2.05 × 1.45, with great variation in size, shape, and coloration, closely resembling those of the Eskimo Curlew.",
+     "differences": [
+      {
+       "text_layer": "2.05 X 1-45",
+       "scan": "2.05 × 1.45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 476,
+   "page": "996",
+   "lines": [
+    [
+     476,
+     41
+    ],
+    [
+     476,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "996",
+     "text_layer": "Diet largely insectivorous, feeding much on grasshoppers.",
+     "text": "Diet largely insectivorous, feeding much on grasshoppers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "look1",
+     "look2",
+     "size4",
+     "size6",
+     "range1",
+     "nest2",
+     "nest3",
+     "food1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 476,
+   "parts": [
+    [
+     "Adult (J 9 ,",
+     "gonys concave."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 476,
+   "parts": [
+    [
+     "First primary with",
+     "from tip."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 476,
+   "parts": [
+    [
+     "Tail very pale",
+     "central feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 476,
+   "parts": [
+    [
+     "Shafts of first",
+     "in size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 476,
+   "parts": [
+    [
+     "Young: Bill blackish,",
+     "eye black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 476,
+   "parts": [
+    "Young smaller than adults: bill 1.10-1.20; wing 10.00, etc."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "look1",
+  "look2",
+  "size4",
+  "size6",
+  "range1",
+  "nest2",
+  "nest3",
+  "food1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Accipiter cooperii",
+ "files": {
+  "sections/wikipedia/Cooper%27s_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Cooper%27s_hawk",
+   "fetched": "2026-12-07T12:51:55Z",
+   "bytes": 1282582,
+   "sha256": "b2fde5764fad6e563b5f072cf89fb354131a4e1b36be4e64f53dd9db81b33692",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q862896.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q862896.json",
+   "fetched": "2026-12-05T02:40:47Z",
+   "bytes": 147312,
+   "sha256": "b53dc3d0525a67686f9444f0753a81637d79e9877d1b65141a1ad2a9cdce0a86",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q862896.html": {
+   "url": "https://www.wikidata.org/wiki/Q862896",
+   "fetched": "2026-12-07T12:52:32Z",
+   "bytes": 552251,
+   "sha256": "0cb5ab2e9480505cfd571accd75030ff7f02fd3a6f7e14f184af07b2118a2c25",
+   "licence": "CC0 1.0"
+  }
+ }
+}

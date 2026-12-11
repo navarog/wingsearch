@@ -1,0 +1,26 @@
+{
+ "bird": "Chrysolophus pictus",
+ "files": {
+  "sections/wikipedia/Golden_pheasant.html": {
+   "url": "https://en.wikipedia.org/wiki/Golden_pheasant",
+   "fetched": "2026-12-07T15:14:39Z",
+   "bytes": 253149,
+   "sha256": "9e31da6f712992f46e8bd6cca1ea1c73fa3d6e4937468d5fc0a097fd06bde557",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q335113.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q335113.json",
+   "fetched": "2026-12-05T05:24:39Z",
+   "bytes": 163446,
+   "sha256": "6a8db18f3042451233bbd4fa7e7c6cce5f9d785553aa14aa6905f408e876dab2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q335113.html": {
+   "url": "https://www.wikidata.org/wiki/Q335113",
+   "fetched": "2026-12-07T15:14:49Z",
+   "bytes": 580499,
+   "sha256": "04742af950798277a25728a671fbe46f7ff32eb70a83b8dbfc02f431967f3379",
+   "licence": "CC0 1.0"
+  }
+ }
+}
