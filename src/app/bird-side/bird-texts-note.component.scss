@@ -91,7 +91,9 @@ $link: #33627a;
     background: #ffffff;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
     color: $ink;
-    font-family: Jost, sans-serif;
+    // The box holds the site's own words in the site's language, so its list names the script's
+    // property as the site's two other notes do (test/fonts.test.mjs reads this file for it).
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 15px;
     font-weight: 400;
     font-style: normal;

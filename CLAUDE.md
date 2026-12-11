@@ -6553,6 +6553,21 @@ On the English site nothing is different: the part's files are the same byte for
   and fails as well when the site's faces have come to draw an alphabet that is not listed,
   so that the list is put right.
   **A language whose alphabet is not on the list is not ready for a pages memory.**
+  **Japanese is not on the list, though the site has a family of its own for it** (see "A script that the text families do not hold has a font of its own").
+  A list of families draws a script's letters in that family only where the list names the script's property,
+  and the part's two lists,
+  `--text` and `--head`,
+  do not:
+  they are among the lists that `test/fonts.test.mjs` leaves as they are.
+  The family's file is cut to the characters of the language's file, of its species links and of its name, and nothing reads a pages memory for it.
+  So a Japanese text of a part would be drawn by a font of the device.
+  A Japanese pages memory needs the two lists to name the property, the family's file to hold the memory's characters, and Japanese letters in the test of the letters.
+  **The mark's box does name the property**:
+  its words are the site's own,
+  in the site's language,
+  and its list is `Jost, var(--script-face, sans-serif), sans-serif`,
+  as the lists of the site's two other notes are.
+  `test/fonts.test.mjs` leaves the part's folder but for the note's files, and holds the note's stylesheet to that list.
 - **In the frame that a bird's two maps share** a translated text of the range map is shown whichever comes last,
   the frame or the language's texts:
   the frame moves the part's own element,
@@ -9082,7 +9097,8 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   a list of generic families alone,
   which asks for a font of the device on purpose (`system-ui, sans-serif`, for the cross of a card's page and the sign of a page that waits),
   and the part about the bird,
-  which is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  which says that it is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  Not left: the mark of a part whose texts are shown in a language, whose box holds the site's own words and names the property as the site's two other notes do (see "The part's texts in a language").
   **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
   The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
   the icon font's class,
