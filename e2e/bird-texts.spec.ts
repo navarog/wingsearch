@@ -7,6 +7,7 @@ import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import {
   ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, READY_ALPHABETS, TEXTS_FILE, madeUp, markedTexts, reads,
 } from './made-up-bird-texts'
+import { goOnTo } from './open-page'
 import { layoutFaults } from './part-layout'
 
 // The part "The bird" of a card's page in a language that has its texts.
@@ -89,15 +90,14 @@ async function open(page: Page, id: number, translated = true, address = `card/$
   await twoFrames(page)
 }
 
-/** The page of a card inside the page that is open, as a link in a page leads to it. */
+/**
+ * The page of a card inside the page that is open, as a link in a page leads to it (open-page.ts), with
+ * its part drawn. A hummingbird's page takes the place of a bird's, and the other way round: the helper
+ * waits until one page is open and it is this card's.
+ */
 async function goOn(page: Page, id: number) {
-  await page.evaluate(path => {
-    history.pushState(null, '', path)
-    dispatchEvent(new PopStateEvent('popstate', { state: null }))
-  }, `card/${id}`)
-  await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(BIRDS.find(bird => bird.id === id).name)
+  await goOnTo(page, id)
   await expect(side(page).locator('#sources')).toBeAttached()
-  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 }
 
 type Text = { mark: string, markup: string, lang: string | null, dir: string | null }
@@ -216,7 +216,8 @@ for (const { slug, id, name } of THREE) {
 // that can have a line; and the page has to show each of those in the language, and every other marked
 // text as the part has it. The readers read a part the same on every screen, so these run on the desktop
 // alone, some birds a test: the first bird's page is loaded, and the others follow inside the open page,
-// as a link in a page leads to them.
+// as a link in a page leads to them. A test ends with its first bird once more, reached that way, so
+// every run reads some birds on both roads and holds the two to the same texts.
 const BIRDS_A_TEST = 14
 for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
   const some = BIRDS.slice(from, from + BIRDS_A_TEST)
@@ -224,6 +225,10 @@ for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
     page, context, baseURL, isMobile,
   }) => {
     test.skip(isMobile, 'the two readers read a part the same on every screen')
+    // The builders' runs and the first bird's load took about 7 s and a bird inside the open page under a second:
+    // 16 to 20 s a test of fourteen birds, and 28 to 33 s a test of twenty-eight (four workers, a machine at
+    // a load of 80 to 90, 11 Dec 2026). So fourteen: a test stays well under half of its limit.
+    test.setTimeout(30_000 + some.length * 2_000)
     const slugs = some.map(bird => bird.slug)
     const built = madeUp(slugs)
     const marked = markedTexts(slugs)
@@ -231,18 +236,18 @@ for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
     await reads(context, baseURL, built)
     const written = (text: Text) => `${text.mark} “${text.markup}”${text.lang ? ` in ${text.lang} ${text.dir}` : ''}`
     let translated = 0
-    for (const { slug, id, name } of some) {
+    // What the page of a bird has to show: every marked text the builder read there, in the language where a line can be written for it.
+    const expectedOn = ({ slug, name }: typeof some[number]) => {
       const file: TextsFile = JSON.parse(built.files.get(slug))
-      const expected = marked.get(slug).map(({ mark, en, line }): Text => {
+      return marked.get(slug).map(({ mark, en, line }): Text => {
         const has = line ? file.texts[mark]?.[en] : undefined
         expect(!!has, `${name}: a line ${line ? 'can' : 'cannot'} be written for ${mark} “${en}”`).toBe(line)
         return has ? { mark, markup: has.t, lang: IN_PLACE_OF, dir: 'ltr' } : { mark, markup: en, lang: null, dir: null }
       })
-      translated += expected.filter(text => text.lang).length
-      if (slug === slugs[0]) await open(page, id)
-      else await goOn(page, id)
-      // What the page shows against what the builder read, as two heaps of texts: the boxes stand elsewhere in a
-      // drawn page. Asked until the two are alike, because the part of the bird before stands there for a moment.
+    }
+    // What the page shows against what the builder read, as two heaps of texts: the boxes stand elsewhere in a
+    // drawn page. Asked until the two are alike, because the part of the bird before stands there for a moment.
+    const alike = async (bird: typeof some[number], expected: Text[]) => {
       const unlike = async () => {
         const left = new Map<string, number>()
         for (const text of expected) left.set(written(text), (left.get(written(text)) ?? 0) + 1)
@@ -254,7 +259,19 @@ for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
         for (const [text, times] of left) if (times) wrong.push(`the builder read ${text}${times > 1 ? `, ${times} times` : ''}, which the page does not show so`)
         return wrong.slice(0, 8)
       }
-      await expect.poll(unlike, { timeout: 10_000, message: `${name}: texts that the two readers do not read alike` }).toEqual([])
+      await expect.poll(unlike, { timeout: 10_000, message: `${bird.name}: texts that the two readers do not read alike` }).toEqual([])
+    }
+    for (const bird of some) {
+      const expected = expectedOn(bird)
+      translated += expected.filter(text => text.lang).length
+      if (bird === some[0]) await open(page, bird.id)
+      else await goOn(page, bird.id)
+      await alike(bird, expected)
+    }
+    // The first bird once more, now inside the open page: what was read on its loaded page is read on that road too.
+    if (some.length > 1) {
+      await goOn(page, some[0].id)
+      await alike(some[0], expectedOn(some[0]))
     }
     // Most of what a part says in words can have a line: the look above is of texts in the language.
     expect(translated).toBeGreaterThan(80 * some.length)
