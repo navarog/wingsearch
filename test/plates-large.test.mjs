@@ -484,11 +484,11 @@ const editedWithOne = editedInThePack.filter(id => plates[id].large)
 // what is looked at). A plate whose larger picture showed a fault has none, and gets one only by a change of
 // this list, which is to say with a new look.
 const EDITED_KEPT_OUT_BY_A_LOOK = [
-    2, 4, 12, 14, 30, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148, 161,
+    2, 4, 12, 14, 30, 32, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148, 161,
     167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271, 277, 282, 292, 308,
     334, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 413, 418, 422, 425, 426, 428, 434, 444, 453, 463, 466,
     471, 473, 487, 488, 497, 507, 539, 546, 551, 553, 564, 567, 580, 582, 592, 599, 615, 634, 642, 667, 675, 681,
-    2010, 2015, 2036,
+    2010, 2015, 2032, 2036,
 ]
 
 test('the larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and the credit says it is there', () => {
@@ -503,8 +503,10 @@ test('the larger picture of a plate that was edited after the cut is pinned like
         // It is pinned at the plate's level, beside the edit and not in it: the edit pins the card's picture.
         assert.equal(plates[id].edit.large, undefined)
     }
-    // A plate under a licence is not edited, so none of these is one.
-    assert.deepEqual(editedWithOne.filter(id => plates[id].licence), [])
+    // A plate under a licence may be edited like any other, and then has the larger picture of its edit like any
+    // other: it names no upscaler (above), and its credit says in the licence's own line what was done.
+    for (const id of editedWithOne.filter(key => plates[key].licence))
+        assert.ok(credits[id].licence, `${id} ${plates[id].bird}: the credit of a licensed plate names the licence`)
     // A plate that is held back keeps its record and has no file; the record of an edited one may pin a larger picture.
     for (const id of Object.keys(held).filter(key => everything[key].edit))
         assert.ok(!existsSync(join(largeDir, `${id}.webp`)), `${id}: held back`)
