@@ -3429,6 +3429,14 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
+The picture is cut from the map's first pixel as the browser paints it,
+which is the whole CSS pixel nearest to where the map's box is laid out and the box's border after it,
+and the test holds the device rows above the picture to being that border.
+On the tests' phone a CSS pixel is three of the device's, and until 11 Dec 2026 the picture was cut from the device row nearest to the box.
+At two of three places a map can stand it then began a row before the map or a row after it,
+the measure reckoned the coast a row from where the picture had it,
+and Kea's map had a pixel of the coast's line where the measure looks,
+once an appendix entry above the part had moved the map by a part of a pixel (`mapPicture()` in the spec has the numbers).
 That is a test for every five birds,
 in the order of the part's index,
 with the maps dealt evenly over the tests (four or five maps a test),
