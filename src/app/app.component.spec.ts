@@ -340,7 +340,7 @@ describe('AppComponent and the count without cookies', () => {
 
   function startAt(path: string, countsVisits = true, countsViews = false, language = 'en', translated: Record<string, string> = {}) {
     const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
-    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'guessed', 'ended'], { countsVisits, countsViews })
+    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'guessed', 'ended'], { countsVisits, countsViews })
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
@@ -407,6 +407,36 @@ describe('AppComponent and the count without cookies', () => {
       expect(words.length).toBe(1)
       expect(['list', 'card', 'rulings', 'birdle']).toContain(words[0])
     }
+  })
+
+  it('tells the count what is drawn at the start and at each page the router arrives at: its kind, a card by its number', async () => {
+    const { count, router } = startAt(`/card/182?find=${WORD}`)
+    expect(count.drawn.calls.allArgs()).toEqual([['card', 182]])
+    count.drawn.calls.reset()
+
+    for (const url of ['/', '/card/183', '/card/1023', '/card/2003', '/rulings', '/birdle', `/card/${WORD}`, '/card/017', '/'])
+      await router.navigateByUrl(url)
+
+    expect(count.drawn.calls.allArgs()).toEqual([
+      ['list', undefined], ['card', 183], ['card', 1023], ['card', 2003], ['rulings', undefined], ['birdle', undefined],
+      ['card', undefined], ['card', undefined], ['list', undefined],
+    ])
+  })
+
+  it('hands the count a kind of page and a whole number, and never anything else of the address', async () => {
+    const { count, router } = startAt(`/card/182?find=${WORD}&q=${WORD}&plain=${WORD}&other=${WORD}`)
+
+    for (const url of [`/?find=${WORD}`, `/card/182?find=${WORD}&other=${WORD}#${WORD}`, `/rulings?ask=${WORD}`, `/birdle?${WORD}`,
+      `/card/${WORD}?card=5`, `/${WORD}/card/7`, '/'])
+      await router.navigateByUrl(url).catch(() => {})
+
+    expect(count.drawn.calls.count()).toBeGreaterThanOrEqual(7)
+    for (const words of count.drawn.calls.allArgs()) {
+      expect(words.length).toBe(2)
+      expect(['list', 'card', 'rulings', 'birdle']).toContain(words[0])
+      expect(words[1] === undefined || words[1] === 182).withContext(String(words[1])).toBeTrue()
+    }
+    expect(JSON.stringify(count.drawn.calls.allArgs())).not.toContain(WORD)
   })
 
   it('tells the count nothing of a game: on Birdle\'s address it hands over the kind of page, like anywhere', async () => {

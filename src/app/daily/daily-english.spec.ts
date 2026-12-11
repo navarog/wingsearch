@@ -126,7 +126,9 @@ describe('DailyPageComponent in another language', () => {
         { provide: AnalyticsService, useValue: { counting, sendEvent: () => undefined } },
         {
           provide: CountService,
-          useValue: { countsVisits: countsGames, countsViews: false, guessed: () => undefined, ended: () => undefined },
+          useValue: {
+            countsVisits: countsGames, countsViews: false, guessed: () => undefined, ended: () => undefined, used: () => undefined,
+          },
         },
       ],
     })
