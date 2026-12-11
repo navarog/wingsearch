@@ -168,6 +168,24 @@ body {
     }
 }
 
+// The site's name stands in the band at the head of the list's page (src/app/band), which begins at
+// the window's top. The large name above the page, the room over it and the painted flycatcher,
+// which stood in the room the search panel kept under itself, are Birdle's page's, which has no
+// band: they are there once the app draws that page (its wait, or the page itself), and nowhere else.
+.flycatcher:not(:has(app-daily-page, .daily-wait)) {
+    background-image: none;
+}
+
+@media screen and (min-width: 850px) {
+    .flycatcher:not(:has(app-daily-page, .daily-wait)) {
+        padding-top: 0;
+
+        .wingsearch-title {
+            display: none;
+        }
+    }
+}
+
 // The plain-HTML card summary that tools/card-pages writes into <app-root> of every
 // card/<id>.html. A person sees it only until Angular boots and empties <app-root>; it is
 // there for crawlers, link previews and readers without JavaScript.

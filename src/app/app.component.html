@@ -14,28 +14,30 @@
     </div>
   }
 } @else {
-  <!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
-  and on a phone over most of its lower half, so taps meant for the controls there landed on it.
-  It is handed to the search form, which gives it its place under the panel: the form has a row of its
-  own there (how a sentence was read), and one layout holds the two apart. -->
-  <app-search [class.with-question]="displayConsent && !consentFloating">
-    @if (displayConsent && !consentFloating) {
-      <app-consent (consentChange)="onConsentChange()"></app-consent>
-    }
-  </app-search>
-
-  <!-- The two links between the panel and the cards share a row where both fit; on a phone they are
-  two rows. The rules link is first: it opens and closes the rules question page's dialog and has to
-  hear of an address before the list does (see RulingFinderLinkComponent). -->
-  <div class="list-links">
-    <!-- Drawn only while the site has that page (store/rules-page.ts): without it the puzzle's link has the row alone. -->
+  <!-- The band at the page's head: the site's name, the logo's bird and the doors to the parts of
+  the site. The door "Cards" is the band's own; the other doors are made here and handed to it. The
+  rules door is first: it opens and closes the rules question page's dialog and has to hear of an
+  address before the list does (see RulingFinderLinkComponent). -->
+  <app-site-band>
+    <!-- Drawn only while the site has that page (store/rules-page.ts): without it there is no door and no gap. -->
     @if (hasRulesPage) {
       <app-ruling-finder-link></app-ruling-finder-link>
     }
     <app-daily-link></app-daily-link>
-  </div>
+  </app-site-band>
 
-  <app-display></app-display>
+  <!-- The search form draws the search row, the row under it and the filters, and lays out what is
+  handed to it here: the list, beside the filters or under the row, and above the list the cookie
+  question of a first visit. The question is in the page, not floating over it: a fixed bar lay over
+  the controls under it and took the taps meant for them. -->
+  <app-search #form [class.with-question]="displayConsent && !consentFloating">
+    @if (displayConsent && !consentFloating) {
+      <app-consent (consentChange)="onConsentChange()"></app-consent>
+    }
+    <!-- The list says on its own element whether the filters stand beside it: it then has less of
+    the window's width, and its own style sets fewer cards across. -->
+    <app-display [class.beside-filters]="form.beside()"></app-display>
+  </app-search>
 }
 
 <ng-template #question>

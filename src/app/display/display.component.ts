@@ -1,4 +1,4 @@
-import { Component, DestroyRef, OnInit, inject } from '@angular/core'
+import { Component, DestroyRef, ElementRef, OnInit, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
@@ -38,6 +38,7 @@ export class DisplayComponent implements OnInit {
   private translate = inject(TranslatePipe)
   private destroyRef = inject(DestroyRef)
   private wayBack = inject(WayBackService)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -224,6 +225,12 @@ export class DisplayComponent implements OnInit {
   }
 
   onScroll() {
+    // A list that is not drawn takes no cards. In a narrow window the open filters stand in the
+    // list's place (search.component.html), and a scroll of the page is then a scroll of the filters:
+    // to the library that tells of a scroll near the list's end, a list without a box always ends in view.
+    if (!this.host.offsetParent) {
+      return
+    }
     this.store.dispatch(scroll())
     this.analytics.sendEvent('Scroll cards', { event_category: 'engagement' })
   }

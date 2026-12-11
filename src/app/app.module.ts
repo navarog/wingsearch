@@ -66,6 +66,7 @@ import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
+import { BandComponent } from './band/band.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { FanArtComponent } from './fan-art/fan-art.component'
@@ -117,6 +118,7 @@ import { SitePlatformLocation } from './browser-history'
     SafePipe,
     SpeciesLinksComponent,
     DailyLinkComponent,
+    BandComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
     FanArtComponent,

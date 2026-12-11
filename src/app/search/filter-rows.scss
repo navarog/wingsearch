@@ -70,7 +70,7 @@
 // beside the right-hand column on a small tablet), and there is no empty space after it. The
 // button's place then takes 14px from the row's buttons, and the button's other 18px lie in the
 // panel's 24px of padding.
-@media screen and (max-width: 620px) {
+@container filters (max-width: 572px) {
     .row-clear {
         width: 14px;
     }
@@ -121,7 +121,7 @@
     padding-bottom: 8px;
 }
 
-@media screen and (min-width: 461px) {
+@container filters (width > 412px) {
     .packs:not(:has(+ .fan-art-wrapper)) {
         margin-top: 2px;
     }

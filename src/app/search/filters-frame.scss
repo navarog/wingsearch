@@ -1,0 +1,342 @@
+// The frame of the search form: the search row, which stays at the window's top, the row under it,
+// and the filters, beside the list or in its place. The controls inside the filters are styled by
+// search.component.scss, filter-rows.scss and keyboard.scss. Every colour, face, type size and
+// corner here is a token of the new look (src/_tokens.scss); the widths and the steps of the
+// window are the frame's own.
+
+// The window's width from which the filters stand beside the list is FILTERS_BESIDE
+// (filters-beside.ts): 1080px in the rules below.
+
+:host {
+    display: block;
+}
+
+// A control of the page that takes the keyboard is brought into view clear of the search row, which
+// lies over the page's top: the page's scroll keeps the row's height, and a little more, free there.
+// A rule for the page, written from here because it is the row's: it holds while the form is drawn.
+::ng-deep html {
+    scroll-padding-top: calc(var(--ws-field-h) + var(--ws-s3));
+}
+
+// ---- The search row ----
+
+.band-end {
+    height: 0;
+}
+
+.fieldrow {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    box-sizing: border-box;
+    height: var(--ws-field-h);
+    padding: 2px var(--ws-s3) var(--ws-s2);
+    background: var(--ws-band);
+}
+
+.fieldrow-in,
+.hint {
+    max-width: 1480px;
+    margin: 0 auto;
+}
+
+// The field's pill.
+.perch {
+    display: flex;
+    align-items: center;
+    gap: var(--ws-s1);
+    box-sizing: border-box;
+    height: 54px;
+    padding: 0 2px 0 14px;
+    border: 3px solid var(--ws-band-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-band-fill);
+    color: var(--ws-band-edge);
+}
+
+// The field and the button that clears it are one thing to Analytics, as they were; to the layout
+// they are the pill's own children.
+.typed {
+    display: contents;
+}
+
+.main-field {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 6px;
+    border: 0;
+    border-radius: var(--ws-r-pill);
+    background: none;
+    color: var(--ws-accent);
+    font: 600 var(--ws-t-body)/1 var(--ws-f-text);
+
+    &::placeholder {
+        color: var(--ws-ink-3);
+        font-weight: 400;
+        opacity: 1;
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: -2px;
+    }
+}
+
+.fieldbtn {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    // The form's buttons are no taller than 40px (search.component.scss); the frame's are a finger's size.
+    max-height: none;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: var(--ws-band-edge);
+    cursor: pointer;
+}
+
+// "Filters", in the search row: drawn while the band has scrolled away and the filters are closed.
+.dockbtn {
+    display: none;
+    flex: none;
+    align-items: center;
+    min-height: 44px;
+    max-height: none;
+    padding: 0 var(--ws-s3);
+    border: 2px solid var(--ws-band-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-band-fill);
+    color: var(--ws-on-band);
+    font: 600 var(--ws-t-small)/1 var(--ws-f-text);
+    cursor: pointer;
+}
+
+.fieldrow.is-docked:not(.filters-open) .dockbtn {
+    display: inline-flex;
+}
+
+.hintrow {
+    padding: 0 var(--ws-s4) 10px;
+    background: var(--ws-band);
+    color: var(--ws-on-band);
+}
+
+.hint {
+    padding: 0 var(--ws-s3);
+    font: 400 var(--ws-t-fine)/1.3 var(--ws-f-text);
+}
+
+// ---- The row under the search row, and the page under it ----
+
+.wrap {
+    max-width: 1520px;
+    margin: 0 auto;
+    padding: var(--ws-s3) var(--ws-s3) 0;
+}
+
+.found {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ws-s2) 14px;
+    margin-bottom: var(--ws-s3);
+}
+
+.count {
+    margin: 0;
+    color: var(--ws-ink);
+    font: 700 var(--ws-t-lead)/1.15 var(--ws-f-text);
+    letter-spacing: normal;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ws-s2);
+    min-height: 44px;
+    max-height: none;
+    padding: 0 var(--ws-s4);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-surface);
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    cursor: pointer;
+}
+
+.btn.primary {
+    border-color: var(--ws-accent);
+    background: var(--ws-accent);
+    color: var(--ws-on-accent);
+}
+
+// "Reset" in the row: words under a line, and the funnel after them.
+.textbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ws-s1);
+    min-height: 44px;
+    max-height: none;
+    padding: 0 6px;
+    border: 0;
+    background: none;
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    cursor: pointer;
+
+    span {
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 3px;
+    }
+
+    mat-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 20px;
+    }
+}
+
+.fieldbtn:focus-visible,
+.dockbtn:focus-visible,
+.btn:focus-visible,
+.textbtn:focus-visible {
+    outline: 3px solid var(--ws-focus);
+    outline-offset: 2px;
+}
+
+// ---- The filters ----
+
+.filters {
+    display: none;
+    box-sizing: border-box;
+    margin-bottom: var(--ws-s4);
+    padding: var(--ws-s1) 14px 0;
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-panel);
+    background: var(--ws-surface);
+    color: var(--ws-ink);
+
+    // The keyboard is handed to the region when it opens in the list's place. It is no control,
+    // and shows no ring.
+    &:focus {
+        outline: none;
+    }
+}
+
+.lay.is-open .filters {
+    display: block;
+}
+
+.filters-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 6px;
+
+    h2 {
+        margin: 0;
+        font: 700 var(--ws-t-lead)/1.2 var(--ws-f-text);
+        letter-spacing: normal;
+    }
+}
+
+// The foot of the filters, which stays in view while the filters are.
+.dock {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 0 -14px;
+    padding: var(--ws-s2) 14px;
+    border-top: 2px solid var(--ws-edge);
+    border-radius: 0 0 18px 18px;
+    background: var(--ws-surface);
+
+    .btn {
+        flex: 1;
+    }
+}
+
+.results {
+    position: relative;
+    min-width: 0;
+}
+
+// In a window too narrow for the filters beside the list, the open filters stand in the list's
+// place: the list, and what stands above it, is not drawn meanwhile.
+@media (max-width: 1079.98px) {
+    .lay.is-open .results {
+        display: none;
+    }
+}
+
+@media (min-width: 700px) {
+    .fieldrow {
+        padding: 2px 20px var(--ws-s2);
+    }
+
+    .hintrow {
+        padding: 0 20px 14px;
+    }
+
+    .wrap {
+        padding: var(--ws-s4) 20px 0;
+    }
+}
+
+// From here the band has the site's name in a column of its own (band.component.scss has the same
+// three columns), and the field stands under the doors.
+@media (min-width: 1024px) {
+    .fieldrow-in {
+        display: grid;
+        grid-template-columns: 236px minmax(0, 720px) minmax(0, 1fr);
+        column-gap: 20px;
+    }
+
+    .perch {
+        grid-column: 2;
+    }
+
+    .hint {
+        padding-left: 270px;
+    }
+}
+
+// From here the open filters are a sidebar at the list's left. It stays under the search row
+// while the page scrolls, and scrolls by itself where it is taller than the window has room.
+@media (min-width: 1080px) {
+    .lay.is-open {
+        display: grid;
+        grid-template-columns: 320px minmax(0, 1fr);
+        gap: 20px;
+        align-items: start;
+    }
+
+    .filters {
+        position: sticky;
+        top: calc(var(--ws-field-h) + var(--ws-s3));
+        max-height: calc(100vh - var(--ws-field-h) - var(--ws-s5));
+        margin-bottom: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+    }
+
+    // The list is beside the filters and needs no button to be shown.
+    .dock {
+        justify-content: flex-end;
+
+        .show-cards {
+            display: none;
+        }
+    }
+}
