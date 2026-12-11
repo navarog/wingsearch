@@ -1,0 +1,1034 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aythya valisineria",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is named after a favourite food: its species name, valisineria, is taken from wild celery (Vallisneria americana), a water plant. Outside the breeding season that plant’s rhizomes and winter buds are its preferred food.",
+   "key_sha256": "b7977449bdbc0eb23df2cfe136965ddb51ab7972f3b89cb8e28700fc5114df11",
+   "note": "Grounds: 'The species name […].' The line keeps the nonbreeding limit.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fed on wild celery, says a 1903 book, it takes on a peculiarly fine flavour, which made it famous among lovers of good food; on other food its meat is worse than that of most river ducks.",
+   "key_sha256": "f7f8d9c0292160e64e9ddec3e696aecdc493b205944b789dd68a80537ea7f9d7",
+   "note": "Coues, Key to North American Birds, 1903: 'the flesh acquires a peculiarly fine flavor… great renown among gastronomers… inferior to that of most River Ducks.' The line keeps 'most' and names the right source and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No diving duck of North America is larger. It is about the size of a mallard, but heavier and more compact in build.",
+   "key_sha256": "deeadc999efbc1c2c5ac894d4abad2e2e59040857932818e8792227d8d730815",
+   "note": "Grounds: 'the largest diving […]' and 'similar in size […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 48–56 cm",
+   "key_sha256": "d629249d8d3102afb31b73778e443dd1f55d8d0a23b22574fae216beceff5374",
+   "note": "Grounds: 'ranges from 48 […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 79–89 cm",
+   "key_sha256": "2acb02720a07d6915734c79d865536fd64a6ad0a9b2b345ee5772dfcf18245b3",
+   "note": "Grounds: 'with a wingspan […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 862–1,588 g",
+   "key_sha256": "771801cbedfc3fe510d37739fdc9b006d536877962a50331d7c2eaf558c3846f",
+   "note": "Grounds: 'weighs 862–1,588 g.'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male, on average: 1,252 g",
+   "key_sha256": "3d0f41608722b94d80e51f3fbbad78622e319b39ea32c45b284bc830714fed94",
+   "note": "Grounds: '191 males wintering […].' The figure is from one wintering sample, but the label gives it as the average of any male.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female, on average: 1,154 g",
+   "key_sha256": "a999698a3b1034705e7b52c3172cbb1f28e5c1fa98d5f0a9195317141a8745e4",
+   "note": "Grounds: '54 females there […]). The figure is from one sample, but the label gives it as the average of any female.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The drake (male) is chestnut red on head and neck and black on the breast; belly, back and sides are white, finely marked like woven canvas.",
+   "key_sha256": "459b4803577ae10bb368ce18a0de1e11f872fa9989123f0e0d7b74fbd43d4e47",
+   "note": "Grounds: 'a chestnut red […]' and 'sides, back, and […].'",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen (female) is light brown on head and neck, darker brown on the chest, greyish brown on sides and back.",
+   "key_sha256": "68605d8fd783649dd82dcdd241692162bda4ea801ca13376983e3bd2ea6b4e11",
+   "note": "Grounds: 'a light brown […]' and 'The sides, flanks […].'",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "head1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its head is wedge-shaped, and the sloping profile sets it apart from other ducks. A 1903 book likens the bill to a goose’s in shape and calls it",
+   "key_sha256": "d1480e71d4372318cc1bc196b7b5eb41ef1bf1103443ffe91ffcccbe23c92b36",
+   "note": "The wedge-shaped head, the sloping profile and the 1903 Coues likening of the bill to 'a Goose's in shape' are grounded. But the line breaks off at 'and calls it', so it promises a further description that is not shown and cannot be checked.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds are the prairie potholes of North America.",
+   "key_sha256": "54e4765dba898e215ca3538091b7e3619d0f8f910aff8d924f78b30d44fce866",
+   "note": "Grounds: 'The breeding habitat […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Other important breeding areas lie in Saskatchewan, on river deltas of the subarctic, and in the interior of Alaska.",
+   "key_sha256": "44917a359062e0038febe7fcb9f2aff9c30ad9b749204e9b60008de0abe6730b",
+   "note": "The source says 'the subarctic river […]', which places the deltas in Saskatchewan. The line lists 'in Saskatchewan' and 'on river deltas of the subarctic' as separate areas, which can be read to say more than the grounds.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter its ideal home is a brackish bay or marsh of an estuary, rich in underwater plants and in animals without backbones.",
+   "key_sha256": "3fd8aff72490ff40b1412f3f7fe96039c865446020f43109989de8b63e0c7807",
+   "note": "Grounds: 'Brackish estuarine bays […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly eats roots, tubers, leaves, buds and seeds, and also snails and insect larvae.",
+   "key_sha256": "bc2427ec88a64c800c206dcddd39f95fc2063f21567fcb42785a37c8f3257ed4",
+   "note": "Grounds: 'mostly eating seeds […]'. The line keeps 'mostly' and adds nothing.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets food mainly by diving, sometimes by dabbling. Its large webbed feet suit diving, and its bill can dig up tubers.",
+   "key_sha256": "1fd6ae3887f00a7c6f8897a6673c276509c198622b6e76a9538be521f7731ab3",
+   "note": "Grounds: 'feeds mainly by […]' and 'large webbed feet […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Studies of the late 1930s found plants to be four-fifths of its food. By the 1970s Baltic clams, very common in Chesapeake Bay, made up four-fifths of what the ducks ate: with fewer underwater plants, they had changed their diet.",
+   "key_sha256": "b6662f50d6e4de964a13c99617f5c8032298003cde80bf5dda1533436adb4f1e",
+   "note": "Grounds: 'In the late […]... four-fifths... was plant material' and 'by the 1970 […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 5–11 eggs",
+   "key_sha256": "cc7cfb4ae630f0136fcf399f1bdaa667731b60824097e89d04a2fa0b38289867",
+   "note": "Grounds: 'a clutch size […]'. The line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 6–6.7 cm",
+   "key_sha256": "eca171cb675808240b69b0da84e4c6fb150b35fc3e7c1c42c44b2afad2077c04",
+   "note": "Grounds: 'The eggs measure […]... in length'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 4.2–4.6 cm",
+   "key_sha256": "accebfd59df2dcfe1a063f87f664ef73df24cbdf950848ff261b3e4a8a0b9cac",
+   "note": "Grounds: '4.2–4.6 cm […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a marsh it builds a bulky nest out of plants and lines it with down.",
+   "key_sha256": "ca2bc0ed02aabf26bd07c0211e03e85d02e3feb045f2d61d3158b438fdecb78d",
+   "note": "The grounds say \"The bulky nest […]\", and the line restates exactly that.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes best to nest above water, on a permanent prairie marsh ringed by cattails, bulrushes or similar plants that give cover.",
+   "key_sha256": "8edadf174f270ce41f38604b2ae7f77d24fe9c17d55d1b55e10e7ca38edd0f12",
+   "note": "The grounds say \"prefers to nest […]\". \"Likes best\" keeps \"prefers\", and \"similar plants\" keeps \"such as\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are greenish drab. A 1903 book calls them greenish-drab or greyish-olive, less buffy and darker than a Redhead’s eggs usually are.",
+   "key_sha256": "7e496a6ed0fe06930e82ee083dae2c5160681ca76e2a06213b6553dbd66d50ee",
+   "note": "Wikipedia gives \"greenish drab\". Coues 1903 gives \"less buffy, greenish-drab or grayish-olive, of a darker shade than usual in eggs of the Red-head\". The year and kind of source match, and \"usually\" keeps the book's \"than usual\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick hatches with a coat of down and can leave the nest soon afterwards.",
+   "key_sha256": "a746e8b11e103d40e595045d825e20d600e134af57eda13041558ddc763183a2",
+   "note": "The grounds say \"covered in down […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it finds a new mate every year. The pairs form on ocean bays, late in winter.",
+   "key_sha256": "8aa139b05992ffcf9724f6c6e1ac24a3e0201a7a42657f58d3403dc7b3e90004",
+   "note": "The grounds say \"usually takes a […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A canvasback sometimes lays eggs in another canvasback’s nest, and canvasback nests are often parasitized by redheads.",
+   "key_sha256": "d800e19295e8b28e3b405d10aa8c40f452ebb4cee07135f1a72c49727fa0965f",
+   "note": "The grounds say \"sometimes lays its […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "they end the book’s list that begins “breeds”",
+   "key_sha256": "e8d4680e3d2de10764390d6c48a7b8259b7e862ea00c59229cc815a058017688",
+   "note": "The breeding clause \"breeds from ... to Alaska, in the Rocky Mts. farther S. and in Nebraska, Oregon, and Nevada;\" ends with those three names. I take \"they\" to mean these places, though the line itself does not name them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the main part: the book names Alaska by itself",
+   "key_sha256": "d517335440a5a6580a4a79c99ffcda66af2b8d71136a861a0d76967af49c86b5",
+   "note": "The book does name Alaska on its own, in \"breeds from the northwestern tier of States N. to Alaska\". That is what the line says of \"winters in the U. S.\" being drawn as the main part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book takes the bird south only to Guatemala. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "13ae63fe4c2567a30baaba9a72e0417d53d20b17da03ba55e1a3500375c1a31f",
+   "note": "The book has \"North America at large\" and \"winters in the U. S. and southward to Guatemala\". The map's list \"Named in the book, not drawn\" includes \"southward to Guatemala\", so both parts of the line are carried.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates along the Mississippi Flyway to winter in the mid-Atlantic part of the United States and in the alluvial valley of the lower Mississippi, or along the Pacific Flyway to winter on California’s coast.",
+   "key_sha256": "d2e947451846a4c725a3cbf5d89f2451d35cbff87e7aea9f2dcdec5489231c72",
+   "note": "The grounds say \"migrates through the […]\", and the line restates this faithfully.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most canvasbacks once wintered on Chesapeake Bay. Since the bay lost underwater plants of late, their range has moved south, towards the lower Mississippi valley.",
+   "key_sha256": "b66cd8563d3a97a60fed391df5e00db58e08f1b641300ac1686cade01305c99e",
+   "note": "The grounds say \"Historically, the Chesapeake […]\" and that, with \"the recent […]\". LMAV is the Lower Mississippi […], so the plainer wording keeps the sense.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book says it was formerly abundant along the Atlantic coast, especially on the Chesapeake.",
+   "key_sha256": "6fed46861557e1984df6221b88e879904abed3b2db38f9428937c2437a327727",
+   "note": "The book says it \"winters ... formerly abundantly along Atlantic coast S. from the middle districts, especially in the Chesapeake; rare from the middle districts northward\". The line drops both the limit to the coast south of the middle districts and the fact that this was in winter, so it can be read as the whole coast.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "pop50",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated on Chesapeake Bay in winter, early 1950s: 225,000 birds",
+   "key_sha256": "ea073232e3c7bae09f6c4bfc7f1d5ed5fca914a1ad6b2f9130075ea064d8af8a",
+   "note": "The sentence says \"In the early […] number, the hedge and the name all match.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 225,000 were half of North America’s canvasbacks. By 1985 only 50,000 ducks wintered on the bay, a tenth of the population.",
+   "key_sha256": "a87bd52e9a90d883e9fa7f585d15b321c2f2a671eaf1db95d072ac9e0f633a82",
+   "note": "The grounds say \"this represented one […]\" and \"By 1985, there […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting is not the cause: federal rules now limit it. Scientists have concluded that the ducks declined because the underwater plants did.",
+   "key_sha256": "f076e31f4e8f246694bee07912876a84622de92157eceb78c75ccecc60869a26",
+   "note": "The grounds say \"federal hunting regulations […]\" and the decline \"was due to […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is particularly open to harm from drought and from the draining of wetlands on the prairies. The loss of places to nest has made populations fall.",
+   "key_sha256": "c8e259abde6a82601153fcf3ecd8e92331de8d594986edc116269fb4bd3e45f8",
+   "note": "The grounds say \"particularly vulnerable to […]\" and \"Loss of nesting […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the population is steady and even rising slightly, but nowhere near its old size.",
+   "key_sha256": "68a8adc31d1328890688574b74d03180ea0307594604c375c28272f28f315ee1",
+   "note": "The ground says \"the population has […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small number of canvasbacks are known to have flown across the Atlantic to the United Kingdom. One was sighted in a Kent quarry in December 1996; a further sighting followed in January 1997 in Norfolk, and at least five more have been confirmed in England since.",
+   "key_sha256": "68df541acf0f4174947e97e1ee5a4d12801bcb92140d84f6a8b27b3e937123eb",
+   "note": "The grounds say \"A small number […]\", give a sighting in a Kent quarry in December 1996 and one in Norfolk in […], and say \"At least five […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the mid-1800s canvasback was a game dish of particular prestige in America. Edith Wharton mentions a dinner of it with blackcurrant sauce, in the New York City of the 1870s, as especially luxurious.",
+   "key_sha256": "0661d6cdedc21e986a9f47ed50d7dda25a305fadf4f379bb25e4515429cd615c",
+   "note": "The grounds say \"a particularly prestigious […]\" and that Wharton names canvasback with blackcurrant […]\".",
+   "rests_on": [
+    "wp:Cuisine/p1/s1",
+    "wp:Cuisine/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The earliest mention of the bird that a 1903 book’s writer knew is in President Jefferson’s Notes on Virginia, as the “Sheldrach, or Canvas back”.",
+   "key_sha256": "0e9173ea132f49ed819adfc0e5321f75933b363d439295650c43b6319b7f81f4",
+   "note": "Coues (1903) writes \"The earliest reference to this bird in literature that I know of is in President Jefferson's celebrated Notes on Virginia ... 'Sheldrach, or Canvas back'\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name comes from its back: Europeans who lived early in North America said it had the colour of canvas, and the drake’s fine markings look like the weave of canvas.",
+   "key_sha256": "7999e9e1ee42416ecb22464b1a121f84cf68e01a86f842b265fa7269273a7f17",
+   "note": "Both grounds carry the line: \"early European inhabitants […]\" and the drake's \"fine vermiculation resembling […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other languages just call it a duck with a white back: morillon à dos blanc in French, pato lomo blanco in Spanish.",
+   "key_sha256": "d03e7f89d53cee7372a33a464439ba3ba59f3f119a6474d7f28fcfd58f0bc80e",
+   "note": "The line matches \"In other languages […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with four names: Canvas-back, White-back, Bull-neck and “Can.”",
+   "key_sha256": "f022f59e395cab12e8bf5f1cce6d2202a7b8655bb391db600665b94b990170e0",
+   "note": "The 1903 Coues Key lists exactly \"Canvas-back. White-back. Bull-neck. “Can.”\" after the scientific name, and the ground shows the year 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book writes the species name vallisneria, like the plant’s name; Wikipedia’s article spells it valisineria.",
+   "key_sha256": "b519bbe8b227b4fe3861ba242fca4bfa261630d0021f148f17346ff16f6b6774",
+   "note": "The book writes \"vallisne'ria\" and calls it the \"Name of a genus of aquatic plants\". The article spells it \"valisineria\". Dropping the stress mark is only plainer writing.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plant genus was itself named for Antonio Vallisneri, an Italian botanist of the 1600s.",
+   "key_sha256": "135453531e840daef78a49836fa5b9d5787d6af9814611e9d4e04ad13db728c9",
+   "note": "The ground says \"named for seventeenth […]\", and \"1600s\" is the same century.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 191 males and 54 females that spent the winter in the west of New York.",
+   "key_sha256": "02938930104ee61f1966970f9335ad5fd1e23f7475dcf8acc9fefcd2f27411dd",
+   "note": "The ground says \"191 males wintering […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds from the northwestern tier of States N. to Alaska, in the Rocky Mts. farther S.”, and the map does not draw it: limits (“from … N. to”) and a range of mountains; no area of the map’s set has the name of that tier of States, and Alaska is filled only for a sentence of Wikipedia’s.",
+   "key_sha256": "882717cdd80bb39f77b758f90ffdf87253c58ff4c6818713ce68a774cb7fdab0",
+   "note": "\"from the northwestern tier of States N. to Alaska\" is a limit and \"Rocky Mts.\" is a range. Alaska's breeding fill rests on the article's \"the interior of Alaska\" as a breeding area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “southward to Guatemala”, and the map does not draw it: a limit (“southward to”): the book says how far south the bird winters; Guatemala is an end of the range, not a place of its own.",
+   "key_sha256": "f6e7b26b8da07e0fa67eefbdffb8a0e112ffa49212d6697ea408cd7aa33076a2",
+   "note": "\"winters in the U. S. and southward to Guatemala\" gives Guatemala only as the southern limit of the wintering range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “formerly abundantly along Atlantic coast S. from the middle districts, especially in the Chesa-peake; rare from the middle districts northward”, and the map does not draw it: a coast, a bay and “the middle districts”: no area of the map’s set has any of these names.",
+   "key_sha256": "35f8f11e0e560e3ae3c523a66696ccb88664b40c2b322e8675c855d94806be93",
+   "note": "\"Atlantic coast\", \"the Chesa-peake\" and \"the middle districts\" are a coast, a bay and a vague region, so none of them is a map area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; a sentence of Wikipedia’s adds Saskatchewan and Alaska as breeding lands. The United Kingdom, where only a few birds from across the Atlantic have been sighted, is not filled.",
+   "key_sha256": "6efe5afecda041cf2ea3f3d205b64c996cb019b6516690561e565def795f0a04",
+   "note": "The map's legend shows the book's fills, plus Saskatchewan and Alaska from \"subarctic river deltas […]\". The UK is left unfilled, which fits \"A small number […]\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Breeding/p1/s6",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "149917d266de39790ff9e8e2e3c6909d448e2a8cbb6300ff70720e591f238c60",
+   "note": "The book says \"North America at large\", which names the area and says the bird is found there, so \"Lives\" holds. Under the rule, the book meaning less than the whole continent (it winters only \"southward to Guatemala\") is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in the U. S.”. The legend’s word rests on: the main part: the book names Alaska by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4460ae875194f12aadaf7f7524e63013c5496ff05083f432bda9743f2cca1122",
+   "note": "\"winters in the U. S.\" names the United States as a wintering place. The book names Alaska separately for breeding, so filling only the main part as \"Winters\" fits its words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nebraska” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Nebraska, Oregon, and Nevada”. The legend’s word rests on: they end the book’s list that begins “breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81e0a2b46004f93315df0c2e724e75832afeeca41b1d3fd8173f3999a11a1c67",
+   "note": "\"breeds ... in Nebraska, Oregon, and Nevada\" says the bird nests in Nebraska, so \"Breeds\" holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Nebraska, Oregon, and Nevada”. The legend’s word rests on: they end the book’s list that begins “breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7eea0948e9f330fa994f7416e5049c4c411d80118462b1eabb5294b872fe0312",
+   "note": "\"breeds ... in Nebraska, Oregon, and Nevada\" says the bird nests in Oregon, so \"Breeds\" holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nevada” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Nebraska, Oregon, and Nevada”. The legend’s word rests on: they end the book’s list that begins “breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "311d0c16b3febc01365dd538355ac9680ad8216ec2a6e8f18a78a45c2c0e4a36",
+   "note": "\"breeds ... in Nebraska, Oregon, and Nevada\" says the bird nests in Nevada, so \"Breeds\" holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “found it breeding in North Dakota”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "33fbe70838885ec0f3f0138d56bf3a5ba204fd9a361322210cb21fa9e4cba59a",
+   "note": "\"I have found it breeding in North Dakota, lat. 49°\" says the bird nests there. The book means only a part of the state, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Saskatchewan” and “Alaska” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Saskatchewan and the interior of Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1f66d65dd3efa118a39b48e39a60ac7be201b66a2492b47ed92147fd712a4640",
+   "note": "\"Other important breeding […]\" names breeding in parts of both lands. The page's clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "473ab4cc2009e7bd9644f47e6af9a183ecb97e27537daf93ab05aa5ccb199e28",
+   "note": "\"lists of special concern\" are not Red List statuses. The sentence states no other IUCN status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The wild celery duck",
+   "key_sha256": "3c3040743c90c1d7e025d5bf1c398185cab42441d75c8078325989db4dd61b5a",
+   "note": "The grounds say the species name […] wild celery, its preferred food, so the title's point is carried. But the vernacular names given are \"Canvas-back. White-back. Bull-neck. 'Can.'\", and the title can be read as a common name the grounds never give.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "H:s",
+    "food1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d4be6cc2c3fea69c34d80db027a1c3de47a9c5f673eebd199ae8cf138327ec50",
+   "note": "The title stands over the length, wingspan and weight figures and over the plumage, head and bill descriptions. These are size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The card prints \"nest: wild\" and the page shows \"wild\" under the label \"On the game card, the nest is:\". The label claims nothing more than what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Males wintering in New York, on average: 1,252 g",
+   "key_sha256": "9857e576473455ccdf20ff60d2ecf072c10a4aef85e808711dca2d0490844750",
+   "note": "The source says \"191 males wintering […]\". The line drops \"western\", but western New York is in New York, so this is an omission, not an addition.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Females wintering in New York, on average: 1,154 g",
+   "key_sha256": "f8cc2f4fe8733aab62ff760bb480d7882e3b51b5cd17ef1f4d809b44ccf37f5e",
+   "note": "The source says \"54 females there […]\", and \"there\" is western New York. The number, unit and \"average\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "head1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its head is wedge-shaped, and the sloping profile sets it apart from other ducks. A 1903 book likens the bill to a goose’s in shape and finds it decidedly longer than the head.",
+   "key_sha256": "a7c104bcd0ce61758a62866cccbba0fa317e43f68913fd5ed935acc4b4522e9a",
+   "note": "The article says \"distinctive wedge-shaped […]\". Coues 1903 says the bill is \"somewhat like a Goose's in shape; decidedly longer than head\", and \"likens\" keeps that hedge of resemblance.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Also important for breeding are Saskatchewan’s subarctic river deltas and Alaska’s interior.",
+   "key_sha256": "89de2c57c5fd5d3e715af2bb58e965631b673a380b17b3803e4e0a6ac9d44cd9",
+   "note": "This restates \"Other important breeding […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book says it formerly wintered in abundance along the Atlantic coast south from the middle districts, especially on the Chesapeake.",
+   "key_sha256": "da483996d7d6236e95b9c53b11503423e04ac78673f2791c02a98b743f46b6d2",
+   "note": "Coues 1903 says \"formerly abundantly along Atlantic coast S. from the middle districts, especially in the Chesa-peake\", under \"winters\". The source type and year match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The birds weighed were 191 males and 54 females, in the west of New York.",
+   "key_sha256": "94c26a9268a1430803288e35d8bacaa35dd218084645837fea2d2e7b15d8779a",
+   "note": "The sentence gives \"191 males\" and \"54 females\" weighed in \"western New York\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Named after wild celery",
+   "key_sha256": "2071a06a94ba600415c03faf253f9f74ea618c65d42c34b7ef5daa4c4e4ebd4b",
+   "note": "Only the species name comes from wild celery (\"The species name […]\"). The common name comes from the canvas-like weave, so \"Named after wild celery\" can be read to claim more than the grounds. The part also covers size (\"largest diving duck […]\"), which the title does not speak to.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "H:s",
+    "food1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "48e2f391baf3e35c1958d09d5f93c025b8140f50acbc77ea853c5c5273295c2c",
+   "note": "Everything under this title is length, wingspan, weight and plumage or head shape, so \"Size and look\" fits it and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The wild celery",
+   "key_sha256": "a268f9b77983f4f364863c539ad7b227bc2ce07f77fee2b8f806326b98b9526d",
+   "note": "Everything under the title is about wild celery: the species name […]', the plant as 'preferred food', and the 1903 book's 'When feeding on wild celery the flesh acquires a peculiarly fine flavor'. The title claims nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "773f6fa718110dd265de9c3d42a220fa36c0df0f3432125af3bd0844471f7f1f",
+   "note": "The lines under it give length, wingspan, weight and the 'averaged 1,252 g' and '1,154 g' figures ('Size'), and the head shape, bill and plumage of drake and hen ('look'). The title claims no more than these grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12",
+    "size1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Aythya valisineria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; a sentence of Wikipedia’s adds Saskatchewan and Alaska as breeding lands. The United Kingdom, where only a few birds that crossed the ocean have been sighted, is not filled.",
+   "key_sha256": "d61cb22d2514818e47ea573863915e3dddf7e7bbe3e28ff3b85202c91b6088d7",
+   "note": "The 1903 date matches the Coues citation (1903, p. 927), and the Wikipedia sentence 'Other important breeding […]' carries the added breeding lands. 'A small number […]' carries 'only a few', and the map does not fill the United Kingdom.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Breeding/p1/s6",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s6"
+   ]
+  }
+ ]
+}

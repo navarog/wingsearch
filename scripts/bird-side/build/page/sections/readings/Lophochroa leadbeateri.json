@@ -1,0 +1,770 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are soft, white and salmon-pink, and its big crest is bright with red and yellow.",
+   "key_sha256": "10a7f2a80f84e1ff58212959d4d5042c171ecdb8b6956f9875276c4977e9656f",
+   "note": "Grounds: \"soft-textured white […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls it the most beautiful and elegant bird of its genus found up to then.",
+   "key_sha256": "aba9f23a183a1b692d701daf513d9c7a4bd36d91c27209b830f0042a9454281f",
+   "note": "Gould 1848: \"the most beautiful and elegant of the genus yet discovered\". \"Found up to then\" keeps the sense of \"yet discovered\", and the source and year match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among cockatoos it is of middle size. Females and males look almost alike, and the males are usually the bigger birds.",
+   "key_sha256": "26d65509a0a6418dc383551f92acc6ee2f6a388c30280d4c69829fa9da732c7c",
+   "note": "Grounds: \"a medium-sized cockatoo\", \"almost identical\" and \"The males are […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has a wider yellow stripe on her crest, and her eye turns red when she is grown.",
+   "key_sha256": "f45a8bf342b4b5d5b7a18c90f497f639fd9dfc56af89a582b9d8d88f73b12781",
+   "note": "Grounds: \"broader yellow stripe […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book describes it as white in general, tinged with rose-colour on the forehead, the front and sides of the neck and the middle of the belly, and rich salmon-colour under the wing.",
+   "key_sha256": "e89dedca4bdeec4b0744db6aa8197642489a41663c7e9baa8dcf41bddd0b0cf2",
+   "note": "Gould 1848: \"General plumage white; forehead, front and sides of the neck... middle of the abdomen... tinged with rose-colour, becoming of a rich salmon-colour under the wing\". Some parts are left out, and nothing is added.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each crest feather, the book says, is crimson at the base, with a yellow spot in the centre and a white tip.",
+   "key_sha256": "df9aa31fdeb6fc1b5f2ed3723a298cd28dcf4352e0d662e5191391091cb81002",
+   "note": "Gould: \"feathers of the occipital crest crimson at the base, with a yellow spot in the centre and white at the tip\". The line matches.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the dry and half-dry inland of Australia.",
+   "key_sha256": "7355398efc0e37f6ca85c92b86480da98c8c6de44975b8e874852b76507de2b2",
+   "note": "Grounds: \"inhabits arid and […]\". Leaving out the exception is an omission, not an added claim.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs wide stretches of woodland. Its favourite trees are the conifers called Callitris, sheoaks and eucalypts.",
+   "key_sha256": "b6ba4bf9fe90759b981a8b7a2b41ffdf915ccd277958ffc4294f2a88e53dd6d0",
+   "note": "Grounds: \"require extensive woodlands […]\". \"Favourite\" fairly renders \"particularly favouring\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says it never comes very near the sea, and much prefers the belts of lofty gum trees and scrub along the rivers of the interior.",
+   "key_sha256": "000834fc33973036cf9a0290a526724898098fcec2a49bb9f9f1522e0a0bac1d",
+   "note": "Gould 1848: \"never approaches very near the sea, but evinces a decided preference for the belts of lofty gums and scrubs clothing the sides of the rivers of the interior\". The line matches.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "grown",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old enough to breed: about 3–4 years",
+   "key_sha256": "378f7196369f08314111f71e5274e731b023613cac6205d23d24e819146b9706",
+   "note": "Grounds: \"reaches sexual maturity […]\". \"About\" keeps the hedge \"around\", and \"old enough to breed\" names sexual maturity.",
+   "rests_on": [
+    "wp:Reproduction_and_lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest on record: 83 years",
+   "key_sha256": "7e13fbf5c0973fead517fd749ddef0a6fb08899d0bd1064b38d1378eb8c16c82",
+   "note": "\"The oldest recorded […].\" The figure, unit and name all match.",
+   "rests_on": [
+    "wp:Reproduction_and_lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs will not nest near one another, and in that they differ from other cockatoos.",
+   "key_sha256": "27b2c66ce81b8ca3f4b7428977541f24c960fd7a4af6a28cffc110dea1c03d38",
+   "note": "\"Unlike other cockatoos […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book found out that it bred every year at Gawler in South Australia.",
+   "key_sha256": "409bfb5cf9e13b0b7aba2b3e67de3146d7e5c6b3c963eb5b8b7f75a6749c130f",
+   "note": "\"as I ascertained, it annually breeds at Gawler in South Australia\", from Gould's 1848 book. \"Found out\" renders \"ascertained\", and the year and kind of source are right.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually goes about in pairs or in small groups, and looks for food on the ground as well as up in trees.",
+   "key_sha256": "77531f3c09d64d2de8edc61aff9756e219c310444886d018122ed6dc47e1643a",
+   "note": "\"usually found in […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its cry is plaintive and yodelling. Apart from this bird, only corellas have such a cry.",
+   "key_sha256": "4e7c346eca265f92801a02cc729bbd209cf0412fcb042b79ec85a8c78225baf1",
+   "note": "\"features found otherwise […]\". This carries both the cry and the \"only corellas\" claim.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book finds its note more plaintive than that of a bird it calls C. galerita, with none of that bird’s harsh grating sound.",
+   "key_sha256": "369a7973190e9bf5421049130ef471bd5ea1320a3fc81644e2179b6a23f322bd",
+   "note": "\"Its note is more plaintive than that of C. galerita, and does not partake of the harsh grating sound peculiar to that species\", in Gould's 1848 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book tells of two that the Earl of Derby owned. They seemed to bear captivity as well as any bird of their genus.",
+   "key_sha256": "3fac92661dec0894725cbac954b7004c0c42c7047c8d39a165f0f953ed0047f5",
+   "note": "\"two examples, now in the possession of the Earl of Derby, appear to bear confinement equally as well as any of their congeners\". \"Congeners\" means birds of the same genus, and \"seemed\" keeps \"appear\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They were less lively than those, the book says, but also much less noisy.",
+   "key_sha256": "4f927bed398eacfce00dec31a143813dda2b90378876fcd4e99a4d12b0ed1821",
+   "note": "\"in their disposition they are not so sprightly and animated, but at the same time they are much less noisy\". The comparison is with the congeners just named.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are each filled whole, though the book names one district of the first and one place in the second. Its “southern portions of the Australian continent” are not drawn as a whole. “About this map” lists the rest.",
+   "key_sha256": "15214c891f8c4df76bed46f6a69a165e0109081febce1667476198549875d224",
+   "note": "The legend fills Western Australia for \"the Toodyay district\" and South Australia for \"at Gawler\", and \"a wide range over the southern portions of the Australian continent\" is under \"Named in the book, not drawn\" with the other places. The grounds do not show the heading \"About this map\" itself, only the list it would hold.",
+   "rests_on": [
+    "habitat3",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives across Australia in the dry inland, but not in the north-east.",
+   "key_sha256": "cd073c2d6268763c0b27f04c9d83b6ff37cff62ba58fb20cc534ab0c32bee311",
+   "note": "\"inhabits arid and […]\". \"Dry inland\" is a plainer wording of this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1848 book, travellers had met it above all on the banks of the rivers Darling and Murray, and it lived in most of the inland districts between New South Wales and Adelaide.",
+   "key_sha256": "d73375970f79484553fcc4852402f066e1555d625a40b71a5fc72b55c3bab5ac",
+   "note": "Gould 1848: Sturt and Mitchell 'met with it… particularly on the banks of the rivers Darling and Murray' and 'most of the interior districts between New South Wales and Adelaide are inhabited by it'.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A law of 1999, the Act for protecting the environment and conserving biodiversity, has it on its list as endangered.",
+   "key_sha256": "4900b49e61b1635d2e8642d1445e003c53f39715f3aa6fcf1531fa90fdbded22",
+   "note": "'listed as endangered […]'. The line's wording of the Act's name is a fair paraphrase.",
+   "rests_on": [
+    "wp:Australia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have changed the dry inland of Australia, and this cockatoo’s numbers have gone down as a result. The galah’s have gone up.",
+   "key_sha256": "d3d4fdbf69db88109da6c2304ac9d4fdabcd70cfc8a19e0395386cf63ad51416",
+   "note": "'In contrast to […]'. This implies that the galah's numbers rose.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because its pairs keep their nests apart, it cannot bear land that is broken up and partly cleared. Its range is shrinking.",
+   "key_sha256": "cdc12643a9b8d0fe92c83db7f3ef5bc452034da2f9a595d4061cde54099926a8",
+   "note": "'pairs will not […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brookfield Zoo opened in 1934, and a pink cockatoo named Cookie lived there from the start. He died in August 2016, aged 83.",
+   "key_sha256": "697002f60cbbb06754096e96a27fb31104a473d6bceb88eaf48bfa3a558d04fa",
+   "note": "'resident of… Brookfield Zoo… from the time […]' and 'Cookie was 83 […]'.",
+   "rests_on": [
+    "wp:Aviculture/p1/s1",
+    "wp:Aviculture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where galahs and pink cockatoos nest in the same part of Victoria’s Mallee region, the two have now and then had young together.",
+   "key_sha256": "c84ed8edb8f3a92bedfbba53044df91577c5256482713c8e55db82fb393e38ec",
+   "note": "'In the Mallee […]'. 'Now and then' keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 2023 the International Ornithologists’ Union had Major Mitchell’s cockatoo as its official name. Major Thomas Mitchell had praised the bird warmly in the books about his expeditions.",
+   "key_sha256": "108d8f1dee134d370ac145d2f116e42ad7ab9068f4c78feb7cd3825a14892709",
+   "note": "'Prior to 2023 […]' and 'described the species […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p4/s1",
+    "wp:Taxonomy_and_naming/p4/s3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Mitchell himself used was red-top cockatoo.",
+   "key_sha256": "bb608e6b03b932e0aaed0b645bf919c2a0ff40b6121d0f8b31b9214b4fa9d812",
+   "note": "'Mitchell himself called […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p4/s4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2023 pink cockatoo became the official name again, as it had been on a checklist of 1926.",
+   "key_sha256": "5812ede428d81bd1a82c2a3555078ba19412832023dddd52a4e4d16857252286",
+   "note": "'\"Pink cockatoo\" was […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p4/s2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "BirdLife Australia gave up the old name for two reasons: Mitchell had a part in a massacre of Aboriginal people, and there is a general move towards species names that take in more cultures.",
+   "key_sha256": "ddb43b7f01e54d569f7436f00256b5574b52b7846c4bba08517277065dd2a4c1",
+   "note": "'renamed… back to \"pink […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p5/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name honours Benjamin Leadbeater, a naturalist and taxidermist, who had supplied the specimen that later became the type of the species.",
+   "key_sha256": "4d9951309441f7d1447694d4802d5ad37e206590c47cf310b298626075688cb9",
+   "note": "The ground says 'commemorates the London […]'. The line drops 'London' and 'Vigors' but adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Edward Lear in 1832 and John Gould in 1848 both called it Leadbeater’s cockatoo.",
+   "key_sha256": "81a9df17c19f5e227ee671e5aefc695f83194edb54d84cd03e49a35ed8b12b6c",
+   "note": "The ground says 'John Gould had […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p4/s5"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gould’s book of 1848 notes that colonists of Swan River knew it as the Pink Cockatoo. Gould also wrote down a name that indigenous people used: Jak-kul-yak-kul.",
+   "key_sha256": "5ac7e1e7e73361894b12ccc5314f61dbdca6965e9fa0ca16e37df23b3b5e53e2",
+   "note": "Gould 1848 prints 'Pink Cockatoo, Colonists of Swan River'. The Wikipedia sentence says Gould 'recorded an indigenous […]'. The book is rightly named as Gould's of 1848.",
+   "rests_on": [
+    "habitat2",
+    "wp:Taxonomy_and_naming/p4/s6"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been called wee juggler, joggle-joggle, chock-a-lock, chockalott and desert cockatoo. Wee juggler is an English shaping of wijugla, a Wiradjuri word.",
+   "key_sha256": "7d22d5f83ad8e8726d67b1de074dacf34a22cdfeab64070d494243dc7e766748",
+   "note": "The ground lists 'desert cockatoo, and […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p4/s7"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Pink cockatoo”, the revision of 6 October 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q644135, as it stood on 18 November 2026: no mass among the statements read. Gould, 1848, vol. 5, the passages of the bird’s account: none.",
+   "key_sha256": "6e771405d45e839776eda219adf0355ad3cc514190846ac6e4ce210dc2228770",
+   "note": "No sentence, box row or caption of the article gives a weight. Wikidata has no P2067 (mass) statement, and the Gould passages give none."
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Pink cockatoo”, the revision of 6 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q644135, as it stood on 18 November 2026: no wingspan among the statements read. Gould, 1848, vol. 5, the passages of the bird’s account: none.",
+   "key_sha256": "8e7641e4acb1c0b675c97d28b383b9a7eba1c21eb510c9d9f407cf085a8a676e",
+   "note": "Neither the article, the Wikidata item (no P2050) nor the Gould passages give a wingspan."
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Pink cockatoo”, the revision of 6 October 2026: no sentence, list, table, caption or box speaks of eggs. Gould, 1848, vol. 5, the passages of the bird’s account: nothing on eggs. Wikidata, item Q644135, as it stood on 18 November 2026: one “litter size”, 3.2, which is no whole number: by its look a mean, and the item does not say so, so this page does not show it as a count.",
+   "key_sha256": "95ad7851175aa75598b021891332940d32211056b16c449af19f373047581a90",
+   "note": "The article nowhere speaks of eggs, and Gould says only 'annually breeds at Gawler'. Wikidata gives 'litter size: 3.2' with no mark that it is a mean, as the line says."
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a wide range over the southern portions of the Australian continent”, and the map does not draw it: this map fills a land in its parts where the book names parts of it: of this continent the same passage names Western Australia and South Australia, and those two states are filled.",
+   "key_sha256": "1a24afa458978c38570fdcf6a0d3b71a9b4f311a590b44609ae2c95730504fa7",
+   "note": "The same passage names 'the Toodyay district of Western Australia' and 'breeds at Gawler in South Australia', so those two states are the parts the book names. The 'wide range over the southern portions' is not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the banks of the rivers Darling and Murray”, and the map does not draw it: the banks of two rivers, not a land; no area of the map’s set has either name.",
+   "key_sha256": "b7878b8789134817e35b56e68f617260322d7764e0164878a331996d24a7d3a9",
+   "note": "'on the banks of the rivers Darling and Murray' names rivers only, not a land.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “most of the interior districts between New South Wales and Adelaide”, and the map does not draw it: districts told only by the two places they lie between: the two are the ends of a stretch, not places the book gives the bird, and Adelaide is no area of the map’s set.",
+   "key_sha256": "e68ced08db3672fad529cd4eca58107602b5bdaa82c363e81edb289604c70042",
+   "note": "'most of the interior districts between New South Wales and Adelaide' gives New South Wales and Adelaide only as the ends of a stretch. Adelaide is a city, not an area of the set.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “either from the north or north-west coasts”, and the map does not draw it: the book says that no specimen had yet come from these coasts; and a coast told by a direction is no area of the map’s set.",
+   "key_sha256": "70ec35c2d3b5dc5daff1215c3c9be7a2dc4cfba9d0e0b3a3d0633780cd575417",
+   "note": "The book says \"as yet no specimen has been received either from the north or north-west coasts\". That is an absence named only by a direction, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Colonists of Swan River”, and the map does not draw it: the line gives a name the bird had among those colonists, not a place where it lives; and no area of the map’s set has that name.",
+   "key_sha256": "57f40b1474d91d66ee5bb29073f59a4606a6d5fdab219674be479bc91fdca5b2",
+   "note": "\"Pink Cockatoo, Colonists of Swan River\" gives the name used by those colonists, not a place where the bird lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two states are filled from a book of 1848, and Victoria for a sentence of Wikipedia’s on its Mallee region. Of Australia only these three states are filled, though the first line below gives the bird the dry inland across Australia but for the north-east. New South Wales, Adelaide and the two rivers, all named in the second line, are not drawn.",
+   "key_sha256": "03a032b61d01cb2538650c5df6951169581d3111b6d31de1566c06d648c233cf",
+   "note": "The map fills Western Australia and South Australia from the 1848 book and Victoria from the Mallee sentence. The lines cited do say \"across Australia, with […]\" and name New South Wales, Adelaide and the Darling and Murray. These names stand under \"Named in the book, not drawn\". Adelaide itself lies within South Australia, which is filled for Gawler, but the phrase naming it was not what filled it.",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat3",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it annually visits the Toodyay district of Western Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c1b6557773424211f6810958691b931ff793ce60362daa56dc18c7a9304e285d",
+   "note": "\"It annually visits the Toodyay district of Western Australia\" names the state and says the bird is found there. Toodyay is only a part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it annually breeds at Gawler in South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7fd76c4e6fd6654b583de559f4b3db91ab705753e007e657302b61a583ef572b",
+   "note": "\"It annually breeds at Gawler in South Australia\" names the state and says the bird nests there. Gawler is only a part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bdaaf8b89bb588ed1e86c3bdaaad7942f91c4c6bd7660abdde32b70b968f431f",
+   "note": "\"In the Mallee […]\" states that the bird nests in a part of Victoria. By the page's rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Major Thomas Mitchell’s words, as Wikipedia gives them",
+   "key_sha256": "120e0f4dbbf5e421b3d0afd5eced1af3415d2c83c2479bcd35a43747fe6bd8a3",
+   "note": "The block is the quotation that Wikipedia attributes to Major Thomas Mitchell […]...'\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pink wings, bright crest",
+   "key_sha256": "3876cfb0bced3ac0f8711048fac8e966a904cef66b24bcec34d07c43efdf6630",
+   "note": "Mitchell's \"pink-coloured wings\" and Wikipedia's \"large, bright red […]\" carry the title.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "913fd208577a70af558705074771f1f3a156c09823f830a7f61c576a1bbeff93",
+   "note": "What stands under the title is about size (\"medium-sized\", \"males are usually bigger\") and plumage. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting and life span",
+   "key_sha256": "805ae08c4a4f42da8a270fd2d5a0b0933c2c3461e0b6397b59a07b5e28ebc8dc",
+   "note": "The grounds cover nesting ('will not nest […]', 'annually breeds at Gawler', 'nest: cavity') and life span ('sexual maturity around […]', 'oldest recorded… died at 83 […]'). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Reproduction_and_lifespan/p1/s1",
+    "wp:Reproduction_and_lifespan/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat3",
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a39312bdad98992709b3d7328bdec58269869d725d085a26c18ac5c56572ee6f",
+   "note": "The grounds cover behaviour ('usually found in […]', its disposition 'not so sprightly… much less noisy' in captivity) and voice ('plaintive yodeling cry', 'note is more plaintive'). The title fits what stands under it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Taxonomy_and_naming/p2/s5",
+    "voice1",
+    "habits1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Two states are filled from a book of 1848, and Victoria for a sentence of Wikipedia’s on its Mallee region. Of Australia only these three states are filled, though the first line below gives the bird the dry inland across Australia but for the north-east. New South Wales, Adelaide and the two rivers, all named in the second line, are not drawn; nor is Swan River, named under Its names only for a name the bird had there.",
+   "key_sha256": "bbe90263e19e441acebdaef12a737860f874061c2fc9ab6f08e1d7cca5b3eb26",
+   "note": "The map fills Western Australia (Lives) and South Australia (Breeds) from Gould 1848, and Victoria (Breeds) from the Mallee sentence. Its 'not drawn' list holds the Darling and Murray, 'between New South Wales and Adelaide' and 'Colonists of Swan River', and the page lines given name these as the note says. The grounds do not show the heading 'Its names', but the Swan River line is indeed about a name ('knew it as the Pink Cockatoo').",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat3",
+    "habitat4",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "habitat2",
+    "wp:Taxonomy_and_naming/p4/s6"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern portions and had no specimen from the north or north-west coasts. Western Australia and South Australia are filled whole as well: the first for its Toodyay district, the second for Gawler, where the book has the bird breed. The two rivers it names, and the districts told only by the two places they lie between, have no fill of their own.",
+   "key_sha256": "32422ce871c161fe98635c00d050b1ffb88450c63d942ab0ea01c92508e18834",
+   "note": "The map's words fill Australia (main part) and Western Australia under Lives and South Australia under Breeds, matching \"southern portions of the Australian continent\", \"visits the Toodyay district of Western Australia\" and \"breeds at Gawler in South Australia\". The rivers Darling and Murray and \"the interior districts between New South Wales and Adelaide\" stand under \"Named in the book, not drawn\", and \"no specimen has been received either from the north or north-west coasts\" is rendered fairly.",
+   "rests_on": [
+    "habitat3",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The mainland of Australia and two of its states are filled from a book of 1848, and Victoria for a sentence of Wikipedia’s on its Mallee region. The mainland is filled whole, though the first line below gives the bird the dry inland across Australia but for the north-east. New South Wales, named in the second line, lies inside that fill and has none of its own. Adelaide and the two rivers of that line are not drawn, for they are no lands of the map’s set; nor is Swan River, named under Its names only for a name the bird had there.",
+   "key_sha256": "96e175065be09d4a9dfbaf050da753110b43f08a536bfcde469ccc5a4fd7c114",
+   "note": "WA and SA are filled from Gould 1848, and Victoria from the Mallee sentence (\"nesting in the […] page line says \"arid and semiarid […]\", and Adelaide, the Darling and Murray and \"Colonists of Swan River\" stand under \"not drawn\". The grounds do not show the order of the lines below the map, so \"first\" and \"second\" line could not be checked.",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "habitat3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat4",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "habitat2",
+    "wp:Taxonomy_and_naming/p4/s6"
+   ]
+  },
+  {
+   "bird": "Lophochroa leadbeateri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a wide range over the southern portions of the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c104e4c4a5dda131aedef19d980727a2a68d45f7e5f39d62913000519e8dd6f",
+   "note": "\"enjoys a wide range over the southern portions of the Australian continent\" names the continent and says the bird is found there, which carries Lives. The book means only the southern part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  }
+ ]
+}

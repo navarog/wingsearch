@@ -1,0 +1,26 @@
+{
+ "bird": "Eurypyga helias",
+ "files": {
+  "sections/wikipedia/Sunbittern.html": {
+   "url": "https://en.wikipedia.org/wiki/Sunbittern",
+   "fetched": "2026-12-08T00:13:41Z",
+   "bytes": 177397,
+   "sha256": "b82fc92a979beee879611b91284567b39092110e06af7fb1d10329e669f75fa9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q601107.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q601107.json",
+   "fetched": "2026-12-05T05:36:29Z",
+   "bytes": 133762,
+   "sha256": "9616aa0d3f61aeb7cc719743a8254aa2f0e1474ba2940fdbf33b4ced86804597",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q601107.html": {
+   "url": "https://www.wikidata.org/wiki/Q601107",
+   "fetched": "2026-12-08T00:13:52Z",
+   "bytes": 489894,
+   "sha256": "eb6c4c7680786152e05a19666449697ad92f89877122da68ffee56101805596b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

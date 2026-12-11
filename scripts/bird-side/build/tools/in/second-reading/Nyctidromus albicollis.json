@@ -1,0 +1,28 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads: N. albicol(stress mark)lis merrilli. (Lat. albus, white; collum, neck. To Dr. J. C. Merrill, U. S. A.) MERRILL'S PARAUQUE. The stress mark is a slanted tick (prime) in the print; the words give it as a straight apostrophe, same place. The apostrophe in MERRILL'S is a curly typographic apostrophe in print, as in the words. English name in small capitals with large initials, compared as type style.",
+   "words": "N. albicol'lis merrilli. (Lat. albus, white; collum, neck. To Dr. J. C. Merrill, U. S. A.) Merrill’s Parauque."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures agree; a wide space stands before the semicolon after 'tarsus 1.00' (space width, not counted).",
+   "words": "Length 13.00; extent 25.00; wing and tail, each, 7.50; tail graduated 1.00; tarsus 1.00; middle toe and claw 1.25."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "N. E. Mexico into Texas, where common in the valley of the Lower Rio Grande."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'1.25 x 0.92' and '0.25' with baseline points and a true multiplication cross; 'creamy-buff' and 'salmon-color' hyphenated in print.",
+   "words": "Eggs 2, laid on the ground in woods or thickets; 1.25 × 0.92, creamy-buff or salmon-color, splashed and spotted with pinkish, brown, and lilac; the markings generally profuse and evenly distributed, but sometimes mainly confined to the larger end, or quite faint over the whole surface; size also varying about 0.25 in length."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "They are found in Texas from the middle of April through June."
+  }
+ }
+}

@@ -1,0 +1,719 @@
+{
+ "bird": "Grallina cyanoleuca",
+ "slug": "magpie-lark",
+ "name": "Magpie-Lark",
+ "sources": {
+  "wikipedia": "Magpie-lark",
+  "wikidata": "Q1190650"
+ },
+ "why": [
+  "The article gives a whole section, nine sentences, to the duet: a pair takes turns so closely that people can hardly tell two singers from one, and experiments show what the duet is for. That is the thing a reader repeats, so it is the lead, and two of the three fun facts come from the same section. The mud nest, from which the bird has its name mudlark, has Nesting, with the 1848 book’s likeness of an earthenware vessel. The packet names no figure of the book, so the page has no picture.",
+  "Where the article gives numbers they stand as figures: the length, the clutch, the weeks to fledging, and the weights of male and female on one ruler, with Wikidata’s lighter weight as a third row. The 1848 book is used where its writer saw or measured things himself: the nest, the flight, the note, the marks of the female. The map is filled from the book’s New South Wales and from one sentence of the article; the first build ran to 1,443 words on the face, so many facts stand under candidates."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A duet that sounds like one bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "When a pair sings its duet, people find it hard to hear that there are two birds and not one. Each gives roughly a note a second, half a second after its partner.",
+      "on": [
+       "wp:Duet_singing/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Some 200 kinds of bird worldwide are known to sing duets. This bird’s duet is teamwork: the pair sings together to guard its territory.",
+      "on": [
+       "wp:Duet_singing/p1/s1",
+       "wp:Duet_singing/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length it reaches, full-grown",
+       "stat": {
+        "id": "len",
+        "fig": "25–30",
+        "unit": "cm",
+        "as": "reaching 25 to 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "63.9–118",
+         "unit": "g",
+         "as": "63.9 to 118 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "70–94.5",
+         "unit": "g",
+         "as": "70 to 94.5 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown bird, on Wikidata",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Wikidata’s figure lies below both of Wikipedia’s spans."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Both sexes are black and white, in different patterns. A white throat marks the female; the male’s throat is black, and he has a white “eyebrow”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1848 book tells the female by her white forehead and throat. Its writer settled it many times by dissection, against some naturalists who took the sexes for two species.",
+      "on": [
+       "size21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can live in many kinds of country: all it needs is soft, bare ground to feed on, mud and a tree for its nest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "All round Australia it is a well-known sight: on telephone wires, or patrolling bare ground, foreshores or swamps above all.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly animals: small creatures of every sort.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The writer of an 1848 book believed it fed on insects alone: particularly water grubs, grasshoppers and beetles generally.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "between three and five eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "generally four, but sometimes are only two in number",
+         "to": "generally four, but sometimes are only two in number"
+        }
+       }
+      },
+      {
+       "kicker": "From hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "about three weeks",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is round, about 150 mm across, with upright sides: grass and other plant stuff plastered thick with mud, lined with fur, feathers and grass.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1848 book has the nest “from five to six inches in breadth and three in depth”; its mud, once hard, has precisely the look of “a massive clay-coloured earthenware vessel”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The usual place for it is a flat branch close to water, or a telephone pole’s horizontal beam.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the eggs, which take up to eighteen days to hatch.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It guards its territory fiercely and without fear, even against larger birds such as the wedge-tailed eagle, kookaburras, ravens and magpies.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It is also known to go for people in defence of its nesting area.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "As a rule a pair stays together for life, though partings are not unknown, and defends one territory together.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1848 book calls its flight very peculiar: a heavy flapping like the Common Pewit’s, but noiseless and generally in a straight line.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Its natural note, the same book says, is “a peculiarly shrill whining whistle often repeated”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "came under my observation in New South Wales",
+       "to": "came under my observation in New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat3",
+       "from": "Swan River, and Port Essington",
+       "to": "Swan River, and Port Essington"
+      },
+      "why": "by their names a river and a port, not lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "Future research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia",
+       "to": "Future research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia"
+      },
+      "why": "what the writer expects future research to establish, not where he says the bird is found"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole, though the book’s writer never saw the bird very near the coast there. Swan River and Port Essington are not drawn. Nor is most of Australia, where the book only expects the bird.",
+    "on": [
+     "range2",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "southern New Guinea"
+     }
+    },
+    {
+     "area": "TLS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Timor"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1848; the south of New Guinea, as Papua New Guinea’s main part and Papua, and Timor, as East Timor, for a sentence of Wikipedia’s. Australia is not filled as a whole: the book’s one state stands, and the sentences name no other state as a place of the bird. Tasmania, which lacks the bird, and Western Australia, named only for some inland desert that lacks it, are not filled. Swan River and Port Essington are not drawn: a river and a port by name. Europe is not filled: the book names it for another bird.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng1b",
+     "beh4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all over Australia, with two gaps: Tasmania, and part of the inland desert of Western Australia’s far north-west.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is also on Timor and in the south of New Guinea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is common and very widespread, seems to have taken well to people, and has gained from farming.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is known to attack windows, mirrors and other shiny things: it mistakes its own reflection for an intruder.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When nesting, these birds also sing sham duets: one bird alone copies its missing partner’s part, so other birds still believe that two are there.",
+      "on": [
+       "wp:Duet_singing/p4/s4",
+       "wp:Duet_singing/p4/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "They know just who their neighbours are. When an experimenter plays a neighbouring pair’s recorded calls from the “wrong” place, the reaction is powerful.",
+      "on": [
+       "wp:Duet_singing/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Cyanoleuca joins Ancient Greek words for “dark blue” and “white”, though the bird is black and white. Still, its black back can show a bluish sheen.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Mudlark and pugwall are names taken from its nest (“pug” means clay); peewee and peewit come from its call.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1848 book heads its account “Grallina australis” and “Pied Grallina”, and gives “Magpie Lark” as the colonists’ name in New South Wales.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A duet from other birds draws a stronger answer in song than one rival’s call does, and strangers draw a stronger one still than familiar birds from the territory next door.",
+   "on": [
+    "wp:Duet_singing/p4/s2"
+   ],
+   "why": "left out for length; the third fun fact tells of the neighbours"
+  },
+  {
+   "say": "A young bird of either sex shows the female’s white throat with the male’s black stripe through the eye, and its belly is white.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is about as big as the common blackbird of Europe.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the length stands as a figure; a bird of another continent says little to a child who does not know it"
+  },
+  {
+   "say": "The birds that the writer of the 1848 book watched in New South Wales were never very near the coast; they kept to the rich flats and the sides of creeks and rivulets of the interior.",
+   "on": [
+    "range2"
+   ],
+   "why": "the line under the legend says that those birds kept away from the coast; left out for length"
+  },
+  {
+   "say": "The 1848 book has it constantly visiting the settlers’ verandahs and house-tops, running along the roofs like the Pied Wagtail of the writer’s own island, and holds that its grace and tame ways must ever win it the settlers’ friendship and protection.",
+   "on": [
+    "habits1"
+   ],
+   "why": "left out for length; the article’s line on how well it gets on with people stands under Conservation"
+  },
+  {
+   "say": "Loose flocks of dozens of birds have been seen perched on look-out points; the birds also perch by houses and upon fences, and their shrill cries can vex people in the suburbs.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ],
+   "why": "left out for length; the paragraph does not make clear which behaviour its later sentences mean"
+  },
+  {
+   "say": "Clearing dense forest in fertile country and bringing artesian water to dry country were a boon to birds that feed where the grass is short or the ground bare, though a disaster for other kinds.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "left out for length; Conservation says in one line that farming helped the bird"
+  },
+  {
+   "say": "Its attacks on people are less fierce than a magpie’s or a masked lapwing’s, yet they can still startle or slightly hurt someone.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Quite commonly only some chicks live: the nest can be too small for all, and a chick may now and then shove a nest-mate over the edge.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "Nesting has its four tiles; a sad fact told with several hedges in one long sentence"
+  },
+  {
+   "say": "In the fertile south it usually breeds between August and February, in drier parts whenever rain has fallen, and more than one brood is common in good times; the 1848 book says it breeds in October and November.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "range3"
+   ],
+   "why": "left out for length; the two sources’ months stand under doubts"
+  },
+  {
+   "say": "The 1848 book gives the eggs’ medium length as one inch and three lines, and their breadth as nine lines.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure in inches and lines that a child cannot picture; left out for length"
+  },
+  {
+   "say": "The 1848 book has the nest generally on some bare horizontal branch, often the one most exposed to view, as if to attract notice; sometimes overhanging water and at others in the open forest.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; the earthenware vessel is shown"
+  },
+  {
+   "say": "People brought it to Lord Howe Island in 1924; the island lies in the Tasman Sea, 600 km to Australia’s east, and the bird is now widespread there.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "left out for length: the line, and one more land for the line under the map, which cannot be filled (the bird was brought there)"
+  },
+  {
+   "say": "One stray bird has been recorded in New Zealand.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "a single vagrant; left out for length"
+  },
+  {
+   "say": "The writer of the 1848 book had specimens from New South Wales, Swan River and Port Essington, all so alike that he could find no second species among them, and thought that future research would in all probability show the bird spread over the greater portion of Australia.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "the legend, the line under it and the box of the map already give the book’s places and its expectation; said once more it only made Range longer"
+  },
+  {
+   "say": "John Latham, an English ornithologist, named it Corvus cyanoleucus in 1801 and, in the same work, once more Gracula picata; his common names for it were pied grackle and blue and white crow. In 1843 Strickland proposed to use the second name.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "left out for length; Its names has four tiles"
+  },
+  {
+   "say": "Some authorities once classed it with the bee-eaters, in Merops.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "For a long time it was held to be a mud-nest builder; now it is placed among the monarch flycatchers, where it and its close relative the torrent lark form a line of descent that parted early from the other monarchs.",
+   "on": [
+    "wp:lead/p1/s4",
+    "wp:Taxonomy_and_systematics/p6/s1",
+    "wp:Taxonomy_and_systematics/p6/s2"
+   ],
+   "why": "left out for length, after the first round made the lines of the map longer; Its names keeps the three tiles that tell of names"
+  },
+  {
+   "say": "It has names in Aboriginal languages: barriindjiin among the Gamilaraay and Yuwaalaraay, birrarik in Dharug, and several in Noongar that echo its call.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6",
+    "wp:Taxonomy_and_systematics/p2/s7"
+   ],
+   "why": "left out for length; the lines would name more regions that the map does not fill"
+  },
+  {
+   "say": "It is also called wee magpie and, in South Australia, Murray magpie; in 1977 the RAOU made Australian magpie-lark its official name.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ],
+   "why": "left out for length; the names that tell of the nest and the call are shown"
+  },
+  {
+   "say": "The 1848 book gives “Little Magpie” as the name among the colonists of Swan River.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "left out for length; the name of New South Wales is the one that became the bird’s own"
+  },
+  {
+   "say": "The 1848 book describes the male: black with a deep bluish tinge on head, throat, chest and back and a green tinge on primaries and tail, the bill yellowish white, the eyes straw-yellow, the feet black.",
+   "on": [
+    "size3"
+   ],
+   "why": "left out for length; the bluish tinge would have stood beside the meaning of the name"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same as the book’s usual four and inside the article’s span; two sources already stand under the figure"
+  },
+  {
+   "say": "Wikidata gives a weight of 6.4 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it, and Wikidata’s weight of a grown bird is already at odds with the article’s"
+  },
+  {
+   "say": "Wikidata has the bird as active by day (“diurnality”).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "no other source in hand speaks of it, and the word says little to a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Magpie-lark”, the revision of 26 November 2026: no sentence, list, table, caption or box gives one. Gould, The Birds of Australia, vol. 2, 1848: none in the heading and the thirteen passages held. Wikidata, item Q1190650, as it stood on 27 October 2026: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, the book: New South Wales is filled for the birds the writer saw there (range2); his specimens from New South Wales (habitat3) say the same land. Swan River and Port Essington (habitat3) are not drawn, as on the landed pages of the same writer’s books: the reason given is what the words themselves carry (a river and a port by their names), since the passages held do not say what the two places are. The book’s Australia is a hedge (what future research will in all probability establish) and is not filled; it stands under not_drawn. The two lines of colonists’ names (range1, habitat1) are names, not places.",
+  "The map, the article: Australia as a whole is not filled, because that fill would lie over the whole of the book’s New South Wales and the generator refuses it; no other id was tried. A reader doubted that reason in the line under the map (the grounds do not show the generator’s rule), so the line now says what the grounds carry: the book’s one state stands, and no sentence names another state as a place of the bird. Western Australia is named only for the desert the bird is missing from, and for a language’s names for the bird; South Australia and northern New South Wales only for names used there. Tasmania, which the bird is missing from, is left plain (a “not here” is allowed only over a book’s fill).",
+  "The map, New Guinea: the article names only the south of the island. It is filled by the clause “part” as Papua New Guinea’s main part and Papua. Papua Barat, the third area of the set on the island, was filled too in the first round; the reader doubted that the south carries it, and it was taken out. The line under the map says which areas stand for the south.",
+  "The map, Timor: an island that two lands share. East Timor is filled, the one area of the set that lies on the island alone; the Indonesian province that holds the island’s west also holds Flores, Sumba and other islands, which no sentence names, and is left plain. The line under the map says Timor is drawn as East Timor. The reader read the fill true in the first round.",
+  "Lord Howe Island (introduced in 1924) and New Zealand (one vagrant) are named by the article and by no line of the page; both stand under candidates. Europe is named by the book only for the Pewit, whose flight this bird’s is likened to; the line under the map says so.",
+  "Weights: by the article males weigh 63.9 to 118 g, females 70 to 94.5 g; Wikidata gives 47.5 g as an adult weight, from a paper on body sizes, which lies below both spans. All three stand on one ruler, and the line under it says that Wikidata’s lies below.",
+  "The clutch: the article has three to five eggs; the 1848 book generally four and sometimes only two; Wikidata 4. The article’s span is the figure, the book’s words stand under it, Wikidata’s is a candidate.",
+  "Days on the eggs: the article writes the number as a word above twelve, which the generator does not read as a figure, so it stands in a line (up to eighteen days). Wikidata’s 18 days names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown.",
+  "The nest’s size: about 150 mm across in the article; five to six inches broad and three deep in the 1848 book, shown in the book’s own words and units.",
+  "Breeding months: the article has the birds of the fertile south breeding usually between August and February, and those of drier parts after rain; the 1848 book gives October and November. Neither is on the face (a candidate, for length).",
+  "Food: the article calls it mainly a meat-eater that takes small creatures of all sorts; the 1848 book’s writer believed it ate insects only; the game card prints invertebrates and seeds, which no source in hand supports and the page does not show.",
+  "The wingspan: no source in hand gives one. The game card prints 57 cm; only the card’s nest is shown on a page.",
+  "Names: the 1848 book heads the account Grallina australis, an older name for the card’s Grallina cyanoleuca; the article says that in 1848 Gould’s name for the bird was pied grallina and that he noted the settlers’ name, which agrees with the book.",
+  "One place of the article (the first of Behaviour and ecology) holds two sentences run together; Habitat, Food and Conservation each rest a line on it.",
+  "S3: no sentence of the article speaks of a Red List status, a listing or a threat; status_read is empty and the status tile has no second line.",
+  "Food picture: “insects” under the flying beetle is a pair read before, as a stand-in, and is named under the picture. The book’s grasshoppers would have been a new pair for the cricket’s picture; it is said in the line instead."
+ ]
+}

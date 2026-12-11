@@ -1,0 +1,815 @@
+{
+ "bird": "Jabiru mycteria",
+ "slug": "jabiru",
+ "name": "Jabiru",
+ "sources": {
+  "wikipedia": "Jabiru",
+  "wikidata": "Q17970"
+ },
+ "why": [
+  "The lead is the bird’s height: the article has no flying bird of Central or South America standing taller, and the book of 1888–89 calls it the largest of the American storks, five feet high. The book’s leaves hold no figure of the bird, so the lead carries a ruler instead: a male’s height against the spread wings.",
+  "Where the article gives numbers they are drawn: what males and females weigh, and a nest’s width against its depth. The book’s account is short, and every kept passage but the bare list of measures is used. The map has the book’s Texas and Argentina, and Brazil and Paraguay from a sentence of the article; the book’s two regions with a limit are not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "South America’s tallest flier",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The jabiru is a stork. Of all the birds in Central America and South America that can fly, it is the tallest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Food_and_feeding_habits/p1/s9"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It often stands nearly as high as the greater rhea, which cannot fly and so is much heavier.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "As tall as a male may stand",
+        "stat": {
+         "id": "height",
+         "fig": "1.53",
+         "unit": "m",
+         "as": "1.53 m",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "2.3–2.8",
+         "unit": "m",
+         "as": "2.3–2.8 m",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1888–89 calls it the largest of the American storks: five feet high, with wings that spread nearly eight feet.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "120–140",
+        "unit": "cm",
+        "as": "120–140 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Its beak",
+       "stat": {
+        "id": "beak",
+        "fig": "25–35",
+        "unit": "cm",
+        "as": "25–35 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy it can be",
+       "stat": {
+        "id": "weight",
+        "fig": "4.3–9",
+        "unit": "kg",
+        "as": "4.3–9 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female, on average",
+        "stat": {
+         "id": "wt-f",
+         "fig": "5.22",
+         "unit": "kg",
+         "as": "5.22 kg",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "A male, on average",
+        "other": true,
+        "stat": {
+         "id": "wt-m",
+         "fig": "6.89",
+         "unit": "kg",
+         "as": "6.89 kg",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "Male and female look alike, though males are the larger sex, by about 25%. That may be the biggest gap between the sexes of any stork.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of its feathers are white. The head and the top part of the neck are black and bare, with a red patch at the base that is bare too and can stretch.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "A book of 1888–89 adds two scarlet bands of glossy, very loose skin that run from the black part down to the chest, growing narrower.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding_habits/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding_habits/p1/s1",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding_habits/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s. Fish and snails, named beside them, have no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "By rivers and ponds, where it lives, it eats huge amounts of fish, frogs and snakes, and of snails, insects and other animals without a backbone.",
+      "on": [
+       "wp:Food_and_feeding_habits/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Dead fish and fresh carrion are eaten too, for instance fish that died in a dry spell. This helps keep waters that are cut off in good condition.",
+      "on": [
+       "wp:Food_and_feeding_habits/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Jabirus feed in flocks. Usually they wade through shallow water to look for food, and they find prey more by touch than by sight.",
+      "on": [
+       "wp:Food_and_feeding_habits/p1/s3",
+       "wp:Food_and_feeding_habits/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The open bill is held at an angle of 45 degrees to the water. When it touches prey, the stork shuts the bill, lifts it out and tips its head back to swallow.",
+      "on": [
+       "wp:Food_and_feeding_habits/p1/s5",
+       "wp:Food_and_feeding_habits/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five white eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Jabirus are solitary nesters. Both parents build the nest, a massive platform of sticks, on a tall tree. In the Southern Hemisphere they build around August–September.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A nest is used again in later seasons and made bigger each time.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How wide a nest can be",
+        "stat": {
+         "id": "nestw",
+         "fig": "1",
+         "unit": "m",
+         "as": "up to 1 m",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "How deep a nest can be, at most",
+        "other": true,
+        "stat": {
+         "id": "nestd",
+         "fig": "1.8",
+         "unit": "m",
+         "as": "1.8 m",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Often a nest is deeper than it is wide."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, and the parents take turns sitting on them.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs-book",
+      "say": "A book of 1888–89 says it nests on high trees and is said to lay “blue-green” eggs.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These storks are often seen as pairs outside the breeding season, unlike many other storks. This suggests that a pair stays together for life.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The young fledge at around 110 days old, and often stay around 3 more months in their parents’ care. All this takes so long that pairs find it hard to breed two years running.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On the ground a jabiru can seem ungainly, but it flies with power and grace.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Texas",
+       "to": "Texas"
+      }
+     },
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "in Misiones",
+       "to": "northern frontiers of the Republic"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "“The Republic” is the Argentine Republic of the book’s title.",
+       "on": [
+        "range2"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Central and South America to La Plata",
+       "to": "Central and South America to La Plata"
+      },
+      "why": "two regions told with a limit (“to La Plata”): the words do not cover the whole of South America, and of Central America the book names no single land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "rarely found near Buenos Ayres",
+       "to": "rarely found near Buenos Ayres"
+      },
+      "why": "the neighbourhood of one place (“near”), not a land; the map marks no such place by itself"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole for the book’s line, and Argentina whole for districts that its account names. The rest of the line, “Central and South America to La Plata”, gives regions with a limit and is not drawn.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Paraguayan Chaco"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Texas is filled from a book of 1888–89, though the lines below have only strays there, and Argentina whole for the districts the book names. Brazil and Paraguay are filled for a sentence of Wikipedia’s, each whole for a part of it (the Pantanal region, the east of the Chaco). The map shows less than the page says: the book’s “Central and South America to La Plata” gives regions with a limit, so of them only these lands are filled. Also not filled: Belize (the sentence that names it tells of the bird’s protection, not of where it lives) and the rest of the United States (strays; Louisiana, Mississippi and Oklahoma are reports). The book’s “near Buenos Ayres”, where it has the bird but rarely, is not marked by itself.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd3",
+     "mapw4",
+     "mapw5",
+     "lead1",
+     "rng1",
+     "rng2",
+     "rngr",
+     "rngb",
+     "con2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is commonest in two places: the east of Paraguay’s Chaco and the Pantanal region in Brazil.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Sometimes a jabiru strays into the United States. That is usually in Texas, but reports also name Louisiana, Mississippi and Oklahoma.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngr",
+      "say": "A book of 1888–89 gives the range as “Texas and Central and South America to La Plata”.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rngb",
+      "say": "A book of 1888–89 says it is but rarely found near “Buenos Ayres” and occurs more often in “Misiones” and in other districts on the northern frontiers of “the Republic”.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least concern too, by the IUCN. That is an improvement on 1988, when the status was near threatened.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Jabirus are widespread, but in no area are there many of them.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Belize the jabiru has been protected since 1973. Since then its numbers there have slowly gone up.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Average life span",
+       "stat": {
+        "id": "life",
+        "fig": "36",
+        "unit": "years",
+        "as": "36 years",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once, when house mice multiplied enormously in a farming area, each field held several hundred jabirus feeding on them.",
+      "on": [
+       "wp:Food_and_feeding_habits/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A rare sight: large numbers of jabirus are seldom seen anywhere.",
+      "on": [
+       "wp:Food_and_feeding_habits/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1888–89 says that when the bird is wounded or enraged, its loose red skin is said to swell out like a bladder and turn an intensely fiery scarlet.",
+      "on": [
+       "look4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Tupi–Guaraní languages gave the bird its name, which means “swollen neck”.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1888–89 ties the name to the swelling skin: Azara, it says, has the Indian word “Yabirú” mean blown out with wind.",
+      "on": [
+       "name1",
+       "look4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Tuiuiu is one of the names it has in Brazil; cauauá is its name in the Amazon Basin.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1888–89 gives the measures as “whole length 54·0 inches, wing 26·0, tail 9·5, tarsus 11·5”.",
+   "on": [
+    "size1"
+   ],
+   "why": "a list of measures for a specialist, three of them without a unit; the book’s length stands behind the “i” of the length"
+  },
+  {
+   "say": "A book of 1888–89 gives it black feet and a naked crop that is red in life.",
+   "on": [
+    "size1"
+   ],
+   "why": "the second passage of the book says the same of the skin in more words, and it is shown"
+  },
+  {
+   "say": "A book of 1888–89 notes that Azara gives the Guarani name of the stork as Aiaiai.",
+   "on": [
+    "name1"
+   ],
+   "why": "a second old name in one line is too much; the line keeps the word the name is said to come from"
+  },
+  {
+   "say": "The fish it takes typically measure about 8 to 20 cm; larger fish and eels of up to 80 cm can be taken as well.",
+   "on": [
+    "wp:Food_and_feeding_habits/p1/s7"
+   ],
+   "why": "the page ran long; Food keeps what it eats and how it catches it"
+  },
+  {
+   "say": "Rarely, a jabiru tries to rob the wood stork or the maguari stork, two smaller storks that live beside it.",
+   "on": [
+    "wp:Food_and_feeding_habits/p1/s9"
+   ],
+   "why": "the article’s word for it is a hard one, and the page ran long"
+  },
+  {
+   "say": "Of the pairs that raise young in one season, only 25% do so again in the next.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the line on the pairs that are active again says enough"
+  },
+  {
+   "say": "Now and then a wood stork or another jabiru takes a jabiru’s eggs; no animal is known to prey on healthy grown birds.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long; Nesting is full"
+  },
+  {
+   "say": "Hinrich Lichtenstein described the bird in 1819, and it is the only member of its genus.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p1/s2"
+   ],
+   "why": "Its names keeps the names a child would meet"
+  },
+  {
+   "say": "The wood stork is called jabiru as well.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "a bare line about what another bird is called"
+  },
+  {
+   "say": "The stork thought to be its closest living cousin belongs to the Old World, which points to an origin there; fossils from Brazil and Venezuela may be relatives.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "guesses about its descent, hedged three times; not for a child of ten"
+  },
+  {
+   "say": "A hieroglyph of ancient Egypt, sometimes labelled jabiru in lists, is believed to show the saddle-billed stork.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "true of another bird, not of this one"
+  },
+  {
+   "say": "The tail is 20–25 cm long, the tarsus 28.5–39 cm, the wing chord 58.5–73 cm.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "measures for a specialist, and the page may show only a few of Wikipedia’s figures"
+  },
+  {
+   "say": "A law of the United States, the Migratory Bird Treaty Act, protects it.",
+   "on": [
+    "wp:Conservation/p1/s5"
+   ],
+   "why": "the page ran long; the bird only strays into that country"
+  },
+  {
+   "say": "Its cells hold 56 chromosomes.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "The beak is broad and black, turned up a little, with a sharp point at the end.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; the beak’s length is shown as a figure"
+  },
+  {
+   "say": "While they breed, the pair are known to defend their ground against other jabirus more than usual.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; the line on the eggs keeps the colour and the shared sitting"
+  },
+  {
+   "say": "A handful of nests (the article says half a dozen) may stand close to each other, at times among the nests that herons and other birds have built.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long, and it sits oddly beside the solitary nesting the article starts with; told in the doubts"
+  },
+  {
+   "say": "Of the pairs active in one season, fewer than half are active again the season after.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the page ran long; the line before it says that pairs find it hard to breed two years running"
+  },
+  {
+   "say": "In Mato Grosso it is also called tuim-de-papo-vermelho, which means “red-necked tuim”.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the sentence can be read two ways as to which names belong to Mato Grosso; the line keeps what holds either way"
+  },
+  {
+   "say": "Two storks of another genus have been called jabiru too: the black-necked stork, commonly in Australia, and sometimes the saddle-billed stork of Africa south of the Sahara.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long, and the line is about what other birds are called"
+  },
+  {
+   "say": "Counted over the continent, only the Andean condor has a larger wingspan. Left out of that count is the great albatross, which is found occasionally off South America’s southern coast.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the fact needs its caveat about the albatross, the sentence does not say which continent it means, and the wings are drawn on the lead’s ruler"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The article’s opening sentence cannot be cited: the checker holds that a cited sentence stands in the pinned bytes as plain words, and this one holds two pronunciations that the reader of sentences drops. It is the only sentence that gives the range from Mexico to Argentina and says the bird is missing west of the Andes, and the only one that names Mexico. The page therefore says none of this; a fill of Mexico (clause “end”, read true in round 601) and the line on the two ends of the range were taken out. That the bird is a stork now rests on the sentence about two storks, both smaller, that share its waters.",
+  "The length: Wikipedia gives 120–140 cm; the book’s 54 inches are 137.2 cm and lie inside that span. Wikipedia’s stands on the face, the book’s behind its “i”.",
+  "The height: Wikipedia has a male standing up to 1.53 m tall; the book says the bird stands five feet high, which is about the same. The ruler shows Wikipedia’s figure; the book’s stands in a line of the lead, in feet as the book has it (the packet gives no number for it).",
+  "The wingspan: Wikipedia’s 2.3–2.8 m stands on the ruler; the book’s “nearly eight feet” stands in the lead’s last line. Wikidata’s 245 cm rests on a work this site links and never copies and is not shown; the card prints 245 too.",
+  "The eggs: Wikipedia calls them white; the book says the bird is said to lay “blue-green” eggs. Both are shown, the book’s as hearsay, as the book has it.",
+  "The clutch: Wikipedia’s two to five. Wikidata’s “litter size” is 3.2, a number with a fraction and by its look a mean; it is not shown.",
+  "The nest’s size: one sentence of the article has the nest grow to several metres across over the seasons, the next gives it at most 1 m of width and 1.8 m of depth. The page draws the two figures of the second sentence and says of the first only that the nest is made bigger each time.",
+  "Groups: the article says in Food that the bird lives in big groups and feeds in flocks, and elsewhere that it is seldom seen in great numbers, is abundant nowhere and nests alone, though several nests may stand close together. The page keeps the flocks and the solitary nesting, each as its sentence has it; the big groups are left out of the food line, and the close nests are among the candidates.",
+  "The name: Wikipedia gives the meaning “swollen neck”; the book has the Indian word mean blown out with wind, after Azara. Both are shown.",
+  "The book’s heading gives the bird under an older scientific name that no ground in the packet explains; the page leaves it out. The older names of places in the book (“Buenos Ayres”, “Misiones”, “La Plata”, “the Republic”) are given as the book writes them, in quotation marks, and not explained.",
+  "The map, Texas: the book’s line names Texas outright, with no hedge, and it is filled for the book’s word (the rule of names). The article has the bird only wandering into the United States, mostly to Texas; the line under the map says so. Texas borders Mexico, which the article’s opening names as an end of the range, so it is no far land named by the book alone. On the map as it now stands Texas has no filled neighbour.",
+  "The map, South America: the book names the continent with a limit, “to La Plata”. I was not sure that these words are of the same kind as the continent that an earlier ruling left unfilled for a limit, so the first map filled the continent by the rule of names, with the limit listed as not drawn. A second reader doubted that fill in round 601 (the limit leaves lands of the continent uncovered), and doubted the line under the legend for it. The continent is now not drawn for the book, and the line under the map says so.",
+  "The map, Central America: the book’s “Central and South America” names a region and no land of it; it is not filled for the book. The first map filled the set’s area for the article’s sentence on the height; a second reader doubted that too (the region stands there only as the reach of a superlative), and the fill was taken out. The same sentence was therefore not used for South America either. The lead’s line still says what that sentence says; the map shows less, and its line says so.",
+  "The map, Argentina: the book’s account has the bird in “Misiones” and in other districts on the northern frontiers of “the Republic”, which the book’s title shows to be the Argentine Republic. The set has no areas for those districts, so the land is filled whole for the book’s words; they are a small part of it, and the ruling would also have let it stay plain. A fill for the article’s word (Argentina as the far end of the range, clause “end”) was doubted by a second reader in round 602 and taken out.",
+  "The map, Brazil and Paraguay: filled whole for a part of each, the Pantanal region and the east of the Chaco (clause “part”); the Pantanal is small beside Brazil, and the ruling would also have let Brazil stay plain.",
+  "The map, Belize: a fill for the article’s sentence on the bird’s protection there was read false in round 602 (the sentence speaks of protection, not of where the bird lives) and taken out; the line under the map says that Belize is not filled.",
+  "The map, “near Buenos Ayres”: the neighbourhood of one place, where the book has the bird but rarely; listed as not drawn. The ruling on a land that a book calls rare speaks of a land, and this is none of the set.",
+  "The map, the United States: Louisiana, Mississippi and Oklahoma are named with a hedge (reports of a wanderer) and are not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status and adds that it was near threatened in 1988; that stands beside the status as the article’s.",
+  "The food pictures: “frogs” under the frog and “snakes” under the snake are pairs that no reader of pictures has held yet. Fish, the first food a reader would look for, has no picture in the build and is said in a line.",
+  "The pairs seen outside the breeding season: the article’s sentence speaks of “these species” in the plural and does not say which; a second reader doubted a line that said it of jabirus by name. The line now says “these storks”, as vaguely as the sentence."
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leptopoecile sophiae",
+ "common": "White-Browed Tit-Warbler",
+ "card": {
+  "id": 441,
+  "common": "White-Browed Tit-Warbler",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 13,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These birds spend a lot of time in juniper thickets – making their colorful plumage hard to see.",
+  "power": "For each bird in your [forest] with an egg on it, roll any 1 [die]. Choose 1 type of food you rolled and gain 1 of that food from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     4
+    ],
+    [
+     257,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "LEPTOPQCILE SOPHIA, Severts. Yarkand Tit.",
+     "text": "LEPTOPŒCILE SOPHIÆ, Severtz. Yarkand Tit.",
+     "differences": [
+      {
+       "text_layer": "LEPTOPQCILE SOPHIA, Severts.",
+       "scan": "LEPTOPŒCILE SOPHIÆ, Severtz."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Leptopœcile sophiæ, Severtz., “Yarkand Tit”: the name the book gives the card's bird, the White-browed Tit-Warbler",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     9
+    ],
+    [
+     257,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "Tuts very curious little bird appears to be the representative of a genus peculiar to Central Asia, as it is at present known to occur only in Turkestan and Yarkand.",
+     "text": "This very curious little bird appears to be the representative of a genus peculiar to Central Asia, as it is at present known to occur only in Turkestan and Yarkand.",
+     "differences": [
+      {
+       "text_layer": "Tuts very",
+       "scan": "This very"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     10
+    ],
+    [
+     257,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "In the former country it was discovered by Dr. Severtzoff, whose original essay having been for the most part translated into English by Mr. Dresser, to the great advantage of students, I do not think I can do better than reproduce the remarks of the celebrated Russian traveller, especially as full details of the species are given therein.",
+     "text": "In the former country it was discovered by Dr. Severtzoff, whose original essay having been for the most part translated into English by Mr. Dresser, to the great advantage of students, I do not think I can do better than reproduce the remarks of the celebrated Russian traveller, especially as full details of the species are given therein.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     44
+    ],
+    [
+     257,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "I have only to add my acknowledgments to Captain Biddulph for lending me the male specimen from which the figures in the Plate are drawn, these being of the size of life.",
+     "text": "I have only to add my acknowledgments to Captain Biddulph for lending me the male specimen from which the figures in the Plate are drawn, these being of the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 257,
+   "parts": [
+    [
+     "Jevotn. pp. 66-135,",
+     "513 (1874)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 257,
+   "parts": [
+    [
+     "In naming it",
+     "by Severtzoff."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 257,
+   "parts": [
+    [
+     "I think that",
+     "Long-tailed Tits.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 257,
+   "parts": [
+    [
+     "Dr. Severtzoff’s notes",
+     "the longest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 257,
+   "parts": [
+    [
+     "Male—total length 4\"",
+     "culmen 32”."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 257,
+   "parts": [
+    [
+     "Female—total length 4\"",
+     "tailfeathers 1\" 83\"."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 257,
+   "parts": [
+    [
+     "This bird was",
+     "the trees.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "size3"
+ ]
+}

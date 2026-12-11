@@ -1,0 +1,26 @@
+{
+ "bird": "Columba palumbus",
+ "files": {
+  "sections/wikipedia/Common_wood_pigeon.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_wood_pigeon",
+   "fetched": "2026-12-07T12:43:05Z",
+   "bytes": 275461,
+   "sha256": "9cfcc21408726baecc9483a8975fb77a4e638c058fcd70d6d1d8b5e450366d7f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26026.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26026.json",
+   "fetched": "2026-12-07T12:44:23Z",
+   "bytes": 199222,
+   "sha256": "bb056dda36e88acc66c74f2893a3d787d0d6f22d775f4259732c9b03f79c4901",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26026.html": {
+   "url": "https://www.wikidata.org/wiki/Q26026",
+   "fetched": "2026-12-07T12:43:47Z",
+   "bytes": 718385,
+   "sha256": "4af67853e7b952fb8b7741a7c5377c262a7a95b85ad4626eb10c4b12b9f85404",
+   "licence": "CC0 1.0"
+  }
+ }
+}

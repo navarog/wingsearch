@@ -1,0 +1,684 @@
+{
+ "bird": "Mareca sibilatrix",
+ "slug": "chilo-wigeon",
+ "name": "Chiloé Wigeon",
+ "sources": {
+  "wikipedia": "Chilo%C3%A9_wigeon",
+  "wikidata": "Q28106921"
+ },
+ "why": [
+  "The lead is the whistle: the article says the second word of the scientific name means whistler and was given for the call, and the 1888–89 book writes the cry out note by note and gives a country name that was taken from it.",
+  "The article is short, so the book carries much of the page: the flocks, the flight high in the sky, the nest among rushes and the first three lands of the map are the book’s. Habitat and Food were thin and stand together under one title. The few words of Wikipedia’s that a page on so short an article may show go to the length, the spread wings, the weight, the clutch and three names in the map’s legend."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The whistler",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The second word of its scientific name, sibilatrix, means “whistler”. The name was given for the call this duck makes.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 describes the cry: three or four long, clear whistles, then one more, given with great force and ending in a kind of flourish.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The book says the birds call like this all the time while they fly or swim about, and that the cry carries far.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "On the pampas, the book says, country people named the duck “Chiriví” after its cry. They also called it “Pato picaso” or “Pato overo”, which the book gives as “piebald duck”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "46–56",
+         "unit": "cm",
+         "as": "46 to 56 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in the 1888–89 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "75–86",
+         "unit": "cm",
+         "as": "75 to 86 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The book gives its length as 20·0 inches, shown here in centimetres."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "800",
+        "unit": "g",
+        "as": "approximately 800 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On top of its head sits a shimmering cap of green-blue. The forehead and both cheeks are white, with one more white patch by the ear. Its neck is black, and so is the back of the head; it has dark brown eyes.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The bill is bluish grey and ends in a black tip. Bars of black and white cross the breast, the wing feathers are grey and white, and legs and feet alike are grey. A male’s flanks are the colour of rust; a female’s are light brown.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It can be hard to tell male from female. Males are usually a little bigger and heavier, with feathers a little brighter and a cap that shimmers more strongly. Young birds look like the grown ones, but with less rust on the flanks, or none.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "book1",
+      "say": "A book of 1888–89 describes the top of the head and the cheeks as pure white, the nape and the back of the neck as “shining greenish purple”, the flanks as “stained with rusty rufous”, and bill and feet as black.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Home and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on freshwater lakes, and on marshes, on slow rivers and on shallow lagoons.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "How it behaves depends on the kind of place it lives in.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore, an animal that eats many kinds of food. Mostly, though, it feeds on water plants and grass.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it eats algae of the coast.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–10",
+        "unit": "eggs",
+        "as": "eight to ten white or cream-colored eggs",
+        "on": [
+         "wp:Ecology_and_behavior/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eight or nine",
+         "to": "eight or nine"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair keeps a very small territory for breeding. The nest is built among grass or under a bush.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1888–89 has the nest made among the rushes in marshes.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white or cream-coloured. The 1888–89 book calls them pure white.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s3",
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The ducklings are born after about 24 to 25 days.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "It breeds in the southern spring, from September to December, and each bird keeps to one mate.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "breed1b",
+      "say": "The father helps to bring up the ducklings, but he goes away from the family once the young have moulted.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and flocks",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 says it is usually seen in small flocks, of a dozen to twenty birds.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Sometimes, the book adds, as many as one or two hundred come together.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The book tells of a small flock rising to a vast height, often until the birds look like mere specks in the sky, or cannot be seen at all.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "So high up they go on hovering or flying, sometimes nearly in one place for an hour or more, parting and closing in turn.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "PRY",
+       "ARG",
+       "CHL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Paraguay, Argentina, Chili",
+       "to": "Paraguay, Argentina, Chili"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "voice1",
+       "from": "is the only species of the genus found in South America",
+       "to": "most abundant on the pampas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Patagonia",
+       "to": "Patagonia"
+      },
+      "why": "a region; the map marks no such place"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "on the pampas",
+       "to": "on the pampas"
+      },
+      "why": "a region of plains; the map marks no such place"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice1",
+       "from": "found in South America",
+       "to": "found in South America"
+      },
+      "why": "the book says here that no other bird of the genus is found on the continent, not that this one lives all over it; only the lands of the book’s own list are filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice1",
+       "from": "acclimatization in England",
+       "to": "acclimatization in England"
+      },
+      "why": "the book tells of birds brought to England and settled there by people, not of where the wild bird lives"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Paraguay and Argentina are filled as the book’s list names them, and Chile is filled for its “Chili”. The fourth name of the list, “Patagonia”, is not drawn: the map marks no such place. “About this map” lists what else the book names that is not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "URY",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "FLK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Falkland Islands"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "southeastern Brazil"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Paraguay, Argentina and Chile are filled from a book of 1888–89, which says only that the bird is found there; the first line below has it breeding mainly in Argentina and Chile. Uruguay and the Falkland Islands, as “Breeds”, and Brazil, as “Winters”, are filled for sentences of Wikipedia’s. Brazil is painted whole, though its sentence names only the south-east. The map does not draw the northern edge of the breeding range, which lies at 36° S in Argentina and at 40° S in Chile. Not filled: the book’s “Patagonia” and its pampas, a region and plains for which the map marks no place; South America as a whole, of which the book says only that no other bird of the genus is found there; the Chiloé Archipelago by itself, for the map marks no such place; the South Shetland Islands, South Orkney and South Georgia, where only stray birds were seen; and England and Europe, where the bird was brought by people.",
+    "of": [
+     "map1",
+     "map1w",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "nam3",
+     "nam3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds mainly in Chile, Uruguay and Argentina. In small numbers it breeds on the Falkland Islands as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its breeding range reaches no further north than 36° S in Argentina, or 40° S in Chile.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is native to the south of South America, where the Chiloé Archipelago is part of its range. In winter it migrates to the south-east of Brazil.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Vagrants, birds that have strayed, have been seen on the South Shetland Islands, on South Orkney and on South Georgia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 calls the bird resident: one that stays the whole year.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The article gives the reasons for that status: the bird is found over a wide area, and its numbers in the wild are large and steady.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 tells of ducks slapping each other on the wing high in the sky, so smartly that the sound could be heard when the flock had flown out of sight.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Many kinds of parasites live on or in this duck: lice that chew, mites in the feathers and even in the nose, and tapeworms, among others.",
+      "on": [
+       "wp:Parasites/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In captivity it has bred with the Philippine duck: hybrids of the two have been described.",
+      "on": [
+       "wp:Ecology_and_behavior/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named for the Chiloé Archipelago. Another name for it is the southern wigeon.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Three kinds of wigeon live today, and this is one of them. All three are dabbling ducks of the genus Mareca.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In the lands where it lives it is known as pato real, which means “royal duck”, or as pato overo, “piebald duck”.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The name pato real is also used for the wild Muscovy duck.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1888–89 says the duck has usually been called the Chiloe Wigeon since it was brought to England and settled there. The book adds that no other bird of its genus is found in South America.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "By the article, people first brought the bird to Europe in 1870, and it was soon breeding in zoos.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A wing measures about 25 cm.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page may show only some 25 of Wikipedia’s own words, and they go to the length, the spread wings, the weight and the clutch"
+  },
+  {
+   "say": "An 1888–89 book: wing 10·3, tail 4·3.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book writes no unit beside these two measures; its length, which has one, stands on the ruler"
+  },
+  {
+   "say": "An 1888–89 book: black above, the neck barred across with white; the wings brown, with white lesser coverts and velvety black secondaries.",
+   "on": [
+    "size1"
+   ],
+   "why": "too fine for a child of ten; the small line on the book’s colours keeps to head, neck, flanks, bill and feet"
+  },
+  {
+   "say": "An 1888–89 book: throat and fore neck blackish, the upper breast black with narrow white cross bands.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s barred breast says as much, and Size and look is full"
+  },
+  {
+   "say": "An 1888–89 book: it is most abundant on the pampas.",
+   "on": [
+    "voice1"
+   ],
+   "why": "shown in the map’s legend as the ground of the book’s fill; a line of its own would show the passage a fourth time, and the passage shares a row of words with the article by chance"
+  },
+  {
+   "say": "An 1888–89 book: the eggs are pure white, eight or nine in number.",
+   "on": [
+    "nest1"
+   ],
+   "why": "shown: the number under the figure of the clutch, the colour in the line on the eggs"
+  },
+  {
+   "say": "An 1888–89 book’s heading has the scientific name that is used today.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a name that did not change is no news to a child; Its names has three tiles already"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 46 to 56 cm, the 1888–89 book 20·0 inches, which is 50.8 cm and lies inside Wikipedia’s span. Both stand on the ruler.",
+  "The wingspan: Wikipedia’s 75 to 86 cm stands alone; the card prints 81, which a page does not show.",
+  "The clutch: Wikipedia has eight to ten, the book eight or nine. Both are shown. The figure’s own words in its sentence run to eight, since the colour of the eggs stands between the number and the word for eggs.",
+  "The eggs’ colour: white or cream by the article, pure white by the book. Both are in one line, each as its source’s.",
+  "The nest: among grass and under bushes by the article, among rushes in the marshes by the book, on the ground by the card. Each is shown as its source’s.",
+  "The days to hatching: the article’s sentence speaks of a gestation period and of ducklings being born. The page says only that the ducklings are born after about 24 to 25 days; it does not say from which day the count runs, since the sentence does not.",
+  "The colours: the article has a green-blue cap, a black neck and back of the head, a bill of bluish grey that is black at the tip, and grey legs and feet. The book has the top of the head pure white, the nape and back of the neck shining greenish purple, and bill and feet black. Each stands as its source’s; the page does not settle it.",
+  "Resident or migrant: the book calls the bird resident; the article has it migrating to the south-east of Brazil for the winter. Both stand in Range, each as its source’s.",
+  "Omnivore: the article uses the word and then names only plants, grass and algae. The page keeps the word, explains it as an eater of many kinds of food, and names what the sentence names.",
+  "The local names: the book gives Pato picaso, Pato overo and Chiriví; the article gives pato overo and pato real. Both are shown; only pato overo is in both.",
+  "The article’s second sentence of the second paragraph of Distribution and habitat holds two sentences in the pinned reading (the edge of the breeding range, and the Falkland Islands); the lines and the Falklands’ place on the map cite it as one.",
+  "The map, the book’s fill: the book’s line of lands is bare (four names). Paraguay, Argentina and Chile are filled as “Lives” as one place of the legend, and its ground is the account’s own sentence that the bird is found in South America and is most abundant on the pampas. Chile is filled whole (the area with its far islands) for the book’s “Chili”, as the guide says where a book names no far part by itself.",
+  "The map, Paraguay: only the book names it. It is a neighbour of Argentina and Brazil, which the article names, so it is filled as the guide says (ruling 2 of 7 Dec 2026 keeps out only a land far from every land of the article).",
+  "The map, Patagonia and the pampas: named by the book, not drawn. The map marks no place of either name.",
+  "The map, South America: the book names the continent only to say that no other bird of the genus is found there, and the article names its southern part. The continent is not filled; the book’s own list is narrower.",
+  "The map, Argentina and Chile as “Lives”: the article has the bird breeding mainly there, but a sentence may not paint over a book’s fill, so the map stays (ruling B) and the line under it says so.",
+  "The map, Uruguay: filled as “Breeds” for the article’s sentence that names it among the three main breeding lands (clause “named”).",
+  "The map, the Falkland Islands: the article says the bird breeds there sparingly. That is taken as scarce, not as a hedge on whether it is there: by the row of 7 Dec 2026 a land called rare for the bird is filled, for rare is not a straggler. Filled as “Breeds”, clause “named”. The sentence does not call the island birds cut off. This is a place where the writer was not sure the words are of the same kind as the row’s.",
+  "The map, Brazil: the article names only the south-east, a part the map’s set does not have. Brazil is filled whole as “Winters” by the clause “part”, as the guide says and as southern Brazil was filled for Swainson’s Hawk; the season is the legend’s word, by the row on a visitor of a season. The ruling would also allow leaving a land plain where the part is small beside it; the writer was not sure and drew what the guide says. The line under the map says that Brazil is painted whole.",
+  "The map, the far southern islands: the South Shetland Islands, South Orkney and South Georgia are named for vagrants, a hedge; not filled.",
+  "The map, England and Europe: the book and the article tell of birds brought there and kept or settled by people; not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The book’s names: “Chili”, “Chiloe Wigeon” without the accent and the country names are shown as the book writes them and are not explained beyond the book’s own “piebald duck”.",
+  "The book’s passage on the names shares a row of five words with a sentence of the article by chance (the name pato overo with its meaning). Each box that shows the passage counts towards Wikipedia’s words on the page, so only three boxes show it: those of the country names, of the English name and of the ground of the map’s fill.",
+  "Fresh water: the article’s sentence sets the word before the lakes. A second reader doubted a first wording that made it true of the marshes, the lagoons and the rivers too, so the page says freshwater lakes and names the other three plainly.",
+  "The slug: the packet gives chiloe-wigeon. The generator makes chilo-wigeon of the card’s name (the letter with the accent falls out) and refuses any other, so the spec, the page’s file and the rounds’ files carry chilo-wigeon.",
+ "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p4/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

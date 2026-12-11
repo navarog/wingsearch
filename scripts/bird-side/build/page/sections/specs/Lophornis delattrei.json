@@ -1,0 +1,617 @@
+{
+ "bird": "Lophornis delattrei",
+ "slug": "rufous-crested-coquette",
+ "name": "Rufous-Crested Coquette",
+ "sources": {
+  "wikipedia": "Rufous-crested_coquette",
+  "wikidata": "Q199087"
+ },
+ "why": [
+  "The bird is named for the male’s crest, and the article’s opening gives the crest as the mark a male is told by. So the lead is the crest, with the courtship flight in which he shows it and the crestless female beside it.",
+  "The bird has no book and no picture: the page rests on a short article and the item’s status. Nesting is left out, since the article says only that nobody has seen this bird lay eggs and has no word on a nest; so the card’s nest line has no place to stand. The map is filled for the one sentence that names six countries, and the one ruler draws the heights the bird mostly lives at."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s spiky crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male is easy to tell by his striking crest of spiky rufous feathers.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "On a grown male these feathers are thin and stiff, and their tips are black.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In courtship a male swings from side to side in a series of flights, before a female who sits perched. All the while he shows off his crest.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Other coquettes court in a similar way.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A female has no crest and is less obvious. She can be known by her small size and by her rufous forehead.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "On her forehead the rufous fades into shimmering green, the colour that runs on down her back.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "6.4–7.0",
+        "unit": "cm",
+        "as": "6.4 cm to 7.0 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "2.8",
+        "unit": "g",
+        "as": "an average of 2.8g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back and its belly are a light, shimmering green.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Across the rump runs a band of white. Behind it come tail feathers of green, orange and brown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is short and orange, and its sharp tip is blackened.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A grown male’s throat is a darker shimmering green. Where it ends, the feathers are small, pointed and white.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A female’s throat is not green all over: it is mostly white, and the green feathers on it sit in small clusters.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The end of a male’s tail is double-rounded in shape; a female’s is singly rounded. Her tail feathers are mainly green, with small light-orange patches at their ends.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is on tropical slopes.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It favours humid forests: evergreen ones, and ones that are semi-deciduous.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It looks for food mainly in thinly wooded places where low plants flower.",
+      "on": [
+       "wp:Foraging/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "When it feeds on nectar in humid evergreen forest, it favours clearings, roadsides and openings in the forest.",
+      "on": [
+       "wp:Foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high up it mostly lives",
+        "stat": {
+         "id": "alt",
+         "fig": "500–1,900",
+         "unit": "m",
+         "as": "500m 1,900m",
+         "on": [
+          "wp:Distribution/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It probably lives higher up when it is breeding, and lower down when it is not.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar, which it takes from flowering plants.",
+      "on": [
+       "wp:Foraging/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It has been seen foraging around Inga trees and shrubs, whose flowers are small and white, and around the flowers of Verbenaceae plants and of Myrtaceae.",
+      "on": [
+       "wp:Foraging/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It has also been seen catching small insects, by a way of hunting called hawking.",
+      "on": [
+       "wp:Foraging/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In flight, coquettes pump their tails up and down in a way that marks them out.",
+      "on": [
+       "wp:Flight/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It makes them look like insects. People often mistake them for sphinx moths, which are of a similar size and live in similar places.",
+      "on": [
+       "wp:Flight/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Coquettes are too small to compete with other hummingbirds for food and win. So they forage over greater distances than most.",
+      "on": [
+       "wp:Foraging/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "This bird travels long distances within its forests in search of food that suits it.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Costa Rica, Panama, Colombia, Ecuador, Peru and Bolivia are each filled whole, though the sentence places the bird only on mountainsides there, on the Pacific and the Caribbean side. Brazil is not filled: the sentence gives its west only as a place where the bird has been reported, at least once.",
+    "on": [
+     "wp:Distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names the six countries of the first line below. Each is filled whole, though the bird lives only on mountainsides there. Brazil, with the report from its west, is not filled. Nor is Mexico: the look-alike of Guerrero, in the second line below, may be a species of its own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives on mountainsides in six countries: Costa Rica, Panama, Colombia, Ecuador, Peru and Bolivia. These are slopes of the Pacific side and of the Caribbean side.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "From western Brazil, too, at least one sighting of it has been reported.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Mexico, in one small part of Guerrero and nowhere else, lives a coquette extremely like this one.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "What to call it is debated: some bird experts list it as a species of its own, Lophornis brachylophus, but it has also been counted as a subspecies of this bird.",
+      "on": [
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is rare, yet its numbers seem to be holding steady.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Because it is so small and there are so few, it is seldom seen even in its home region.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "For South America’s birds, losing their homes as forest is cut down is a big problem.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "This bird is hurt less by it, because it feeds in open places and in forest clearings.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nobody has yet seen this bird mate or lay an egg.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When it flies, its fast-beating wings make a quiet hum.",
+      "on": [
+       "wp:Vocalizations/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The bird itself is mostly silent.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "René Lesson, a French naturalist and surgeon, identified this bird in 1839.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In 1829 he had been the first to identify its genus, Lophornis.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Several hummingbirds belong to this genus. They are extremely small and are spread over Central and South America.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "People think it is a close relative of the tufted coquette.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is a hummingbird. Its family, the Trochilidae, takes in every kind of hummingbird alive today.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikipedia gives a wingspan of 4.0 to 4.5 cm.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the span is smaller than the length the same sentence gives, which two spread wings can hardly be; a note in the sources says that the article has it and the page does not show it"
+  },
+  {
+   "say": "How its calls sound.",
+   "on": [
+    "wp:Vocalizations/p1/s1"
+   ],
+   "why": "the sentence writes one call out inside quotation marks, and the reference it names is the Cornell Lab’s Birds of the World: the written-out call is that work’s own, and nothing of that work may stand on a page but a link. The page shows nothing of how any call sounds"
+  },
+  {
+   "say": "In a homing test, frilled coquettes found their way over as much as 15 km.",
+   "on": [
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "the test was made with another species; the sentence does not say it of this bird"
+  },
+  {
+   "say": "In build the two sexes are much alike; only a few things set them apart.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length; the lines tell the differences themselves"
+  },
+  {
+   "say": "A female has a rufous band that goes up from beside her throat as far as her forehead; on a male, an upright rufous band frames the green throat.",
+   "on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length: Size and look has its four tiles, and the two sentences are hard to picture without seeing the bird"
+  },
+  {
+   "say": "It is native to the Pacific side of South America.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the fuller sentence on where it lives adds Caribbean slopes and two countries north of that continent; the page follows the fuller sentence and takes from the opening only that the slopes are tropical"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives one span for it, which is smaller than the bird’s length.",
+   "looked": "Wikipedia, “Rufous-crested coquette”, the revision of 29 March 2026: one wingspan, 4.0 to 4.5 cm, less than the length that the same sentence gives (6.4 to 7.0 cm); this page does not show it. Wikidata, item Q199087, as it stood on 13 November 2026: no wingspan.",
+   "stands": true
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Rufous-crested coquette”, the revision of 29 March 2026: nothing in it gives a number of eggs; one sentence says that no egg laying has been seen in this species so far. Wikidata, item Q199087, as it stood on 13 November 2026: no clutch size."
+  }
+ ],
+ "doubts": [
+  "The wingspan: the article’s one sentence of measures gives a wingspan of 4.0 to 4.5 cm beside a length of 6.4 to 7.0 cm. Two spread wings can hardly be shorter than the bird; the figure may be one wing’s length. The page does not show it, as the Lewin’s Honeyeater’s page does not show its like, and a note in the sources says so. The card prints no wingspan (0).",
+  "The weight is an average in the article; the name over the figure says so, since the generator knows no hedge “average”. The sentence’s grammar is broken at that place.",
+  "The heights: the sentence sets its two heights side by side with no word or dash between them. The page reads them as a span from 500 to 1,900 m. “Primarily” is kept in the row’s name (“mostly”).",
+  "Where it lives: the opening has the Pacific side of South America; the part on distribution has mountainsides of both the Pacific and the Caribbean side and names Panama and Costa Rica too. The page follows the fuller sentence; from the opening it takes only that the slopes are tropical.",
+  "The look-alike of Guerrero: the article tells of it under the heading “Subspecies” and says that its place is debated, a species of its own for some, a subspecies of this bird for others. The page tells both views in Range and does not fill Mexico.",
+  "The voice: one sentence writes a call out inside quotation marks, and its reference is the Cornell Lab’s Birds of the World. No word of the written-out call is shown, and nothing of how the calls sound. One small line (ff2b: mostly silent) rests on the article’s own part of that sentence, as the Short-Tailed Woodstar’s page keeps the article’s own part of such a sentence; the hand-back puts it as a decision.",
+  "Most sentences of the article name that same work, or a book of 1997 on hummingbirds, as their source. The page rests on the article’s sentences, in this site’s own words, as on every page without a book.",
+  "Coquettes as a group: the two sentences on flight (the pumping tail, the moths) and the one on rivalry over food speak of coquettes, not of this bird alone. The lines keep that subject, and none of them stands among the fun facts.",
+  "Nesting is left out: the article has nothing on a nest or a clutch and says that neither mating nor the laying of eggs has been seen. That fact stands as a fun fact; a note in the sources says that no number of eggs was found. With no Nesting part the card’s nest (“none”) is not on the page.",
+  "“Identified”: the article’s word for what Lesson did in 1829 and 1839; the page keeps it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too (misspelt) and names no year in its sentence.",
+  "Spellings of the article: the bird’s name is once written with an r too many, and the status with a letter missing; neither is shown.",
+  "The map rests on one sentence, which places the bird on mountainsides in six countries, those of the Pacific side and those of the Caribbean side. Each is filled whole, kind “lives”, clause “part”: the mountainsides are a part of each land that the map’s set does not have, and by the answer of 7 Dec 2026 on such a part the land is filled whole and the line under the map says which part the source names.",
+  "Brazil is not filled: the same sentence gives its west with a hedge (reported, at least one observation). Mexico and Guerrero are not filled: the bird there is told of as an extremely similar species whose place is debated, a population cut off from the rest at best. South America, named in the opening for its Pacific side’s tropical slopes, is not filled: a part of a continent named by the continent, and the six countries are the smallest areas that hold the names. Central America is named only for the genus.",
+  "Ecuador is drawn as the whole land (the area ECU), which takes in the Galapagos Islands, as on the three hummingbird pages made before. The set also has “Ecuador (main part)”; the guide takes the main part only where the source names the far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. The hand-back puts it as a decision.",
+  "Food pictures: none. The build holds no picture of nectar, the bird’s main food, and by the guide no other picture stands for a main food; the insects are told in a line.",
+  "“Hawking” is not explained by the article; the line calls it a way of hunting and says no more.",
+  "“Semi-deciduous” is the article’s word and is not explained there; the line keeps it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern, misspelt in the sentence); the sentence names no year"
+  }
+ ]
+}

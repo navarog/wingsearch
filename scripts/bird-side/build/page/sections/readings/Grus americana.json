@@ -1,0 +1,1399 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Grus americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 1941 only 21 whooping cranes were left in the wild, and two in captivity. Hunting that no rules held back, and the loss of its habitat, had pushed the bird to the edge of extinction.",
+   "key_sha256": "1b7fb74f54ed1609d9f4b4e2ed799dedb04c96a8cc98be96cf8a1aa33f259845",
+   "note": "Grounds: 'pushed to the […] line keeps the figures, the year and both causes.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "pop-1976",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds, 1976: 60 birds",
+   "key_sha256": "52cdbcaf6e1ebd185aac87cdca4300c11388a9abcb7a0720733afb7bda794fe3",
+   "note": "Grounds: 'In 1976, with […]'. The number, the year and 'wild' all match.",
+   "rests_on": [
+    "wp:Conservation_efforts/p7/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "pop-2020",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds, estimated, 2020: 677 birds",
+   "key_sha256": "181cca551ca4e0b913c4c2a67336dd6e880724e063dc7f70f8606bcc68879eaa",
+   "note": "Grounds: 'As of 2020 […]'. The hedge 'estimated', the number and the year are kept.",
+   "rests_on": [
+    "wp:Conservation_efforts/p16/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "pop-2025",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All birds, captive ones too, 2025: over 830 birds",
+   "key_sha256": "93478a6452a80faf9eb0d91ae943e0423da6758fcec5f91d9732cbce77a1a410",
+   "note": "Grounds: 'The total number […]'. 'All birds, captive ones too' fits, and 'over 830' only drops 'just', which claims no more.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation work has since brought it part of the way back.",
+   "key_sha256": "64e38690db6c87d8f17d47a24fcf462db1ce5dccd98cf35178060e5c560d668e",
+   "note": "Grounds: 'made a partial […]'. 'Part of the way back' renders 'partial recovery'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before Europeans settled the continent there were, by an estimate, 10,000 or more of these cranes. By 1870 there were 1,300 to 1,400.",
+   "key_sha256": "0728d9dd4b8600df1ef587472708f3ddfa5ed912c33df23e8c0309b1d63dba74",
+   "note": "Grounds: 'from an estimated […]'. The hedge 'estimated' and both figures are kept.",
+   "rests_on": [
+    "wp:Conservation_efforts/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "tall1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the birds native to North America, none stands taller.",
+   "key_sha256": "512afe4112b2ddaa4c03d8fbddce2f0d33125a4ec1e34b8a28c0d8c0dd80fbb2",
+   "note": "Grounds: 'Whooping cranes are […]'. 'None stands taller' says the same.",
+   "rests_on": [
+    "wp:Size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "tall1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body, bill tip to tail tip, averages about 132 cm long. A book of 1840–44 measured one grown bird at 4 feet 6 inches to the tail’s end, and at 7 feet 8 inches across the wings.",
+   "key_sha256": "d59483a26dd1cf9093319587fcf368a62752aeb52ff27286c8c30d5509a29c2e",
+   "note": "Wikipedia gives 'averages about 132 cm' from bill tip to tail end. Audubon's Birds of America vol. 5, 1840–44, gives the adult bird of his plate as 'to end of tail, 4 feet 6 inches' and 'alar extent 7 feet 8 inches'; the line matches both and names the right kind of source and year.",
+   "rests_on": [
+    "wp:Size/p1/s8",
+    "size9",
+    "size13"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Standing height, as reported: 1.24–1.6 m",
+   "key_sha256": "cb1932569a9dc920f61ee72be3100c8e941036db02ae81e40b2e94b3135aaf95",
+   "note": "Grounds: 'can reportedly stand […] … in height'. 'As reported' keeps the hedge 'reportedly', and the span and unit match.",
+   "rests_on": [
+    "wp:Size/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: usually 2–2.3 m",
+   "key_sha256": "34cab57d3f32d25f69efada5d9e581623780adea513829d67a97bbb1856be70f",
+   "note": "Grounds: 'Wingspan, at least […]'. 'Usually' keeps the hedge 'at least typically', and the figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Size/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 7.3 kg",
+   "key_sha256": "8a40298c3f58518c33d96c8032a078386e32ddbc7f96eca80de4d319829c6e69",
+   "note": "\"males at a […]\"; the name, the figure, the unit and the averaging all match the sentence.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s weight, on average A female:: 6.2 kg",
+   "key_sha256": "8ff85b60082da4be5029da5ef5e9f1a5260be819b870137d8e83acb3a46cd0c9",
+   "note": "The sentence gives \"females weigh 6.2 kg … on average\", but the garbled name \"A male's weight, on average A female::\" can be read as giving 6.2 kg as the male's weight.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is white. Its crown is red and its bill long, dark and pointed; when it flies, the black tips of its wings show. A young bird is cinnamon brown.",
+   "key_sha256": "d7ce87b8b56371ffa849f561317a7eaa883a5173788fd68075d6e1b3eb2265ee",
+   "note": "\"white with a […]\" and \"immature … cinnamon brown\" carry each part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the middle of the 1900s its old nesting grounds had shrunk to one last place: the muskeg of Wood Buffalo, a national park in Canada, and the country round it.",
+   "key_sha256": "8fab12352240077789bee1caafa5171b5b1f7245016eff5390e168d7882de95b",
+   "note": "\"By the mid […]\". The line only leaves out the taiga and the provinces.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wild cranes spend the winter in marshy places of the Gulf Coast: in the Aransas refuge and round it.",
+   "key_sha256": "6e571200c2c76107ae817be594fc0752d26cfd3ea0687ee19b12ce1da854495a",
+   "note": "\"winter in marshy […]\".",
+   "rests_on": [
+    "wp:Conservation_efforts/p11/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the extraordinary strength of its Whooping Crane’s thighs, legs and feet does much to make it more a bird of the ground than the herons are.",
+   "key_sha256": "5e0749fc5ce067c7e76583902fa16444508ad5a83cce7420095fa70178adc06c",
+   "note": "The source is Audubon, The Birds of America vol. 5, 1840–44: \"extraordinary strength of the thighs, legs, and feet … tends greatly to make it more terrestrial than the Herons\". The book and year are named rightly.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals, but tends to lean toward animal food more than most other cranes do.",
+   "key_sha256": "0506ee22997961c8d0547f3b480dd19f734d4d0d0f159a07bea89a87f80b18d9",
+   "note": "\"omnivorous but tend […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has its Whooping Crane feed mainly on roots and other plant matter, for which it searches in the ground or mud.",
+   "key_sha256": "c71e03f2550790fc568bb3f67440fbb49fbe99ec00e4d2f95dafe686c4ae24b6",
+   "note": "In the 1840–44 Audubon book: \"searching in the ground or mud for roots and other vegetable substances, on which the bird principally feeds\". \"Mainly\" keeps the sense of \"principally\".",
+   "rests_on": [
+    "food9"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "crabshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue crabs’ share of the energy that cranes wintering at Aransas took in, over two winters: up to 90%",
+   "key_sha256": "8b6cf6ca3446718dc4f5e4789f3cdf5ea8194a8143518cb6b523954f859093fb",
+   "note": "\"constituting up to […]\" for cranes wintering at Aransas; the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on foot, in fields or where water is shallow; sometimes it probes with its bill.",
+   "key_sha256": "05c4f21270cd97ed0fd944dd2c8c6cfee34daef6ff4a9f35ff8915361ae28d18",
+   "note": "\"forage while walking […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "73d1b018c626ad5c65249ec5e004d5ddc209af911a0a6afe35ea80df0029d57f",
+   "note": "\"The female lays […]\" matches \"1–2 eggs\" as the figure for a clutch.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 29–31 days",
+   "key_sha256": "2a93fc64f7041a07d603ef293e2250980b3fed657ffc948f2801f722684f4521",
+   "note": "\"The incubation period […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made on the ground. Usually it is at a raised spot in a marsh.",
+   "key_sha256": "bfb31af74cdacb6b7f7bfd94deac3d9d7e3d186dc3e8601ae9455d613152ba10",
+   "note": "\"nest on the […]\" is kept with its \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are blotchy and olive in colour, and usually laid between late April and the middle of May. On average an egg is 100 mm long and 60 mm across, and weighs about 190 g.",
+   "key_sha256": "31d1ebd86edd67977cdbfa2eb7b5ec765c4fc5c70e7f9946fa3bf8fade50cb62",
+   "note": "The line keeps \"blotchy, olive-coloured\", \"usually in late […]\", \"average … (60 by 100 mm)\" with length and breadth the right way round, and \"about 6.7 ounces […])\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both brood the young, though the mother is the more likely to tend them directly. Usually one young bird at the most survives a season.",
+   "key_sha256": "30b9e204da0b099d9bdcc03d16c16f9e66bf63c3020b8e1f9bbc4877d4fb3dd9",
+   "note": "\"Both parents brood […]\" and \"Usually no more […]\" are carried, hedges kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls loudly. The sound can carry for several kilometres.",
+   "key_sha256": "5a94f3e4d31a7e1f03f28e0b1da4224eb92c414e8672fdc2db9d90303987b5ea",
+   "note": "\"Their calls are […]\" is kept with its \"can\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the cries of its Whooping Cranes were heard three miles away, and that they may be written, more or less, as “kewrr, kewrr, kewrooh”.",
+   "key_sha256": "edb86975ab2ab983d0188253569b86911fddfa30dd45a32734446904297a3fa7",
+   "note": "Audubon's Birds of America, vol. 5, 1840–44, is a book of those years. \"I have heard at the distance of three miles\" and \"may be in some degree represented by the syllables kewrr, kewrr, kewrooh\" carry the line, and \"more or less\" keeps the hedge.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair gives a “unison call”, the two calling together in rhythm. They do it early in the morning after waking, after courtship, and to defend their territory.",
+   "key_sha256": "3cd577e361c180cb9eec165ad97c3f0e26bd31df1d4dc41bd05d406fa5d93332",
+   "note": "\"jointly calls rhythmically […]\" matches the line.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies it holds its long neck straight out, and its legs, long and dark, trail behind it.",
+   "key_sha256": "bb740164c28df31b8e52c1539fe63be4adbc6d207674d100318b7ff5b94bd1ac",
+   "note": "\"their long necks […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Texas is filled whole, as a winter land, for a book of 1840–44, which has its Whooping Crane “From Texas to North Carolina during autumn and winter”. North Carolina, the other end of that stretch, and the Rocky Mountains are not drawn.",
+   "key_sha256": "3721006332f84aefaa5390fa05907132ed8175a92f00a0a08bc7ddcbdd2e1eb3",
+   "note": "\"From Texas to North Carolina during autumn and winter\" names Texas as one end of a span, which may be only a limit. It is unclear whether the book says the bird winters in Texas itself, and \"autumn and winter\" may also cover passage. The line's account of what the map draws and leaves out does match the map's grounds.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wild flock that survived travels every year between the coast of Texas, where it winters, and the Northwest Territories of Canada, where it breeds.",
+   "key_sha256": "ef7382b3bb8977f1af8f2cb1d773e44689f0b93fdae65e801f1eaf9522be41e6",
+   "note": "The grounds say the remnant population \"migrates between coastal […]\", with the protected areas anchoring its \"wintering and breeding […]\". So it winters in Texas and breeds in the Northwest Territories, and migration carries \"every year\".",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration, 60 to 75% of all whooping cranes stop each year at one refuge in Oklahoma, the Salt Plains.",
+   "key_sha256": "c6ef9590721fc6ebf9200385f7f8ee915c0809ba80c47659e6de3a24c9bf7319",
+   "note": "The grounds say the Salt Plains […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two more flocks, which people brought back, breed in Wisconsin and Louisiana.",
+   "key_sha256": "c6ad12ffbd342a0e1e065019f85c5146f6241d7a0562b5ae1c9e529f51db8277",
+   "note": "The grounds say \"two reintroduced populations […]\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes were brought back to Florida too, and nested there; but that try has been stopped and is counted a failure.",
+   "key_sha256": "5ce097b4818e31e1d074134c87473133275ba99e4a02ee66a1c3badba9491f49",
+   "note": "The grounds say \"reintroduced experimental non […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once its range took in all of midwestern North America and reached south to Mexico.",
+   "key_sha256": "a2de2ebe38c4598ec50f34829fa14e2acf456754704a72ef217a963b315af7a6",
+   "note": "The grounds say \"At one time […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives its Whooping Crane a range “From Texas to North Carolina during autumn and winter, and across to the Rocky Mountains”. North America has a second crane, the sandhill crane, which the article counts as a species of its own.",
+   "key_sha256": "9e970e7b4e322bc918979d15cefff15eae27270c66f302dfeea7238d336f0170",
+   "note": "The quote matches Audubon, The Birds of America, vol. 5, 1840–44, p. 195. The article names the sandhill crane as one of \"only […]\".",
+   "rests_on": [
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "in 1967 the bird was declared endangered. Another sentence says that the loss of its habitat and overhunting made it critically endangered, and names no year.",
+   "key_sha256": "9f8f0094d9161c02d7fbb44fb73bdd43a129f1975299d309b9ca276df3b93efe",
+   "note": "The grounds say \"declared endangered in 1967\". The second sentence says habitat destruction and […]\" and gives no year.",
+   "rests_on": [
+    "wp:Conservation_efforts/p2/s5",
+    "wp:Conservation_efforts/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "pop-old",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The surviving wild flock: about 560 birds",
+   "key_sha256": "432965fef30331346dfa62c0eeb745d0fcc46738601e1cadc72fa7188b52d4fe",
+   "note": "The grounds say \"about 560 individuals […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "pop-new",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two reintroduced flocks: about 140 birds",
+   "key_sha256": "26954ae2c065ba5059bfa815953f659213bdf854030075b5fdfecdb960bc4af4",
+   "note": "The grounds say \"about 140 individuals […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "pop-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In captivity: 130 birds",
+   "key_sha256": "2a2e652d30294b4154bd4a4f236bddfa4cf039fd2ed7af2eaa190381886c4245",
+   "note": "The source says \"an additional 130 […]\" in the same clause as \"about 140\". The \"about\" may carry over to the 130, and the line gives the bare figure.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting it is banned, yet illegal hunting has gone on, though a hunter may face a heavy fine and perhaps prison.",
+   "key_sha256": "0622beaf7e058371f80ec962bc91f8c30fa95ebf04ebfd5ef65721208a0e3543",
+   "note": "The grounds say \"Even with hunting […]\". \"May face a heavy fine and perhaps prison\" keeps both hedges.",
+   "rests_on": [
+    "wp:Conservation_efforts/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many pairs lay two eggs, yet both chicks almost never live long enough to fly. So one egg was taken from nests with two, to raise cranes in captivity. Done every other year, this did not make the wild cranes breed any worse.",
+   "key_sha256": "36c7200ac234a21785f62d804e6f12ef5f695ccaf43e2a582fa0f50de2cc76f0",
+   "note": "The line follows \"many breeding pairs […]\" and \"removals in alternating […]\".",
+   "rests_on": [
+    "wp:Conservation_efforts/p5/s1",
+    "wp:Conservation_efforts/p5/s2",
+    "wp:Conservation_efforts/p6/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A man played the part of a male crane for three years. George Archibald walked, called and danced with Tex, a female hatched in a zoo, to get her ready to breed.",
+   "key_sha256": "eca8dc40cb2337cd9dd7bf1c6c408f36cefaecaa1b8ecacad8b0f7b0a089c3ba",
+   "note": "The grounds say \"Archibald spent three […]\", and Tex was \"a female whooping […]\".",
+   "rests_on": [
+    "wp:Conservation_efforts/p7/s1",
+    "wp:Conservation_efforts/p8/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He pioneered several ways of rearing cranes in captivity. In one, the human handlers wear crane costumes.",
+   "key_sha256": "c6b464d35fa87a890dac3ec1b91f5e4df5c85e2852dd3a1fee2418503c27e9e1",
+   "note": "The grounds say \"pioneered several techniques […]\".",
+   "rests_on": [
+    "wp:Conservation_efforts/p7/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes can be told apart by their voices: recordings of their calls are turned into a “voiceprint”. A male known as “Lobstick” lost his band, was recognised by his voice, and was then confirmed as more than 26 years old.",
+   "key_sha256": "e0c2f0b2ea32b86a236a50ce612f21ba343b37ab51b30e8e6dc2ae53ffb4c0c1",
+   "note": "The grounds say a \"voiceprint\" of […] is made from recorded calls, and that Lobstick \"lost his band […]\".",
+   "rests_on": [
+    "wp:Individual_recognition,_territorial_and_partnership_fidelity/p2/s1",
+    "wp:Individual_recognition,_territorial_and_partnership_fidelity/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male, Canus, was a wild chick, hurt and rescued, in 1964. When he died in 2003 he was father, grandfather or great-grandfather to 186 whooping cranes bred in captivity.",
+   "key_sha256": "f324f7c748f2c689fbcbae311444c849ce373bb826dedb7a134afdd7861222ab",
+   "note": "The grounds say Canus was \"rescued in 1964 […]\" was \"the sire, grandsire […]\".",
+   "rests_on": [
+    "wp:Conservation_efforts/p9/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from its “whooping” calls.",
+   "key_sha256": "9033fdb77cf8df764c2865c5979c167751f9de35ba6aa32f57fb73702fa1005e",
+   "note": "The grounds say it was \"named for its […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. He set it among the herons and cranes and gave it the name Ardea america.",
+   "key_sha256": "f7fca5513c258f97ab0ed2a78b97a5163d219baa4a92b1f40d5e416367a2fac9",
+   "note": "The grounds say it was \"formally described […]\", who \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue crabs and acorns are foods of the winter; wheat is waste grain that migrating cranes eat.",
+   "key_sha256": "4832554d31358792ff30f0a392e58081fe03cec9aaf5bd9b778fafacfc3b48e6",
+   "note": "Blue crabs are food for cranes \"wintering at Aransas\", acorns are eaten \"In their Texas […]\", and \"Waste grain, including wheat… is an important […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to North Carolina”, and the map does not draw it: the far end of the stretch the book gives (“From … to”): a limit, not a land of its own.",
+   "key_sha256": "eaaf8c8de71139b7f1491b107c74969e465d89c09fd5a3cc4f1b5064c22e3ce4",
+   "note": "In \"From Texas to North Carolina during autumn and winter\", North Carolina is the end point of a span. Treating it as a limit and not drawing it as a land of its own fits the book's words.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “across to the Rocky Mountains”, and the map does not draw it: a limit (“across to”), and a range of mountains, not a land.",
+   "key_sha256": "3a4c9412da32c054a4e0fa0222a7d76add9c783cfd5264f2dfa9bb9dc3706fa4",
+   "note": "The book's words \"and across to the Rocky Mountains\" give a direction and limit, and name a mountain range, not a land of the map. The note says exactly this.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas is filled from a book of 1840–44, the other four lands for sentences of Wikipedia’s. The United States and Canada are filled only in these parts, and each part is filled whole, though the cranes use far less of it: in Texas the coast, in Alberta and the Northwest Territories one national park and the country round it. Not filled: North Carolina, which the book alone names, and where the lines below have no crane; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range, which the last line below tells of.",
+   "key_sha256": "7eb409ec40c7558528dee88a74a3c267ca4dd76957f4914bc0e7ef17a212d0dd",
+   "note": "Each claim matches its ground. Texas comes from Audubon 1840–44, and the other four lands from Wikipedia sentences. \"Coastal Texas\" and \"Wood Buffalo National Park ... and the surrounding area\" support the parts named. Oklahoma is a \"migratory stopover\", the Florida reintroduction \"is considered a failure\", and the former range reached \"southward to Mexico\".",
+   "rests_on": [
+    "habitat15",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “From Texas”. The legend’s word rests on: “during autumn and winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fdab7fd63b611659d37a62d4d2dd9a0166c3f5d72e25f898e9ffc856090966f8",
+   "note": "\"From Texas to North Carolina during autumn and winter\" makes Texas the end of a span, much like the limit \"to North Carolina\", which the page does not fill. It is unclear whether the book says the bird is found in Texas itself, though \"during autumn and winter\" would support \"Winters\" if it does.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northwest Territories” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Northwest Territories”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "23dbbb7dcfaf8392dddb509fbca09de55ef06f1990a1d977e16754dfeee3b207",
+   "note": "The population \"migrates between coastal […]\", whose protected areas anchor \"the population's […]\". That says it breeds in the Northwest Territories.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Alberta” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8a8cb65a53d9d73234bbb89efd064b97a64405c94800b793a27c96c1c2abc2b0",
+   "note": "The ground says only that \"Wood Buffalo National […]. It does not say plainly that cranes nest in the Alberta part, and it speaks of a past time.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Wisconsin” and “Louisiana” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Wisconsin and Louisiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4328bcde4659a058dfe86739fcf435cbae26e27d765990387bb8efd5579c8abc",
+   "note": "The ground has \"two reintroduced populations […]\", which states breeding in both lands.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "35f30e0d44e2e09e3c133a3b7067772e14ebb93b208810bd25e7004b823bfdfc",
+   "note": "\"is an endangered […]\" states no other status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e4e21ee59c04f496440eca9c2463112c887efb59acd737333301af94e4b24f7b",
+   "note": "\"the endangered Florida panther\" is the status of another animal, not of the bird.",
+   "rests_on": [
+    "wp:Predators/p1/s8"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1418b372fc86020332eb51f54c6f32a86d5245ad074759a1f24297e6e7a37c36",
+   "note": "The \"Endangered Species Act\" is a national law, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_efforts/p11/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Down to 21 birds",
+   "key_sha256": "0fcdaacb220f258f71bb16395c8ba1b71e8ae097c747f0fc97a7acd68048c106",
+   "note": "The grounds say \"just 21 wild […] title \"Down to 21 birds\" can be read as the whole species, which counted 23.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Conservation_efforts/p7/s1",
+    "wp:Conservation_efforts/p16/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Conservation_efforts/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its height",
+   "key_sha256": "5fd2fb4e7cf5dbb2e95d20b371a0a9e54dd4ec644ef698495b143cbefd78082e",
+   "note": "The row stands beside the figure the sentence gives as how tall the species can \"stand ... in height\" (1.24 to 1.6 m). The label claims only that this is its height.",
+   "rests_on": [
+    "wp:Size/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f3d0d7a5f4da40cd4447956bb609461a99d5312838d28db5b48e67d37f0886ea",
+   "note": "The row stands beside \"Wingspan, at least […]\". \"Its wings, spread\" is a plain word for the wingspan, and the figure under it keeps the hedge as \"usually\".",
+   "rests_on": [
+    "wp:Size/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8a1a88f58b3758b5c37e06fafaf73b5e494dd58a7af5d6d2ccb4136a5f7db39d",
+   "note": "The part holds the tallest-bird claim, the length, height, wingspan and masses, the 1840–44 book's measurements, and the colours of adult and young birds. All of this is size and look.",
+   "rests_on": [
+    "wp:Size/p1/s2",
+    "wp:Size/p1/s8",
+    "size9",
+    "size13",
+    "wp:Size/p1/s3",
+    "wp:Size/p1/s4",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "25d05b4b7121ffe38d1e5e2a6747f8fb8d937a9eaf45377550c134015f8f6bd3",
+   "note": "The part holds the loud calls carrying several kilometres, the book's cries and syllables, the pair's \"unison call\" and how it holds its neck and legs in flight. These are voice and behaviour, and the title claims no more.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "voice5",
+    "wp:Vocalizations/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c4a5340d5068f8cf7824b37b80ff8ccdd6b896cb7e020ed2c073cd2862478416",
+   "note": "The part gives where it breeds (Northwest Territories, Alberta, Wisconsin, Louisiana), where it winters (coastal Texas), its stopover in Oklahoma, the failed Florida flock, its former range and the old book's range. All of this is where the bird lives or lived, which the title fits.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s6",
+    "habitat15",
+    "habitat15",
+    "habitat15",
+    "habitat15",
+    "habitat15",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A female’s weight, on average: 6.2 kg",
+   "key_sha256": "0508fd8d6f273dbeb33c4fa2f01ba4832740b8b97f274d15262a17675123575f",
+   "note": "The grounds say \"females weigh 6.2 […]\". The line keeps the figure, the unit and the hedge \"on average\", and says it of the female.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "By the middle of the 1900s its old nesting grounds had shrunk to one last place: the muskeg in and round Wood Buffalo, a national park that lies in Alberta and the Northwest Territories of Canada.",
+   "key_sha256": "4802a31d217080d64a31db9642a1403428b445a085ce46e3b3da91c1d76621bc",
+   "note": "The grounds say \"By the mid […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book has it stalk “over the withering grasses with all the majesty of a gallant chief”.",
+   "key_sha256": "e4d9530ca930687daf6ed5a7c81a0be686612bb207ce979002797afd35198bac",
+   "note": "The quotation \"stalks over the withering grasses with all the majesty of a gallant chief\" matches Audubon's Birds of America (1840–44), p. 189. \"The same book\" refers to an earlier line that is not given here, so I can only judge it as far as the grounds show this book.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Parents often go on feeding their young for 6 to 8 months. After about a year the tie between them ends.",
+   "key_sha256": "1a297dbe40d8c5583cb48ab191b9eab493271a4363de9547adcc4cf65b5e1d40",
+   "note": "The grounds say \"often feed the […] that the relationship ends \"after about 1 year\". Both hedges, \"often\" and \"about\", are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Texas is filled whole, though its sentence names only the state’s coast on the Gulf. A book of 1840–44 names Texas and North Carolina too, as the two ends of a stretch where its Whooping Crane was in autumn and winter; ends of a stretch are not drawn, and Texas is filled for Wikipedia’s sentence alone.",
+   "key_sha256": "e1a033fea8f76817faf50180a7453f7051884b7377f11ff77d8161ac1222de32",
+   "note": "Wikipedia's sentence names only \"the Gulf coast […]\", and the map fills Texas whole under Winters. The book's words \"From Texas to North Carolina during autumn and winter\" are rightly treated as the ends of a stretch and not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Among the cranes reintroduced in the east, nearly 20% of all deaths come from shootings, on an estimate by the International Crane Foundation.",
+   "key_sha256": "4cd953bf50265c4740cc5e2116332649418c633b4ef73cd65ce5469aad25f4f3",
+   "note": "The grounds say \"the International Crane […]\". The line keeps both \"nearly\" and \"estimate\".",
+   "rests_on": [
+    "wp:Reintroduction/p2/s10"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “From Texas to North Carolina”, and the map does not draw it: the two ends of a stretch (“From … to”): limits, not lands of their own.",
+   "key_sha256": "00c76531a5824e42b76cb834f25c0b0a50fceeef995759295cd8a5d712f892f2",
+   "note": "The book says \"From Texas to North Carolina during autumn and winter\". The line names this wording correctly as the two ends of a stretch, which the map does not draw.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. The United States and Canada are filled only in these parts, and each part is filled whole, though the cranes use far less of it: of Texas, the coast. Not filled: Alberta, which the article names only as one of the two lands that the national park of the nesting grounds lies in; North Carolina, which only a book of 1840–44 names, and where the lines below have no crane; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range, which the last line below tells of.",
+   "key_sha256": "c4dfeed349543bb360a44e872ddd39b512fcbcef5427f52eb75f5c4b9634974a",
+   "note": "The filled lands (Northwest Territories, Wisconsin, Louisiana, Texas) match the sentences, and Texas is named only as \"the Gulf coast […]\". The reasons for the unfilled lands match their sentences: Alberta only as where the park lies, North Carolina only in the 1840–44 book, Oklahoma as a \"migratory stopover\", Florida's reintroduction \"halted and is […]\", and Mexico as the former range.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Besides these, the article counts an additional 130 birds in captivity.",
+   "key_sha256": "75f32e72a6c653a9ee2439276b80f1f612bd913bc8ad0b1cf6fd883b0aae1053",
+   "note": "The grounds say \"an additional 130 […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Winters”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "663739a813b1a38c718ebfa1fe999c34fa52c0fb8e98adeeca6f0d18220b44a3",
+   "note": "The sentence says \"Breeding populations winter […]\", which supports Winters. The coast is only part of the state, and the page's rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Down to 21 wild birds",
+   "key_sha256": "776722f6dbeab406086ac1dabb3ff28c84774cc7625bfe7d60d1f5d0fa5b96c4",
+   "note": "The grounds say \"left just 21 […]\", so the title \"Down to 21 wild birds\" says nothing more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Conservation_efforts/p7/s1",
+    "wp:Conservation_efforts/p16/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Conservation_efforts/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a180d9a0bdc5114c7d3beb61d6c1a392518aac44e638e275a13620e91101d503",
+   "note": "The part gives the bird's breeding, wintering and stopover places, its former range and an old book's range, all from the grounds. The plain title \"Where it lives\" claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "habitat15",
+    "habitat15",
+    "wp:Distribution_and_habitat/p3/s1",
+    "habitat15",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Texas is filled whole, though its sentence names only the state’s coast on the Gulf. A book of 1840–44 names Texas and North Carolina too, as the two ends of a stretch where its Whooping Crane was in autumn and winter; ends of a stretch are not drawn, and Texas is filled for Wikipedia’s sentence alone.",
+   "key_sha256": "39ef4c0f0b1ef0b640da044a61f63e1bdd19619139644181fee34cbcf494908f",
+   "note": "The Wikipedia sentence names only \"the Gulf coast […]\". The 1840–44 Audubon book gives \"From Texas to North Carolina during autumn and winter\", so Texas and North Carolina are the two ends of a stretch, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map is filled only for sentences of Wikipedia’s. The United States and Canada are filled only in these parts, and each part is filled whole, though the cranes use far less of it: of Texas the coast, and of Oklahoma one refuge, where they stop on migration; the legend’s word for that is “Lives”. Not filled: Alberta, which the article names only as one of the two lands that the national park of the nesting grounds lies in; North Carolina, which only a book of 1840–44 names, and where the lines below have no crane; Florida, where the try to bring them back failed; and Mexico and the rest of the old range, which the last line below tells of.",
+   "key_sha256": "d10599b01493fa5bebe93cc76f999cb5799922501056def11dc9df2c730c48bc",
+   "note": "Most of the note matches its grounds: Oklahoma's \"migratory stopover\" is put under \"Lives\", the Florida try \"is considered a failure\", and the old range reached \"southward to Mexico\". But the article does not name Alberta only as a place the park lies in: it says the muskeg \"in Wood Buffalo […]\", which names Alberta as a nesting place.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Oklahoma” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oklahoma”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "60f2c195c10b93643fe9a3a80a2616c28d6d803640625ec94225348a3f99cfc6",
+   "note": "The sentence names a part of Oklahoma, \"The Salt Plains […]\", as \"a major migratory stopover\" used \"annually\". A stopover on migration is not clearly 'lives' there, so it is unclear the sentence carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "01a4d2089e206b454a0fb06c6b77e3b23f1ea143e41fd9be31462f9c0cde6628",
+   "note": "The title \"Where it lives\" stands over the range: breeding, wintering and stopover sites, the failed Florida flock, the former range and the book's range. It claims nothing beyond those.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "habitat15",
+    "habitat15",
+    "wp:Distribution_and_habitat/p3/s1",
+    "habitat15",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled only for sentences of Wikipedia’s. The United States and Canada are filled only in these parts, and each part is filled whole, though the cranes use far less of it: of Texas, the coast. Alberta is not filled, though the national park of the old nesting grounds lies in it as well as in the Northwest Territories: the map fills the one of the two that the article names as the land where the flock breeds. Not filled either: North Carolina, which only a book of 1840–44 names, and where the lines below have no crane; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range, which the last line below tells of.",
+   "key_sha256": "cb240201cd21e71f8b264a5b3b2b16ee55e7bf7bf3cb368cc4ffaf24a7d18a5b",
+   "note": "Most of the note holds: the article gives NWT as the breeding land ('migrates between coastal […]'), names North Carolina only in the 1840–44 book, and gives the Oklahoma stopover, the failed Florida reintroduction and the former range south to Mexico. But the opening is garbled and says more than the grounds: 'each part is filled whole, though the cranes use far less of it' is grounded only for Texas ('Gulf coast of Texas'); nothing says the cranes use only part of Louisiana, and Wisconsin's range has 'expanded ... in Wisconsin and […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The map is filled only for sentences of Wikipedia’s. Of the United States and Canada it fills only these four parts. Texas is filled whole, though its sentence names only the coast. Alberta is not filled, though the national park of the old nesting grounds lies in it as well as in the Northwest Territories: the map fills the one of the two that the article names as the land where the flock breeds. Not filled either: North Carolina, which only a book of 1840–44 names, and where the lines below have no crane; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range, which the last line below tells of.",
+   "key_sha256": "5e7fda39b3efca4d350e256517cb5e59b8322271c57ae427f396e0cfd4fcbbe8",
+   "note": "Most of the note matches its grounds: the map fills Northwest Territories, Wisconsin and Louisiana (breeds) and Texas (winters), and Texas's sentence names only 'coastal Texas' / 'Gulf coast of Texas'. Two parts are unclear: the line below quoting the book gives a range 'From Texas to North Carolina during autumn and winter', so 'where the lines below have no crane' can be read against it; and the old range 'to Mexico' is told in the next-to-last line shown, not 'the last line below'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Of the United States and Canada it fills only these four parts. Texas is filled whole, though its sentence names only the coast. Alberta is not filled, though the national park of the old nesting grounds lies in it as well as in the Northwest Territories: the map fills the one of the two that the article names as the land where the flock breeds. Not filled either: North Carolina, which only a book of 1840–44 names; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range.",
+   "key_sha256": "58034cfd103af879d5e426d6099056b6a688aae0f3e7b81f1ea43c6a197f3a18",
+   "note": "The grounds carry each claim. The map fills four areas (Breeds: Northwest Territories, Wisconsin, Louisiana; Winters: Texas). The Texas sentence names only the 'Gulf coast […]'. Wood Buffalo lies in 'Alberta and Northwest Territories', but the article names only 'the Northwest Territories' as the breeding range. North Carolina appears only in the 1840–44 Audubon book, Oklahoma's Salt Plains refuge is a 'migratory stopover', the Florida reintroduction 'has been halted […]', and Mexico belongs to the former range.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "608",
+   "verdict": "true",
+   "line": "Texas is filled whole, though its sentence names only the state’s coast on the Gulf. The Northwest Territories, Wisconsin and Louisiana are filled whole too.",
+   "key_sha256": "573d1cb64ca089f07a41390b10450ae77fc31f7ceec2cd06bc04f9f75c61e1f9",
+   "note": "The Texas sentence names only \"the Gulf coast […]\", and the line says so plainly. The legend fills Northwest Territories, Wisconsin and Louisiana under Breeds, as their sentences give them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Of the United States and Canada it fills only these four parts. Alberta is not filled, though the national park of the old nesting grounds lies in it as well as in the Northwest Territories: the map fills the one of the two that the article names as the land where the flock breeds. Not filled either: North Carolina and the Rocky Mountains, which only a book of 1840–44 names, as ends of the range it gives its Whooping Crane; Oklahoma, where cranes stop on migration at one refuge; Florida, where the try to bring them back failed; and Mexico and the rest of the old range.",
+   "key_sha256": "42a12ed258270bf1c1d2f81b6f0facf5846c282d8ba6505d50cc7002b2a9188c",
+   "note": "The park lies in \"Alberta and Northwest Territories\", but the breeding sentence names only \"the Northwest Territories, Canada\". The rest is carried by the grounds: North Carolina and the Rocky Mountains appear only in Audubon's 1840–44 range words, Oklahoma is a \"migratory stopover\", the Florida reintroduction is \"halted and is […]\", and Mexico belongs to the former range.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "608",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "2544b00568355081ca59d9894850e6b81dae12cb16e757623ec9dba43389df2c",
+   "note": "The title stands over the breeding grounds (Northwest Territories, Wisconsin, Louisiana) and the winter grounds (Texas), which are where the bird lives. The past range and the book's range beneath it are each marked as past (\"Once\", \"A book of 1840–44\"), so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat15",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "609",
+   "verdict": "true",
+   "line": "A “guard call” apparently warns the partner that there may be danger.",
+   "key_sha256": "84d9a40651112600f5edebf5b92d5aae60695c09fe6ea19a4378962374e12b95",
+   "note": "The grounds say guard calls are given \"apparently to warn […]\". The line keeps the hedge \"apparently\", and \"there may be danger\" matches \"potential danger\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "609",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of hearing, from high overhead, the notes of “the swiftly travelling but unseen Whooping Crane”.",
+   "key_sha256": "4e9204302e9ebcd88571116493a823f044c726448273f77b445cbe0f16bd6756",
+   "note": "The grounds are Audubon's Birds of America, vol. 5, 1840–44. They say \"he hears from on high the notes of the swiftly travelling but unseen Whooping Crane\", and the line quotes this correctly with the right years.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "609",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0148c52383ecb0cb389e1e6c0e19f2575cd99edec4dfc5a55f5ae8f5cd2bc950",
+   "note": "The title stands over lines on calls (loud calls, unison call, guard call, Audubon's cries) and on how the bird holds its neck and legs in flight. These are all voice or behaviour, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "voice5",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s2",
+    "wp:Description/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Grus americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Blue crabs and acorns are foods of the winter; wheat is waste grain that migrating cranes eat.",
+   "key_sha256": "e1e67ea1d6eda9e6602aa9ab665a90fac2fb410b27751525024c4e32a9d1d932",
+   "note": "Blue crabs are eaten by cranes \"wintering at Aransas\", and acorns \"in their Texas […]\", so both are winter foods. \"Waste grain, including wheat … is an important […]\" carries the wheat clause.",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p2/s1"
+   ]
+  }
+ ]
+}

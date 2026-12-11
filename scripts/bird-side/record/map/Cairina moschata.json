@@ -1,0 +1,32 @@
+{
+ "bird": "Cairina moschata",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1",
+   "why": "“the wild bird, called Pato real, is little known, although a few stragglers are seen as far south as Buenos Ayres”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Central",
+   "why": "Central America, the first of the two regions in the book’s line; the book names no single land of it, and its words do not say whether they take in Mexico",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far south as Buenos Ayres",
+   "why": "a limit (“as far south as”), and the book has only a few stragglers there",
+   "fact": "nd1"
+  }
+ ]
+}

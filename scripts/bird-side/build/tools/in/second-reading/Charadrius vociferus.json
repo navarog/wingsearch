@@ -1,0 +1,92 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "KILDEER-PLOVER.",
+     "picture_has": "KILDEER PLOVER. (between the R and the P only a short, thin, pale grey stroke, not a clear printed hyphen)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. Where the words have a hyphen the picture shows a short thin pale grey stroke at mid-height, close after the R of KILDEER. It is much weaker and thinner than the letters, and unlike the bold black hyphen this same heading type shows in YELLOW-BILLED CUCKOO; it may be a weakly printed hyphen, a stray mark or a pencil mark. Given as a difference so as not to guess in favour of the words. Besides: a pale slanted cross (+) stands just before CHARADRIUS; it looks pencilled by hand, not type, the words leave it out, and it is not counted. All else agrees: capitals of the first line, full stop after PLOVER, comma after VOCIFERUS, Linn. with its full stop.",
+   "words": "THE KILDEER-PLOVER. CHARADRIUS VOCIFERUS, Linn.",
+   "then": "corrected: enlarged to 500 %, the place between “KILDEER” and “PLOVER” holds a short pale stroke that neither reading could take for certain as a printed hyphen or as a blemish; the heading is now its second line alone, the scientific name, which both readings read the same; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads 'CHARADRIUS VOCIFERUS, Linn.' with a large initial C and the rest of the two name words in small capitals, 'Linn.' in italic with its full stop; comma after VOCIFERUS is clear. A faint cross-shaped mark (looks like a pencilled or printed '+') stands before the C, ahead of the first word given, so it is not compared. All letters and marks are clearly legible.",
+    "words": "CHARADRIUS VOCIFERUS, Linn."
+   }
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Apostrophe in Kildeer’s is printed curly, as in the words. A small speck above 'be' is dirt, not a mark of the type.",
+   "words": "The Kildeer’s large eyes seem to be given it to enable it to feed by night as well as by day."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "A small speck stands right after the comma of 'season,'; it is dirt, the comma itself is clear.",
+   "words": "At any time after the breeding season, this species moves in loose flocks, seldom exceeding ten or fifteen individuals, which disperse over the space of an acre or two of ground."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Double quotation marks printed curly, comma inside the closing mark, as in the words.",
+   "words": "In Louisiana, where it breeds and resides at all seasons, it has obtained the name of “Piallard,” so strongly rooted are old prejudices."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "Double quotation marks printed curly, comma inside the closing mark; the syllables are in italics (type style only).",
+   "words": "The Kildeer, or more properly “Kildee,” so named on account of its note, which may be imitated by the syllables kildee, kildee, dee, dee, dee, appear in much greater numbers in the interior than along the coast."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Few are seen in the State of Maine; none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Few winter to the east of Boston, while during the cold season they abound in the Southern States, although thousands spend the most rigorous months in the Western Country."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The flight of the Kildeer is strong and rapid, and is at times protracted to a great distance."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "This species breeds in Louisiana about the beginning of April; in the Middle States a full month later, as well as in the Western Country and farther north."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The print has 'Kildee' here (no r), as the words have.",
+   "words": "The nests are various, some being merely a hollow scooped in the bare ground, while at other times the Kildee searches for a place on the edge of a pond, forms a hollow, and constructs a nest of grass, at the foot of a thick bunch of plants."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'five-eighths' is divided at a line end ('five-' / 'eighths'), so the picture alone cannot show whether the hyphen belongs to the word; 'one-eighth' on the next line is printed with a hyphen inside the line. 'cream-colour' and 'purplish-brown' are hyphened inside the line.",
+   "words": "The eggs are almost always four, pyriform, well pointed at the small end, an inch and five-eighths in length, an inch and one-eighth in diameter at the broadest part, and of a deep cream-colour, pretty generally marked all over with small irregular blotches of purplish-brown and black."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "At this period, or during incubation, the parents, who sit alternately on the eggs, never leaving them to the heat of the sun, are extremely clamorous at sight of an enemy. The female droops her wings, emits her plaintive notes, and endeavours by every means she can devise to draw you from the nest or young."
+  },
+  "food8-1": {
+   "same": true,
+   "note": "'fresh-water' is divided at a line end ('fresh-' / 'water'), so the picture alone cannot show whether the hyphen belongs to the word. A small dash-like speck stands between 'as' and 'well' in the second line, above hyphen height and paler than the type; read as dirt, not a hyphen. 'earth-worms' is hyphened inside the line.",
+   "words": "The food of this species consists of earth-worms, grasshoppers, crickets, and coleopterous insects, as well as small crustacea, whether of salt or fresh-water, and snails."
+  },
+  "food11-1": {
+   "same": true,
+   "words": "They run briskly after the ploughman, to pick up the worms that have been turned out of their burrows."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "Figures read 10, 9, 9½, 20, 6½, 4; the fractions are small piece fractions, both read as 1 over 2. Comma after 'inches' and after '9', semicolons after 9½, 20, 6½ and 4, as in the words.",
+   "words": "Length to end of tail 10 inches, to end of wings 9, to end of claws 9½; extent of wings 20; wing from flexure 6½; tail 4;"
+  },
+  "size5-2": {
+   "same": true,
+   "note": "Fraction is small; read as 3 over 4. 'oz.' with full stop.",
+   "words": "Weight 5¾ oz."
+  }
+ }
+}

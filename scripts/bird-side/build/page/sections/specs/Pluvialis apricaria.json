@@ -1,0 +1,773 @@
+{
+ "bird": "Pluvialis apricaria",
+ "slug": "european-golden-plover",
+ "name": "European Golden Plover",
+ "sources": {
+  "wikipedia": "European_golden_plover",
+  "wikidata": "Q21148"
+ },
+ "why": [
+  "The lead is Iceland’s sign of spring: the article gives a section to the first plover of the year there, and says that a third or so of all these plovers live in Iceland. The story of the missed shot and the book of records is the first fun fact.",
+  "The article has no measure and nothing on the nest, so the length, the eggs, the nest and the food are an 1899 book’s, and the wingspan, the weight and the days on the eggs are Wikidata’s, each named as such. The map is the 1899 book’s, with one place from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf839",
+  "alt": "An old black-and-white engraving of two birds on open ground with tufts of grass. The nearer bird stands side-on on long thin legs, with a speckled back, a short bill and a black face and underside edged with white; a paler bird behind it holds its head up.",
+  "credit": "From Saunders, 1899, p. 547, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Iceland’s sign of spring",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "When the first golden plover is seen in Iceland, spring has come: so Iceland’s folklore says. The bird spends the summer there.",
+      "on": [
+       "wp:Folklore/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Iceland’s news always reports the first sighting. In 2017 that day was 27 March; in 2020 it was 16 March.",
+      "on": [
+       "wp:Folklore/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is most plentiful in Iceland, where about a third of all the world’s birds of this kind live.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "An 1899 book’s measure."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "The length is an 1899 book’s measure; the spread of the wings is Wikidata’s figure."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a rather large plover and quite thickset, with wings only a little longer than its tail. What stands out most is a white band shaped like an S, running from the forehead to the flanks.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book describes the adult male in spring: blackish above and thickly spotted with yellow, black below, with a white line from above the eye down each side as far as the flanks.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Two other golden plovers look much like it: the American and the Pacific. Both are a little smaller and slimmer, with longer legs, and the feathers in their armpits are grey, where this bird’s are white.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "An 1899 book notes the white armpit feathers too, under the name axillaries, and says the bird has no hind toe.",
+      "on": [
+       "size1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It tends to breed on moorland, and on the tundra of the Arctic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Big flocks tend to form on open ground such as ploughed land, short meadows and farmed plains.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "larvæ",
+        "to": "larvæ"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “larvæ” are an 1899 book’s words; the larvæ are the young of the insects."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book lists its food: insects and their young, worms, slugs, small molluscs, the fry (the young) of the common mussel, and a little plant matter.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its chicks depend on craneflies for food in the United Kingdom. In Sweden, march flies matter more to them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest4",
+        "from": "4 in number",
+        "to": "4 in number"
+       },
+       "whose": "An 1899 book’s words."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest, says an 1899 book, is a slight hollow with scanty lining. It is usually in short grass or heather, though often on ground that is quite bare.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs large for the size of the bird: a yellowish stone-colour, handsomely blotched and spotted with rich brownish black.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "inc1",
+      "say": "An 1899 book says the male takes an important part in sitting on the eggs. That begins towards the end of April even on the bleak moors of Northumberland, and later in Northern Europe.",
+      "on": [
+       "range5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a single syllable, sad in sound and falling a little: “tuu”.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes the note as a clear whistling “tlüi”, and the call of spring, in the words of Mr. Abel Chapman, as “tirr-pēē-yŏu”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It flies fast and powerfully, with regular beats of the wings.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "breeds in the British Islands",
+       "to": "breeds in the British Islands"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "most plentifully and generally distributed",
+       "to": "the colder months of the year"
+      }
+     },
+     {
+      "area": [
+       "ISL",
+       "FRO",
+       "sub-northern-europe"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "a regular visitor to Iceland",
+       "to": "Northern Europe"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+       "on": [
+        "nest3"
+       ]
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "inhabits the tundras of Siberia",
+       "to": "inhabits the tundras of Siberia"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "“Siberia” is the part of Russia that lies in Asia, and Russia in Asia is filled whole for it. That is more land than the book means: it has the bird only as far east as the Yenesei, and another, smaller plover in its place farther east",
+       "on": [
+        "range3"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest3",
+       "from": "has been found on Jan Mayen and in Greenland",
+       "to": "has been found on Jan Mayen and in Greenland"
+      },
+      "why": "the book says only that the bird has been found there in summer, and sets the two against the lands it visits regularly; neither is filled under its own name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "breeding as far south as the moors of Brabant",
+       "to": "sparingly in Switzerland"
+      },
+      "why": "the names stand after “as far south as”: they tell how far south the breeding lands reach, and a limit is not filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Over the rest of the Continent",
+       "to": "to Cape Colony"
+      },
+      "why": "“the rest of the Continent” names no land by itself, and the bird only passes there; the basin of the Mediterranean is a sea’s, not a land; to Madeira and down the coast of Africa the book has the bird only wandering, and “to Cape Colony” says how far"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "It visits Novaya Zemlya",
+       "to": "It visits Novaya Zemlya"
+      },
+      "why": "the book says only that the bird visits it, and the map fills nothing under that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "as far east as the Yenesei",
+       "to": "its representative in Eastern Siberia"
+      },
+      "why": "a limit (“as far east as”) at a river; in Eastern Siberia the book has another, smaller plover in this bird’s place"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range4",
+       "from": "has been found in Turkestan, Baluchistan and Sind",
+       "to": "has been found in Turkestan, Baluchistan and Sind"
+      },
+      "why": "the book says only that the bird has been found there in winter; the three are old names of lands in Asia, and none is filled under that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “British Islands” the United Kingdom and Ireland are filled, as “All year”: the book has the bird breeding there and most plentiful in the colder months. Northern Europe is filled whole, as the region that the map has under that name. Russia in Asia is filled whole for the book’s “Siberia”, though the book has the bird only as far east as the Yenesei. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range1",
+     "nest3",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BLR",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Belarus"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for Belarus, which is marked for a sentence of Wikipedia’s. Northern Europe is filled whole as a region, under “Breeds”: Denmark is not marked apart from it, though the line under Conservation says the bird no longer breeds there. No land is marked “Winters”: the milder parts of Europe, north-west Africa and south-west Asia are no lands of their own, the Mediterranean is a sea, Denmark and Ireland are named only as the two ends of a span, and Algeria, Egypt and Iran would stand apart from the other fills. Russia in Asia is filled whole, though the first line under the map ends the breeding lands in central Siberia; Russia in Europe is not filled, for no words of the legend or of the lines under the map name it. Germany, Belgium and Poland, where the bird is declining or gone as a breeder, are not filled. Nor are Canada, Gambia, Pakistan and India: a line under the map tells only of strays there.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "con1",
+     "con1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands stretch from Iceland in the west to central Siberia in the east. The most southerly breeding birds are in Wales and Belarus.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A small group that bred on Dartmoor, in the south-west of England, died out in about 2010.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it moves south-west, to milder parts of Europe, north-west Africa and south-west Asia. It is then found from Denmark west to Ireland, and southward to the Mediterranean region, where Algeria, the north of Egypt and Iran’s coast on the Caspian Sea are the farthest places named.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book has it breeding in the British Islands, but most plentiful and most widely spread there on its migrations and in the colder months of the year.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Birds that strayed far have been recorded on Canada’s east coast, in Gambia, and in Pakistan and northern India.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Taken as a whole, the species is secure. At the southern edge of its breeding range, though, it is declining or gone in several countries; Britain, Germany and southern Sweden are among those named.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Denmark, Belgium and Poland it no longer breeds at all.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Europe’s fastest game bird is the golden plover, not the red grouse. An argument over just that, after Sir Hugh Beaver missed a shot at one in Ireland in 1951, could not be settled from any reference book.",
+      "on": [
+       "wp:Origin_of_Guinness_World_Records/p1/s1",
+       "wp:Origin_of_Guinness_World_Records/p1/s2",
+       "wp:Origin_of_Guinness_World_Records/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "So Sir Hugh, who ran the Guinness Breweries, had a book made to answer such questions. It became the Guinness World Records, and the first one sold very well within months.",
+      "on": [
+       "wp:Origin_of_Guinness_World_Records/p1/s1",
+       "wp:Origin_of_Guinness_World_Records/p1/s5",
+       "wp:Origin_of_Guinness_World_Records/p1/s7",
+       "wp:Origin_of_Guinness_World_Records/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When the birds are on passage, their clear whistle is often heard by night over large towns, says an 1899 book.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The chicks run as soon as they have hatched, an 1899 book says, but cannot fly for a month or five weeks.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Inside Europe the name can be cut down to “the golden plover”. It is also called the greater or the Eurasian golden plover.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Icelanders call it Heiðlóa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it in 1758 and named it Charadrius apricarius. Today it is placed in another genus, Pluvialis.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Pluvialis, the first word of its scientific name, is Latin for “relating to rain”: people believed that golden plovers gathered in flocks when rain was on its way.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The second word, apricaria, is Latin as well, and has to do with basking in the sun.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Golden Plover” and uses the scientific name Charadrius pluvialis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book gives the wing as 7·5 inches, which is 19.1 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the measure of one folded wing says little to a child; the ruler sets the length against the spread wings"
+  },
+  {
+   "say": "Wikidata gives a clutch of 4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it agrees with the 1899 book, whose words stand as the figure"
+  },
+  {
+   "say": "The bird has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "needs “subspecies” explained; Its names is full"
+  },
+  {
+   "say": "The two brothers who were asked to make the book of records ran an agency in London that checked facts.",
+   "on": [
+    "wp:Origin_of_Guinness_World_Records/p1/s6",
+    "wp:Origin_of_Guinness_World_Records/p1/s7"
+   ],
+   "why": "about people, not about the bird; the fun fact is long enough"
+  },
+  {
+   "say": "The shooting party was held on 10 November 1951 in County Wexford, at a place called the North Slob.",
+   "on": [
+    "wp:Origin_of_Guinness_World_Records/p1/s1"
+   ],
+   "why": "place and day of a story about people; the fun fact keeps the year and the land"
+  },
+  {
+   "say": "An 1899 book: in spring the male has a white forehead, a tail barred with brown, and black bill, legs and feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "Size and look is full; the line under the look keeps the yellow spots, the black under parts and the white line"
+  },
+  {
+   "say": "An 1899 book: the yellow marks on the inner wing feathers are of an oak-leaf pattern.",
+   "on": [
+    "size1"
+   ],
+   "why": "a fine detail that needs the feathers of a wing explained"
+  },
+  {
+   "say": "An 1899 book: in summer it is a regular visitor to Iceland, the Faroes and Northern Europe.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the words stand in the map’s legend, and the first line under the map says where it breeds today"
+  },
+  {
+   "say": "An 1899 book: it passes the cold season in the basin of the Mediterranean and wanders down the coast of Africa to Cape Colony.",
+   "on": [
+    "range2"
+   ],
+   "why": "Range has three tiles; the article’s winter lands are told there, and “About this map” shows the book’s words"
+  },
+  {
+   "say": "An 1899 book: on the tundras of Siberia a smaller plover is the commoner one, and takes this bird’s place farther east.",
+   "on": [
+    "range3"
+   ],
+   "why": "needs the other plover’s old name explained, which no ground of this page does; the small line in the legend says as much as is needed"
+  },
+  {
+   "say": "For Icelanders the bird stands for womanhood too.",
+   "on": [
+    "wp:Folklore/p1/s3"
+   ],
+   "why": "the page ran long; the lead keeps to the first plover of spring"
+  },
+  {
+   "say": "Such places reach from lowland plains up to subarctic plateaus. They are typically flat, with a moderate cover of plants, and near wetlands.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; the line above it names the open ground"
+  },
+  {
+   "say": "An agreement to conserve the migratory waterbirds of Africa and Eurasia, AEWA for short, applies to this plover.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "the page ran long; a long name of an agreement says little to a child"
+  },
+  {
+   "say": "Its genus today is Pluvialis, which Mathurin Jacques Brisson, a zoologist from France, set up in 1760.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the first name and what the two Latin words mean"
+  },
+  {
+   "say": "Wikidata gives a weight of 32.8 g, marked as the weight at birth.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the page ran long; the adult’s weight is shown"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as 2 by 1·4 inches.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the page ran long; a measure in inches that the packet gives as no number"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives none. The 1899 book’s 11 inches (27.9 cm) stands on the face, named as the book’s; it is the measure of the book’s own specimen or type, not a span.",
+  "The wingspan: the article gives none. Wikidata’s 72 cm (its source is a page of the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 70.",
+  "The weight is Wikidata’s, from a paper on the body sizes of birds: 175 g, marked “adult weight”. Its second weight, 32.8 g marked “birth weight”, is among the candidates.",
+  "The clutch: the article gives none. The 1899 book’s “4 in number” stands as the figure, in the book’s words; Wikidata’s “litter size” of 4 agrees and is among the candidates.",
+  "Days on the eggs: the article gives none; Wikidata’s 29 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The call: the article writes it “tuu”, the 1899 book “tlüi”, with a spring call after Abel Chapman. Both are shown, each as its source’s.",
+  "The lead: the article’s two long sections are the Icelandic folklore and the book of records. Iceland’s spring is taken as what the bird is known for; the book of records is a fun fact, and so is the answer the article gives to the argument (the plover is the faster).",
+  "“Game bird” in the fun fact is the article’s term and is not explained: no ground of this page explains it.",
+  "The map, the British Islands: the book’s words fill the United Kingdom and Ireland. They are drawn “All year”, because the book has the bird breeding there and most plentiful on migration and in the colder months. Wales, which the article names as the southern end of the breeding lands, and Britain, where the article has the numbers falling, lie inside this fill.",
+  "The map, the north: the book’s “Northern Europe” is the name of a region of the map’s set and is filled whole as that region, under “Breeds” with Iceland and the Faroes. The book calls the bird a regular visitor there in summer and goes on with “and breeding as far south as”; by the ruling of 7 Dec 2026 on a summer visitor the season is the legend’s word. The region takes in Norway with Svalbard and Jan Mayen, Sweden, Finland, Estonia, Latvia, Lithuania, Denmark and some small islands; of these the sources name only Sweden and Denmark (the article) and Jan Mayen (the book, as a place where the bird has been found). A first reader doubted the region for the lands the book does not show to be meant (the British Islands, the Baltic lands); the small line in the legend now says that the region is filled whole also where the book may mean less.",
+  "The map, Denmark: the article has the bird gone from Denmark as a breeder and names Denmark as the eastern end of a span of winter lands. A first build marked its main part “Winters” for that sentence (clause “end”); the second reader doubted that an end of a span says the bird winters in the land itself, and the fill was taken out. Denmark now lies unmarked inside the Northern Europe that is filled as “Breeds” for the 1899 book; the line under the map says so.",
+  "The map, Belarus: marked “Breeds” for the article’s sentence that names it, with Wales, as where the most southerly birds breed (clause “end”; it lies next to the filled Northern Europe).",
+  "The map, Siberia: by the ruling of 7 Dec 2026 the book’s “Siberia” is drawn as Russia in Asia, filled whole, under “Lives” (the book’s word is “inhabits”). The book ends the bird at the Yenesei and has another plover in Eastern Siberia; the article ends the breeding lands in central Siberia. The fill is more land than either means, and the small line in the legend says so. Russia in Europe is not filled: no source names it, and the book’s Novaya Zemlya is no area of the set.",
+  "The map, not filled: Greenland and Jan Mayen (the book: found there in summer, set against the lands visited regularly; Greenland is also a far land that only the old book names); Luxembourg, Germany and Switzerland (the book names them after “as far south as”, a limit; the article has the bird declining or gone at that edge); Madeira and the coast of Africa to Cape Colony (the book: wandering); Turkestan, Baluchistan and Sind (the book: found in winter; the article knows only strays east to Pakistan and India); Algeria, Egypt and Iran (ends of the winter range in the article that would stand apart from the other fills); Poland and Belgium (gone as a breeder); Canada, Gambia, Pakistan and India (strays).",
+  "The winter lands are not drawn: the article names them by parts of continents, by a sea and by the ends of spans, the book by the basin of the Mediterranean. The lines under the map tell them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The article gives no cause for the falling numbers at the southern edge; the page gives none either.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

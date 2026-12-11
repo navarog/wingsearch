@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "OTIS NIGRICEPS."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The first word is printed THIS, a capital T followed by small capitals, as the opening of the text; taken as type style.",
+   "words": "This magnificent bird is one of the largest and finest of its genus, of which it is a typical example, possessing the general habits and manners of its race."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "According to the accounts furnished by this diligent and accomplished observer, the species lives in flocks consisting of numerous individuals, inhabiting the wide and open country."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It appears to incubate on the naked earth, the egg being oval, of an olive brown with obscure spots of darker brown olive."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print goes on after the 4 with '; latitudo, 4 1/3.', which is beyond the words given and was not compared.",
+   "words": "Longitudo corporis ab apice rostri ad apicem caudæ, ped. 4"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Though the specimen from which the figure in this Plate is taken was brought from the high lands of the Himalaya, it is by no means confined to that locality, as Lieut. Col. Sykes noticed it abundantly in the country of the Mahrattas, where it is accounted one of the greatest delicacies of the table."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The female resembles the male in plumage, but is nearly one third less."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The top of the head and crest are jet black; the neck white; the upper surface and tail are of a rich brown colour barred with small zigzag lines of black; the outer wing-coverts are black with a few white spots; the under surface white, except a large black band across the chest, passing from shoulder to shoulder; the bill and tarsi are yellowish."
+  },
+  "look3-1": {
+   "same": true,
+   "words": "The male possesses the gular pouch common to the Otis tarda."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "bird": "Chrysolophus amherstiae",
+ "fills": [
+  {
+   "area": "CN-YN",
+   "kind": "lives",
+   "words": "believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet",
+   "fact": "map1"
+  },
+  {
+   "area": "CN-XZ",
+   "kind": "lives",
+   "words": "believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet",
+   "fact": "map1"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "far northern Myanmar",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "brought into the Napaulese territory, from some distant country to the eastwards",
+   "why": "two specimens were carried there from a land farther east; the book does not give Nepal as a home of the bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "the part of the celestial empire in which it dwells",
+   "why": "an old name for China, given here without the part that is meant; another passage of the book names the parts, Yunnan and Tibet, and the map fills those and not China whole",
+   "fact": "nd2"
+  }
+ ]
+}

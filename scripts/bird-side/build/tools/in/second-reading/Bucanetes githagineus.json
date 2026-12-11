@@ -1,0 +1,26 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "ERYTHROSPIZA GITHAGINEA. Trumpeter Bullfinch."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THOUGH), a paragraph-opening type style; not counted. 'Desert-' stands at a line end and the next line begins with a capital 'Bullfinch', so the hyphen reads as a true compound hyphen, as the words have it.",
+   "words": "Though this bird is as often called the Trumpeter Bullfinch, it is also known by the name of the Desert-Bullfinch, an appellation which conveys at once an intimation of the habitat affected by the bird."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "To call it a Bullfinch appears to me somewhat of a misnomer when one recalls the gay plumage which is generally characteristic of the latter group of birds; and it has been rightly separated under the heading of a distinct genus, Erythrospiza."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is essentially a bird of the Desert region, or of what is usually known to naturalists of the present day as the Mediterraneo-Persic Subregion; and it ranges from the Canary Islands, throughout the whole of North-western Africa, Egypt, Nubia, and Arabia, extending to Palestine and eastwards as far as Scinde."
+  },
+  "voice21-1": {
+   "same": true,
+   "words": "Of the peculiar song, from which the species gets its name of Trumpeter, Mr. Dresser has collected several accounts."
+  }
+ }
+}

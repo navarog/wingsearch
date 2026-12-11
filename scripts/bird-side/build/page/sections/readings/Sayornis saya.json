@@ -1,0 +1,1058 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sayornis saya",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Say’s Phoebe is a tyrant flycatcher of western North America. The places it likes best are dry and desolate.",
+   "key_sha256": "b8b4b440c9fe63510b6ee048521c74ea993c8d8a96cce2d9376e6be53c1f0929",
+   "note": "The grounds say \"passerine bird in […]\", \"across western North America\" and \"prefers dry, desolate areas\". The line drops \"common\", which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, which knows the bird as “Say’s Pewit Flycatcher”, calls it “the principal Flycatcher of unwooded regions”: the chief flycatcher where no woods grow.",
+   "key_sha256": "cd44bd7d17306fd7ee46b5422825ff50972e2e281ca25f573511bb4a118f6f9c",
+   "note": "The 1903 Coues Key gives \"Say’s Pewit Flycatcher\" and \"the principal Flycatcher of unwooded regions\". \"Where no woods grow\" is a fair plain gloss of \"unwooded\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book has it in “open or rocky country, where seen singly or in pairs”.",
+   "key_sha256": "2fc803f22b7b64079dc1411a47de7cf2d0ad6109fa0d7dcbc507ddaf4a9efe30",
+   "note": "The quote \"open or rocky country, where seen singly or in pairs\" stands word for word in the book's passage.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 19 cm",
+   "key_sha256": "9042c59da2950078a14f733dcfc403579efe2e6278f7ea24f673e3548b8ad937",
+   "note": "The sentence says \"The adult bird […]\". The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 33 cm",
+   "key_sha256": "c7b4383223bd4a94a4e67e8ba6103910975c5f0058e425dd27fb0c84558e3fd0",
+   "note": "The sentence says \"has a wingspan […])\". The figure is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of an adult: 21 g",
+   "key_sha256": "fc61cc5650377bac8287c433e0597b969e0122e3e42dee72184ea12a1594b3bf",
+   "note": "The sentence says \"The adult bird ... weighs 0.75 oz […])\". It is said of the adult, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is grey-brown and its tail black. Its underside is a buffy cinnamon colour.",
+   "key_sha256": "21e54d2930928ba299a413f6a808c84558eb59bec59d15f82eff0b84bc35a3f9",
+   "note": "The ground says \"gray-brown above […]\". The line leaves out the orange vent, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it “paler on throat and breast, then changing to cinnamon-brown on the rest of under parts”, and calls the tail “perfectly black”.",
+   "key_sha256": "6adb9f50f4e2310395d16a01526fb0a2d8fa6efd7c578af13a05896810ef0d49",
+   "note": "Both quotes stand in Coues 1903: \"paler on throat and breast, then changing to cinnamon-brown on the rest of under parts\" and \"Tail perfectly black\".",
+   "rests_on": [
+    "look2",
+    "look3"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a chest like a barrel, a head that looks squared off, and a long tail.",
+   "key_sha256": "8d80493e3060e9ab4fda71912bae81a229e12ac93f5ce2c59030e561efdf0ad2",
+   "note": "The grounds say \"barrel-chested bird […]\" and \"The tail is long\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "sizeb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its length as “about 7.50”, the same number that Wikipedia’s article gives in inches, and calls its bill “narrow and slender for a Flycatcher”.",
+   "key_sha256": "580d4cca234061a65c592f2eefba882276f2e8e727b478241bb891cceaabcee9",
+   "note": "The book gives \"Length about 7.50\" and \"narrow and slender for a Flycatcher\", and Wikipedia gives \"7.5 in\". The line only says the number is the same, which holds; the book's unit is not shown, and the line does not claim one.",
+   "rests_on": [
+    "size1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open woodland, savanna and farmland are places where it can be found, usually near water.",
+   "key_sha256": "d118b97fcb7da3b0db9af71614fb45dd715b43221d0c5912915c4233fb4ca6aa",
+   "note": "Grounds: \"found on farmland […]\". The places match and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To breed, it likes open, arid country best.",
+   "key_sha256": "b340f86e58ea57182207ed737c3b598fe925c6147a0b7ce7ac03e305a7668d57",
+   "note": "\"Their preferred breeding […]\" is rendered plainly as \"likes open, arid country best\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding heights include: 300–1,800 m",
+   "key_sha256": "a38b6ab1c35302c59c1d6e5d10975912d3a9c90df72194a84e52f97235e60457",
+   "note": "Grounds: \"broad range of […]\". The number, unit and span match, and \"include\" keeps the source's \"including\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects and almost nothing else: bees, beetles, crickets, flies and grasshoppers are among them.",
+   "key_sha256": "8edfffba4963892f7ccca2181b37d41580fac6e1ac6359bf7dd777334212e7d8",
+   "note": "\"eat insects almost exclusively\" carries \"almost nothing else\". The list \"grasshoppers, flies, crickets […]\" matches, and \"are among them\" claims no more than the source.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to have eaten berries, too.",
+   "key_sha256": "208e306bff4f9d455cb7dd11ef1faaa373bfdd6dc692cce244243261e584e86c",
+   "note": "Grounds: \"have been known […]\". The line keeps the hedge as \"is known to have eaten berries\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes the nest. It is a cup of moss, grass and plant fibres, with a lining of hair and other fine stuff.",
+   "key_sha256": "46d168c5d06f24c2347c6e8a44f6de016cb24ddb21d7471fa027010937e9e7c6",
+   "note": "Grounds: \"made by the […]\" and \"grass, forbs, moss […]\". The line only leaves out forbs, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s list: “mud, straw, moss, feathers, etc.”",
+   "key_sha256": "9b417e27d4b15dcc1681d776758893a4e6c4b005ffe65c8dada15ccaf89b2522",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which says \"Nest of mud, straw, moss, feathers, etc.\". The book, year and words all match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Abandoned mine shafts, wells, canyon walls and the underside of bridges are places where it attaches its nest.",
+   "key_sha256": "5a8109c36840aa7e208276717ea57d9122814e62dbf16cc1841231c89fd21cbd",
+   "note": "Grounds: \"attach their nests […]\". The line names the same four places.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By nature it nests on rocks, says a 1903 book, “but soon adapts itself to buildings”.",
+   "key_sha256": "cc16711686cc699237541778a8251b1d518375d5ed9ab79ccbff66ed230acba2",
+   "note": "Coues 1903 says \"Nests naturally on rocks, but soon adapts itself to buildings\". The quote and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and mostly unmarked; some have red spots. They measure roughly 20 mm.",
+   "key_sha256": "cec2b8dc9d2c307e9329015393f533c63a479d723b4f9c1dee7cc97633d95de2",
+   "note": "Grounds: \"white, mostly unmarked, eggs\", \"Some have red spots\" and \"roughly 0.8 in […])\". The colour, markings, size and the hedge \"roughly\" all match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Behaviour_and_ecology/p2/s7"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been found breeding at any time from late March to late August.",
+   "key_sha256": "9a825ac3476e362d48f66f4decaac9abeafe072f2b3516e6fa152d394d3ff7a3",
+   "note": "The source says \"found to breed […]\", and the line keeps the same span and the \"has been found\" framing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It darts out from a perch and catches insects in mid-air. It also pounces on insects that are on the ground.",
+   "key_sha256": "f7913e4fc962857549124d119e0c5216ddc9c499711845684f614f7d8f646ae6",
+   "note": "\"Sallies from a […]\" and \"pouncing on the […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes to feed low over water, too, just above the surface.",
+   "key_sha256": "6456c31a447bb4ca9c921b1904faf57110852b589f212af47f7a271d22c0c41b",
+   "note": "\"Also likes to […]\" carries the line; \"low over water\" only restates it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also hovers the way an American kestrel does. Perched, it dips its tail.",
+   "key_sha256": "efce08413a4f7afc2b4afb332fe1f801213f6316fae1b623bfeb962d0963ec99",
+   "note": "\"Hovers American kestrel […]\" says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is described as starting out very loud in pitch, then settling little by little into a steadier one. That first peak sets it apart from the other Sayornis birds.",
+   "key_sha256": "80263a116314e9271ebc2766ec035418a4ae386f9405081ca7f85c4989e5ed77",
+   "note": "\"Very loud pitch […]\" and \"initial peak pitch […]\" carry the line, including its \"is described as\" hedge.",
+   "rests_on": [
+    "wp:Communication/p1/s2",
+    "wp:Communication/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heard “a melancholy note of one syllable, or a tremulous twitter”.",
+   "key_sha256": "a4e61586ff464bb92221d4864c1f6043bbc98dbfd5db08573b1b7d632b49fd7e",
+   "note": "Coues, Key to North American Birds, 1903, is a book of that year, and it quotes \"uttering a melancholy note of one syllable, or a tremulous twitter\" word for word.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The singing is done by almost all males, and by a select few females as well.",
+   "key_sha256": "1e07d1f2f9810ee8d9b60a7f7e3c17fb02dd98f68170f9861df28fc951763020",
+   "note": "\"Almost all males […]\" matches the line.",
+   "rests_on": [
+    "wp:Communication/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book’s words are “Western U. S.”. Mexico is filled whole for “S. in Lower California and Mexico”. “About this map” lists what the book names and the map does not draw for it.",
+   "key_sha256": "7777bb6934e842c5f6468f018dfea2bbc4598f25c88463eb38b5624afdbbcdd7",
+   "note": "The legend fills United States (main part) for \"Western U. S.\" and Mexico for \"S. in Lower California and Mexico\", and the map lists the undrawn names under \"Named in the book, not drawn\", which is what the line says. The line openly admits the fill is wider than the book's \"Western\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year round it is found in a stretch of country that runs from the west of Colorado south-west as far as southern California, east as far as Texas’s western panhandle, and south through the west of Mexico.",
+   "key_sha256": "f83f55c86bdb98fe0647ae65dc9a4246ddad4f334fac939f5f9357a25cbfa002",
+   "note": "The line follows \"found year-round […]\" faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over a very wide area: all through the west of North America, north to Arctic Alaska and south to central Mexico. In Canada that takes in the west and the south centre.",
+   "key_sha256": "8ac07d48ff6e6900d9fcd0ea62a81e7e22ec497f0f1ac5105562aa7f0383fac0",
+   "note": "\"Breeding grounds are […]\" and \"western and south […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found across Mexico, as far as the north of Central America, and from the desert south-west to southern Texas.",
+   "key_sha256": "7905ac4febfb3b7aad49a3c71ae73ae0a43a45845309b73c3e9dc152a673a272",
+   "note": "The grounds say \"winter in the […]\", and the line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While migrating it can be met thousands of miles outside its range. Reports from New England and from Nova Scotia in Canada come regularly, in fall.",
+   "key_sha256": "e101e35c32520d01e9623a61275cae1dfba28728a97aea5f9860d8188058ac2f",
+   "note": "The grounds say \"can be found […]\" and \"regular fall reports […]\", and the line keeps both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it “accidental in Massachusetts”.",
+   "key_sha256": "a7aa180be89198d6b21304f50fc45692293b4adbd67955e41f2ae573daedb611",
+   "note": "The source is Coues, Key to North American Birds, 1903, which has \"accidental in Massachusetts\". The quote, the kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a common bird across the west of North America.",
+   "key_sha256": "575253729cef34197ab1f9f2f26bf1c59c889f5306f43b9afcdbe08c82f4af5d",
+   "note": "The article says \"A common bird […]\", which the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, too, found it “common”, in open or rocky country.",
+   "key_sha256": "de163a86195c3cc3c91a32257c85f7248a28019e5ce6d222ef5fc806bd85ed77",
+   "note": "Coues 1903 has \"common in open or rocky country\", which matches the quote and the place it is said of.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of it: “no other bird of our country resembles this one”.",
+   "key_sha256": "79ddf373b9108d2855b075a7fd2c12d1ee83ff968fd496a5ee05219ecac1cd86",
+   "note": "Coues 1903 has \"But no other bird of our country resembles this one\". The quote is exact and the year is right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article likens it to the eastern phoebe, and says its wings seem pale when it flies, like a female mountain bluebird.",
+   "key_sha256": "7436b5244746ac8c58ad771344c65e015d269405dbd31e9c0b80f19b3d8a1746",
+   "note": "The article says \"similar to the […]\" and \"The wings seem […]\". The line keeps the same wording and the same ambiguity.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This insect-eater has been seen to eat small fish as well.",
+   "key_sha256": "8b50c02b88b4c7fed7e6f8c8466a3d36ae3f472b8c751ed95b8b838aa87c41b9",
+   "note": "The grounds say \"diet is primarily insects\" and \"observed to have […]\", which supports \"insect-eater\" and \"seen to eat small fish as well\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it sings in the air, hovering above an open field.",
+   "key_sha256": "c22c4ef8f344b0bd635856380847f9f7644e7e276ec11305d5cbcaa8508223e3",
+   "note": "The article says \"Often times, Say's […]\". The line keeps \"often\", and hovering carries \"in the air\".",
+   "rests_on": [
+    "wp:Communication/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named after Thomas Say, a naturalist from America. The word saya in its scientific name was chosen to honour him.",
+   "key_sha256": "176c6fc8d9c01176e7f3a23450a74bc8e596d1ffc3fd4edd07c0ed1dd83c8831",
+   "note": "The grounds say \"named for Thomas […]\" and \"specific epithet was […]\" him, which the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Lucien Bonaparte, a naturalist from France, described it formally in 1825 and named it Muscicapa saya. The specimen he described it from had been collected near Pueblo, in Colorado.",
+   "key_sha256": "5ad128b0bc83509e1a235f15d6af8ff303442a58ff08c2bf774911ecc46684a6",
+   "note": "The grounds say the bird was \"formally described […]\" and that he \"coined the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s heading has a second English name as well: “Sayan Phœbe”.",
+   "key_sha256": "f3a6a214ce7b8ce516e583836dc611531f3404bc9afda9f2d98d5b4a4eda919f",
+   "note": "The 1903 Coues heading reads \"Say’s Pewit Flycatcher. Sayan Phœbe.\", so \"Sayan Phœbe\" is a second English name there, and the year matches.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Say's phoebe”, the revision of 30 May 2026: no sentence speaks of either. Wikidata, item Q204055, as it stood on 14 November 2026: the status alone. Coues, 1903, vol. 1, p. 522: nothing on either.",
+   "key_sha256": "5e72bd898b3708ff2609dd48519120daf4aa68b9d2ad370e4b0dc76b87bf400a",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or a population trend; the box has only \"Least Concern (IUCN 3.1)\". Wikidata has only the status P141, and the Coues passages say nothing of either."
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s figure. The second is Wikidata’s, which it marks as a birth weight.",
+   "key_sha256": "9721b255283a1922935f06310eba97e534fc92ab88c10526b3c3bfa70c4e3762",
+   "note": "The 21 g row rests on the Wikipedia sentence \"weighs 0.75 oz […])\". The 2.3 g row is Wikidata's mass, \"marked: object of statement has role: birth weight\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”, and an insect that could as well be a grasshopper for “crickets”.",
+   "key_sha256": "9a2ace589e124ac8a18d48a5be1fd1bcfdcda599474b4a7c17e5577e9fe50dd9",
+   "note": "\"flies\", \"crickets\" and \"beetles\" are from Wikipedia's \"These include grasshoppers […].\" The readers described the beetle picture as \"an Egyptian scarab\" and the cricket picture as \"like a grasshopper or a cricket\", both judged stand-ins.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “British Provinces”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "8c4c410f42296e64d9664bb20bedc347a96c4eed0cdc80d4aabf7d2c1ad4087b",
+   "note": "The grounds do not give the map's set of names, so it cannot be checked that no area is called \"British Provinces\". The phrase may also be an older name for (part of) Canada, and the map does fill \"Western Canada (Canada)\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Arctic regions in Alaska, E. to Kansas, Iowa, Wisconsin, etc.”, and the map does not draw it: limits (“N. to”, “E. to”): the book says how far north and how far east the bird goes.",
+   "key_sha256": "077ac0294bb546507325ec4aa821f36da1e160949928a56ad7cd5f093a514b21",
+   "note": "The words \"N. to Arctic regions in Alaska, E. to Kansas, Iowa, Wisconsin, etc.\" are limits of how far north and east the bird goes, as the note says.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “accidental in Massachusetts”, and the map does not draw it: the book says it is there only by accident, not that it lives there.",
+   "key_sha256": "d4bed77b7f121a5cb0b2ac10b40f2b18875329aab11ab83a836bd98420273235",
+   "note": "The book says \"accidental in Massachusetts\", which marks a straggler, not a place where the bird lives.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States and Mexico are filled whole from a book of 1903, though the book’s words are “Western U. S.”; so the east, with New England and Massachusetts, is filled too. Alaska and western Canada are marked “Breeds” for a sentence of Wikipedia’s; the rest of Canada, with Nova Scotia, is not filled. The lands where the first line below has the bird all year are not marked apart. The north of Central America, where its winter range ends, is not drawn.",
+   "key_sha256": "58bf6063b668c305fabb1f93a35f6b00cde64bd7022787da08734dcfee70eeaa",
+   "note": "The map lists \"Lives: United States (main part), Mexico\" from the book's \"Western U. S.\" and \"S. in Lower California and Mexico\", and \"Breeds: Alaska, Western Canada\" from \"They breed from […]\". It has no All-year class and no Central America fill, matching the winter line's \"to northern Central America\".",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e6a840ecbcd4f644c4eca34ed409feda94e5d323b33286bd37dfd1cf6abac722",
+   "note": "The book's \"Western U. S.\" names the land, and the rule allows the whole area to be filled when the book means only a part of it. But the filled area also holds Massachusetts, which the book sets apart as \"accidental in Massachusetts\", so the fill may claim more than the words carry.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. in Lower California and Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4da3fcd7a4c64c7160ca6a0ffb0568085390134099717f5bdd1d66bd0f5e8bbd",
+   "note": "The book's words \"S. in Lower California and Mexico\" place the bird in Mexico, which fits \"Lives\". The book may mean only part of Mexico, which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d8973b89b641b17861363ac0d23796446efd25465674e40788a6636ea0490f55",
+   "note": "\"They breed from […]…\" makes Alaska the starting end of the breeding range, so it supports \"Breeds\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Canada (Canada)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “western and south central Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "332840d5653764cd1f51a8945daf4acd0cc6c81e813137bf6ee1df64cfca8bde",
+   "note": "\"breed … south through western […]\" names western Canada as breeding range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flycatcher of dry, open country",
+   "key_sha256": "1fc227f6c66411294303df21700b36464160a31ab0edc84c86edbf951c5699eb",
+   "note": "The grounds call it a tyrant flycatcher that \"prefers dry, desolate areas\". The 1903 book has it in \"open or rocky country\" and \"unwooded regions\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "H:s",
+    "voice1",
+    "voice1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s “birth weight”",
+   "key_sha256": "4979f315536cc8f900a220311f8adb2ef3a9035bb04e2a0a6f3fc2a91870eb90",
+   "note": "Wikidata gives a mass of 2.3 gram with the role \"birth weight\", and the row shows 2.3 g.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4f5f1bf66398764801985c6421f1aca373316077a1549d84d95f852eeb6b59b4",
+   "note": "Everything under the title is size (length, wingspan, weights) or appearance (colour, shape).",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wd:P2067:1",
+    "wp:Description/p1/s2",
+    "look2",
+    "look3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "size1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7482d53d97419651c8589b1b4c23e88785c62c82d5b5ae79314fa280ca1e6ea0",
+   "note": "\"She lays three […] … eggs\" is the clutch figure shown.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "d7a8cf4aa3a57c45767a8da7527cfdbe4a69fa13b9a55b0a0f8601d69bffba0e",
+   "note": "The quote \"eggs 3–6, usually 4–5\" comes from Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "47b4c4736abd1597654dc3657cd0dbef645f3c77ca629ba964308ebe88d8a125",
+   "note": "The section holds foraging behaviour (sallying, pouncing, hovering, tail-dipping) and song or call descriptions, which fits \"Behaviour and voice\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Communication/p1/s2",
+    "wp:Communication/p1/s3",
+    "voice1",
+    "wp:Communication/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It eats insects and almost nothing else: bees, beetles, crickets, flies and grasshoppers are among them. It is known to have eaten berries, too.",
+   "key_sha256": "b849aa7b3130950c01f8f3e19237c99bcf73bac43e4edc51bac0c10af199b686",
+   "note": "\"They eat insects […]\" and \"grasshoppers, flies, crickets […]\" carry the line. \"Among them\" keeps the open list.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Each land is filled whole, though the sources mostly name a part: the west of Colorado, the south of California, the western panhandle in Texas, the west and south centre of Canada. Mexico is filled for the book’s “S. in Lower California and Mexico”. Its “Western U. S.” is not drawn; “About this map” says why.",
+   "key_sha256": "f32acf7f33f5c6492cdabfde1b3480f86e62b83cc23e6b312d20b4055c6b452f",
+   "note": "The line says each land is filled whole and counts \"the west and south centre of Canada\" among the parts. But the map fills \"Western Canada (Canada)\", and note-7 says \"Of Canada only the west is filled\", so Canada is not shown as filled whole. The grounds also do not show what \"About this map\" says.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a common bird across the west of North America. A 1903 book found it “common” too, in open or rocky country.",
+   "key_sha256": "b610eedfe55009c1f9e9f180a01c6c0f531699c0718de47bdb517b142edc2c6a",
+   "note": "Wikipedia says \"A common bird […]\". Coues's Key to North American Birds, 1903, says \"common in open or rocky country\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Western U. S.”, and the map does not draw it: a part of a land, told by a direction; the whole land is not filled for it, because the book sets one state of that land apart: in Massachusetts the bird is only accidental.",
+   "key_sha256": "eb61649be8a1962ac3885831597af1492c1825fd7bce4c0c98334bd544acb41a",
+   "note": "The book's \"Western U. S.\" is a part told by a direction, and the book does set Massachusetts apart: \"accidental in Massachusetts\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: the words name no single land: they speak of provinces called British, and do not say which.",
+   "key_sha256": "49ab45b7411487ecedd0d313d750794243d6a9eaaf331377d8d161937f591355",
+   "note": "The book says only \"British Provinces\" and names none of them. The grounds do not say which land is meant.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mexico is filled from a book of 1903; every other fill is for a sentence of Wikipedia’s. Of the United States only Alaska and five states that a sentence names are filled: the rest of its west, which the book’s “Western U. S.” and the lines below take in, is not drawn. Of Canada only the west is filled. Texas is marked “Lives”: the lines below have the bird all year in its western panhandle and in winter as far as its south. New England, Massachusetts and Nova Scotia, where the bird is only reported or accidental, are not filled; neither is the north of Central America, where its winter range ends.",
+   "key_sha256": "0e048b98fccfc349789c1191bf427731a2bca530f8efc0abf21ef73285d1eff5",
+   "note": "The legend fills Mexico from the book and fills Alaska, North Dakota, New Mexico, Colorado, California, Texas and Western Canada from Wikipedia. The rest follows the grounds: \"western panhandle of Texas\" year-round, winter \"to southern Texas\", fall reports in […] and Nova Scotia, \"accidental in Massachusetts\", and winter \"to northern Central America\", all of which the map leaves unfilled.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North Dakota”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "703de9fa053f40cee30a372e554db92a4790afdb83a26b38989cd5d878efda2a",
+   "note": "\"They breed ... south through North Dakota\" names North Dakota as breeding ground, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "93d0f6c2c27ad158f30bc9c8c1af073da6aa7aa0cdeafb7b285a9f2caed79d43",
+   "note": "\"They breed ... and to New […]\" names New Mexico as the end of the breeding range, and \"westward\" takes it in.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” is filled and listed under “All year”, for these words of Wikipedia’s: “western Colorado”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f04e3eed763673e8d9c8ab17f6b8dd1167f397e6c8c518a5237bfe886720a601",
+   "note": "\"They are found […]\" names a part of Colorado for all year. Under the rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “All year”, for these words of Wikipedia’s: “southern California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "221d3ed433ccf483defff3a0db7b03102298fd944bea71d7fe76bc5f796ba8e0",
+   "note": "\"found year-round ... southwest to southern California\" names a part of California for all year. Under the rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "97f48f2c3075570214eaabeada4c742b40a93a921f860bb21094ddbdc1f6b74b",
+   "note": "The sentence says the bird is found year-round “east to the […]”. That names Texas only as the eastern limit of the range, and only its western panhandle. The page fills all of Texas by its part-fills-whole clause, which the guidance allows only for old books, so it is unclear whether these words carry a fill of the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "64f395df2404a7b9a9dec8f90e00a57a2bdfc445c402e219f57726caf12f1775",
+   "note": "Everything under the title is behaviour (sallying from a perch, pouncing, hovering, tail-dipping) or voice (the song's loud start, the 1903 book's note and twitter, which sexes sing). “Behaviour and voice” claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Communication/p1/s2",
+    "wp:Communication/p1/s3",
+    "voice1",
+    "wp:Communication/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Colorado and California are each filled whole, though the sentence names the west of the one and the south of the other. Of Canada only the set’s area “Western Canada” is filled, for the sentence’s words on its west and its south centre. Mexico is filled whole for the book’s “S. in Lower California and Mexico”. The book’s “Western U. S.” is listed in “About this map” as not drawn.",
+   "key_sha256": "f7150a557458ef62e10fb0372848e7c6e3badfe11f2ed7877e733cb13662f55e",
+   "note": "The legend fills Colorado for \"western Colorado\", California for \"southern California\", only Western Canada for \"western and south […]\", and Mexico whole for \"S. in Lower California and Mexico\". The map lists \"Western U. S\" under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis saya",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Mexico is filled from a book of 1903; every other fill is for a sentence of Wikipedia’s. Of the United States only Alaska and four states that a sentence names are filled: the rest of its west, which the book’s “Western U. S.” and the lines below take in, is not drawn. Texas is not filled: the lines below name only its western panhandle, for the whole year, and its south, for the winter. Of Canada only the west is filled. New England, Massachusetts and Nova Scotia, where the bird is only reported or accidental, are not filled; neither is the north of Central America, where its winter range ends.",
+   "key_sha256": "a561fd427a9a4fead63c4fe0668e9ae46e20bef02bd01f5146337cc9880a0892",
+   "note": "The map fills Mexico from the 1903 book and every other area from Wikipedia's sentences. Of the US it fills Alaska plus North Dakota, New Mexico, Colorado and California, and leaves Texas unfilled, which fits \"western panhandle of […] \"southern Texas\". New England, Nova Scotia (\"regular fall reports\"), Massachusetts (\"accidental\") and \"northern Central America\" are rightly described as unfilled.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "voice1"
+   ]
+  }
+ ]
+}

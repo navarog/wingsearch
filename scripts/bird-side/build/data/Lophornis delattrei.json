@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lophornis delattrei",
+ "common": "Rufous-Crested Coquette",
+ "card": {
+  "id": 2011,
+  "common": "Rufous-Crested Coquette",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Lophornis delattrei.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 3,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names (Godman’s Biologia centrali-americana, leaves 371 to 374, a catalogue by the build’s list of held books). Under the genus’s heading stands the entry “1. Lophornis delattrii.” (leaf 372, line 4): older names with their citations, where the species was found and how it differs from two near allies. It is a catalogue’s entry and no account of how the bird lives."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

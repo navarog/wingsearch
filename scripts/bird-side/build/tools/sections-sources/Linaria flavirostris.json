@@ -1,0 +1,26 @@
+{
+ "bird": "Linaria flavirostris",
+ "files": {
+  "sections/wikipedia/Twite.html": {
+   "url": "https://en.wikipedia.org/wiki/Twite",
+   "fetched": "2026-12-07T15:13:11Z",
+   "bytes": 187957,
+   "sha256": "48312e0c73cb53c8e3b2b4aa3d233bd670bf7cf385258ae796f3f2c8a618821f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q10965357.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10965357.json",
+   "fetched": "2026-12-05T05:28:36Z",
+   "bytes": 148860,
+   "sha256": "9277faefdfd0044bf42d8c5425bdb33a66a481bea8ff1e6acb0622c17efc348d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q10965357.html": {
+   "url": "https://www.wikidata.org/wiki/Q10965357",
+   "fetched": "2026-12-07T15:13:22Z",
+   "bytes": 530863,
+   "sha256": "185c7478e91f377b093e3af9ba76e754e70a9def36f84bd4a9ae75025ed550ad",
+   "licence": "CC0 1.0"
+  }
+ }
+}

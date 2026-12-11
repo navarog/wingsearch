@@ -1,0 +1,898 @@
+{
+ "bird": "Pelecanus occidentalis",
+ "slug": "brown-pelican",
+ "name": "Brown Pelican",
+ "sources": {
+  "wikipedia": "Brown_pelican",
+  "wikidata": "Q208714"
+ },
+ "why": [
+  "The lead is the plunge: the article and the 1903 book both set this pelican apart by its way of fishing, a dive from the air where other pelicans feed afloat. The height it flies at stands beside it as a figure.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, two fish as shares of the diet, and the days from the eggs to the first flight. The map rests on sentences of the article alone, for the book names its one land only as an end of the range."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf439",
+  "alt": "An old black-and-white picture of a pelican’s head and neck, seen from the side and facing right. The top of the head and a stripe down the side of the neck are white, the back of the neck is dark, and the very long bill has a hooked tip and a pouch under it.",
+  "credit": "From Coues, 1903, vol. 2, p. 959, in the upper part of the page. The caption names L. A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The plunge",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This pelican fishes by diving. Bill-first it goes in, as a kingfisher does, and often the whole bird is under water for a moment while it snaps up its prey.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its greatest flying height, over the sea",
+       "stat": {
+        "id": "height",
+        "fig": "18–21",
+        "unit": "m",
+        "as": "maximum height of 18 to 21 m",
+        "on": [
+         "wp:Feeding/p2/s1"
+        ]
+       },
+       "whose": "From the air it can spot fish in schools."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Back at the surface, it lets the water run out of its throat pouch before it swallows the catch.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Only this pelican and the Peruvian pelican, its sister species, feed mainly by diving. All other living pelicans just float on the water to feed.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "A 1903 book: it plunges for its prey like a gannet, and does not scoop it up while swimming, as the White Pelican does.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "1–1.52",
+        "unit": "m",
+        "as": "1 to 1.52 m",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "2.03–2.28",
+        "unit": "m",
+        "as": "2.03 to 2.28 m",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Its wings spread, same book",
+        "other": true,
+        "stat": {
+         "id": "span-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "What adults can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "2–5",
+        "unit": "kg",
+        "as": "2 to 5 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Its bill",
+       "stat": {
+        "id": "bill",
+        "fig": "280–348",
+        "unit": "mm",
+        "as": "280 to 348 mm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding dress, the head of the first-named subspecies is white, tinted yellowish on the crown; nape and neck are a dark maroon-brown.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is strictly a bird of the sea, and likes shallow water best, above all close to beaches and salty bays.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It shuns the open sea, and is seldom found beyond 20 miles off the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are its main food. Now and then it also eats crustaceans (prawns above all), amphibians, and birds’ eggs and nestlings, even those of its own kind.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Menhaden may make up",
+        "stat": {
+         "id": "menh",
+         "fig": "90",
+         "unit": "%",
+         "as": "90%",
+         "on": [
+          "wp:Feeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Pacific sardine, Southern California",
+        "other": true,
+        "stat": {
+         "id": "sard",
+         "fig": "26",
+         "unit": "%",
+         "as": "up to 26%",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Each fish’s part of its food."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fish fed to the young while they are cared for",
+       "stat": {
+        "id": "fed",
+        "fig": "70",
+        "unit": "kg",
+        "as": "around 70 kg",
+        "on": [
+         "wp:Breeding/p4/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "usually two to three, or sometimes even four"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "Eggs 2–3 commonly",
+         "to": "Eggs 2–3 commonly"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "28–30",
+         "unit": "days",
+         "as": "28 to 30 days",
+         "on": [
+          "wp:Breeding/p3/s3"
+         ]
+        }
+       },
+       {
+        "label": "Young leave the nest on foot",
+        "stat": {
+         "id": "walk",
+         "fig": "35",
+         "unit": "days",
+         "as": "about 35 days",
+         "on": [
+          "wp:Breeding/p4/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "First flight, counted from hatching",
+        "other": true,
+        "stat": {
+         "id": "fly",
+         "fig": "71–88",
+         "unit": "days",
+         "as": "about 71 to 88 days",
+         "on": [
+          "wp:Breeding/p4/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest0",
+      "say": "Colonies nest in out-of-the-way places: often islands, or mangroves, thickets of trees and shrubs, and plant-covered ground among sand dunes.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nestb",
+      "say": "A 1903 book: it breeds in colonies, on the ground or on bushes and low trees alike.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and chalky white. An egg can be about 76 mm long and 51 mm across.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is very sociable: all year round it lives in flocks, males and females together.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A flying group may form a V, but usually makes a regular line or goes in single file, often low above the water.",
+      "on": [
+       "wp:Behavior/p1/s2",
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It floats exceptionally well, thanks to air sacs inside its bones and under its skin.",
+      "on": [
+       "wp:Description/p2/s19"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "It can drink salt water: its salt glands get rid of the salt very well.",
+      "on": [
+       "wp:Feeding/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the sentences place the bird along coasts. The Caribbean is drawn for “the West Indies”.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s8",
+     "wp:Distribution_and_habitat/p1/s9",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-NC",
+      "US-CA",
+      "US-SC"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s8",
+      "from": "California",
+      "to": "North Carolina"
+     }
+    },
+    {
+     "area": "US-GA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s8",
+      "from": "Georgia"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s8",
+      "from": "the West Indies"
+     }
+    },
+    {
+     "area": [
+      "US-TX",
+      "US-AL",
+      "US-MS",
+      "US-FL",
+      "MEX",
+      "US-LA"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s9",
+      "from": "Alabama",
+      "to": "Mexico"
+     }
+    },
+    {
+     "area": "su-ECG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "the Galapagos Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from sentences of Wikipedia’s alone, which name the coasts of these lands. The Americas, named below for their coasts alone, are not filled whole, and the United States only in the nine states named. New Jersey, British Columbia and Peru, ends of the range in the first line below, are not filled, for each would stand apart from the other fills; nor is Wyoming, where a 1903 book knew only stray birds.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives along the Pacific, Gulf and Atlantic coasts of the Americas: from New Jersey south to where the Amazon meets the sea, and from British Columbia south to northern Peru and the Galapagos Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations do not migrate. Once nesting is over, birds of North America move farther north along the coasts in flocks, and are back in warmer waters for the winter.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book places it on the Atlantic coast of America, from tropical regions to North Carolina, and only casually inland, as in Wyoming.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "least concern on the Red List since 1988, for its large range and its growing numbers.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "To protect it from hunters, Theodore Roosevelt made Pelican Island in Florida a refuge in 1903: the first of the National Wildlife Refuges.",
+      "on": [
+       "wp:lead/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "From the 1940s, when pesticides such as DDT came into wide use, its numbers fell drastically: too few young were raised.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Researchers in Tampa Bay found that DDT made the eggshells too thin to carry the unhatched young until fully grown.",
+      "on": [
+       "wp:Status_and_conservation/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "DDT was banned in the United States in 1972. Since then the eggs have held less of such chemicals, and nesting has gone better.",
+      "on": [
+       "wp:Status_and_conservation/p2/s5",
+       "wp:Status_and_conservation/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Both parents warm the eggs with their feet, holding them on the webbed feet or under them.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "“The Pelican State” is one nickname of Louisiana, whose official state bird this is.",
+      "on": [
+       "wp:Depictions_in_culture/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Yet in 1963 the bird died out in Louisiana. A programme of the state brought it back between 1968 and 1980.",
+      "on": [
+       "wp:Status_and_conservation/p2/s7",
+       "wp:Status_and_conservation/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nigel, the friendly talking pelican of the 2003 film Finding Nemo, is a brown pelican.",
+      "on": [
+       "wp:Depictions_in_culture/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1766 and named it Pelecanus occidentalis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book calls it the American Brown Pelican, P. fuscus, and notes that fuscus is Latin for brown.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Weighed in Florida, 47 females came to 3.17 kg on average and 56 males to 3.7 kg.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the span of 2 to 5 kg is shown"
+  },
+  {
+   "say": "The sexes look alike; she is a little smaller.",
+   "on": [
+    "wp:Description/p2/s18"
+   ],
+   "why": "the page ran long: with twelve lands in the map’s legend it stood over 1,000 words"
+  },
+  {
+   "say": "It roosts on rocks and cliffs, piers and jetties, beaches, mudflats and on the water.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "a list of places; the page ran long"
+  },
+  {
+   "say": "A few birds that are not yet adult may wander to lakes of fresh water inland.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; the book’s line under the map tells of birds inland"
+  },
+  {
+   "say": "The nest is usually the female’s work, of sticks, reeds, leaves and pebbles: a hollow lined with feathers, its rim of debris and soil 10 to 25 cm.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; Nesting keeps where the colonies stand and the book’s line"
+  },
+  {
+   "say": "Nests are usually 0.9 to 3 m above the ground.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the sentence does not say what is so high, the nests or the nesting territories of the sentences before it; told in the doubts"
+  },
+  {
+   "say": "Gulls, skuas and frigatebirds now and then rob it of its catch.",
+   "on": [
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Fish it takes fairly regularly: herring, mullets, sardines, pinfish, pigfish, sheepshead, silversides, minnows.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "a row of names that tells a child little; the two fish with a share of the diet are drawn"
+  },
+  {
+   "say": "How well its nesting goes hangs much on the supply of anchovies.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A pair raises one brood a year.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A chick may fledge in about 63 days.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "another sentence puts the first flight at 71 to 88 days or so; the ruler shows that one, and the doubts tell of the two"
+  },
+  {
+   "say": "Fledging success may reach 100% for the chick hatched first, 60% for the second and only 6% for the third.",
+   "on": [
+    "wp:Breeding/p3/s9"
+   ],
+   "why": "one hedge stands before three figures and would be lost on a ruler; Nesting has its four tiles"
+  },
+  {
+   "say": "A newly hatched chick is pink and weighs about 60 g; within two weeks it turns grey or black.",
+   "on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Now and then it wanders inland; strays are on record from much of North America’s interior, and along the coasts as far as Alaska, Newfoundland and Chile.",
+   "on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2"
+   ],
+   "why": "stray birds; the 1903 book’s line already tells of birds inland, and each land named would be one more that the map leaves out"
+  },
+  {
+   "say": "The Peruvian pelican was once counted as a subspecies of this bird; it is far bigger, and now a species of its own.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; the lead names the Peruvian pelican as the sister species"
+  },
+  {
+   "say": "No living pelican is smaller: eight kinds are alive today, three of them in the Americas.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long; the figures of Size and look show how big the smallest pelican is"
+  },
+  {
+   "say": "Four island lands have made it their national bird, Barbados among them.",
+   "on": [
+    "wp:Depictions_in_culture/p1/s1"
+   ],
+   "why": "a row of lands named in passing; Louisiana’s state bird, lost and brought back, is the better fact"
+  },
+  {
+   "say": "One bird in captivity lived for more than 31 years.",
+   "on": [
+    "wp:Breeding/p4/s7"
+   ],
+   "why": "a record by itself is no fun fact"
+  },
+  {
+   "say": "In North America its numbers have grown by about 68% each decade, over 40 years.",
+   "on": [
+    "wp:Status_and_conservation/p2/s10"
+   ],
+   "why": "the page ran long; the status line says that the numbers are growing"
+  },
+  {
+   "say": "Fishing line, hooks and boats put it at some risk today, and an oil spill in the Gulf has hurt its numbers.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Status_and_conservation/p2/s13"
+   ],
+   "why": "the page ran long; Conservation keeps to the story of hunting and DDT"
+  },
+  {
+   "say": "Off Southern California fewer sardines have meant years in which breeding failed.",
+   "on": [
+    "wp:Indicator_species/p2/s4",
+    "wp:Indicator_species/p2/s5"
+   ],
+   "why": "a long chain of causes in the article, hard to tell a child in one line"
+  },
+  {
+   "say": "In flight it holds its head back on the shoulders and rests the bill on the folded neck.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "the page ran long; the line on the flocks’ flight keeps the V and the single file"
+  },
+  {
+   "say": "At its displays it makes harsh, grunting sounds of many kinds.",
+   "on": [
+    "wp:Description/p6/s1"
+   ],
+   "why": "the page ran long; the croak and the squeal are told"
+  },
+  {
+   "say": "From 1970 until 2009 the Endangered Species Act of the United States listed it.",
+   "on": [
+    "wp:Status_and_conservation/p2/s3"
+   ],
+   "why": "the article’s sentences on that list do not agree with one another (see the doubts); the page states no listing but the Red List’s"
+  },
+  {
+   "say": "In the early 1900s hunters were a major cause of death for this bird; some people still hunt it for feathers and take its eggs.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "the page ran long; the line on Pelican Island says it was protected from hunters"
+  },
+  {
+   "say": "An adult rarely gives a low croak; the young squeal often.",
+   "on": [
+    "wp:Description/p6/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Mangrove swamps are among its haunts too.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; the line on the colonies names mangroves"
+  },
+  {
+   "say": "A 1903 book calls it exclusively maritime.",
+   "on": [
+    "range2"
+   ],
+   "why": "the article’s line in Habitat says the same; the rest of the book’s sentence stands under the map"
+  },
+  {
+   "say": "A 1903 book gives the egg as elliptical, 3.00 by 2.00.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage names no unit; the article’s measure in millimetres is told"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 1 to 1.52 m; the 1903 book’s “about 4.50 feet” (137.2 cm) lies inside that span. Wikipedia’s stands as the large figure, the book’s on the ruler under it, named as the book’s.",
+  "The wingspan: Wikipedia gives 2.03 to 2.28 m; the book’s extent of 6.50 feet is 198.1 cm, a little under the lower end. Both are shown: Wikipedia’s as the large figure, the book’s on the ruler. Wikidata’s 215.5 cm names a work this site links and never copies, and is not shown; the card prints 201.",
+  "The ruler of Size and look is drawn from the book’s two measures and not from Wikipedia’s: the build’s shortest ruler ends at 10, and bars of 1.5 and 2.3 m on it would be too short to compare. In centimetres the book’s length and extent fill a ruler of 200.",
+  "The weight: Wikidata’s two masses (3.702 kg for the male, 3.174 kg for the female) match the article’s averages from Florida. Neither pair is shown; the article’s span of 2 to 5 kg is.",
+  "The clutch: the article’s Breeding part has usually two to three and sometimes four, its opening two or three, the 1903 book 2–3 commonly. The fuller wording stands as Wikipedia’s words, the book’s under it. Wikidata’s “litter size” of 2.4 is no whole number and is not shown.",
+  "The first flight: one sentence of the article has chicks fledge in about 63 days, another puts the start of flying at 71 to 88 days or so from hatching, and the opening has the young leave the nest six to nine weeks from hatching. The ruler shows the walk from the nest (about 35 days) and that later flight; the 63 days are not shown.",
+  "Where the nest is: the article has nests on islands, among dunes and in mangroves, and more seldom in small trees or bushes; one sentence gives a height of 0.9 to 3 m over the ground without saying of what. The 1903 book has ground, bushes and low trees alike. The page tells the places and the book’s line, and no height.",
+  "The sea: one sentence of the article names open-sea waters among its haunts, the next but one says it shuns the open sea. The page keeps the second, with its 20 miles.",
+  "The range: the 1903 book has the bird on the Atlantic coast alone, north to North Carolina; the article has it on the Pacific and the Gulf too, and north to New Jersey. Both are told, each as its source’s.",
+  "The map: the book’s sentence fills nothing. Its coast is no area of the set, North Carolina is named as the end of a span (“from … to”), Wyoming for casual birds. The fills are the article’s: North Carolina, South Carolina, Georgia and California (clause “part”: the sentence says the coast of each), the Caribbean for “the West Indies” (clause “named”), five Gulf states with Mexico (clause “part”: the sentence sets the bird on the Gulf Coast of these lands), and the Galapagos Islands, which a sentence names as included (clause “named”). That is twelve areas in four places, more than the guide’s six: two sentences name them one after the other.",
+  "The length of the page: 54 statements and 999 words on the face. The legend names twelve lands and the map’s areas beside them, and the two lines under the map take over 90 words; the cuts made for it are among the candidates.",
+  "The map, not filled: the Americas as a whole, of which the article’s first sentence on the range names three coasts, a part small beside the land (the ruling of 7 Dec 2026 on a part that the set does not have); New Jersey, British Columbia and Peru are ends of the range that would stand apart from the fills; Canada is named only as how far north birds go outside the breeding season; Guyana is the far end of the islands’ row; Alaska, Newfoundland, Chile, Alagoas and the Andes of Colombia are named for vagrants. The four lands whose national bird it is are named in passing, and lie inside the filled Caribbean.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and adds that it has been so since 1988; that year stands beside the status.",
+  "The list of the United States: the article says that country’s Endangered Species Act listed the bird from 1970 until 2009; that the eastern birds were taken off the list by 1985; and, in two more sentences, that it is still listed in several regions and in Louisiana and Texas. These do not agree. The page states no listing but the Red List’s; the six sentences are named in status_read.",
+  "Food pictures: none. The build holds no picture of a fish, the main food, and a row that showed only the foods taken now and then would mislead.",
+  "The young’s 70 kg of fish: the sentence does not say whether the figure is for one young bird or for a brood; the name over the figure keeps the sentence’s plural.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: the packet reads L. A. Fuertes in the caption of the figure. The packet holds no passage for the caption, so the page quotes none; the credit says what the caption names."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "a listing of one country that ended in 2009, not the Red List"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s3",
+   "why": "a listing of one country that ended in 2009, not the Red List"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s9",
+   "why": "one country’s list and a part of that country, not the Red List"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s11",
+   "why": "a listing in regions of one country, not the Red List; the doubts say how the article’s sentences on that list differ"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s12",
+   "why": "a listing in two states of one country, not the Red List"
+  }
+ ]
+}

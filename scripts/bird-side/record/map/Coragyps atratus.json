@@ -1,0 +1,61 @@
+{
+ "bird": "Coragyps atratus",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "Central and South America",
+   "fact": "map2"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "lives",
+   "words": "southern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-region-northeast",
+   "kind": "lives",
+   "words": "northeastern United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Mexico, Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OH",
+   "kind": "lives",
+   "words": "Ohio",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "S. Atlantic and Gulf States, especially in maritime regions",
+   "why": "a group of states told by an ocean and a gulf, and the country near the sea; no area of the map’s set has such a name",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. regularly to North Carolina, thence straggling to Massachusetts and even Maine",
+   "why": "North Carolina stands after “N. … to”, a limit: how far north the bird goes regularly; in Massachusetts and Maine the book has it only straggling",
+   "fact": "nd2"
+  },
+  {
+   "words": "up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas",
+   "why": "the valley of a river, not a land, and after “to” five states as a limit: how far up the valley the bird goes",
+   "fact": "nd3"
+  },
+  {
+   "words": "casually South Dakota; not authenticated as occurring on Pacific side",
+   "why": "South Dakota is named with “casually”, a straggler’s word; of the Pacific side the book says the bird is not proved to occur there, and a side is no area of the map’s set",
+   "fact": "nd4"
+  }
+ ]
+}

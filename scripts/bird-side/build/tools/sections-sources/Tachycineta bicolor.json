@@ -1,0 +1,26 @@
+{
+ "bird": "Tachycineta bicolor",
+ "files": {
+  "sections/wikipedia/Tree_swallow.html": {
+   "url": "https://en.wikipedia.org/wiki/Tree_swallow",
+   "fetched": "2026-12-08T00:10:35Z",
+   "bytes": 615638,
+   "sha256": "7283d046703fd0ee9d204c9c1950e960ce2e732fe9cb9c76c2d5d7dce6e86fc5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q922192.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q922192.json",
+   "fetched": "2026-12-05T02:47:40Z",
+   "bytes": 152127,
+   "sha256": "0ac23145f5326de902a0ec5eae2989938d8fe3e83d28303ef659db11ae2e38fb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q922192.html": {
+   "url": "https://www.wikidata.org/wiki/Q922192",
+   "fetched": "2026-12-08T00:10:45Z",
+   "bytes": 557120,
+   "sha256": "c14d55a1894dcf5d61ec2d7e5866ca36b387f9d4f73c923e7e5ab42e1df68218",
+   "licence": "CC0 1.0"
+  }
+ }
+}

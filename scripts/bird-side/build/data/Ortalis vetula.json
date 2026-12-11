@@ -1,0 +1,420 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ortalis vetula",
+ "common": "Plain Chachalaca",
+ "card": {
+  "id": 660,
+  "common": "Plain Chachalaca",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 66,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds noisily repeat their call of “chachalaca.”",
+  "power": "If there is a [seed] in the birdfeeder immediately after another player resets it, gain 1 [seed] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     26
+    ],
+    [
+     201,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "O. ve'tula inacoal'li. (Lat. vetula, a little old woman. To Geo. A. McCall.) Tf..\\.\\.n GuAN. CllACHALACA.",
+     "text": "O. ve'tula maccal'li. (Lat. vetula, a little old woman. To Geo. A. McCall.) Texan Guan. Chachalaca.",
+     "differences": [
+      {
+       "text_layer": "inacoal'li.",
+       "scan": "maccal'li."
+      },
+      {
+       "text_layer": "Tf..\\.\\.n GuAN. CllACHALACA.",
+       "scan": "Texan Guan. Chachalaca."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“O. ve'tula maccal'li”, “Texan Guan. Chachalaca”: the card’s bird, the Plain Chachalaca (Ortalis vetula), in the form of Texas, the one form of the species that the book enters",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 220 %, the marks after “ve” and after “maccal” are the book's stress marks, short slanted strokes after the stressed syllables; they stand in the same places in the words, where they are set as ' as in every heading of this book on the pages before this one; only their form differs, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "ve'tula maccal'li.",
+        "picture_has": "ve′tula maccal′li.",
+        "class": "accent"
+       }
+      ],
+      "note": "Both stress marks stand at the same places in both (after ve and after maccal), but the print has slanted prime-like strokes where the words have straight upright apostrophes; a difference of form only. The English names are printed in capitals and small capitals (type style, not counted). All letters, brackets and full stops agree.",
+      "words": "O. ve'tula maccal'li. (Lat. vetula, a little old woman. To Geo. A. McCall.) Texan Guan. Chachalaca.",
+      "then": "kept: enlarged to 220 %, the marks after “ve” and after “maccal” are the book's stress marks, short slanted strokes after the stressed syllables; they stand in the same places in the words, where they are set as ' as in every heading of this book on the pages before this one; only their form differs, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     27
+    ],
+    [
+     201,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "Dark glossy olivaceous, paler and tinged with brownish-yellow below, plumbeous on head; tail lustrous green, tipped witli grayi,sli-white except on middle pair (if feathers; bill and feet plumbeous; iris brown.",
+     "text": "Dark glossy olivaceous, paler and tinged with brownish-yellow below, plumbeous on head; tail lustrous green, tipped with grayish-white except on middle pair of feathers; bill and feet plumbeous; iris brown.",
+     "differences": [
+      {
+       "text_layer": "witli grayi,sli-white",
+       "scan": "with grayish-white"
+      },
+      {
+       "text_layer": "pair (if feathers",
+       "scan": "pair of feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     29
+    ],
+    [
+     201,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "Length 22.00-24.00; extent 24.00-28.00; wing 7.50-9.00; tail 9.00-11.00; tarsus 2.00 or more; middle toe and claw about the same.",
+     "text": "Length 22.00–24.00; extent 24.00–28.00; wing 7.50–9.00; tail 9.00–11.00; tarsus 2.00 or more; middle toe and claw about the same.",
+     "differences": [
+      {
+       "text_layer": "22.00-24.00",
+       "scan": "22.00–24.00"
+      },
+      {
+       "text_layer": "24.00-28.00",
+       "scan": "24.00–28.00"
+      },
+      {
+       "text_layer": "7.50-9.00",
+       "scan": "7.50–9.00"
+      },
+      {
+       "text_layer": "9.00-11.00",
+       "scan": "9.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     32
+    ],
+    [
+     201,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "Mexico to Texas in the Lower Kio Grande Valley, abounding in some localities.",
+     "text": "Mexico to Texas in the Lower Rio Grande Valley, abounding in some localities.",
+     "differences": [
+      {
+       "text_layer": "Kio Grande",
+       "scan": "Rio Grande"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     34
+    ],
+    [
+     201,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "Very noisy in the breeding season, April-June, reiterating the syllables cha-cha-lac in a loud hoarse tone.",
+     "text": "Very noisy in the breeding season, April–June, reiterating the syllables cha-cha-lac in a loud hoarse tone.",
+     "differences": [
+      {
+       "text_layer": "April-June,",
+       "scan": "April–June,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     35
+    ],
+    [
+     201,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "Nest in bushes, a slight structuie; eggs 3-4, rarely 5, with a thick, granular, and very hard shell, like a Guinea Fowl's, obl(jng-oval, buff-colored or creamy-wliite, large for the bird, averaging 2.85 X l.(>5.",
+     "text": "Nest in bushes, a slight structure; eggs 3–4, rarely 5, with a thick, granular, and very hard shell, like a Guinea Fowl’s, oblong-oval, buff-colored or creamy-white, large for the bird, averaging 2.35 × 1.65.",
+     "differences": [
+      {
+       "text_layer": "structuie",
+       "scan": "structure"
+      },
+      {
+       "text_layer": "eggs 3-4,",
+       "scan": "eggs 3–4,"
+      },
+      {
+       "text_layer": "obl(jng-oval",
+       "scan": "oblong-oval"
+      },
+      {
+       "text_layer": "creamy-wliite",
+       "scan": "creamy-white"
+      },
+      {
+       "text_layer": "2.85 X l.(>5.",
+       "scan": "2.35 × 1.65."
+      },
+      {
+       "text_layer": "Fowl's",
+       "scan": "Fowl’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 201,
+   "page": "721",
+   "lines": [
+    [
+     201,
+     33
+    ],
+    [
+     201,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "721",
+     "text_layer": "A notable bird, unlike anything else in this country. Easily domesticated, said to be used as a game fowl.",
+     "text": "A notable bird, unlike anything else in this country. Easily domesticated, said to be used as a game fowl.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "range1",
+     "nest1",
+     "nest2",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "size2",
+  "range1",
+  "nest1",
+  "nest2",
+  "habits1"
+ ]
+}

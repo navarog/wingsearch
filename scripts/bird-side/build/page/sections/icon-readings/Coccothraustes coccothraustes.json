@@ -1,0 +1,14 @@
+{
+ "bird": "Coccothraustes coccothraustes",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "cherries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks joined at the top, with one leaf, seen from the side (could also be: other small stalked fruit or berries (less likely))",
+   "verdict": "fits",
+   "note": "The picture shows three cherries on long stalks with a leaf, exactly the thing the word names.",
+   "round": "i1"
+  }
+ ]
+}

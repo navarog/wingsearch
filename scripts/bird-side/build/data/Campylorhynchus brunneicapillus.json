@@ -1,0 +1,411 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Campylorhynchus brunneicapillus",
+ "common": "Cactus Wren",
+ "card": {
+  "id": 582,
+  "common": "Cactus Wren",
+  "set": "promoUS",
+  "points": 4.0,
+  "wingspan_cm": 29,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Cactus wrens destroy other birds’ nests and maintain several secondary nesting sites.",
+  "power": "Discard 1 [card] from your hand. If you do, lay 2 [egg] on a bird with the same nest type as the discarded bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     9
+    ],
+    [
+     347,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "H. brunueicapil'lus. (Lat. brunneus, brown; capillus, hair.) Browx-headkd Cactus Wrex.",
+     "text": "H. brunneicapil'lus. (Lat. brunneus, brown; capillus, hair.) Brown-headed Cactus Wren.",
+     "differences": [
+      {
+       "text_layer": "brunueicapil'lus.",
+       "scan": "brunneicapil'lus."
+      },
+      {
+       "text_layer": "Browx-headkd Cactus Wrex.",
+       "scan": "Brown-headed Cactus Wren."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“H. brunneicapil'lus”, “Brown-headed Cactus Wren”: the card’s bird, the Cactus Wren, under the genus name Heleodytes that this edition of the book uses (the lines above the entry say that earlier editions had Campylorhynchus)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 220 %, the mark after “capil” is the book's stress mark, a short slanted stroke after the stressed syllable; it stands in the same place in the words, where it is set as ' as in every heading of this book on the pages before this one; only its form differs, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "brunneicapil'lus.",
+        "picture_has": "brunneicapil′lus.",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place in both (after capil), but the print has a slanted prime-like stroke where the words have a straight upright apostrophe; a difference of form only. The English name is printed in capitals and small capitals (type style, not counted). All letters, brackets, semicolon and full stops agree.",
+      "words": "H. brunneicapil'lus. (Lat. brunneus, brown; capillus, hair.) Brown-headed Cactus Wren.",
+      "then": "kept: enlarged to 220 %, the mark after “capil” is the book's stress mark, a short slanted stroke after the stressed syllable; it stands in the same place in the words, where it is set as ' as in every heading of this book on the pages before this one; only its form differs, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     11
+    ],
+    [
+     347,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "Whole crown of head and nape rich dark wood-brown, immaculate.",
+     "text": "Whole crown of head and nape rich dark wood-brown, immaculate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     20
+    ],
+    [
+     347,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "Length near 8.00; wing 3.50; tail rather longer; bill 0.80; tarsus 1. 00; middle toe and claw 0.90.",
+     "text": "Length near 8.00; wing 3.50; tail rather longer; bill 0.80; tarsus 1.00; middle toe and claw 0.90.",
+     "differences": [
+      {
+       "text_layer": "tarsus 1. 00;",
+       "scan": "tarsus 1.00;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     25
+    ],
+    [
+     347,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "Southwestern U. S., Texas, New Mexico, Arizona, southern Utah and Nevada, portions of California, and S. into Mexico; common in cactus and chaparral, building a large purse-shaped nest in bushes; eggs about 6, 1.00 X 0.68, white, but so uniformly and minutely dotted with reddish-brown as to produce a nearly flat salmon-color.",
+     "text": "Southwestern U. S., Texas, New Mexico, Arizona, southern Utah and Nevada, portions of California, and S. into Mexico; common in cactus and chaparral, building a large purse-shaped nest in bushes; eggs about 6, 1.00 × 0.68, white, but so uniformly and minutely dotted with reddish-brown as to produce a nearly flat salmon-color.",
+     "differences": [
+      {
+       "text_layer": "1.00 X 0.68,",
+       "scan": "1.00 × 0.68,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark after “Mexico” is a point with a comma under it, whose tail turns down to the left; it is a semicolon, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "into Mexico; common",
+        "picture_has": "into Mexico: common",
+        "class": "punctuation"
+       }
+      ],
+      "note": "NOT CERTAIN. The mark after Mexico at the end of the second line (Mexico, then the mark, then com- divided to mon on the next line) shows two dots with no clear tail and looks like a colon; it may be a semicolon whose tail is worn or faint. The semicolon after bushes one line below is clear by comparison. Everything else agrees, including 1.00 × 0.68, purse-shaped, reddish-brown and salmon-color.",
+      "words": "Southwestern U. S., Texas, New Mexico, Arizona, southern Utah and Nevada, portions of California, and S. into Mexico; common in cactus and chaparral, building a large purse-shaped nest in bushes; eggs about 6, 1.00 × 0.68, white, but so uniformly and minutely dotted with reddish-brown as to produce a nearly flat salmon-color.",
+      "then": "kept: enlarged to 400 %, the mark after “Mexico” is a point with a comma under it, whose tail turns down to the left; it is a semicolon, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     12
+    ],
+    [
+     347,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "Along white superciliary stripe from nostril to nape.",
+     "text": "A long white superciliary stripe from nostril to nape.",
+     "differences": [
+      {
+       "text_layer": "Along white",
+       "scan": "A long white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     12
+    ],
+    [
+     347,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "Beneath, nearly pure white anteriorly, gradually shading behind into decided cinnamon-brown; throat and fore part of breast marked with large, crowded, rounded black spots; rest of under parts with small, sparse, oval or linear black spots, again enlarging on crissum.",
+     "text": "Beneath, nearly pure white anteriorly, gradually shading behind into decided cinnamon-brown; throat and fore part of breast marked with large, crowded, rounded black spots; rest of under parts with small, sparse, oval or linear black spots, again enlarging on crissum.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 347,
+   "page": "291",
+   "lines": [
+    [
+     347,
+     19
+    ],
+    [
+     347,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "291",
+     "text_layer": "Bill dark plumbeous, paler below; iris orange.",
+     "text": "Bill dark plumbeous, paler below; iris orange.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "size1",
+     "nest1",
+     "look1",
+     "look2",
+     "look3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 347,
+   "parts": [
+    [
+     "Wrex. ^, adult:",
+     "with black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 347,
+   "parts": [
+    [
+     "Central tail-feathers like",
+     "near end."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "size1",
+  "nest1",
+  "look1",
+  "look2",
+  "look3"
+ ]
+}

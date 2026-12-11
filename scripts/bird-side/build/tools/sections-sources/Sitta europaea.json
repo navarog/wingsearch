@@ -1,0 +1,26 @@
+{
+ "bird": "Sitta europaea",
+ "files": {
+  "sections/wikipedia/Eurasian_nuthatch.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_nuthatch",
+   "fetched": "2026-12-07T16:29:56Z",
+   "bytes": 377238,
+   "sha256": "dfbe769de1fba982f4d6290d1965b8356068e75a842a8e1f9025da6634df3181",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q156767.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q156767.json",
+   "fetched": "2026-12-05T02:52:29Z",
+   "bytes": 228501,
+   "sha256": "be4223ae94928ecf0b5ff1ebb57e5853a7cd88044ac695d236867c66ef61a8f1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q156767.html": {
+   "url": "https://www.wikidata.org/wiki/Q156767",
+   "fetched": "2026-12-07T16:30:01Z",
+   "bytes": 809567,
+   "sha256": "005a925fcb2f55d06f65c1d212b0e588a250e2dd385b029a4602f52242343b27",
+   "licence": "CC0 1.0"
+  }
+ }
+}

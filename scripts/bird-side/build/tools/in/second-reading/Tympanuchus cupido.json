@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after america is printed as a short slanting stroke (a prime); the words give it as a straight apostrophe. It is present in both, so not counted. The common names are set in capitals and small capitals with a large first letter to each word, taken as type style; PRAI-/RIE is divided at a line end; the or between HEN and CHICKEN is small, as in the words.",
+   "words": "T. america'nus. (Lat. American. Figs. 496, 497.) Common Pinnated Grouse. Prairie Hen or Chicken."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "well-known is printed with a hyphen inside the line.",
+   "words": "This well-known bird formerly ranged across much of the U. S., in open country, to the Atlantic coast in some latitudes."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The two words It is stand at the end of the line.",
+   "words": "It is"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "now and long has been a bird of the Mississippi Valley at large, S. to some portions of Texas and Louisiana, and in the other direction extending in the Great Lake region into Ontario."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Michigan is divided Michi-/gan at a line end.",
+   "words": "Its usual range includes, wholly or in part, Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas, and the Indian Territory."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "In wherever the second e is worn and faint; the word still reads wherever.",
+   "words": "It is a resident bird for the most part, wherever found, but some N. and S. migration with season has been locally observed, in Minnesota, Iowa, and Missouri, thus mostly west of the Mississippi."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The food of this bird consists largely of cultivated grain, as well as of a great variety of seeds and berries, and also insects."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "wintering and latter are divided at line ends (winter-/ing, lat-/ter). April stands at a line end followed by a dash longer than those hyphens, with June on the next line; read as April–June with the en dash the words have. The semicolon after March is a little faint but reads as a semicolon.",
+   "words": "The wintering packs break up usually in March; there is then a period of courtship with strange antics and much booming noise before the birds quietly pair off; the eggs may be found from the latter part of that month through the summer, but mostly April–June."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "indefinitely is divided in-/definitely at a line end; the multiplication sign and the decimal points (on the line) are as in the words.",
+   "words": "They are indefinitely numerous, averaging over a dozen, and more than 20 have been found in one nest; they average 1.75 × 1.30, with extremes in length of 1.60 to 1.85, thus averaging shorter, rounder, and smaller than those of the Sharp-tail; pale greenish-gray, with sometimes a glaucous bloom, usually unmarked, sometimes very minutely dotted with brown."
+  }
+ }
+}

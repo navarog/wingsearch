@@ -1,0 +1,1008 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Desert Wheatear is named for its home. An 1899 book says that, as the name implies, it is to be found in dry, sandy regions.",
+   "key_sha256": "c7efa1e8557f71b421668f03b60b08f55057b1e40917642670af4ddff1fa7a10",
+   "note": "Saunders 1899 (Illustrated Manual of British Birds) says 'As the name implies, this species is to be found in dry, sandy regions'. 'Named for its home' is a plain rewording of 'as the name implies'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its ground is bare and open: deserts and steppes, half-dry plains and salt pans, river beds that have dried up, and waste land of sand, stone or rock.",
+   "key_sha256": "7d71df9bb40f4e917bf83df744abd9bf4bb59be7a01db37b765db1575c91cbc5",
+   "note": "The grounds give 'barren open countryside […]'. The line follows this faithfully in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 manual of British birds counts it in, though its home is a southern one: it had undoubtedly been obtained on three occasions in Great Britain.",
+   "key_sha256": "22f901c10aac077f21fb23b7db97d54fbe5f29e68d3d77bbd979a86aa5b5925e",
+   "note": "The 1899 manual says it has 'a still more southern habitat than the preceding species' yet 'has undoubtedly been obtained on three occasions in Great Britain'. Dropping the comparison with the preceding species adds no claim.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it is a rare vagrant: a bird that strays there. That is true of its western form and of its eastern form alike.",
+   "key_sha256": "cbde027a4f23159f64639b2be629343af8c82506572bb0409b245a276576009c",
+   "note": "The grounds say 'Both western and […]', which is what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14.5–15 cm",
+   "key_sha256": "40c1ab34a9187fc4d361e043f253e3fadcf830f7a10a8ef3bee7ec00cd8566d1",
+   "note": "The grounds give '14.5 to 15 […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 15–34 g",
+   "key_sha256": "e9efceb60dafe05dc8fa86ad3f3e133f74d94fe1e067ae8279782342a611e6dd",
+   "note": "The grounds say 'it weighs between […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer the male’s upper side is buff. Below he is white, tinged with buff on the breast. The black of his face and throat runs back as far as the shoulders. Above the eye he has a clear whitish streak.",
+   "key_sha256": "97bb029a04b344d5d50b25df761c4356c7319f94c15e562eeba09824a204a8ca",
+   "note": "The line rests on 'upper parts of […] the 'distinct white superciliary stripe', which the 1899 book calls 'a whitish streak above and behind the eye'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has no black throat. Her upper side is greyer than the male’s, her under side more buff.",
+   "key_sha256": "42dc70fcaeaf37ff4659a0656271d0f8c5ea50b4f573ac5c5ca6d4a7fe6dad0b",
+   "note": "The grounds say 'The female is […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One mark tells this bird at any age, male or female: its whole tail is black, up as far as the upper tail-coverts.",
+   "key_sha256": "2e6f8ed12e28bfda3e85de5b6424765a7ca724b87dbffc22df0b936a8d08c5c3",
+   "note": "The grounds call it 'A distinguishing characteristic […]'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it lives: up to 3,500 m",
+   "key_sha256": "0949a5c55c56fc10e92e3edd2ff2dcfd500bc6cb6f897554d9c5a138ce11e978",
+   "note": "The grounds say 'found at altitudes […]'. The number, unit and the 'up to' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it may also come to farmed land, where the fields lie among bare stretches of country.",
+   "key_sha256": "1916e3824e95899720b3ff46dcebdde5e1cea3eeb63260d2c689e447a857e442",
+   "note": "The line keeps the hedge 'may' and the time 'During the winter', and 'farmed land … among bare stretches' matches 'cultivated land when […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects make up most of its food. It takes them from the ground.",
+   "key_sha256": "588c40b4b9a49d0ac7acdecab9489007e1403554b706559cad1ef45f2c872505",
+   "note": "'Most of its food' fairly renders 'feeds largely on insects', and 'takes them from the ground' matches 'picks up off […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual food is flies, caterpillars, ants and beetles, and also insect larvae of various kinds, ant-lions among them. Seeds have turned up in its stomach too.",
+   "key_sha256": "fa81b6331bc497c878b5c7f2eb3757fcde224c9b2375121228f2e2fa612f6a8a",
+   "note": "The hedge 'usually' is kept as 'usual food', and the line names the same insects and 'larvae of various […]' is carried.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its food appears to be ants and other insects; one bird, shot at Alloa, had small flies in its stomach.",
+   "key_sha256": "36f76a3291b15c3a8bd7e623ad3fea5e0309588389e7b58fd55c50f672569729",
+   "note": "The source is Saunders's 1899 manual. The line keeps 'appears to be ants and other insects', and 'the bird shot at Alloa' with 'small flies' in its stomach supports 'one bird'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a neat cup built of stems, mosses and grasses, with a lining of hairs and fine roots, and small feathers at times. Often it is hidden behind a gorse bush or other bushy plants.",
+   "key_sha256": "ee696c824a53d1bcf659ba30569f3e410384df08f087d464e0d3832e6b60e0cb",
+   "note": "The line keeps 'often concealed behind gorse … or other bushy vegetation', the 'tidily-built cup' of grasses, mosses […]' as 'at times'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book places the nest in crevices of rocks, in the walls of wells, in burrows or under bushes.",
+   "key_sha256": "a29312062b71fb7124844adfe6947d2f8b9ed9ff128385204cb93ab595db24ff",
+   "note": "The 1899 book says the nest is 'placed in crevices of rocks, walls of wells, in burrows, or under bushes', exactly as the line gives it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are a pale bluish colour, finely speckled with rust; the speckles usually make a clear zone round the wider end. An egg measures about 20.1 mm by 15 mm.",
+   "key_sha256": "ec2be790c8be1126254f5674c36ef7697ecc462920ccdb10eb8b4e85b20b9113",
+   "note": "The line keeps 'pale bluish with […]' and 'usually forming a […]' is kept with 'about'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5",
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs greenish-blue, with liver-coloured spots round the larger end.",
+   "key_sha256": "815dd86dff68fd088dbf741d2c196043c4e46834dbbece80244db7dbd2e482a6",
+   "note": "The 1899 book says 'greenish-blue … with liver-coloured spots round the larger end'. The line leaves out the comparison and the measurements, which is allowed.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is the female that sits on the eggs. Both parents help to look after the young.",
+   "key_sha256": "5e6b37795a21087589eb31774d565a26c0ef0a843cc69f1a4b44fbe97858beb9",
+   "note": "'Mostly' keeps 'mainly by the […]' is carried.",
+   "rests_on": [
+    "wp:Behaviour/p2/s7"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to sit up on a bush, a tussock, grass or some other high point, then dart to the ground below and pounce on an insect or another small animal without a backbone. It can also snap insects up in mid-air.",
+   "key_sha256": "2b591a097402f6b9dfaf2c3786f3b22830e16a49325e579823005a8a611b880d",
+   "note": "The line keeps 'tends to perch […] the dart to the ground to pounce on […]' is carried.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it restless in its movements, even more so than another wheatear, and reports that its song is said to be short and pleasing.",
+   "key_sha256": "207e9403eccfabc30f0a8c9b3a1a5a9948d8118ea9fb6a906e4f9148b8524bb7",
+   "note": "The book says \"even more restless than the Common Wheatear; and its song is said to be short and pleasing\", and the grounds give it as Saunders, 1899. The line keeps the hedge \"is said to be\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Africa is filled as one region for the book’s “North Africa, Egypt, Nubia”. India is filled whole, though the book names only its north-west. Iran is filled for “Persia” and Ethiopia for “Abyssinia”, older names of those lands; Iran is listed once, under “Lives”, though the book also names southern Persia for the winter. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "fc2fc7b544d08104b20df10955dbac4aa93e0ea2157763b0a1176c10eedf9a46",
+   "note": "The legend fills Northern Africa for \"North Africa, Egypt, Nubia\" and India under Winters for \"North-western India\". It fills Iran for \"Persia\" under Lives only, though the book has \"Southern Persia\" in winter, and Ethiopia for \"Abyssinia\". The map also carries a \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "size1",
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The western form breeds in the Sahara, across North Africa: from Morocco as far as Egypt, on the west side of the Nile. Most of these birds stay put all year. In Morocco, though, the birds of the south and east migrate, while those of the south-west tend to stay.",
+   "key_sha256": "0ce202948bbda8540bfbefa1b039790894ecb4eb77ed4f2ea24d1b59597c20ce",
+   "note": "The grounds say it \"breeds in the […]\". They call the population \"largely resident\" and say birds \"in the […]\". The line only leaves things out.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eastern form breeds across a broad belt of Asia. It stretches from Saudi Arabia and the Middle East through Iran and Afghanistan, and takes in the north-west of Mongolia.",
+   "key_sha256": "52d1319a9952c24a82b125ce4d98cda11be3502ecfaf5c04b2dce57cde3422cc",
+   "note": "The grounds say \"a great swathe […] ... Afghanistan ... and north western Mongolia\". The line leaves out the other places named there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter these birds move south: to Pakistan, Iraq, the Arabian peninsula and north-eastern Africa.",
+   "key_sha256": "34fb64d244536b19cab87339ae8fa4bb15ebb29391bd1ad6a7c97626a0c76241",
+   "note": "The grounds say birds \"migrate southwards to […]\", which the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range is very large: by one estimate nearly 10 million square kilometres. The number of birds appears to be steady.",
+   "key_sha256": "3300347d2580ddace9e320d0f6fdc3fa2062654a7d4cd028a41e30bb9a1ab668",
+   "note": "The grounds say \"estimated as nearly […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Faced with a big insect that it cannot manage, the bird sometimes puts on a display in front of it, fluttering its wings.",
+   "key_sha256": "ac5c199a4eb7d407d2f6a94a7958143e78e5460cf1f3f29393964ac772d03852",
+   "note": "The grounds say \"a large prey […]\", and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom gets one now and then, as a vagrant. In October 2012 a female, blown off course on her autumn migration, turned up in an Essex sandpit.",
+   "key_sha256": "d2d768fc20c22f034b59f80541dbb9ce5d8003fe6a31397be5049df393cbf654",
+   "note": "The grounds say \"an occasional vagrant […] that a female \"got […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It moults only once a year, in late summer. By the next spring the feathers are rather worn and their white tips tend to have rubbed off, which leaves the bird rather richer in colour.",
+   "key_sha256": "bc517984d497ef4c9c1b12af0bf9d222f525272f2878a0afd1a6d2583ff0cb6c",
+   "note": "The grounds say \"a single annual […]\", the feathers \"rather abraded\", \"white tips tending […]\" and \"rather richer colouring\". The line keeps the hedges \"rather\" and \"tend to\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter those white tips partly hide the black of the male’s throat.",
+   "key_sha256": "3dd01c07c26a1a60b873d7e071624c27570d0d65d0d84bc7666e116f5278148c",
+   "note": "The grounds say \"in the winter […]\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Wheatear” has nothing to do with wheat or with ears. The name arose in the 16th century as a twisting of “white” and a word for the rump: many kinds of wheatear show a bold white rump.",
+   "key_sha256": "5486946f0e67d3c69a4b2d87e63cf3ee3031dfde096cd143303734ff269335e0",
+   "note": "The source says \"a 16th […]\". \"A word for the rump\" and \"many kinds\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, deserti, means “desert” in Latin. The first, Oenanthe, comes from Ancient Greek words for “wine” and “flower”.",
+   "key_sha256": "9079c70b3314db33a9e893302269c19374703e979d345bab42c4dbbdd4b7547f",
+   "note": "The source says \"The specific deserti […]'\" and that Oenanthe comes from Ancient Greek oenos […]\". The line matches both.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Desert-Wheatear” and gives the bird another scientific name, written there as Saxícola desérti.",
+   "key_sha256": "f319a5ba90595feacf46f8757680e7d970c3835a9d121964fa0fd5a817e1e55f",
+   "note": "The ground reads \"THE DESERT-WHEATEAR. Saxícola desérti, Rüppell.\" from Saunders, 1899, p. 25. The heading, the name as written and the year all match, and the name differs from Oenanthe deserti.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Desert wheatear”, the revision of 23 November 2026: no sentence gives one, nor any list, table or caption. Wikidata, item Q769934, as it stood on 24 November 2026: no wingspan. Saunders, 1899, pp. 25–26: only the length of the wing to the tip of its longest quill.",
+   "key_sha256": "fbe2af5fcdc9d8eb9ae898e0d5162042ec4312d54912c9e28f43ff9d5c443657",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement. Saunders gives only \"wing to the tip of 3rd and longest quill 3·6 in.\", which is a wing length."
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book’s length, turned from inches, lies a little under Wikipedia’s span.",
+   "key_sha256": "ff7ef461284d3f774d1c8e3d482c6dc721365131164ec2c6add7d6d66bd46911",
+   "note": "The book's \"Length 5·6 in.\" is about 14.2 cm, which lies just under Wikipedia's \"14.5 to 15 cm\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Ants” is an 1899 book’s word; “caterpillars” and “flies” are Wikipedia’s words.",
+   "key_sha256": "b3c40b3a25ac527fa47e8a47f9ae165de36d290963b8242608e8355eca7cca9f",
+   "note": "The book says \"The food appears to be ants\", and Wikipedia's diet sentence names \"caterpillars and flies\". The note claims no word as one source's alone, so it is not wrong that \"ants\" is also in Wikipedia and \"small flies\" also in the book.",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “obtained on three occasions in Great Britain”, and the map does not draw it: the book has the bird there only as a wanderer, got three times: a straggler’s land is not filled.",
+   "key_sha256": "3ca5a8087fbdef23213438f3ec18aab80c53caa86429412774ea02ebe10f6cd9",
+   "note": "The book says the bird \"has a still more southern habitat\" yet \"has undoubtedly been obtained on three occasions in Great Britain\". That supports treating it as a straggler there, so the land is not filled.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Arabia”, and the map does not draw it: the old name is a whole peninsula’s, and no one area of the map’s set is that peninsula.",
+   "key_sha256": "7d688df1eed87b0a22ff5b53393250321a9ea30327569e8405e6ea8554a1c166",
+   "note": "The book's \"Arabia\" names the whole peninsula, and the note rightly says no single area of the map's set is that peninsula.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: by a ruling of 7 Dec 2026 for these maps, the Palestine of an old book is not drawn: the old name fits no one area of the map’s set.",
+   "key_sha256": "20d741cee0104a5e0f1f70ee9d69879e4210b457a5b5e2a90fd59a494d4aa905",
+   "note": "The book names \"Palestine\", and the note follows the named ruling of 7 Dec 2026 that an old book's Palestine is not drawn.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the plains of Turkestan up to an elevation of over 12,000 feet, and the mountain ranges to the north of Kashmir”, and the map does not draw it: no area of the map’s set has the name Turkestan, and the rest is ranges of mountains, placed by a direction from Kashmir.",
+   "key_sha256": "be109c4fdff60eca4e1be45ef34a025d600e6bd56af3da3b33338eb575120ca1",
+   "note": "The book gives \"the plains of Turkestan\", which is not a name of a modern area of the set, and \"the mountain ranges to the north of Kashmir\", which is a range placed only by a direction. Neither carries a fill.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Scind, Baluchistan”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "7f27229d9f33059b9245203036a92751448b1c389ee299df9ef6c5d38812432d",
+   "note": "The map's own words list \"Scind, Baluchistan\" under \"Named in the book, not drawn\", so the first half holds. The grounds never give the map's set of areas, so \"no area of the map's set has either name\" cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Central Asia, Kashmir and Tibet are filled for sentences of Wikipedia’s that no line below repeats. The Middle East, the Arabian peninsula and north-eastern Africa, named in the lines below, have no area of their own in the map’s set: only lands in them that a source names by themselves are filled, such as Saudi Arabia, Iraq, Somaliland and Ethiopia. Mongolia is filled whole, though the line names its north-west. Great Britain, where the bird is only a rare wanderer, is not filled.",
+   "key_sha256": "bd92704ab607280d20552ccc0038e1352db0db1d8c7ae140ecde3f67fc8577ae",
+   "note": "Most of the note matches the grounds. Central Asia, Kashmir and Tibet come from Wikipedia sentences the lines do not repeat, Mongolia is filled while the line says \"north western Mongolia\", and Great Britain (\"obtained on three occasions\") is unfilled. But the claim that the Middle East, the Arabian peninsula and north-eastern Africa have no area of their own cannot be checked, since the grounds never list the map's set.",
+   "rests_on": [
+    "size1",
+    "size1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "habits1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “North Africa, Egypt, Nubia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9c42b8b8712100bdf38ffdf2771d52622ce187b95891f94967c87ef75a37e72",
+   "note": "The book says the bird \"is to be found in ... North Africa, Egypt, Nubia\". North Africa names the area and Nubia covers part of Sudan; under the rule a part fills the whole area, even though the book may mean only parts of it.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia, Afghanistan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "05120ca8e6eb64f7ccc840b7f5f5482ba8b915cf287870501ae269d4e02725e8",
+   "note": "\"Persia\" is the older name of Iran, and the book says the bird \"is to be found in\" it, which fits \"Lives\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia, Afghanistan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a77b1d15d621d1677e83fcda1288dd1687d4097ed4f5100db933586c1c37ab47",
+   "note": "The book names \"Afghanistan\" among the places where the bird \"is to be found\", which fits \"Lives\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter the bird occurs in North-western India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "64c2b75cff2071ed8befacb4b2367c1015434051b3e53d114bc4c71675932e30",
+   "note": "The book says \"In winter the bird occurs in North-western India\", which fits \"Winters\". The book means only a part of India, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Somaliland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Somali-land and Abyssinia”. The legend’s word rests on: “In winter the bird occurs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "281160c463126026f3c9ac16ed189ed75f13dc56a52f9fb0aff7728c94bbce53",
+   "note": "\"Somali-land\" is the same name as Somaliland, and the book says \"In winter the bird occurs\" there, which fits \"Winters\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ethiopia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Somali-land and Abyssinia”. The legend’s word rests on: “In winter the bird occurs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6e3fce14c6b69a85d136e2ddb360cfabcee889e36deef6c78b68ae2f13e7cee5",
+   "note": "\"Abyssinia\" is the older name of Ethiopia, and the book says \"In winter the bird occurs\" there, which fits \"Winters\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Saudi Arabia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Saudi Arabia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ff1494faabe1663231462a66113bedb5a9ea5a3b77c235ea62b7a63254951bb4",
+   "note": "The sentence says the eastern race \"breeds in a […]\". That names Saudi Arabia as an end of the breeding range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "dd0be596ff825d48c52589852a5af4b41e2a2f993e2a7c6c63a8940bb5cb9f65",
+   "note": "The sentence says \"The eastern race […]\". The semi-deserts are a part of Central Asia, which the rule lets fill the whole area under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iraq” and “Pakistan” are filled and listed under “Winters”, for these words of Wikipedia’s: “Iraq and Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0724df1c1450cb2473565ef27305d42cb7db517b799fece2bea8cecd2a7d4c1d",
+   "note": "\"migrate southwards to […] ... Iraq and Pakistan\" says the birds winter in both lands, which carries the Winters fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "39547267ee40c7b4519a86345f2375ba544175923eb23230ebae181e70cceca9",
+   "note": "\"Oenanthe deserti atrogularis […] ... Mongolia\" names Mongolia as a place where the bird (a subspecies of it) lives, without a hedge.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Jammu and Kashmir” and “Xizang” are filled and listed under “Lives”, for these words of Wikipedia’s: “Kashmir, Tibet”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21ae301c9b737b809f7eb22dc5909c62a61aba39608a5cf048b220d8faa4abd8",
+   "note": "The sentence says \"found in ... Kashmir, Tibet\". \"Kashmir\" is a region that is not plainly the same as the area \"Jammu and Kashmir\", and \"Tibet\" may mean more than Xizang, so it is unclear that the words carry exactly these two areas.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "515f0237e943df4c42b62060678101f2a2b2c10346d476ab5905b6311d324789",
+   "note": "The sentence says only \"listed as being […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At home in the desert",
+   "key_sha256": "589e0669a621c24e8c9d0592da2e575fdf60e0633413fdc2fd9fedc088f23809",
+   "note": "The grounds say it is \"to be found in dry, sandy regions\" and that its habitat is \"steppes, deserts, semi […]\", which carries \"At home in the desert\".",
+   "rests_on": [
+    "size1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habits1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8b31a665462211b40da106fc84a7118db1581054b89ef6939d0953fadeabd4ce",
+   "note": "\"14.5 to 15 cm ... in length\" is a length, so the row name is right.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length an 1899 book gives",
+   "key_sha256": "6195ebfa5b642e396f5e17ddb589fda509eba0f99db6a9db53ecbd88020997e9",
+   "note": "The 1899 manual gives \"Length 5·6 in\", which is about 14.2 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "228f160517806cc013d2bd93da9d0b344d0e03ae06f55a5a04b49c172f08092e",
+   "note": "The part shows length, weight and plumage (\"upper parts of […] ... buff\", \"tail black\"), all of size and look.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s11",
+    "number1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "look1",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, of the plains of Turkestan:",
+   "key_sha256": "cdbac0e5d6fb2ee9371d89e5e627a4baa11dc0655ac4bd1e1fbfdf9159600c3a",
+   "note": "The 1899 book says \"the plains of Turkestan up to an elevation of over 12,000 feet\", so the elevation is given of the plains of Turkestan.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "24cf8d48e708f01bf5627d6e4a0412b67c20981a18595bf65a1ed7dfb7cabab0",
+   "note": "\"A clutch of […]\" is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under the words \"On the game card, the nest is:\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "aa6baade56dd97e271f98f18db380ba79581f4a84a9b724aaba5b6f82a79913e",
+   "note": "The lines under the title cover behaviour (perching, darting to the ground, catching insects in the air, restless movements) and voice (\"its song is said to be short and pleasing\"), so \"Behaviour and voice\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Northern Africa is filled as one region for the book’s “North Africa, Egypt, Nubia”. India is filled whole, though the book names only its north-west. Iran is filled for “Persia” and Ethiopia for “Abyssinia”, older names of those lands; Iran is listed once, under “Lives”, though the book also names southern Persia for the winter. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "3fcc28306e367b1ce333abacd38055107905dfe206dffd8722a9c83aaf339521",
+   "note": "The legend backs each claim: Northern Africa is filled for “North Africa, Egypt, Nubia”, India for “North-western India”, Iran for “Persia” under Lives only although the book names “Southern Persia” for winter, and Ethiopia for “Abyssinia”. The map has a “Named in the book, not drawn” list, but the grounds do not show it under the heading “About this map”.",
+   "rests_on": [
+    "size1",
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Scind, Baluchistan”, and the map does not draw it: no area of the map’s set has the name Scind or the name Baluchistan.",
+   "key_sha256": "97bc95c703b8e40f1a88a6d731fc4936fd31da7bc4b21402e5737a068316c183",
+   "note": "The book does name “Scind, Baluchistan” for winter, and neither is among the drawn areas. The grounds do not give the map's set of area names, so the claim that no area in the set bears either name cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Central Asia is filled for a sentence of Wikipedia’s that no line below repeats. The Middle East, the Arabian peninsula and north-eastern Africa, named in the lines below, are not filled under those names: of the lands in them, the map fills those that a source names by themselves, such as Saudi Arabia, Iraq, Somaliland and Ethiopia. Mongolia is filled whole, though the line names its north-west. Great Britain, where the bird is only a rare wanderer, is not filled.",
+   "key_sha256": "03fd076a936a34ac9ed8eeb2bfe52b5ef295b198281b25f71fd4d4bf4c987fb6",
+   "note": "Central Asia rests on “found in the […]”, which none of the page lines repeats. Saudi Arabia, Iraq, Somaliland and Ethiopia are named by themselves in the sources, the line says “north western Mongolia”, and “obtained on three occasions in Great Britain” supports “rare wanderer”.",
+   "rests_on": [
+    "size1",
+    "size1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "habits1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “Scind, Baluchistan”, and the map does not draw it: the map fills a land only under an area’s name, and none of the areas it fills goes by either of these names.",
+   "key_sha256": "488c0ec0dbd0497da56a789b23ee76243d8446981b0a1ba86931a0642b2a591f",
+   "note": "The grounds do show that the 1899 book names \"Scind, Baluchistan\" among the bird's winter lands. They do not give the map's set of area names, so it cannot be checked that the map does not draw these lands or that no filled area goes by either name.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “Scind, Baluchistan”, and the map does not draw it: Scind is the old name of a province, and Baluchistan of a region that more than one land shares: neither is one whole land for the map to fill.",
+   "key_sha256": "ca8759c7ce0615a8d4388d95183222d4dcb58164329e72e00303bbda072d3a52",
+   "note": "The grounds confirm only that the book (Saunders, 1899, p. 26) names \"Scind, Baluchistan\" among the bird's winter haunts. They do not say that Scind is the old name of a province or that Baluchistan is shared by more than one land, and they do not give the map's set of areas, so whether neither is one whole land the map could fill is not carried by them.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Northern Africa is filled as one region for the book’s “North Africa, Egypt, Nubia”. India is filled whole, though the book names only its north-west. Iran is filled for “Persia” and Ethiopia for “Abyssinia”, older names of those lands; Iran is listed once, under “Lives”, though the book also names southern Persia for the winter. The book’s “Scind” and “Baluchistan”, named for the winter too, are not drawn. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "4064add09f1b5517c6eaec6b240bb9c58154739c80b204b236ebbaef357de551",
+   "note": "The legend and map bear it out: Northern Africa is filled for “North Africa, Egypt, Nubia”; India is filled for “North-western India”; Iran for “Persia” and Ethiopia for “Abyssinia”; Iran is listed only under Lives despite “Southern Persia” for winter. Scind and Baluchistan are absent from the map, and the not-drawn list (Great Britain, Arabia, Palestine, Turkestan, Kashmir) covers the rest, though Pakistan, which holds Scind, is filled for winter from Wikipedia.",
+   "rests_on": [
+    "size1",
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Central Asia is filled for a sentence of Wikipedia’s that no line below repeats. The Middle East, the Arabian peninsula and north-eastern Africa, named in the lines below, are not filled under those names: of the lands in them, the map fills those that a source names by themselves, such as Saudi Arabia, Iraq, Somaliland and Ethiopia. Mongolia is filled whole, though the line names its north-west. Great Britain, where the bird is only a rare wanderer, is not filled.",
+   "key_sha256": "74c03e7ed919f72bd7c3e399e3ca080288e475ba6a00c5aed0ab54ae7385057d",
+   "note": "Central Asia rests on “The eastern race […]”, which none of the three lines repeats. Saudi Arabia, Iraq, Somaliland and Ethiopia are named by themselves, Mongolia is filled whole from the subspecies sentence while the line says “north western Mongolia”, and Great Britain (“obtained on three occasions”) is not filled.",
+   "rests_on": [
+    "size1",
+    "size1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "habits1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The book names “Palestine”, and the map does not draw it: an old name of a region, wider than the one land of that name in the map’s set; no one area of the set is the book’s Palestine, so it is not drawn.",
+   "key_sha256": "fd303cfdb1f46c47dd1c6c45d11365341086c6214f513c9f1c93923503f64a10",
+   "note": "The book does name \"Palestine\" among the dry regions where the species \"is to be found\". The grounds do not show the map's set of names, so it cannot be checked whether the set has \"one land of that name\" or whether the book's Palestine is wider than it.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "The book names “Palestine”, and the map does not draw it: an old name of a region, not of one land with today’s borders; the map draws lands of today, so the book’s Palestine is not drawn.",
+   "key_sha256": "02a5eea341fb2e47af190215857a7873734e9d95f38228039b1fbcd79552bd8a",
+   "note": "The book does name \"Palestine\" among the dry regions where the species is found, and the page lists it. But the grounds do not give the map's set of areas, so they do not show that the map cannot draw it. Nor do they say that the book's Palestine is an old regional name with no matching land of today; that reason is the note's own addition.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oenanthe deserti",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "622",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the Palestine of a book of 1899 is a region of that time; the page does not match it to a land of today, and draws nothing for it.",
+   "key_sha256": "5e019a8d2b49af3dd5187b9a5349edec38e6eb1e91271f1497af3c45f51127be",
+   "note": "The 1899 book (Saunders, An Illustrated Manual of British Birds, p. 26) does list \"Palestine\" among the dry regions where the species is found. The note claims only that the page leaves this historical region unmatched and undrawn, which nothing in the grounds contradicts.",
+   "rests_on": [
+    "size1"
+   ]
+  }
+ ]
+}

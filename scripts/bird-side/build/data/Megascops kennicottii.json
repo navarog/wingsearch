@@ -1,0 +1,504 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Megascops kennicottii",
+ "common": "Western Screech-Owl",
+ "card": {
+  "id": 596,
+  "common": "Western Screech-Owl",
+  "set": "promoUS",
+  "points": 4.0,
+  "wingspan_cm": 55,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Western screech-owls do screech, but they also bark, chuckle, and whistle.",
+  "power": "Roll all [die] that are in the birdfeeder. Cache 1 [invertebrate] and/or 1 [rodent] on this bird, if available, then reset the birdfeeder.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     0
+    ],
+    [
+     144,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "SCOPS KENNICOTTI. KENNICOTT’S SCREECH-OWL.",
+     "text": "SCOPS KENNICOTTI. KENNICOTT’S SCREECH-OWL.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Scops kennicotti, “Kennicott’s Screech-Owl”: the card’s bird under its older name",
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     3
+    ],
+    [
+     144,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "This new form of Screech-Owl was obtained in Sitka by the naturalists attached to the expedition engaged in stretching the lines which are to place in telegraphic communication the two great continents of America and Asia; and is a most interesting addition to our Avi-fauna.",
+     "text": "This new form of Screech-Owl was obtained in Sitka by the naturalists attached to the expedition engaged in stretching the lines which are to place in telegraphic communication the two great continents of America and Asia; and is a most interesting addition to our Avi-fauna.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     9
+    ],
+    [
+     144,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "Nothing is known regarding this bird, the single specimen sent to us being the only evidence we have of its existence, and 1 cannot even state if it is rare in the locality where it is found.",
+     "text": "Nothing is known regarding this bird, the single specimen sent to us being the only evidence we have of its existence, and I cannot even state if it is rare in the locality where it is found.",
+     "differences": [
+      {
+       "text_layer": "and 1 cannot",
+       "scan": "and I cannot"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     12
+    ],
+    [
+     144,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "“ In bestowing on this Owl the name which I trust it is ever destined to bear, I simply express the desire which I am sure is felt by all ornithologists, to render honor to him, who, combining the intrepidity of the explorer with the enthusiasm of the naturalist, twice penetrated the forbidding cheerless districts of the far north, in order to extend the knowledge of his favorite science; and who perished in his early manhood, in the full tide of his usefulness, on the banks of the Yukon. Ornithology lias met no greater loss, in these later days, than in the death of Robert Kennicott.”",
+     "text": "“ In bestowing on this Owl the name which I trust it is ever destined to bear, I simply express the desire which I am sure is felt by all ornithologists, to render honor to him, who, combining the intrepidity of the explorer with the enthusiasm of the naturalist, twice penetrated the forbidding cheerless districts of the far north, in order to extend the knowledge of his favorite science; and who perished in his early manhood, in the full tide of his usefulness, on the banks of the Yukon. Ornithology has met no greater loss, in these later days, than in the death of Robert Kennicott.”",
+     "differences": [
+      {
+       "text_layer": "lias met",
+       "scan": "has met"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     25
+    ],
+    [
+     144,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "Tarsi reddish-brown, feet yellowish-white.",
+     "text": "Tarsi reddish-brown, feet yellowish-white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     5
+    ],
+    [
+     144,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "Kexnicott’s Owl is intermediate in size with the Scops Asio and Otus Wilsonianus, but is very different from both of these: one of its most distinctive characters being a concealed tuft of white feathers just above the ears.",
+     "text": "Kennicott’s Owl is intermediate in size with the Scops Asio and Otus Wilsonianus, but is very different from both of these; one of its most distinctive characters being a concealed tuft of white feathers just above the ears.",
+     "differences": [
+      {
+       "text_layer": "Kexnicott’s Owl",
+       "scan": "Kennicott’s Owl"
+      },
+      {
+       "text_layer": "of these:",
+       "scan": "of these;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     7
+    ],
+    [
+     144,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "The specimen whose portrait is here presented, is unique, and forms one of the attractions of the Chicago Academy of Natural Sciences, and was kindly loaned to me, for the purpose of being introduced into this work, by the officers of that institution.",
+     "text": "The specimen whose portrait is here presented, is unique, and forms one of the attractions of the Chicago Academy of Natural Sciences, and was kindly loaned to me, for the purpose of being introduced into this work, by the officers of that institution.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     17
+    ],
+    [
+     144,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "The specimen may be described as follows: Head and upper parts light-rufous brown, each feather having a central streak oi brownishblack, and also barred with the same color.",
+     "text": "The specimen may be described as follows: Head and upper parts light-rufous brown, each feather having a central streak of brownish-black, and also barred with the same color.",
+     "differences": [
+      {
+       "text_layer": "streak oi",
+       "scan": "streak of"
+      },
+      {
+       "text_layer": "brownishblack",
+       "scan": "brownish-black"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look4",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     20
+    ],
+    [
+     144,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "Ear-tufts light huff, with a central streak of black, and barred with the same; broadest on the outer webs.",
+     "text": "Ear-tufts light buff, with a central streak of black, and barred with the same; broadest on the outer webs.",
+     "differences": [
+      {
+       "text_layer": "light huff,",
+       "scan": "light buff,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look5",
+   "kind": "quotation",
+   "volume": "elliot1869-1",
+   "leaf": 144,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     144,
+     22
+    ],
+    [
+     144,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "unnumbered page",
+     "text_layer": "Concealed patches of white equi-distant between the ear-tufts and the ears.",
+     "text": "Concealed patches of white equi-distant between the ear-tufts and the ears.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun1elli/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "range2",
+     "size1",
+     "look1",
+     "look2",
+     "look3",
+     "look4",
+     "look5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "voice1",
+  "range2",
+  "size1",
+  "look1",
+  "look2",
+  "look3",
+  "look4",
+  "look5"
+ ]
+}

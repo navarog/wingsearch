@@ -1,0 +1,759 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is huge and wide, shaped like a scoop. The bird is named for it.",
+   "key_sha256": "e2cbafe43540df12a0fe6e1ef882560ad59c23f722666d1e319c6e5cf0ed49d4",
+   "note": "The ground says \"massive, broad, scoop […]\"; the line restates this plainly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch prey it lunges at a fish, or it scoops at the top of the water with its bill.",
+   "key_sha256": "858ad7b147414a8e920c14808e87229375846688d8d165bcb5a57afe8b33edf7",
+   "note": "The ground says \"lunge at fish […]\"; the line matches and only leaves out the remark that the bill is uniquely shaped.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study put forward an idea: the bill is sensitive to touch, so that the bird can feel for prey in darkness and in muddy shallows.",
+   "key_sha256": "3e9aaad8bd3790036de8d804df9157b033be1bae23c554f8d2e2b926d8a48229",
+   "note": "The ground says \"One study hypothesized … their bills are […] … feel for their prey\" and names the dark and \"shallow, muddy water\"; the line keeps the hedge as \"put forward an idea\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the herons, but it is not a typical one.",
+   "key_sha256": "bfb395ec84ea59984a73d937fa75c02d8ddd8e668eb529df032691695f0c6260",
+   "note": "The ground says \"an atypical member […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 54 cm",
+   "key_sha256": "36463b2e9e2f494a1ff983c3171f6885079012fce3467c3517d6ef892edd58b7",
+   "note": "The ground says \"grows to about […]\"; the number, the unit and the hedge \"about\" are kept, and the figure is a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is white to pale grey, with a chestnut belly and black flanks.",
+   "key_sha256": "c7726164ddcaebb6d3ce1fc8788dd7dc08b297a01818161cda70f0679a96b535",
+   "note": "The ground says \"Adults are pale […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the big bill is black.",
+   "key_sha256": "4f0c46f20e4444f5249a73c1db3e979e4896032ee4bd978df7100fbb55ffd41c",
+   "note": "The ground says the bill \"is mainly black\"; \"Most of\" keeps that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "crest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It wears a crest too. Males have the larger one, so the crest is thought to help in attracting a mate.",
+   "key_sha256": "6f7dd7992b24dcf777e8c23e50868c343fb14ba694987ebb4df19b585d485654",
+   "note": "The ground says the crest \"is thought to […]\"; the line keeps \"thought\" and the same reason.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "crest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike. The female is slightly smaller and greyer, and her crest is shorter.",
+   "key_sha256": "c5550d07126f333d06221f8ed3a5d6c16096c4010a6da68f357c3fc54d274c8a",
+   "note": "The ground says \"sexes are similar […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick just out of the egg has green-yellow skin and legs, grey down on its upper side and a black upper bill.",
+   "key_sha256": "9d00064738bb4a7996fdc6ba161d0ebd867e4885662064dff12b32859f9f830a",
+   "note": "The first ground says \"Newly hatched nestlings […] … gray down\" on the upperparts. The second, \"Their upper bill […]\", follows it and reads as speaking of the same nestlings.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "young2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are darker than grown ones and have no crest.",
+   "key_sha256": "bba57ea75d6c768b92cb5dff22997c375679643d58e4ad1bb68c736279306b15",
+   "note": "The ground says 'Juveniles are darker […]', which is exactly what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mangrove swamps are its home.",
+   "key_sha256": "29c3a3a9be7fbcadae671d0ae0c28fe1f6dde09cd0ce844e74be7b356b7f1fff",
+   "note": "The ground says 'It lives in […]'. The line leaves out the range, which is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estuaries and seasonal lagoons are where it tends to live; its nests are in mangroves.",
+   "key_sha256": "6cadeb3813cd4c16b4b2ae009028f42e852543aee18e0b2c744f148cb1d7d581",
+   "note": "The ground says 'tend to live […]'. The hedge 'tend to' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For food it tends to search lagoons, shallow water and streams with plants.",
+   "key_sha256": "0500bb14c75ce0c6eb289c13a65d3754cd25e9b7ee6ad726f11ccc47d4dae47a",
+   "note": "The ground says 'They tend to […]'. The hedge is kept, and 'streams with plants' is a plain rendering of 'vegetative streams'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on small fish, a kind of sleeper goby among them, and on molluscs and annelid worms.",
+   "key_sha256": "b39807b964de8518c9cae9026d394eafc9513892c29a71556e410cbcbcc52dac",
+   "note": "The ground lists 'annelids, molluscs' and 'small fish […]'. The line names only part of the list, which is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mullet, snook and catfish are other fish it preys on.",
+   "key_sha256": "25d1f26205cd40fa048a6ab1571954e885f859b1a7f3ab6db86ec75facb09adb",
+   "note": "The ground says 'Other fish preyed […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "0cbedf64207aa4046d610c0860247d58fa7d756cb47aede153f7caf426b9cfd8",
+   "note": "The ground says 'clutch sizes range […]', which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "clutches",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clutches recorded in one rainy season: 2 clutches",
+   "key_sha256": "6caa628521e3bff21c91ef3fc6afa6072a36a646bb2be77dd6b3d5250f45848d",
+   "note": "The ground says they 'have been recorded […]', meaning the rainy season. The line keeps 'recorded'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are bluish-white. The first clutch of a season holds more eggs than the second.",
+   "key_sha256": "05e4a21c80b726dd873affaea734ccaee0f0ad85848efcd272ead03227943e4b",
+   "note": "The grounds say 'two to four […]' and 'more eggs being […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made of twigs and sits in a mangrove tree.",
+   "key_sha256": "2037e95a34c6f25e8bf1e715ece4230b530b1d13b22d23d79ec6fccc37889be6",
+   "note": "The ground says it 'breeds semi-colonially […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in a colony, but birds have also been seen nesting alone.",
+   "key_sha256": "2329b34851f89fb6fe10c8fd0982677cb5cf3ea78d9a40dfd73e0e303198797e",
+   "note": "\"They usually nest […]\" carries the line, and \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds in the rainy season. The first clutch is laid in February, as the dry season ends.",
+   "key_sha256": "1378e998226ad4e43c6f152514aac63c11cd61bcd8d1ce2fef441617cb5ed7e8",
+   "note": "The source frames the February first clutch within \"have been recorded […]\". The line states the February laying as a general fact, losing that hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food by night. Birds were seen to set out from their roost 30 minutes after sunset to feed.",
+   "key_sha256": "02e6ae311dfb5bea602dea39675829cd0ad4d1201a62a9f21b50d676255d13d4",
+   "note": "\"will forage nocturnally […]\" carries both sentences of the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pond water it walks in: up to 10 cm",
+   "key_sha256": "45d816b5ddc71cd689697165452016be94ff619b405beb4ffdfdff15cfa551a0",
+   "note": "\"walk slowly through […]\" in ponds: the figure, unit and \"up to\" match, and the name reads as the depth of the pond water.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By a stream it perches above the water on mangrove roots and low branches.",
+   "key_sha256": "3aedeaaabf1c692f27f2543345e7a3e33ef917fb0843ef47396ed7201dacb8ea",
+   "note": "\"When foraging in […]\" carries the line, which only leaves out that this is while foraging.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two ways of feeding have been watched: it stands and stalks its prey slowly, or it disturbs the water and gives chase.",
+   "key_sha256": "2eab1812b7214c56f014c168f13145477e33ea069444768acc2fe22f56a283ed",
+   "note": "\"observed using two […]\" matches the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru, Brazil and Argentina are each filled whole. The sentences name Peru and Brazil as the southern end of the range, and of Argentina only the north-east.",
+   "key_sha256": "0613a0ec2f59bde793de3db56a9189eb5b1caf0404750a9658315e9188e41bf9",
+   "note": "The map fills Peru, Brazil and Argentina under Lives. The sentences say \"south to Peru […]\" and \"Peru, Brazil, and […]\", so the line rightly says only the north-east of Argentina is named.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native range is huge. Mexico is one end of it; Peru, Brazil and the north-east of Argentina are the other.",
+   "key_sha256": "833a1a2dd159e9905b94e748667de989356648de13bb22ee04eccc8342bdf465",
+   "note": "\"a huge native […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate.",
+   "key_sha256": "0cdcac43bfd67a5ff3dd1917d41dc946c0ab1cdb1051fc83b3ed1cad0e3bae0b",
+   "note": "\"They are nonmigratory birds\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being disturbed by people can make its breeding less successful: these herons tend to keep away from people and, if need be, will leave their nests.",
+   "key_sha256": "d7f485c3a89c63333272d35d7b1be292a1af14a7a2272701170c85335e5856ba",
+   "note": "\"Human disturbance can […]\" carries the line, and \"can\", \"tend to\" and \"if necessary\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Watchers found that it does not feed while a light shines: not by day, not in moonlight, not in light made by people.",
+   "key_sha256": "a5d12893da5459dfdde9cd9844faac0edc6a062927e377d954e969decafb2a6e",
+   "note": "The grounds say \"It has been […].\" The line restates this plainly and keeps \"observed\" as \"Watchers found\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is one word said twice: Cochlearius cochlearius.",
+   "key_sha256": "de7d73aae437889eab29ac588a646e7214af21b9ae373be2bfcd24b46b6f26bc",
+   "note": "The grounds say it \"has the tautonym […]\". A tautonym is the same word repeated, so the line says nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once put in a bird family that held no other kind of bird, the Cochleariidae.",
+   "key_sha256": "d08af1490afcead79044b6a6fd2e37464dd87a917aee23605da968d042a52cab",
+   "note": "The grounds say it \"was formerly placed […]\". \"Held no other kind of bird\" is a plain rendering of \"monotypic\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many subspecies: 5 subspecies",
+   "key_sha256": "dac7163e6be21a6ddb2828c474ebf8902092f435abce934bf8cc490db2c46972",
+   "note": "The grounds say \"There are five subspecies:\" and the figure and its name match.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In everyday speech people call it the boatbill.",
+   "key_sha256": "23a97c93ce3703932216f22e3ea38620431154e1ca0d1a92eeaf6a0c78c5a1fb",
+   "note": "The grounds say \"colloquially known as […]\", which the line gives as everyday speech.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a zoologist from France, described it in 1760 from a bird collected in French Guiana. He called it La Cuillière in French and Cochlearius in Latin.",
+   "key_sha256": "296def5e077da5713cd3388b6aef2a2b55118e99fb9f28c8f09fe207379a7c26",
+   "note": "The grounds give 1760, \"the French […]\" and \"the French name […]\". The line matches all of these.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1766 Carl Linnaeus added it to his Systema Naturae, among 240 species Brisson had described before. He coined the name Cancroma cochlearia for it.",
+   "key_sha256": "197a485b85ea754f119f2637323edbb85b9c406e3d887ad8c1621b73ce731f0f",
+   "note": "The grounds say Linnaeus in 1766 \"added 240 species […]\", that \"One of these […]\", and that he \"coined the binomial […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cochlearius comes from Latin words for a spoon shaped like a snail’s shell.",
+   "key_sha256": "e5ef96b637f3b868501d888518b945e98b491a4e83fbf499a8d6dcb1f95cdcc8",
+   "note": "The grounds say \"from the Latin […]'\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is placed in Brisson’s genus, Cochlearius, and is the only bird in it.",
+   "key_sha256": "be84c59202f831fd5884c79871db7ec3f3f37638d19651c8b9090d1d9a1a5789",
+   "note": "The grounds say it is \"now placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Boat-billed heron”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q210341, revision 2570231585: no wingspan among its statements.",
+   "key_sha256": "36075808b63950930c76a43aacafc67b196350570c42db61a7f4ce903d8ecae6",
+   "note": "I found no wingspan in any sentence, list, caption or box row of the article; the only measures are length \"about 54 cm\" and water \"up to […]\" deep. Wikidata reads P2050 (wingspan) and lists only P141, P181 and P7770, so it has none either. The article revision was last edited on 18 November 2026, as the line says."
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Boat-billed heron”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q210341, revision 2570231585: no weight among its statements.",
+   "key_sha256": "0c20ede39a44e496fb8d0bc47178ba38b9ebd663f0cbd6fd0f46e055480e7e17",
+   "note": "No sentence, list, table, caption or box row of the article gives a weight. The Wikidata statements read (P141, P181, P7770) include no mass (P2067)."
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for amphibians, a beetle for insects and a rat for small mammals.",
+   "key_sha256": "8007521a129a6e88ae262c75c92a8c9ce07d6764bad98830cf57bb9bdb8dcb4e",
+   "note": "Amphibians, insects and small mammals all stand in the food sentence. The pictures shown are a frog, a beetle (delapouite/flying-beetle) and a rat (delapouite/rat), as the line says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In ponds it wades slowly, or it searches close to the water’s edge.",
+   "key_sha256": "26aa7381d99c81bc63ff59e8d003825eced6aa7dfef82bdbb1600c3665883652",
+   "note": "The source says \"In ponds, they […]\"; \"wades slowly\" and \"searches close to the edge\" are plainer words for the same.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s: Peru, Brazil and Argentina, each whole, though of Argentina the sentence names only the north-east. Mexico, the other end of the range in the first line below, is not filled: it would stand apart from the three fills, and no sentence names the lands between. French Guiana, named under Its names for one collected bird, is not filled either.",
+   "key_sha256": "20ee9670da8be49070b63e18c3041159a657255327938fe3df9eebd6c1d56e86",
+   "note": "The fills (Peru, Brazil, Argentina) match the map, and the account of Mexico and French Guiana holds. But \"no sentence names the lands between\" can mislead: the subspecies list names Belize, Honduras, Costa Rica and Panama, and a caption names Costa Rica.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "99b23a05d914ae8da75801668844575016e68edd98d58fca13f4969e0bb121b8",
+   "note": "\"It lives in […]\" names Peru as an end of the range where it lives.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "270a4f91cacdbe94228ac2046f7f703b253ee1c63403209e3070d0cc9a99fac3",
+   "note": "\"from Mexico south […]\" names Brazil as an end of the range where it lives.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeastern Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "db76bd824ff8f2be9750ba22f6d025ad79c3073250ad78f3e1fcfce9a7dc6afb",
+   "note": "\"native range that […]\" carries the Lives fill. Under the page's rule a named part (the north-east) fills Argentina whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill like a scoop",
+   "key_sha256": "ee97ee51b5d27df629984932bb2a857b557616a40d8e2cae671103856e6785de",
+   "note": "What stands under the title concerns the \"massive, broad […]\", scooping the water and a bill sensitive to touch. The title claims no more than this; the line on the atypical heron is beside it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s10",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8703bf09b6e2a6bfda60e25079a17f006094bb690496dc119370ff099b29f621",
+   "note": "Under the title stand the length (\"about 54 cm\") and the colours, crest, sexes, nestlings and juveniles of the Description sentences, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "268de5957f6560713e3c25b4e70e211543ceff8bf1b268ca033628f6aea9b53d",
+   "note": "The label \"The bird’s length\" stands over \"about 54 cm\", and the sentence says the heron \"grows to […]\"; the label names the figure as a length and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "season1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds in the season of rains. Where two clutches were recorded, the first came in February, at the dry season’s end.",
+   "key_sha256": "0286866624e6000ee9b27aacab91cbe03a7cf9073b1ab8884c17cdf405f59e01",
+   "note": "The grounds say they breed in the rainy season, have been recorded producing two clutches, and laid the first in February at the end of […]. The line says no more than this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s: Peru, Brazil and Argentina, each whole, though of Argentina the sentence names only the north-east. Mexico, the other end of the range in the first line below, is not filled: it would stand apart from the three fills. French Guiana, named under Its names for one collected bird, is not filled either.",
+   "key_sha256": "71319a044da244a9de1bf6a7318a5c2b09d62de504dfc9b1fecb0368f2bf24c6",
+   "note": "The map lists Lives: Peru, Brazil, Argentina, and the note rightly says the sentence names only northeastern Argentina. But the reason given for leaving Mexico unfilled ('it would stand apart from the three fills') is not stated in the grounds. The picture's extent (9° N to 55° S) only implies it. The section name 'Its names' is also not shown in the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: Peru, Brazil and Argentina, each whole, though of Argentina the sentence names only the north-east. Mexico, the other end of the range in the first line below, is not filled. French Guiana, where the bird described in 1760 was collected, is not filled either.",
+   "key_sha256": "37d6167d1e92ec613544e97daa9ebc9ce61dd514ce906bbb088235cd834a9491",
+   "note": "The map lists 'Lives: Peru, Brazil, Argentina', and these rest on the sentences 'from Mexico south […]' and 'from Mexico to […]'. The note says plainly that Argentina is filled whole though only its north-east is named, and that Mexico (the range's other end) and French Guiana (named only as where Brisson's specimen was collected) are not filled, which agrees with the map's list.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cochlearius cochlearius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "A frog stands for amphibians, a beetle for insects and a rat for small mammals.",
+   "key_sha256": "85474d2d9714ccb17e4c1dcdb8f310fa18a7951a417fe2e46a7c13729284c8d3",
+   "note": "The pictures under \"amphibians\", \"insects\" and \"small mammals\" are marked as stand-ins and are a frog (lorc/frog), a scarab beetle (delapouite/flying-beetle) and a small rodent (delapouite/rat). The sentence lists small mammals, amphibians and insects among the foods, so the note matches what stands beside it; the reader saw the rodent as a mouse or a rat.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  }
+ ]
+}

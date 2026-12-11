@@ -1,0 +1,946 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hawfinch is a large finch with a massive, powerful bill. With it the bird can crack the seeds of plums and cherries. Seeds and the kernels of fruit are its main food, cherry kernels above all.",
+   "key_sha256": "128c2c133ded42f5d22e0112b38fe2a9e0536fde8ca7bfa537fb01280aa39c49",
+   "note": "The line keeps the hedges of \"mainly seeds and […]\". The plums and cherries rest on \"it can break […]\", and \"large finch\" and \"massive bill\" are both in the grounds.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:lead/p3/s4",
+    "wp:lead/p4/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "jaw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jaw-muscle force, as a load: about 30–48 kg",
+   "key_sha256": "b0d5466709c0f1b20d94d72cf94f2608f38fb1a2bfbac0cda8450b13969ad43d",
+   "note": "The figure, unit and hedge match \"a force equivalent […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book counts “the kernels of cherry-stones” among its food, “which are crushed by the powerful bill”.",
+   "key_sha256": "2136e9abed20f30648b356cafddbe9677961dac0662f4cbd0ad6e92f089379d3",
+   "note": "The grounds show Saunders, An Illustrated Manual of British Birds, 1899, so \"1899 book\" is right. The quoted words \"the kernels of cherry-stones (which are crushed by the powerful bill)\" stand in the passage, among the food of the species.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16.5–18 cm",
+   "key_sha256": "b22d06b58633073759c59b15440bfc47059a51186d747491a02016e9030542e4",
+   "note": "The figure matches \"The 16.5–18 […]\".",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 29–33 cm",
+   "key_sha256": "5b24a8f973e87818a86441f01b1a65f29bb6534158500250403cd5ba9a3c31dc",
+   "note": "The figure is the wingspan, as in \"a wingspan that […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 46–70 g",
+   "key_sha256": "67a70e91839d60912b04fddbdafcd227db49d1777ad0d8966759d309f6fe383f",
+   "note": "The figure matches \"It weighs 46 […]\". The line does not apply it to one sex only.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A stocky bird: its neck is thick, its head big and round, its tail short. The bill is wide and strong, cone-shaped, and looks like metal.",
+   "key_sha256": "2e84d85eecc583368045bafbc0197ee55be78b7a0c042339796e82262073a7f6",
+   "note": "The line follows \"robust bird with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head is orange-brown and the throat black. A black ring round each eye runs on to the bill and round its edge. In flight the white bars on the wings and the white tail tip stand out.",
+   "key_sha256": "be4b5be87820f4894609414b655cee89e171382b22059599bd9b9d401f84efa0",
+   "note": "The line follows \"head is orange-brown\", \"Its throat is […]\" and \"black circle around […]\". The flight marks rest on \"white wing bars […]\".",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To breed, it likes woods with large trees best, hornbeams above all. The woods may be deciduous or mixed, and parkland counts too. It also comes into places where people live, such as gardens and parks.",
+   "key_sha256": "04f294b3380a6f1c73e98be3ee0e579473052555fa86902017c43b4b76aafcbd",
+   "note": "The line rests on \"Deciduous or mixed […]\" and \"incur into human […]\". \"Likes best\" is a plain way to say \"favoured\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn and winter it looks for woods that offer food, above all woods with cherry trees and plum trees.",
+   "key_sha256": "347b77ace915ac2d3897790ba97a3de79f91b691c0c28888ab7273afaecd3441",
+   "note": "The line matches \"During autumn and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is hard seeds from trees, and the seeds of fruit too.",
+   "key_sha256": "fe252668b96d1f9499761df4fb2b6b3356c4997ee1f5e839b7d50f58b6e705f5",
+   "note": "\"feeds primarily on […]\": \"Most of what it eats\" keeps the hedge of \"primarily\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other common foods are berries, sprouts and pine seeds, and now and then a beetle or a caterpillar.",
+   "key_sha256": "faab9c8539a67925082d206551653de00cb7ef63ceea4c2883766a7f2a88d247",
+   "note": "\"Other common sources […]\": \"now and then\" keeps \"occasional\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names peas, the seeds of the hornbeam and other trees, beechmast, and haws and similar berries; the young, it says, are fed largely on caterpillars.",
+   "key_sha256": "1661d23dcb3dad07b13208d3e44118f8d8417aa0219145c0e4ec6ff58c6504a8",
+   "note": "Saunders 1899 says \"largely of peas … seeds of the hornbeam and other trees, beechmast, haws and similar berries\" and \"The young are fed largely on caterpillars\". The line rightly calls it an 1899 book and leaves out the cherry-stones, which is allowed.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–13 days",
+   "key_sha256": "7762ef6ff1eefd9ff7295fd2fa6852c3bb9fb66ffea816f4155a8c4a53a0473a",
+   "note": "\"The eggs are […]\": the number, the unit and the span all match.",
+   "rests_on": [
+    "wp:Breeding/p3/s11"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days before the young fledge: 12–14 days",
+   "key_sha256": "44a0efa408a06077981f7bc061cf028144adfdc44cb3401d6a824c02fbd0c174",
+   "note": "\"They fledge after […]\": the span and the unit match the sentence.",
+   "rests_on": [
+    "wp:Breeding/p3/s15"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hawfinch lays 2–7 eggs. They differ a good deal in shape and colour: squiggles of pale grey and purple-brown, on a ground colour that may be pale bluish, grey-green or buff.",
+   "key_sha256": "f9527ba8898bb38e0d9c434aaf276bd0be34e4841f39efa2d983445fe282df60",
+   "note": "The line keeps \"lays 2–7 eggs\", \"considerable variable in […]\" and \"purple brown and […]\", with \"may be\" for \"can be\".",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Breeding/p3/s8",
+    "wp:Breeding/p3/s9"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest normally sits high up in a tree. Its branch is a level one, easy to reach from the air. It is untidy: a bulky base of twigs, with a shallow cup whose lining is lichens, grasses and roots.",
+   "key_sha256": "414b471455a69f7eb8a4f68af94087318e0ff20a82926cd8b3aaa03ff0087a06",
+   "note": "\"normally located high […]\" and \"untidy … bulky twig base […]\": the hedge \"normally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it generally in trees overgrown with grey lichens, such as old hawthorns, apple trees and pear trees, and calls it a rather flat structure of twigs mixed with grey lichen.",
+   "key_sha256": "11ee728f0a421eea72ecd7f36147d3e0f54ef9e81bb7c202b5629d2f56c2970a",
+   "note": "Saunders 1899 says \"generally placed in trees overgrown with grey lichens, such as old hawthorns, apple- and pear-trees\" and \"a rather flat structure, built of twigs mixed with grey lichen\". The source kind and year are right, and \"generally\" is kept.",
+   "rests_on": [
+    "nest4",
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parents generally bring up just one brood in a year.",
+   "key_sha256": "7d4f37cb848a697419c9f1b933d1e01bb76ea6fb356777d29c806ace8865fe17",
+   "note": "\"The parents generally […]\": the hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s16"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hawfinch is shy, which makes it hard to watch and to study.",
+   "key_sha256": "53e73a4009e082c632d3020c7b8946838e5219cbf06eb984c2a6a4bb26f71a01",
+   "note": "\"a shy species […]\": the line states the same cause and effect.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the bird may easily go unnoticed, unless its shrill whistle draws attention to it.",
+   "key_sha256": "7882bbd29642c2379ea43e57ed3119fe302c8ef640f24c69ce3461764daac287",
+   "note": "The book says 'unless attention be attracted by the shrill… whistle, its presence may easily escape detection' (Saunders, 1899). The line keeps the 'may' and the right year and kind of source.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the day it stays up on high branches, in the breeding season above all. It is seen on the ground only when it looks for seeds or drinks water, and always near trees.",
+   "key_sha256": "0e70ce46ce11bb63e53d04cfaf77c5061d934f29f1020670b1374825064b90f1",
+   "note": "This matches 'spends most of […]' and 'can only be […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hard “chick” is its call. Its song is quiet and mumbled.",
+   "key_sha256": "e2c4843964ebbd5799af69ed6812b018dea6b99c125a2c20a12388659143477f",
+   "note": "This matches 'The call is […]' and 'The song… is quiet and mumbled'.",
+   "rests_on": [
+    "wp:lead/p5/s3",
+    "wp:lead/p5/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the song short and poor, and the call-note a prolonged whistle, repeated four times.",
+   "key_sha256": "c48bae69d5c148e702ceaebc8b6f560feed27d93799d0e299c17c33e7d713b3c",
+   "note": "This matches 'The song is short and poor; the call-note is a prolonged whistle repeated four times' in Saunders, 1899.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the book the map takes Morocco, Algeria and Tunisia, and Turkey, which is filled for the book’s “Asia Minor”. England and the European part of Russia, where the book tells of nests, have no fill of their own: both lie inside the Europe that is filled for Wikipedia’s words. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "3f2296ac84d93d9dc88a7d2d313db8d217a400ec2f556b8c642012e8e4280d7b",
+   "note": "The legend fills Morocco, Algeria and Tunisia from the book's words, and fills Turkey under All year for 'Asia Minor… a more abundant resident species'. The book tells of nests in England ('nest has been found in every county in England') and in Russia ('St. Petersburg district'), and these lie inside the Europe filled for Wikipedia's words. The 'not drawn' list holds the book's other places.",
+   "rests_on": [
+    "range3",
+    "nest3",
+    "nest1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hawfinch lives all over Europe, in North Africa (Morocco, Algeria and Tunisia) and in Eastern Asia, the north of Japan included. It is missing from Iceland, from part of the British Isles and from certain islands of the Mediterranean.",
+   "key_sha256": "9628aa41557196b754e35d6d92d1ecb8af4abe28110d092969fb94a20d6e1077",
+   "note": "This matches 'distributed in the […])' and 'not found in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turkistan and the Caucasus, Afghanistan and northern Iran, Manchuria, Siberia and North Korea: these are parts of Asia where one can find it.",
+   "key_sha256": "889e4233d92b15ee7f5eaa1e441931a812aef02373bca9e458e2219173dc0557",
+   "note": "The line names the same places as 'In Asia it […]', in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it mostly stays all year. Many of Asia’s birds fly further south for the winter.",
+   "key_sha256": "7153407142e1a1f3d3bb37a5851b967c4e57151c8c5f9bed9caaf4d6b49c9a3f",
+   "note": "'Mainly resident in Europe' is kept as 'mostly stays all year', and the line keeps 'many Asian birds […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the world its numbers appear to be stable. Europe alone is estimated to hold between 7.2 and 12.6 million hawfinches.",
+   "key_sha256": "f7960bd03322c240c80a90ca2f9d9bdcb1c901861d2313294a821089accc68ac",
+   "note": "This matches 'global population appears […]' and 'estimated to be […]', with the hedges kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "dec2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in the United Kingdom, 1968 to 2011: 76%",
+   "key_sha256": "4b69155c7a5ee2c715987f835fe0f10e3add943debc772f730c21d5f4319db28",
+   "note": "This matches 'population within the […]'.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the United Kingdom, an estimate of 2013 gave only 500–1000 pairs that breed. Why the numbers fell there is not understood.",
+   "key_sha256": "254a9b9e82b7c7b6c8e7f0a5380e0513a0669305efe7b9c7f94515c7a393534f",
+   "note": "The grounds say 'In 2013 it […]' and 'The reasons for […]', both of the United Kingdom population.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "hist1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book was sure that the bird had been increasing steadily for fifty years, and says its nest had been found in every county of England except Cornwall.",
+   "key_sha256": "6f769f9f14cb169580c19a5de9591b0d89e21ce33032342ba12b99f78816bfc3",
+   "note": "The 1899 Saunders book says 'There can be no doubt it has been steadily increasing in numbers during the last fifty years' and 'the nest has been found in every county in England, excepting Cornwall'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Here the male picks the place for the nest and starts to build it. Among cardueline finches, the group of finches it belongs to, that is highly unusual: the female does both jobs in the other species.",
+   "key_sha256": "e10890c7ca583a9382a458d795706c3ec062e002c64d8ca23771573c215a70e0",
+   "note": "The grounds say 'highly unusual among […]' and 'In other species […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting pair stands apart, face to face, and each bird reaches out to touch the other’s bill. The male also puffs out the feathers of his chest, neck and head, lets his wings droop forward, and then bows deeply.",
+   "key_sha256": "0660836936d07384e46d7a4bcade3037d4e650b2fb389a52cb43b0711a9c2141",
+   "note": "The grounds say 'stand apart facing […]' and 'He then makes […]'. Leaving out 'standing erect' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hawfinch parents keep the nest clean right up to the day the chicks fledge: they carry away the nestlings’ droppings, which come in sacs. Most finches stop doing so once the first few days are over.",
+   "key_sha256": "deff4d40f1b3c5045ab5993f04056dcfdecf78edd3383beb603909261088823a",
+   "note": "The grounds say 'removing the faecal […]' and 'most finches cease […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coccothraustes comes from Greek: kokkos means a kernel or a seed, and thrauō means to shatter or break.",
+   "key_sha256": "0cb4cd97636a82cd613fb2e1d03321261410d90f1452b2ba3accd47d9aad935f",
+   "note": "The grounds say 'derived from the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The haw in its name is the red berry of the common hawthorn. Francis Willughby, an ornithologist, used the English name “hawfinch” in 1676.",
+   "key_sha256": "add38f1fa066a70838dfb463b37dc32f2f809c89260a2c772091aaf78e481716",
+   "note": "The grounds say 'Haws are the […]' and that Willughby used 'hawfinch' in 1676. They do not say that the 'haw' in the bird's name is this berry; the line adds that link.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Hawfinch” and gives the bird another scientific name, Coccothraustes vulgaris.",
+   "key_sha256": "4cc11fb94fa3a22346ef7295bb81370b21323d589d641319e2fa8918dc756909",
+   "note": "The 1899 book is headed 'THE HAWFINCH. Coccothráustes vulgáris, Pallas.', which differs from the current name Coccothraustes coccothraustes.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Seeds” and “caterpillars” are an 1899 book’s words; “cherries” is Wikipedia’s word.",
+   "key_sha256": "e3ac05c55663876cd1104165da3e7b785e4a81af3ce8f96128f55b47be883716",
+   "note": "The 1899 book has 'fed largely on caterpillars' and 'the seeds of the hornbeam and other trees'. Wikipedia has 'especially those of cherries'.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p3/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “excepting Cornwall, even as far north as the Lake district and Northumberland”, and the map does not draw it: Cornwall is where the book says no nest had been found; the other two names are limits (“as far north as”). No area of the map’s set has any of the three names.",
+   "key_sha256": "5a5229b581ef62672b623c54385eab69d9cb3cf8a236db80fcb06d16b5f2ac70",
+   "note": "'excepting Cornwall' does mean no nest had been found there. However, the book also says the nest was found 'even as far north as the Lake district and Northumberland', so these are places where it was found rather than mere limits. The map's set of areas is not among the grounds, so the claim that none of the three names is in it cannot be checked.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To Ireland this Finch is only a rare and irregular wanderer in winter”, and the map does not draw it: the book has the bird there only as a rare and irregular wanderer in winter: a straggler.",
+   "key_sha256": "d07d3834b2466fada6bc7c4562365a2e0d9599eacf390b9de126370ed8eff575",
+   "note": "The book says \"To Ireland this Finch is only a rare and irregular wanderer in winter\". Calling that a straggler and leaving it undrawn is faithful.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Over Central Europe, in suitable localities, it appears to be generally distributed, although nowhere very common; but in the south, from Spain to Turkey”, and the map does not draw it: “Central Europe” and “the south” are parts of a continent, told by their place in it, and no area of the map’s set has such a name; “from Spain to Turkey” is a span between two ends.",
+   "key_sha256": "b0da1982d60e1b0e920242fc5f340fb882302d08b5067f35743c147260fdb938",
+   "note": "\"Central Europe\" and \"the south\" are regions told by their place in the continent, and \"from Spain to Turkey\" is a span. The note says only that these words are not drawn, which the map listing bears out.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has wandered to Egypt and Palestine”, and the map does not draw it: the book says the bird has wandered there: a straggler.",
+   "key_sha256": "d80b8de0ae2b8c02b68846aa5e9b5112c759bf1b4ca25324da3deb857e3d9473",
+   "note": "The book says the bird \"has wandered to Egypt and Palestine\", which is a straggler, and the map leaves both undrawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Even to the south of Scandinavia the Hawfinch is only an occasional visitor”, and the map does not draw it: the book calls the bird only an occasional visitor there.",
+   "key_sha256": "972493fa37ae964afbb21ee5006c5209191247c0e4ca651d990e222d564be82b",
+   "note": "The book says \"Even to the south of Scandinavia the Hawfinch is only an occasional visitor\", which the note renders faithfully.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far north as the St. Petersburg district”, and the map does not draw it: a limit (“as far north as”), and no area of the map’s set has that name.",
+   "key_sha256": "7bdc55b687e5418f5d8a383999f4a4e892a8580c34e93351e1b88fd64cdd185e",
+   "note": "\"as far north as the St. Petersburg district\" is a limit, and the map's listing puts it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Morocco, Algeria, Tunisia and Turkey are filled from a book of 1899; Europe and the lands of Asia are marked for words of Wikipedia’s. Europe is filled whole: with Iceland, where the first line below says the bird is missing, with all of the British Isles and the Mediterranean islands, and with the Faroe Islands and Svalbard, which no source names. Iran and Japan are filled whole, though Wikipedia names only their north. All of Russia in Asia is filled for “Siberia”, and Northeast China for “Manchuria”. Of Eastern Asia, named in the first line, only Japan, North Korea and Northeast China are filled. The Caucasus and Turkistan, named in the second line below, are not filled: the map has no area of either name.",
+   "key_sha256": "a481cc94fd17dc2e6bdc540cbe04bd3f9cbd65eb23c48330be358f2e952eb7fa",
+   "note": "Most claims match the map line (\"Lives: … Iran, Afghanistan, Russia (in Asia), Northeast China, North Korea, Japan\") and the Wikipedia sentences on Iceland, \"northern Iran\" and \"North Japan\". But \"only Japan, North Korea and Northeast China are filled\" of Eastern Asia overlooks that Russia (in Asia), which is also filled, takes in eastern Siberia.",
+   "rests_on": [
+    "range3",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2c92d0d2b2f3b5da5ffcdfe7dc9b817a6d025540a0fae1d243541a6db6d29f84",
+   "note": "\"In Morocco the Hawfinch is rare\": the book places the bird there, rare but not a straggler, so \"Lives\" is carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "440177253ffba6ca4b075480fc04d8a59704226aa4cb7a9a95344d6bffd0b58a",
+   "note": "\"it breeds sparingly in Algeria\": the bird is there, so \"Lives\" is carried. The book's words would even carry \"Breeds\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Morocco the Hawfinch is rare; but it breeds sparingly in Algeria, occurs in Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b10713c8994f9d6cef6b760476bee0c09ebe0c731a89696f4d17e8e8ee4680d2",
+   "note": "The book says the bird \"occurs in Tunisia\", which carries \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “as well as in Asia Minor, it is a more abundant resident species”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc85acc40b6ff0df9880cf788e9ad0d7bd6fbdc81aaa000fdaa909b70de4fcc3",
+   "note": "\"Asia Minor\" is an older name for most of Turkey, and \"a more abundant resident species\" carries \"All year\". The same sentence's \"from Spain to Turkey\" covers the rest of the country, though Asia Minor alone means only part of it, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d6bd5635310d52f7e4c1a7279a3b671d49014aa1579d6097fa0eb5a1d94ef99",
+   "note": "The sentence says \"distributed in the […]\", with no hedge, so filling Europe under Lives is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ff6cecc90a906ea407621000ee1fd12a67441b9ac40d737ea7ae3e65ca376578",
+   "note": "\"In Asia it […] ... northern Iran\" says the bird lives there. Northern Iran is only a part of Iran, which the page's rule lets fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2392936c845a549b1c7510f30a74324df7e8ca3e55352bc3161083f72f1b4f50",
+   "note": "\"it can be […] ... Afghanistan\" names the land plainly as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Russia (in Asia)”, “Northeast China (People's Republic of China)” and “North Korea” are filled and listed under “Lives”, for these words of Wikipedia’s: “Siberia, Manchuria and North Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b1f667d6573ceb37be47849bb6663dbe1058f3feadf17575d0beee5371f2e4f5",
+   "note": "\"it can be […]\" carries Lives for all three. Siberia lies in Asian Russia and Manchuria in Northeast China; both are named whole regions within those areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Japan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7bbcd43d74e974e38e35b48390b6864e7d2ffb7f2605401ff0a8844f3e035e23",
+   "note": "\"distributed in ... Eastern Asia (Palearctic […])\" says the bird lives in North Japan. That is a part of Japan, which the rule lets fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "21eb2a87c2f25bbd8649e4d8d82331fbc4589910d81e5f7d34ddf5922805b67b",
+   "note": "The sentence states only \"classified by the […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cherry-stone cracker",
+   "key_sha256": "c4e08f75d281694f153b626513c1d6b49ec989aa5dcae424be12f7d9fe406051",
+   "note": "The grounds say its food is \"especially those of […]\", and the 1899 book has \"kernels of cherry-stones (which are crushed by the powerful bill)\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:lead/p3/s4",
+    "wp:lead/p4/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of the bird",
+   "key_sha256": "d3540fa691e960d60c15c3548b52edd9d3f42d0387bf6b3979bda2e23a05161a",
+   "note": "\"The 16.5–18 […]\" gives the bird's length, which matches the row name.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread out",
+   "key_sha256": "e26e53c9680f07c8110391577334d9154766ff2801992ca8346ef17deebc30d4",
+   "note": "\"a wingspan that […]\" is the figure shown, and \"Wings spread out\" is a plain name for the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2bd06774cb302b816824be4e63a6155246c32ad67ed431642ffc902d22756467",
+   "note": "The part gives length, wingspan, weight and the bird's shape and colours (\"robust bird with […]\", \"head is orange-brown\"). \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p4/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "06527729edad77008a54945a7d694521392f20ba80a7f867dc9b19c257e4a2fd",
+   "note": "The title \"Eggs in a clutch\" fits the figure \"normally 4–5 eggs\", which rests on \"The clutch is […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The words \"On the game card, the nest is:\" stand over \"bowl\", and the card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8f2691facad95a2b75d40985fd731eba2dacf00680cc5f49b28a0511622ec304",
+   "note": "The title \"Behaviour and voice\" covers what stands under it: shyness, where it spends the day and when it comes to the ground (behaviour), and call and song (voice). It claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "voice1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:lead/p5/s3",
+    "wp:lead/p5/s4",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Francis Willughby, an ornithologist, used the English name “hawfinch” in 1676. Haws are berries: the red ones of the common hawthorn.",
+   "key_sha256": "97d774c43946fcc3fb8ebea2494f0743b8ae00d9737b39efb39ceff559e2eb48",
+   "note": "The grounds say \"used by the […]\" and \"Haws are the […]\". The line restates both without adding anything.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “excepting Cornwall, even as far north as the Lake district and Northumberland”, and the map does not draw it: Cornwall is the one county where the book says no nest had been found. The Lake district and Northumberland stand after “as far north as”: they tell how far north in England the nests reach, and the book adds that the bird becomes rare there. All three are parts of England; the map’s set has no area for any of them.",
+   "key_sha256": "8ee5a39c831b541bcf4965a772107b7d2a33ae32bf03c80172ca0a28865075c4",
+   "note": "The book says \"the nest has been found in every county in England, excepting Cornwall, even as far north as the Lake district and Northumberland, though there the bird becomes rare\". The map's rule lists this phrase under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Morocco, Algeria, Tunisia and Turkey are filled from a book of 1899; Europe and the lands of Asia are marked for words of Wikipedia’s. Europe is filled whole: with Iceland, where the first line below says the bird is missing, with all of the British Isles and the Mediterranean islands, and with the Faroe Islands and Svalbard, which no source names. Iran and Japan are filled whole, though Wikipedia names only their north. All of Russia in Asia is filled for “Siberia”, and Northeast China for “Manchuria”. Eastern Asia, named in the first line below, is not filled as a whole: of it the map fills Japan, North Korea and Northeast China, and Russia in Asia beside them. The Caucasus and Turkistan, named in the second line below, are not filled: the map has no area of either name.",
+   "key_sha256": "af55af44e2f519c6c3c6f4a1c573dc85202e5d06338a2b826a2ccddc9003628d",
+   "note": "The map lists \"Lives: Morocco, Algeria, Tunisia, Europe, Iran, …, Russia (in Asia), Northeast China, North Korea, Japan. All year: Turkey\", which matches the book quotes and Wikipedia's \"whole of Europe\", \"northern Iran\", \"North Japan\", \"Siberia, Manchuria\" and \"not found in Iceland\". The Caucasus and Turkistan are not among the filled areas. The note's statement that Svalbard and the Faroes fall inside the map's Europe area is consistent with Europe being filled whole.",
+   "rests_on": [
+    "range3",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccothraustes coccothraustes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "“Seeds” and “caterpillars” are an 1899 book’s words; “cherries” is Wikipedia’s word.",
+   "key_sha256": "af22370ec385c8f6f9f15f7d56394a136ffd40a972487e9e5a9a3944e9f745e9",
+   "note": "The 1899 Saunders manual has \"the seeds of the hornbeam and other trees\" and \"The young are fed largely on caterpillars\". Wikipedia's sentence has \"especially those of cherries\". The kinds of source and the year match the grounds.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p3/s3",
+    "food1"
+   ]
+  }
+ ]
+}

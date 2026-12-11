@@ -1,0 +1,839 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Accipiter gentilis",
+ "common": "Northern Goshawk",
+ "card": {
+  "id": 178,
+  "common": "Northern Goshawk",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 106,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "In the Middle Ages, only nobles were allowed to use goshawks in falconry.",
+  "power": "For each [rodent] in this bird's cost, you may pay 1 [card] from your hand instead. If you do, tuck the paid [card] behind this card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 549,
+   "page": "331",
+   "lines": [
+    [
+     549,
+     2
+    ],
+    [
+     549,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "331",
+     "text_layer": "THE GOSHAWK. AsTUR PALU.MBARius (Liniiaeus).",
+     "text": "THE GOSHAWK. Ástur palumbárius (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "AsTUR PALU.MBARius (Liniiaeus)",
+       "scan": "Ástur palumbárius (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Goshawk”, Astur palumbarius (Linnæus): the card's bird under its older name, as a bird of Europe and Asia",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 549,
+   "page": "331",
+   "lines": [
+    [
+     549,
+     4
+    ],
+    [
+     549,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "331",
+     "text_layer": "Adult examples of the Goshawk are rarely obtained in the British Islands; but immature birds have occurred, at long intervals, in autumn and winter, and sometimes in spring.",
+     "text": "Adult examples of the Goshawk are rarely obtained in the British Islands; but immature birds have occurred, at long intervals, in autumn and winter, and sometimes in spring.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 549,
+   "page": "331",
+   "lines": [
+    [
+     549,
+     6
+    ],
+    [
+     549,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "331",
+     "text_layer": "These visitors are, naturally, most frequent on the east coast of England and Scotland; but instances are on record from the vicinity of London, the southern, the midland, and even the western counties.",
+     "text": "These visitors are, naturally, most frequent on the east coast of England and Scotland; but instances are on record from the vicinity of London, the southern, the midland, and even the western counties.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 549,
+   "page": "331",
+   "lines": [
+    [
+     549,
+     9
+    ],
+    [
+     549,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "331",
+     "text_layer": "In Saxon times, and as late as 1472 (Paston letters), falconers used to turn their Goshawks into the woods in spring, in order that young might be obtained later",
+     "text": "In Saxon times, and as late as 1472 (Paston letters), falconers used to turn their Goshawks into the woods in spring, in order that young might be obtained later",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 549,
+   "page": "331",
+   "lines": [
+    [
+     549,
+     12
+    ],
+    [
+     549,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "331",
+     "text_layer": "In Scotland, prior to 1804, Colonel Thornton received a nestling from the forest of Rothiemurchus, and saw some eyries in the old firwoods in the valley of the Spey; but there is no later proof that this species has bred in any part of Great Britain.",
+     "text": "In Scotland, prior to 1804, Colonel Thornton received a nestling from the forest of Rothiemurchus, and saw some eyries in the old fir-woods in the valley of the Spey; but there is no later proof that this species has bred in any part of Great Britain.",
+     "differences": [
+      {
+       "text_layer": "firwoods",
+       "scan": "fir-woods"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     8
+    ],
+    [
+     550,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "The Goshawk is a rare visitor to Heligoland. It is common in the forest-regions of Scandinavia and Russia, down to the Black and Caspian Seas; it is also abundant in the wooded districts of Germany and Central Europe generally, and not rare in many parts of France, especially Normandy.",
+     "text": "The Goshawk is a rare visitor to Heligoland. It is common in the forest-regions of Scandinavia and Russia, down to the Black and Caspian Seas; it is also abundant in the wooded districts of Germany and Central Europe generally, and not rare in many parts of France, especially Normandy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     12
+    ],
+    [
+     550,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucia; it even nests in Morocco; while in winter it visits Egypt and Palestine.",
+     "text": "In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucía; it even nests in Morocco; while in winter it visits Egypt and Palestine.",
+     "differences": [
+      {
+       "text_layer": "Andalucia",
+       "scan": "Andalucía"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     15
+    ],
+    [
+     550,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "Eastward it ranges across Asia to the Sea of Okhotsk, Japan, and China. The young migrate from the northern districts; the adults rarely do so.",
+     "text": "Eastward it ranges across Asia to the Sea of Okhotsk, Japan, and China. The young migrate from the northern districts; the adults rarely do so.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     18
+    ],
+    [
+     550,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "Though the old nest of some other species is occasionally repaired, the bird frequently builds its own, which is a large structure of sticks, placed in a tree — generally on the outskirts of a forest or near a clearing, and used year after year.",
+     "text": "Though the old nest of some other species is occasionally repaired, the bird frequently builds its own, which is a large structure of sticks, placed in a tree—generally on the outskirts of a forest or near a clearing, and used year after year.",
+     "differences": [
+      {
+       "text_layer": "tree — generally",
+       "scan": "tree—generally"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     21
+    ],
+    [
+     550,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "The 4 eggs, laid in April or early in May, are pale bluish-grey, occasionally with a few rusty markings: measurements 2*3 by i'8 in.",
+     "text": "The 4 eggs, laid in April or early in May, are pale bluish-grey, occasionally with a few rusty markings: measurements 2·3 by 1·8 in.",
+     "differences": [
+      {
+       "text_layer": "2*3 by i'8 in",
+       "scan": "2·3 by 1·8 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     23
+    ],
+    [
+     550,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "The Goshawk is a bold and rapacious species, preying upon hares and smaller mammals, water-fowl, gamebirds and poultry; the shortness of its wings and the steering power given by its comparatively long tail enabling it to follow with marvellous rapidity every turn of its quarry, which it takes in a style called trussing by falconers.",
+     "text": "The Goshawk is a bold and rapacious species, preying upon hares and smaller mammals, water-fowl, game-birds and poultry; the shortness of its wings and the steering power given by its comparatively long tail enabling it to follow with marvellous rapidity every turn of its quarry, which it takes in a style called trussing by falconers.",
+     "differences": [
+      {
+       "text_layer": "gamebirds",
+       "scan": "game-birds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     29
+    ],
+    [
+     550,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "The adult has a narrow white line above the eye and ear-coverts; upper parts ash-brown, with four broad dark bars on the tail; under parts white, thickly barred with dull black; cere, iris, and legs yellow.",
+     "text": "The adult has a narrow white line above the eye and ear-coverts; upper parts ash-brown, with four broad dark bars on the tail; under parts white, thickly barred with dull black; cere, iris, and legs yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     32
+    ],
+    [
+     550,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "Male: length 20 in., wing 12 in.; female: length 23 in., wing 14 in.",
+     "text": "Male: length 20 in., wing 12 in.; female: length 23 in., wing 14 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     32
+    ],
+    [
+     550,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "Male: length 20 in.",
+     "text": "Male: length 20 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "20",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     32
+    ],
+    [
+     550,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "Male: length 20 in., wing 12 in.",
+     "text": "Male: length 20 in., wing 12 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     32
+    ],
+    [
+     550,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "female: length 23 in.",
+     "text": "female: length 23 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "23",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "58.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 550,
+   "page": "332",
+   "lines": [
+    [
+     550,
+     32
+    ],
+    [
+     550,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "332",
+     "text_layer": "female: length 23 in., wing 14 in.",
+     "text": "female: length 23 in., wing 14 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n549/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "14",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "habitat1",
+     "habitat2",
+     "habitat3",
+     "nest1",
+     "range4",
+     "nest2",
+     "nest3",
+     "voice1",
+     "size2",
+     "size1",
+     "number1",
+     "number2",
+     "number3",
+     "number4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 550,
+   "parts": [
+    "The Goshawk is a rare visitor to Heligoland."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 550,
+   "parts": [
+    [
+     "The young migrate",
+     "rarely do so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 550,
+   "parts": [
+    [
+     "This distinct, though",
+     "British Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "habitat1",
+  "habitat2",
+  "habitat3",
+  "nest1",
+  "range4",
+  "nest2",
+  "nest3",
+  "voice1",
+  "size2",
+  "size1",
+  "number1",
+  "number2",
+  "number3",
+  "number4"
+ ]
+}

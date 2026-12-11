@@ -1,0 +1,824 @@
+{
+ "bird": "Pica pica",
+ "slug": "eurasian-magpie",
+ "name": "Eurasian Magpie",
+ "sources": {
+  "wikipedia": "Eurasian_magpie",
+  "wikidata": "Q25307"
+ },
+ "why": [
+  "The article’s opening ranks the bird with the cleverest of birds and says it passes the mirror test, so the lead is its mind, under the title “The mirror test”. The page has no picture, because the packet names no figure of the book.",
+  "The book is John Gould’s of 1873 on the birds of Great Britain. It stands beside the article where its writer watched the bird himself (how shy it was at home, how tame in Norway and Sweden, the nest, the mimics), and the map is filled from its words: Europe, and the lands it names by themselves, with Russia added from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mirror test",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This magpie ranks among the cleverest of birds. It can pass the mirror test, which only a few kinds of bird are known to do.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Weigh its brain against its body, and the ratio equals that of most great apes.",
+      "on": [
+       "wp:Intelligence/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Magpies in captivity have been watched counting up to get at food, mimicking people’s voices and, regularly, cleaning their own cages with tools.",
+      "on": [
+       "wp:Intelligence/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length: grown male, P. p. pica",
+        "stat": {
+         "id": "len",
+         "fig": "44–46",
+         "unit": "cm",
+         "as": "44–46 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "52–62",
+         "unit": "cm",
+         "as": "52–62 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Tail feathers",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "12–28",
+         "unit": "cm",
+         "as": "about 12–28 cm",
+         "on": [
+          "wp:Description/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight: male, nominate subspecies",
+        "stat": {
+         "id": "w-m",
+         "fig": "210–272",
+         "unit": "g",
+         "as": "210–272 g",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "Weight: female, nominate subspecies",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "182–214",
+         "unit": "g",
+         "as": "182–214 g",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its breast, neck and head are black and glossy, with a sheen of metallic violet and green. Pure white are the feathers of the shoulders, and the belly.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers open country with trees scattered about. Treeless land and dense forest normally have no magpies.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Sweden magpies are linked only with human settlements. To find one beyond a few hundred metres of a human dwelling is extremely rare.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "John Gould’s book of 1873 says that in “this country” it carefully avoids man, while in others, such as Norway and Sweden, it comes familiarly up to gardens and houses.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is omnivorous. Insects, small mammals, eggs and young birds, carrion and scraps all serve, and so do grain, acorns and other plant matter.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "usually contain five or six eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ],
+        "q": "usually"
+       },
+       "whose": "In Europe",
+       "also": {
+        "label": "An 1873 book:",
+        "stat": {
+         "id": "clutch-book",
+         "quote": "size1",
+         "from": "usually six or seven in number",
+         "to": "usually six or seven in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "21–22",
+        "unit": "days",
+        "as": "21–22 days",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It prefers a tall tree for its bulky nest, fixed firmly into a central fork of the upper branches.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book describes it: a foundation of crossed sticks, a lining of fine roots, and over all “a thick and impenetrable dome”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are small for a bird of its size: typically a pale blue-green, closely specked and spotted with olive brown.",
+      "on": [
+       "wp:Breeding/p5/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Magpies take one mate, and pairs often stay together over successive breeding seasons.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Come a winter evening, magpies mostly collect in groups and roost together.",
+      "on": [
+       "wp:Roosting_of_magpies/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s2",
+      "from": "either a choking chatter",
+      "to": "\"chac-chac-chac-chac\""
+     },
+     "lead_in": "Its chatter, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1873 book calls it prying and most inquisitive, pert and cunning.",
+      "on": [
+       "nest9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "it occurs throughout Europe",
+       "to": "it occurs throughout Europe"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "nowhere more common than in Norway and Sweden",
+       "to": "nowhere more common than in Norway and Sweden"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "In Ireland it is said to have been introduced",
+       "to": "In Ireland it is said to have been introduced"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "range2",
+       "from": "generally dispersed over the British Islands",
+       "to": "generally dispersed over the British Islands"
+      }
+     },
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "habits2",
+       "from": "the Magpies of those countries, and of France",
+       "to": "the Magpies of those countries, and of France"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "the Orkney, Shetland, or Western Islands",
+       "to": "the Orkney, Shetland, or Western Islands"
+      },
+      "why": "the book says the bird does not go so far north in Scotland as these islands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "the neighbourhood of the rivers Don and Volga",
+       "to": "the neighbourhood of the rivers Don and Volga"
+      },
+      "why": "the book gives this as the bird’s apparent limit in an eastern direction, and it names two rivers"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "to the borders of the Mediterranean",
+       "to": "to the borders of the Mediterranean"
+      },
+      "why": "a limit (“to the borders of …”): the book says how far through Europe the bird occurs"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "the British Islands",
+       "to": "the British Islands"
+      },
+      "why": "a name for a group of islands, not for a single land"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "RUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "Russia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole for the book’s words “it occurs throughout Europe”, though the book says less than that: it sets the bird’s apparent limit in the east near the rivers Don and Volga, and says the bird does not go so far north in Scotland as the Orkney, Shetland or Western Islands.",
+    "on": [
+     "range4",
+     "habitat1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "From a book of 1873 the map fills Europe, for its words “it occurs throughout Europe”, and by name Norway and France (their main parts), Sweden and Ireland. From a sentence of Wikipedia’s it fills Russia. The book’s “British Islands”, a name for a group of islands, are not drawn under that name. The Orkney, Shetland and Western Islands are not drawn: the book says the bird does not go so far north as these islands. The rivers Don and Volga, near which the book sets the bird’s apparent limit in the east, are not drawn; the Magpies to the east and south of that limit the book calls “specifically distinct”. The Kamchatka Peninsula, the range’s eastern end in the first line below, is not drawn by itself, and the rest of temperate Eurasia, over which that line has the bird range, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "map5",
+     "nd1",
+     "nd2",
+     "nd4",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It ranges over temperate Eurasia. Ireland, Spain and Portugal are its western end; the Kamchatka Peninsula is its eastern.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Magpies usually stay put. But in harsh weather those of Russia, Finland and Sweden, near the range’s northernmost limits, may go south.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large. In Europe alone, from 7.5 to 19 million pairs are estimated to breed.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some magpies build with anti-bird spikes: biologists came upon such nests in 2023.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "One nest, found in Antwerp, holds 1,500 of the sharp metal spikes.",
+      "on": [
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the folklore of the Italians, the British and the French, magpies are believed to like picking up shiny things. Of late, a study has thrown doubt on that belief.",
+      "on": [
+       "wp:Europe/p3/s1",
+       "wp:Europe/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1873 book says some magpies are complete mimics: of the mew of the cat, the sawyer at his work, the whining dog.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Magpies were at first known just as “pies”. The “mag” was put in front in the 16th century; it may be a short form of the name Margaret.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p2/s1",
+       "wp:Etymology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "“Magot pie” stands in Macbeth, Shakespeare’s play of 1606. An 1873 book writes of “the Magot Pie of the immortal Shakspeare”.",
+      "on": [
+       "wp:Etymology/p2/s1",
+       "name4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account “Pica caudata”; the article’s scientific name for the bird is Pica pica.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s6",
+   "why": "the same status as Wikidata’s, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the wild they band into gangs, with complex strategies for hunting other birds and for keeping possible predators away.",
+   "on": [
+    "wp:Intelligence/p2/s7"
+   ],
+   "why": "left out for length; the lead keeps the mirror, the brain and what kept birds were seen to do"
+  },
+  {
+   "say": "One part of its brain, the nidopallium, is in relative size about that of chimpanzees and humans.",
+   "on": [
+    "wp:Intelligence/p1/s2"
+   ],
+   "why": "a hard word for a child; the lead has the weight of the brain against the body instead"
+  },
+  {
+   "say": "It cuts food into pieces of the right size for its young.",
+   "on": [
+    "wp:Intelligence/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In a grown male of the subspecies P. p. pica more than half the length is tail; the tail is black with a gloss of green and of reddish purple.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ],
+   "why": "the ruler already sets the tail feathers beside the length"
+  },
+  {
+   "say": "Wikidata has a grown male at 221 g and a grown female at 191 g, and a wingspan of 56 cm.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wd:P2050"
+   ],
+   "why": "all three lie inside Wikipedia’s spans, which stand on the rulers"
+  },
+  {
+   "say": "Wikidata has a weight of 9.9 g, marked as a birth weight, and a litter size of 5.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P7725"
+   ],
+   "why": "the article gives 9.9 g as the average weight of an egg, not of a hatched bird; the 5 lies inside the article’s five or six, which is the figure shown"
+  },
+  {
+   "say": "Magpies can often be found near the middle of a city.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length; parks and gardens stand in Habitat"
+  },
+  {
+   "say": "An 1873 book has the nest in most varied places: the top of a high silver fir, an elm beside a field, or a low thick thorn-bush in a hedgerow; birds that choose the last are named Hedge-Magpies.",
+   "on": [
+    "nest7"
+   ],
+   "why": "Nesting already has the book’s account of how the nest is built; left out for length"
+  },
+  {
+   "say": "An 1873 book has the eggs pale bluish white, spotted all over with ash-grey and two tints of greenish brown, one inch four-and-a-half lines long by one inch broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s colours stand in the line on the eggs; the book’s measure is in inches and lines and would need a line of its own"
+  },
+  {
+   "say": "While the hen sits, her mate brings her food at the nest; both parents feed the young.",
+   "on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A study near Sheffield with colour-ringed birds: of fledglings, just 22% lived through the first year; of adults, 69% lived from one year to the next.",
+   "on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p7/s2"
+   ],
+   "why": "two shares of one study; left out for length"
+  },
+  {
+   "say": "The greatest age recorded: 21 years 8 months. The bird was ringed near Coventry in 1925; someone shot it in 1947.",
+   "on": [
+    "wp:Breeding/p7/s3"
+   ],
+   "why": "a record by itself is no fun fact; left out for length"
+  },
+  {
+   "say": "In 2023 Port Fuad had a magpie, Egypt’s first on record; it had likely come on a ship.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "a single bird, and a first record: the land is not filled, and a line that names it would need a clause more under the map"
+  },
+  {
+   "say": "With the birds of other continents counted in, the whole population is estimated at 46 to 228 million individuals.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "left out for length; Europe’s pairs stand in Conservation"
+  },
+  {
+   "say": "Another study claimed that smaller songbirds increased where magpies were many.",
+   "on": [
+    "wp:Europe/p5/s4"
+   ],
+   "why": "one study on the question is enough on the face"
+  },
+  {
+   "say": "In England, tradition has it that a greeting to a lone magpie keeps away, so it is said, whatever bad luck the bird may bring; a rhyme of Britain and Ireland, “One for Sorrow”, tells the future by how many magpies are seen.",
+   "on": [
+    "wp:Europe/p1/s7",
+    "wp:Europe/p2/s1"
+   ],
+   "why": "a fourth fun fact; the shiny things and the spikes are the livelier"
+  },
+  {
+   "say": "An 1873 book sets the bird’s apparent limit in the east near the rivers Don and Volga, and calls the Magpies to the east and south of that specifically distinct.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the line under the map says it; said again as a line of Range it only made the part longer"
+  },
+  {
+   "say": "An 1873 book says the sexes are closely alike in colour and do not change with the seasons: “from the nest, they are Magpies to a feather”.",
+   "on": [
+    "nest2"
+   ],
+   "why": "left out for length; the article says of the sexes only that the plumage is similar and females slightly smaller"
+  },
+  {
+   "say": "Suburban parks and gardens sometimes hold many breeding pairs close together.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The same 1873 book says they will readily eat carrion of any kind and, where there is a chance to pilfer them, the young and the eggs of the Pheasant, the Domestic Fowl or almost any bird, and fruits and berries.",
+   "on": [
+    "food1",
+    "food2"
+   ],
+   "why": "left out for length; “berries” stands under a food picture"
+  },
+  {
+   "say": "The young leave the nest when around 27 days old.",
+   "on": [
+    "wp:Breeding/p6/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Pairs generally keep the same territory from year to year; winter roosts may be shared with other kinds of bird, such as western jackdaws, pigeons, thrushes or starlings.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Roosting_of_magpies/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book says that in spring anything strange, such as a sleeping Owl discovered or a Fox, sets it to a peculiar chattering noise.",
+   "on": [
+    "nest9"
+   ],
+   "why": "left out for length; the call stands in a block"
+  },
+  {
+   "say": "Magpies have been criticised as predators that take other birds’ eggs and young, those of smaller songbirds mostly; one study disputes that they affect the total populations of songbirds.",
+   "on": [
+    "wp:Europe/p5/s1",
+    "wp:Europe/p5/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The spikes sit in the nest’s dome, so they seem to serve the magpies as they were meant to serve people: to keep other birds off.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The opera La gazza ladra, by Rossini, rests on the belief that magpies pick up shiny things.",
+   "on": [
+    "wp:Europe/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Conrad Gessner, a naturalist from Switzerland, was first to describe and picture the magpie, in a work of 1555; Linnaeus gave it the name Corvus pica in 1758.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "left out for length; Its names keeps the story of the word and the book’s heading"
+  },
+  {
+   "say": "No evidence points to a significant decline in numbers overall.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "left out for length; the stable trend in Europe stands in Conservation"
+  },
+  {
+   "say": "An 1873 book gives the food of gathered magpies as mainly worms, grubs and insects.",
+   "on": [
+    "food1"
+   ],
+   "why": "left out for length when the line under the legend grew; it was read “true” in round 601"
+  },
+  {
+   "say": "Europe’s magpie population has shown a stable trend since 1980.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "left out for length when the line under the legend grew; it was read “true” in round 601"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, Europe: the book says the bird “occurs throughout Europe to the borders of the Mediterranean”. By the ruling of 7 Dec 2026 (the table’s row on words that give the whole of Europe) the continent is filled, and the second reader passed the fill in round 601; the Mediterranean, as a limit and a sea, is not drawn. The set’s Europe holds land the book leaves out: the Orkney, Shetland and Western Islands, and what lies beyond its apparent limit near the rivers Don and Volga. Both are said in the line under the legend and in the line under the map. The line under the legend was worded three times: the reader would not have Scotland called filled whole (round 601), nor Europe called filled whole without the book’s two limits beside it (round 602).",
+  "The map, named lands: Norway and Sweden, Ireland and France are named by the book and listed in the legend, though the filled Europe already paints them. Norway and France are filled as their main parts (ruling 1). The British Islands were first filled as England, Scotland, Wales and Northern Ireland (the set has no main part of the United Kingdom, and the passage names Scotland): in round 601 the second reader would not take a group’s name for its lands, nor Scotland, which holds the islands the book sets apart. The fill was not argued for: the words stand under not_drawn, and the four lands keep the fill of Europe.",
+  "The map, Ireland: the book’s words on Ireland carry a hedge of their own (the bird “is said to have been introduced” there). The hedge is on how the bird came, not on whether it is there: Ireland is filled for those very words, which stand in the legend as the book wrote them, and the legend’s word “Lives” rests on the passage that has the bird generally dispersed over the British Islands.",
+  "The map, Russia: one sentence of the article names Russia, with Sweden and Finland, as a land near the northern limits of the range; Russia is filled whole (clause “named”). The book ends its bird’s range near the Don and the Volga and holds the Magpies beyond to be distinct; the line under the map says so. Kamchatka was first filled too, for the sentence that gives its peninsula as the eastern end (clause “end”: it joins the filled Russia); the second reader doubted that an end of the range is a place where the bird lives, and the fill was taken out. Sweden and Finland, Portugal and Spain lie in the filled Europe and get no place of their own.",
+  "The map, lands not filled: Egypt (one bird in 2023, a first record), and the parts of China that a sentence on a DNA study names in passing. No line of the page names either.",
+  "The clutch: the article has usually five or six eggs in Europe, with three and ten as the fewest and most recorded; the 1873 book has usually six or seven; Wikidata has 5. The article’s figure stands, the book’s words under it.",
+  "The egg: for the nominate form the article gives an average size of the eggs and a weight of 9.9 g; Wikidata has 9.9 g marked as a birth weight. The page shows neither.",
+  "The young: the 1873 book says the birds are “Magpies to a feather” from the nest; the article says the young at first lack the gloss and have a shorter tail. The book’s words stand as the book’s.",
+  "The wingspan: the article has 52 to 62 cm; the game card and Wikidata (from the British Trust for Ornithology) have 56 cm. The article’s span stands on the ruler.",
+  "S3: one sentence of the article names the IUCN’s category, the same as Wikidata’s and without a year; it is named in status_read.",
+  "Food pictures: “insects” under the beetle (a stand-in), “acorns” under the acorn and “berries” under the raspberry were all read before for other pages.",
+  "The block of Wikipedia’s own words is the call written out, which cannot be said otherwise.",
+  "Length: 49 statements and 936 words on the face; the legend and the two lines of the map take about 280 of them. Two lines that had been read “true” (the book’s food of gathered magpies, the stable trend in Europe) went under candidates when the line under the legend grew."
+ ]
+}

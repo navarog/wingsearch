@@ -1,0 +1,26 @@
+{
+ "bird": "Myiopsitta monachus",
+ "files": {
+  "sections/wikipedia/Monk_parakeet.html": {
+   "url": "https://en.wikipedia.org/wiki/Monk_parakeet",
+   "fetched": "2026-12-07T14:44:33Z",
+   "bytes": 495261,
+   "sha256": "497215dbe115a82296e62a62439686663c06f534a8dd4665808b0981044c7e87",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q724987.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q724987.json",
+   "fetched": "2026-12-05T05:33:29Z",
+   "bytes": 153651,
+   "sha256": "4feff21cae3da5fc5342d9d47d1a27332ba5621e53e088285cfc07746b172249",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q724987.html": {
+   "url": "https://www.wikidata.org/wiki/Q724987",
+   "fetched": "2026-12-07T14:44:38Z",
+   "bytes": 566308,
+   "sha256": "afab1762d651d1b89ef7a18ba7add3132681cc31737fba8f24be7cc50db8600c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

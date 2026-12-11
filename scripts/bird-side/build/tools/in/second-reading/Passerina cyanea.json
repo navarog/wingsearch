@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The printed letters and points agree ('INDIGO BUNTING.' in capitals; 'SPIZA CYANEA,' in capitals and small capitals; 'Wils.' in italics). A thin grey cross '+' stands before 'SPIZA' and is not in the words; it is paler and thinner than the type and hand-drawn in look (a reader's pencil mark), not print.",
+   "words": "INDIGO BUNTING. SPIZA CYANEA, Wils."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'Petit Papebleu', 'Papes' and 'Grassets' are in italics (type style); 'Fly-catchers' is printed with a hyphen within the line, as in the words; the semicolon after 'Papes' agrees.",
+   "words": "The species here presented for inspection is best known to the Creoles of Louisiana by the name of Petit Papebleu. This is in accordance with the general practice of the first settlers of that State, who named all the Finches, Buntings, and Orioles, Papes; and all the Warblers and Fly-catchers, Grassets."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It spreads far and wide over the United States, extending from the borders of our Atlantic shores to those of our great lakes."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It is not a forest bird, but prefers the skirts of the woods, the little detached thickets in and along the fields, the meadows, the gardens, and orchards, and is frequently seen hopping along, or perched on a fence, from which it does not disdain to send forth its pretty little song."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The highest top of a detached tree is, however, preferred for this purpose, and the Indigo-bird is to be observed perched on this pinnacle, singing at short intervals for half an hour at a time."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "Its song is at first loud and clear, falling in cadences to a very low key."
+  },
+  "voice5-1": {
+   "same": true,
+   "words": "The whole consists of eight or ten notes."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "A small dark speck stands low between 'or' and 'grass' (looks like a low point or comma: 'or , grass'); it is small, set off from both words and irregular, and looks like a blemish of the paper or press, not a mark of punctuation, but I cannot be certain.",
+   "words": "The nest of the Indigo-bird is usually fixed amongst the rankest stalks of weeds or grass, now and then amongst the stems of a briar, or even in a small hollow in a decayed tree."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "It is formed of coarse grasses, hemp stalks, and flax, and is lined with slender grasses."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The female lays from four to six eggs, which are blue, with a spot or two of purple at the larger end."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Towards fall, the young congregate into loose flocks or parties of eight or ten individuals, and proceed southward."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Two broods are generally raised in a season."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print has 'vigour' with 'ou', as in the words.",
+   "words": "The food of the Indigo-bird consists of small seeds of various kinds, as well as insects, some of which it occasionally pursues on wing with great vigour."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "A faint pale stroke lies low after 'Distributed'; a blemish, not a mark.",
+   "words": "Distributed throughout the United States during summer."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "The fractions are set as small upright (stacked) fractions: 5 with 1 over 4, 7 with 1 over 2, 1 over 3, 1 over 2, 3 over 4. The figures are small but readable and agree with the words; semicolons after '7 1/2' and after 'nearly 1/2', comma after '1/3', full stop after '3/4'.",
+   "words": "Length 5¼ inches, extent of wings 7½; bill along the ridge ⅓, along the gap nearly ½; tarsus ¾."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Stacked fraction 1 over 4 after the 5; readable.",
+   "words": "Length 5¼ inches"
+  }
+ }
+}

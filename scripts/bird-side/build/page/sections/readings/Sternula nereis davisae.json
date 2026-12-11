@@ -1,0 +1,989 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the native birds that breed in New Zealand, this tern is the rarest.",
+   "key_sha256": "cc1fb3f15cae5eaf00c623c075d68bf3fe7e249d2c0df4a83f5ece435bf44d1c",
+   "note": "The grounds say \"New Zealand's rarest […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "left",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Left in the wild: about 40 birds",
+   "key_sha256": "cc43f9c667fa28d67b9b6b47e1f117258482d5beceb3f6c41710ad8e24f69f5b",
+   "note": "The grounds say \"about 40 individuals […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This tern lives in New Zealand and nowhere else. It is also known as tara-iti.",
+   "key_sha256": "3a66f9645765fd0989f8fe2668a182a5db240fb76d4ef3627929ec5d75ca7312",
+   "note": "The grounds say \"tara-iti\" and \"endemic to New Zealand\" (Wikidata likewise), which carry \"lives in New Zealand and nowhere else\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What puts it in danger: predators that people brought in, extreme storms and tides, busy beaches, and building along the waterfront.",
+   "key_sha256": "9a08be7b8558798d47b6770e4c7f6bfc69d028d97a2a61159c72feaaaace265c",
+   "note": "The grounds say \"introduced predators, extreme […]\". The line puts these in plainer words with nothing added.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird flu (H5N1) reached New Zealand in July 2026. Experts on epidemics fear it could make this tern die out if it got into the population.",
+   "key_sha256": "ddce67233cd475055d1ac318a542cbe4ad1b3cea24a99fb03e1fb6aac70d0391",
+   "note": "The grounds say \"July 2026 arrival […]\". The hedges \"fear\" and \"could\" are kept.",
+   "rests_on": [
+    "wp:Threats/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on banks of sand and shell, only just above the line that high tide reaches.",
+   "key_sha256": "17ce8d73a7cfd3352f30eed0aa796805a56b9efb9c7759970b8a2ffc155d9d77",
+   "note": "The grounds say \"nests on sand […]\", which the line restates.",
+   "rests_on": [
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beaches are getting narrower, mainly from house building and weeds. So the terns have to nest nearer the water, where a storm can reach the eggs.",
+   "key_sha256": "280be8719eea448c5dc9a97edb654eb9d271df669ad7d98da47df0e9113c7ce5",
+   "note": "The grounds say \"Beach narrowing, mainly […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can catch prey where the water is extremely shallow, in estuaries and tidal pools for example.",
+   "key_sha256": "9c233c1a72547ad03cddd4def174504d18121ec2f81962846a3e5ed87be1b769",
+   "note": "The grounds say \"it can capture […]\", which the line restates.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike terns of other kinds that feed out on the open ocean, this one is no plunge diver. It feeds in the topmost layer of the water.",
+   "key_sha256": "dbbbf8cc8368b2dbbbd4750022e164d5517bd9af67ffc1046e752cfe1b9f9bc2",
+   "note": "The grounds say \"Unlike other species […]\". \"Topmost layer\" leaves out the figure but adds nothing.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The top layer it feeds in: 5–8 cm",
+   "key_sha256": "37fe783a349fd235f2de5a2176ddbd6dfb48f5597e649014f33332f7421ba444",
+   "note": "The grounds say \"feeds in the […]\". The number, unit and span match, and the name fits the figure.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks have been seen getting gobies and flounders from their parents.",
+   "key_sha256": "20ec1d5ce4d252a6a4246c786dd398df81467f2c53452ec95a0f4cdd7a694235",
+   "note": "The grounds say 'Adult birds have […] ... and flounders ... to their chicks'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1–2 eggs",
+   "key_sha256": "a72e4c634d205b1cc19b5e58d607ff323841e1c16c783cecbf01a3a75c00a60a",
+   "note": "The grounds say 'typically lay 1 […]'. 'Usually 1–2 eggs' keeps both the hedge and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick can fledge from this age: 30 days",
+   "key_sha256": "a2dba7dc9f5f23315e704544b3c326540c2157b1e0547e57b0ece536b6f5629f",
+   "note": "The grounds say 'ready to fully […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "apart",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests are at least this far apart: 1 km",
+   "key_sha256": "a23c452dde66953f451c07c28f872222a07d580a6ed3bee47cdeb757b2c57643",
+   "note": "The grounds say nests 'are found at […]'. The number, unit and 'at least' all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small scrape in the sand with no lining.",
+   "key_sha256": "6abeba103dca8b1d694b68b3551d6b85071aae25c54378385a17610b5ee83ade",
+   "note": "The grounds say 'Nests are small […]'. Leaving out the Department of Conservation monitoring is no fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds make it beside bits of shell, orange, grey and white, which helps to hide eggs and chicks.",
+   "key_sha256": "cfa29bc7687399303f997cebe60fd15b794c4398f2cb90b4ab508fb0827e11e3",
+   "note": "The grounds say nests are 'constructed […]'. The line matches this.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid from late October on, and into early January.",
+   "key_sha256": "53339cf78ecc0c284f4bc848b84c75faf3850302d3a60776e85a274af1c436c3",
+   "note": "The grounds say 'egg laying occurring […]'. The line gives the same span.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds begin courting in September.",
+   "key_sha256": "9dd9f7af5356fa30986a312f0413575b79bbedfef37ebebe1db4d2bcc86dadac",
+   "note": "The grounds say 'Courtship begins in September'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick can move about from the moment it hatches.",
+   "key_sha256": "4eaf226b4e9eec6aa87a6913b5328d290c13aa1263208dc33376784e64299e84",
+   "note": "The grounds say 'The chicks are […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female spends more of the time sitting on the eggs than the male does. The male brings most of the food for the chicks.",
+   "key_sha256": "1db5ee2a3460ba8bf8cbf6a28fdb4458b1b00ba57ad69c39eed637af81087bba",
+   "note": "The grounds say 'Females spend more […]'. The line matches this.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Northland and Auckland are filled whole. The sentences name three nesting places in Northland, and Auckland as one end of the coast where the bird nests.",
+   "key_sha256": "27f60b9a93c6cac297e9501c3c684e75b12aaad50c2c8f314fafc3661957de5a",
+   "note": "The line is accurate that the sentence names Auckland only as an end of \"between Whangārei and Auckland\". That is a limit, not a statement that the bird nests in Auckland, so the line's reason for filling Auckland whole as Breeds is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nests are found at four places by the sea, on the North Island between Whangārei and Auckland.",
+   "key_sha256": "b5cfe0f5cecf7c038eee8815afc2dcfd6c96707fff562933c816394c881edd65",
+   "note": "Matches \"nests at four […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 1984 its breeding was down to three sandspits: Papakanui in the Kaipara Harbour, Waipu and Mangawhai. It still breeds there, and since 2012 also at the Te Arai Stream’s mouth.",
+   "key_sha256": "f1531c915261ea0666dbdb2899847e99dd187ddf77a1c38e933648b97e8e3e35",
+   "note": "Matches \"restricted to three […]\" and \"still occupy these […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its home is limited to the lower part of the Northland Peninsula. Its winter range takes in the Kaipara Harbour.",
+   "key_sha256": "c3433db035ca427422fa30462080140e2290c00eecaa3c80755935547291d72a",
+   "note": "Matches \"habitat is now […]\" and \"wintering range ... extends over the […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s4",
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once breeding is over, the terns gather in flocks on that harbour, often near Tapora.",
+   "key_sha256": "8fa7e0d2b3f2ce5081c9f5f160614f3d110327498ac0268c6134a751380ac25e",
+   "note": "Matches \"Outside of the […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1940 and 1983 people knew of several places where it bred, along the North Island’s northern coast from Ruakākā (Northland) to Tauranga (Bay of Plenty).",
+   "key_sha256": "6e27dda1a1043066dcd88697b46c4555fefca2e688ae7ed9a8b3a4d6c1bd6dcc",
+   "note": "Matches \"From 1940 to 1983 ... known to have […]\" and \"extended from Ruakākā […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s Department of Conservation ranks it as Nationally Critical: its class for the birds most severely threatened, at risk of dying out very soon.",
+   "key_sha256": "ef2e9f0cbc636d99a17fe13c4aa2168737368272b270aca3345c06934b61fd56",
+   "note": "Matches \"classified as 'Nationally […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1983",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "By 1983: 11 birds",
+   "key_sha256": "35e0c38c9fd54c5612025799f5f0618eb00d4e8e379c7170d2480623798c8c80",
+   "note": "\"three breeding pairs […]\" is unclear: it could mean 11 birds in all or 11 birds besides the pairs, so \"11 birds\" may not be the total.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1998",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "In 1998: 25–30 birds",
+   "key_sha256": "e31ed4ce0b3adb195acb6bdf9b67ab28cac20e9594d4aedfbac7d3a09596f041",
+   "note": "The sentence says \"some 25 to […]\", and the hedge \"some\" is lost in the figure.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n2006",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 2006: 30–40 birds",
+   "key_sha256": "e1ab3928ed569a9237da1da2b8cd0e00d5d46144edb1add0f4d981fb32f0b029",
+   "note": "Matches \"by 2006 had […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n2011",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five years later: 40–45 birds",
+   "key_sha256": "a3482e27b74ddfa3c1f7e8b660663ee66c6d9899b4c6027f571de16ca04c625b",
+   "note": "The ground reads \"Five years later […]\". The figure, the span and the name all match.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n2019",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2019: 45 birds",
+   "key_sha256": "2bd7b22d3bca104a16b45ce6c408cb8fc4f9738fd507689d1548cd782ccb48f0",
+   "note": "The ground reads \"In 2019, there […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Department of Conservation ropes off the nests and keeps watch on them.",
+   "key_sha256": "3d88febbdb53ae80ac3efaf4fc2af1a73486f0813c389eac0747efd0cbe15535",
+   "note": "The ground reads \"roped off and […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nesting places at Papakanui Spit and Mangawhai have been protected since 1983, the one at Waipu since 1994.",
+   "key_sha256": "d75c48ace7872099375e7809344d97d6c6c17c19a396d640a71bc5eb46e8f7d5",
+   "note": "The ground reads \"Mangawhai and Papakanui […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 2018/19 season was called the worst for breeding in 27 years. By an estimate, the count had fallen to five breeding pairs, and just 3 chicks hatched.",
+   "key_sha256": "040e21582b816a033857e5fea9a630fd7c2b0d9dbf6a1e9eef8178cd1de9243e",
+   "note": "The ground reads \"it was estimated […]\", and it quotes \"the worst breeding […]\". The line keeps the estimate hedge.",
+   "rests_on": [
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guthrie-Smith described one nest. The shells lying there had been left as camouflage, and twenty or thirty more, marked with purple and pink, had been collected from elsewhere.",
+   "key_sha256": "57633e2775530468f4cc808057642eb4aeb0c81e5f5f6f33f69f5619e192b2a6",
+   "note": "The ground reads \"These surface sea […]\" and \"from elsewhere had […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "He wrote that the shells were bright pink, and that the hen went on to lay eggs to match.",
+   "key_sha256": "0addf93545a21afa8ddf441ac5744ff04678a88e64aac38ac1ce628d5a679efc",
+   "note": "The ground reads \"laid eggs to […]\". \"The shells\" there may mean the eggshells rather than the collected bivalve shells, so the line's reading is uncertain.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near where the terns nest there is a golf club that carries the bird’s other name: the Tara Iti Golf Club.",
+   "key_sha256": "494cdb41264bdd9f219e79d2a0a87116a29f3fb5621ecbc3236627de55080731",
+   "note": "The ground reads \"Tara Iti Golf […]\" and also gives the bird's other name as \"tara-iti\".",
+   "rests_on": [
+    "wp:Threats/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At Te Arai, right beside a prime breeding site of the tern, 2,000 homes were once proposed. After opposition the plan was cut down: 46 homes, with a public park of 196 hectares.",
+   "key_sha256": "bb031a9c56bde22ebbe9f551f633b8343caa782a889d0499c12bd96da4853bf0",
+   "note": "The grounds read \"proposed residential subdivision […]\" and \"Two thousand homes […] ... after opposition ... scaled back to […]\".",
+   "rests_on": [
+    "wp:Threats/p2/s2",
+    "wp:Threats/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At present it is counted among the fairy terns as a subspecies. Two more subspecies exist: one breeds in the west and south of Australia, the other in New Caledonia.",
+   "key_sha256": "5977d7a3d7447f80c38952830b80dc876829e7e3b2cae90dcdc9d3d9f38b9fb4",
+   "note": "The ground reads \"currently considered a […]\". It names two other subspecies, one \"breeds in western […] the other \"breeds in New Caledonia\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Genetic studies found that hardly any birds or genes move between New Zealand and Australia.",
+   "key_sha256": "e0ccf409333f6865bb53e6cbb08b917a8c860116745f42adbf91bd049ec24b01",
+   "note": "The grounds say \"almost no gene […]\". \"Hardly any birds or genes move\" keeps the hedge in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thomas Potts, a naturalist from Dunedin, was the first to pick out the New Zealand birds, in the bed of the Rakaia river in Canterbury. They bred in the Rakaia Gorge.",
+   "key_sha256": "ca4ed7c895bb4726f1fc8f4a5e22299f1c966cf38b6da7c06e6038f38e00b9c1",
+   "note": "This matches \"first identified by […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “New Zealand fairy tern”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one; the article has no part on the bird’s size. Wikidata, item Q7015357, as it stood on 30 May 2026: no wingspan among the statements read.",
+   "key_sha256": "116f0b082cfc15681d7d7d488dca05a6a95e72d56a6d094786bfbb1ae18e31e6",
+   "note": "No sentence, caption, box row or table row of the article gives a wingspan, and it has no part on size. Wikidata's statements read (P2050 among the properties) give none."
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the bird’s weight. Read for it: Wikipedia, “New Zealand fairy tern”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one; the article has no part on the bird’s size. Wikidata, item Q7015357, as it stood on 30 May 2026: no weight among the statements read.",
+   "key_sha256": "ecd652ef5567a14a872fa1bfe22763cfaecb06b9bf836a1d162589e8c7ad6b9d",
+   "note": "No sentence, caption, box row or table row gives a weight. Wikidata's statements read (P2067 among the properties) give no mass."
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds may eat a good many shrimps.",
+   "key_sha256": "b29e0d48bc2cf777610f02f88e77182448b88b97e1507d8a4330a1e1a88be636",
+   "note": "The grounds say \"adult diet may […]\". The line keeps the hedge \"may\", and \"a good many\" renders \"substantial number\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. New Zealand and its North Island are filled only in the two parts the legend lists: sentences say where in the land the bird nests. The Bay of Plenty was part of its breeding range only in the years up to 1983. Canterbury, where the bird was first picked out, is left plain: no sentence says it lives there now. Australia and New Caledonia have other fairy terns. Harbours, sandspits, streams and towns have no fill of their own.",
+   "key_sha256": "5f3b5f3fc65bc04fc0b91ad6bb4159e107ffbcc794e098eb68f202a2b12ed084",
+   "note": "The map fills Breeds: Northland and Auckland. Bay of Plenty is supported by \"From 1940 to 1983 ... bred\" and \"to Tauranga in […]\", with breeding restricted to Northland by 1984. Canterbury is named only as \"reportedly found\" in the past and as where the bird was first identified, and habitat is \"now […]\". The other subspecies breed in Australia and New Caledonia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Threats/p1/s4",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the low count of 1983, intensive work to protect the bird was set up, and the numbers rose.",
+   "key_sha256": "f13e2e73957ce7f657535b33308227ae60b1dbdbee5639e45ffba9eadb78d71f",
+   "note": "The grounds say \"plummeted to three […]\", followed by \"Numbers increased\" to 25–30 birds in 1998.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Northland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "41d70e3b70bc72e68717931cd0d1d43c01f1617ae3560f4f846f052a472a1bce",
+   "note": "The grounds say \"breeding was restricted […]\", which names Northland as a breeding land without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Auckland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Auckland”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b6c902d00247071eec6a8445d22b1106361d9a260b2dcdb931d15cf13eb48fe4",
+   "note": "\"nests at four […]\" names Auckland only as a limit of the nesting stretch. The sentence does not say the bird nests in Auckland, so it does not carry a Breeds fill.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "29f2b46ae48c79e5d940f3944ef90ae923ec884ae84b1313b6f457c5d5f54053",
+   "note": "\"probably New Zealand's […]\" is the DOC's description. It states no IUCN Red List status and no year.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b68867d36cadfeb32c179a351dc71006038775d467a16e18b8247ce7e7b96fce",
+   "note": "The sentence speaks of beach narrowing from housing and weeds pushing nests nearer the sea. It states no Red List status or year.",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4e6322520c096e9c49a768ad7e47e2e76c791d407c3a89e0e4d5bac3ddfb2b76",
+   "note": "The sentence lists threats (introduced predators, storms and tides […], waterfront development). It states no Red List status or year.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "39510369283c071bca42b9c6c9943ee95042cdd14fe04873f9a7960e1951b4ce",
+   "note": "The sentence speaks of a proposed residential […]. It states no Red List status or year.",
+   "rests_on": [
+    "wp:Threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "About forty birds left",
+   "key_sha256": "16c2e42b0bf776f562049827d6acebd57383bc9646cf0f4adac51574d04955a7",
+   "note": "The grounds say \"with about 40 […]\", so the title keeps the hedge \"about\". Leaving out \"in the wild\" is a plainer wording, not a claim beyond the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s4",
+    "wp:Threats/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Northland is filled whole, though the sentence names only three nesting places in it.",
+   "key_sha256": "33a595c24935c3f7c9a037017707381d90f50e4c4e66ad8f05e6c0693a9e6845",
+   "note": "The legend and the picture show 'Breeds: Northland' filled as a whole. The sentence names only 'three sites in […], Waipu and Mangawhai sandspits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1983",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "By 1983, and three breeding pairs: 11 birds",
+   "key_sha256": "5a00a21c4e51b4e5d192ffd9e7cd6e18bedaa5efb9e5cb0b151dfcc0b1b05b2c",
+   "note": "'plummeted to three […]' matches the number, the time and the pairs.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1998",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "In 1998, about: 25–30 birds",
+   "key_sha256": "22e46e486ec0b6badbe3175265e8eb4594d4761cee688f75d6df4f08f4d54135",
+   "note": "'some 25 to […]' in 1998 is rendered with the hedge kept as 'about'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "He wrote that the hen went on to lay eggs to match the shells.",
+   "key_sha256": "fa4f82e4e9a6ed97218e6cf3faa0da023cd2151d37b30a11894430bb8b3cbd61",
+   "note": "'The hen tern […]' carries 'went on to lay eggs to match the shells'. The grounds do not show who the writer was, so 'He' cannot be checked from them.",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. New Zealand and its North Island are filled only in the one part the legend lists: sentences say where in the land the bird nests. Auckland is left plain: it is named only as one end of the coast where the nests lie. The Bay of Plenty was part of its breeding range only in the years up to 1983. Canterbury, where the bird was first picked out, is left plain: no sentence says it lives there now. Australia and New Caledonia have other fairy terns. Harbours, sandspits, streams and towns have no fill of their own.",
+   "key_sha256": "2b7aae12c610095c4224cad021134a09b84a4e5a3ce8d60f1b2dae4116d897b8",
+   "note": "Each part is grounded. The map fills only Northland. Auckland appears only in 'between Whangārei and Auckland'. Tauranga (Bay of Plenty) is in the 1940–1983 range, while habitat is 'now […]'. Canterbury is given only for the first identification, in the past tense. Australia and New Caledonia have the other subspecies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Threats/p1/s4",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "After the low count of 1983, intensive work to protect the bird was set up, and the numbers rose.",
+   "key_sha256": "d41a85ba8a70c01100dcb333da544f82a3793b8dc6c9ea47cb4605d62bd29a00",
+   "note": "The sentence says numbers 'had plummeted... by 1983, but […]'. It does not say the efforts began after 1983, so 'After the low count of 1983' adds a time. 'Numbers increased' does carry the rise.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The count had plunged by 1983. Intensive work to protect the bird was set up, and the numbers rose.",
+   "key_sha256": "1b4cd5f06dbd16004d03d3c152fb8ddba7edc483bb5d2328fd038c2845639d95",
+   "note": "The grounds say \"The number of […]\" and \"Numbers increased so […] line only drops who did the work (the New Zealand […]) and adds nothing.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled for one sentence of Wikipedia’s. Of New Zealand and its North Island only Northland is filled: sentences say where in the land the bird nests. Left plain: Auckland, named only as one end of the nesting coast; the Bay of Plenty, in its breeding range only up to 1983; Canterbury, where it was first picked out; Australia and New Caledonia, which have other fairy terns. Harbours, sandspits, streams and towns have no fill of their own.",
+   "key_sha256": "5d74ed7cb19fb926d0c08ba7b0dcb1217ef4a95e5a15f29e4c98bd72012a802a",
+   "note": "The Northland fill rests on \"breeding was restricted […]\" and on \"still occupy these […]\". Each unfilled land is described as its grounds describe it: Auckland as an end of \"between Whangārei and Auckland\", the Bay of Plenty in the \"1940 to 1983\" breeding range, Canterbury as where it was \"first identified\" (the note leaves out, but does not deny, \"breeding in the […]\"), and Australia and New Caledonia as homes of the other subspecies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Threats/p1/s4",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Grown birds may eat a good many shrimps.",
+   "key_sha256": "99f3d696cafa3c2335bbfa58d565e431ad91fcfc85e1809d7ed3a88203acdaf0",
+   "note": "The source says \"adult diet may […]\". The line keeps the hedge \"may\", and \"a good many\" is a plain rendering of \"a substantial number\"; the picture fits the word \"shrimps\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1983",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "By 1983: 11 birds",
+   "key_sha256": "35e0c38c9fd54c5612025799f5f0618eb00d4e8e379c7170d2480623798c8c80",
+   "note": "The source says \"three breeding pairs […]\". It is unclear whether the eleven include the six breeding birds or come on top of them, so \"11 birds\" as the total may not be what the sentence means.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1998",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "false",
+   "line": "In 1998: 25–30 birds",
+   "key_sha256": "e31ed4ce0b3adb195acb6bdf9b67ab28cac20e9594d4aedfbac7d3a09596f041",
+   "note": "The sentence says \"some 25 to […]\". The figure drops the hedge \"some\", and a fig must keep the sentence's hedge.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "By 1983 the count had plunged to eleven birds and three breeding pairs. Intensive work to protect the bird was set up, and the numbers rose. The 1998 figure is a rough one.",
+   "key_sha256": "55fee3b3b64319f7e2053260e42f60d97f5790c2be5054980d877cb01038f9c6",
+   "note": "\"Three breeding pairs […]\" and \"intensive conservation efforts […]\" carry the first two sentences, and later counts show \"Numbers increased\". \"Some 25 to […]\" carries \"the 1998 figure is a rough one\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1983",
+   "kind": "fig",
+   "round": "632",
+   "verdict": "true",
+   "line": "Individuals by 1983: 11 birds",
+   "key_sha256": "fb2e9f2ed2429296cf75ff0c6d46c22e4ef2272952985dd827ca01fed1d781f0",
+   "note": "The grounds say \"eleven individuals by 1983\", and the page names the figure \"Individuals\" with the same number, unit and year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "n1998",
+   "kind": "fig",
+   "round": "632",
+   "verdict": "true",
+   "line": "In 1998 (rough figure): 25–30 birds",
+   "key_sha256": "14039ded2e8fbc34a2a693f98d9cfa428d04100ee8d873220b44eac69e20c938",
+   "note": "The grounds say \"in 1998 the […]\"; \"rough figure\" keeps the hedge \"some\", and the span and year match.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sternula nereis davisae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "632",
+   "verdict": "true",
+   "line": "By 1983 the count had plunged to eleven birds and three breeding pairs. Intensive work to protect the bird was set up, and the numbers rose.",
+   "key_sha256": "a15e87b51ec681d22295e3d60b2eb23c86944917d37be8e7a823e230657d1532",
+   "note": "The grounds say \"plummeted to three […]\" and \"intensive conservation efforts […]\", then \"Numbers increased\". Leaving out the New Zealand […] is an allowed omission.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  }
+ ]
+}

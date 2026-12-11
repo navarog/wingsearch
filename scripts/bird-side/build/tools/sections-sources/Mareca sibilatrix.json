@@ -1,0 +1,26 @@
+{
+ "bird": "Mareca sibilatrix",
+ "files": {
+  "sections/wikipedia/Chilo%C3%A9_wigeon.html": {
+   "url": "https://en.wikipedia.org/wiki/Chilo%C3%A9_wigeon",
+   "fetched": "2026-12-05T03:23:57Z",
+   "bytes": 153738,
+   "sha256": "f34fd4d40df6881838a8622d0fb11eb5bb7401f75b0a1b83e65a514f3d4cf291",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28106921.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28106921.json",
+   "fetched": "2026-12-05T05:30:50Z",
+   "bytes": 86189,
+   "sha256": "79435372b1ae0bdd24a402edb27a12dc2cc2fbae4e5912f175ac194f524572b3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28106921.html": {
+   "url": "https://www.wikidata.org/wiki/Q28106921",
+   "fetched": "2026-12-07T14:43:43Z",
+   "bytes": 338870,
+   "sha256": "65b8278104862e99c27a4b5907f57a9782cfaf87c2b93edaad199cfa2d0c0143",
+   "licence": "CC0 1.0"
+  }
+ }
+}

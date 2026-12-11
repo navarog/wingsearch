@@ -1,0 +1,467 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Clanga clanga",
+ "common": "Greater Spotted Eagle",
+ "card": {
+  "id": 461,
+  "common": "Greater Spotted Eagle",
+  "set": "promoAsia",
+  "points": 4.0,
+  "wingspan_cm": 171,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These opportunistic foragers eat rodents, frogs, reptiles, and a variety of small birds.",
+  "power": "Draw any number of [card] from the tray with total wingspan less than 45cm and tuck them behind this bird. You may refill the tray before doing so.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 351,
+   "page": "340",
+   "lines": [
+    [
+     351,
+     18
+    ],
+    [
+     351,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "340",
+     "text_layer": "1205. Aquila maculata. The Large Spotted Eagle .",
+     "text": "1205. Aquila maculata. The Large Spotted Eagle.",
+     "differences": [
+      {
+       "text_layer": "Eagle .",
+       "scan": "Eagle."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Aquila maculata, “The Large Spotted Eagle”: the card's bird, the Greater Spotted Eagle, under its older name",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n351/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 352,
+   "page": "341",
+   "lines": [
+    [
+     352,
+     9
+    ],
+    [
+     352,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 352,
+     "page": "341",
+     "text_layer": "Length of a male about 26 inches; tail 10*5; wing 19*5; tarsus 4; bill from gape 2*5: of a female—length 27*5; tad 11*5; wing 20*5.",
+     "text": "Length of a male about 26 inches; tail 10·5; wing 19·5; tarsus 4; bill from gape 2·5: of a female—length 27·5; tail 11·5; wing 20·5.",
+     "differences": [
+      {
+       "text_layer": "10*5",
+       "scan": "10·5"
+      },
+      {
+       "text_layer": "19*5",
+       "scan": "19·5"
+      },
+      {
+       "text_layer": "gape 2*5",
+       "scan": "gape 2·5"
+      },
+      {
+       "text_layer": "27*5",
+       "scan": "27·5"
+      },
+      {
+       "text_layer": "tad 11*5",
+       "scan": "tail 11·5"
+      },
+      {
+       "text_layer": "20*5",
+       "scan": "20·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 352,
+   "page": "341",
+   "lines": [
+    [
+     352,
+     13
+    ],
+    [
+     352,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 352,
+     "page": "341",
+     "text_layer": "Common throughout India and Northern Burma in damp tracts near water; not found in Ceylon, and rare in Tenasserim.",
+     "text": "Common throughout India and Northern Burma in damp tracts near water; not found in Ceylon, and rare in Tenasserim.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 352,
+   "page": "341",
+   "lines": [
+    [
+     352,
+     16
+    ],
+    [
+     352,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 352,
+     "page": "341",
+     "text_layer": "It breeds on trees from April to June in Northern India, and as far south as the Tapti, and appears to lay a single greyish-white egg, profusely spotted and blotched with yellowish brown, and measuring about 2*65 by 1*98.",
+     "text": "It breeds on trees from April to June in Northern India, and as far south as the Tapti, and appears to lay a single greyish-white egg, profusely spotted and blotched with yellowish brown, and measuring about 2·65 by 1·98.",
+     "differences": [
+      {
+       "text_layer": "2*65",
+       "scan": "2·65"
+      },
+      {
+       "text_layer": "1*98",
+       "scan": "1·98"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 352,
+   "page": "341",
+   "lines": [
+    [
+     352,
+     20
+    ],
+    [
+     352,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 352,
+     "page": "341",
+     "text_layer": "Elsewhere two to three eggs are said to be laid.",
+     "text": "Elsewhere two to three eggs are said to be laid.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 352,
+   "page": "341",
+   "lines": [
+    [
+     352,
+     12
+    ],
+    [
+     352,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 352,
+     "page": "341",
+     "text_layer": "Throughout the greater part of the Palaearctic region.",
+     "text": "Throughout the greater part of the Palæarctic region.",
+     "differences": [
+      {
+       "text_layer": "Palaearctic",
+       "scan": "Palæarctic"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 352,
+   "page": "341",
+   "lines": [
+    [
+     352,
+     15
+    ],
+    [
+     352,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 352,
+     "page": "341",
+     "text_layer": "A sluggish bird, living chiefly on frogs in India, but •occasionally preying on small mammals, lizards, &c.",
+     "text": "A sluggish bird, living chiefly on frogs in India, but occasionally preying on small mammals, lizards, &c.",
+     "differences": [
+      {
+       "text_layer": "•occasionally",
+       "scan": "occasionally"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "size3",
+     "nest1",
+     "range2",
+     "food1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 351,
+   "parts": [
+    [
+     "Bosso-Asiat. i, p.",
+     "Bingham, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 351,
+   "parts": [
+    [
+     "F. viii, p. 190;",
+     "Beid, 8 ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 351,
+   "parts": [
+    [
+     "F. x, p. 7; Oates,",
+     "p. 28; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 351,
+   "parts": [
+    [
+     "Aquila nsevia, Blyth,",
+     "162, id. 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 351,
+   "parts": [
+    [
+     "F. i, p. 158;",
+     "Butler, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 351,
+   "parts": [
+    "F. iii, p. 445; Walden, Ibis, 1876, p. 339."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 352,
+   "parts": [
+    [
+     "Bill bluish grey,",
+     "feet orange-yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "size3",
+  "nest1",
+  "range2",
+  "food1"
+ ]
+}

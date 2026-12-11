@@ -1,0 +1,955 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main sound is a throaty knocking or tapping, with a pop to it.",
+   "key_sha256": "df902edb1be577c35562012df4dae58efc4db109322afb48455fdeda0ab51a1b",
+   "note": "The grounds say \"primary sound ... consists of guttural […]\". \"Main\" and \"throaty\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each note is weaker and lower than the one before, and the notes come faster as the call goes on.",
+   "key_sha256": "7e7d3a783e8b80b6c8593cf690ba5a3113daf8d3ef5d13b545f7f258f03b533c",
+   "note": "The line follows \"Each progressive note […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil the local name for these birds is “knocking owls”.",
+   "key_sha256": "81ff1897e887c993771bba383eb094856b1e696b0ba494e2fa239f96447134dc",
+   "note": "The grounds say \"In Brazil, spectacled […]'.\"",
+   "rests_on": [
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Calm nights lit by the moon are when it tends to be heard most.",
+   "key_sha256": "48e0c7e2a4c0f3da9bc8a95de53f5d9fae67f07af4298424de4ae36b69062502",
+   "note": "The line keeps the hedge of \"Vocal activity tends […]\" as \"tends to be heard most\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 41–52.3 cm",
+   "key_sha256": "4d5f4f3e25f25ce54e9d4209e430bf967ad56aa3c47c09acfa16bb5f7161a88a",
+   "note": "The grounds say \"range from 41 […] ... in length\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 453–1,075 g",
+   "key_sha256": "27bafa63637c3717da9242979970b6e694376a7c06a5552ee8f71d2a9a0e14b9",
+   "note": "The grounds say \"Mass in males […]\". The figure is the males' and the span is the same.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "w-m-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "10 males, on average: 767 g",
+   "key_sha256": "3d70e0c7cedc5517b02c06f1b4a84d1b31573cc220dda8b1845cca530c0dbb4f",
+   "note": "The grounds say \"10 males from […] ... average 767 g\". Leaving out the subspecies is an omission, not a misstatement.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 680–1,250 g",
+   "key_sha256": "a29dc93efff76a45da9399fb319b772cacf5e586c2b91e41c8db1dac1b179382",
+   "note": "The grounds say \"females can weigh […]\". This matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "w-f-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "8 females, on average: 908 g",
+   "key_sha256": "0f2cb3020b8708576ad10b30d4e3d8078657e2739da0bc69de8726d229d90c35",
+   "note": "The grounds say \"8 females averaged […]\". This matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, and on its head and upper breast, it is blackish brown. Its face has white markings, and below it is whitish to yellowish-ochre.",
+   "key_sha256": "366549ad8fb56ea3dae3d4e43d61ced8ede90772cb6d6b6cad20f7a7a446dc77",
+   "note": "The line follows \"blackish brown upperparts […]\". It leaves out the \"unmistakable\" clause, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other Pulsatrix owl has yellow eyes, as this one does. Its beak is pale.",
+   "key_sha256": "1623b3153256826970e3553e2355400c0b4b0cf0c2928f33566ec7639938dfe1",
+   "note": "Matches 'The eyes are […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird stands out even more than a grown one: it is white all over, except for a chocolate-brown disc on its face.",
+   "key_sha256": "3901dafa29172add5069d48bdfeb9f32dfb3cc1a0bea86db0b8968378d5769c7",
+   "note": "Matches 'even more distinctive […].'",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may be as long as five years before a bird wears its full adult plumage. So an owl may breed while its plumage is still immature.",
+   "key_sha256": "02b733ab7063cf7ee7e08675ead9bce89c96d7723bef65a0acff83762f8397ce",
+   "note": "Keeps both hedges, 'may' and 'up to five years', and the same link: 'may breed while […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tropical rainforest is its main home. It is mostly found where there is a great deal of dense, old-growth forest.",
+   "key_sha256": "5c7b271b8f8ec88dd1863e8a3e785219c1aef2978643adee5dc84074277162f2",
+   "note": "Matches 'primarily a bird […]'. The hedges 'primarily' and 'mostly' are kept as 'main' and 'mostly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may come into other kinds of place too, such as the edges of forests, especially while it hunts.",
+   "key_sha256": "d8a7bbd7a1d9a4589cee246b0bfe94fa90a8b13f98c9a8246d0cdcf92bfe6b91",
+   "note": "Matches 'it may enter […]'. 'Other kinds of place' is a plainer word for 'secondary habitats'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it has turned up in dry forests, on savanna plains with trees, in plantations and in half-open country with trees.",
+   "key_sha256": "1a29fe7d3bf927bf00cccb6d45526c8c9b7fdc4483f31f8bbece06a877937da1",
+   "note": "Matches 'On occasion, they […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it may live, in places such as Costa Rica: up to 1,500 m",
+   "key_sha256": "63196576d701d6f9ffe6c207a9c348302d3870b8c6b6eb01502dd80347d8717c",
+   "note": "The sentence says 'In areas such […]'. The number, the unit, 'up to' and 'may' all match. The line leaves out 'generally associated with […]', which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals of many kinds are its chief prey: it eats almost anything that is active by night.",
+   "key_sha256": "b8b4dab260a1558b5c1aab0dee490f5c309c520bfdf017f71e1bb94361b9a269",
+   "note": "Matches 'preys principally on […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rodents of various kinds may come first, but nearly any small mammal that lives where the owl does can fall prey to it.",
+   "key_sha256": "127eb867deb6434bd0b95675addaa83f077b381bf8912f23db6b1f44f6ae87ba",
+   "note": "Matches 'Various rodents may […]', with the hedge 'may' kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It regularly eats invertebrates too, animals without a backbone; only mammals matter more as food. Mainly these are caterpillars, but spiders, snails, crabs and large insects as well.",
+   "key_sha256": "f20420fef0d199ac54bf30b1fd1cbc3944628aa969501f900008ed9af65eced3",
+   "note": "Matches 'Invertebrates are eaten […].'",
+   "rests_on": [
+    "wp:Behaviour/p2/s10"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes birds as well, mainly middle-sized ones such as pigeons, motmots, oropendolas and jays, snatched from the perches where they pass the night.",
+   "key_sha256": "a3b9b297d0cc755802b8984e2424acf54aaa8dcfa0f34592ce162ef5f3cd8c02",
+   "note": "Matches 'mainly medium-sized species … such as jays, oropendolas, motmots, and pigeons, which are taken […]'. Leaving out the hedged smaller owls is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p2/s13"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "prey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its prey can weigh: over 1.5 kg",
+   "key_sha256": "986279999ab143c2f3b8ca9ec87d7a5914fbe8fc9bf41468bf56cabf29b2620c",
+   "note": "Matches 'Prey species can … weigh over 1.5 kg'. The line keeps 'can' and gives the same figure and unit.",
+   "rests_on": [
+    "wp:Behaviour/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "birdw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds it takes mostly weigh: 100–500 g",
+   "key_sha256": "752e09b9b79c3da1f191f44bd694e9022ac045a2356c29fa57ef695c0816e2fa",
+   "note": "Matches 'mainly medium-sized […]'. 'Mostly' keeps the hedge of 'mainly', and the figure is said of the birds taken.",
+   "rests_on": [
+    "wp:Behaviour/p2/s13"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "dbfc923ee116283fea0ba6ec5e121a8ee5a2f10348a5e1fd01b482156214d212",
+   "note": "Matches 'Spectacled owls lay […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: about 5 weeks",
+   "key_sha256": "f5236239f3d90c932afa4ce13f8b836119e6372a34bef70c3d4a1e29ebdf104c",
+   "note": "Matches 'incubated … by the female […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every owl, it builds no nest. It typically lays in a hole in a tree, with no lining, on the bare wood; in such holes the wood is usually rotting.",
+   "key_sha256": "039d0553116484c1f78d592e7ab197a7dbfedd527e040410cf82c0b752ca9ccf",
+   "note": "Matches 'Like all owls […]' and 'usually rotting wood […]'. Leaving out the crutch of […] is allowed.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rican owls lay their eggs in the dry months, November to May, or just as the wet season starts, in June and July.",
+   "key_sha256": "2aa154b673c4dd360c5e2d2a5e9ef1647bb1b5012933e0d2dd41190cd4d77f5d",
+   "note": "Matches 'In Costa Rica […])'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When two eggs hatch, often only one chick lives. The smaller one usually dies, of hunger or from the attacks of the bigger nestling.",
+   "key_sha256": "233c8ff9a38a6e39a033772017798f838d7a3dd3351b9fee42526beeddbe5dde",
+   "note": "Matches 'often only one […]'. The hedges 'often' and 'usually' are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At about 5 to 6 weeks the chicks move out of the nest onto the branches around, though they usually cannot fly well yet.",
+   "key_sha256": "922e23958253b50774d564683a8ca6d40fecab3a6ef7432ef5e52da5fa5adadd",
+   "note": "Matches 'leave the nest […]'. The hedges 'about' and 'usually' are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly a night bird. It gets going at about the last light of dusk, and is usually back on its roost for the day at about first light.",
+   "key_sha256": "8d2244b81a489138baada36a86ff4352c67d26c165df01a12943e14ddcd06033",
+   "note": "Matches 'largely nocturnal, starting […]'. 'Mostly' keeps the hedge of 'largely'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives alone and is not sociable: it usually roosts by itself each day, and is at peace with others of its own kind only for breeding.",
+   "key_sha256": "e43c7515749f6bf5d06c5f58b8f8de48cab0a7b36cc89aa879414b8bf65018b9",
+   "note": "Matches \"a solitary, unsocial […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hunt mostly begins on a branch: the owl perches, scans around, and on finding prey drops with a quick pounce.",
+   "key_sha256": "a31769b329a40a6697b02f011a2f7374b2425422aedfeed1af86e19fc7e06f26",
+   "note": "\"Most hunting starts […]\" carries the line, and \"mostly\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Singing is mainly the male’s part: he sings to claim a territory, often from a tall tree, up in its top third.",
+   "key_sha256": "53e3919166d8e6b9a57ce3634e587bc4571e87594c742d8b1b270086dcfd98ae",
+   "note": "\"The male is […]\". \"Mainly\" and \"often\" keep the source's hedges.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females sing it too, at a higher pitch, and pairs have been heard in duet on moonlit nights.",
+   "key_sha256": "bb4f3b9031f2b547093f040227b694bf8ea5d2a3ab7b3968016c9e0734b92cc7",
+   "note": "\"females also sing […]\" and \"Duets between pairs […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives it is typically the largest owl, and the most dominant. The great horned owl is larger, but rarely goes into true rainforest.",
+   "key_sha256": "c3b8284f4145e4d89a25b13c4f58c1ae2b5b4cfaef2632550ab2564def631bf9",
+   "note": "Matches \"typically the largest […]\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Mexico, Brazil and Argentina are filled whole, though the article’s opening puts the ends of the range in southern Mexico, in southern Brazil and in north-western Argentina.",
+   "key_sha256": "80feea9fca55eee3fe618c5f8f625dc12f230b657fb6f0ad398e18c9de2a45a3",
+   "note": "The legend fills Mexico, Brazil and Argentina whole, and the sentence names \"southern Mexico ... southern Brazil ... northwestern Argentina\" as the range's ends. But nothing in the grounds shows that this sentence stands in the article's opening.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from southern Mexico, by way of Central America, south to north-western Argentina, Paraguay and southern Brazil. In those forests it nests and stays the whole year.",
+   "key_sha256": "50ed5ef5429e545402d910dc04c0cc2e420629345801e9d07fe0207c48e89f36",
+   "note": "\"a resident breeder […]\". Leaving out Trinidad is an omission only, and \"nests and stays the whole year\" renders \"resident breeder\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally found lower down than the band-bellied owl. Between Colombia and northern Bolivia the ranges of the two touch or overlap.",
+   "key_sha256": "1274e702bfa9fe25bcf2e241c2f4ec976293f632934511f1f75b0a7d5b814f16",
+   "note": "\"generally found at […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large, and the owl still lives in much of it.",
+   "key_sha256": "c7cee6483f05dd890a536fa9ce5c4ab5d2d5ac64ccc9a15073af9d3c7921b956",
+   "note": "\"occurs over a […]\" carries the line.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule there are few owls to an area: this is a large bird of prey that matures slowly and has a strong sense of territory.",
+   "key_sha256": "a846de2174828062bed22aea1761a697184feb8165ba25f0d1c13e43d877b526",
+   "note": "\"being a large […]\" carries the line, and \"as a rule\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers may go down where people hunt the animals it preys on, and where its habitat is destroyed or harmed.",
+   "key_sha256": "db53f27bb555dd65433ba56d29b5a547a1642701e9485e04bfa24bc0dd3cbc93",
+   "note": "The grounds say \"In areas where […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is the likely reason why a whole race, the one on Trinidad, has died out.",
+   "key_sha256": "007690a6630803180d781347b98db5966329d521f99c0aebb0c8533101c205f2",
+   "note": "The grounds say \"This is the […])\". The line keeps \"likely\" and the single race.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then, when a road is cut into forest, owls are killed by cars.",
+   "key_sha256": "588ff27fa7ab89bfacaa59c964856ce1d203afe94a5e6fc2ff89c82906ae8fc8",
+   "note": "The grounds say \"Occasionally, when roads […]\". \"Now and then\" keeps the hedge.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There is even a report of one killing a three-toed sloth: a grown female estimated to weigh 3.5 to 4.5 kg, over four times the owl’s own weight.",
+   "key_sha256": "65d3f5470d337a81c951cf16bdcc9c78b1edb8e35a58757d3fbb77ca7dc8222e",
+   "note": "The grounds say \"has been reported […]\". The line keeps the report, the estimate, the span and the comparison.",
+   "rests_on": [
+    "wp:Behaviour/p2/s9"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females also scream like a hawk, drawing out the second part of the call. The scream has often been likened to a steam whistle.",
+   "key_sha256": "37aec0853443ea19f30187111310becd3968e57cba559151433d626f5e699d02",
+   "note": "The grounds say \"Females also make […]\". The line's \"often likened\" matches.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For several months after it leaves the nest, a young owl tends to rely on its parents. They may go on feeding and caring for it for as long as a year, which holds the pair back from having young the next year.",
+   "key_sha256": "5bd5e950fb97891dc9f429fc5fdfd136097e500e879b9466da849c22abcbce36",
+   "note": "The grounds say \"tend to depend […]\". The hedges \"tend\", \"may\" and \"up to\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the Murucututu.",
+   "key_sha256": "184c9f4a786d2c5a18d4c46001c648b87ac9da10aeed1314afb98652aa2f975b",
+   "note": "The grounds say \"also called a Murucututu\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has six subspecies. Now and then one of them is treated as a species by itself, under the name short-browed owl or brown-spectacled owl; the agreed view is that it stays a race until it has been studied in more detail.",
+   "key_sha256": "ead5529a5bff33fed02a50d9a04cfc53141e1e41f5a7784cf18e2115753fabd0",
+   "note": "The grounds say \"There are six subspecies\" and \"One is occasionally […]\". The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spectacled owl”, the revision of 12 October 2026: no sentence gives one, nor does a list, a table, a caption or the box. Wikidata, item Q911908, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "86b1ea77670466cf8090f7c73ecb7be45d910b67f7963f49977f53f2da0a3ffe",
+   "note": "The article gives only wing lengths in its subspecies list (e.g. \"wings of 335 to 366 mm\"), not a wingspan. Wikidata lists no P2050 statement."
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The two averages come from birds of a single subspecies.",
+   "key_sha256": "834ecd754ea1e7735af23fa1e12cd99ad5b01e72ded000e3e48cd269d7c8505a",
+   "note": "The sentence ties \"from the nominate subspecies\" only to the 10 males (\"10 males from […]\"). It does not clearly say the 8 females were of the same subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, which may be its main prey. Frogs have been recorded as prey too.",
+   "key_sha256": "b41be4a52df18a0e313460f497ecdd7f45b37a65995ec23e61eb851c3a8c36db",
+   "note": "\"Various rodents may […]\" carries \"may be its main prey\", and \"Frogs are also […]\" carries the second sentence. The rat picture is marked as a stand-in, so \"stands for\" is fair.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p2/s10",
+    "wp:Behaviour/p2/s10",
+    "wp:Behaviour/p2/s12"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled for one sentence of Wikipedia’s, which lists the lands where the owl is found. Mexico, Brazil and Argentina are filled whole; the first line below names only a part of each. Trinidad and Tobago, which that sentence lists too, is left plain: under Conservation the page says that the race of Trinidad has died out.",
+   "key_sha256": "8c7e0a64a8e6adb5aec127cccf3904018733c60f0a1bfd27fdb976014e75f963",
+   "note": "The fills match the map, and \"southern Mexico … north-western Argentina … southern Brazil\" does name only parts of those three lands. But the grounds do not show that the Trinidad line stands under a part called Conservation. They also say only that the Trinidad race (P. p. trinitatis) is \"likely\" extinct, which says nothing of Tobago, yet the whole of Trinidad and Tobago is left plain.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ef5047833558a4ccdd4a101ae8b4af732ea895f3137850e6f2536b52d518b05a",
+   "note": "\"The spectacled owl […]\" names the land as where the bird is found, with no hedge, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9feb3d4b025d7ba9cc90c976af299290b5294a3abedc8a8281713bb9c4872c04",
+   "note": "\"found in … Central America (Belize […])\" names each of these lands as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colombia”, “Venezuela”, “Suriname”, “French Guiana”, “Guyana”, “Paraguay”, “Ecuador”, “Peru”, “Bolivia”, “Brazil” and “Argentina” are filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ff7d835bacd44543d5a17d087d6d7350ebb19079c2781d23f1580828181247bf",
+   "note": "\"found in … South America (Colombia […])\" names each of these lands as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ef8d50af0c83ccf5777a04ba03a47509eb2530695ed9bbaf026ffa0b9989992c",
+   "note": "\"classified as Least […]\" states the same status as Wikidata and gives no year, so no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One way Wikipedia writes the sound",
+   "key_sha256": "3a56deb5952d3a5b108d2b58560a40d4ef2b2c2b3c6ee9fe15c37d76f0dd3b46",
+   "note": "\"PUP-pup-pup […]\" is one of the three spellings the sentence gives for the sound, so \"one way\" is right.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The knocking owl",
+   "key_sha256": "bb0cd2c5b68420aad3f06e605ed32cd4525b7af767deba4641203a233a38bdc6",
+   "note": "\"known locally as […]'\" in Brazil, together with \"guttural knocking or […]\", carries the title over this part about the call.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "98dd9b30ec36edc22ba401862c7251681748f1b3818a33a1c2afc48117427bd1",
+   "note": "What stands under it is length (41–52.3 cm), mass, colours, eyes, beak and juvenile and immature plumage, all of size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "That high it is in cloud forest; generally it goes with lowland forest.",
+   "key_sha256": "d6b3ad7fd7f96234e9c23e6bcdded84a47f1da011a6ab339fe910dcd90bd2849",
+   "note": "\"may inhabit subtropical […]\". The \"may\" is kept in the figure's name above, \"How high it may live\", so the line adds nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its prey can outweigh the owl itself.",
+   "key_sha256": "600a5e763fffd11c44ab10de613d9af7a7f2b0bb57ec751956b84d1b0eda8cdd",
+   "note": "The sentence says \"Prey species can […]\", which the line restates with the same hedge \"can\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female does the sitting, all of it or nearly all.",
+   "key_sha256": "efe33906f8c7bad549734a912e8016e5e926e51ca35174260791c97e5f6fa46d",
+   "note": "The sentence says the eggs \"are incubated entirely […]\", which matches \"all of it or nearly all\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The line only introduces what the card prints, \"nest: cavity\", and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mexico, Brazil and Argentina are filled whole, though another sentence of the article puts the ends of the range in southern Mexico, in southern Brazil and in north-western Argentina.",
+   "key_sha256": "92f7a9627bb0569e837b2faa0e9e62110cc7eedf73f320f6b5dbf4fc636bca59",
+   "note": "The map lists Mexico, Brazil and Argentina under Lives in full. The sentence 'from southern Mexico […]' sets the ends of the range in parts of each, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled for one sentence of Wikipedia’s, which lists the lands where the owl is found. Mexico, Brazil and Argentina are filled whole; the first line below names only a part of each. Trinidad and Tobago, which that sentence lists too, is left plain: a line of this page says that a whole race, the one on Trinidad, has died out.",
+   "key_sha256": "bfdea9b4511c0296098d47339efc52d5d0a0664b78ba0636064f381ea6be8205",
+   "note": "Mexico, Brazil and Argentina are filled whole, the page line says 'southern Mexico … north-western Argentina … southern Brazil', and Trinidad and Tobago is missing from the map's Lives list, so those parts hold (where the 'first line below' stands cannot be checked). But the colon offers the race's extinction ('likely source of […]') as the reason Trinidad and Tobago is left plain, while both sentences still name it as a place where the owl is found or breeds ('found in … Trinidad and Tobago'; 'from southern Mexico […]'). The grounds do not carry that reading.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Mexico, Brazil and Argentina are filled whole, though another sentence of the article puts the ends of the range in southern Mexico, in southern Brazil and in north-western Argentina.",
+   "key_sha256": "3c0f294b78a0cb612a69a115f9d32643e5fd6b38d9e6ac4b7cd07dec060b2184",
+   "note": "The map legend fills Mexico, Brazil and Argentina for 'is found in Mexico… Brazil, Argentina'. The other sentence does say 'from southern Mexico… south to southern […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which lists the lands where the owl is found. Mexico, Brazil and Argentina are filled whole; the line below on its range names only a part of each. Trinidad and Tobago is in that sentence’s list too, and is not filled. A line of this page says that a whole race, the one on Trinidad, has died out.",
+   "key_sha256": "46a37847b04297f71c65d2e93a099e481b70e042e721659e87f054ff4bf606d0",
+   "note": "The map rests on the 'is found in' sentence, and its Lives list leaves out Trinidad and Tobago although that sentence names it. The range line names 'southern Mexico… north-western Argentina… southern Brazil'. The page line on Trinidad does say the race 'has died out', as the source's 'extinction for an […]' says, and keeps 'likely' for the reason.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Costa Rica”, “El Salvador”, “Guatemala”, “Honduras”, “Nicaragua” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b0d525ec201a39701af72abbb9240687c3a92783dfef93475aef1ada928ac908",
+   "note": "'The spectacled owl […])' names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Argentina”, “Bolivia”, “Brazil”, “Colombia”, “Ecuador”, “French Guiana”, “Guyana”, “Paraguay”, “Peru”, “Suriname” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia, Venezuela, Suriname, French Guiana, Guyana, Paraguay, Ecuador, Peru, Bolivia, Brazil, Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "68588b18fc52ca537e864f036dcd3728088128443dd7618ec91fc2502d9a3e7e",
+   "note": "'is found in… South America (Colombia […])' names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pulsatrix perspicillata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, which may be its main prey. Frogs have been recorded as prey too.",
+   "key_sha256": "cadaa8f65c47382e3603953f26b821e3235ec1bb31c47465d32074277d9a6131",
+   "note": "\"Various rodents may […]\" carries \"may be its main prey\" with its hedge kept, and the rat is fairly called a stand-in for rodents. \"Frogs are also […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p2/s10",
+    "wp:Behaviour/p2/s10",
+    "wp:Behaviour/p2/s12"
+   ]
+  }
+ ]
+}

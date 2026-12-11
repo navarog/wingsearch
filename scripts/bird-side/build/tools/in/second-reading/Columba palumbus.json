@@ -1,0 +1,84 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals with both hyphens (THE RING-DOVE OR WOOD-PIGEON.); second line in capitals and small capitals as type style (COLÚMBA PALÚMBUS, large C only), acute accents over both U present, comma, then Linnæus. in ordinary type with the æ ligature.",
+   "words": "THE RING-DOVE OR WOOD-PIGEON. Colúmba palúmbus, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Both long dashes stand close up to the words, as given.",
+   "words": "The Ring-Dove—so called from the white feathers on the neck of the adult—is also well-known in many parts of England as the Wood-Pigeon, and in the North as the Cushat or Queest."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "In London every park, and nearly every square, is now frequented by this species."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature; 65°–66° N. with degree signs and a short dash; the t of 'to' after 'wanders' is a slightly odd sort but reads as t.",
+   "words": "The Ring-Dove occasionally wanders to the Færoes, and is found in summer over the wooded districts of Europe up to lat. 65°–66° N.; but the northern birds migrate from the colder regions in winter, and join those which are resident in the central and southern districts as well as in Northern Africa."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The nearer islands of the Azores and Madeira seem to mark the western limit, while eastward the range cannot be traced with certainty beyond long. 60° E., a meridian which skirts the Ural Mountains and the Persian Gulf."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "In 'brood' the first o is broken on its right side and looks a little like a c; read as o.",
+   "words": "Breeding begins in March or early in April, while a second clutch of eggs is usually laid in June, and a third brood is often produced in October."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The nest, slightly built of twigs laid cross-wise, is placed in almost any kind of tree; frequently in thick ivy on cliffs and old walls, commonly in bushes or hedge-rows, and sometimes on former habitations of other birds or squirrels."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Raised decimal points in 1·6 and 1·2 in print and in the words.",
+   "words": "The eggs, usually 2, but exceptionally 3 in number, are oval and pure glossy white: measurements 1·6 by 1·2 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "They are laid at intervals of two or three days, and incubation lasts about seventeen; the male, as a rule, sitting in the day-time."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The young are blind and helpless till about the ninth day, and remain in the nest until able to fly; being fed at first with a curd-like secretion from the crops of their parents, and afterwards by regurgitated food."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "Grain of all sorts, peas, young clover, the leaves and bulbs of turnips, beech-nuts and berries, with seeds of a good many plants, form the chief articles of diet."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "A small tick stands close before the T of the first word 'The' (looks like a stray apostrophe or a damaged serif of the T); it is before the first word given and is not a letter.",
+   "words": "The Ring-Dove is strictly monogamous, and in summer is generally seen in pairs, but in cold weather it becomes gregarious."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The call is in italics; 'rōō' has a long mark over each of the two o's (the two bars nearly join), as in the words.",
+   "words": "Its note is the well-known coo rōō, coo coo."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The adult male has the head bluish-grey; sides and back of the neck glossed with violet and green, which is bounded on each side by a patch of white; mantle brownish-grey; wing-coverts grey, broadly edged with white, which forms a conspicuous bar; lower back slate-grey; tail-feathers nearly black, except at their bases; breast rich vinous-purple, belly paler, flanks and vent ash-grey."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 17 in.; wing 10 in."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Weight, from 17–26 ozs."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 17 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 10 in."
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree; the two English names are set in small capitals with larger initials (type style). One thing to know: the stress mark after 'canaden' is printed as a slanted prime-like stroke (′), and the words give it as a straight apostrophe ('). It is present at the same place, so it is not counted as left out or added. The apostrophe in BONAPARTE’S is a curly one in the print, as in the words.",
+   "words": "W. canaden'sis. (Lat., of Canada. Fig. 199.) Canadian Fly-catching Warbler. Bonaparte’s Sylvan Flycatcher."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points stand on the line (full stops), the range marks are en dashes; '7.75–' ends a line and '8.25' begins the next.",
+   "words": "Length 5.25–5.50; extent 7.75–8.25; wing 2.50; tail 2.25."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Print reads 'Central and S  Am.' with no point visible after the S (a gap wide enough for one is there); the words also have 'S Am.' without a point, so they agree with what is printed. 'Allegha-nies' and 'fledg-lings' are divided at line ends.",
+   "words": "Eastern N. Am.; an abundant and beautiful woodland species; migratory; breeding in the Alleghanies from as far S. at least as the mountains of western N. Carolina, where I have found fledglings, and at lower elevations from the Middle States occasionally, from New England regularly, northward to the limit of trees; in winter S. to Central and S Am."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Print reads 'eggs 3–5  0.75 × 0.55' with a wide gap and no visible mark between '3–5' and '0.75'; the words likewise have no mark there. The multiplication sign and the decimal full stops agree.",
+   "words": "Nest on the ground or very close to it in the grass or weeds of wet woods; eggs 3–5 0.75 × 0.55, white, dotted and blotched with reddish-brown and other shades, as usual."
+  }
+ }
+}

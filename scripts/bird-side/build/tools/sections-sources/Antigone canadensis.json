@@ -1,0 +1,40 @@
+{
+ "bird": "Antigone canadensis",
+ "files": {
+  "sections/wikipedia/Sandhill_crane.html": {
+   "url": "https://en.wikipedia.org/wiki/Sandhill_crane",
+   "fetched": "2026-12-07T20:34:43Z",
+   "bytes": 391563,
+   "sha256": "834f965a5ed7777c6b16f9a7ea59e8ce6f5752e0f2a4cd3b5769b0e2695ab0c2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q503804.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q503804.json",
+   "fetched": "2026-12-05T03:13:20Z",
+   "bytes": 106728,
+   "sha256": "30b84b1ebf003312c2af63e675f764da4b58e100fdfa44fdf0ac39a2357a2c9f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q503804.html": {
+   "url": "https://www.wikidata.org/wiki/Q503804",
+   "fetched": "2026-12-07T20:34:53Z",
+   "bytes": 432246,
+   "sha256": "b5a641e4d95428829d213e1b728a2a75221ce3978fc30a073352243b533fdf4a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28114133.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28114133.json",
+   "fetched": "2026-12-05T02:46:33Z",
+   "bytes": 86559,
+   "sha256": "fbd08f6e640f6e840923c89ca29cee5f64003a73a760b7bdd05a786ef361dada",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28114133.html": {
+   "url": "https://www.wikidata.org/wiki/Q28114133",
+   "fetched": "2026-12-07T20:34:48Z",
+   "bytes": 340849,
+   "sha256": "f47757c513563e8b9ef9ffefffc5be51f5ea0c35145db984acbaf521443e82a8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

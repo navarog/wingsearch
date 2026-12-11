@@ -1,0 +1,26 @@
+{
+ "bird": "Heliomaster furcifer",
+ "files": {
+  "sections/wikipedia/Blue-tufted_starthroat.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-tufted_starthroat",
+   "fetched": "2026-12-07T15:08:18Z",
+   "bytes": 129461,
+   "sha256": "872085cdd87b7f0ef8069b617e5563f55bc08462914f06520fe0590feacf9ea0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q591388.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q591388.json",
+   "fetched": "2026-12-05T05:38:27Z",
+   "bytes": 115827,
+   "sha256": "664ad733191a9d7dee292f507a04c5c83f71c76709a3dd9e4e8ea38ccb86e61a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q591388.html": {
+   "url": "https://www.wikidata.org/wiki/Q591388",
+   "fetched": "2026-12-07T15:08:23Z",
+   "bytes": 421992,
+   "sha256": "ded398c71c3864ce16cbb403e8218cab2a3a11bee84f6d219aae169573685555",
+   "licence": "CC0 1.0"
+  }
+ }
+}

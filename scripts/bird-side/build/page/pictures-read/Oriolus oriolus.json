@@ -1,0 +1,25 @@
+{
+ "bird": "Oriolus oriolus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf301",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds on a leafy branch with long hanging clusters of small flowers. The nearer bird is pale with black wings, a dark tail and a dark streak between bill and eye; the one behind it is greyer, with fine streaks on its breast and a wing spread.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of two birds on a branch with toothed leaves and long hanging catkin-like clusters of small flowers; the nearer bird is pale with a black folded wing, a dark tail and a dark streak from bill to eye, and the bird behind is greyer with fine streaks on the breast and a wing raised and spread, so every statement can be seen. Only one wing of the nearer bird is in view, and it carries a small pale patch; behind the rear bird a second spread wing-like shape shows below the first. The line leaves out that the nearer bird perches upright gripping a stem with its back to the viewer and its head turned to the right, that the rear bird also faces right with a straight pointed bill, and that the page prints the title THE GOLDEN ORIOLE below the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf301",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 145, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the printed number 145 beside the running head ORIOLIDAE, and the figure fills the upper part of the page, above the title THE GOLDEN ORIOLE and the body text, so the page number and the place are right. I searched all four enlarged quarters and found no name, initials, monogram or title on the figure; the only fine marks near the foot of the stem and in the lower corners are hatching strokes, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures and were not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

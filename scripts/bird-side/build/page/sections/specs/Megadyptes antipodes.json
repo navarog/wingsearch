@@ -1,0 +1,877 @@
+{
+ "bird": "Megadyptes antipodes",
+ "slug": "yellow-eyed-penguin",
+ "name": "Yellow-Eyed Penguin",
+ "sources": {
+  "wikipedia": "Yellow-eyed_penguin",
+  "wikidata": "Q206654"
+ },
+ "why": [
+  "The lead is the yellow band round the eyes and the back of the head: the article says the bird is most easily told by it, and the 1888 book, which heads its account the Yellow-crowned Penguin, is at its best on it. The book’s account is thin (a description, the records of specimens, one egg): it gives the lead an old name and a quotation, the map two fills, Nesting the egg and Range its record of the first specimens.",
+  "Where the article gives numbers they are drawn: the weights of the two sexes on one ruler, the two kinds of fishing trip on another, the pairs of Enderby Island as figures. The fall of the northern population stands in a line, because the article writes its second count without a unit. Nesting has no figure of a clutch: no source in hand gives one, and a note in the sources says so. The page has no picture: the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The yellow band",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Pale yellow feathers ring its eyes and run on round the back of the head: the mark this penguin is most easily known by. Its eye is yellow too.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1888 book calls it the Yellow-crowned Penguin. One male it describes, from Campbell Island, has a clear band of pale yellow that runs on, narrower, through the eyes to the corners of the mouth.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "range1",
+      "from": "forming a sort of coronal hood",
+      "to": "silky texture."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird has a greyer head and no yellow band round its eyes.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "62–79",
+        "unit": "cm",
+        "as": "62–79 centimetres",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1888 book, total length of an adult male:",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3–8.5",
+        "unit": "kg",
+        "as": "3–8.5 kilograms",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "5.53",
+         "unit": "kg",
+         "as": "around 5.53 kg",
+         "on": [
+          "wp:Description/p2/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "5.13",
+         "unit": "kg",
+         "as": "5.13 kg",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "On average a male weighs a little more than a female."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, on its back and tail, it is slate blue-black. Below it is white: chest, belly, thighs and the undersides of the flippers.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Of the penguins alive today that breed on New Zealand’s mainland, it is the largest. Among all living penguins it comes fourth or fifth by weight.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For its nest it likes forest or scrub best, where plants give thick cover.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Penguins can be seen landing four to six together, or more. Then each takes a track to its own nest site, up to a kilometre inland.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How much of its food is fish",
+       "stat": {
+        "id": "fishshare",
+        "fig": "90",
+        "unit": "%",
+        "as": "Around 90%",
+        "on": [
+         "wp:Feeding/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of that fish is of kinds living close to the seafloor: opalfish, red cod, blue cod and silversides among them.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also takes New Zealand blueback sprat and arrow squid, and eats some crustaceans, krill among them.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "diet1",
+      "say": "In the 1980s, studies found red cod to be a key part of its diet. Red cod have become fewer since, and the penguins now eat blue cod instead, which nourishes them less well.",
+      "on": [
+       "wp:Threats/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days the chicks are guarded full-time, after hatching",
+       "stat": {
+        "id": "guard",
+        "fig": "40–50",
+        "unit": "days",
+        "as": "40–50 days",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A chick’s weight when it fledges",
+       "stat": {
+        "id": "fledge-w",
+        "fig": "5–6",
+        "unit": "kg",
+        "as": "generally between 5 and 6 kg",
+        "on": [
+         "wp:Breeding/p6/s7"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Length of an egg, in an 1888 book",
+       "stat": {
+        "id": "egg-len",
+        "word": "size6",
+        "from": "2·85 inches",
+        "to": "2·85 inches"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "alone1",
+      "say": "No penguin is thought to be less of a colony bird. Other penguins nest in big crowds; this one tends to nest as a single pair or in a loose group.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Adults work plants into the nest: leaves, grasses and twigs, for example. They often go back each year to the nesting area they used before.",
+      "on": [
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents take turns on the eggs, from September to November, and each may stay on the nest for several days at a time.",
+      "on": [
+       "wp:Breeding/p6/s2",
+       "wp:Breeding/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "eggbook",
+      "say": "An 1888 book describes an egg as creamy-white, with a roughish surface and a thin chalky covering.",
+      "on": [
+       "size6",
+       "egg2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "dive1",
+      "say": "It hunts almost only at the bottom of the sea, searching the seafloor for prey. Up to 90% of its dives go down to the bottom.",
+      "on": [
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How deep it can swim",
+       "stat": {
+        "id": "deep",
+        "fig": "240",
+        "unit": "m",
+        "as": "up to 240 meters",
+        "on": [
+         "wp:Feeding/p2/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A day trip, from the colony",
+        "stat": {
+         "id": "trip-day",
+         "fig": "25",
+         "unit": "km",
+         "as": "up to 25 km",
+         "on": [
+          "wp:Feeding/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "An evening trip, seldom farther than",
+        "other": true,
+        "stat": {
+         "id": "trip-eve",
+         "fig": "7",
+         "unit": "km",
+         "as": "7 km",
+         "on": [
+          "wp:Feeding/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Breeding penguins usually make trips of these two kinds: a day trip from dawn to evening, or a shorter trip in the evening."
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is mostly silent. At its nest and at breeding sites it gives a shrill call, like a bray.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-region-south-island",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "Oamaru on the east coast of the South Island",
+       "to": "Oamaru on the east coast of the South Island",
+       "also": [
+        "range3"
+       ]
+      }
+     },
+     {
+      "area": "NZ-X05",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "from Campbell Island",
+       "to": "from Campbell Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "rec1",
+       "from": "obtained at Cape Campbell",
+       "to": "obtained at Cape Campbell"
+      },
+      "why": "a cape, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "rec1",
+       "from": "an example from Akaroa",
+       "to": "captured near Dunedin"
+      },
+      "why": "Akaroa and Dunedin are no areas of the map’s set, and Canterbury stands here only in a museum’s name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "further south",
+       "to": "further south"
+      },
+      "why": "a direction, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole, though the 1888 book names only its east coast. “About this map” lists the places the book names that are not drawn. Canterbury and Otago stand in the book only in the names of museums.",
+    "on": [
+     "voice1",
+     "rec1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZ-OTA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s3",
+      "from": "North Otago, Otago Peninsula"
+     }
+    },
+    {
+     "area": "NZ-X06",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p3/s1",
+      "from": "Auckland Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1888: the Campbell Islands, and the South Island, whole, though the first line below has the bird breed along its eastern and south-eastern coasts. Otago and the Auckland Islands are marked “Breeds” for sentences of Wikipedia’s; the Campbell Islands, where it breeds too, keep the book’s “Lives”. Stewart Island, Codfish Island and Enderby Island have no fill of their own. Only these parts of New Zealand are filled: the North Island and the Chatham Islands, named below for extinct kinds, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "enderby"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but New Zealand. It breeds along the South Island’s eastern and south-eastern coasts, on Stewart Island, and on the Campbell Islands and Auckland Islands.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1888 book looks back to a time when a single specimen was known “in the Colony”, its word for the New Zealand of its day: a young bird got at Oamaru on the South Island’s east coast. Many were taken later, all of them further south.",
+      "on": [
+       "voice1",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Study of its genes showed that it spread to mainland New Zealand only within the past 200 years, out of the subantarctic. It replaced the Waitaha penguin, an extinct kind that had lived on Codfish Island, Stewart Island, the South Island and the North Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Megadyptes_antipodes_waitaha/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Richdale’s penguin, an extinct dwarf subspecies, lived on the Chatham Islands. Today’s birds do not breed there.",
+      "on": [
+       "wp:Megadyptes_antipodes_richdalei/p1/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs breeding on Enderby Island in a year, on average (2012–2017)",
+       "stat": {
+        "id": "enderby",
+        "fig": "577",
+        "unit": "pairs",
+        "as": "577 breeding pairs",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Their share of all the breeding pairs",
+       "stat": {
+        "id": "enderby-share",
+        "fig": "37–49",
+        "unit": "%",
+        "as": "37-49%",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s7"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "it came onto the Red List in 1988, as threatened; in 2000 its status there became endangered. In 2010 the United States protected it under the Endangered Species Act.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3",
+       "wp:Mitigations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rare1",
+      "say": "It is held to be among the world’s rarest penguins.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1",
+      "say": "The Department of Conservation’s counts: 739 pairs bred in the northern population in 2008, and only 143 in 2025. That is 80 percent fewer.",
+      "on": [
+       "wp:Northern_population/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A risk assessment of November 2025 named its biggest dangers: fishing, disease, predators, malnutrition, and other injuries or causes that could not be identified.",
+      "on": [
+       "wp:Threats/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Gillnets are named as a particular threat. A ban on set nets round the Otago Peninsula, made to protect this penguin, became permanent in July 2026.",
+      "on": [
+       "wp:Threats/p3/s4",
+       "wp:Set_net_fishing_ban/p1/s1",
+       "wp:Set_net_fishing_ban/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Disease is a key threat too. In 2004 a disease not described before killed 60% of the chicks in North Otago and on the Otago Peninsula.",
+      "on": [
+       "wp:Threats/p5/s1",
+       "wp:Threats/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "These penguins were found to go for jellyfish. Cameras then showed what they were really after: the young fish and fish larvae that keep close to jellyfish.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "You will not find it in a zoo: it will not breed in captivity.",
+      "on": [
+       "wp:Tourism/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is heaviest just before its moult. While it moults it may lose 3 to 4 kg.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also known as the hoiho.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is the only living species of its genus, Megadyptes. The name is made of two Ancient Greek words that mean “large” and “diver”.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was first described in 1841, by Honoré Jacquinot and Jacques Bernard Hombron.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The scientific name an 1888 book gives it is Eudyptes antipodum.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1888 book’s adult male has a dull brownish-orange bill and dark brown legs and feet; the female, it says, is as large, with all her plumage less conspicuous.",
+   "on": [
+    "size1",
+    "fem1"
+   ],
+   "why": "the page passed 60 statements; the article’s colours stand under Size and look, and the book’s female “as large as the male” sits beside the article’s lighter females without adding much"
+  },
+  {
+   "say": "In a young bird an 1888 book finds no band, but a tinge of yellow on the top of the head.",
+   "on": [
+    "young1"
+   ],
+   "why": "the article’s line on the young bird says the band is missing; cut for length"
+  },
+  {
+   "say": "Forehead, crown and the face at its sides are slate grey with flecks of golden yellow.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the lead already tells the head’s yellow; cut for length"
+  },
+  {
+   "say": "In data of 1991 to 2002, 63% kept their mate from one breeding season to the next; most changes came when a partner died.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "a good figure, cut only because the page passed 60 statements; it belongs under Nesting or Behaviour if one is taken out"
+  },
+  {
+   "say": "They begin to pair and breed at around two years old.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Nests tend to lie out of sight of one another, though usually within hearing.",
+   "on": [
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "cut for length; the line on nesting alone says the main thing"
+  },
+  {
+   "say": "For six weeks one parent guards the chicks by day while the other feeds at sea and comes back at least daily; after that both go to sea. The young usually fledge by the middle of February and need no parent after that.",
+   "on": [
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p6/s4",
+    "wp:Breeding/p6/s5",
+    "wp:Breeding/p6/s6"
+   ],
+   "why": "Nesting has its four tiles; the days of guarding and the fledging weight are shown as figures"
+  },
+  {
+   "say": "Nest sites are chosen from June on, and breeding begins in late August.",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "the months on the eggs are told; cut for length"
+  },
+  {
+   "say": "Breeding sites are visited all year, and adults may go on defending their nest areas when the season is over.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "Habitat keeps two lines; cut for length"
+  },
+  {
+   "say": "Males generally live longer than females: at 10 to 12 years of age there are two males to one female. Some birds reach 25 years.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "weighed as a fun fact; the moult’s loss of weight is the one a child would repeat, and three is the most a page holds"
+  },
+  {
+   "say": "Where it ate around 24 kinds of prey in the 1990s, it now eats two.",
+   "on": [
+    "wp:Threats/p4/s2"
+   ],
+   "why": "the sentence does not say which two, and it sits oddly beside the article’s own list of prey; the change from red cod to blue cod is told under Food"
+  },
+  {
+   "say": "A wide stretch of ocean lies between the northern and the southern population, and little breeding goes on between them.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s6"
+   ],
+   "why": "Range has its four tiles; the first line names the places of both populations"
+  },
+  {
+   "say": "About a third of all the birds live on the mainland; most breed in the subantarctic.",
+   "on": [
+    "wp:Northern_population/p1/s1",
+    "wp:Southern_population/p1/s1"
+   ],
+   "why": "the figures of Enderby Island say as much with numbers"
+  },
+  {
+   "say": "Stewart Island’s pairs: an estimated 154 in the 2008/2009 season, 44 by 2022.",
+   "on": [
+    "wp:Northern_population/p2/s2"
+   ],
+   "why": "the fall of the whole northern population is told; a second pair of counts would crowd the part"
+  },
+  {
+   "say": "In 2023 the Dunedin Wildlife Hospital reared 214 chicks by hand; it was reckoned that 50 to 70% would otherwise have died.",
+   "on": [
+    "wp:Mitigations/p2/s1",
+    "wp:Mitigations/p2/s2",
+    "wp:Mitigations/p2/s3"
+   ],
+   "why": "a hopeful fact, cut only because the page passed 60 statements; the first to put back under Conservation"
+  },
+  {
+   "say": "In 2023 a newly found virus was named as what probably caused an illness that killed about a quarter of the mainland’s chicks in late 2021.",
+   "on": [
+    "wp:Threats/p6/s1"
+   ],
+   "why": "Conservation tells one disease with its figure; a second would crowd the part"
+  },
+  {
+   "say": "When people stand on the beach near a landing place, the birds tend not to land; about a fifth of their crossings between land and sea are given up when a person is there.",
+   "on": [
+    "wp:Impact_of_human_presence/p1/s2",
+    "wp:Impact_of_human_presence/p1/s3"
+   ],
+   "why": "Conservation has its four tiles; worth a line if one is freed"
+  },
+  {
+   "say": "Visitors to the Otago Peninsula’s colonies may watch the penguins out of tunnels, trenches or hides.",
+   "on": [
+    "wp:lead/p3/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "DNA evidence suggests its line parted from the forebears of the Eudyptes penguins about 15 million years ago.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "Its names keeps to the names and the nearest relatives; cut for length"
+  },
+  {
+   "say": "It was once thought a close relative of the little penguin. Molecular research has shown that the Eudyptes penguins are closer kin.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "hard words for a child of ten, and the page ran long; its old place among the Eudyptes penguins shows in the 1888 book’s name, which Its names gives"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Yellow-eyed penguin”, the revision of 1 December 2026: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q206654, as it stood on 27 November 2026: its “litter size” is 1.5, which is no whole number and is not shown as a count. Buller, 1888, vol. 2, the passages proved for this page (an unnumbered page and p. 295): they describe one egg and give no number of eggs in a nest."
+  }
+ ],
+ "doubts": [
+  "The book’s bird: Buller heads his account “Eudyptes antipodum” and “Yellow-crowned Penguin”. It is the card’s bird under an older genus and an older English name, not a wider or a narrower species; the page tells his words as the book’s, with its year.",
+  "The size: the article gives a standing height (62 to 79 cm), the book a total length of an adult male (32 inches, 81.3 cm). They are two measures, not two answers to one question: the article’s stands on the face, the book’s in a small line under it, named for what it is.",
+  "The two sexes: the book says the female is as large as the male; the article has males a little heavier on average (5.53 kg against 5.13 kg). The article’s figures are drawn; the book’s line is among the candidates.",
+  "The weight: Wikidata has 8.5 kg for a male and 7.5 kg for a female, each marked as an adult weight, from a paper on avian body sizes. They sit at the top of the article’s span of 3 to 8.5 kg and far above its averages; the item does not say what kind of figure they are. Not shown. Its 133.1 g is a birth weight; not shown.",
+  "The clutch: no source in hand gives one. The article has no number of eggs; Wikidata’s “litter size” of 1.5 has a fraction and may not be shown as a count; the proved passages of the book describe one egg. The book’s p. 295 goes on, below those passages, with a correspondent’s notes on nests; they are not among the proved passages, so nothing is taken from them (a request is written). The card’s egg limit is the game’s and is not shown.",
+  "The egg’s breadth: the print of the book looks misprinted there and the breadth is not among the passages; the page says the length and the colour only.",
+  "How deep it dives: the article gives 240 m as the deepest it can swim. The game card’s own fact line says 120 m; a page shows only the card’s nest, so the two do not meet on the page.",
+  "The chicks’ guard: one sentence of the article has an adult with the chicks full-time through their first 40 to 50 days, another has one parent guarding by day in their first six weeks. The figure shows the first; the second is among the candidates.",
+  "The counts: the northern population’s 739 and 143 pairs (2008 and 2025) are the Department of Conservation’s, as the article reports them; Enderby Island’s 577 pairs are a yearly average of 2012 to 2017 and, by the same sentence, 37 to 49% of all breeding pairs. Another sentence has about a third of all birds on the mainland. The page shows the first two sets and says whose and when.",
+  "One sentence of the article on the northern population’s outlook is garbled in the pinned revision (its subject and verb do not fit); nothing rests on it.",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2021.3. The article says endangered too, and gives the list’s years (1988 as threatened, 2000 as endangered) and a protection under a law of the United States in 2010; all three sentences stand under the status as the article’s, in one line.",
+  "The name hoiho: the article’s sentences give it as another name and do not say from which language; the line says no more than that.",
+  "Two things the article has only in a list and not in a sentence, so that no line can cite them: the bird on a banknote, and its wins in a yearly poll of birds.",
+  "The lead: the yellow band is taken as what the bird is known for, since both sources are at their best on it. Its rarity and its solitary nesting stand under Conservation and Nesting.",
+  "The map, the book’s fills: the South Island (“Lives”) for the book’s young specimen from Oamaru on that island’s east coast, with its word that many were taken later further south; the Campbell Islands (“Lives”) for a male in the author’s collection. By the rule of names the island is filled whole, west coast and all, though both sources place the bird on its east and south-east; the two lines under the map say so. The book’s other places (Cape Campbell, Akaroa, Dunedin) are no areas of the set; Canterbury and Otago stand in the book only as museums’ names and are not filled for it.",
+  "The map, the article’s places: Otago is marked “Breeds” (clause “part”) for the sentence that lists North Otago and the Otago Peninsula among the breeding areas, and the Auckland Islands “Breeds” (clause “named”). The Campbell Islands keep the book’s “Lives”: a sentence may not paint over the whole of a book’s fill, though the article says the bird breeds there. For the same reason the South Island is “Lives” and not “Breeds”. New Zealand, which the article also names alone, is filled in these parts only.",
+  "The map, not drawn: the North Island and the Chatham Islands (the article names them for two extinct subspecies, and says today’s birds do not breed on the Chathams); Stewart Island, Codfish Island and Enderby Island (no areas of their own: Stewart Island is drawn with the South Island, as a part of Southland in the map’s set, and Enderby Island lies in the Auckland Islands); Banks Peninsula and the Catlins (no areas; their states, Canterbury and Southland, are not named in any sentence, and lie inside the filled South Island).",
+  "The food pictures: none. The build holds no picture of a fish, its main food, and no other picture may stand for it; a lone shrimp for the few crustaceans would mislead. The food is told in lines and one figure.",
+  "Length: 59 statements and about 1,200 words on the face, above the guide’s aim: the map’s legend with its two lines takes about 190 of them and the status with its fixed lines about 80. The cuts made for length are among the candidates, with the two that should come back first if room is found (the hospital’s hand-reared chicks, the share of pairs that stay together).",
+  "Changed after the page was read whole by a second reader of the batch: “the Colony” of the 1888 book is New Zealand, a colony when the book was printed; the passage itself does not say so, the book’s title and year do. The line had passed the word on as “the colony”, which on a penguin’s page reads as a colony of birds. It now keeps the book’s two words in quotation marks and says what they stand for."
+ ],
+ "status_read": []
+}

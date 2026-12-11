@@ -1,0 +1,1199 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Clanga clanga",
+   "fact": "wet1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most other booted eagles, the eagles of its own group, favour drier places than this one does. It likes best the land along rivers, and ponds, lakes, bogs and other waters with woods around them.",
+   "key_sha256": "b296447e000a924b26d518174e8d8ed966490b84465d373d00165aebba95f263",
+   "note": "The ground says it favours \"wetter habitats than […]\". The line says the same thing from the other side.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "wet2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has an older name for this bird: the Large Spotted Eagle, Aquila maculata. It calls the bird common throughout India and Northern Burma, in “damp tracts near water”.",
+   "key_sha256": "bb13aa2b2396b1b44d22bdd96b521d467f1945e5fc4cd8bacaf424d52c40f53a",
+   "note": "The grounds give Blanford 1895, \"1205. Aquila maculata. The Large Spotted Eagle\", and \"Common throughout India and Northern Burma in damp tracts near water\". The line leaves out Ceylon and Tenasserim, which is allowed.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "wet3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly on land that rivers flood, above all where the water rises high.",
+   "key_sha256": "9f35e327fb31f9016731d348b1386675ec3991e9a1fbfbf74a111f3baad11d6d",
+   "note": "\"breed primarily on […]\": \"mainly\" keeps the hedge and \"above all\" renders \"especially\".",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 59–74 cm",
+   "key_sha256": "353d509d6ea198f256f36ca6c2b5a726acdf484dde3a662764137be2fd6b815b",
+   "note": "\"total length ... can vary from […]\": the number, unit and name match.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wingspan, as reported: 155–177 cm",
+   "key_sha256": "59d3609b5eacd01a96cfcdf3d6bb9266eb46dbe6672d07017c62bc16beb98887",
+   "note": "\"males have been […]\" in wingspan; the line keeps \"as reported\".",
+   "rests_on": [
+    "wp:Size/p1/s6"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wingspan: 167–185 cm",
+   "key_sha256": "e34b4eb693e21da964ee4313efea173eaa37e4e10b8112a6f07b32926b906a55",
+   "note": "\"females can measure […]\" in wingspan; the span and unit match, and the female clause carries no further hedge.",
+   "rests_on": [
+    "wp:Size/p1/s6"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, as reported: 1,537–2,000 g",
+   "key_sha256": "2626ed80cedf9b442582c3cc1056505842d67f1d0c00cb8fa400ad4bea2c582e",
+   "note": "\"Body mass for […]\"; the line keeps \"as reported\".",
+   "rests_on": [
+    "wp:Size/p1/s7"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 1,820–3,250 g",
+   "key_sha256": "dc1f38b3a0428fc273e216c1e4173d694f6882791b0d2c7c7d83167665301cf7",
+   "note": "\"while females range […]\": the figure and unit match.",
+   "rests_on": [
+    "wp:Size/p1/s7"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are generally an even dark to blackish brown, with a yellow beak. Young birds are generally black-brown as well, but they carry drop-shaped spots, whitish to yellowish.",
+   "key_sha256": "6c433f928a5eb3aceba238a8d871bbfe516503869d66dbbfcd1472431586d325",
+   "note": "The grounds say adults are \"generally a […]\" and \"black-brown with […]\". They say the juvenile is \"generally uniformly […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s10"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers of male and female look much alike, but she is the bigger bird: she can weigh up to twice as much as he does.",
+   "key_sha256": "466c95c91a3e2701bf1936c423f9b6ce2a16a16c3af9cdf586942ee96f86fe05",
+   "note": "\"plumage is similar […]\", the dimorphism is \"in favor of […]\". The line keeps \"can ... up to\".",
+   "rests_on": [
+    "wp:Size/p1/s2",
+    "wp:Size/p1/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "alt-usual",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high its home reaches: usually 300 m",
+   "key_sha256": "efb925e860288a48f960c4846b82f47e59290caa5fad511b0d16b7294a29c125",
+   "note": "The source says \"typically found from […]\", a span from sea level up. \"Usually 300 m\" drops the span and can be read as the usual height itself rather than the upper limit.",
+   "rests_on": [
+    "wp:Habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "alt-iran",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded in northern Iran: up to 4,000 m",
+   "key_sha256": "525a5e136c648ac6047f72755ce615e35bf1867d8f179c81c3ebbf1602e4e80f",
+   "note": "Matches \"recorded at elevations […]\", with the hedge \"up to\" kept.",
+   "rests_on": [
+    "wp:Habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "alt-ladakh",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One on migration, in Ladakh: 4,370 m",
+   "key_sha256": "245b71452a6e75751928580d7070b5a12c09cbdf889efff4905436631967b3f6",
+   "note": "Matches \"One greater spotted […]\".",
+   "rests_on": [
+    "wp:Habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter too it is usually found in wetter country than most other eagles: marshes, lake shores, mangrove forests and the wooded mouths of rivers.",
+   "key_sha256": "7e34980b32c12609cca9ee49267c3c3f549282eaca053a2ca131d581433342e4",
+   "note": "Follows \"In winter, much […]\". Leaving out jheels is not a fault.",
+   "rests_on": [
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "eats1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food tends to be mostly small mammals. It also takes birds, and sometimes amphibians and reptiles, mainly snakes of small to middle size; now and then small fish and insects.",
+   "key_sha256": "bec9a2919c7228d3ef555cc74452c34866b0f276f63eba8f4383ec7b468e12c3",
+   "note": "Follows \"tends to be […]\", with the hedges kept.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s2",
+    "wp:Dietary_biology/p1/s3",
+    "wp:Dietary_biology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "eats2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it a sluggish bird that in India lives chiefly on frogs, but occasionally preys on small mammals, lizards and the like.",
+   "key_sha256": "7da3d8aeb88c1e5fd093e4f2f01c2c46954fe6957f5c98a6e874bec1e737143e",
+   "note": "Matches Blanford's Fauna of British India, Birds vol. III, 1895: \"A sluggish bird, living chiefly on frogs in India, but occasionally preying on small mammals, lizards, &c.\"",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "eats3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts mainly in flight: to and fro over fairly open ground, a little as a harrier does, or soaring high and then dropping or diving steeply once it has seen its prey.",
+   "key_sha256": "0c35cee37f3a99ac225d0dab1182c392d66c12c0c7713a4b7622bbf21d4e0539",
+   "note": "Follows \"hunt mainly on […]\".",
+   "rests_on": [
+    "wp:Dietary_biology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "85505b2f73ad4194c05972da9cae3bd30e229b45d377e6377c3bd6f58de0d7d8",
+   "note": "Matches \"laying a clutch […]\".",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, by most sources: 42–44 days",
+   "key_sha256": "16628b9c2f7b87301988d8178af0af403f9aa5990566e7e2f69dfdc93c244c5e",
+   "note": "Matches \"The incubation stage […]\", with the hedge \"by most sources\" kept.",
+   "rests_on": [
+    "wp:Development_of_young/p2/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days old at first flight: 60–67 days",
+   "key_sha256": "a323a32214017904110538f15a3be4d6223822a8c77593f5ff3bff1a9afbbbd1",
+   "note": "Matches \"Fledging occurs at […]\".",
+   "rests_on": [
+    "wp:Development_of_young/p6/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "nest-a",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a big heap of sticks. Its place is normally a tree: usually the main fork, a big side branch or the crown of a large broad-leaved tree just inside the forest.",
+   "key_sha256": "8c1443a86606d0db003d0453eb7dc6bd0074b5faecc85d0a3a8e8d2fabb317de",
+   "note": "Matches \"a large stick nest\" and \"normally located in […]\"; the hedges \"normally\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Nests/p1/s1",
+    "wp:Nests/p2/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "eggs-a",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are broad and greyish white, and often plain; sometimes a few spots or blotches of dark brown may show. Two is the usual number.",
+   "key_sha256": "598110ceed966f2fbd394280632c039ffa5582bf2e343de36362f662a4d96ff3",
+   "note": "Matches \"broad, grayish-white ovoids… often unmarked\", \"sometimes they may […]\"; leaving out \"glossless\" and the one-to-three range is only omission.",
+   "rests_on": [
+    "wp:Development_of_young/p1/s3",
+    "wp:Development_of_young/p1/s4",
+    "wp:Development_of_young/p1/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "eggs-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says that in Northern India it appears to lay a single greyish-white egg, thickly spotted and blotched with yellowish brown, and that elsewhere two to three eggs are said to be laid.",
+   "key_sha256": "fac495312f7b2969a37306e1e55492bfc624efc0eec35bcd12f189d7824741c5",
+   "note": "Blanford 1895 is named rightly; \"appears to lay a single greyish-white egg, profusely spotted and blotched with yellowish brown\" and \"Elsewhere two to three eggs are said to be laid\" are carried with their hedges. Leaving out \"as far south as the Tapti\" is only omission.",
+   "rests_on": [
+    "size3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is a practised pirate. It often robs other birds of prey: ospreys, black kites, marsh harriers, and other eagles too, even some of larger kinds than itself.",
+   "key_sha256": "1d66b8194362e3aae33c4e832af2df7d0433977d654c37a40bac32e39273f907",
+   "note": "Matches \"accomplished pirates during […]\" and \"often rob… black kites, ospreys […]\".",
+   "rests_on": [
+    "wp:Interspecific_predatory_relationships/p4/s2",
+    "wp:Interspecific_predatory_relationships/p4/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to strike in the air, just as its victim takes off with prey and is still finding its balance.",
+   "key_sha256": "62ffe2741d6b11031e63ef94028e08ad0ab37567d53752c971d39ee29fc255c1",
+   "note": "Matches \"tend to rob […]\".",
+   "rests_on": [
+    "wp:Interspecific_predatory_relationships/p4/s5"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is quite a noisy bird at breeding time, and often calls a great deal in winter too. Its commonest call is a whistle of one syllable: soft, yet piercing, high and urgent.",
+   "key_sha256": "2219570013070146bc455a56671316c85e37c7fc43dcf4fb78245e276e3b94f9",
+   "note": "Matches \"quite noisy when breeding\", \"often very vocal […]\" and \"most common call… a soft, one […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the chicks the oldest is far bigger than the rest, and often it attacks and kills them. A pair seldom brings up more than one young bird in a year.",
+   "key_sha256": "d2059351d751a6e7a6008c0ced22ca75667ff85e4cf17d6133ab370791a6fbf2",
+   "note": "Matches \"the oldest chick […]\" them, and \"Parents rarely raise […]\".",
+   "rests_on": [
+    "wp:lead/p5/s4",
+    "wp:lead/p5/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India and Myanmar are filled whole, though of Myanmar the book names only the north, as “Northern Burma”. Ceylon, today’s Sri Lanka, is left plain: the book says the bird is not found there. Tenasserim, the Palæarctic region and the river Tapti are not drawn.",
+   "key_sha256": "13d64ec03b1a24fbc0e5fa8ff79b96d004489088c413db9d94730245c731da32",
+   "note": "Matches the map as given and the book's \"Common throughout India and Northern Burma… not found in Ceylon, and rare in Tenasserim\"; the line itself says that only the north of Myanmar is named. Tenasserim, the Palæarctic region and the Tapti are listed as not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands form a wide band from Europe’s Baltic Sea east to the Pacific Ocean: 9 million square kilometres at the least. Even so the birds are spread extremely thinly.",
+   "key_sha256": "8bbe969358f9e33c49ec5b4114f9ebc2e570971b326e5d403cabdb81d6f0e2b5",
+   "note": "Matches \"at least 9 […]\" and \"extremely low densities\"; leaving out the Indian outposts is only omission.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearly all of these eagles migrate. For the winter they go mainly to the Middle East, parts of East Africa, the upper basin of the Mediterranean, South Asia and Southeast Asia.",
+   "key_sha256": "b7dd9aabd337d5b993f270779d55303395efa0e30019fb92ecdc1a3af060b522",
+   "note": "Matches \"almost entirely migratory\" and \"primarily to South […]\"; the hedge \"primarily\" is kept as \"mainly\".",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "pop-60s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "European Russia, 1960s estimate: about 1,000 pairs",
+   "key_sha256": "01539a0fc7226a5cde76aa5b3bf57d15bee09588d2bcb08346d063ccae24e26a",
+   "note": "The grounds say \"once estimated at […]\". The line keeps the estimate, the hedge, the figure and the decade.",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "pop-left",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "European Russia, remaining: fewer than: 700 pairs",
+   "key_sha256": "23b9b467832266d76b2c0872cc58ebd8baf8b69a843ba7af85a5508eca62c601",
+   "note": "The grounds say \"there are estimated […]\". The row name \"remaining\" drops the hedge \"estimated\" and reads as a count, unlike the 1960s row, which keeps \"estimate\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "pop-blr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belarus: up to 150–200 pairs",
+   "key_sha256": "6b83d764b9b849cfa29e9532435a6624492c5160b0f2cc4f6bea8c174b6abe4c",
+   "note": "The grounds say \"as many as […]\". \"Up to\" keeps that hedge and the span.",
+   "rests_on": [
+    "wp:Status_and_conservation/p5/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its numbers were long thought rather poorly known, yet a strong downward trend has been found. BirdLife’s more recent estimate for the whole world is no more than 3,800 to 13,200 grown birds.",
+   "key_sha256": "12d19e33874d9af2693d3ffe222481f8e463d264d99b5af2424523e0af130691",
+   "note": "The grounds say only \"considered rather poorly […]\". \"Long thought\" adds a length of time the grounds do not give. The rest (\"strong declining trend\", \"no more than […]\") is carried.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main threats are damage to the places it lives in, and their loss. It seems very sensitive to change there, above all to wetlands being drained and to more intensive farming.",
+   "key_sha256": "13831ba33858ebcbbd2ff9980a558c83a8c73c761b889f0ec31b70a6cd6ec6b8",
+   "note": "The grounds say \"primary threats are […]\" and \"appear to be […]\". Leaving out the floodplain point is allowed.",
+   "rests_on": [
+    "wp:Threats_and_conservation_efforts/p1/s1",
+    "wp:Threats_and_conservation_efforts/p1/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The farthest south that one of these eagles is known to have migrated is Zambia, in southern Africa: it had flown 9,270 km from a national park in Poland.",
+   "key_sha256": "479845422ad18ecfbeba084aefb9c115aacb60ae4e17274ec628d69825eb6320",
+   "note": "The grounds say \"southernmost migration record... traveled 9,270 km... from the Biebrza […]\". The line matches this.",
+   "rests_on": [
+    "wp:Migration/p7/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it calls again and again, the sound all together has been likened to a small hound.",
+   "key_sha256": "51bc675f0a0702dfe7ee473241800f6c7a8f6a75a2c4608ba86481dfd512b516",
+   "note": "The grounds say \"The cumulative effect […]'\". The line matches this.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s6"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to build its nest with fresh branches that still have their leaves or green needles on. That is unusual: most other birds of its family prefer sparse or leafless ones.",
+   "key_sha256": "be8062d56d8dc961629db09a32e10c5f7595e02a9e297bed8ac4c332a5ab48b5",
+   "note": "The grounds say \"Unusually... tend to build […]\" and \"most other acciptrids […]\". The second ground puts the bird in the family Accipitridae, which carries \"its family\".",
+   "rests_on": [
+    "wp:Nests/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A second name for it is the spotted eagle. Once it was placed in the genus Aquila; now it shares another, Clanga, with the two other spotted eagles.",
+   "key_sha256": "d20b63abe1f2560cea0d80832c76624667f21f0ccbf1e4d83e1c01ea1916499e",
+   "note": "The grounds say \"also called the […]\" and \"once classified... Aquila... reclassified to... Clanga, along with […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Clanga may come from an Ancient Greek word for “scream”, or from klangos, which Aristotle mentions as a Greek word meaning “a kind of eagle”.",
+   "key_sha256": "f1fa1b8306bc522c4e2a0756ff6d853c6d74277cbbe5ecab6d7afc65d1727df8",
+   "note": "The grounds say \"may derive from […]\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p3/s7"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its group, the Aquilinae, is commonly known as the “booted eagles”: the legs of all of them are covered with feathers. Of all living birds the lesser spotted eagle is its nearest relative.",
+   "key_sha256": "5ffad226592429235111be3a6a605855ef49574df1c6fc90a7041683ef1093d5",
+   "note": "Grounds: \"subfamily Aquilinae, commonly […]\" and \"closest living relative […]\". Calling the subfamily a \"group\" is only plainer wording.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy_and_etymology/p1/s2",
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights above the level of the sea. The article calls it a lowland bird.",
+   "key_sha256": "1ba0f206965f5ce365ff91af577244cb06fb1c149fc6c128841977b391029cc5",
+   "note": "All three figures are elevations (\"from sea level […]\", \"at 4,370 m\"). The article says \"characteristically a lowland bird\".",
+   "rests_on": [
+    "wp:Habitat/p4/s1",
+    "wp:Habitat/p4/s2",
+    "wp:Habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals” and a frog for “amphibians”.",
+   "key_sha256": "2d99decdd9060de9a2b90b72af870fef83379fcc5c37752915ff6bb3e3647cca",
+   "note": "The rat picture stands under \"small mammals\" and the frog under \"amphibians\", both judged \"stand-in\". The note says only that they stand for those words.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s2",
+    "wp:Dietary_biology/p3/s3",
+    "wp:Dietary_biology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not found in Ceylon”, and the map does not draw it: the book says the bird is missing there.",
+   "key_sha256": "d4f6eb87237ce492b515209ac9a7cd3085ed23247dc356fb87e704a129e4b535",
+   "note": "The book says \"not found in Ceylon\", so the bird is missing there and leaving it undrawn fits the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “rare in Tenasserim”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "622068d5119d17dd21a9af2305c818a8869765ff69378e18bee79c5280aafd15",
+   "note": "The book says \"rare in Tenasserim\", a region of Burma. The grounds do not give the map's set of areas, so I cannot check that no area bears that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Throughout the greater part of the Palæarctic region”, and the map does not draw it: a region of the animal world and no single land; no area of the map’s set has that name.",
+   "key_sha256": "ab36a6cd5fc34bdc447ca615158a88c9c071da55549bfd4c3350f6bd60d8a498",
+   "note": "\"Throughout the greater part of the Palæarctic region\" names a zoogeographic region, not a single land, so it is fairly said to match no area of the map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the Tapti”, and the map does not draw it: a limit (“as far south as”), and a river.",
+   "key_sha256": "b00907df1d7c5aa0a4d6310f952d052d1f80445a1107cd8409fe6ab4e8fbc192",
+   "note": "\"as far south as the Tapti\" is a limit, and the Tapti is a river; the rule leaves both unfilled.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India and Myanmar are filled from a book of 1895; the places marked “Wikipedia”, from sentences of the article. Russia in Asia is filled whole for “Western Siberia”, and Iran whole for its west, north and east. The winter regions named below (the Middle East, East Africa, the upper Mediterranean, South and Southeast Asia) are not filled as wholes. Poland and Zambia, the two ends of the journey under Fun facts, are left plain.",
+   "key_sha256": "8bf5e41f4b9651daceafe8e0373fff8f255d1c1e700081ff634f0e8ea3cc567a",
+   "note": "The map lists Lives: India, Myanmar (from the 1895 book), Breeds: Russia (in Asia) for the Western Siberia broods, and Winters: Iran (\"broadly in western […]\") and East China. The broad winter regions, Poland and Zambia are not among the filled areas.",
+   "rests_on": [
+    "range1",
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Development_of_young/p6/s6",
+    "wp:Status_and_conservation/p5/s3",
+    "wp:Status_and_conservation/p6/s3",
+    "wp:Wintering_range/p1/s6",
+    "wp:Migration/p2/s5",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Migration/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Migration/p7/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counts of pairs. Both figures for European Russia are estimates.",
+   "key_sha256": "03a477d6863d2d508f6e0b478ffb6fb69e8b3c35d4ba08a5f0e9e08cc758a00d",
+   "note": "\"once estimated at […]\" and \"estimated to be […]\": both are counts of pairs and both are estimates.",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Status_and_conservation/p5/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Common throughout India and Northern Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f6d1bd071a6797b3d489ed21d2cbff0609ece57e059cb3a9af09931c9a82f897",
+   "note": "\"Common throughout India\" says the bird is found there, which fits \"Lives\". The book's 1895 India is British India, a wider land that holds the whole modern area, so the fill is covered.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Common throughout India and Northern Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "454fb512f29e02364764ae6bf7072ac5043b62a85b75a58949b50b3c17207379",
+   "note": "\"Common throughout India and Northern Burma\": Burma is the older name of Myanmar and the book says the bird is common there, which fits \"Lives\". The book means only the northern part, which the rule allows; \"rare in Tenasserim\" still means present, not missing.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “European Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "17532e5b823617841475476c6ed53c588670440d156469b45a472345eb607674",
+   "note": "\"fewer than 700 […]\" (European Russia) states that the bird breeds there now. The hedge \"estimated\" is on the count, not on its presence.",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Western Siberia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a3eb9d369907b48e3ee1bc3c1af6ee4ad9e5d37a87831eff577659afea182280",
+   "note": "\"In Western Siberia […]\" shows breeding in a part of Asian Russia. The rule lets a part fill the whole area.",
+   "rests_on": [
+    "wp:Development_of_young/p6/s6"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belarus” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e3c7978be2fa7c931f21ef03d58c33f7676147a08a3e5091756e4500c69b85fa",
+   "note": "\"Belarus has as […]\" carries \"Breeds\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p5/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "77ed91fbd18980febea3b16988857b263968e400f4479811fab14a800b2e6e26",
+   "note": "\"In Kazakhstan, there […]\" carries \"Breeds\". The hedge \"estimated\" is on the number, not on its presence.",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Winters”, for these words of Wikipedia’s: “Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "328b89db9d9153b81a1f8cf8e28c02ff1f287414db9ab912a1f314563fa9a15c",
+   "note": "\"they winter in ... broadly in western […]\" names parts of Iran as wintering grounds. The rule lets those parts fill the whole area.",
+   "rests_on": [
+    "wp:Wintering_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “East China (People's Republic of China)” is filled and listed under “Winters”, for these words of Wikipedia’s: “East China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a19b908b1693cf6a110ee4655a0b98ab85c02abcb1d344ebadfda8f8d0ce4604",
+   "note": "\"The main wintering […] ... East China\" names East China as a wintering place, which carries \"Winters\".",
+   "rests_on": [
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a2138c217241fc344616047b125df757b930b5ab1b47ce7d68a1144f1afd4e2b",
+   "note": "\"classified as a […]\" gives the same status as Wikidata and no year.",
+   "rests_on": [
+    "wp:lead/p6/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7e6afb2fa5a7c23e49037e49a09a9399225cfdbafa2f0d9ed19fca9be091d842",
+   "note": "\"classified as vulnerable […]\" gives the same status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3b0628b5daff1cb4719b7f7f9723d3f29c41778f2b85ed5159bba96c9d4680c5",
+   "note": "\"considered extirpated as […]...\" speaks of regional breeding losses. It states no Red List status of the bird and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An eagle of wet places",
+   "key_sha256": "111f414b0941634fa9a7b3e4f21d0610c2f523e91be0afc6a46632ce16fad48d",
+   "note": "The grounds say it \"favor[s] wetter habitats than […]\", likes riparian zones, bogs, lakes and ponds, and is found \"in damp tracts near water\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "H:s",
+    "range1",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book gives a male’s length as",
+   "key_sha256": "430795e8bc796db62f0db13fa80c284c180ce2624e91dd95f3edc6373897cd80",
+   "note": "Blanford 1895, p. 341: \"Length of a male about 26 inches\". The book's kind, its year and the sex all match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "9f19fd772f47f8e0cf85b8c38e764718df09977a762039e78718a0160f65edf8",
+   "note": "\"The total length […]\". The row name \"Its length\" is what the figure is.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2bff56ecafe567b15f7c42f9216f18db76b9be0644cf1d93c72d5ceaced0b356",
+   "note": "What stands under the title is length, wingspan, mass, plumage colour and size dimorphism. All of it is size and look.",
+   "rests_on": [
+    "wp:Size/p1/s5",
+    "size2",
+    "wp:Size/p1/s6",
+    "wp:Size/p1/s6",
+    "wp:Size/p1/s7",
+    "wp:Size/p1/s7",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s10",
+    "wp:Size/p1/s2",
+    "wp:Size/p1/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "0c0418b12b1d3867be3698ef9bb6b17e448efa6671e5046f11a3f615e1010b87",
+   "note": "\"The incubation stage […]\". Incubation is time spent on the eggs, so the row name claims nothing more.",
+   "rests_on": [
+    "wp:Development_of_young/p2/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "That call, in Wikipedia’s words",
+   "key_sha256": "d3b766b5748848e0d8a912038329901985ca9e5c9d5aa50e6695d5e74ec02e71",
+   "note": "The block under it is Wikipedia's own words about the most common call: \"variously transcribed as […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9c19c8f8860d44b792e2414bc2407c2e8c3747ec82569c87406b31b64577bc73",
+   "note": "Under the title stand piracy of other raptors, aerial robbing, being noisy and vocal, the common call, and older chicks killing their siblings. All of that is behaviour and voice.",
+   "rests_on": [
+    "wp:Interspecific_predatory_relationships/p4/s2",
+    "wp:Interspecific_predatory_relationships/p4/s3",
+    "wp:Interspecific_predatory_relationships/p4/s5",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s2",
+    "wp:lead/p5/s4",
+    "wp:lead/p5/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "alt-usual",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Found from the level of the sea up to: usually 300 m",
+   "key_sha256": "dbeec5193dc8fb7e75140ade5ed5fa29fc172933968e0738aaef054896a1bfcf",
+   "note": "The source says \"typically found from […]\". \"Usually\" keeps the hedge, and the figure and unit match.",
+   "rests_on": [
+    "wp:Habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "pop-left",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "European Russia, estimated to remain: fewer than: 700 pairs",
+   "key_sha256": "26e28c4bd4088b19afa7ce367f609f7f1fc03625552f64f4e752b03a80bed678",
+   "note": "The source says \"there are estimated […]\", meaning European Russia. The hedge, the figure and the place all match.",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the past its numbers were thought rather poorly studied, yet a strong downward trend has been found. BirdLife’s more recent estimate for the whole world is no more than 3,800 to 13,200 grown birds.",
+   "key_sha256": "5f67ba22947afee1f9bdccc2adb1c9e1a19dcb99f0ad7c9e6040bda69aaa965d",
+   "note": "The source has \"considered rather poorly […]\" and \"no more than […]\". The line keeps the hedges and the span, and \"grown birds\" is a plain word for mature individuals.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Heights above the level of the sea. The article calls it a lowland bird.",
+   "key_sha256": "f1c3de5cf67c511021b65a1edd28d5b6045c916c3e0b0f298a23c494246c734f",
+   "note": "All three figures beside it are elevations (\"from sea level […]\", \"up to 4,000 m\", \"at 4,370 m\"). The article says the bird is \"characteristically a lowland bird\".",
+   "rests_on": [
+    "wp:Habitat/p4/s1",
+    "wp:Habitat/p4/s2",
+    "wp:Habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “rare in Tenasserim”, and the map does not draw it: a part of Burma and no land of its own; the map’s set has no area of that name.",
+   "key_sha256": "58106346ed74db84db5c5bec0d750b81e12593eb9446c48fab2baef930d38b35",
+   "note": "The book does say \"rare in Tenasserim\". But it names Tenasserim apart from \"Northern Burma\" and nowhere says Tenasserim is part of Burma. The map's set of areas is not among the grounds, so I cannot check that no area has that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Counts of pairs. Both figures for European Russia are estimates.",
+   "key_sha256": "53a0380c2aba1b51d2cca755aac707915e037c5b77131f756f3a0fd5b0b45a4e",
+   "note": "All three figures are counts of pairs (\"1,000 breeding pairs\", \"fewer than 700 pairs\", \"150–200 breeding pairs\"). Both European Russia figures are given as \"estimated\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Status_and_conservation/p5/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “rare in Tenasserim”, and the map does not draw it: the map’s set of areas, which holds today’s countries, has none named Tenasserim.",
+   "key_sha256": "c4d2dce308399df978731ce20072987da1ab030c8eb1b01bcf6c981ea324b74d",
+   "note": "The book's words \"rare in Tenasserim\" are quoted correctly from Blanford 1895, p. 341. But the grounds do not give the map's set of areas, so they cannot show whether the set holds today's countries or has no area named Tenasserim.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "India and Myanmar are filled whole, though of Myanmar the book names only the north, as “Northern Burma”. Ceylon, today’s Sri Lanka, is left plain: the book says the bird is not found there. Tenasserim, the Palæarctic region and the river Tapti are not drawn.",
+   "key_sha256": "0c5673f9cab5c87330cb5bee03bb7106318ef9fda8d5884cf840d1dc59ec82cc",
+   "note": "The map fills Myanmar whole, and Tenasserim lies within Myanmar, so saying Tenasserim is \"not drawn\" is unclear. The map's own list \"Named in the book, not drawn\" gives only Ceylon, the Palæarctic region and the Tapti, not Tenasserim. The rest holds: the book says \"Northern Burma\" and \"not found in Ceylon\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "India and Myanmar are filled from a book of 1895; the places marked “Wikipedia”, from sentences of the article. Russia in Asia is filled whole for “Western Siberia”, and Iran whole for its west, north and east. The winter regions named below (the Middle East, East Africa, the upper Mediterranean, South and Southeast Asia) are not filled as wholes. Poland and Zambia, the two ends of the journey under Fun facts, are left plain.",
+   "key_sha256": "7a8738d7b4f9cd4196a84a72ef6348781f9036ac089705215857531926cf8ca3",
+   "note": "The map and its legend show what the line says. India and Myanmar are filled from Blanford's 1895 book, Russia (in Asia) for \"Western Siberia\" and Iran for \"western, northern and […]\". The regions from \"primarily to South […]…\" are not filled as wholes, and neither Poland nor Zambia appears among the filled lands.",
+   "rests_on": [
+    "range1",
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Development_of_young/p6/s6",
+    "wp:Status_and_conservation/p5/s3",
+    "wp:Status_and_conservation/p6/s3",
+    "wp:Wintering_range/p1/s6",
+    "wp:Migration/p2/s5",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Migration/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Migration/p7/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "India and Myanmar are filled whole, though of Myanmar the book names only the north, as “Northern Burma”. Ceylon, today’s Sri Lanka, is left plain: the book says the bird is not found there. Tenasserim, where the book calls the bird rare, has no fill of its own; the Palæarctic region and the river Tapti are not drawn.",
+   "key_sha256": "78cf6f5b7eca3e43c64eb608c4dbd4373a4fcc6b4c0150c6e03c2562f3e0c929",
+   "note": "Most of the line matches the grounds: the legend fills India and Myanmar under Lives from “Common throughout India and Northern Burma”, Ceylon is named but not drawn (“not found in Ceylon”), and Tenasserim (“rare in Tenasserim”) gets no fill of its own. But the line calls the Tapti a “river”, and the book's words “as far south as the Tapti” do not say what the Tapti is, so that detail is added.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "India and Myanmar are filled whole, though of Myanmar the book names only the north, as “Northern Burma”. Ceylon, today’s Sri Lanka, is left plain: the book says the bird is not found there. Tenasserim, where the book calls the bird rare, has no fill of its own; the Palæarctic region and the Tapti are not drawn.",
+   "key_sha256": "a7fa9d835361a8d7f239537ee8f1058806f691f9c5612c25ebf0b0230869d0f9",
+   "note": "The map lists \"Lives: India, Myanmar\" and \"Named in the book, not drawn: not found in Ceylon; …the Palæarctic region; as far south as the Tapti\", matching the book's \"Common throughout India and Northern Burma… not found in Ceylon, and rare in Tenasserim\". Tenasserim lies within Myanmar's whole fill and has no separate fill, which is what \"no fill of its own\" says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "609",
+   "verdict": "true",
+   "line": "A second name for it is the spotted eagle. Scientists once put it in the group, or genus, Aquila; now it is in a separate one, Clanga, together with the two other spotted eagles.",
+   "key_sha256": "f4d87f5a58eb8be46b92025e1870e935d48f78547e2a3f5021f4e630caefc434",
+   "note": "The grounds say \"also called the […]\" and \"once classified as […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "612",
+   "verdict": "doubt",
+   "line": "India and Myanmar are filled from a book of 1895; the places marked “Wikipedia”, from sentences of the article. Four lands are filled whole though a sentence names less: Russia in Asia for “Western Siberia”, Belarus for its middle, Kazakhstan mainly for its north, and Iran for its west, north and east. The winter regions named below (the Middle East, East Africa, the upper Mediterranean, South and Southeast Asia) are not filled as wholes. Poland and Zambia, the two ends of the journey under Fun facts, are left plain.",
+   "key_sha256": "9ba092e7484ad24642119d9ec1d1f39ec2675ed6ce776ea5a6c37dc002394e0e",
+   "note": "Most of the note matches its grounds: India and \"Northern Burma\" are from the 1895 book, Belarus rests on \"central Belarus\", Kazakhstan on \"much of northern Kazakhstan\", Iran on \"western, northern and […]\", and Poland and Zambia are not on the map. But the map also lists \"East China (People's Republic of China)\" under Winters for the words \"East China\", so the count of \"Four lands are filled whole though a sentence names less\" may be one short.",
+   "rests_on": [
+    "range1",
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Development_of_young/p6/s6",
+    "wp:Breeding_range/p1/s3",
+    "wp:Breeding_range/p1/s8",
+    "wp:Wintering_range/p1/s6",
+    "wp:Migration/p2/s5",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Migration/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Migration/p7/s1"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “Belarus” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6e6594f368a3436f687bc12fef3a20140c68405f34bde51c9002d7d512020b99",
+   "note": "The sentence puts \"central Belarus\" in \"a more continuous […]\". Under the page's rule a named part fills the whole land, so Belarus may be filled under Breeds.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fd0eee09939f7acf7d73bb54ef4be39bf76fcede8232406a179b2b9033714b0c",
+   "note": "The sentence says the range \"includes much of […]\". That names breeding in parts of Kazakhstan, which under the rule fills the whole land.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s8"
+   ]
+  },
+  {
+   "bird": "Clanga clanga",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "613",
+   "verdict": "true",
+   "line": "India and Myanmar are filled from a book of 1895; the places marked “Wikipedia”, from sentences of the article. Russia in Asia is filled whole for “Western Siberia”, Belarus whole for its middle, Kazakhstan whole mainly for its north, and Iran whole for its west, north and east. The winter regions named below (the Middle East, East Africa, the upper Mediterranean, South and Southeast Asia) are not filled as wholes. Poland and Zambia, the two ends of the journey under Fun facts, are left plain.",
+   "key_sha256": "ff9258dbace9294738b2eba3f3d8702298180cf7910fb7d8071274269d3636b9",
+   "note": "The note matches what the map and grounds show. India and Myanmar are filled from Blanford's 1895 book (\"Common throughout India and Northern Burma\"); Russia in Asia stands on \"In Western Siberia…\", Belarus on \"central Belarus\", Kazakhstan on \"much of northern Kazakhstan\", and Iran on \"broadly in western […]\". The map lists no Middle East, East Africa, Mediterranean, South or Southeast Asia region as a whole, and neither Poland nor Zambia, the ends of the 9,270 km journey from Biebrza National Park to Zambia.",
+   "rests_on": [
+    "range1",
+    "wp:Status_and_conservation/p6/s1",
+    "wp:Development_of_young/p6/s6",
+    "wp:Breeding_range/p1/s3",
+    "wp:Breeding_range/p1/s8",
+    "wp:Wintering_range/p1/s6",
+    "wp:Migration/p2/s5",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Migration/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Migration/p7/s1"
+   ]
+  }
+ ]
+}

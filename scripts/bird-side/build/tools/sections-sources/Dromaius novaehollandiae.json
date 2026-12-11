@@ -1,0 +1,26 @@
+{
+ "bird": "Dromaius novaehollandiae",
+ "files": {
+  "sections/wikipedia/Emu.html": {
+   "url": "https://en.wikipedia.org/wiki/Emu",
+   "fetched": "2026-12-07T20:04:42Z",
+   "bytes": 676538,
+   "sha256": "a4145a9456d733c6a40b88fe405f7712b5e599dd97584b1e092b64ecba272cfd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q93208.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q93208.json",
+   "fetched": "2026-12-05T03:01:51Z",
+   "bytes": 176055,
+   "sha256": "9d289f5958f62558907c8b09f458c3ecbc038c18e81f039279f7d47cc5e4d993",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q93208.html": {
+   "url": "https://www.wikidata.org/wiki/Q93208",
+   "fetched": "2026-12-07T20:04:47Z",
+   "bytes": 671899,
+   "sha256": "a4573a9013c831f3f2f45f10563f776480d49b35ad92ef880d41d33612ed0c5c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

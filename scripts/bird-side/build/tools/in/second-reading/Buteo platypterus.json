@@ -1,0 +1,84 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "A pencilled tick stands before 'Buteo'; not print.",
+   "words": "BROAD-WINGED HAWK. Buteo latissimus."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "The Broad-winged Hawk inhabits eastern North America from New Brunswick and the Saskatchewan River, ranging south through the United States, east of the Great Plains, to Middle America, West Indies, and northern South America."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'south-ward' is divided at the line end.",
+   "words": "It migrates in September and October from the region north of latitude 40° and winters from this point southward."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'consid-erable' is divided at the line end.",
+   "words": "In March and early April it again passes north, often in considerable flocks."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It breeds throughout the eastern United States as far north as the limit of its range."
+  },
+  "food7-1": {
+   "same": true,
+   "note": "The third letter of 'mammals' in the first line is damaged (looks like 'ma:mmals'); the word is still readable as 'mammals'.",
+   "words": "The food of this Hawk consists principally of insects, small mammals, reptiles, and batrachians, and occasionally of young or disabled birds."
+  },
+  "food8-1": {
+   "same": true,
+   "note": "'earth worms' is printed as two words, as the words have it; a speck stands after 'a' before 'shower'.",
+   "words": "A specimen secured by the writer in May, just after a shower, was gorged with large earth worms."
+  },
+  "food10-1": {
+   "same": true,
+   "note": "'fre-quently' is divided at the line end.",
+   "words": "Among mammals the smaller squirrels and wood mice are most frequently taken, though field mice and shrews also are found in the stomach contents."
+  },
+  "food11-1": {
+   "same": true,
+   "note": "'larvæ' has the ligature in the print. 'con-sists', 'sea-son', 'Cecro-pian' and 'polyphe-mus' are divided at line ends.",
+   "words": "During August and September a considerable portion of the food consists of the larvæ of certain large moths which are common at this season, notably those of the elm sphinx (Ceratomia amyntor), of the Cecropian moth (Attacus cecropia), and of the Polyphemus moth (Telea polyphemus), and it is the exception not to find their remains in the stomachs examined."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "'decid-uous' is divided at the line end.",
+   "words": "The nest, which is placed in a fork of either an evergreen or deciduous tree, usually is not over 25 feet from the ground, though occasionally it is situated in the tops of the highest trees."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'hawks' has a small h in the print here, as the words have it.",
+   "words": "The eggs, of which the complement is usually two or three, are deposited from the middle to the latter part of May, consequently this species is among the latest of the hawks to breed."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Of all our Hawks this species seems to be the most unsuspicious, often allowing a person to approach within a few yards of it, and when started flies but a short distance before it alights again."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "During the early summer the Broad-winged Hawk often may be seen sitting for hours on the dead top of some high tree. At other times it is found on the smaller trees in the deep woods, along streams, or on the ground, where its food is more often procured."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "One of its notes resembles quite closely that of the wood pewee."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The first line is lightly printed ('18', '336'), but every figure can be read. The print sets 'mm' as small raised letters close after each figure and has a space before the colon in 'Length :'; decimal points stand on the line.",
+   "words": "Length: 13.25 to 18 inches (336 to 457mm); extent, 33 to 36 inches (838 to 915mm); wing, 9.75 to 11.40 inches (247 to 290mm); tail, 6.50 to 8 inches (165 to 203mm)."
+  },
+  "number4-1": {
+   "same": true,
+   "note": "Lightly printed line; figures readable.",
+   "words": "Length: 13.25 to 18 inches"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "extent, 33 to 36 inches"
+  }
+ }
+}

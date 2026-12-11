@@ -1,0 +1,813 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The least seedsnipe lives up to its name: it feeds mostly on seeds. It eats leaves and buds as well, and in the wild it eats nothing but plants.",
+   "key_sha256": "de50496ba9762a874d2daad46cd8d2a244fb9d0742119a1de28f0fd4ea81b71a",
+   "note": "The grounds say \"As the common […]\". The line keeps \"mostly\" and the limit to the wild.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1888–89 opened the gizzards of many scores of these birds, to be sure that they never eat insects. Nothing was in them but seed, usually clover-seed, and tender buds and leaves, mixed with tiny bits of gravel.",
+   "key_sha256": "0de32f14091917af2f1d4ed1501d76f835ceb51fafd91d00b430b2e3eabe7208",
+   "note": "The words match \"opened the gizzards of many scores to satisfy myself that they never eat insects ... seed (usually clover-seed) and tender buds and leaves mixed with minute particles of gravel\". The grounds show the source as the 1888–89 Argentine Ornithology, so the kind and year are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Captive seedsnipes, though, are known to have eaten mealworms.",
+   "key_sha256": "9a2f19b78ba592a84fb0b1c0697f7a5a11b147f1b902820a2e81abe7a69c8b52",
+   "note": "The grounds say \"in captivity they […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "small1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird in its family, the Thinocoridae, is as small.",
+   "key_sha256": "580e435afc6e4891362edadb33cee94a1472ba0743993e8f9b39599c27367aea",
+   "note": "The grounds say \"the smallest member […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is short and its wings are long and pointed. The bill is ash-coloured and cone-shaped, like a finch’s or a sand grouse’s.",
+   "key_sha256": "753c506159b2ec9d91d47a782d3f9d5e44ecb201c611970131a8be13d74fb10b",
+   "note": "The grounds say \"short tails and […]\" and that the beak \"is an ashy […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "male1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males are grey on the face, neck and breast. Black lines at the middle of the throat make the shape of a T turned upside down.",
+   "key_sha256": "7f1a0cf16ec76951279d90599181e2227b161e3ac422354346264258c4f4af19",
+   "note": "The grounds say \"Adult males have […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "legs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are dull greenish yellow, and so are its toes.",
+   "key_sha256": "5ab30ca858259d692f3ee11313b77d081c34999aeb187b84a7fdc1d1173c2c6f",
+   "note": "The grounds say \"Their legs and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes it as buffy brown above, marbled and banded with black, and white beneath, with a black collar on the breast, a dark brown bill and yellow feet. It gives these measures:",
+   "key_sha256": "be65fc0c9c8efeda20d2f799996851b49d1b2c7a71c2f2f004ba470494429ef4",
+   "note": "The 1888–89 book's description has \"Above buffy brown, marbled and irregularly banded with black ... beneath white ... collar on the breast black ... bill dark brown; feet yellow\". Leaving out \"irregularly\" is an omission, not an addition.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural homes are temperate grassland, high-altitude grassland of the tropics or subtropics, and pasture land.",
+   "key_sha256": "0f5a15fe69dbe18d530dbcce4816b510c593f1dc846161a545dd40f9c45b0a56",
+   "note": "The grounds say \"Its natural habitats […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other places where it can be found run from sandy beaches to open steppe; some open deserts in the north of Chile are among them.",
+   "key_sha256": "9f5a06fc6797a6c9a0fdd1815d8e0888f4669d6114a0b7d736ff3b3fca34b6c4",
+   "note": "The grounds say \"it can be […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that a flock wintering on the pampas always picks a patch of whitish earth with scanty, withered plants as its feeding-ground.",
+   "key_sha256": "687ac59aa7ecbca9d92326d82e7e2a91705145c90b99bbe4f25f160ae2c83fa4",
+   "note": "The grounds' 1888–89 book says that during its winter sojourn on the pampas the flock 'always selects as a feeding-ground a patch of whitish argillaceous earth, with a scanty withered vegetation'. Dropping 'argillaceous' only leaves something out.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "dry1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seedsnipes are well suited to dry country: between 20 °C and 36 °C their loss of water does not go up.",
+   "key_sha256": "d9038b259d3171b03a20823f694af86a2bb4a8f52851bad05220f9cdbc124c92",
+   "note": "The line matches 'Seedsnipes are well […]'.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "dry1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This species can still get rid of heat when it is as hot as 42 °C, by letting water evaporate.",
+   "key_sha256": "5d32bcdea804dd4d2d130fe01858ce3afa93fd93219afa30a6e04e6050add3b1",
+   "note": "The line matches 'they have the […]'.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been watched feeding from a crouch: it quickly snaps off bits of plants and swallows them whole.",
+   "key_sha256": "1ce7fc30cb3770ab75a9f67dcc549490f2228ee0f9915e64bbce2bb1d99b34a3",
+   "note": "The line matches 'observed foraging from […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also stretches up to bite the tops off grasses and tall herbs.",
+   "key_sha256": "00e7dc3011e73d53ad1cebada101695747c9468acaffdec72bcca23248bcd898",
+   "note": "The line matches 'They also stretch […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 4 eggs",
+   "key_sha256": "370d253c536c934459c8c4f64ac79551402d140461ba6207413ebee47539d908",
+   "note": "The name and figure match 'The average clutch […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid in a plain scrape for a nest. Whenever the female leaves, she buries it, using her feet and not her bill.",
+   "key_sha256": "905f8e7a1dde6940e73234056f7c97009c1db258a2ca1d42f015d55b9d5eedf8",
+   "note": "The line matches 'laid in a […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "why1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main reason for covering the nest is most likely to hide it from predators; control of temperature probably plays a part as well.",
+   "key_sha256": "b2e56a717a2fbeffb28bce089b063aa422a6bbbb1b066e58d52c087f858ac8cd",
+   "note": "The line keeps both hedges of 'most likely concealment […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are sat on by the female alone.",
+   "key_sha256": "89cab110bdb101e73a34b756814ecf7c340d98a8aa11d90c0051525f30e975e8",
+   "note": "The line matches 'Only the female […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If there is loose, dry plant material about, she covers the hatchlings with it until she comes back.",
+   "key_sha256": "ec8792ccdb32bfe0c25346c997a9b94dc495f33d167af9a718b355738c080b65",
+   "note": "The line matches 'If loose, dry […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "booknest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1888–89 met a few of these birds in the valley of Rio Negro in summer, but could not find their nests.",
+   "key_sha256": "5adf2a1aa5b1768556e2b783211c25cf8e509a1730fb8812037bac263ad61ef0",
+   "note": "The book says \"In the valley of Rio Negro I met with a few of these birds in summer, but could not find their nests\". The line says the same, and 1888–89 is the book's year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says they usually go about in flocks of about forty or fifty birds, flying fast and keeping very close together.",
+   "key_sha256": "e7e56775f511f0d07c5261aed4a85c6d10137f4c0bfe39fcea78b34f195b17e8",
+   "note": "The book says \"usually go in flocks of about forty or fifty individuals, and fly rapidly, keeping very close together\". The line keeps both hedges, \"usually\" and \"about\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground, the same book says, the birds of a flock are always much scattered.",
+   "key_sha256": "56be25aa1517c1681b7e487b7c1edc4f28e2b279573d88e7f2a6f615bf76e9b6",
+   "note": "The book says \"On the ground, however, they are always much scattered\". The line carries it with nothing added.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book finds them so unwilling to fly up that a person can walk or ride through the flock. Each bird creeps into a little hollow in the ground, or behind a tuft of grass, to escape notice.",
+   "key_sha256": "3b00c96c570ae5a4d92dada494d13de9eca5e4a752764e403d83f6029ac012ce",
+   "note": "The book says \"so reluctant to rise that they will allow a person to walk or ride through the flock\" and \"creeping into a little hollow in the surface or behind a tuft of grass to escape observation\". The line is a faithful plain rewording.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the whitish earth where a winter flock feeds, the book says, the grey birds crouch without moving and match the ground so closely that they are very hard to make out.",
+   "key_sha256": "44b1354214cbbf4e2d5b629584a4cd2c42ea5455a949b26db6da5447569e2a33",
+   "note": "The book says \"During its winter sojourn ... feeding-ground a patch of whitish argillaceous earth\" and \"crouch motionless ... grey plumage so closely assimilates ... most difficult to detect them\". Leaving out the pampas is no fault.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it lands, says the 1888–89 book, it drops its body straight onto the ground and sits close. When it rises, it rushes off suddenly with a snipe’s wild, hurried flight and sharp, scraping alarm-cry.",
+   "key_sha256": "57a0d58011a1fc9fdf67627466e99ff999d19da103435951be79fa5532b05a34",
+   "note": "The book says \"drops its body directly upon the ground and sits close\" and \"rushes suddenly away with the wild hurried flight and sharp scraping alarm-cry of a Snipe\". The line matches; dropping the Goatsucker comparison is an omission only.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "legs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls its legs and feet extremely small and feeble, scarcely able to bear the weight of the body.",
+   "key_sha256": "a6e8b6316ed02615a4fe8fc19e09da8b9787b4e03c24da9b47ddeb5ded7511e9",
+   "note": "The book says \"the legs and feet are extremely small and feeble, and scarcely able to sustain the weight of the body\". The line matches.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males commonly call from a perch on a bush that stands out, or on a fence post. Their courting call is a fast run of notes, something like pu-pu-pu, and very like a Common Snipe’s.",
+   "key_sha256": "7a3a808e64522bc4c11247bd96600cca07705c6f18355722f8998cc30f08808a",
+   "note": "The article says \"commonly perch on […]\" and \"very similar to […]\". The line keeps \"commonly\" and adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru is filled whole, though the book names only “Western Peru”. Chile is filled for the book’s “Chili”; Bolivia and Argentina are filled as the book names them. “About this map” lists what the book names that is not drawn: Patagonia, the pampas and the valley of Rio Negro.",
+   "key_sha256": "5c7b0a788abc1247e7b820a00343371e6b93b4f123703db95ea7261980279325",
+   "note": "The legend fills Peru for \"Western Peru\", Chile for \"Chili\", and Bolivia and Argentina by the book's names. The not-drawn list names Patagonia, the pampas and the valley of Rio Negro, so the line describes the map as the grounds give it; filling all of Peru for part of it is allowed by the rule.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in four lands: Peru, Chile, Bolivia and Argentina.",
+   "key_sha256": "6fa168335fe5d2bb4e17921c7115e5ecec4731b4e132c5d7878f8e4e33116994",
+   "note": "The article says \"It breeds in […]\". These are the same four lands.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common across South America. There are records of it from Brazil, Uruguay, the Falkland Islands and Ecuador, and even from far-off Antarctica.",
+   "key_sha256": "b7c970391eded5c0404bfb51628b8befe51b0d7988023bc1f9525541eb4c53ee",
+   "note": "Grounds: 'common across South […]'. The line keeps all of these places, in another order.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says these birds live in Patagonia and migrate north to the pampas for the winter, arriving there in April.",
+   "key_sha256": "9fb12ef3dc56370eae9b5941aa6353d3c3eb8d82cb63cf6820666acd9ffa9a37",
+   "note": "The book (Sclater and Hudson, 1888–89) says 'inhabit Patagonia, migrating north to the pampas in winter, where they arrive in April'. The line names the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large, and in southern Patagonia it is among the most common birds.",
+   "key_sha256": "1861af71623aa7387b96b1481f28c6e82cbcb7f5ee72fc81ea8c0544c14679f4",
+   "note": "Grounds: 'extremely large range […]'. 'Among the most common' matches 'one of the […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers appear to be stable, the IUCN finds.",
+   "key_sha256": "5d7f7b80e1196032197e787021d907f5ee7a895118476dadeed5f8fffb1bfab1",
+   "note": "Grounds: 'According to the […]'. The hedge 'appears' is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very seldom seen drinking. Succulent plants give it most of the water it needs, if not all.",
+   "key_sha256": "a7fdd8e541c8a592eca8d2c08972144c086bb2c428509fd791085b76f8c4ceae",
+   "note": "Grounds: 'most if not […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It visits beds of a flower named Calceolaria uniflora to eat fleshy growths that sit on the lower lip of each flower. As it feeds, it carries pollen from flower to flower.",
+   "key_sha256": "f070ef18240abc24335d6f7ba62043e170b8dd23611db112954978875cf9ed10",
+   "note": "Grounds: 'visit the beds […]'. 'Each flower' is a plain rewording.",
+   "rests_on": [
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stand still in the middle of a flock, says a book of 1888–89, and the birds soon give themselves away. They answer one another with strange notes: like pigeons cooing, like loud taps on hollow ground, and other sounds that seem to come from under the earth.",
+   "key_sha256": "b7e9c71bd0fea0da6c24ebb9cd43f0ed642b7bbef01c6e0ee76a3d790ef1d4eb",
+   "note": "The book (1888–89) says 'stands still close to or in the midst of the flock', and that the birds 'presently betray their presence' with notes like 'cooing of Pigeons, loud taps on a hollow ground … seem to come from beneath the earth'. The line leaves out 'close to', which is allowed.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it the “Common Seed-snipe”.",
+   "key_sha256": "7bf21dae8e5ce296330e3060fa21bd95576c28efa5b862701f8bc690ce8343de",
+   "note": "The book of 1888–89, p. 176, heads the entry 'THINOCORUS RUMICIVORUS … (COMMON SEED-SNIPE.)'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eschscholtz described the bird in 1829.",
+   "key_sha256": "b2aabb60c9a982f851bc3fc24e3c74348d4e1a2ca7baa9c3bed674fdecb35c5a",
+   "note": "Grounds: 'described in 1829 […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thinocorus, the genus name, is built from Greek for sand or desert and a Latin word, itself from Greek, for lark.",
+   "key_sha256": "fe94c48efdefcda7c3d1431be9b9f5f0ff796eb7e96170ccdd635714914becdd",
+   "note": "Grounds: 'Greek thin-, thinos […]'. The second ground gives Thinocorus as the genus.",
+   "rests_on": [
+    "wp:Etymology/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species name, rumicivorus, is made from Latin words for sorrel and for eater.",
+   "key_sha256": "65adb5a4514b594bb0657372c1d96b452251fea9a91a7173b2cfac3c0815b1e6",
+   "note": "The grounds say the species name […]', which the line restates in plainer words.",
+   "rests_on": [
+    "wp:Etymology/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Least seedsnipe”, the revision of 3 October 2025: no sentence gives one, and neither do its list, its captions or its box. Wikidata, item Q1259564, as it stood on 21 August 2026: no wingspan. Sclater & Hudson, 1888–89, vol. 2, pp. 176–177: the length of one wing only (“wing 3·9”); no spread of the wings.",
+   "key_sha256": "45f9256880070618e5f6451003d4736f66ff2ffd02e4bc59e2f2842bd604e5b5",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and Wikidata has no P2050 statement. The book gives only 'whole length 6·5 inches, wing 3·9, tail 1·9', with no spread of the wings."
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s, and each is marked there as an adult’s.",
+   "key_sha256": "674c4a17bfe0d72b47c036782bbddcdcdf233f167d22d3236b737264bceb9e2f",
+   "note": "Both Wikidata statements, 49 gram (male) and 60 gram (female), are marked 'object of statement has role: adult weight'.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Seeds” is Wikipedia’s word.",
+   "key_sha256": "8063961165d7ea7b08319983d6f77e1879103e4e08f16a4daaa0103833024b46",
+   "note": "The Wikipedia diet sentence says 'least seedsnipes rely […]'. The picture was held against the word and fits.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Patagonia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "3dd50c64dee49d80364fb5fca2e500448a549a0a03bb338d60005b154e04097c",
+   "note": "The book's range line names 'Patagonia', and the map's own words list it as 'Named in the book, not drawn'. Patagonia is a region, not a land of the map's set, though the set itself is not given in this item's grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “migrating north to the pampas in winter”, and the map does not draw it: a direction (“north to”) and plains; no area of the map’s set is named for the pampas.",
+   "key_sha256": "ddde1dbf1d717132ade8ad4f5902ab77fc7f081038c651b15a35b018f633e641",
+   "note": "'migrating north to the pampas in winter' is a direction ('north to') and a name of plains, not a land of the map. The map lists it as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the valley of Rio Negro”, and the map does not draw it: the valley of a river, not a land; no area of the map’s set has that name.",
+   "key_sha256": "de4354257e8a43fb773ca0c5a01f57a5356e53e516885413cc1546ef014d9862",
+   "note": "'In the valley of Rio Negro' names the valley of a river, which the rule does not fill. The map lists it as not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888–89 and shows Peru, Bolivia, Chile and Argentina as lands where the bird lives; the first line below says that it breeds in all four. Peru is painted whole, though the book names only “Western Peru”. The book’s Patagonia, its pampas and the valley of Rio Negro are not filled by themselves: the map has no area for them. Brazil, Uruguay, the Falkland Islands, Ecuador and Antarctica are not filled: the second line below gives only records of the bird there. South America as a whole is not filled either, though that line calls the bird common across it; the map shows only the four lands the book names.",
+   "key_sha256": "1b24f072a489b8358c70b53bdd2c3edd50ac3b7c4e62d63a2ef12a03a0e0276f",
+   "note": "The map fills 'Lives: Peru, Bolivia, Chile, Argentina' from the book's 'Western Peru, Bolivia, Chili, Patagonia, and Argentina', and Wikipedia's 'It breeds in […]' matches the four. The Wikipedia line 'common across South […]' is reported rightly, and the book does not name those lands.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range1",
+    "nest1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western Peru”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "07c69a6b7cf0c568e0a5ced8ab1cd99938d1a5fec3345151eb5bf7c8774b652c",
+   "note": "The book's range line 'Western Peru, Bolivia, Chili, Patagonia, and Argentina' holds the name Peru and says the bird is found there. The book means only the western part, which the rule allows: the whole area is filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bolivia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "514e0762836fe709742a14f2d6d370f00f33ac086e78a6d54565a7127cde974a",
+   "note": "The book's range line names 'Bolivia' outright as a land where the bird is found, which carries 'Lives'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Chili”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c395936ca3db907a069be0d7b604846338b2ab2b6e32487a91fdee18f93786ab",
+   "note": "The 1888–89 book's range line \"Western Peru, Bolivia, Chili, Patagonia, and Argentina\" names Chili, an older spelling of Chile, as a land where the bird is found. That carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina”. The legend’s word rests on: “These birds inhabit Patagonia, migrating north to the pampas in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c6b18f2c6c53d3cffd507cce4e05589dc3232be0c998f51e7295dea894a1325",
+   "note": "The book's range line names \"Argentina\" outright as a land of the bird, which carries \"Lives\". Its \"inhabit Patagonia\" with winter migration to the pampas also places the bird within Argentina.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "79bbd527d2db5ee65865e2a1f3179dad441374fcd411647e0b843b0647952da3",
+   "note": "\"According to the […]\" speaks of the population's trend only. It states no Red List category and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cd3ce03f6b707cddf6a1e9b2401f0d8ec0d7b5803368dcf5e7808e9f4a9cc581",
+   "note": "\"labeled as species […]\" states the same status as Wikidata's. It gives no year, so no newer one.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The seed-eater",
+   "key_sha256": "ea597a189096efb9d9d224be3e7607a050358d8da2c34cd8a857203c8c5facc9",
+   "note": "The grounds say the bird relies \"mostly on seeds\", and the book found \"nothing in them but seed ... and tender buds and leaves\". The title \"The seed-eater\" claims no more than that.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "food2",
+    "food3",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight",
+   "key_sha256": "1fed0c2ae7a7bd7550fc1f610e48efd3c67e14d5e2b53ddbb4ae6b2294866e21",
+   "note": "Wikidata gives mass 49 gram, marked male organism, adult weight. That matches the row name \"A male's weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight",
+   "key_sha256": "35c835ce5480299de466e34cf5c9aa20064ddf9ed0b870b11086ee3cb08ee952",
+   "note": "Wikidata gives mass 60 gram, marked female organism, adult weight. That matches the row name \"A female's weight\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "208530d084ee9c1e93ff20cfa52e4ec23922b7dc575e6a58444ecfdc2720f32f",
+   "note": "Everything under the title is about size or look: the weights, \"smallest member of […]\", the tail, wings and beak, the plumage, and the book's description and measures.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thinocorus rumicivorus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0010aad9a374f5e2a6d695c17836ef5edf8d4148e1cdfe633b4bcef32f05e242",
+   "note": "What stands under the title is behaviour (flocks, crouching, alighting and rising) and voice (the alarm-cry and the \"rapid pu-pu-pu\" nuptial calls). The line on feeble legs belongs to the same passage on how it moves.",
+   "rests_on": [
+    "habits1",
+    "habitat1",
+    "habitat1",
+    "habits2",
+    "food1",
+    "size2",
+    "wp:Behavior/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Pluvialis apricaria",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "larvæ",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat grub (beetle larva) curled into a C, seen from the side: knobbly ringed back, a row of short legs pointing inward, an oval head with curved jaws at the right end (could also be: a head of broccoli or curly kale, a curly wig, or a peeled cooked prawn; the curled grub is likelier on a closer look, but at first glance it reads as a knobbly ring)",
+   "verdict": "fits",
+   "note": "On a closer look the picture shows a fat curled beetle grub with ringed back, short legs and a head with jaws, which is a plain example of larvæ; but the shape is hard to read at a glance (it can pass for broccoli or a curly ring), so it fits in what it shows while being weak in how plainly it shows it.",
+   "round": "i1"
+  }
+ ]
+}

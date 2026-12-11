@@ -1,0 +1,32 @@
+{
+ "bird": "Casuarius casuarius",
+ "fills": [
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "a species of this form does really exist in the northern part of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "New Guinea and the neighbouring islands",
+   "why": "the book names them as the home of a species described before, and leaves open whether this bird is the same: it does not say that this bird lives there",
+   "fact": "nd1"
+  }
+ ]
+}

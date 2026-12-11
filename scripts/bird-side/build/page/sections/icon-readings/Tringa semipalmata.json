@@ -1,0 +1,14 @@
+{
+ "bird": "Tringa semipalmata",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "fiddler crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a broad domed shell on top, two round eyes under its rim, two big pincers held in front; no walking legs drawn (could also be: a face peeping out under a cap or helmet, or a hermit crab under its shell; a crab is much likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front with shell, eyes and two pincers (one drawn somewhat larger than the other), and fiddler crabs are crabs; it is a plain crab without marks of the particular kind, which a small icon cannot show anyway.",
+   "round": "i1"
+  }
+ ]
+}

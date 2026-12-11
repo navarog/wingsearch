@@ -1,0 +1,849 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phoenicurus ochruros",
+ "common": "Black Redstart",
+ "card": {
+  "id": 29,
+  "common": "Black Redstart",
+  "set": "european",
+  "points": 0.0,
+  "wingspan_cm": 24,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Native to mountains, this bird moved into bombed areas following World War II.",
+  "power": "Choose a habitat with no [egg]. Lay 1 [egg] on each bird in that habitat.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     0
+    ],
+    [
+     213,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "RUTICILLA TITHYS. Black Redstart.",
+     "text": "RUTICILLA TITHYS. Black Redstart.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Ruticilla tithys”, “Black Redstart”: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     8
+    ],
+    [
+     213,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "Tuat there are exceptions to all rules, applies to natural history as well as to other things, and we have an instance in point in the present species; for, whereas its ally, the Common Redstart, comes to us in spring for the purpose of spending the summer, the Black Redstart arrives in autumn, and takes its departure when the winter is over.",
+     "text": "That there are exceptions to all rules, applies to natural history as well as to other things, and we have an instance in point in the present species; for, whereas its ally, the Common Redstart, comes to us in spring for the purpose of spending the summer, the Black Redstart arrives in autumn, and takes its departure when the winter is over.",
+     "differences": [
+      {
+       "text_layer": "Tuat there",
+       "scan": "That there"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     13
+    ],
+    [
+     213,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "The Bramble Finch and the Redpole are hard-billed birds, and mainly live on seeds; the Black Redstart, on the other hand, feeds exclusively on insects; and hence we might naturally suppose that, in common with all insectivorous migrants, it would cross the Mediterranean in autumn, and the greater number do really proceed in that direction; but a partial migration westward also takes place, and seldom do the months of October and November recur without this bird appearing in one or other of the southern and western counties, particularly those of Sussex, Devonshire, and Cornwall.",
+     "text": "The Bramble Finch and the Redpole are hard-billed birds, and mainly live on seeds; the Black Redstart, on the other hand, feeds exclusively on insects; and hence we might naturally suppose that, in common with all insectivorous migrants, it would cross the Mediterranean in autumn, and the greater number do really proceed in that direction; but a partial migration westward also takes place, and seldom do the months of October and November recur without this bird appearing in one or other of the southern and western counties, particularly those of Sussex, Devonshire, and Cornwall.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     19
+    ],
+    [
+     213,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "That it proceeds still further west, and crosses the Irish Channel, is certain;. for it is occasionally found in many parts of Ireland at the same season.",
+     "text": "That it proceeds still further west, and crosses the Irish Channel, is certain; for it is occasionally found in many parts of Ireland at the same season.",
+     "differences": [
+      {
+       "text_layer": "certain;. for",
+       "scan": "certain; for"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     32
+    ],
+    [
+     213,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "As the bird breeds in Belgium, the north of France| and the whole of southern Germany, we might readily believe that it would perform the same duty in the British Islands; but I have never heard of an authentic instance of its so doing. | Although the habits and economy of the Auticilla Tithys are very similar to those of the Redstart, still they differ in certain points. ‘They are less arboreal than those of that bird, and present a striking resemblance to the habits of the more typical Savicoline—Wheatears, &c.",
+     "text": "As the bird breeds in Belgium, the north of France, and the whole of southern Germany, we might readily believe that it would perform the same duty in the British Islands; but I have never heard of an authentic instance of its so doing. Although the habits and economy of the Ruticilla Tithys are very similar to those of the Redstart, still they differ in certain points. They are less arboreal than those of that bird, and present a striking resemblance to the habits of the more typical Saxicolinæ—Wheatears, &c.",
+     "differences": [
+      {
+       "text_layer": "France| and",
+       "scan": "France, and"
+      },
+      {
+       "text_layer": "doing. | Although",
+       "scan": "doing. Although"
+      },
+      {
+       "text_layer": "Auticilla",
+       "scan": "Ruticilla"
+      },
+      {
+       "text_layer": "‘They are",
+       "scan": "They are"
+      },
+      {
+       "text_layer": "Savicoline—Wheatears",
+       "scan": "Saxicolinæ—Wheatears"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     37
+    ],
+    [
+     213,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "The Black Redstart evinces a greater partiality for stony and rocky places; and although I have seen it nesting in the outhouse of a German garden, the nest is more frequently placed in a crevice of a stone wall or in the cleft of a rock.",
+     "text": "The Black Redstart evinces a greater partiality for stony and rocky places; and although I have seen it nesting in the outhouse of a German garden, the nest is more frequently placed in a crevice of a stone wall or in the cleft of a rock.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 214,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     214,
+     37
+    ],
+    [
+     214,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "unnumbered page",
+     "text_layer": "Independently of the temperate and southern parts of Europe, this species ranges over the greater portion of North Africa.",
+     "text": "Independently of the temperate and southern parts of Europe, this species ranges over the greater portion of North Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range13",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 214,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     214,
+     39
+    ],
+    [
+     214,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "unnumbered page",
+     "text_layer": "The Baron de Sélys-Longchamps states, in his ‘Faune Belge,’ that the Black Redstart arrives in Belgium from the 20th to the 25th of March, and that it inhabits the large towns on the banks of the Meuse and Ourthe.",
+     "text": "The Baron de Sélys-Longchamps states, in his ‘Faune Belge,’ that the Black Redstart arrives in Belgium from the 20th to the 25th of March, and that it inhabits the large towns on the banks of the Meuse and Ourthe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 214,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     214,
+     41
+    ],
+    [
+     214,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "unnumbered page",
+     "text_layer": "It nests in the holes of walls and crevices of rocks; each couple selecting a hill or an edifice, whence they drive away all others of their species.",
+     "text": "It nests in the holes of walls and crevices of rocks; each couple selecting a hill or an edifice, whence they drive away all others of their species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 214,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     214,
+     42
+    ],
+    [
+     214,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "unnumbered page",
+     "text_layer": "on the summit of a church, upon a chimney, or top of a rock, pours out day and night its monotonous chant.",
+     "text": "on the summit of a church, upon a chimney, or top of a rock, pours out day and night its monotonous chant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 214,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     214,
+     45
+    ],
+    [
+     214,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "unnumbered page",
+     "text_layer": "According to M. Bailly, the nest is composed exteriorly of the fallen leaves of trees, moss, roots, straw, and small pieces of wool or cotton bound together, lined with hair, feathers, and grasses.",
+     "text": "According to M. Bailly, the nest is composed exteriorly of the fallen leaves of trees, moss, roots, straw, and small pieces of wool or cotton bound together, lined with hair, feathers, and grasses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 214,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     214,
+     46
+    ],
+    [
+     214,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are from four to six in number, of a pure and shining white.",
+     "text": "The eggs are from four to six in number, of a pure and shining white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     39
+    ],
+    [
+     213,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "Its eggs are white.",
+     "text": "Its eggs are white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n212/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food1",
+     "range3",
+     "habits1",
+     "nest1",
+     "range12",
+     "range13",
+     "nest4",
+     "habits3",
+     "nest5",
+     "nest6",
+     "eggs1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 213,
+   "parts": [
+    "Nat., tom. i. pp. 987, 988."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 213,
+   "parts": [
+    "Orn., vol. i. pl. 86. figs. 1 & 2."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 213,
+   "parts": [
+    [
+     "Had it been a",
+     "British ornithologists."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 213,
+   "parts": [
+    [
+     "In the counties",
+     "opposite side."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 213,
+   "parts": [
+    [
+     "That the specific",
+     "this species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 213,
+   "parts": [
+    [
+     "In this respect",
+     "very similar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 213,
+   "parts": [
+    [
+     "“The Black Redstart",
+     "of April."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 213,
+   "parts": [
+    "They frequent the cliffs and rocks along the",
+    {
+     "leaf": 214,
+     "p": [
+      "coast above high-water",
+      "to them."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 214,
+   "parts": [
+    [
+     "They may also",
+     "the Flycatchers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 214,
+   "parts": [
+    "They will sometimes perch on bushes."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 214,
+   "parts": [
+    [
+     "During the first",
+     "its place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 214,
+   "parts": [
+    [
+     "I have never",
+     "to April."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 214,
+   "parts": [
+    [
+     "I often find",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 214,
+   "parts": [
+    [
+     "On November 2nd,",
+     "Bristol Channel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 214,
+   "parts": [
+    [
+     "The majority of",
+     "and shy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 214,
+   "parts": [
+    [
+     "Indeed, they appear",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 214,
+   "parts": [
+    [
+     "In plumage this",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 214,
+   "parts": [
+    [
+     "I feel certain",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 214,
+   "parts": [
+    [
+     "Young males, with",
+     "black male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 214,
+   "parts": [
+    [
+     "The stomachs of",
+     "immense woodlouse.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food1",
+  "range3",
+  "habits1",
+  "nest1",
+  "range12",
+  "range13",
+  "nest4",
+  "habits3",
+  "nest5",
+  "nest6",
+  "eggs1"
+ ]
+}

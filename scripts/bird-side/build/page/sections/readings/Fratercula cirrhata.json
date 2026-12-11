@@ -1,0 +1,904 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every year, as the summer breeding season nears, yellow tufts appear on this puffin, on males and females alike. They are its most distinctive mark, and it is named for them.",
+   "key_sha256": "ed320fab143883bdbe94a44ab1398e083f440f85a486fc8bf09cfe1ce225c216",
+   "note": "The line matches 'yellow tufts ... appear annually on […]' and 'most distinctive feature […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other puffin is as big.",
+   "key_sha256": "0e4eeb7b1244c58765ea3f9d6f25d0bcf04ee36fc0c87afa11ac1b8e663036c8",
+   "note": "The grounds say 'making them the […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the tufts crests. Of the grown bird in summer it says:",
+   "key_sha256": "5dc88f77d61e693fab9335eaad334ed29077d0f51e614fdeb71f2001609e6326",
+   "note": "The 1903 Coues Key heads its entry 'Adult ♂ ♀, in summer: Crests about 4 inches long, straw-yellow', so its 'crests' are the yellow tufts the article names.",
+   "rests_on": [
+    "crests",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tufts are moulted in the feeding season, and legs, bill and feathers turn much duller.",
+   "key_sha256": "07515f5f9a1878339f3f9beb70efcb8610d5b9bca9c4eb9f2bce8cad9824165f",
+   "note": "The grounds say 'During the feeding […]'; 'much duller' keeps the 'much'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on adults in winter: crests shed, and the white of the face turned dusky.",
+   "key_sha256": "cb8f1e519ec5bfaef81d521ec7db23db5a5d88cbcc93bced876abeaf3dbcd4a8",
+   "note": "The 1903 Coues Key says 'Adults in winter: ... crests shed, and white of face replaced by dusky'.",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 35 cm",
+   "key_sha256": "2c023160a9c976c53da9ea46857b28dd5a5f55526aa4c5acb8f69c9aeffec48d",
+   "note": "The grounds say 'around 35 cm […]', and the line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly black, with a white patch on its face. The very thick bill is mainly red, partly yellow, and now and then marked with green.",
+   "key_sha256": "92a812968dd9e7b7e7a4090c0708669cedbaeffa5f52f91872c8eafd6cfe2ad2",
+   "note": "The grounds say 'primarily black with […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer its face is bright white and its feet turn bright red. A 1903 book calls bill, feet and eye-ring vermilion.",
+   "key_sha256": "4481d1f2cc12a77c07ba8e2fc91b0207409804890ed05b1a50a809661c9ff903",
+   "note": "The grounds say 'Their feet become […]', and the 1903 Coues Key says 'Bill, feet, and eye-ring vermilion'.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "bill"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird looks like a winter adult, but its breast is grey-brown, its belly white, and its bill shallow and yellowish-brown.",
+   "key_sha256": "2c06896dfd3e8170ed18efd36c5dc78eed99d5aad59969b484180eccc18c4ed6",
+   "note": "The grounds say 'resemble winter adults […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the young have no crests and no white face; chicks in down are sooty all over, only paler below.",
+   "key_sha256": "1ad50c397385390600afbecb6d25828fc9ae48f55011379ea32b80205cdd115f",
+   "note": "The 1903 Coues Key says 'Young: No crests, and no white face' and 'Nestlings in down uniformly sooty, only paler below'.",
+   "rests_on": [
+    "young",
+    "nestlings"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It typically chooses cliffs or islands that predators can hardly reach, with rich waters close by, and high enough for it to get into the air.",
+   "key_sha256": "25421cb39de0ab5a88662d2823a9897f5842ff2d1bbc273dc60ec2c540b1c325",
+   "note": "The source says the sites are \"relatively inaccessible […]\". The line's \"predators can hardly reach\" drops \"relatively\" and can be read as nearly unreachable. The rest (\"close to productive waters\", \"high enough that […]\") is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ideal place is steep, yet has fairly soft soil and grass, so that burrows can be made.",
+   "key_sha256": "4996b3f273ceeceb1d2ab5ebe98d02eeed78acc0b906acb2ec015bd17ec66fb8",
+   "note": "\"Ideal habitat is […]\": \"fairly soft\" keeps \"relatively soft\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dives from the surface of the sea for its food: fish of many kinds and sea animals without backbones (invertebrates).",
+   "key_sha256": "e2370f7d977e6dbc37b8bc1fbfc7d1d824b512207f75503ccc73fb340136ea9f",
+   "note": "\"feed on a […]\" carries the line.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds depend largely on invertebrates, squid and krill above all.",
+   "key_sha256": "b0892fa115126f62e21c4c715f656bbc7581d27bf3336944a80bc6945034fe5f",
+   "note": "\"Adult puffins largely […]\": \"largely\" and \"especially\" are kept as \"largely\" and \"above all\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks at colonies on the coast get mostly fish, sandlance and rockfish for example. At colonies nearer the open sea, chicks depend more on invertebrates.",
+   "key_sha256": "4f7fd6657b4c891cc58acf2738bbc46a48a97c29036328774fe4fa28c2e1db26",
+   "note": "\"Nestlings at coastal […]\": \"mostly\" keeps \"primarily\", and \"for example\" keeps \"such as\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A puffin’s bill can hold small fish in large numbers; so loaded, the bird carries them to its chick.",
+   "key_sha256": "33398f040b2ff55c8f4fac26b579c4ad6f4f236294bf1af490d6375c405c09e6",
+   "note": "\"can store large […]\" carries the line.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "6c1cab7b0713bcb4a6156745548a68e46d855ba71b12c42e2ef131ceb25c45e5",
+   "note": "\"A single egg […]\" gives 1 egg.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: about 45 days",
+   "key_sha256": "59218d7fe32b25e6c0f27f99ba2e0d1ef70e68c4a1b675a074bbfc0546f526a2",
+   "note": "\"incubated by both […]\": the hedge \"about\" and the figure are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leaves the nest at: 40–55 days",
+   "key_sha256": "6253879aa05e593e4d4d58a2a2dd0ec60709ed8a930485ceed5c4d51af81bd01",
+   "note": "\"Fledglings leave the […]\" matches the span and the unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it usually digs a plain burrow with its bill and feet. Now and then a gap between rocks serves instead.",
+   "key_sha256": "8bb30bd983b151bd581e15d94151a958d06a5caab5acd0324bb229e99c7b883a",
+   "note": "\"usually a simple […]\": \"usually\" is kept and \"now and then\" keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is usually laid in June, and both parents sit on it.",
+   "key_sha256": "e2b98246579c04dac0b29bb01088fc49769f157e485f1177a392b5f4bd7b3baf",
+   "note": "The grounds say \"A single egg […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is pale buff or pure white, without gloss, very often with faint dull-purplish marks.",
+   "key_sha256": "55e9666f0cef62b7348cd057c68b5b4bab2a424ec55cec168fb3daa84f6ef368",
+   "note": "The grounds say \"pure white or […]\", \"without gloss\" and \"very often have […]\". \"Faint\" is a fair plain word for \"barely perceptible\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nest4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on isolated islands. More than 25,000 pairs have been counted in just one colony, off British Columbia’s coast.",
+   "key_sha256": "c0965d5e0e67347430584ac110b9ce34aaf5012ee5ec5590b8dc0dfe1181e421",
+   "note": "The grounds say \"isolated islands: over […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are fairly short: they are made for diving, for swimming under water and for catching prey. Gliding it cannot do.",
+   "key_sha256": "fbe60a0559cc480bc675912fbedc0d94eeeabe150c44f8950cb1eb97460257f8",
+   "note": "The grounds say \"relatively short, adapted […]\". The line matches and only leaves out the comparison with other alcids.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peregrine falcons, bald eagles, snowy owls and other birds of prey hunt it, and so do mammals, the Arctic fox for one.",
+   "key_sha256": "5f4f72b08b2835aab40a6fa129ed9608c0b75d9f1d7dc2fc9a6ce58973436525",
+   "note": "The grounds say \"various avian raptors […]\". The line keeps these as examples.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Foxes seem to like puffin better than other birds, which makes it a main target.",
+   "key_sha256": "712293ab4c3807e177254d0ccf227567ae0a4bd0847d804617a57519cd42e865",
+   "note": "The grounds say \"Foxes seem to […]\". The line keeps the hedge \"seem\".",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hard-to-reach cliffs and islands without any mammals keep it safe from hunters on land. Laying the egg in a burrow guards it from egg thieves such as gulls and ravens.",
+   "key_sha256": "93f27619dcac14a4c5e5dd51258aa40ce93f8682ecdf8aab86dffa527ecc4c0d",
+   "note": "The grounds say \"inaccessible cliffs and […]\" and burrows protect \"from egg-scavengers […]\". The line matches.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alaska is filled whole, though the sentence names only its south-east and the Aleutian Islands. Washington, British Columbia and Kamchatka are filled whole too.",
+   "key_sha256": "733c4f2a71ec1782b25f1a5e092db512cde0a4fd2585bb92c6954858d0928a60",
+   "note": "The legend fills Alaska for \"southeastern Alaska and […]\", and the line says openly that Alaska is filled whole on that basis. Washington, British Columbia and Kamchatka are also filled under Breeds, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the summer breeding season it nests in dense colonies: all over the Sea of Okhotsk, on the Kuril Islands and Kamchatka, along the Aleutian Islands and south-eastern Alaska, and on to British Columbia and Washington state.",
+   "key_sha256": "545f0f61b1818defce35d4025a45a5db0146910aba9d62baf748a9b0acb3f0fd",
+   "note": "The line gives the same places as \"dense breeding colonies […]\", only in reverse order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it spreads over the whole North Pacific, south as far as Japan and California, and is almost always at sea.",
+   "key_sha256": "c91050217fa5d5af849f94c1fed60d408a6989114ea6629a68554fed94b3d965",
+   "note": "The grounds say \"winter ... almost exclusively at […]\". \"Almost always\" keeps the hedge of \"almost exclusively\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: coasts and islands of the North Pacific; south in winter to Japan and to islands of southern California; by accident on the Atlantic coast, as far as Maine.",
+   "key_sha256": "930a89fd1ec1aaab30932712a79264ec9fc0521fe172c0f7b338d2ba00385fcb",
+   "note": "The book's words carry every part of the line: 'Coasts and islands of North Pacific, S. in winter … to Santa Barbara Islands, southern California … to Japan; accidental on Atlantic coast to Maine.' The 1903 date matches the ground.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of a “loomery” of this bird on the Farallones, off San Francisco.",
+   "key_sha256": "b4b5e71b0beca18770e995970bcc7f97643fcacf81a6dd66afc19eb04967cc94",
+   "note": "The ground reads 'There is a loomery of this species as far south […] Farallones, off San Francisco', from the 1903 Coues book.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a relatively abundant seabird of the North Pacific Ocean.",
+   "key_sha256": "9e9b624afe7c526a3eee536ae5abf7a4ca6164f9e3603ec59c8bf28434aa82cd",
+   "note": "The ground reads 'a relatively abundant […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Harvesting tufted puffins is now against the law, or discouraged, all over their range.",
+   "key_sha256": "c6152c656b8f94c47989d7fa338fd2c844213ac4c28cd3694552933ae96a2762",
+   "note": "The ground reads 'Currently, harvesting of […].'",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From October 2016 to January 2017, puffins died in great numbers on St. Paul Island in Alaska. This has been put down to changes in the ecosystem that came with climate change.",
+   "key_sha256": "6a30a23e9e2661fec3f012aa2c4dc2080dd042de92433b65f83c6f9f5e191b17",
+   "note": "The ground reads 'A mass die […].' Like the ground, the line says 'puffins' and not tufted puffins only.",
+   "rests_on": [
+    "wp:Predators_and_threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the Aleuts of Alaska sewed about 45 puffin skins together into one garment, the parka, using this bird’s skins and the horned puffin’s.",
+   "key_sha256": "2c28b389c4b9fefbe4701de650cbf04dd07552add45ba29ea2da026e27bac23e",
+   "note": "The ground reads 'Skins both of the Tufted and of the Horned Puffin are much used by the Aleuts of Alaska for clothing, about 45 being sewn together to make a garment called the parka.' The hedge 'about 45' is kept.",
+   "rests_on": [
+    "parka"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article adds that the parkas were tough and worn with the feathers inside, and that the silky tufts went into ornaments.",
+   "key_sha256": "4d00e0c69673e4215e28a06f2ae1624b307657c590949f9acfb866eef97df3c9",
+   "note": "The ground reads 'Skins were used […].'",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until it is three, a tufted puffin may live wholly at sea. When it does come to land, it is only for breeding, at the nesting cliffs where it hatched.",
+   "key_sha256": "6d74aab201a8933611711f122a45185411d53f58cbbb20fa49565c6e23093f3f",
+   "note": "The ground reads 'may be purely aquatic … until they are […].' The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look much like another bird, the rhinoceros auklet. At first they were taken for a species of their own and named Sagmatorrhina lathami, which means “Latham’s saddle-billed auk”.",
+   "key_sha256": "494341d11215c11e52c11af8bdbba4080610310a95e182af0a183a2628d844c4",
+   "note": "The ground reads 'The juveniles, due […]\")'. It also says they resemble a rhinoceros auklet (Cerorhinca monocerata).",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Fratercula cirrhata. The second word is Latin and means “curly-headed”; a cirrus is a curl of hair.",
+   "key_sha256": "3e91cf51701ca383aa8fffb1edaa438647459799a2ef7e69e5ef3fd5c678647b",
+   "note": "The ground reads 'The specific name […]', with the name Fratercula cirrhata.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book spells it cirrata and translates it “having curly locks”.",
+   "key_sha256": "8deaf9208f043604f22ed0608415308257a1581256006b7e3f64d427e012ab57",
+   "note": "Coues 1903 prints \"L. cirra'ta. (Lat. cirrata, having curly locks.\" The line gives the spelling, the gloss and the year as the grounds show them.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fratercula goes back to a Medieval Latin word for a friar: the black and white feathers look like a monk’s robes.",
+   "key_sha256": "9a01e51b12031ded927429cc0156645d783ac469253013ef54b17508c25b05b9",
+   "note": "\"comes from the […]\". The line is a plain restatement of this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific coast of Russia it is a familiar bird and is called toporok. The word means “small axe” and hints at the bill’s shape.",
+   "key_sha256": "8de4236296f6280494dc66eeb9fdbaddb5d0c8a6f5805bb4e111cbf3197ff45c",
+   "note": "\"a familiar bird […]\". The line says the same.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another English name for it is crested puffin.",
+   "key_sha256": "1af3b3e8b36e273acab7c4bd929afd27bf1c5c7efeb279188f9ac7e38416adf0",
+   "note": "\"The tufted puffin […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two sources: the length is Wikipedia’s, the wingspan a 1903 book’s. Wikipedia’s article calls the wingspan similar to the length.",
+   "key_sha256": "066ed91bfc4e9d40e25c90e0b3f51e4fd9767ce81312121217c6c8dd7c6c4fb6",
+   "note": "Wikipedia gives \"around 35 cm … with a similar wingspan\", matching \"about 35 cm\". Coues 1903 gives \"extent 27.00\" inches, which is 68.6 cm and is the wingspan, so both sources and the similarity remark are right.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "extn"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills rest on one sentence of Wikipedia’s about the breeding colonies. Not filled: the Kuril Islands and the Sea of Okhotsk (no areas of the map’s set); Japan and California (named only as ends of the winter range); Russia’s Pacific coast beyond Kamchatka. A 1903 book fills nothing: it names coasts and islands, among them the Farallones, the ends of the winter range, and Maine as an accident.",
+   "key_sha256": "f1eed0beaaf9d670fdf3e5147813c3e792cc5109b750e21f848972b3c0aeec42",
+   "note": "The fills (Washington, British Columbia, Alaska, Kamchatka) rest on the one breeding-colony sentence. Japan and California appear only as \"south to Japan […]\" in the winter sentence, the Russian coast only in the toporok sentence, and the 1903 book names coasts, islands, the Farallones, the winter limits and \"accidental … to Maine\". The map's set is not among the grounds, but the Kuril Islands are a group of islands and the Sea of Okhotsk is a sea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1",
+    "range2",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Washington” and “British Columbia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Washington state and British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "08ccb088519f0089c94220279506e3e301d7a7b0638456908fe9c74420ec1148",
+   "note": "\"form dense breeding colonies … from Washington state […]\". The sentence names both lands as places where the bird breeds, at one end of the breeding range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southeastern Alaska and the Aleutian Islands”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "560388cdff4f2d0348be61561fe9741d1074cfae9fe73817a53505115904d69a",
+   "note": "\"breeding colonies … throughout southeastern Alaska […]\". This names breeding in a part of Alaska; the page fills the whole area by its part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kamchatka” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kamchatka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8c9c038a4d0d31ad84c6a4dfb6216ed76e69004241d6dfb3af8649f9a7152a98",
+   "note": "\"breeding colonies … Kamchatka\". Kamchatka is named, without a hedge, as a place where the bird breeds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow tufts",
+   "key_sha256": "6c1bca31211dc503b2f7a55754c3e53a682110edd23587a1d0e239b74336815b",
+   "note": "The part under the title is about the tufts: \"Their most distinctive […]\", Coues's \"Crests … straw-yellow\", and their moult. The title claims nothing beyond these lines.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "crests",
+    "wp:Description/p2/s2",
+    "crests",
+    "wp:Description/p2/s4",
+    "winter",
+    "cap721"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "73eef5fcdbcb366c4f04e105c88e55c8606a29822f73beee22ff70f67d7b02ff",
+   "note": "Wikidata gives 'mass: 774 gram', with the role 'adult weight', so the title 'How heavy' fits the figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "a1d8368834900c462684e11201a66583e7d80657b3b67702c5730e0ecd1b1f3b",
+   "note": "The figure is Wikidata's 'mass: 774 gram', marked 'adult weight', so 'for an adult' is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "3e0b7efff1bdedbffe8ae484c3a70129fb2a5d6c7734c522b2e8840a3f263d77",
+   "note": "Coues gives 'extent 27.00', his measure of the spread wings, and 68.6 cm matches 27 inches. 'Wings spread' names that measure.",
+   "rests_on": [
+    "extn"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s measure.",
+   "key_sha256": "1d104165fba902df33266beafb334e4231f36c31d290f3dbe677e3b78dc29bd2",
+   "note": "The figure rests on Coues, 'Key to North American Birds, vol. 2, 1903', which is a book of 1903.",
+   "rests_on": [
+    "extn"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure:",
+   "key_sha256": "5fa5b0bc23b9f9d8ef4d81b9163e8636fc0058bb63e36bb14a8a0fd42a4ff67f",
+   "note": "Wikidata says 'wingspan: 0.662 metre'. The line claims only that it is Wikidata's figure, though the cited study's title is about the Atlantic puffin.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "05713c660bf2b518d3e16c5a1f7705bc7bbf0a8a0b74189436535140a7e82c51",
+   "note": "The article says 'around 35 cm […]', which fits 'Its length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c829f84d04e34a6de217c325fb5d6e370f414e4569e85c66be3c9c578fdf8c4f",
+   "note": "Coues's 'extent 27.00' is the spread of the wings, shown as 68.6 cm.",
+   "rests_on": [
+    "extn"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cf874e3c1bb36a75b0f606850525c67728e8198621c60b7dfc6df7fe61b892b6",
+   "note": "The part holds length, weight and wingspan figures and lines on colour, bill and juvenile plumage, so 'Size and look' fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "extn",
+    "wd:P2050",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "bill",
+    "wp:Description/p4/s1",
+    "young",
+    "nestlings"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "8f4493f7fe78ad5f9a8248ae919344f86d761ce3181b17a341e39ac61d79fbcb",
+   "note": "The quotation 'Egg single, rough, dead-white' is from Coues's 1903 'Key to North American Birds'.",
+   "rests_on": [
+    "egg"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the page shows 'wild'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flight and enemies",
+   "key_sha256": "9295fb5c2271eca63d4985bc26410a7e404f52e0557819a87d1a38f1da2c2193",
+   "note": "The part holds the wings 'adapted for diving […]' and its predators, 'snowy owls, bald […]'. 'Flight and enemies' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Predators_and_threats/p1/s1",
+    "wp:Predators_and_threats/p1/s2",
+    "wp:Predators_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "6e2e841b45049bb7c20bac8f992ede1af08c176cf226a7cc6e775b7ce335d5ef",
+   "note": "The part holds where it breeds ('dense breeding colonies … from Washington state […] … Sea of Okhotsk') and where it winters ('throughout the North […]'), plus Coues 1903 on its range. 'Where it lives' is a plain title that claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It typically chooses cliffs or islands that are fairly hard for predators to reach, with rich waters close by, and high enough for it to get into the air.",
+   "key_sha256": "d50680db54738ea0e6b02eec527ba5760a6bf01a120453cca2002b3f6370cca4",
+   "note": "The line keeps the hedge 'typically'. 'Relatively inaccessible to […]' are rendered faithfully in plainer words, and nothing is added.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The fills rest on one sentence of Wikipedia’s about the breeding colonies. Not filled: the Kuril Islands and the Sea of Okhotsk (no areas of the map’s set); Japan and California (named only as ends of the winter range). Russia is filled only in Kamchatka, the part that sentence names. A 1903 book fills nothing: it names coasts and islands, among them the Farallones, the ends of the winter range, and Maine as an accident.",
+   "key_sha256": "1b496ff3826ed2f7345c9de38c9110192e63ddb6cea40c31952a86b191c4295e",
+   "note": "The Wikipedia part holds: the breeding sentence names Washington state, British Columbia, southeastern Alaska and Kamchatka, and the winter sentence names Japan and California only as the southern ends, \"south to Japan […]\". But the 1903 book says \"There is a loomery of this species as far south […] Farallones, off San Francisco, Cal.\", a breeding colony in California, so \"named only as ends of the winter range\" and \"it names coasts and islands\" play down what the grounds say of California.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1",
+    "range2",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula cirrhata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The fills rest on one sentence of Wikipedia’s about the breeding colonies. Not filled: the Kuril Islands and the Sea of Okhotsk (no areas of the map’s set); Japan and California (for Wikipedia, ends of the winter range only). Russia is filled only in Kamchatka, the part that sentence names. A 1903 book fills nothing: its places are coasts and islands, limits of the range (Japan, southern California, and the Farallones off California for a “loomery”), and Maine as an accident.",
+   "key_sha256": "3934034b0b2a5e9504e526e3742fe1e4d5e6e6240833c4b97488ad9524d7bc56",
+   "note": "The map's breeding fills (Washington, British Columbia, Alaska, Kamchatka) match the colonies sentence, and Japan and California stand only as limits in \"south to Japan […]\". The 1903 book's places are limits (\"S. in winter … to\", \"as far south […] Farallones\") and an accident (\"accidental on Atlantic coast to Maine\"), so it fills nothing. The map's list of areas is not among the grounds, so the claim that the Kuril Islands and Sea of Okhotsk are not on it is taken from the note itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1",
+    "range2",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  }
+ ]
+}

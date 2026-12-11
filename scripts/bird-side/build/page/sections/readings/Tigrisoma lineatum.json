@@ -1,0 +1,718 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is dark reddish-brown on its chest, neck and head, and a white stripe runs down the middle of the front of its neck.",
+   "key_sha256": "b61ee7974e2a4f0765a101abf12e73b9ce3d0db0c52c8983d3089d6b236555d1",
+   "note": "Matches \"The adult's head […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head and neck are reddish-brown and not mainly grey: by that, a grown bird is fairly easy to tell from two other tiger herons, the fasciated and the bare-throated.",
+   "key_sha256": "6bb5cbde597e2addead5f87991dcd038dc953fd606ab5ecd12232ef755a8b928",
+   "note": "Matches \"relatively easy to […]\". \"Fairly easy\" keeps the hedge \"relatively\".",
+   "rests_on": [
+    "wp:Similar_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Telling the young birds apart is far harder.",
+   "key_sha256": "4917fe38c5b4dc444578e18f62a25ba02f819ace71ae04148fdd9f43fa77bf48",
+   "note": "\"Young birds, however […]\" carries \"far harder\".",
+   "rests_on": [
+    "wp:Similar_species/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female look much alike in their feathers.",
+   "key_sha256": "2b053d84598f97ad66d11cafb72dfd3e4f45edb85949d5202c4507cf5dd3c089",
+   "note": "\"The sexes are […]\" is said in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 66–76 cm",
+   "key_sha256": "aa1ef2ee054eed94aa286201b5c4244cf39110e923541a02db226cef480ffc5a",
+   "note": "The sentence gives \"(66–76 cm […]\": same span, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 630–980 g",
+   "key_sha256": "4710f77f57ed981990547b84d00249666e0254287e6991e8e7221c174b080559",
+   "note": "The sentence gives \"a mass between […]\": same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a heron it is of medium size. The bill is stout, yellowish to dusky in colour; the legs are a dull green.",
+   "key_sha256": "a1b3d203d52a24a139419fd4093013e3fd28105d0480268d552624b245fff650",
+   "note": "Matches \"a medium-sized heron\" and \"Its stout bill […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bright yellow: the coloured part of its eyes, the ring round each eye and the skin between eye and bill.",
+   "key_sha256": "173216f802ed4f75dc04f82999b0969eeb1c629456704e5218c26a9306ef621d",
+   "note": "\"Its irides, loral […]\": the irides, the orbital ring and the loral skin are rendered correctly in plain words.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rest of its upper side is brownish, with fine wavy black lines. Its belly is buff-brown, as is the patch under its tail, and its sides have black and white bars.",
+   "key_sha256": "48ff542a49c78e3d4fcdd56096cdef2a9c0a18bc9c645373b7bcbee3de529154",
+   "note": "Matches \"remainder of its […]\". The vent is rendered plainly as the patch under the tail.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Narrow white bars cross its black tail.",
+   "key_sha256": "0bc676857889213927ece02506566f2f366cb39d97bcf9edf6cb7f47c662cec4",
+   "note": "Matches \"Its tail is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is rusty-buff all over, with coarse black bars. The bands of black and buff show most strongly on its wings.",
+   "key_sha256": "35204fb221a72517d6d7ecf9bca48d2380a2d3425939579ade106fc564271266",
+   "note": "The ground says the juvenile is \"rusty-buff […]\" and that the wing banding is \"especially pronounced\"; the line keeps all of this.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "White are its throat, its belly and the middle of its chest.",
+   "key_sha256": "70d031eea385f62d8017495e2257c054d717e50ec26e9b1bd2a3eab287924821",
+   "note": "The ground says \"Its throat, central […]\", which matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of wetlands and keeps close to water most of the time.",
+   "key_sha256": "ec47dad56aa456f8f7d6c84926771302d65974744667b8132b962a527649ed31",
+   "note": "The ground says \"found in wetlands\" and \"spends most of […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "alt1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly stays below: 500 m",
+   "key_sha256": "9480b1a1cc7ad8386da214cf8ce3b4ca22f805ac963329153b277d7a110a8f8a",
+   "note": "The ground says \"generally occurs below […]\"; \"mostly stays below\" keeps the hedge, and the figure and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "alt2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Found in Colombia: up to 1,600 m",
+   "key_sha256": "f40e211f193fbe9f84c9b3de6e041f5e082496a95c79c771b835822042eaa5c6",
+   "note": "The ground says only that it \"has been […]\" in Colombia. \"Found in Colombia: up to 1,600 m\" can be read as its usual range there rather than a record.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its hunting places are typically shallow pools and wet patches of forest.",
+   "key_sha256": "9087e76fdf247c24b3ecc44865cfb97b6deb0ac70914cfdc53b09ce032954942",
+   "note": "The ground says it \"typically hunts […]\". The line's \"typically\" for the hunting places fairly follows that sentence.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large share of its food comes from the water: fish, water beetles, crustaceans and the larvae (the young) of dragonflies.",
+   "key_sha256": "47e8eb2d38b00ec47cddffce924bc99f8d1414d8993ef019c89648c180c8ff54",
+   "note": "The ground says \"much of the ... diet is aquatic […]\"; \"a large share\" keeps the hedge.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grasshoppers and grown dragonflies are on its list too.",
+   "key_sha256": "fb8264edd7f561a2bcf1737945382a281577b40fd88ce066d4b91fd04ac2276f",
+   "note": "The ground says \"It also takes […]\", which matches the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active mostly in the half-light of dusk and dawn.",
+   "key_sha256": "55fd37cedfad157287c8a25bb7591217205684eef32f4e86b04968a7410643bb",
+   "note": "The ground says \"largely crepuscular\"; \"active mostly in the half-light of dusk and dawn\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it keeps to itself.",
+   "key_sha256": "697ee9eb215d530ae7ceb5281401bf1538c7272907c594f7e29802e0933b267d",
+   "note": "The ground says \"generally solitary\"; \"as a rule it keeps to itself\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it hunts it is typically alone. It stands hunched and waits for its prey.",
+   "key_sha256": "ad7f90f2931552bc6b0a4520138f382cd72a9c8fb6a85b9bdae4cc7f86389934",
+   "note": "Grounds: \"typically hunts alone […]\". The line leaves out the place, which is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its chief call is a deep hoot that comes in pairs, often at night.",
+   "key_sha256": "c9c2f6111e60584ae10df89911c92d838ea8a9b599ce0515ed4f2935820d3e39",
+   "note": "Grounds: \"main call is […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another call is a quick run of sharp “wok” notes that grow quieter and slower as they go.",
+   "key_sha256": "c4b6d7d3d46f411f4745c73e67dc90bc0550c15ece257ed068cb6257e9b9c73e",
+   "note": "Grounds: \"a fast series […]\". Quieter and slower matches this.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A third is a long-drawn hoot that climbs steeply at its close; the article writes it “ooooooo-ooh”.",
+   "key_sha256": "6b8adf3806cdcaf5a4945eac0efad2a56780bee80823b6573ac0de4577bfef78",
+   "note": "Grounds: \"a prolonged hoot […]\". \"Climbs steeply\" is a fair plain rendering of \"rises markedly\".",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Central America” is drawn as seven countries, from Guatemala and Belize down to Panama, each filled whole; the sentence names the region only as the place where the range begins. Colombia is filled whole, though its sentence tells only how high up the bird has been found there.",
+   "key_sha256": "4407e02ab5c3a9a871e3a91b74711c9c037e7fbcb744f8b3100b9bb10f3e2961",
+   "note": "The legend and map grounds show the seven countries and Colombia filled as \"Lives\". The line rightly says the sentences only name Central America as where the range starts (\"from Central America\") and Colombia only for a height record (\"recorded as high […] ... in Colombia\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins in Central America and runs on through a large part of South America.",
+   "key_sha256": "8382a3a8efa5f8a16d20b8ddb84a6b9aa53b55eb7f8caead10bd28a98a797947",
+   "note": "Grounds: \"from Central America […]\". \"A large part\" matches \"much of\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Colombia it has been found far higher up than is usual for it.",
+   "key_sha256": "873c0a353d86a78e0bedb7e2523d8596a2376b41231fb6585cc7db3050467f50",
+   "note": "Grounds: \"generally occurs below […] ... in Colombia\". That is well above its usual height.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is huge: the article gives that as the reason for its status.",
+   "key_sha256": "9902e09f63ca022717037e93a9b2d1fa32d459521e68b30708c2c8fca4343e31",
+   "note": "Grounds: \"its range is […]\". The \"so\" gives the range as the reason.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has yet worked out how many of these herons there are, or whether they are becoming more or fewer.",
+   "key_sha256": "415849a917768a97baed64802b18c341965b7d5115ce6207f596469c32986cd4",
+   "note": "Grounds: \"population size and […]\". The line says this in plainer words.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Tigrisoma lineatum, is put together from old words: “tiger” and “body” in Ancient Greek, and “marked with lines” in Latin.",
+   "key_sha256": "e5ec35a1e0adc03ff61534c15f1d52def1bda57e8eac97c65422885722e5433a",
+   "note": "Grounds: \"Ancient Greek tigris […]\"\" and \"Latin lineatus meaning […]\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird needs some five years before it wears the feathers of a grown bird.",
+   "key_sha256": "7d42a0434c979e2f54ce2a76440b6d85608e2cfb78182ed4e428dfb908ed2074",
+   "note": "Grounds: \"It takes some […].\" The line keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other tiger herons carry feathers of a kind called powder down on their backs. This one has none there.",
+   "key_sha256": "235040e3df8b907a8bde92cf90d0a773dc7d1780a98f8de43fb6ff198122cd0e",
+   "note": "\"Unlike other tiger […]\" implies the others have them there. The line says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A French scholar, the Comte de Buffon, described this heron in 1780 in his work Histoire Naturelle des Oiseaux. He had before him a specimen collected at Cayenne, in French Guiana.",
+   "key_sha256": "770741a42ef7b9e0f33a598a4a777418f49cd5feb1b7227c2ab8c33b664dc1a2",
+   "note": "Buffon, 1780, Histoire Naturelle des Oiseaux and a specimen collected […] all match. \"Scholar\" is a plainer word for \"polymath\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "François-Nicolas Martinet engraved a picture of it, coloured by hand, for the plates that went with Buffon’s text.",
+   "key_sha256": "390b5c9a7a15a70476b87d5c42ac840d51888d69c39c63182de776ca5164a093",
+   "note": "\"hand-coloured plate […] … to accompany Buffon's text\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buffon gave it no scientific name, and neither did the words under the plate. A Dutch naturalist, Pieter Boddaert, gave it one in 1783: Ardea lineata.",
+   "key_sha256": "ccc993e39bc6fab66f82eda84ab90180bf3211b2238d0eb037ebebe64ddb65a1",
+   "note": "\"Neither the plate […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Tigrisoma, a group that William Swainson, an English naturalist, set up in 1827.",
+   "key_sha256": "b768559756ee3c9f2db2d892c548f13a02295911d197c9fc94ebc13ca6b2d213",
+   "note": "\"now placed in […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies of it are recognised.",
+   "key_sha256": "f053c805468ad2daf55af44965aa7acff91d3b93f821f8fec1ee28dc738fb59c",
+   "note": "Grounds: \"Two subspecies are recognised\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the herons, a family of birds that science calls Ardeidae.",
+   "key_sha256": "f2cc4f949057d9af45cb47cc2ae577b8c354b327e456bb8daa9cc2f9f0139218",
+   "note": "Grounds: \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rufescent tiger heron”, the revision of 23 October 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q333239, as it stood on 6 December 2026: no wingspan.",
+   "key_sha256": "b5b9339d039c752586e9b336fc78cb4622c5664a8651a68b40042ab94d51b327",
+   "note": "No sentence, box row, list item or caption of the article gives a wingspan. The Wikidata statements hold no P2050, only P141, P181, P7725 and P7770."
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up the heron lives.",
+   "key_sha256": "e2ac0c47a33b9813d22a27d95af3bb0566ff03a2f0c8e031bc5e7b93d24dfa39",
+   "note": "The figures beside the note are \"generally occurs below […]\" and \"recorded as high […] … in Colombia\". Both speak of the heights at which the bird occurs, so the note claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A shrimp stands for “crustaceans”; the insect beside it stands for “grasshoppers”.",
+   "key_sha256": "8285df7d27d6edd26ee2656bb86bbcbf73a962fef923b34cd7dbb9392c3c7c78",
+   "note": "The words \"crustaceans\" and \"grasshoppers\" are Wikipedia's (\"fish, crustaceans, water beetles\"; \"adult dragonflies and grasshoppers\"). A shrimp for crustaceans and an insect (a cricket) for grasshoppers is a fair account of the pictures.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for two sentences of Wikipedia’s. Of South America only Colombia is filled, the one land of that continent the lines below name; they say the heron lives through a large part of the continent, but not which part. French Guiana, named under Its names as the place where the first described bird was collected, is left plain: that tells of a single bird long ago, not of the range.",
+   "key_sha256": "44705f1d11f59ccd5a95af477353e225a686600acadee56b1ad1148aba2f0b5b",
+   "note": "The note matches the map's fills (the seven Central American lands and Colombia). \"Much of South America\" names no part, and the Cayenne specimen is rightly called a single bird of 1780, not the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guatemala”, “Belize”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ecec99928664ea730eb9e422e33d265926599fcde5083f057f2df93e2cb369b0",
+   "note": "\"Found in wetlands […]\" names Central America as a place of the bird. By the ruling, a name that holds several areas of the set fills all of them when only the land is named.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "92d313455e14bc8045c5ae9905c3321ba7d77a985e679ad60ca80d81f57fc0f7",
+   "note": "\"Generally occurs below […] in Colombia\" names Colombia for an altitude record. It does not plainly say the bird lives there, so it may be only a passing mention.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "29d50d21ba1940cb2ff08cc9f734d330d4863e9d3d067fa5f626174439419420",
+   "note": "The sentence says only that the IUCN \"lists it as […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red-brown tiger heron",
+   "key_sha256": "c52c1e124c15eca46a4c7342452bf2883b842d00c5bc9bec7a6dc5719a5e3ac7",
+   "note": "\"Red-brown\" is a plain word for \"dark rufous\" (\"head, neck and […]\"), the feature the part says the adult is told apart by.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8864665d1e62715f4dacbe69a62a7704fa65127befbcc28f12722c92e324bd6b",
+   "note": "The part holds the length (66–76 cm), the mass (630–980 g) and the plumage, bill and leg colours. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "alt2",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "On record in Colombia: up to 1,600 m",
+   "key_sha256": "023ce7c96bf97dbee49e3ba55807116d411078831e14cab0b72baf2b42b8d2c3",
+   "note": "The sentence says it 'has been […]'. The line keeps the record, the place and the figure, and 'up to' fits 'as high as'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled whole, though the sentence says only “much of” it. “Central America” is drawn as seven countries, from Guatemala and Belize down to Panama, each filled whole; the sentence names the region only as the place where the range begins.",
+   "key_sha256": "79b5e3eed9b5e1b8c955494bc612994071cd58738b634a97aaa753676035f04c",
+   "note": "The legend and the map do fill 'South America' whole for 'much of South America', and draw 'Central America' as the seven listed countries. The sentence 'from Central America […]' names Central America as where the range starts.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "How high up the heron lives.",
+   "key_sha256": "4d9f3ff2fa42ac842d84e8be09496a2586bb3e55d0bf0830c5f312500c10db7d",
+   "note": "Both figures it stands over, 'generally occurs below […]' and 'recorded as high […] … in Colombia', are about the heights at which the heron occurs, so the title claims no more than they say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It has the heron in much of South America, not in all of it: the map fills the whole continent, for the sentence does not say which parts. Central America is drawn as seven countries, from Guatemala and Belize to Panama. Colombia, named in the smaller line below, lies inside the filled continent; so does French Guiana, named under Its names.",
+   "key_sha256": "538dc7c65c38c50cce1c4a8fc8516c5d2156ed13312cbb133e9c3bace5eeb289",
+   "note": "It rightly says the sentence has 'much of South America' while the map fills the whole continent, and lists the seven Central American countries the map shows. Colombia and Cayenne, French Guiana lie inside the filled continent as the grounds give them; the grounds do not show where 'Its names' stands on the page.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “much of South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f4ea9cf57fdfa23ccf156c9ece773316146a6a3efc4c2c5fb00803041fab5501",
+   "note": "'found in wetlands […]' says the bird lives in South America, if not in all of it. The line itself names the clause by which a part fills the land whole, so the fill under 'Lives' is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tigrisoma lineatum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A shrimp stands for “crustaceans”; the insect beside it stands for “grasshoppers”.",
+   "key_sha256": "c8da7a75ff596637afdba86d21461e30a2fa5e3ed9884adff9e0545428c863dc",
+   "note": "Both words stand in Wikipedia's sentences (\"fish, crustaceans, water beetles\"; \"adult dragonflies and grasshoppers\"), and the readers' descriptions confirm a shrimp under \"crustaceans\" and a grasshopper-like insect under \"grasshoppers\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  }
+ ]
+}
