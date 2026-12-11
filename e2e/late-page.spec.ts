@@ -1,4 +1,4 @@
-import { Page } from '@playwright/test'
+import { Browser, Page } from '@playwright/test'
 import { test, expect } from './fixtures'
 import { LATE_MS, latePage } from './late-page'
 
@@ -43,6 +43,16 @@ async function standIn(page: Page) {
   await page.route('**/late-page-stand-in.html', route => route.fulfill({ contentType: 'text/html', body: STAND_IN }))
   await page.goto('./late-page-stand-in.html')
   await expect(page.getByRole('button', { name: 'Press' })).toBeVisible()
+}
+
+/**
+ * A context that the test makes itself. The guard of fixtures.ts hangs on the test's own context and
+ * not on this one, so it gets the route that keeps every request on the site.
+ */
+async function ownContext(browser: Browser, baseURL: string) {
+  const context = await browser.newContext({ baseURL })
+  await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  return context
 }
 
 /** What the page's own `setTimeout` and `requestAnimationFrame` are: the browser's, or the late page's. */
@@ -117,7 +127,7 @@ test('without E2E_LATE_MS no page of the suite is late: the timers and the frame
   await standIn(page)
   expect(await timersOf(page)).toEqual({ late: null, native: true })
   // And in a context that a test makes itself.
-  const context = await browser.newContext({ baseURL })
+  const context = await ownContext(browser, baseURL)
   const other = await context.newPage()
   await standIn(other)
   expect(await timersOf(other)).toEqual({ late: null, native: true })
@@ -128,7 +138,7 @@ test('with E2E_LATE_MS every page of the suite is that late, also in a context t
   test.skip(LATE_MS === 0, 'the suite is not run late: set E2E_LATE_MS to try it')
   await standIn(page)
   expect(await timersOf(page)).toEqual({ late: LATE_MS, native: false })
-  const context = await browser.newContext({ baseURL })
+  const context = await ownContext(browser, baseURL)
   const other = await context.newPage()
   await standIn(other)
   expect(await timersOf(other)).toEqual({ late: LATE_MS, native: false })
