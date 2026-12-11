@@ -110,8 +110,8 @@ test.describe('without the rules question page', () => {
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     await look('the list')
-    // The footer is the last thing of the list's page.
-    await page.locator('footer, .footer').first().scrollIntoViewIfNeeded()
+    // The footer is the last thing of the list's page (a card has a `.footer` of its own, which is not it).
+    await page.locator('app-root > footer').scrollIntoViewIfNeeded()
     await look('the list, at its foot')
 
     // A search that finds nothing, and the rulings the list itself shows with its gavel switched on:

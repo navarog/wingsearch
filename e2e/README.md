@@ -2371,7 +2371,10 @@ at rest it is 300px under the closed panel,
 and where a visitor who has answered finds it after a reload.
 After the footer's link, answering the floating banner must move nothing.
 The room has 200px for the banner, and the banner is one line and two buttons, one row of 56px on a wide window.
-So the first card does not move there (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080), with and without the row of chips, and on the phone it goes up to 96px under the panel in one step.
+So the first card does not move there (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080),
+with and without the row of chips,
+and on the phone it goes up in one step,
+to 48px under the panel for each link of the row (96px with both).
 A banner taller than the 200px would put the list lower, and the tests hold the step to exactly what the banner is taller, which for one row is nothing.
 The same is asked on the German site at 1280x800, where the words are a translator's, for the answer and for the footer's link.
 The last wide tests open and close the filters with the banner still in the form,
@@ -2570,6 +2573,15 @@ the tag hears of no change of the address and the title is the one title.
 The line stands under the list's search panel and the picker among the list's filters, so a page view that opens anywhere else is English until the list is seen in it.
 These tests bring a list of their own too, in which German has shipped and Arabic is offered, and a German browser.
 The daily puzzle, a bird's page, a bonus card's dialog and the rules question page are each English as a first visit, and ask for no language file.
+The rules question page is one of them only while the site has it (`RULES_PAGE` in `src/app/store/rules-page.ts`):
+without it the tests go over the other three,
+the test of a first visit on that page is skipped,
+the test that closes a bonus card and then that page ends with the bonus card,
+and one test runs in the skipped one's place:
+a first visit at the address the page had is a first visit to the list,
+in German with its line,
+at the list's own address,
+with the language file asked for once and nothing kept.
 The tests wait until the network rests before they read a page's language: a language file that was on its way would otherwise still be on its way.
 When a card is closed, the rules question page is closed or the puzzle is left for the list, the list is German with its line, and the language file is asked for then.
 The puzzle after the list is German, with the birds that were guessed under their German names, through Back as well.

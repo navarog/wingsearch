@@ -1326,7 +1326,8 @@ the home page and `404.html` say every line of a link's preview once,
 as `src/index.html` says it;
 every card's page says each line once and of itself,
 with nothing of the home page's picture,
-and the rules question page and Birdle say the site's picture under their own title and address;
+and the rules question page and Birdle say the site's picture under their own title and address,
+where without the rules question page the file of its address says the home page's own lines (see "The rules question page");
 and the build's picture is the picture its script makes,
 which the test has the script draw anew in the browser that draws the cards' link previews:
 its mark is the script's mark and a new run gives it again,
@@ -2136,6 +2137,10 @@ and the picker's button its own in the filters once they are open;
 and what Analytics is told,
 which is nothing before an answer and after Decline,
 and after Accept the language it was always told and no address with a language in it.
+The rules question page is one of those pages only while the site has it (see "The rules question page"):
+without it the tests go over the other pages,
+and one holds a first visit at the address the page had to being a first visit to the list,
+in German with its line.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -4686,6 +4691,10 @@ the browser's languages and the choice;
 - **A page view that opens off the list is English until the list is seen.**
   The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  The rules question page is such a page only while the site has it (see "The rules question page"):
+  the kind of page is `pageKind()`,
+  which takes that page's address for the list's while the site has no such page,
+  so a page view that opens there opens on the list.
   Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
   So where no choice is kept and the address names no language,
   a page view that opens on a card's address,
@@ -7312,7 +7321,8 @@ The things worth knowing before touching it:
   On a phone the question stands in the flow between the panel and the row of links,
   and the links and the list go up by it in one step:
   by 105px at 390×844,
-  where with both links in the row the first card of a first visit starts 305px down the page and that of a visitor who has answered 200px (495px while the question was the tall box).
+  where the first card of a first visit starts 257px down the page and that of a visitor who has answered 152px,
+  with the puzzle's link alone in the row (305px and 200px with both links, and 495px while the question was the tall box).
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
   `e2e/consent-one-line.spec.ts` holds the box to its sizes and to holding its line, its two buttons and nothing else, in every language of the site.
@@ -7769,7 +7779,9 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   the icons of the installed app (next section) and the picture that a shared link shows,
   `src/assets/ogimage.jpg` (the section after that).
   The head of every page names the first two, because every page of the build is a copy of the shell.
-  The third is named by the head of the home page and of the two pages that have no picture of their own, the rules question page and Birdle; a card's page names the card's own picture.
+  The third is named by the head of the home page and of the two pages that have no picture of their own,
+  the rules question page (the list's page under that name while the site has no such page) and Birdle;
+  a card's page names the card's own picture.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
   The picture that a shared link shows is the one file with the logo in it that another script writes: `share-picture.mjs` draws the mark with this script's functions and sets type under it.
   The script reads the drawing's shapes and draws them itself,
@@ -7988,7 +8000,7 @@ What is here follows the documents, and they leave open which colour a given lau
 A link to the site that is pasted into a chat or a post is shown with a picture, `src/assets/ogimage.jpg`, 1200 by 630 pixels, which the page's head names as its `og:image` and its `twitter:image`.
 It holds four things on one ground and nothing else: the logo's mark, the site's name, the line "Search every Wingspan card" and, small, "An unofficial fan site".
 Until December 2026 it was a screenshot of the list under a plain magnifying glass, beside the site's name and a painted great tit.
-The home page, the rules question page and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
+The home page, the rules question page while the site has it and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
 
 - **`node scripts/images/share-picture.mjs` makes the file, and it is made in no other way.**
   **Run it by hand after a change of the drawing, of a face it sets or of its own tables, and commit the file**; `--check` writes nothing and says what is wrong with the file that is there.
