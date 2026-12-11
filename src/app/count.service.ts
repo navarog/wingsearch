@@ -226,7 +226,12 @@ export const STATE_NAMES = [
   'view-fan-art',
 ] as const
 export type StateName = typeof STATE_NAMES[number]
-const STATES: ReadonlySet<string> = new Set(STATE_NAMES)
+/** What `met` takes: two of those names and two of the families beside them. What a card's page holds is `holds`'s. */
+type Met = 'address-unknown' | 'error-app' | Exclude<MetFamily, 'view-bird-maps'>
+const MET_NAMES: ReadonlySet<string> = new Set<Met>(['address-unknown', 'error-app', 'first-visit-line', 'error-file'])
+/** What `holds` takes of a card's page: that its "Fan art" part has a picture, and which maps the page has. */
+type Held = 'view-fan-art' | 'view-bird-maps'
+const HELD_NAMES: ReadonlySet<string> = new Set<Held>(['view-fan-art', 'view-bird-maps'])
 
 /**
  * The five lists a request can wait in for its turn (`inTurn`), in the order they are sent from:
@@ -376,9 +381,9 @@ export class CountService {
     // Neither listener reads what it is handed.
     const installed: StateName = 'app-installed'
     const failed: StateName = 'error-app'
-    this.window.addEventListener('appinstalled', () => this.state(installed))
-    this.window.addEventListener('error', () => this.state(failed))
-    this.window.addEventListener('unhandledrejection', () => this.state(failed))
+    this.window.addEventListener?.('appinstalled', () => this.state(installed))
+    this.window.addEventListener?.('error', () => this.state(failed))
+    this.window.addEventListener?.('unhandledrejection', () => this.state(failed))
   }
 
   /**
@@ -504,14 +509,16 @@ export class CountService {
    * did not catch, an address the app has no page for), or a member of one of the three families
    * beside it (a first visit's line by its kind, a file that did not arrive by its kind). Each
    * name is sent once for a page load, behind everything else that waits for its turn. A string
-   * that is no such name, and a member its family does not have, send nothing. What is met
-   * before the page was seen is told when it is seen, and nothing is kept for it but the name.
+   * that is no such name, and a member its family does not have, send nothing: no other name
+   * of the service's is sent this way, whatever is handed over. What is met before the page was
+   * seen is told when it is seen, and nothing is kept for it but the name.
    *
    * What is true of one card's page (a plate, a picture of fan art, the maps) is not told here
    * but by `holds`, which knows the card: such a name is sent only where the card's own is.
    */
-  met<Met extends 'address-unknown' | 'error-app' | MetFamily>(state: Met, member?: Met extends Family ? Members[Met] : never) {
-    this.state(isFamily(state) ? memberName(state, member) : STATES.has(state) ? state : undefined)
+  met<State extends Met>(state: State, member?: State extends Family ? Members[State] : never) {
+    if (MET_NAMES.has(state))
+      this.state(isFamily(state) ? memberName(state, member) : state)
   }
 
   private state(name: string | undefined) {
@@ -542,9 +549,10 @@ export class CountService {
    * was reached from there. So no such name says anything of a guessed bird or of the day's.
    * Once for a page load each, like every name.
    */
-  holds<Held extends 'view-fan-art' | 'view-bird-maps'>(card: number, state: Held, member?: Held extends Family ? Members[Held] : never) {
-    const name = isFamily(state) ? memberName(state, member) : STATES.has(state) ? state : undefined
-    if (!name || !cardOf(card))
+  holds<State extends Held>(card: number, state: State, member?: State extends Family ? Members[State] : never) {
+    const name = !HELD_NAMES.has(state) ? undefined : isFamily(state) ? memberName(state, member) : state
+    const named = cardOf(card)
+    if (!name || !named || named.kind === 'bonus')
       return
     if (this.held?.card !== card)
       this.held = { card, names: new Set() }

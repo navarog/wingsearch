@@ -24,13 +24,14 @@ export const LIST_RESTS = 1000
 export class CountList {
   private count = inject(CountService)
   private zone = inject(NgZone)
-  private store = inject<Store<{ app: AppState }>>(Store)
+  // Where the shell is drawn without the list's store there is no list to watch.
+  private store = inject<Store<{ app: AppState }>>(Store, { optional: true })
 
   private timer: ReturnType<typeof setTimeout> | null = null
 
   /** Started with the app. */
   follow() {
-    this.store.select(({ app }) => !app.displayedCards?.length).pipe(distinctUntilChanged()).subscribe(nothing => {
+    this.store?.select(({ app }) => !app.displayedCards?.length).pipe(distinctUntilChanged()).subscribe(nothing => {
       if (this.timer !== null)
         clearTimeout(this.timer)
       this.timer = null

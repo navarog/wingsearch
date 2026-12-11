@@ -85,7 +85,7 @@ describe('the rules question page behind its flag', () => {
             addressToldOnly(),
             {
               provide: CountService,
-              useValue: jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn'], { countsVisits: false, countsViews: false }),
+              useValue: jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'met', 'listShows'], { countsVisits: false, countsViews: false }),
             },
             provideMockStore({ initialState: { app: { translatedContent: {} } } }),
             TranslatePipe,
@@ -312,7 +312,7 @@ describe('the rules question page behind its flag', () => {
       })
 
       it(`the shell tells the count ${on ? 'of the page' : 'nothing of the page'}, started at its address and on the way`, async () => {
-        const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn'], { countsVisits: true, countsViews: true })
+        const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'met', 'listShows'], { countsVisits: true, countsViews: true })
         const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
         Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
         TestBed.configureTestingModule({

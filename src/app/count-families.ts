@@ -299,8 +299,9 @@ export const sectionAt = (part: Element, id: string | undefined): PartSection | 
  * on a page in another language): a word of the site's own, and never the link's address.
  */
 export const speciesSite = (name: string | null | undefined): SpeciesSite | undefined => {
-  const word = said(name ?? '').replaceAll('-', '')
-  return SPECIES_SITES.find(site => word.startsWith(site.replaceAll('-', '')))
+  // Without what stands in brackets after the name, and without the spaces and capitals of the name.
+  const word = said(String(name ?? '').replace(/\s*\([^)]*\)\s*$/, '')).replaceAll('-', '')
+  return SPECIES_SITES.find(site => word === site.replaceAll('-', ''))
 }
 
 /** Where each kind of file is asked for: the start of its address inside the site, as the code that asks for it writes it. */
