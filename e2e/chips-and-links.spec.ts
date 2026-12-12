@@ -1,10 +1,8 @@
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, openFilters } from './fixtures'
-import { QUESTION } from './count-lines'
 
-// Under the search panel stand the chips of a search read as a sentence, on a first visit the
-// visit-counting question, and the row of links: to the daily puzzle, and before it to the rules
+// Under the search panel stand the chips of a search read as a sentence and the row of links: to the daily puzzle, and before it to the rules
 // question page while the site has that page (src/app/store/rules-page.ts). Two links stand side by
 // side where the window has room for both and one under the other on a phone, so their row is not
 // one height.
@@ -12,8 +10,8 @@ import { QUESTION } from './count-lines'
 // From 850px the row of links is pulled up into the foot of the room the panel keeps under itself,
 // which is where the chips stand too. So while the chips show anything the links are not pulled up:
 // they follow the form, and so the chips, in the flow. These tests hold that at twelve widths, on a
-// first visit and after the question was declined, with nothing typed, one chip, six chips, a
-// "Not used" note and sixteen chips: no chip, note, button of the question or link lies over another,
+// first visit, with nothing typed, one chip, six chips, a
+// "Not used" note and sixteen chips: no chip, note or link lies over another,
 // each link takes a press over the whole of its drawn box, and the list starts below all of them.
 // The checks go on after one has failed, so a red run names everything that is wrong at a width.
 
@@ -44,19 +42,13 @@ const SENTENCES = [NOTHING, ONE, SIX, NOT_USED, SIXTEEN]
 /** The sentences whose row fits the room under the closed panel, and which list cards. */
 const FIT = [ONE, SIX, NOT_USED]
 
-const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const notes = (page: Page) => page.locator('app-understood .understood-note')
 
-async function open(page: Page, declined: boolean) {
+async function open(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(banner(page)).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
-  if (declined) {
-    await banner(page).getByRole('button', { name: 'Decline' }).click()
-    await expect(banner(page)).toHaveCount(0)
-  }
 }
 
 /** The page has drawn what it did with the last key, and nothing under the panel is still moving. */
@@ -76,9 +68,9 @@ async function type(page: Page, sentence: Sentence) {
 }
 
 interface Look {
-  /** How many chips, notes, buttons of the question and links were looked at. */
+  /** How many chips, notes and links were looked at. */
   parts: number
-  /** Pairs of them that share room, and what a link shares with the row of chips or with the question. */
+  /** Pairs of them that share room, and what a link shares with the row of chips. */
   over: string[]
   /** Points a press was aimed at that something else would have taken. */
   missed: string[]
@@ -98,7 +90,7 @@ interface Look {
 
 /**
  * Where everything under the panel is, in the page's own coordinates, and what a press would hit.
- * Each chip is tried at its middle and at its cross, each note and each button of the question at
+ * Each chip is tried at its middle and at its cross, each note at
  * its middle, and each link at thirteen points: its middle, the middle of each edge, the four
  * corners of its drawn shape and the four corners of its box. A link is a pill, and a browser's hit
  * test follows the rounding, so the very corner of its box is not the link's: there the press has to
@@ -118,10 +110,8 @@ function look(page: Page): Promise<Look> {
     }
     const all = (selector: string) => Array.from(document.querySelectorAll(selector))
     const row = document.querySelector('app-understood .understood')
-    const question = document.querySelector('app-search app-consent mat-card')
     const links = all('.list-links a')
-    const parts = [...all('app-understood .understood-chip'), ...all('app-understood .understood-note'),
-      ...(question ? Array.from(question.querySelectorAll('button')) : []), ...links]
+    const parts = [...all('app-understood .understood-chip'), ...all('app-understood .understood-note'), ...links]
 
     const over: string[] = []
     parts.forEach((a, i) => parts.slice(i + 1).forEach(b => {
@@ -129,12 +119,11 @@ function look(page: Page): Promise<Look> {
       if (both) over.push(`"${name(a)}" and "${name(b)}" share ${both}`)
     }))
     for (const link of links) {
-      for (const [what, el] of [['the row of chips', row], ['the question', question]] as [string, Element][]) {
+      for (const [what, el] of [['the row of chips', row]] as [string, Element][]) {
         const both = el && shared(place(link), place(el))
         if (both) over.push(`"${name(link)}" and ${what} share ${both}`)
       }
     }
-    if (row && question && shared(place(row), place(question))) over.push('the row of chips and the question share room')
 
     const missed: string[] = []
     let tried = 0
@@ -157,7 +146,6 @@ function look(page: Page): Promise<Look> {
       middle(chip, chip.querySelector('mat-icon'), 'the cross')
     }
     for (const note of all('app-understood .understood-note')) middle(note, note, 'the middle')
-    if (question) for (const button of Array.from(question.querySelectorAll('button'))) middle(button, button, 'the middle')
     for (const link of links) {
       link.scrollIntoView({ block: 'nearest', behavior: 'instant' })
       const box = link.getBoundingClientRect()
@@ -185,7 +173,7 @@ function look(page: Page): Promise<Look> {
     const list = place(document.querySelector('app-display')).top
     const card = tile ? place(tile).top : null
     const under: string[] = []
-    for (const [what, el] of [['the row of chips', row], ['the question', question],
+    for (const [what, el] of [['the row of chips', row],
       ...links.map(link => [`"${name(link)}"`, link])] as [string, Element][]) {
       if (!el) continue
       const end = place(el).bottom
@@ -205,20 +193,19 @@ function look(page: Page): Promise<Look> {
 }
 
 for (const width of WIDTHS) {
-  for (const declined of [false, true]) {
-    const visit = declined ? 'the question declined' : 'a first visit, the question unanswered'
-    test(`${width}px wide, ${visit}: chips, the question's buttons and ${THE_LINKS} each have their own place and take their own presses`,
+  {
+    test(`${width}px wide: chips and ${THE_LINKS} each have their own place and take their own presses`,
       async ({ page, isMobile }) => {
         test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
         await page.setViewportSize({ width, height: HEIGHT })
-        await open(page, declined)
+        await open(page)
         for (const sentence of SENTENCES) {
           await type(page, sentence)
           const seen = await look(page)
           const when = `with ${sentence.name}`
-          expect.soft(seen.parts, `chips, notes, buttons and links looked at ${when}`)
-            .toBe(sentence.chips + sentence.notes + (declined ? 0 : 2) + LINKS)
-          expect.soft(seen.tried, `points tried ${when}`).toBe(2 * sentence.chips + sentence.notes + (declined ? 0 : 2) + LINKS * 13)
+          expect.soft(seen.parts, `chips, notes and links looked at ${when}`)
+            .toBe(sentence.chips + sentence.notes + LINKS)
+          expect.soft(seen.tried, `points tried ${when}`).toBe(2 * sentence.chips + sentence.notes + LINKS * 13)
           expect.soft(seen.over, `what lies over something else ${when}`).toEqual([])
           expect.soft(seen.missed, `presses that would miss ${when}`).toEqual([])
           expect.soft(seen.under, `what reaches under the list ${when}`).toEqual([])
@@ -230,17 +217,15 @@ for (const width of WIDTHS) {
 }
 
 for (const width of WITH_ROOM) {
-  for (const declined of [false, true]) {
-    const visit = declined ? 'the question declined' : 'a first visit'
-    test(`${width}px wide, ${visit}: the links and the first card stay where they are when chips appear`, async ({ page, isMobile }) => {
+  {
+    test(`${width}px wide: the links and the first card stay where they are when chips appear`, async ({ page, isMobile }) => {
       test.skip(isMobile, 'a window on a desk')
       await page.setViewportSize({ width, height: HEIGHT })
-      await open(page, declined)
+      await open(page)
       const before = await look(page)
       expect(before.card, 'a card is shown with nothing typed').not.toBeNull()
-      // With nothing typed the page is as it is without the sentence search: for a visitor who has
-      // answered the links are pulled up into the room, on a first visit they follow the question.
-      expect.soft(before.margin, 'the top margin of the row of links with nothing typed').toBe(declined ? -52 : 0)
+      // With nothing typed the page is as it is without the sentence search: the links are pulled up into the room.
+      expect.soft(before.margin, 'the top margin of the row of links with nothing typed').toBe(-52)
       for (const sentence of FIT) {
         await type(page, sentence)
         const seen = await look(page)
@@ -248,8 +233,7 @@ for (const width of WITH_ROOM) {
         expect.soft(seen.list, `where the list starts with ${sentence.name}`).toBe(before.list)
         expect.soft(seen.card, `where the first card starts with ${sentence.name}`).toBe(before.card)
       }
-      // Sixteen chips fit the room where the row has the panel's width, and not beside the question
-      // in a window 850px wide. Either way the list is not higher than it was.
+      // Sixteen chips: the list is not higher than it was.
       await type(page, SIXTEEN)
       expect.soft((await look(page)).list, 'where the list starts under sixteen chips').toBeGreaterThanOrEqual(before.list)
       // And back: the sentence deleted, everything is where it was.
@@ -259,9 +243,9 @@ for (const width of WITH_ROOM) {
       expect.soft(after.card, 'the first card, the sentence deleted').toBe(before.card)
       expect.soft(after.margin).toBe(before.margin)
 
-      // Under the open panel the room is 100px. For a visitor who has answered, one line of chips
+      // Under the open panel the room is 100px. One line of chips
       // needs more than the links leave of it: the chips push the links and the list down, and lie
-      // on neither. On a first visit the question follows the room, and the links the question.
+      // on neither.
       await openFilters(page)
       await settled(page)
       const open100 = await look(page)
@@ -269,8 +253,7 @@ for (const width of WITH_ROOM) {
         await type(page, sentence)
         const seen = await look(page)
         const where = `where the list starts under the open panel with ${sentence.name}`
-        if (declined) expect.soft(seen.list, where).toBeGreaterThan(open100.list)
-        else expect.soft(seen.list, where).toBeGreaterThanOrEqual(open100.list)
+        expect.soft(seen.list, where).toBeGreaterThan(open100.list)
         expect.soft(seen.margin, `the top margin of the row of links with ${sentence.name}`).toBeGreaterThanOrEqual(0)
         expect.soft(seen.over, `what lies over something else under the open panel with ${sentence.name}`).toEqual([])
         expect.soft(seen.missed, `presses that would miss under the open panel with ${sentence.name}`).toEqual([])
@@ -288,7 +271,7 @@ for (const width of [850, 1280]) {
     test.skip(isMobile, 'a window on a desk')
     test.skip(!RULES_PAGE, 'the row has one link while the site has no rules question page (src/app/store/rules-page.ts): there is no second line to make')
     await page.setViewportSize({ width, height: HEIGHT })
-    await open(page, true)
+    await open(page)
     const oneLine = await look(page)
     await page.addStyleTag({ content: '.list-links { flex-direction: column; align-items: center; }' })
     await settled(page)

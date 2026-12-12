@@ -204,7 +204,7 @@ test('what the flag hides is kept for the day it is set', () => {
   const link = read(LINK)
   const sentence = (link.match(/appSentence="([^"]*)"/) || [])[1]
   assert.ok(sentence, 'the link\'s template no longer says its words with `appSentence`')
-  assert.match(link, /appAnalyticsEvent="[^"]+"/, 'the link\'s analytics event')
+  assert.match(link, /appCount="rules-link"/, 'the link\'s name for the count')
   const languages = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(file => file.endsWith('.json'))
   assert.ok(languages.length > 0, 'no language file was found')
   for (const language of languages) {

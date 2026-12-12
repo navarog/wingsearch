@@ -6,7 +6,7 @@ import { DAILY_NAME, DAILY_PATH, SHELL_WORDS } from './daily-route'
  * search panel and the cards. It is all of the puzzle that the list's first load carries: the page
  * itself is fetched when it is opened (AppComponent).
  *
- * It sends no Analytics event of its own. The puzzle is counted by the six events of its page.
+ * The count without cookies is told that it was pressed, like any control (`birdle-link`).
  */
 @Component({
   standalone: false,

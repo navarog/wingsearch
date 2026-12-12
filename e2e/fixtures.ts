@@ -2,23 +2,24 @@ import { test as base, expect, Page, Request } from '@playwright/test'
 import { lateContexts } from './late-page'
 import { ownServerAnswered, watchOwnServer } from './own-server'
 
-// Every site ships a Google Analytics tag with the real property id, and a local build would
-// send real hits. Every context blocks these hosts, and every test fails if a request to one
-// of them got through.
+// The site used Google Analytics until December 2026, and asks none of its hosts for anything
+// now. Every context refuses these hosts like any other, and a test in which the page so much as
+// tried one fails, with a message of its own that names the request. This is the one place of the
+// browser tests that names a host of Google's.
 //
-// The count without cookies (src/app/count.service.ts) is not on this list, and is no exception to
-// the guard below either: the site sends it under its published name alone, so a build served
-// here never asks the counter for anything, and a test in which it did would fail as for any
-// other host. The tests of the count show the build under that name and answer the counter with
-// a stand-in (count-stand-in.ts, count.spec.ts).
-export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com/
+// The count without cookies (src/app/count.service.ts) is no exception to the guard below either:
+// the site sends it under its published name alone, so a build served here never asks the counter
+// for anything, and a test in which it did would fail as for any other host. The tests of the
+// count show the build under that name and answer the counter with a stand-in (count-stand-in.ts,
+// count.spec.ts).
+export const GOOGLE = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com|doubleclick\.net/
+/** What a test says of a request to one of those hosts. */
+export const NO_GOOGLE = 'requests to a host of Google Analytics: the site does not use it, and no page may ask it for anything'
 
 /** Every host of the counter's: the tests' stand-ins for it, the real ones, and the host its own script is served from. */
 export const COUNTER = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:count\.invalid|goatcounter\.com|zgo\.at)(?::\d+)?(?:\/|$)/
 
 export interface SiteGuard {
-  /** Requests to the analytics hosts that the browser attempted and the block stopped. */
-  blockedAnalytics: string[]
   /** Every request the browser attempted, to any host, in the order it was made. */
   requests: string[]
   /**
@@ -39,15 +40,15 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
 /**
  * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
  * an uncaught exception; a console error from the site's own code; a request for one of the
- * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
- * was not blocked; a request to any other host at all. Before it looks at what went wrong in the page it
+ * site's own files that failed or came back 4xx/5xx; a request to a host of Google Analytics;
+ * a request to any other host at all. Before it looks at what went wrong in the page it
  * fails on a file that the tests' own server did not answer for when a handler of the test asked it
  * (own-server.ts): that is no fault of the site's, and what went wrong in the page may have come of it.
  *
- * The site serves everything it shows, its fonts included. The requests that may leave it are
- * the analytics tag's after a visitor accepts, and, from the published site alone, the count
- * without cookies. Every request to another host is refused here: nothing a test does reaches
- * Google Fonts, the counter or any other server, and a page that asks one fails its test.
+ * The site serves everything it shows, its fonts included. The one request that may leave it is
+ * the count without cookies, from the published site alone. Every request to another host is
+ * refused here: nothing a test does reaches Google, the counter or any other server, and a page
+ * that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   // A run with E2E_LATE_MS set makes every page late, to find a test that reads the page once straight
@@ -61,10 +62,11 @@ export const test = base.extend<{ guard: SiteGuard }>({
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [], maySay: [] }
+    const guard: SiteGuard = { requests: [], mayFail: [], maySay: [] }
     const expected = (url: string) => guard.mayFail.some(pattern => pattern.test(url))
     const leaked: string[] = []
     const otherHosts: string[] = []
+    const toGoogle: string[] = []
 
     // From here to the look at the test's end, a file the tests' own server does not answer for fails this test.
     watchOwnServer(testInfo)
@@ -73,14 +75,13 @@ export const test = base.extend<{ guard: SiteGuard }>({
       const url = request.url()
       if (!fetched(url)) return
       guard.requests.push(url)
-      if (!own(url) && !ANALYTICS.test(url)) otherHosts.push(url)
+      if (!own(url)) (GOOGLE.test(url) ? toGoogle : otherHosts).push(url)
     })
     context.on('requestfailed', (request: Request) => {
       const url = request.url()
-      if (ANALYTICS.test(url)) guard.blockedAnalytics.push(url)
       // ERR_ABORTED is the browser cancelling a load it no longer needs (an image whose card
       // a new search removed), not the server failing it.
-      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED' && !expected(url))
+      if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED' && !expected(url))
         problems.push(`request failed: ${url} (${request.failure()?.errorText})`)
     })
     context.on('requestfinished', (request: Request) => {
@@ -109,7 +110,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
     await use(guard)
 
     expect(leaked, 'requests to another host that were not blocked').toEqual([])
-    expect(otherHosts, 'requests to a host that is neither the site nor Google Analytics (the counter\'s host among them)').toEqual([])
+    expect(toGoogle, NO_GOOGLE).toEqual([])
+    expect(otherHosts, 'requests to a host that is not the site (the counter\'s host among them)').toEqual([])
     ownServerAnswered(testInfo)
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],

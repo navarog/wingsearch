@@ -7,14 +7,11 @@ import { of } from 'rxjs'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import Swan from '../assets/data/bird-side/trumpeter-swan.json'
-import { AnalyticsService } from './analytics.service'
 import { BirdSideComponent } from './bird-side/bird-side.component'
 import { BirdSide, PART_SHEET_LOADER } from './bird-side/bird-side.service'
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
-import { ConsentComponent } from './consent/consent.component'
-import { COUNT_WORDS, CountService } from './count.service'
 import { fakeCommunityArt } from './fan-art/community-art.fake'
 import { CommunityArtService } from './fan-art/community-art.service'
 import { CommunityArt, PERMISSION_CREDIT, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT } from './fan-art/fan-art'
@@ -42,7 +39,7 @@ import { WORDS } from './words.directive'
 // English shown inside another language says that it is English, in the parts of the site that say
 // their texts through a method of their component and not through one of the directives: the line
 // about the beak of the Fan Art Pack's card, the chips of a search read as a sentence, the "Fan art"
-// part, the note beside a ruling, the cookie question's one line, the power in words
+// part, the note beside a ruling, the power in words
 // the name of a ruling's source and the line about a plate's upscaled picture. Each is drawn here in a
 // stand-in German that has a few of its
 // rows: what the language has carries no mark, what it lacks is marked `lang="en" dir="ltr"`, and
@@ -220,7 +217,6 @@ describe('English inside another language, in the parts that say their texts thr
         provideMockStore({ initialState: site }),
         TranslatePipe,
         { provide: CommunityArtService, useValue: fakeCommunityArt(of(file)) },
-        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -324,7 +320,6 @@ describe('English inside another language, in the parts that say their texts thr
       providers: [
         provideMockStore({ initialState: site }),
         TranslatePipe,
-        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     }))
@@ -358,59 +353,6 @@ describe('English inside another language, in the parts that say their texts thr
       expect(text(el.querySelector('.origin'))).toBe('Quelle: Oceania Expansion rulebook')
       expect(unmarked(el.querySelector('.origin'))).toBe(true)
       expect(english(el.querySelector('.document'))).toBe(true)
-    })
-  })
-
-  describe('the cookie question\'s one line', () => {
-    const show = (count: Partial<CountService>) => {
-      start({
-        declarations: [ConsentComponent, ...WORDS],
-        providers: [
-          provideMockStore({ initialState: site }),
-          TranslatePipe,
-          { provide: AnalyticsService, useValue: {} },
-          { provide: CountService, useValue: count },
-        ],
-        schemas: [NO_ERRORS_SCHEMA],
-      })
-      const fixture = TestBed.createComponent(ConsentComponent)
-      fixture.detectChanges()
-      return { fixture, el: fixture.nativeElement as HTMLElement }
-    }
-
-    it('marks the line and each of the two choices where the language lacks them', () => {
-      const { fixture, el } = show({ countsVisits: true, countsViews: true })
-      const choices = () => Array.from(el.querySelectorAll('button.choice'))
-      nothingMarked(el)
-
-      store.setState(german({ [COUNT_WORDS.heading]: 'Darf Google Analytics deinen Besuch zählen?' }))
-      fixture.detectChanges()
-      expect(text(el.querySelector('#consent-heading'))).toBe('Darf Google Analytics deinen Besuch zählen?')
-      expect(unmarked(el.querySelector('#consent-heading'))).toBe(true)
-      expect(choices().map(english)).toEqual([true, true])
-
-      // One of the choices in German: that one says nothing, and the line and the other choice say that they are English.
-      store.setState(german({ Decline: 'Ablehnen' }))
-      fixture.detectChanges()
-      expect(text(el.querySelector('#consent-heading'))).toBe(COUNT_WORDS.heading)
-      expect(english(el.querySelector('#consent-heading'))).toBe(true)
-      expect(choices().map(english)).toEqual([true, false])
-
-      store.setState(site)
-      fixture.detectChanges()
-      nothingMarked(el)
-    })
-
-    it('marks the old heading on a site that counts nothing without cookies', () => {
-      const { fixture, el } = show({ countsVisits: false, countsViews: false })
-      store.setState(german())
-      fixture.detectChanges()
-      expect(text(el.querySelector('#consent-heading'))).toBe('May we count your visit?')
-      expect(english(el.querySelector('#consent-heading'))).toBe(true)
-
-      store.setState(german({ 'May we count your visit?': 'Dürfen wir deinen Besuch zählen?' }))
-      fixture.detectChanges()
-      expect(unmarked(el.querySelector('#consent-heading'))).toBe(true)
     })
   })
 

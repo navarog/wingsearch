@@ -12,7 +12,6 @@ import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
-import { AnalyticsService } from '../analytics.service'
 import { WayBackService } from '../way-back.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { Title } from '@angular/platform-browser'
@@ -31,7 +30,6 @@ export const HOME_TITLE = 'Wingsearch - Wingspan cards search'
 export class DisplayComponent implements OnInit {
   private store = inject<Store<State>>(Store)
   dialog = inject(MatDialog)
-  private analytics = inject(AnalyticsService)
   private router = inject(Router)
   private route = inject(ActivatedRoute)
   private title = inject(Title)
@@ -225,6 +223,5 @@ export class DisplayComponent implements OnInit {
 
   onScroll() {
     this.store.dispatch(scroll())
-    this.analytics.sendEvent('Scroll cards', { event_category: 'engagement' })
   }
 }
