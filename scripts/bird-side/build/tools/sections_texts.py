@@ -46,6 +46,8 @@ RULES = {
     'quote': ('no', 'a book’s exact words: shown as printed'),
     'word': ('no', 'a book’s exact words: shown as printed (under a food picture or on the map a translation may stand beside them: the first layout’s rule)'),
     'card': ('part', 'what the game card prints: the game’s own translation of the card'),
+    'ds': ('no', 'a line that a fixed pattern makes of a cell of a data set: no text of its own to translate. Its pattern is translated once, for every page '
+                 '(the rows whose key begins “anage:”), and the digits stay'),
     'data-passage': ('no', 'the source’s own words, as the source has them'),
     'data-licence': ('no', 'the name of the source and of its licence'),
     'data-source': ('part', 'a citation: the frame is translated; names of authors, titles of books and articles, licence names and numbers stay'),
@@ -67,6 +69,10 @@ RULES = {
 # The build's fixed words about a bird of the list of ties (tools/ties.py; page/sections.py, TIE_WORDS) carry the mark data-wd and a
 # key that begins “tie:”. What stays in them is a scientific name or the title of an article, never a label of Wikidata's in the language.
 TIE_RULE = ('part', 'the build’s fixed words about a bird of the list of ties: the frame is translated; the scientific name and the title of an article stay as they are')
+
+
+# The fixed line of a part that is not written: one text for all pages, to be translated once.
+UNWRITTEN_FROM = 'the fixed line of a part that is not written (page/sections.py, UNWRITTEN): the same words on every page that shows it'
 
 
 def words(text):
@@ -92,6 +98,8 @@ def rows_of(b):
             add('data-label', '', t, 'a label (the generator)', ('no', 'a name, a sign of a unit or a number: the same in every language'))
         elif t in ('‹ All cards',):
             add('data-label', '', t, 'a label (the live site’s own)', ('no', 'the live site’s own text: it has its translation already'))
+        elif t == sections.UNWRITTEN:
+            add('data-label', '', t, UNWRITTEN_FROM, RULES['label'])
         else:
             add('data-label', '', t, 'a label (the generator, or the page’s spec)', RULES['label'])
     for t in b.texts:
@@ -128,6 +136,12 @@ def main():
         rs = rows_of(b)
         rows += rs
         per_page[b] = {how: (sum(1 for r in rs if r['translate'] == how), sum(r['words'] for r in rs if r['translate'] == how)) for how in ('yes', 'part', 'no')}
+    if any(f['kind'] == 'ds' for b, _ in built for f in b.facts):
+        # The lines of a data set are made of fixed patterns: the patterns and the fixed words of their boxes and their credit go in once,
+        # for every page that has such a line (dataset/anage_table.py, texts_table), and are counted with no page's own texts.
+        sections.dataset()
+        import anage_table
+        rows += anage_table.texts_table()
     sections.write_tsv(os.path.join(out, 'TEXTS-TO-TRANSLATE.tsv'), COLUMNS, rows)
 
     md = ['# The texts of the pages in sections, for the translation line', '',

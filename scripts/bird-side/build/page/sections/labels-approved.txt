@@ -31,6 +31,7 @@ Near Threatened: the Red List’s name for a species that is not threatened now,
 Nesting
 Not here
 Not shown:
+Not written yet: no free source was found for this part.
 On this page
 One map of the world serves every bird. A place is drawn when the book says the bird is there and its words hold the name of an area of a fixed set, or an older name of it. The whole area is then filled, also where the book means a part of it; the legend keeps the book’s own words. A word for the whole world fills the world. A limit (“south to …”), a direction, a river, or a place whose name is no area’s name is listed here and not drawn, even where it lies inside an area. The picture is cut to a frame of a fixed list: the one made for what is filled, or else the smallest that holds it. Two birds found in the same stretch of the world get the same frame.
 One map of the world serves every bird. On this page a place is drawn when a sentence of Wikipedia’s says the bird is there and names an area of a fixed set. The whole area is then filled, also where the sentence means a part of it; the legend keeps the sentence’s own words for the place. A direction, a river, a range of mountains, or a place whose name is no area’s name is not drawn, even where it lies inside an area. The picture is cut to a frame of a fixed list: the one made for what is filled, or else the smallest that holds it. Two birds found in the same stretch of the world get the same frame.

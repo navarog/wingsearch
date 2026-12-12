@@ -1,0 +1,14 @@
+/* ==== A part that is not written (sections.py, UNWRITTEN): the part's heading and one fixed line, quiet.
+   Read after sections.css, and carried only by a page that shows the line. ==== */
+.sx-unwritten > h2 { font-size: 1.625rem; color: var(--soft); margin-bottom: 6px; }
+.sx-unwritten-line { margin: 0; font: 300 1.0625rem/1.45 var(--text); color: var(--ink); }
+
+/* ---- a desk: a line between two rows of parts takes a row of its own, and two lines stand side by side. A line
+   between the two parts of one row stands beside the first of them; the part after it (marked on the line before
+   it: sx-row-after) would then stand alone in its row, and takes the row as a wide part does ---- */
+@media (min-width: 56.26em) {
+  .sx-unwritten.sx-wide { column-count: 1; }
+  .sx-unwritten.sx-row-after + .sx-part { grid-column: 1 / -1; column-count: 2; column-gap: 56px; }
+  .sx-unwritten.sx-row-after + .sx-part > h2 { column-span: all; }
+  .sx-unwritten.sx-row-after + .sx-part > .sx-tile, .sx-unwritten.sx-row-after + .sx-part > .sx-card { break-inside: avoid; }
+}

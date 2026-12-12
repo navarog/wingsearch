@@ -505,9 +505,12 @@ test('where a guide speaks of the two forms, every file it names is a file of th
 // day the rules know such a source.
 test('the guide says which kind of source the forms take that the rules of a bird\'s page do not know', () => {
   for (const [file, read] of BOTH) assert.match(above(read), /or another page that is in the public domain or under CC0, CC BY or CC BY-SA/, file)
-  const four = /A page rests on four kinds of source and on nothing else\./.test(read('scripts/bird-side/RULES-SECTIONS.md'))
+  // The rules knew four kinds until the pages' build brought a fifth, a row of an open data set. The forms' other
+  // page under a free licence is still none of them.
+  const five = /A page rests on five kinds of source and on nothing else\./.test(read('scripts/bird-side/RULES-SECTIONS.md'))
   const says = /The forms take one kind of source that those rules do not know/.test(guideSection())
-  assert.equal(says, four, four
-    ? 'the rules of a bird\'s page know four kinds of source, the forms take a fifth, and CLAUDE.md does not say so'
-    : 'the rules of a bird\'s page no longer say that a page rests on four kinds of source: read them, and say in CLAUDE.md what the forms take beyond them now')
+  assert.equal(says, five, five
+    ? 'the rules of a bird\'s page know five kinds of source, the forms take a sixth, and CLAUDE.md does not say so'
+    : 'the rules of a bird\'s page no longer say that a page rests on five kinds of source: read them, and say in CLAUDE.md what the forms take beyond them now')
+  assert.match(guideSection(), /The rules say that a page rests on five kinds of source and on nothing else: an old book, Wikipedia, Wikidata, the game card and a row of an open data set\./)
 })
