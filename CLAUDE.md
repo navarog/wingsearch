@@ -181,6 +181,7 @@ the list in the card's place for a card the visit started on,
 one step for a wish that is made twice,
 and the list when the step back is not heard of.
 `src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
+and a list that begins anew to taking a page of cards anew (see "One reducer does everything"),
 `src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it,
 with Shift or another such key or without,
 pressing the cross once and nothing after it,
@@ -212,6 +213,7 @@ with the Enter after it a press of its own.
 It holds the filters' frame as well (see "The band, the search row and the filters' frame"),
 with a stand-in for the window's width:
 open in a wide window and closed in a narrow one when the form is made,
+the line above the filters that says when the search row holds them,
 a window that crosses the width,
 the two buttons that show and hide the filters,
 with what each says of itself and what the count is told,
@@ -2688,6 +2690,8 @@ with the search field under the doors there;
 Birdle's door with its line from 420px of window and its whole name for a screen reader at every width,
 leading to the puzzle,
 whose page has no band;
+the page that Birdle's address is served with standing at one place from its first frame to the puzzle,
+with the large name above it from 850px;
 that the link with the site's name and the door "Cards" keep a search and filters,
 add no entry and bring the page to its top;
 what the count is told of them,
@@ -2707,6 +2711,8 @@ the sidebar from 1080px,
 open when the page opens,
 staying under the search row and scrolling by itself,
 with the class the list carries beside it;
+the wheel over the sidebar in a window 800px tall,
+which goes on to the page until the sidebar's foot is in the window and is the sidebar's alone from there;
 the filters in the list's place in a narrower window,
 with the foot that stays and shows the cards,
 the keyboard handed over and back,
@@ -2797,7 +2803,11 @@ the page stands where it stood with some of the new cards in the window,
 and a second scroll to the end brings the next 18;
 and for a search that finds one card and one that finds none,
 a scroll takes nothing and tells Analytics nothing,
-with the same scroll over the whole list as the control.
+with the same scroll over the whole list as the control;
+and at 1280x800,
+1920x1080 and 390x844,
+a filter pressed once the list has taken a page leaves a list that takes its next pages,
+to its last card.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -3901,6 +3911,19 @@ That is at most what the footer is taller than the window (100px where the page 
 With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
 **Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
 `e2e/list-end.spec.ts` holds both points.
+**A list that begins anew takes cards anew.**
+The library remembers the heights at which it took a page for as long as its element is in the page.
+A filter can leave a list as tall as it was when it took a page: eighteen cards again, with nothing above the list that the filter makes taller.
+Such a list took no more cards at any scroll, the page's end included, whatever was filtered after it.
+Beside the filters that was the ordinary walk: a small scroll, at which eighteen cards beside the filters take their second page, a press on a filter, and a scroll on.
+With the filters above the list it took a search or a filter that left everything above the list as tall as it was, which a letter typed into the search field does.
+So the library does not listen at the cards' own element:
+it listens at the list's end,
+a line of no height after the cards (`.list-end` in `display.component.html`),
+and the template makes that line anew for every result.
+The line is drawn from a list of one that is tracked by the counts of the result (`displayedStats`), which each search makes and which a page of cards that the list takes leaves as they are.
+So a page of cards is still taken once for each height of one result, and the first scroll near the end of a new result takes a page whatever was taken before.
+`display.component.spec.ts` holds it with the library's own directive, and `e2e/list-end.spec.ts` walks it.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
@@ -8176,6 +8199,12 @@ Birdle's page has no band and is as it was.
     so that the browser tests read the number) the open filters are a sidebar 320px wide at the list's left.
     The sidebar stays under the search row while the page scrolls and scrolls by itself where it is taller than the window has room.
     It never scrolls sideways.
+    **The wheel over the sidebar is the sidebar's alone only once the search row holds the sidebar under itself** (`overscroll-behavior: contain` under the class `is-held`).
+    With the page at its top the sidebar's box begins under the band and the two rows, and in a window 800px tall it ends 161px under the window's lower edge.
+    Kept to itself there, the wheel stopped at the sidebar's own end with "Bird display" and the foot's Reset out of sight, until the pointer was moved off the sidebar.
+    So the wheel goes on to the page when the sidebar has come to its own end, and the page brings the rest of the sidebar into the window.
+    The form knows where the search row holds the sidebar from a second line of no height (`.filters-line`, `filtersHeld`),
+    which stands above the filters by what the search row holds them under itself and has left the window at its top from there on.
     The filters are open when the page opens.
     Its foot holds Reset alone.
     Escape does not close it: it covers nothing.
@@ -8273,6 +8302,15 @@ Birdle's page has no band and is as it was.
   and keeps no room at the page's foot for the filters' foot;
   neither was tried in such a browser.
   The page that a card's address is served with, before the app starts, has no band.
+  From 850px it has no large name and no painted flycatcher above it either,
+  which a reader without scripts and a crawler get as well:
+  the name is the band's on the list's page,
+  and the app draws the list's page behind a card.
+  **The page that Birdle's address is served with keeps both**,
+  as Birdle's page does (`where-no-puzzle` in `styles.scss`):
+  it is told by the address it names as its own in its head and by the summary it holds until the app starts.
+  Without them there, the summary stood 212px higher than the page that takes its place, and the page jumped when the app started.
+  A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: there the name is drawn with the puzzle's page, and nothing that was drawn moves.
 
 `src/app/band/band.component.spec.ts` and `search.component.spec.ts` hold the band and the frame, and `e2e/look-band.spec.ts` and `e2e/look-filters-frame.spec.ts` hold them in a browser.
 

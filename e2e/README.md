@@ -859,6 +859,13 @@ scrolls to the end,
 to the top and to the end again must take nothing and tell Analytics nothing,
 because a list that shows every card it has does not listen for a scroll.
 Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
+Three more tests are the walk on which the list stopped taking cards,
+at 1280x800 and 1920x1080 beside the filters and at 390x844 with the filters in the list's place:
+the list takes its second page (at a scroll of 120px beside the filters, at the page's end on the phone),
+a press on "brown power" leaves eighteen cards of some hundred,
+and each of three arrivals at the page's end must bring a page of cards;
+then "fish" and "platform nest" are pressed and the list is scrolled until it holds as many cards as the page's heading says.
+A press on a filter is waited for by the heading's count, and the arrivals at the end by the count of tiles, never by a single read.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -1585,7 +1592,10 @@ In a window narrower than 1080px the open filters stand in the list's place and 
 so there the test hides the filters before it reads the list,
 as a visitor does to see what was found,
 and shows them again for the next press among them.
-Beside the list the filters scroll by themselves, and the beaks are brought into sight by that scroll, so that the page stays at its top and the list takes no cards for it.
+Beside the list a press on a button low among the filters scrolls the page for it,
+and the list takes its second page of cards at that scroll:
+the test of the beaks reads the list to its last bird after such a press,
+which a list that took no more cards after a filter did not let it do.
 It clicks every button of the rows where a bird has one value (the first click keeps what was clicked,
 the next ones add and take away,
 the last one off shows everything,
@@ -3166,6 +3176,11 @@ inside the door,
 with the whole line told to a screen reader at both,
 and the page no wider than its window.
 The door leads to the puzzle, whose page has no band, and Back to the list, which has.
+The page that Birdle's address is served with is watched from its first frame,
+by a script the test puts into the page before anything else runs:
+in every frame from the summary to the puzzle the large name ends at one place,
+and from 850px the page begins at one place under it;
+in a narrower window the name is drawn in no frame.
 The link with the site's name and the door "Cards" are pressed from down a filtered list:
 the address is what it was,
 the list holds as many cards and begins with the same,
@@ -3200,6 +3215,14 @@ it stays under the search row while the page scrolls and scrolls by itself,
 never sideways,
 Escape does not close it,
 and the list carries `beside-filters` exactly while it stands there.
+The wheel is turned over the sidebar a notch at a time,
+each once the page and the sidebar have come to rest:
+the sidebar scrolls to its own end with the page at its top,
+where its foot is still under the window's lower edge;
+the next notches move the page until the search row holds the sidebar,
+whose box and foot are then whole in the window;
+and four notches more leave the page where it stands.
+The rest between two notches is a wait of the test's own, because a wheel's scroll slides and a browser keeps a run of notches with the box that took the first.
 In a narrower window the filters are closed when the page opens;
 open,
 they stand in the list's place,
