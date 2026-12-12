@@ -628,9 +628,10 @@ the beak icon of a page's card that shows none,
 for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
-which is in the panel whatever the search text is,
+which is in the form whatever the search text is,
 after the language's button,
-the Expansions list and the promo packs and before Reset,
+the expansions,
+the promo packs and the rulings switch and before Reset,
 and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there that is neither the silhouettes nor the plates,
 under the pack's name.
 `src/app/store/default-display.spec.ts` holds who is shown which birds,
@@ -2560,18 +2561,18 @@ and the two other crosses that close a dialog,
 each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
-the open panel has no switch,
+the open filters have no switch,
 no room for one,
 no Tab stop and no word of it,
 at five widths;
-the "Bird display" field follows the promo packs and Reset follows the field,
-which is the one Tab stop between the packs and Reset;
+the rulings switch and the "Bird display" field follow the promo packs and Reset follows the field,
+which are the two Tab stops between the packs and Reset;
 Reset ends its line at every width up to 460px;
 a link,
 a card's link,
 Back and Forward and the typed words `fan art` each narrow nothing,
 and the address is put right where it stands;
-and on a first visit the foot of the panel takes its own presses.
+and on a first visit the end of the filters takes its own presses.
 Shown: the switch with its count, the address and the typed phrase.
 `e2e/rules-page.spec.ts` reads the flag of the rules question page and holds the build to the state it says (see "The rules question page").
 Without the page:
@@ -2676,19 +2677,19 @@ before its name,
 in a row of one line,
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
-`e2e/search-row-counts.spec.ts` holds the six counts to their one row at the head of the filters (see "The band, the search row and the filters' frame"):
+`e2e/search-row-counts.spec.ts` holds the six counts to the tiles of the first two groups at the head of the filters (see "The filters: tiles, steps, typed ranges and what is set"):
 at ten widths of window from 320 to 1920px,
 the width the filters come to stand beside the list at and the one before it among them,
 a test a width,
-the six counts in one row,
+the six counts in two rows of three,
 none cut off or outside the form,
 each taking a press at its middle,
 the search row holding its field,
 the page no wider than its window,
 the filters not scrolling sideways,
 and a press at the button showing and hiding the filters;
-the counts in that row on a page that is loaded at any width and on one whose window changes;
-the row with the widest numbers each count can show,
+the counts in those rows on a page that is loaded at any width and on one whose window changes;
+the tiles with the widest numbers each count can show,
 at 320,
 360 and 390px,
 at that width and at 1280px;
@@ -2704,7 +2705,7 @@ each count in the open filters and the button that shows the filters taking thei
 where the page is narrower than the window and the sidebar has a scrollbar of its own,
 with the widest numbers,
 and the search row to having no scrollbar.
-`e2e/search-row.ts` is the measure the two share: where the search field, the counts and their row lie, and what is wrong with a count's place.
+`e2e/search-row.ts` is the measure the two share: where the search field, the counts and their two rows lie, and what is wrong with a count's place.
 `e2e/look-band.spec.ts` holds the band on the build (see "The band, the search row and the filters' frame"):
 the band as the first thing of the page,
 with its doors as the build has them,
@@ -2762,6 +2763,48 @@ the rows in German and in Japanese;
 and on a first visit at three sizes the cookie question under the row with the count and above the list,
 outside the filters,
 taking its own presses.
+`e2e/look-filter-controls.spec.ts` holds the controls of the filters on the build (see "The filters: tiles, steps, typed ranges and what is set"):
+the groups as sections named by their headings,
+in the order of the screen;
+a tile saying what it is set to as pressed,
+in its name and in a word on its picture,
+whose letters stand out from their ground;
+which tiles can be left out;
+the six tiles that carry a count;
+the beak's three tiles,
+never two of them on,
+with their one chip and an address of before;
+the steps of the eggs and of the food cost against the card data,
+and the steps of a range of before;
+a typed range with the flightless birds in it,
+out of it and alone,
+a pill pressed and pressed again,
+and the line that says what is wrong with what was typed;
+Reset,
+which leaves the expansions and the promo packs;
+a chip for each set filter and their number on the button,
+state after state,
+a press on a chip,
+a group with nothing kept,
+no chip for what a sentence set,
+and no chip while the filters stand in the list's place;
+that a filter that is set moves no tile,
+step or pill,
+beside the list with seven chips and on a phone 320px wide,
+and that a group's head stays one line;
+twenty-one addresses of before against the card data;
+what the count is told of a step,
+a field,
+a pill,
+the flightless birds and a chip,
+and no number that was typed;
+every text,
+edge and ring standing out from its ground;
+and on a first visit at three sizes every control taking its own press;
+`e2e/filter-controls.ts` is how the browser tests find a tile,
+a step,
+a pill,
+a field and a chip.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways,
@@ -2971,7 +3014,7 @@ a German bonus card of the Asia expansion,
 the newer lines of a plate's credit under the plate and in the list,
 the sentence about a book's name for a plate's bird and the list's second paragraph (as German has them, and with their rows emptied),
 the cookie question's line and the footer's line about the count with its link,
-the buttons of the filter rows in the open panel (a food that must not be there and the way back of a row among them),
+the tiles of the open filters (a food that must not be there among them),
 and the line about an upscaled picture on a screen with two device pixels to a CSS pixel;
 a text the language has carries no mark and one it lacks says `lang="en" dir="ltr"`.
 One test is the part about the bird, which says that it is English as a whole: a word of the site's in it that German has says `lang="de"`.
@@ -3153,10 +3196,12 @@ and nothing of it at a views address;
 that the walks,
 the test of a bird's two maps and the test of the button to a language's spreadsheet send every name of the list between them with the tests of `e2e/count-met.spec.ts`,
 but for the names of the rules question page while the site has no such page;
-every button of a row,
-every handle of a slider,
-every count chip and every set by its row's one name,
-and after it which one it was;
+every tile of a group,
+every step,
+every pill of a typed range,
+every tile that carries a count and every set by its group's one name,
+and after it which one it was,
+where the group has a family;
 each of the eleven links to a source that share a template with another,
 after a load of its own (under a plate and in the list of plate credits the scan with a holder,
 the scan without one,
@@ -3187,7 +3232,7 @@ once however often it is pressed,
 with the file fetched from the site and nothing of its name,
 of its address or of the language in the name;
 a made-up word typed into every field,
-a slider moved,
+a number typed into a range,
 a ruling's source and a ruling's link pressed,
 none of which is in any request,
 and of a card opened and a language picked the card's number and the language's code alone;
@@ -8400,8 +8445,8 @@ The page's own text is held to 4.5 to 1 against its ground, and to 3 to 1 for ty
 `e2e/readable-text.spec.ts` holds it there on the views it opens:
 the list on a first visit,
 a search that finds nothing,
-the filter panel with its switches off and on,
-the list of expansions with one switched off,
+the filters with their tiles and their switches off and on,
+the expansions' tiles with one switched off,
 a bonus card,
 a bird's page with the credit under its plate,
 and the line about another beak on the page of a bird that has one.
@@ -8419,29 +8464,22 @@ A filter that was switched off was `opacity: 0.5` on its words and its picture t
 So:
 
 - **`opacity` never goes on something that holds text.**
-  Where a switch has a picture,
-  the picture is at half strength and the words keep their colour:
-  a count in the stats bar (`.inactive` and `.ignore` in `stats.component.scss`) and an expansion in its list.
-  The rulings switch and the Fan Art Pack's are a symbol and words,
-  so the colour says it:
-  `$switched-on`,
-  `$switched-off` and `$switched-off-symbol` in `search.component.scss`,
-  the off pair the lightest greys that reach 4.5 and 3 to 1 on the panel,
-  and on 2.5 to 1 away from off.
-  An expansion's name is a second sign beside its picture,
-  because the list has no checkbox and a pale picture hardly shows that it is faded:
-  `#666666` when off,
-  `$switched-on` when selected,
-  2.2 to 1 apart.
-  The spec holds 2 to 1 between off and on in each of the three that the build draws: the Fan Art Pack's switch only while the site has that filter (see "The Fan Art Pack").
+  A tile and a switch of the filters are drawn at full strength whatever they are set to (see "The filters: tiles, steps, typed ranges and what is set").
+  What a tile is set to is said by the word on its picture's corner,
+  by the word under the picture,
+  which is heavier and underlined while the tile is on and struck through while its birds are left out,
+  and by the picture's edge,
+  which is wider while the tile is on and dashed while its birds are left out.
+  The rulings switch and the Fan Art Pack's are a symbol and words: on, the words are heavier and underlined and the switch's edge is wider.
+  The spec holds a tile of a habitat,
+  of a kind of card and of an expansion,
+  and each switch that the build draws,
+  to full strength in every state and to being told on from off by those signs:
+  the Fan Art Pack's switch only while the site has that filter (see "The Fan Art Pack").
 - **The ground is not always the panel's.**
   An option of a select is `#e4e4e4` while it is the one the keyboard is on.
-  While the filters were a panel its header was `#dbdcd8` while the keyboard was on it,
-  and `#666666` is 4.17 to 1 on that,
-  which is why the counts,
-  which stood in that header,
-  are `#606060`;
-  they have kept that colour in the filters' frame.
+  While the filters were a panel its header was `#dbdcd8` while the keyboard was on it, and `#666666` is 4.17 to 1 on that, which is why the counts, which stood in that header, were `#606060`.
+  A count is the small second line of a tile now, in the new look's second ink on the form's ground.
 - **Not held to the line:** the faces of the cards, which follow the printed cards, and text on a picture.
   The cookie question stood on a picture until it became one line,
   and the spec then measured it from the pixels of a screenshot taken with the letters hidden;
@@ -8638,55 +8676,57 @@ the lists a newcomer's presses give;
 ### Every control of the panel takes the keyboard
 
 The search row,
-the row under it and the open filters hold 50 controls before anything is filtered,
-and 51 where the filters stand in the list's place:
+the row under it and the open filters hold 74 controls before anything is filtered,
+and 75 where the filters stand in the list's place:
 the two text fields,
 the button that shows and hides the filters,
 the Reset of the row under the search row,
-the six counts of the list,
-the 27 buttons of the rows,
-the eight handles of the sliders,
-the rulings switch,
+the 39 tiles of the groups,
+of which six carry a count of the list,
+the eleven steps of the eggs and of the food cost,
+the four fields of the two typed ranges,
+the eleven pills under them and the button for the flightless birds,
 the language picker's button,
-the list of expansions,
+the rulings switch,
 the "Bird display" list,
 the button that shows the cards where the filters stand in the list's place,
 and the filters' own Reset.
-The Fan Art Pack's switch is one more, between the promo packs and the "Bird display" list, while the site has that filter (see "The Fan Art Pack").
+The Fan Art Pack's switch is one more, between the rulings switch and the "Bird display" list, while the site has that filter (see "The Fan Art Pack").
+A range whose fields hold something has a cross that empties them, and one whose first number is above its second a button that swaps them.
 Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
-Seven were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`) and the rulings switch.
+Seven were elements with a click on them until 8 December 2026: the six counts, which were numbers beside pictures then, and the rulings switch.
 Tab passed them by, and a screen reader was told a number and nothing else.
 
-- **Those seven are `<button type="button">`.**
+- **Every tile, step and pill and the rulings switch is a `<button type="button">`.**
   A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
   The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
   a browser clicks a button again at every repeat of an Enter that is held,
   and the repeats are cancelled,
-  as they are on the buttons of the rows.
-  What a button looks like by itself is taken off in the stylesheet (`appearance`, padding, border, ground and the font),
-  so each stands and looks as the element it was:
-  with the keyboard nowhere,
-  pictures of the panel from before and after differ in no pixel,
-  closed and open at 1280x800 and 390x844 and on a first visit at 1280,
-  1000 and 390px wide.
+  on a tile,
+  a step,
+  a pill and the switch alike.
+  The Fan Art Pack's switch is the element it was, with a role, a `tabindex` and handlers for Enter and Space of its own.
 - **Names.**
-  A count is named by what it holds, its number and its picture's `alt`: "707 birds", "403 forest birds".
-  The rulings switch is its count and "Official rulings", in a span that is not drawn.
+  A tile that carries a count is named by its number and what it counts: "707 birds, on", "403 forest birds".
+  The rulings switch is its count and "Official rulings", in that order.
   The cross of a chosen bonus card's chip is "Remove"; it was "cancel", the name of its icon.
   Every one of those words is a row the sheets had.
 - **States.**
-  A count of a kind of card says `aria-pressed`, and is pressed while that kind is in the list.
+  A tile, a step and a pill say `aria-pressed`, and a tile says its state in its name as well (see "The filters: tiles, steps, typed ranges and what is set").
+  A tile of a kind of card is pressed while that kind is in the list.
   The rulings switch is `role="switch"` with `aria-checked`.
   It does not say "pressed":
-  `search.component.spec.ts` holds the form to nothing but the buttons of the rows saying that,
+  `search.component.spec.ts` holds the form to nothing but the tiles,
+  the steps and the pills saying that,
   which is how it holds the Fan Art Pack's switch to being gone while that filter is hidden.
-  The tooltip of each ("Filter out all birds", "Show official rulings") says what the next press does, and is its description for a screen reader, because Material describes an element by its tooltip.
-- **A food and a habitat's count have three states, and `aria-pressed` has two values.**
+  The switch's tooltip ("Show official rulings") says what the next press does, and is its description for a screen reader, because Material describes an element by its tooltip.
+  A tile has no tooltip.
+- **A food and a habitat have three states, and `aria-pressed` has two values.**
   Not a filter (0), only the birds that have it (1), only the birds that do not (2): a click, a tap, Space or Enter goes one state further, and from the third to the first.
-  The way back of the foods' row and Reset put it at 0 from anywhere.
+  The tile's chip and Reset put it at 0 from anywhere.
   A mouse reaches each state as it always did, and so does a finger.
-  The button says "pressed" in states 1 and 2,
-  its name says "excluded" in state 2 ("fish excluded", "forest birds excluded": the row `{food} excluded`, with the name of the count's picture in the food's place),
+  The tile says "pressed" in states 1 and 2,
+  its name says ", on" in state 1 and "excluded" in state 2 ("fish excluded", "forest birds excluded": the row `{food} excluded`, with what a habitat's tile counts in the food's place),
   and it is described by the line of its state (`aria-describedby`, to one of three elements that are not drawn),
   which also says what the next press does (`THREE_STATES` in `three-states.ts`):
   the second says that the button keeps only the birds that match,
@@ -8695,44 +8735,39 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   so a press is told:
   the form has a line with `role="status"` (`.three-state-told`),
   which says the button's name as it is now and the line of its new state.
-  **A habitat's count in state 2 is named without its number.**
+  **A habitat's tile in state 2 is named without its number.**
   The list has no bird of that habitat then, so the number is 0, and "0 forest birds excluded" says that no forest bird is left out.
-  The number is still drawn, and the button's name is what the line told: "forest birds excluded".
+  The number is still drawn, and the tile's name is what the line told: "forest birds excluded".
   What the line says is made anew at every press, so that two presses that lead to the same words are two announcements, and is taken away by any other change of the form (`onQueryChange()`).
   Back and Forward take it away as well (`onMoved()`): they put another view into the form, and the line would go on saying a press that was just undone.
-  The line is outside the panel, which a habitat's count is pressed without opening, and after the row of chips, which follows the panel directly.
-  The counts' own three lines are in `StatsComponent`, with ids of their own for each place the counts are drawn in.
+  The line and the three lines of the states are the form's own, outside the filters' frame, one of each for the foods and the habitats alike.
 - **The three lines are English in every language, and say so** (`appEnglish`).
   They are rows of no translators' sheet: rows were being added to every workbook by another change when they were written, and a workbook cannot be merged.
   `NOT_WORDS` in `test/interface-words.test.mjs` names the three with that reason.
   **On the day they get rows**,
   add them by a script as the other parts add theirs,
-  say them through the lookup (`words()` in the two components),
+  say them through the lookup (`words()` in the form's component),
   mark each element by `english()` of its text,
   and take the three entries out of `NOT_WORDS`,
   which fails on an entry that fits nothing.
-- **The ring is one for the whole form**: `src/app/search/keyboard.scss`, 2px of `#555555`, under `:focus-visible` alone, so that a press with a pointer draws none.
-  It is 6.9 to 1 on the panel.
-  On a faint button of a row it is black:
-  `opacity: 0.5` is on the button itself there (`e2e/filter-buttons.spec.ts` reads it on the button),
-  so the ring is at half strength too,
-  and black at half strength is 3.9 to 1 (a browser draws it `#797a77` or `#7a7b78` on the panel, 3.98 or 3.92 to 1).
+- **The ring is one for the whole form**: the new look's, 3px of the focus token, 2px off, under `:focus-visible` alone, so that a press with a pointer draws none.
+  A tile, a step, a pill, a switch and a chip draw it in their own rules, at full strength in every state.
+  `src/app/search/keyboard.scss` draws it on what the form keeps of Material's:
+  the cross in the bonus cards field,
+  inside the cross's circle,
+  the cross of a chosen bonus card and the chip of such a card.
   The search field,
-  the button that clears it and the buttons of the row under the search row are the frame's and show the ring of the new look,
-  3px of the focus token,
+  the button that clears it and the buttons of the row under the search row are the frame's and show the same ring,
   the field's inside its pill (see "The band, the search row and the filters' frame").
-  The header of the panel that the filters were,
-  Reset and the two crosses that clear a field used to show a shade of their own ground (1.3 to 1.4 to 1),
-  and the buttons of the rows the browser's own ring,
+  A text field of Material's and the "Bird display" list keep the line Material draws under them, and a field of a typed range shows the ring on its box.
+  `e2e/look-filter-controls.spec.ts` holds the ring of a tile, a step, a field, a pill, a switch and a chip to 3 to 1 on the ground around it.
+  The ring was 2px of `#555555` while the controls were rows of buttons,
+  and black on a button that was drawn at half strength;
+  before that the buttons of the rows showed the browser's own ring,
   which is another ring in every browser.
-  A text field and a list keep the line Material draws under them, 8 to 1 on the panel.
-  The counts' ring is in `stats.component.scss`.
-  **Up to 460px a rule of `search.component.scss` sets `margin-top` on every `button` of the right-hand column.**
-  It was written for Reset and reaches the rulings switch now that it is a button; `keyboard.scss` puts it back where it stood.
-  The rules are in a file of their own because `search.component.scss` is at the size at which the build warns.
 - **In an open list the option the keyboard is on has the ring too, and only while the keyboard works the list.**
   Material shows that option by a shade of its ground, 1.27 to 1 beside the options around it, whether a key or a pointer opened the list.
-  The rule for a list of the form (Expansions and "Bird display") asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
+  The rule for a list of the form ("Bird display") asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
   The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
   So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
   when a key brought the focus to it and from the first key pressed in it,
@@ -8765,7 +8800,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   until Enter is let go.
   Cancelled alone is not enough there: Material's list chooses at an Enter whether or not the key was cancelled.
   Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
-- **The counts are six stops of Tab at the head of the open filters**, at every width, after the Reset of the row above them and before the bonus cards field.
+- **The counts are six stops of Tab at the head of the open filters**, at every width, after the Reset of the row above them: the tiles of the three kinds of card and of the three habitats.
   A press on a count is the count's alone, and the filters stay as they are.
   While the filters were a panel the counts stood in its header where the header had room for them,
   a press on one had to be kept from opening the panel,
@@ -8776,7 +8811,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   which to the form is a window that became narrow and wide again,
   so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
 - **The language picker's button is a stop of the walk, and the picker's own in everything else** (see "The language picker").
-  It stands among the filters, after the beaks and before the list of expansions, and is the stop between them at every width.
+  It stands among the filters, after the bonus cards field and before the expansions' tiles, and is the stop between them at every width.
   It shows the keyboard by a ring of its own, 2px of the picker's ink.
   `controls()` holds it to its place in the order of the screen, to its role and name and to showing the keyboard; what it opens is held by the picker's tests.
 - **A control added to the panel** is a real button or input where the markup allows,
@@ -11247,7 +11282,8 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     the tests of the other state are skipped,
     so the browser tests of the filter shown run only on a build made with the flag set,
     which CI does not make.
-  - **In the form** the switch's row goes, and what follows the promo packs is the "Bird display" field, which ends the form (see "Asset packs").
+  - **In the form** the switch has no element, and what follows the promo packs is the form's last group: the rulings switch and after it the "Bird display" field, which ends the form (see "Asset packs").
+    With the switch drawn it stands between those two.
     Reset follows the field in the order of Tab and stands in the foot of the filters' frame, at the foot's right end, at every width (see "The band, the search row and the filters' frame").
     While the filters were a panel Reset stood in the form itself,
     after the field,
@@ -11256,9 +11292,11 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     and up to 460px,
     where the right-hand column is a row that wraps,
     at the right end of whichever line it was on.
-    The promo packs stand 8px nearer to the Expansions list than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
-    `e2e/fan-art-filter.spec.ts` holds the field to following the promo packs,
-    the foot to following the field,
+    The last group is as far under the promo packs as the packs are under the expansions, with the switch drawn or not.
+    `e2e/fan-art-filter.spec.ts` holds that group to holding the rulings switch and the field and nothing else,
+    the field to following the switch,
+    on its line or right under it,
+    the foot to following the group,
     and Reset to ending the foot on one line with the button that shows the cards,
     at every width up to 460px.
   - **What the flag does not hide**:
@@ -11487,7 +11525,11 @@ Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding
 it rebuilds every pack listed in its `PACKS` from the `.webp` files,
 and writes the packs of its `LOCAL_ONLY` to the second file.
 Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`.
-The pack selector, the "Bird display" select, stands at the foot of the filter panel, between the promo packs and Reset, whatever the search text is (see `search.component.html`).
+The pack selector,
+the "Bird display" select,
+stands at the end of the filters' form,
+after the promo packs and the rulings switch and before Reset,
+whatever the search text is (see `search.component.html`).
 Until December 2026 it was drawn only while the search box held exactly the word `images`; that word is a search text like any other now.
 The select is part of the panel from the start,
 so it is drawn before the language file is there,
@@ -11498,20 +11540,14 @@ On the public site it lists Silhouettes, Robbie's birds and Historical plates, i
 Choosing a pack that is neither the silhouettes nor the plates opens `AssetPackDialogComponent`,
 which says under the pack's name what the pack is and that it is not the game's art:
 on the public site that is Robbie's birds.
-The field is 144px wide (`.assetPack-wrapper`), which shows the longest name there is whole ("Historische Bildtafeln", 131px); at 94px it cut every name but "Silhouettes" short.
-Up to 460px of screen it takes what the row has left beside the Fan Art toggle (`flex: 1 1 94px`),
-which on a 320px screen is 95px:
-there a container query lets the name go on two lines,
-the second in the room of the field's empty hint line,
-so the field's box in the row is as tall as with a short name and nothing beside or under it moves.
-That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
-while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
-with the name on one line.
+The field is 176px wide (`.assetPack-wrapper`),
+and never wider than the form,
+which shows the longest name there is whole ("Historische Bildtafeln") in the face the form has now;
+at 94px it cut every name but "Silhouettes" short,
+and it was 144px wide in the face the form had before.
+It has that width at every width of window, with the Fan Art toggle drawn or not (see "The Fan Art Pack"), with the name on one line.
 The field ends the form: Reset, which followed it while the filters were a panel, stands in the foot of the filters' frame (see "The band, the search row and the filters' frame").
-In a form up to 412px wide the right-hand column is a row that wraps,
-and the field stands beside the promo packs where it fits there and on the line under them where it does not;
-the widths at which it fits were read while the filters were a panel,
-and not again.
+The form's last group is a row that wraps, and the field stands beside the rulings switch where it fits there and on the line under it where it does not.
 While the filters were a panel,
 the open panel was taller with the field in it than while the field was hidden,
 by 66px at 1280x800 and at 390x844 and by 26px at 320x568,
