@@ -401,7 +401,7 @@ async function paintedWith(page: Page, count: number) {
     await tile.scrollIntoViewIfNeeded()
     await expect(art(tile)).toHaveAttribute('style', /assets\/cards\/birds[^/]*\/\d+\.webp/)
     const [, folder, id] = /assets\/cards\/(birds[^/]*)\/(\d+)\.webp/.exec(await art(tile).getAttribute('style'))
-    pictures.push({ folder, id, printedBeak: await tile.locator('.beak.printed').count() > 0 })
+    pictures.push({ folder, id, printedBeak: await tile.locator('.beak').count() > 0 })
   }
   return pictures
 }
@@ -416,12 +416,13 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   await expect(question).toBeVisible()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  // The first 18 cards, each looked at where it stands: the plate where the bird has one, with the
-  // printed beak direction a card has under a plate, and the silhouette where it has none.
+  // The first 18 cards, each looked at where it stands: the plate where the bird has one and the
+  // silhouette where it has none, and on neither the printed beak direction, which a card of the
+  // list draws only while a beak filter is on (e2e/beak-mark.spec.ts).
   const pictures = await paintedWith(page, 18)
   expect(pictures.map(({ folder }) => folder)).toEqual(pictures.map(({ id }) => withPlate.has(id) ? 'birds-plates' : 'birds'))
-  expect(pictures.map(({ printedBeak }) => printedBeak), 'the printed beak direction, on the cards that show a plate')
-    .toEqual(pictures.map(({ id }) => withPlate.has(id)))
+  expect(pictures.map(({ printedBeak }) => printedBeak), 'the printed beak direction, on no card while no beak filter is on')
+    .toEqual(pictures.map(() => false))
   expect(pictures.filter(({ id }) => withPlate.has(id)).length, 'cards of the first 18 that show a plate').toBeGreaterThan(3)
   expect(pictures.filter(({ id }) => !withPlate.has(id)).length, 'cards of the first 18 that keep their silhouette').toBeGreaterThan(0)
   // Of the pack the list asks for pictures of birds that have one, each once, and for nothing else:
@@ -444,15 +445,16 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
   // The page of a bird that has a plate: its card is painted with the plate, with the printed beak
-  // under it, and the plate stands whole in its own place with its credit under it.
+  // under its eggs, and the plate stands whole in its own place with its credit under it.
   const grackle = await find(page, GRACKLE.scientific)
   await expect(art(grackle)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
-  await expect(grackle.locator('.beak.printed img')).toHaveAttribute('alt', 'beak_pointing_left')
+  await expect(grackle.locator('.beak')).toHaveCount(0)
   await grackle.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names.en)
   await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
-  await expect(dialog.locator('app-bird-card .beak.printed')).toHaveCount(1)
+  await expect(dialog.locator('app-bird-card .beak')).toHaveCount(1)
+  await expect(dialog.locator('app-bird-card .beak img')).toHaveAttribute('alt', 'beak_pointing_left')
   await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
   const whole = pagePlate(dialog).getByRole('img')
   await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
@@ -513,8 +515,8 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
   expect(seen.larger, 'larger plate pictures requested by the list with the silhouettes chosen').toEqual([])
   expect(seen.credits, 'credits file requested by the list with the silhouettes chosen').toEqual([])
 
-  // The page of a bird that has a plate: its card is the silhouette, without the printed beak a
-  // card has under a plate, and the plate stands in its own place with its credit under it.
+  // The page of a bird that has a plate: its card is the silhouette, with the one beak mark the
+  // card of a page has, and the plate stands in its own place with its credit under it.
   const grackle = await find(page, GRACKLE.scientific)
   await expect(art(grackle)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${GRACKLE.id}\\.webp`))
   await expect(grackle.locator('.beak')).toHaveCount(0)
@@ -522,7 +524,7 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names.en)
   await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${GRACKLE.id}\\.webp`))
-  await expect(dialog.locator('app-bird-card .beak.printed')).toHaveCount(0)
+  await expect(dialog.locator('app-bird-card .beak')).toHaveCount(1)
   await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
   const whole = pagePlate(dialog).getByRole('img')
   await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
@@ -596,7 +598,7 @@ test('with another pack chosen, the list asks for nothing of the pack, '
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(ROBIN.name)
   await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-robbie/${ROBIN.id}\\.webp`))
-  await expect(dialog.locator('app-bird-card .beak.printed')).toHaveCount(0)
+  await expect(dialog.locator('app-bird-card .beak')).toHaveCount(1)
   await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
   const whole = pagePlate(dialog).getByRole('img')
   await expect(whole).toHaveAttribute('src', await pageSrc(page, ROBIN.id))
@@ -626,12 +628,12 @@ for (const language of ['en', 'de'] as const) {
       await openFilters(page)
       await expect(packField(page)).toHaveText(words(PLATES_NAME))
 
-      // In the grid: the plate, loaded from the site itself, and the printed beak direction beside it.
+      // In the grid: the plate, loaded from the site itself, and no beak mark while no beak filter is on.
       const grackle = await find(page, GRACKLE.scientific)
       await expect(grackle.locator('.title')).toHaveText(GRACKLE.names[language])
       await expect(art(grackle)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
       await expect.poll(() => seen.loaded).toContain(GRACKLE.id)
-      await expect(grackle.locator('.beak.printed img')).toHaveAttribute('alt', 'beak_pointing_left')
+      await expect(grackle.locator('.beak')).toHaveCount(0)
 
       // On the bird's page: the card with the plate, and the plate whole in a place of its own, with
       // its credit under it: who made the plate, who the scan comes from and where it is, why it may
@@ -641,6 +643,7 @@ for (const language of ['en', 'de'] as const) {
       const dialog = page.getByRole('dialog')
       await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names[language])
       await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
+      await expect(dialog.locator('app-bird-card .beak img')).toHaveAttribute('alt', 'beak_pointing_left')
       await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
       const whole = pagePlate(dialog).getByRole('img')
       await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
@@ -1524,16 +1527,17 @@ for (const language of ['en', 'de'] as const) {
     })
 }
 
-// The marker has a place of its own under the picture. Under the eggs, where the dialog's own beak
-// icon goes, a bird with five or six eggs left it no room and it ran into the power text.
+// On a card of the list with five or six eggs the marker stands beside the last row of eggs. Under
+// the eggs, where it stands on every other card, such a bird left it no room and it ran into the
+// power text. A card of the list draws it while a beak filter is on: the address has one that lists the bird.
 test('the printed beak direction stays clear of the eggs, the wingspan and the power text on a bird with six eggs', async ({ page }) => {
-  await page.goto('./')
+  await page.goto('./?beak=left')
   await expect(tiles(page)).toHaveCount(18)
 
   const tit = await find(page, COAL_TIT.scientific)
   await expect(art(tit)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${COAL_TIT.id}\\.webp`))
   await expect(tit.locator('.egg')).toHaveCount(6)
-  const marker = tit.locator('.beak.printed img')
+  const marker = tit.locator('.beak img')
   await expect(marker).toBeVisible()
 
   const box = async (part: ReturnType<Page['locator']>) => {
@@ -1551,15 +1555,17 @@ test('the printed beak direction stays clear of the eggs, the wingspan and the p
 // A bird that faces neither way gets both beak icons with a stroke through them. Without a stroke
 // that can be seen, two beak icons say "both ways", which scores the opposite.
 test('a bird that faces neither way shows both beak icons, faded, under a stroke thick enough to see', async ({ page }) => {
-  await page.goto('./')
+  // A card of the list draws its mark while a beak filter is on: neither beak, which lists this bird.
+  await page.goto('./?beak=')
   await expect(tiles(page)).toHaveCount(18)
 
   const owl = await find(page, BARN_OWL.scientific)
   await expect(art(owl)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${BARN_OWL.id}\\.webp`))
-  const marker = owl.locator('.beak.printed.neither')
+  const marker = owl.locator('.beak.neither')
   await expect(marker.locator('img')).toHaveCount(2)
   const look = await marker.evaluate(el => {
-    const stroke = getComputedStyle(el, '::after')
+    // The stroke is drawn across the two icons themselves.
+    const stroke = getComputedStyle(el.querySelector('.icons'), '::after')
     return {
       marker: Number(getComputedStyle(el).opacity),
       icon: Number(getComputedStyle(el.querySelector('img')).opacity),
@@ -1652,8 +1658,8 @@ test('before the cookie question is answered, the choice lasts for the visit onl
 // question first, or press where it is not. So this walks, with the question unanswered, the way a
 // visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
 // it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
-// three options, the note of Robbie's birds, the cards that show a plate with the printed beak
-// direction on them, the page's plate with its credit (the link to the scan's page and, where the
+// three options, the note of Robbie's birds, the cards that show a plate, the page's plate with its
+// credit (the link to the scan's page and, where the
 // scan is under a licence that asks for credit, the link to the licence's text), the list of
 // credits, which the page leads to, with the same links in its rows, and the question's own two
 // buttons, under the open panel and again at the end. (The footer's line about the pictures and its
@@ -1873,8 +1879,9 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   const list = creditsList(page)
 
   // The cards, with the panel closed again, as a visit begins: every card of the first 18 that
-  // shows a plate, and the printed beak direction on it. All of them as they stand first, because
-  // scrolling to one moves the others.
+  // shows a plate. All of them as they stand first, because scrolling to one moves the others.
+  // (No beak filter is on, so no card draws its printed beak direction: e2e/beak-mark.spec.ts
+  // presses that mark on a first visit.)
   await page.locator('mat-expansion-panel-header').press('Enter')
   await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
   await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
@@ -1888,24 +1895,16 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     .filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
   const cards = await Promise.all((await withPlate.all()).map(async card => ({
     card,
-    marker: card.locator('.beak.printed'),
     name: await card.getAttribute('aria-label'),
     id: /birds-plates\/(\d+)\.webp/.exec(await card.locator('.content-wrapper[style*="birds-plates/"]').getAttribute('style'))[1],
   })))
   expect(cards.length, 'cards of the first 18 that show a plate').toBeGreaterThan(3)
   await picture('cards')
-  for (const { card, marker, name } of cards) {
-    await reachAsItStands(card, `the card of the ${name}`)
-    await reachAsItStands(marker, `the printed beak direction on the card of the ${name}`)
-  }
-  for (const { card, marker, name } of cards) {
-    await reachAtTheLowerEdge(card, `the card of the ${name}`)
-    await reachAtTheLowerEdge(marker, `the printed beak direction on the card of the ${name}`)
-  }
+  for (const { card, name } of cards) await reachAsItStands(card, `the card of the ${name}`)
+  for (const { card, name } of cards) await reachAtTheLowerEdge(card, `the card of the ${name}`)
 
-  // A press on the marker opens the card's page, as a press anywhere on the card does. On the
-  // page: the plate, which takes its press and does nothing with it, the link to the scan's page
-  // and the button to the list of credits.
+  // A press on the card opens the card's page. On the page: the plate, which takes its press and
+  // does nothing with it, the link to the scan's page and the button to the list of credits.
   const sheet = page.getByRole('dialog').filter({ has: page.locator('.card-page') })
   const opened = async (name: string) => {
     await expect(sheet.locator('app-bird-card .title')).toHaveText(name)
@@ -1913,7 +1912,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     await expect(sheet.locator('.rail.links-pending')).toHaveCount(0)
     await page.evaluate(() => document.fonts.ready)
   }
-  await press(cards[0].marker, `the printed beak direction on the card of the ${cards[0].name}`)
+  await press(cards[0].card, `the card of the ${cards[0].name}`)
   await opened(cards[0].name)
   await press(pagePlate(sheet).locator('.frame'), 'the page: the plate')
   await expect(page.getByRole('dialog')).toHaveCount(1)

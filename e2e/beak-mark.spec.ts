@@ -529,7 +529,6 @@ for (const [who, kept] of VISITORS) {
         expect(at.last, `${where} is the last thing of the left column`).toBe(true)
         expect(await card.locator('.beak img').evaluateAll(pictures => pictures.map(picture => picture.getAttribute('alt'))))
           .toEqual(SHOWN[bird['Beak direction']])
-        await expect(card.locator('.beak')).toHaveAttribute('title', 'Beak direction')
         // Where the page's card of a silhouette had it, and as large: the numbers above.
         expect(Math.abs(icons.bottom - icons.top - ON_THE_PAGE.size), `${where}: its height against 16px`).toBeLessThan(0.5)
         const wide = bird['Beak direction'] === 'LR' ? ON_THE_PAGE.bothWide : ON_THE_PAGE.size
@@ -542,6 +541,9 @@ for (const [who, kept] of VISITORS) {
         expect(icons.right, `${where} ends in the left column`).toBeLessThanOrEqual(at.column.right + 0.5)
         expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
         for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
+        // Its name. (Soft, so that a build whose mark has no name is still held to the place and the
+        // size on every bird: that is how the numbers above are tried on the build they were measured on.)
+        expect.soft(await card.locator('.beak').getAttribute('title'), `${where}: its title`).toBe('Beak direction')
       }
     })
 }

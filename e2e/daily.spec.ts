@@ -412,13 +412,14 @@ test.describe('on a day whose bird has a historical plate', () => {
       // The same list does hold the day's bird as the reveal drew it, so it is the list to look in.
       expect(guard.requests.filter(url => url.endsWith('/' + silhouette(BIRD))).length).toBeGreaterThan(0)
 
-      // The bird's page: the plate whole with its credit, and the page's own card still the silhouette.
+      // The bird's page: the plate whole with its credit, and the page's own card still the silhouette,
+      // with the one beak mark the card of a page has.
       await openCard(page).click()
       await expectPath(page, 'birdle')
       const dialog = page.getByRole('dialog')
       await expect(dialog.locator('app-bird-card .title')).toHaveText(BIRD['Common name'])
       await expect(dialog.locator('.card-content .content-wrapper').first()).toHaveAttribute('style', new RegExp(silhouette(BIRD)))
-      await expect(dialog.locator('.card-content .beak.printed')).toHaveCount(0)
+      await expect(dialog.locator('.card-content .beak')).toHaveCount(1)
       const whole = dialog.locator('app-page-plate')
       await whole.locator('.frame').scrollIntoViewIfNeeded()
       const dense = await page.evaluate(screen => matchMedia(screen).matches, DENSE_SCREEN)
@@ -443,9 +444,10 @@ test.describe('on a day whose bird has a historical plate', () => {
     expect(await solve(page)).toBe(plate(BIRD))
     // The game asked for the plates of its birds and never for the file of the plates' credits.
     expect(guard.requests.filter(url => /\/assets\/data\/plates\.json/.test(url)), 'requests for the plates\' credits by the game').toEqual([])
-    // The plate's file arrived, and the card says which way the printed card faces, as a card of the list does.
+    // The plate's file arrived. The reveal's card draws no beak mark: a card draws one on a bird's
+    // page and, in the list, while a beak filter is on.
     expect(guard.requests.filter(url => url.endsWith('/' + plate(BIRD))).length).toBeGreaterThan(0)
-    await expect(reveal(page).locator('.card app-bird-card .beak.printed')).toHaveCount(1)
+    await expect(reveal(page).locator('.card app-bird-card .beak')).toHaveCount(0)
     // Beside a guess: the plate of a bird that has one, the silhouette of one that has none.
     expect(await thumbs(page)).toEqual([plate(BIRD), silhouette(birdNamed(WITHOUT)), plate(birdNamed(WITH_PLATE))])
     await expect(reveal(page).locator('figcaption, .credit')).toHaveCount(0)
