@@ -2480,7 +2480,9 @@ plate that says it needs no note. `quotes` is there where a description of the t
 found on a fetched page, and is left out otherwise. The credit has no `shows` then: the note's
 one sentence says that the plate shows the female alone and how that was read. The import
 refuses `shows` with neither the words nor the note, both at once, and the note on a record
-without `shows`.
+without `shows`. A page that such a note quotes is a row of the fetch table like any page a
+record quotes, and the note is what reads it: `test/plates.test.mjs` takes the row for read
+where a note's `quotes` name its address, and refuses the note where the table has no such row.
 
 **`maker-unsure`: the print's own line on its maker could not be read for certain.** A credit
 names the one the plate prints as its maker (the hand review's line for card 603, under `credit`
@@ -2546,7 +2548,10 @@ what stays. Every check of a picture stands as it was. A plate whose scene the c
 that was edited afterwards goes on saying both ("Four answers of 11 December 2026"): a cut that
 leaves a wash or a rectangle out is the cutter's way whatever edit follows it, and a record of
 such a cut without `scene` is refused as before. The rule is shown on a plate of the pack whose
-leaf is given a row (`test/plates.test.mjs`).
+leaf is given a row (`test/plates.test.mjs`). Such a row is counted with the rows that are `in`;
+its plate is none of the plates whose painted scene the cut left out, which are counted by the
+records that say `scene`, and the tests hold every such count, and the credits that say
+"painted scene removed", to those records.
 
 **A reason can lose its last plate.** The plates that were held back for what a note now says
 leave the held list as they come in. Every sentence that counts or names a reason a plate is

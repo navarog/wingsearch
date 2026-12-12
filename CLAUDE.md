@@ -1392,12 +1392,14 @@ the credits are what the records give,
 every plate is a file of Wikimedia Commons or a leaf of a book at the Internet Archive,
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
 and only the picture of a leaf may have a query in its address),
+a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
 a credit that the hand review worded is the credit its record shows,
 this file names each corrected credit of a file that was found by the bird's name,
 and no other,
 a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
+a plate under a licence is a scan that the Biodiversity Heritage Library put on Flickr under CC BY 2.0 or is under a ShareAlike licence,
 a person whom a record's own quotes name as the maker of the picture,
 with life dates,
 has a year of death in that record,
@@ -1533,6 +1535,10 @@ without an edit,
 without the bird's mask,
 with an operation that does not keep that mask,
 and with an edit that takes no background away.
+It holds every count of the plates whose painted scene the cut left out,
+and the credits that say "painted scene removed",
+to the records that say `scene`,
+so that a row whose scene an edit took away is none of them.
 It runs `scripts/plates/check-fetched.py` on a folder it makes,
 with the record of a made-up book:
 a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
@@ -12293,6 +12299,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its credit says what was done and what stays, in the edit's words: "Edited for Wingsearch: background removed, edges softened" where a soft patch stays under the bird.
   It has no sentence "painted scene removed", which is the cutter's.
   The import refuses a row `in` whose record says neither `scene` nor has such an edit, and a row whose leaf is not the record's; a credit that is not what the operations did is refused as before.
+  Such a row is counted with the rows that are `in`.
+  Its plate is none of the plates whose painted scene the cut left out:
+  those are counted by the records that say `scene`,
+  and the tests hold every such count,
+  and the credits that say "painted scene removed",
+  to those records.
   **No kept pixel is changed, and that is measured.**
   The cutter scales what it keeps once, to the card.
   For every plate whose record says `scene`,

@@ -848,10 +848,15 @@ const tableRows = text => {
 }
 const table = tableRows(readFileSync(join(root, 'scripts/plates/fetched.tsv'), 'utf8'))
 const fromABook = plate => plate.source?.name === ARCHIVE
-/** The addresses of the other pages a record or the hand review quotes, and of the books' records the plates rest on. */
+/**
+ * The addresses of the other pages a record or the hand review quotes, and of the books' records the plates rest on.
+ * A note of a record quotes a fetched page as an entry under "read" does (its "quotes", each with "in"): the page of
+ * a book that describes the two sexes, for a plate whose female was told by her plumage, is read by that note alone.
+ */
 const quotedPages = (records, review) => new Set([
     ...[
         ...Object.values(records).flatMap(plate => Object.values(plate.read ?? {}).flat()),
+        ...Object.values(records).flatMap(plate => (plate.notes ?? []).flatMap(note => note.quotes ?? [])),
         ...Object.entries(review.artists).filter(([field]) => field !== 'about').flatMap(([, entry]) => entry.read ?? []),
     ].map(entry => entry.in),
     ...Object.values(records).filter(fromABook).map(plate => plate.fetched?.page?.address),
@@ -1005,6 +1010,15 @@ test('a fetch table that breaks the rule is told apart', () => {
     ]
     for (const [what, rows, message] of broken)
         assert.match(tableProblems(rows, everything, decisions).join('\n'), message, what)
+    // A page that a note alone quotes (a book's description of the two sexes, for a plate whose female was told by
+    // her plumage): the note reads its row, without the note nothing does, and without the row the note quotes a
+    // page the table lacks.
+    const bookText = { ...row('page'), card_id: '-', what: 'book', address: 'https://archive.org/stream/abookofbirds00made/abookofbirds00made_djvu.txt' }
+    const noted = { ...everything, [anyone]: { ...everything[anyone], notes: [{ kind: 'sex-from-plumage', figure: 'a brown bird', quotes: [{ in: bookText.address, words: 'The female is brown.' }] }] } }
+    assert.deepEqual(tableProblems(table, everything, decisions), [], 'the table as it is')
+    assert.deepEqual(tableProblems([...table, bookText], noted, decisions), [], 'a page that a note quotes')
+    assert.match(tableProblems([...table, bookText], everything, decisions).join('\n'), /abookofbirds00made_djvu\.txt: a page that nothing reads/, 'the same page without the note')
+    assert.match(tableProblems(table, noted, decisions).join('\n'), /abookofbirds00made_djvu\.txt: quoted, and not in the table/, 'the note without the page\'s row')
 })
 
 // ---- Where each thing the site shows was read ------------------------------------------------------
@@ -3027,6 +3041,11 @@ const scenesShown = scenesIn.filter(row => !(String(row.card) in held))
 const takesTheBackgroundAway = plate => plate?.edit?.masks?.bird !== undefined
     && plate.edit.ops.some(op => op.op === 'remove-background' && op.keep?.includes('bird'))
 const byAnEdit = row => everything[String(row.card)]?.scene === undefined
+// `scenesLeftOut` are those of them whose painted scene the cut left out: the record says "scene", the credit says
+// "painted scene removed", and every count of "plates whose painted scene was left out" is of these. A row whose
+// scene an edit took away is shown too and is none of them: its credit says what the edit did (the test of the list
+// of painted scenes holds it to that).
+const scenesLeftOut = scenesShown.filter(row => !byAnEdit(row))
 const scenesWaiting = scenes.filter(row => row.state === 'waits')
 // What the search of the books found: its rows, and the leaves they stand on (one leaf stands for two cards).
 const SEARCH_FOUND = { rows: 90, leaves: 89 }
@@ -4624,7 +4643,7 @@ const heldCounts = (clauses, heldBack = held) => {
 // What holds of a plate whose painted scene the cut left out, by whether it was edited after the cut (see the
 // sentence about such plates, in the test below). `rows` are the rows of the list of painted scenes that bring a plate in.
 const isPin = pinned => Number.isInteger(pinned?.bytes) && /^[0-9a-f]{64}$/.test(pinned?.sha256 ?? '')
-const scenePlateProblems = (records, credits, rows = scenesShown) => rows.map(row => String(row.card)).flatMap(id => {
+const scenePlateProblems = (records, credits, rows = scenesLeftOut) => rows.map(row => String(row.card)).flatMap(id => {
     const [plate, credit, found] = [records[id], credits[id], []]
     if (credit?.scene !== 'removed') found.push(`${id}: its credit does not say that its painted scene was left out`)
     if (plate.edit === undefined) {
@@ -4780,11 +4799,14 @@ test('what the list of all credits says about the pack is true of it', () => {
     says('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
         + 'as the plate was cut to the card.')
     assert.deepEqual(strings.filter(string => /no outline was marked/.test(string)), [], 'a string still says that no outline was marked for such a plate')
-    assert.ok(scenesShown.length > 0 && scenesShown.every(row => manifest[row.card]?.scene === 'removed'))
+    assert.ok(scenesLeftOut.length > 0 && scenesLeftOut.every(row => manifest[row.card]?.scene === 'removed'))
+    // And no other credit says it: a plate whose scene an edit took away after the plain cut says what the edit did.
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), scenesLeftOut.map(row => String(row.card)).sort())
+    assert.deepEqual(scenesShown.filter(byAnEdit).filter(row => !manifest[row.card]?.edited?.includes('background removed')), [])
     assert.deepEqual(scenePlateProblems(everything, manifest), [])
     {
         // And the rule can fail, on a plate of the pack whose painted scene was left out, made into each fault.
-        const id = String(scenesShown.find(row => everything[row.card].edit === undefined)?.card ?? scenesShown[0].card)
+        const id = String(scenesLeftOut.find(row => everything[row.card].edit === undefined)?.card ?? scenesLeftOut[0].card)
         const plain = structuredClone(everything[id])
         delete plain.edit
         const faults = (plate, credit) => scenePlateProblems({ ...everything, [id]: plate }, { ...manifest, [id]: credit }, [{ card: Number(id) }]).join('\n')
@@ -4908,7 +4930,7 @@ test('the plates whose painted scene was left out that the README names as kept 
     const number = word => NUMBER[word.toLowerCase()] ?? Number(word)
     const named = [...said[3].matchAll(/\((\d+)\)/g)].map(([, id]) => id)
     assert.equal(number(said[1]), named.length, 'the number of plates the sentence names')
-    assert.equal(number(said[2]), scenesShown.length, 'the number of plates whose painted scene was left out')
+    assert.equal(number(said[2]), scenesLeftOut.length, 'the number of plates whose painted scene was left out')
     assert.deepEqual(named.filter(id => !(plates[id]?.scene)), [], 'named, and not a plate of the pack whose painted scene was left out')
     assert.equal(new Set(named).size, named.length)
 })
@@ -5197,7 +5219,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual([...said.slice(1, 12), said[13]].map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
-        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesShown.length, Object.keys(held).length,
+        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesLeftOut.length, Object.keys(held).length,
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
     // Why they are held back: a clause for each reason that holds a plate back today, with its number, and none for a
@@ -5519,8 +5541,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             `${id}: the source states no rights, and the record does not quote the year of its ground from the plate itself`)
     }
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].evidence?.painter), [])
-    // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
-    assert.equal(fromFlickr.length, licensed.length)
+    // "The plates that came in this way": they are every plate of the pack whose credit names CC BY 2.0, and every
+    // other plate whose credit names a licence is under a ShareAlike licence, which the sentence on CC BY-SA counts.
+    assert.equal(fromFlickr.length, under('CC BY 2.0'))
+    assert.equal(fromFlickr.length + underShareAlike, licensed.length)
     // "The plates from Wikimedia Commons that have a record": the survey's, those found later and the one wider scan are all of them.
     assert.equal(FIRST_IMPORT.length + foundByName.length, Object.values(everything).filter(plate => plate.source.name === COMMONS).length)
     // "On a third": the library's other name is on one plate.
