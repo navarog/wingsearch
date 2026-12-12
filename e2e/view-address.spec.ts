@@ -4,7 +4,7 @@ import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile, openFilters, filtersOpen, showList, languageName, pickLanguage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
-import { group, rangeField, step, tile, tileState } from './filter-controls'
+import { group, groupSays, rangeField, step, tile, tileState } from './filter-controls'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -159,14 +159,17 @@ test('Back undoes the last filter and Forward puts it back', async ({ page }) =>
   await page.goBack()
   await settled(page, '?nest=platform')
   await expect.poll(() => figures(page)).toEqual(first)
-  // Every power colour is in the list again, so none is picked; the nest is.
+  // Every power colour is in the list again, so none is picked, and the head of the group says
+  // that it filters nothing (with no colour kept no tile is on either, and the head says "not any"); the nest is.
   await expect.poll(() => picked(page, 'power')).toEqual([])
+  await expect(groupSays(page, 'power')).toHaveText('any')
   expect(await picked(page, 'nest')).toEqual(['platform nest'])
 
   await page.goBack()
   await settled(page, '')
   await expect.poll(() => figures(page)).toEqual(everything)
   await expect.poll(() => picked(page, 'nest')).toEqual([])
+  await expect(groupSays(page, 'nest')).toHaveText('any')
 
   await page.goForward()
   await page.goForward()
@@ -221,6 +224,7 @@ test('Back from the first view leaves the site', async ({ page }) => {
   await page.goBack()
   await settled(page, '')
   await expect.poll(() => picked(page, 'nest')).toEqual([])
+  await expect(groupSays(page, 'nest')).toHaveText('any')
 
   // ...and the next one is out of the site, where the visitor came from.
   await page.goBack()

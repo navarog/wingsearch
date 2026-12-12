@@ -138,7 +138,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       const held = await filters.locator('.fgroup.more').evaluate(more => Array.from(more.children).map(el =>
         ['switch', 'fan-art-wrapper', 'assetPack-wrapper'].find(name => el.classList.contains(name)) ?? el.className))
       // What the group keeps between two of its lines: "right under it" is that far and no further.
-      const lines = await filters.locator('.fgroup.more').evaluate(more => parseFloat(getComputedStyle(more).rowGap) || 0)
+      // And what it keeps under its last line, which is all that stands between the field and the foot.
+      const [lines, under] = await filters.locator('.fgroup.more').evaluate(more =>
+        [parseFloat(getComputedStyle(more).rowGap) || 0, parseFloat(getComputedStyle(more).paddingBottom) || 0])
       const rule = await rulings(page).evaluate(edges)
       const field = await page.locator('.assetPack-wrapper').evaluate(edges)
       const foot = await filters.locator('.dock').evaluate(edges)
@@ -151,6 +153,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       expect(lines, 'what the group keeps between two of its lines').toBeLessThanOrEqual(8)
       expect(field.top - rule.bottom, 'from the rulings switch down to the "Bird display" field').toBeLessThanOrEqual(lines + 0.5)
       expect(field.bottom, 'the "Bird display" field is not above the rulings switch').toBeGreaterThan(rule.top)
+      expect(under, 'what the group keeps under its last line').toBeLessThanOrEqual(12)
+      expect(last.bottom - field.bottom, 'the "Bird display" field ends the group, but for what the group keeps under its last line')
+        .toBeCloseTo(under, 0)
       expect(foot.top - last.bottom, 'from what follows the promo packs down to the foot of the filters').toBeLessThanOrEqual(4.5)
       expect(foot.top - field.bottom, 'the foot of the filters is not over the "Bird display" field').toBeGreaterThanOrEqual(-0.5)
       expect(button.top, 'Reset is in the foot of the filters').toBeGreaterThanOrEqual(foot.top)
@@ -467,7 +472,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // three beaks, five expansions, six promo packs, the rulings switch, the "Bird display" field
       // and Reset. The language's button stands between the bonus cards and the expansions and is
       // not one of these: e2e/language-picker.spec.ts presses it on a first visit.
-      expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(40)
+      // Eleven steps, eleven pills and the flightless birds' button, four fields, fourteen tiles, the switch, the field and Reset.
+      expect(pressed.tried, 'controls pressed').toBe(44)
       expect(pressed.missed).toEqual([])
       // The question is still there, unanswered: beside the filters, or back with the list once they are hidden.
       await showList(page)

@@ -75,6 +75,17 @@ const marks = (control: Locator, word: string, edge = '') => control.evaluate((e
   const edged = getComputedStyle(edge ? el.querySelector(edge) : el)
   return { weight: Number(said.fontWeight), underlined: said.textDecorationLine.includes('underline'), edge: parseFloat(edged.borderTopWidth) }
 }, [word, edge] as const)
+/**
+ * On beside off, by a least difference and not by any difference: the word of a tile is bold
+ * beside a word that is at least two steps of weight lighter, the word of a switch, which is
+ * heavy when it is off, is one step heavier, and the edge is wider by a pixel or more. (The
+ * underline, which is the plainest of the signs, is held where this is called.)
+ */
+function expectOnBesideOff(on: { weight: number, edge: number }, off: { weight: number, edge: number }, what: string, heavier = 200) {
+  expect(on.weight, `${what}: its word is bold, on`).toBe(700)
+  expect(on.weight - off.weight, `${what}: how much heavier its word is, on`).toBeGreaterThanOrEqual(heavier)
+  expect(on.edge - off.edge, `${what}: how much wider its edge is, on`).toBeGreaterThanOrEqual(1)
+}
 
 async function expectSwitchedOffReadable(page: Page) {
   await openFilters(page)
@@ -87,6 +98,7 @@ async function expectSwitchedOffReadable(page: Page) {
   await expect(page.locator(`${FILTERS} .stats-entry[data-state="0"]`), 'the habitats, which are no filter').toHaveCount(3)
   expect(numbers(texts), 'the numbers of the six tiles').toHaveLength(6)
   await expect(page.locator(`${FILTERS} .rulings-toggle`)).toHaveAttribute('aria-checked', 'false')
+  if (FAN_ART_FILTER) await expect(page.locator(`${FILTERS} .fan-art-toggle`), 'the Fan Art Pack switch is off').toHaveAttribute('aria-pressed', 'false')
   expect(at(texts, 'switch-word'), 'the words of the switches').toHaveLength(SWITCHES.length)
   expect(at(texts, 'switch-n'), 'the counts beside them').toHaveLength(SWITCHES.length)
   expect(at(texts, 'fan-art-count'), 'the count beside the Fan Art Pack switch').toHaveLength(FAN_ART_FILTER ? 1 : 0)
@@ -132,8 +144,7 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   const wasSwitched = await Promise.all(switches.map(each => marks(each, '.switch-word')))
   expect(was.forest, 'a habitat that is no filter').toEqual({ weight: expect.any(Number), underlined: false, edge: expect.any(Number) })
   expect(was.bonuses.underlined, 'a kind of card that is in the list is underlined').toBe(true)
-  expect(was.bonuses.weight, 'and its word is heavier').toBeGreaterThan(was.forest.weight)
-  expect(was.bonuses.edge, 'and its picture\'s edge is wider').toBeGreaterThan(was.forest.edge)
+  expectOnBesideOff(was.bonuses, was.forest, 'a kind of card that is in the list, beside a habitat that is no filter')
 
   await forest.click()
   await grassland.click()
@@ -173,8 +184,7 @@ test('switched off still looks switched off beside switched on', async ({ page, 
     const [off, now] = [wasSwitched[at], await marks(each, '.switch-word')]
     expect(off.underlined, `${SWITCHES[at]}: off`).toBe(false)
     expect(now.underlined, `${SWITCHES[at]}: on`).toBe(true)
-    expect(now.weight, `${SWITCHES[at]}: how heavy its word is, on`).toBeGreaterThan(off.weight)
-    expect(now.edge, `${SWITCHES[at]}: how wide its edge is, on`).toBeGreaterThan(off.edge)
+    expectOnBesideOff(now, off, SWITCHES[at], 100)
   }
 })
 
@@ -218,8 +228,7 @@ test('the name of an expansion that is switched off can be read', async ({ page,
   const off = await marks(european, '.tile-name', '.tile-pic')
   expect(await marks(base, '.tile-name', '.tile-pic')).toEqual(on)
   expect([on.underlined, off.underlined]).toEqual([true, false])
-  expect(on.weight).toBeGreaterThan(off.weight)
-  expect(on.edge).toBeGreaterThan(off.edge)
+  expectOnBesideOff(on, off, 'a set that is on, beside one that is switched off')
 })
 
 test('the list as it opens, the cookie question, a search that finds nothing', async ({ page }) => {

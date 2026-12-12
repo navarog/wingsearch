@@ -766,6 +766,18 @@ test('a template hands a member over on a control that has a family, as a value 
     assert.deepEqual([...rows[1].matchAll(/\bvalue: '([^']*)'/g)].map(([, value]) => value).sort(), [...FAMILIES[family][0]].sort(), `the tiles of ${family}`)
     assert.ok(handed.some(({ text, bound, value }) => bound && value === 'tile.value' && text.includes(`appCount="${family}"`)),
       `the tiles of ${family} hand over the value of their own row`)
+    // And the row is a row of that table: the loop the tile stands in goes over a member of the
+    // form that is the table itself, or the table less the tiles that no switched-on set offers.
+    const template = read('src/app/search/search.component.html').split('\n')
+    const at = template.findIndex(text => text.includes(`appCount="${family}"`) && text.includes('[countOf]="tile.value"'))
+    assert.ok(at >= 0, `the form's template draws the tiles of ${family}`)
+    const over = /@for \(tile of (\w+)(\(\))?; track tile\.value\)/.exec(template.slice(0, at).reverse().find(text => text.includes('@for (')) ?? '')
+    assert.ok(over, `the tiles of ${family} are drawn by a loop over a member of the form, by each tile's value`)
+    const form = read('src/app/search/search.component.ts')
+    const fromTheTable = over[2]
+      ? new RegExp(`\\n {2}${over[1]}\\(\\): Tile\\[\\] \\{\\n {4}return ${table}\\.filter\\(`).test(form)
+      : form.includes(`\n  readonly ${over[1]} = ${table}\n`)
+    assert.ok(fromTheTable, `the tiles of ${family} are drawn from ${table}: the form's ${over[1]} is that table`)
   }
   // A control that has a family says its member wherever a template hands the control over. Three do not:
   // the "Share" of Birdle, whose member is how the result went out, which the page says once it has

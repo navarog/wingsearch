@@ -78,6 +78,13 @@ const NARROW_END = [600, 660, 700, 705, 706, 720]
 
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 /**
+ * One of the six tiles that carry a count, by what it counts. Its name begins with its number,
+ * whatever the number is, and ends ", on" while it is on; the one name without a number is a
+ * habitat's whose birds are left out. A name that has lost its number is no such tile.
+ */
+const counting = (page: Page, of: string) =>
+  page.locator('app-search .filters-form').getByRole('button', { name: new RegExp(`^(\\d+ ${of}(, on)?|${of} excluded)$`) })
+/**
  * A step of a number, a pill of a range or the button for the flightless birds: a button of its
  * group, by what it is called. Its name ends ", on" while it is on.
  */
@@ -156,7 +163,7 @@ function controls(page: Page, set: string[] = []): Control[] {
     { name: 'the button that shows and hides the filters', at: filtersButton(page), state: OPEN, within: UNDER },
     { name: 'Reset, in the row under the search row', at: rowReset(page), state: null, within: UNDER },
     ...inFilters([
-      ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: tile(page, of), state: PRESSED })),
+      ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: counting(page, of), state: PRESSED })),
       ...tilesOf([...FOODS, ...NESTS, ...POWERS]),
       ...buttonsOf('eggs', EGGS),
       ...fieldsOf('points'),
