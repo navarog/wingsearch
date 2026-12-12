@@ -6383,7 +6383,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (451 of the 584; see "The larger picture" under "The historical plates"):
+    where the plate has one (454 of the 587; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -11115,15 +11115,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-584 public-domain plates from old bird books (547 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+587 public-domain plates from old bird books (550 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 16.2 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 584 of the 747 bird and hummingbird cards (78.2%).
-451 of the 584 plates have a larger picture for a card's page as well,
+a plate for 587 of the 747 bird and hummingbird cards (78.6%).
+454 of the 587 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-34.6 MB,
+34.7 MB,
 which no list names and only that page asks for ("The larger picture" below).
-483 are files of Wikimedia Commons and 101 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+483 are files of Wikimedia Commons and 104 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 39 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 11 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -11190,10 +11190,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (209 kB, 20 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (210 kB, 20 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (45 of the 584 show no work,
+  artist · work · year (45 of the 587 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -11229,7 +11229,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 333 of the 584),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 336 of the 587),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -11577,7 +11577,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  26 of the birds the review left out have a record after all,
+  27 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32) and the Crimson Topaz (card 2032),
@@ -11605,11 +11605,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (57 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (59 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 36 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 38 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
-  and a second book for thirteen cards).
+  and a second book for fifteen cards).
   Cassin's Finch's plate (65) prints no name of a bird,
   only its number and `Fig. I`:
   the list of illustrations gives that figure as *Carpodacus cassinii*,
@@ -11618,9 +11618,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The thirteen are cards 305 and 466 and the eleven whose plate the British Museum's *Catalogue of the Birds* enters by book,
-  volume and plate number (55, 70, 98, 119, 138, 316, 385, 660, 665, 673 and 708).
-  Six of the eleven stand there under the card's scientific name.
+  The fifteen are cards 305,
+  395 and 466 and the twelve whose plate the British Museum's *Catalogue of the Birds* enters by book,
+  volume and plate number (55, 70, 98, 119, 138, 316, 385, 660, 665, 673, 693 and 708).
+  Seven of the twelve stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
   The Yellow-Headed Caracara's (708),
   whose plate in Spix is lettered *Milvago ochrocephalus*,
@@ -11638,6 +11639,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and of two files found by the bird's name whose lines under `species` say that their tie rests on Wikispecies:
   the Spotted Nothura's (card 684) and the Strange-Tailed Tyrant's (card 687)),
   and the record quotes its "Certhia novaehollandiae (protonym)" under `read.name`.
+  The line of card 395 says the same:
+  the Great Indian Bustard's plate in J. E. Gray's *Illustrations of Indian Zoology* is lettered *Otis Edwardsii*,
+  G. R. Gray's *Genera of Birds* enters that plate with *Otis nigriceps* as another name of its bird,
+  and the page of Wikispecies for the card's *Ardeotis nigriceps* has that name as the one the species was first described under,
+  which the record quotes as "Otis nigriceps (protonym)" under `read.name`.
   The test takes a page of Wikispecies for that and for nothing else: quoted for a bird's name, with a note, by a plate whose line says that its tie rests on it.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
   `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.
@@ -11675,15 +11681,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; thirteen plates have it.
+  It asks for one year that was read, not a span and not "c."; fourteen plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
-  One of the thirteen is a file of Wikimedia Commons,
+  One of the fourteen is a file of Wikimedia Commons,
   the Bananaquit's (card 606):
   its year is quoted from the date field of the file's page,
   which names its author without his years and states the public domain by a box of Project Gutenberg,
   on which no ground rests.
   (The pack has the year of Swainson's death, 1855, from the page of the Crested Oropendola's plate, card 623, and does not count it for this one.)
-  (For the four from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
+  (For the five from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
   "Schmidt, Matthias, 1749-1823",
   and the title page an engraver "M. Schmid";
   whether they are one man is not settled,
@@ -11907,13 +11913,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  451 of the 584 plates have a larger picture: 451 from the scan's own pixels and none enlarged by an upscaler.
+  454 of the 587 plates have a larger picture: 454 from the scan's own pixels and none enlarged by an upscaler.
   133 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
   and 118 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 34.6 MB, 77 kB a plate and 220 kB at the most.
+  Together they are 34.7 MB, 76 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -11944,9 +11950,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    96 of the 214 plates that were edited after the cut have the larger picture of their edit.
+    98 of the 216 plates that were edited after the cut have the larger picture of their edit.
     15 have a scan that gives none worth its file.
-    **Each of the other 199 was looked at before it came in**,
+    **Each of the other 201 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -12273,8 +12279,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the leaves and records of the books at the Internet Archive from 4 to 12 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   one on the 10th (the record of the book that the Iberian Magpie's plate is from),
-  and six on the 11th (the leaves of six plates),
-  and the last on the 12th (the leaf of the Yellow-Headed Caracara's plate),
+  and ten on the 11th (the leaves of eight plates, and the record and the text of the scan of the book that the Clay-Colored Thrush's plate is from),
+  and the last on the 12th (the leaf of the Yellow-Headed Caracara's plate, and the leaf of the Tropical Kingbird's plate and the record of the book that the Great Indian Bustard's plate is from),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -12478,7 +12484,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and that table names every plate that was edited.
-  So have eleven plates from books,
+  So have twelve plates from books,
   the Red-Breasted Merganser's,
   the Common Goldeneye's,
   the Tundra Swan's,
@@ -12488,7 +12494,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Red-Legged Partridge's,
   the Eurasian Marsh-Harrier's,
   the Purple Gallinule's,
-  the Black Rail's and the Plain Chachalaca's,
+  the Black Rail's,
+  the Plain Chachalaca's and the Clay-Colored Thrush's,
   and a painted landscape and a block of painted water were taken away from two more,
   the Greater Roadrunner's and the Great Cormorant's.
   Whether a plate was among the 22 was written down for seven files of Wikimedia Commons alone,
