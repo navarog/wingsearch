@@ -2107,7 +2107,10 @@ and the import takes such a record only on a ground that rests on the plate itse
 every ground of the pack but `cc0`: its artist's death, its year, its book. A record with such a
 row that stands on a licence alone, or on its maker's waiver, is refused: there the row would be
 the only word on who holds the rights in the picture. `check-fetched.py` finds every quoted row,
-by its name and its words, in the table of embedded data on the fetched page.
+by its name and its words, in the table of embedded data on the fetched page. It also reads the
+table the other way: a row of it that speaks of a copyright has to be a row the record quotes,
+unless the plate is held back, so that the import's rule cannot be passed by leaving such a row
+out of the record. Every such row of the pack's pages is quoted.
 
 **A plate of a painted scene that was edited after the cut may come in, and a plate can join
 the list of painted scenes.** Both are said under "Painted scenes", above: a record can say

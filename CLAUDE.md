@@ -1471,6 +1471,7 @@ It runs it again with a made-up file page of Wikimedia Commons: a record that sa
 A record that quotes what the page says was changed passes where the words stand in the file history's entry for the current version or in the page's field "Other versions",
 and is refused with other words,
 with the words of an older version's entry and with words that stand outside that field.
+And a page whose table of embedded data has a row that speaks of a copyright is refused until the record quotes the row or the plate is held back.
 And with a made-up file page whose artist field names two people,
 each in a box of their own:
 a record that says the field names one artist is refused,
@@ -12005,6 +12006,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the plate's own ground decides.
   A record quotes such a row as the page has it (`pageSays.embedded`),
   `check-fetched.py` finds every quoted row in the table of embedded data on the fetched page,
+  and refuses a record of a plate that is not held back whose page's table has a row that speaks of a copyright that the record does not quote,
   and the import takes a record with such a row only on a ground that rests on the plate itself,
   which is every ground of the pack but `cc0`,
   and refuses it on a licence alone.

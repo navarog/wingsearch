@@ -4180,6 +4180,7 @@ test('a record that says nothing of a second version of its file is refused when
         const plate = structuredClone(everything[id])
         // What the record quotes from its own page; a quote from another page has no page here.
         plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
+        delete plate.pageSays.embedded
         const quoted = Object.values(plate.read).flat().map(entry => entry.words)
         assert.ok(quoted.length > 0)
         const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -4194,7 +4195,7 @@ test('a record that says nothing of a second version of its file is refused when
         const rendition = Buffer.from('the rendition of a file, for this test')
         mkdirSync(join(folder, 'files'))
         writeFileSync(join(folder, 'files/rendition'), rendition)
-        const check = (page, says, heldBack = {}, quotes = undefined) => {
+        const check = (page, says, heldBack = {}, quotes = undefined, rows = undefined) => {
             writeFileSync(join(folder, 'files/page'), page)
             const changed = structuredClone(plate)
             changed.fetched.page.sha256 = sha256(page)
@@ -4202,6 +4203,7 @@ test('a record that says nothing of a second version of its file is refused when
             if (says === undefined) delete changed.pageSays.versions
             else changed.pageSays.versions = says
             if (quotes !== undefined) changed.pageSays.changed = quotes
+            if (rows !== undefined) changed.pageSays.embedded = rows
             const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
             writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
                 row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
@@ -4251,6 +4253,30 @@ test('a record that says nothing of a second version of its file is refused when
             'words of the page that stand outside the field')
         assert.match(check(filePage(2), 2, {}, { words: 'higher resolution, color, brightness', where: 'Description' }).stderr,
             /pageSays\.changed: the fetched page does not say 'higher resolution, color, brightness' in 'Description', which is no place this reads/)
+
+        // The table of the file's embedded data. A row of it that speaks of a copyright has to be a row the record
+        // quotes, unless the plate is held back: the import holds a record that quotes such a row to a ground of the
+        // plate's own, and it reads no page, so a row that is left out of the record would never be held to that.
+        const table = rows => '<table id="mw&#95;metadata" class="mw&#95;metadata collapsed"><tbody>'
+            + `${rows.map(([name, value]) => `<tr class="exif-x"><th>${escaped(name)}</th><td>${escaped(value)}</td></tr>`).join('\n')}</tbody></table>`
+        const HOLDER = ['Copyright holder', '©2012 A Photographer']
+        const withRows = (rows, quotes, heldBack = {}) => check(filePage(1, true, table(rows)), undefined, heldBack, undefined, quotes)
+        const unquoted = withRows([['Author', 'A Library'], HOLDER], { Author: 'A Library' })
+        assert.notEqual(unquoted.status, 0, 'a row that speaks of a copyright, and the record does not quote it')
+        assert.match(unquoted.stderr, new RegExp(`^${id} pageSays\\.embedded: the table of the file's embedded data on the fetched page has a row that speaks of a copyright, `
+            + 'and the record does not quote it: \'Copyright holder\': \'©2012 A Photographer\'\\. .*\\n1 problem\\(s\\)\\.\\n$'))
+        const quotedRow = withRows([['Author', 'A Library'], HOLDER], { 'Copyright holder': '©2012 A Photographer' })
+        assert.equal(quotedRow.status, 0, quotedRow.stderr)
+        assert.match(quotedRow.stdout, / 1 rows of embedded data that records quote are rows of the tables on their pages; 1 rows of those tables speak of a copyright, and each is quoted by its record or is of a plate that is held back\. /)
+        // Held back, the plate need not quote it: a plate may be held back for what its page says.
+        assert.equal(withRows([HOLDER], undefined, { [id]: { bird: plate.bird, why: 'for this test', words: quoted[0] } }).status, 0)
+        // A row that speaks of no copyright need not be quoted; "all rights reserved" under another name is a row that does.
+        assert.equal(withRows([['Author', 'A Library'], ['Software used', 'A Program']], undefined).status, 0)
+        assert.match(withRows([['Usage terms', 'all rights reserved']], undefined).stderr,
+            /a row that speaks of a copyright, and the record does not quote it: 'Usage terms': 'all rights reserved'/)
+        // A row that the record quotes and the page's table does not have.
+        assert.match(withRows([HOLDER], { 'Copyright holder': '©2012 Another Photographer' }).stderr,
+            /pageSays\.embedded: the table of the file's embedded data on the fetched page has no row 'Copyright holder' that says '©2012 Another Photographer'/)
 
         // Another number than the page's, either way, and a page without the list.
         assert.match(check(filePage(2), 3).stderr, /pageSays\.versions: the file history of the fetched page lists 2 version\(s\) and the record says 3;/)
