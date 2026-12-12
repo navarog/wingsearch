@@ -95,6 +95,7 @@ test('every planted fault is named by the check', needsPython, () => {
     'the card that prints no nest type, in other words': /the card: other words in their place on the page of a card that prints no nest type/,
     'a name in the row for a part that is not written': /a name in the row of names for a part that is not written and shows the fixed line/,
     'a part that stands without its name in the row': /a name of a part that stands taken out of the row, on a page that shows the fixed line in another part/,
+    'a part that stands, marked as not written': /a part that stands, with its statements, marked as not written and taken out of the row of names/,
     'a page without a map, with a list for the map beside it': /a page without a map: a list for the map lies beside it/,
     'a page without a map that does not say so': /a page without a map: its Range does not say that a land for the map was looked for and not found/,
     'a page with its map that says no land was found for one': /a page with its map: its Range says as well that no land was found for one/,
@@ -119,6 +120,7 @@ test('every planted fault is named by the check', needsPython, () => {
       'the data set: a pattern that was not read': /the data set: the record says that the line’s pattern was not read/,
       'the data set: a reading of other words': /the data set: the pattern’s reading is of other words than the pattern has today/,
       'the data set: a word of the box': /the data set: a fixed word of the line’s box that neither of the build’s lists approves/,
+      'the data set: a line behind a line of another kind': /the data set: a line of the data set behind a line of another kind, for one statement/,
     })
     assert.doesNotMatch(done.stdout, /NOT planted/)
   } else {

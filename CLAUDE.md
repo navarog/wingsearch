@@ -1589,6 +1589,7 @@ a fault for each kind of source,
 the sentence of a card that prints no nest type,
 on a card that prints one and in other words,
 a name in the row of names for a part that is not written and a part that stands without its name,
+a part that stands and is marked as not written,
 a page that draws no map with a list for the map beside it,
 one that does not say so,
 and a page with its map that says no land was found for one,
@@ -6798,6 +6799,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a map that is not what the rule draws from the bird's list,
   a page without a map that does not say so in its Range,
   a row of names at the top that is not the parts that stand,
+  a part that is marked as not written and has a statement on the page or a line of the record,
   and markup that could run or fetch anything.
   A fact of the kind `card` is held to the site's card data,
   and one sentence of it is the build's own:
@@ -6811,6 +6813,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the fixed sum of a second unit in brackets,
   a pattern that a second reader read once for every line it makes,
   and never a "Source" that names a person.
+  A statement of the data set rests on its row alone:
+  the check looks at such a statement at the first of its lines that is of the data set,
+  wherever that line stands among the statement's lines,
+  and names a line of another kind of source beside it.
   The pinned archive of the data set is in no repository and the check reads none.
   No page has such a line yet.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
@@ -7016,6 +7022,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
 - **A part that is not written says so, and the frame adds the way to propose it.**
   A page of the build can show a part of which the bird's free sources say nothing as its heading and one fixed line, "Not written yet: no free source was found for this part."
   The section is marked `data-unwritten` with the part's name, names a form in `data-propose`, and has no name in the row at the top: the check holds that row to the parts that stand.
+  The check does not take the mark at its word: a section under it has no statement, and the record has no line in its part.
   The line is the page's own, a fixed word of the build's list.
   Pages of the repository mark parts that way, and the build's list holds the line: `test/part-proposals.test.mjs` says how many pages mark how many parts when it runs.
   A part that a page tells as one with another is no such part: the section that tells it says which (`data-with`), under a title of the two, and the page shows no line and gets no link for it.

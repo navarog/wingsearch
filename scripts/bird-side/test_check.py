@@ -439,6 +439,27 @@ def f_row_lacks_a_part_that_stands_beside_one_that_is_not_written():
     return slug, {app(slug): as_file(d)}
 
 
+def f_part_that_stands_is_marked_as_not_written():
+    """A part that stands, with its statements, is given the mark of a part that is not written, and its name leaves the
+    row. By the marks the row is then the parts that stand. The mark is not taken at its word: a section under it has
+    no statement, and the record has no line in its part."""
+    for slug in BIRDS:
+        d = doc(slug)
+        ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', d['part'])
+        for key in ids[1:-1]:
+            section = re.search(A_STANDING_SECTION % key, d['part'], re.S)
+            name = re.search(A_NAME % key, d['part'])
+            if not section or not name or ' data-fact="' not in section.group(0) or d['part'].count(name.group(0)) != 1:
+                continue
+            opening = re.match(r'<section class="part[^"]*" id="%s"[^>]*>' % key, section.group(0)).group(0)
+            if d['part'].count(opening) != 1:
+                continue
+            marked = '%s data-unwritten="%s" data-propose="bird-page-correction.yml">' % (opening[:-1], key)
+            d['part'] = d['part'].replace(name.group(0), '', 1).replace(opening, marked, 1)
+            return slug, {app(slug): as_file(d)}, '“%s”' % key
+    raise CannotPlant('no page has a part that stands with a statement and a name in the row')
+
+
 def the_row_may_leave_out_a_part_that_is_not_written():
     """The other side of the two faults above: the page as the build writes it, the line in the part's place and no name
     for it in the row, is not named for its row of names."""
@@ -639,6 +660,20 @@ def f_data_set_words_of_no_pattern():
 def f_data_set_kind_of_the_line():
     slug, changed, lines = a_line_of_the_data_set()
     return slug, with_the_line_changed(slug, changed, lines[0]['fact'], lambda r: r.update(entry=r['entry'].replace('ds:anage:', 'ds:another:', 1))), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_line_behind_a_line_of_another_kind():
+    """A statement that rests on Wikipedia is given a second line of the record, of the data set, behind its own: the
+    made-up line's row, under that statement's name and words. A statement of the data set rests on its row alone, and
+    the check looks at one at the first of its lines of that kind, wherever that line stands."""
+    slug, _, lines = a_made_up_line()
+    head, all_rows = rows(facts(slug))
+    one = next((r for r in all_rows if r['source_kind'] == 'wikipedia' and sum(x['fact'] == r['fact'] for x in all_rows) == 1), None)
+    if one is None:
+        raise CannotPlant('the page of %s has no statement that rests on one line of Wikipedia’s' % slug)
+    behind = dict(zip(head, (lines[0][c] for c in head)), fact=one['fact'], shown=one['shown'], part=one['part'])
+    at = all_rows.index(one) + 1
+    return slug, {facts(slug): as_tsv(head, all_rows[:at] + [behind] + all_rows[at:])}, 'the line %s:' % one['fact']
 
 
 def f_data_set_word_of_the_box():
@@ -1177,6 +1212,8 @@ FAULTS = (
     ('a name in the row of names for a part that is not written and shows the fixed line', ('order',), f_row_names_a_part_that_is_not_written),
     ('a name of a part that stands taken out of the row, on a page that shows the fixed line in another part', ('order',),
      f_row_lacks_a_part_that_stands_beside_one_that_is_not_written),
+    ('a part that stands, with its statements, marked as not written and taken out of the row of names', ('order',),
+     f_part_that_stands_is_marked_as_not_written),
     ('a page without a map: a list for the map lies beside it', ('map',), f_no_map_and_a_list_beside_it),
     ('a page without a map: its Range does not say that a land for the map was looked for and not found', ('map',), f_no_map_and_no_note),
     ('a page without a map: its Range says so twice', ('map',), f_no_map_and_the_note_twice),
@@ -1200,6 +1237,7 @@ DATA_SET_FAULTS = (
     ('the data set: the pattern’s reading is of other words than the pattern has today', ('reading',), f_data_set_pattern_read_on_other_words),
     ('the data set: a line that has not the words of a pattern of its fact', ('source',), f_data_set_words_of_no_pattern),
     ('the data set: a line whose entry is no place of the data set', ('source',), f_data_set_kind_of_the_line),
+    ('the data set: a line of the data set behind a line of another kind, for one statement', ('source',), f_data_set_line_behind_a_line_of_another_kind),
     ('the data set: a fixed word of the line’s box that neither of the build’s lists approves', ('label',), f_data_set_word_of_the_box),
 )
 if DATASET is not None:

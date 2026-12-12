@@ -544,8 +544,13 @@ class Check:
                     wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”%s' % (
                         who, r['shown'], value, '' if printed in (None, str(value)) else ', and of such a card a page says “%s”' % printed))
             elif kind == 'dataset':
-                if r is by_fact[r['fact']][0]:                                     # a fact of two cells has two lines: looked at once
-                    self.dataset(who, by_fact[r['fact']], part, wrong)
+                # A fact of two cells has two lines, and its statement is looked at once: at the first of its lines that
+                # is of this kind, wherever that line stands among the statement's lines. Looked at only where the
+                # statement's first line is of this kind, a line of the data set behind a line of another kind was not
+                # looked at at all.
+                of_it = by_fact[r['fact']]
+                if r is next(x for x in of_it if x['source_kind'] == 'dataset'):
+                    self.dataset(who, of_it, part, wrong)
             elif kind != 'none':
                 wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
         status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
@@ -590,6 +595,15 @@ class Check:
         jump = re.search(r'<nav class="sx-jump".*?</nav>', part, re.S)
         if not jump or re.findall(r'<a href="#([a-z]+)" data-label>', jump.group(0)) != standing:
             wrong('order', 'the row of names at the top is not the parts that stand')
+        # The mark is not taken at its word: a section under it has no statement, and the record has no line in its
+        # part. A part that stands and is given the mark would lose its name in the row with nothing said, and tell
+        # its statements in a section that says that nothing is written.
+        for key, marks in opened[:-1]:
+            if not NOT_WRITTEN.search(marks):
+                continue
+            holds = re.search(r'<section class="part[^"]*" id="%s"[^>]*>(.*?)</section>' % key, part, re.S)
+            if (holds and re.search(r'\sdata-fact="', holds.group(1))) or any(r['part'] == key for r in facts):
+                wrong('order', 'the part “%s” is marked as not written, and it has a statement on the page or a line of the record' % key)
         card = cards.get(name)
         common = [t for i, t in p.of('data-card') if i == 'common']
         if card is None:
@@ -609,6 +623,11 @@ class Check:
         rec = dataset_record()
         if rec is None:
             wrong('source', '%s: a line of an open data set, and the build has no module for one (build/dataset)' % who)
+            return
+        # A statement of the data set is one of the build's patterns around the cells of one row, and rests on that row
+        # alone: every line of it is a line of the data set.
+        if any(r['source_kind'] != 'dataset' for r in lines):
+            wrong('source', '%s: a line of the data set beside a line of another kind of source; a statement of the data set rests on its row alone' % who)
             return
         first = lines[0]
         fid, shown = first['fact'], first['shown']
