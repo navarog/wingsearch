@@ -191,6 +191,9 @@ one step for a wish that is made twice,
 and the list when the step back is not heard of.
 `src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
 and a list that begins anew to taking a page of cards anew (see "One reducer does everything"),
+and the list behind a card's page to being pinned once more when the list has been drawn,
+by the pin the page was opened with,
+and not behind a page that has closed by then (see "A bird's page"),
 `src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to "Back",
 a word,
 as its one way out,
@@ -3069,6 +3072,9 @@ after an open list of the form has had the key;
 a window that crosses the width;
 that whether the filters are open is kept nowhere;
 every control of the open filters whole inside the frame at 1280x800 and at 360x640;
+a food's picture inside its button beside the list,
+with the reach of the keyboard's ring free on either side,
+and the strike of a food that must not be there across the picture;
 the parts of the page in the order of Tab;
 what the count is told,
 and that it is told nothing for the filters that stand open when the page opens or for a window that changes its width;
@@ -6585,6 +6591,18 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   The rule is not tied to Material's own class,
   because a page reached from a bonus card's page through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
   Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  **The list is pinned once more when it has been drawn.**
+  A dialog pins what is behind it only where that is taller than the window as the dialog opens.
+  The router can come to a card's address before the list is drawn: from the daily puzzle, whose page stands in the list's place.
+  In a window that the band,
+  the search row,
+  the row under it and the footer do not fill,
+  the page was then no taller than the window:
+  at 1280×800 nothing was pinned,
+  and the list grew to its first page under the open card.
+  So `openPage()` hands the dialog a pin of its own (the CDK's block strategy, which a dialog has anyway) and asks it once more after the next pass, when the list is drawn.
+  That does nothing where the page is pinned already, nothing for a page that has closed by then, and what it pins the dialog lets go of when it closes.
+  `e2e/daily-card.spec.ts` holds the list to being pinned behind a card that a ruling's link in a card over the puzzle leads to.
 - **The page scrolls, not the dialog.**
   `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
   Three things follow.
@@ -8700,6 +8718,20 @@ Birdle's page has no band and is as it was.
   at the widths the form had at those windows:
   `@container filters (max-width: 412px)` and `(max-width: 572px)`.
   Every control of the form is whole inside the frame at 288px and in a window 360px wide.
+  **In the form beside the list a food's picture stands inside its button** (`@container filters (max-width: 300px)` in `filter-rows.scss`).
+  A food's picture asks for 30px and for 8px beside it, and eight foods have 33.75px each there.
+  The picture then reached out of its button at the right, by 4px, to where the keyboard's ring is drawn round the button, and the ring lay on the picture, where it does not show against every colour.
+  So a picture takes its button's width less 4px on either side there,
+  which is how far a ring reaches:
+  25.75px with eight foods,
+  and its 30px with seven,
+  which is the row without the Oceania expansion's nectar.
+  The strike of a food that must not be there is as long as that picture and lies across its middle.
+  In a wider form a food's picture is as it was:
+  in a window of 320 to 337px,
+  where the form is 304 to 321px wide,
+  it still reaches out of its button at the right,
+  by 2.25px at the most (worked out from the rules; not measured).
   **Other sections of this guide still call the filters "the filter panel" or "the panel"**,
   and give a window's width for a step of the form's layout (up to 460px, from 461px, up to 620px):
   they speak of the form inside this frame,
@@ -12129,6 +12161,10 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
   At 390×844 it asks for 10 pictures (226 kB) and for 6 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
   The scroll at 390×844 brought 4 more while the cookie question was the tall box, under which the list started 190px lower.
   Without the wait each of the three sizes asked for all 18.
+  **That measure was of a list across the page.**
+  In a window from 1080px the list opens beside the filters, four cards to a row, and its first page is five rows.
+  At 1280×800 the fifth row is further than a window's height below the window: a first visit asks for 16 pictures there, and for the other 4 when the page is scrolled.
+  `e2e/near-screen.spec.ts` holds the 16; their bytes were not measured.
   With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
   After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
 - **So a returning visitor's plates wait for the server, where a kept silhouette is drawn at once.**

@@ -2875,10 +2875,11 @@ no card that is far may be,
 and the pictures that were asked for must be exactly the pictures of the painted cards,
 each once.
 A card that waits must be whole but for its bird, and a card must print its beak direction exactly where it shows or will show a plate.
-At 1280x800 every card of the first eighteen is near; the three other sizes have cards that are far.
-The low window is 300px tall: beside the open filters, where the list stands in a window that wide, the cards are smaller than across the whole page, and at 450px the third row was near.
+At 1280x800 the list stands beside the open filters, where its first page is five rows of four cards: the first four rows are near and the fifth is far.
+The three other sizes have more cards that are far.
 A card that stands within 40px of the line between near and far is asked nothing of, because the page settles while it loads.
-At 1280x300 and 390x844 the page is then scrolled by a screen and to the last of the first eighteen cards:
+At 1280x450 and 390x844 the page is then scrolled by a screen,
+and on down a screen at a time to the last card of the first page:
 the cards that come near must be painted,
 none that is still far,
 a painted card must keep its picture,
@@ -3563,6 +3564,9 @@ and no cards taken by a scroll while the list is not drawn;
 Escape only after an open list of the form has had the key.
 A window that crosses 1080px opens and closes them, and whether they are open is kept nowhere: not in the address, a cookie or a store, and a page loaded again opens as a first one does.
 At 1280x800 and at 360x640 every control of the open filters is whole inside the frame, which does not scroll sideways.
+Beside the list a food's picture stands inside its button with 4px free on either side,
+which is how far the keyboard's ring reaches,
+and the strike of a food that must not be there lies across the picture's middle and is as long as the picture is across.
 Tab goes from the band to the search field, the button that clears it, the row's two buttons, the filters while they are open, and the list.
 The count is told nothing for the filters that stand open when the page opens or for a window that changes its width,
 and `filters-hidden`,
