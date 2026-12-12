@@ -171,13 +171,23 @@ body {
 // The site's name stands in the band at the head of the list's page (src/app/band), which begins at
 // the window's top. The large name above the page, the room over it and the painted flycatcher,
 // which stood in the room the search panel kept under itself, are Birdle's page's, which has no
-// band: they are there once the app draws that page (its wait, or the page itself), and nowhere else.
-.flycatcher:not(:has(app-daily-page, .daily-wait)) {
+// band: they are there once the app draws that page (its wait, or the page itself), and nowhere else
+// but on the page that Birdle's address is served with. That page holds a summary until the app
+// starts and names Birdle's address as its own in its head. Without the name there, the summary
+// stood 212px higher than the page that takes its place, and the page jumped when the app started.
+@mixin where-no-puzzle {
+    .flycatcher:not(:has(app-daily-page, .daily-wait, .card-summary)),
+    html:not(:has(> head > link[rel="canonical"][href$="/birdle"])) .flycatcher:not(:has(app-daily-page, .daily-wait)) {
+        @content;
+    }
+}
+
+@include where-no-puzzle {
     background-image: none;
 }
 
 @media screen and (min-width: 850px) {
-    .flycatcher:not(:has(app-daily-page, .daily-wait)) {
+    @include where-no-puzzle {
         padding-top: 0;
 
         .wingsearch-title {

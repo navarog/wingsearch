@@ -212,6 +212,45 @@ for (const width of [LINE_FROM - 1, LINE_FROM]) {
   })
 }
 
+// Birdle's page has no band and keeps the site's large name above itself, from 850px of window. The
+// page that Birdle's address is served with holds a summary until the app starts, and the large
+// name stands above that too (styles.scss): without it there the summary stood 212px higher than
+// the page that takes its place, and the page jumped when the app started.
+test('the page that Birdle\'s address is served with stands at one place from its first frame to the puzzle, with the large name above it from 850px', async ({ page }) => {
+  await page.addInitScript(() => {
+    const frames: { top: number, name: number, holds: string }[] = []
+    ;(window as unknown as { framesSeen: typeof frames }).framesSeen = frames
+    const look = () => {
+      const root = document.querySelector('app-root')
+      const name = document.querySelector<HTMLElement>('.wingsearch-title')
+      if (root?.firstElementChild && name) frames.push({
+        // Where the page begins, and where the large name ends above it: nothing for a name that is not drawn.
+        top: Math.round(root.getBoundingClientRect().top), name: Math.round(name.getBoundingClientRect().bottom),
+        holds: root.querySelector('.card-summary') ? 'the summary' : root.querySelector('app-daily-page') ? 'the puzzle' : 'the wait',
+      })
+      requestAnimationFrame(look)
+    }
+    requestAnimationFrame(look)
+  })
+  await page.goto('birdle')
+  await expect(page.locator('app-daily-page')).toBeVisible()
+  await drawn(page)
+  const frames = await page.evaluate(() => (window as unknown as { framesSeen: { top: number, name: number, holds: string }[] }).framesSeen)
+  const kinds = [...new Set(frames.map(frame => frame.holds))]
+  expect(kinds, 'what the page held in the frames that were seen').toContain('the summary')
+  expect(kinds).toContain('the puzzle')
+  // The large name ends at one place in every frame, and is not drawn in a narrower window.
+  const names = [...new Set(frames.map(frame => frame.name))]
+  expect(names, `where the large name ended in each of ${frames.length} frames`).toHaveLength(1)
+  expect(names[0] > 0, 'whether the large name is drawn').toBe(wide(page) >= 850)
+  // From 850px the page is laid out under the name, and begins at one place in every frame. (In a
+  // narrower window the page's own box begins with its first line of text, which is the summary's
+  // and then the puzzle's.)
+  if (wide(page) >= 850)
+    expect([...new Set(frames.map(frame => frame.top))], `where the page began in each of ${frames.length} frames`).toHaveLength(1)
+  await expect(band(page)).toHaveCount(0)
+})
+
 test('the link with the site\'s name and the door "Cards" keep a visitor\'s search and filters, add nothing to the history and bring the page to its top', async ({ page }) => {
   const view = '?habitat=wetland&nest=platform'
   await open(page, `./${view}`)
