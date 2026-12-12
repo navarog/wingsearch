@@ -188,12 +188,14 @@ for (const { way, on, lists } of WAYS) {
       + `for a visitor ${who}`, async ({ page, context, baseURL }) => {
       await returning(context, baseURL, kept)
       await on(page)
-      // The list of the filter: its first card is the first bird the filter lists (the card data is in the list's order).
+      // The list of the filter, waited for: a list is drawn a pass after the press that changed it. Not by
+      // its first card, which can be the first card of the list before (the first bird of all faces left).
+      await expect.poll(async () => (await seen(page)).filter(card => !lists(BY_SCIENTIFIC.get(card.scientific))).map(card => card.name),
+        'cards the filter does not list').toEqual([])
       await expect(listCards(page).first()).toHaveAttribute('aria-label', BIRDS.filter(lists)[0]['Common name'])
       await drawn(page, Math.min(18, BIRDS.filter(lists).length))
+      await everyMark(page, 'cards of the list without the mark of their printed direction')
       let cards = await seen(page)
-      expect(cards.filter(card => !lists(BY_SCIENTIFIC.get(card.scientific))).map(card => card.name), 'cards the filter does not list').toEqual([])
-      expect(wrong(cards), 'cards of the list without the mark of their printed direction').toEqual([])
 
       // The cards a scroll brings draw it too, painted or not.
       if (BIRDS.filter(lists).length > 18) {
