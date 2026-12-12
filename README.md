@@ -7,8 +7,8 @@ Wingsearch is a web app for searching the cards of the board game Wingspan: its 
 
 **Contents:** [At a glance](#at-a-glance) · [Bird pictures](#bird-pictures) · [The bird behind the card](#the-bird-behind-the-card) · [Help out](#help-out) · [For developers](#for-developers) · [Thanks](#thanks) · [Pictures made by an AI model](#pictures-made-by-an-ai-model) · [What is counted](#what-is-counted) · [License](#license)
 
-<p align="center"><img src="docs/readme/card-and-plate.png" alt="The page of the American Crow on Wingsearch. On the left the bird's card, painted with its plate; in the middle the bird's name and what the card says; on the right the plate whole, with its credit under it." width="672"></p>
-<p align="center"><sub>The American Crow's page: the card, and John James Audubon's plate of the bird with its credit. <a href="docs/credits.md#the-pictures-on-the-front-page">About these pictures</a></sub></p>
+<p align="center"><img src="docs/readme/card-and-plate.png" alt="The top of the American Crow's page on Wingsearch. First the kind of card, the game's set, the bird's name and its scientific name. Under them, on the left, the bird's card, painted with its plate, and links to the real bird; beside it the card in words (points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents and the power) and the card's appendix entry." width="672"></p>
+<p align="center"><sub>The American Crow's page: the card, painted with John James Audubon's plate of the bird, and what the card says in words. <a href="docs/credits.md#the-pictures-on-the-front-page">About these pictures</a></sub></p>
 
 ## At a glance
 

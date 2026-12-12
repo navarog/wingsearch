@@ -61,9 +61,10 @@ The two pictures of the site in the [README](../README.md) show the page of the 
 [scripts/readme](../scripts/readme/README.md) makes them from a build of the site, in the browser the tests use, and draws nothing itself.
 
 - **The card and the plate** ([readme/card-and-plate.png](readme/card-and-plate.png)).
+  The card is painted with the plate, cut to the card.
   The plate is by John James Audubon, from *The Birds of America* (1827–1838), and is in the public domain: the artist died more than 100 years ago, in 1851.
   The scan comes from the University of Pittsburgh, by way of [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg), and is under no licence of its own.
-  That is the plate's credit in [src/assets/data/plates.json](../src/assets/data/plates.json), and the picture shows it under the plate.
+  That is the plate's credit in [src/assets/data/plates.json](../src/assets/data/plates.json); the bird's page shows it under the plate whole, further down than the picture reaches.
 - **The map of recorded sightings** ([readme/sightings-map.png](readme/sightings-map.png)).
   The map's own credit, as the page shows it and as the picture has it under the map: "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain."
   The map's record is [scripts/bird-side/sightings/record/american-crow.json](../scripts/bird-side/sightings/record/american-crow.json).

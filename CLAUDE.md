@@ -14348,7 +14348,7 @@ and the fonts.
   and `test/readme.test.mjs` holds its numbers to the list of the maps that the site serves and to the number of the bird and hummingbird cards.
 - **The README shows two pictures of the site,
   files of `docs/readme`**:
-  the top of the American Crow's page (the card, and the plate with its credit) and the map of recorded sightings further down that page.
+  the top of the American Crow's page (its head, the card, painted with the bird's plate, and what the card says) and the map of recorded sightings further down that page.
   `node scripts/readme/pictures.mjs` makes both from a build (`npm run build-pages`),
   in the browser the tests use;
   it draws nothing,
