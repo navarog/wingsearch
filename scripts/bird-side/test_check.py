@@ -342,6 +342,109 @@ def f_cards_nest_changed_on_both():
     return slug, both(slug, r, piece, 'platform' if r['shown'] != 'platform' else 'bowl'), ' %s:' % r['fact']
 
 
+CARDS = {}
+for _rel in check.CARDS:
+    for _card in REPO.json(_rel):
+        CARDS.setdefault(_card['Scientific name'], _card)
+# The build's fixed words for a card that prints no nest type (page/sections.py, since its fourth build), which the
+# check takes from the build. A build that has none shows the card's word on every page, and so does the test.
+PRINTS_NO_NEST = getattr(check.build().sections, 'CARD_PRINTS_NO_NEST', None)
+
+
+def prints_no_nest(slug):
+    """Whether the bird's card is of a kind that prints no nest type: not a bird card (a hummingbird card), with “none” in the data."""
+    card = CARDS.get(NAME[slug], {})
+    return card.get('CardType', 'Bird') != 'Bird' and str(card.get('Nest type')).lower() == 'none'
+
+
+def a_cards_nest(pick):
+    """(slug, the row of what the card prints of the nest, its statement in the part) on the first page whose card fits."""
+    return a_row(lambda r: r['kind'] == 'card' and r['entry'] == 'card:nest', [b for b in BIRDS if NAME[b] in CARDS and pick(b)])
+
+
+def f_no_nest_words_on_a_card_that_prints_a_nest():
+    """The fixed words are for a card that prints no nest type, and for no other: not for a bird card with a nest."""
+    slug, r, piece = a_cards_nest(lambda b: not prints_no_nest(b) and str(CARDS[NAME[b]].get('Nest type')).lower() != 'none')
+    return slug, both(slug, r, piece, PRINTS_NO_NEST or 'The game card prints no nest type.'), ' %s:' % r['fact']
+
+
+def f_no_nest_words_on_a_bird_card_whose_nest_is_none():
+    """A bird card whose nest is “none” (a cuckoo's) prints that: its page shows the card's word, not the fixed words."""
+    slug, r, piece = a_cards_nest(lambda b: not prints_no_nest(b) and str(CARDS[NAME[b]].get('Nest type')).lower() == 'none')
+    return slug, both(slug, r, piece, PRINTS_NO_NEST or 'The game card prints no nest type.'), ' %s:' % r['fact']
+
+
+def f_other_words_on_a_card_that_prints_no_nest():
+    """The page of a card that prints no nest type says so in the build's fixed words. The data's own word in their place,
+    “none”, is what such a page showed before the build had the words, and what the check must no longer take for them.
+    (With a build that has no such words the page shows the data's word, and another nest's word is planted.)"""
+    slug, r, piece = a_cards_nest(prints_no_nest)
+    return slug, both(slug, r, piece, 'none' if PRINTS_NO_NEST and r['shown'] == PRINTS_NO_NEST else 'bowl'), ' %s:' % r['fact']
+
+
+# ---- a part that is not written: its section shows one fixed line, and the row of names at the top does not name it
+
+A_SECTION = r'<section class="part[^"]*" id="%s"[^>]*>.*?</section>'
+NOT_WRITTEN = r'<section class="part[^"]*" id="([a-z]+)"[^>]*\sdata-unwritten="[a-z]+"[^>]*>'
+A_NAME = r'<a href="#%s" data-label>[^<]*</a>'
+
+
+def with_the_line():
+    """(slug, the file the site is given, the part that is not written, its heading): a page that shows the fixed line of
+    a part that is not written. Where no page of the repository shows the line, one is made here, in memory: the last
+    part of a page before its sources gives way to its heading and the line, as the build writes them, and its name
+    leaves the row. (The check then names the statements that went with the part, which is not what is asked here.)"""
+    for slug in BIRDS:
+        d = doc(slug)
+        m = re.search(NOT_WRITTEN, d['part'])
+        if m:
+            title = re.search(r'<h2 data-label>([^<]*)</h2>', re.search(A_SECTION % m.group(1), d['part'], re.S).group(0))
+            return slug, d, m.group(1), title.group(1)
+    for slug in BIRDS:
+        d = doc(slug)
+        ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', d['part'])
+        key = ids[-2] if len(ids) > 3 else None
+        section = key and re.search(A_SECTION % key, d['part'], re.S)
+        title = section and re.search(r'<h2 data-label>([^<]*)</h2>', section.group(0))
+        name = key and re.search(A_NAME % key, d['part'])
+        if not (section and title and name) or d['part'].count(section.group(0)) != 1 or d['part'].count(name.group(0)) != 1:
+            continue
+        d['part'] = d['part'].replace(name.group(0), '').replace(section.group(0), (
+            '<section class="part sx-part sx-%s sx-unwritten" id="%s" data-unwritten="%s" data-propose="bird-page-correction.yml"><h2 data-label>%s</h2>'
+            '<p class="sx-unwritten-line"><span data-label>Not written yet: no free source was found for this part.</span></p></section>')
+            % (key, key, key, title.group(1)))
+        return slug, d, key, title.group(1)
+    raise CannotPlant('no page shows the line of a part that is not written, and none could be given one')
+
+
+def f_row_names_a_part_that_is_not_written():
+    """The row names the parts that stand. A name there for a part that shows the line would lead to that line alone."""
+    slug, d, key, title = with_the_line()
+    names = re.findall(r'<a href="#([a-z]+)" data-label>[^<]*</a>', re.search(r'<nav class="sx-jump".*?</nav>', d['part'], re.S).group(0))
+    order = check.build().sections.ORDER
+    after = [n for n in names if order.index(n) < order.index(key)][-1]
+    last = re.search(A_NAME % after, d['part']).group(0)
+    d['part'] = d['part'].replace(last, last + '<a href="#%s" data-label>%s</a>' % (key, title), 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_row_lacks_a_part_that_stands_beside_one_that_is_not_written():
+    """A page that shows the line still names every part that stands."""
+    slug, d, key, _ = with_the_line()
+    m = re.search(A_NAME % 'range', d['part'])
+    if not m:
+        raise CannotPlant('the row of names has no “range”')
+    d['part'] = d['part'].replace(m.group(0), '', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def the_row_may_leave_out_a_part_that_is_not_written():
+    """The other side of the two faults above: the page as the build writes it, the line in the part's place and no name
+    for it in the row, is not named for its row of names."""
+    slug, d, _, _ = with_the_line()
+    return not named(check.problems(REPO.with_({app(slug): as_file(d)}), only=[slug]), ('order',), None)
+
+
 def a_map(pick=lambda bm: True):
     for slug in BIRDS:
         bm = REPO.json('%s/map/%s.json' % (pieces.RECORD, NAME[slug]))
@@ -626,6 +729,9 @@ FAULTS = (
     ('Wikidata, the status: changed on the page and in the record alike', ('source',), f_status_changed_on_both),
     ('Wikidata, the status: what it means reworded on the page', ('source',), f_what_the_status_means),
     ('the card: the nest changed on the page and in the record alike', ('source',), f_cards_nest_changed_on_both),
+    ('the card: the build’s words for a card that prints no nest type, on the page of a card that prints one', ('source',), f_no_nest_words_on_a_card_that_prints_a_nest),
+    ('the card: the same words on the page of a bird card whose nest is “none”', ('source',), f_no_nest_words_on_a_bird_card_whose_nest_is_none),
+    ('the card: other words in their place on the page of a card that prints no nest type', ('source',), f_other_words_on_a_card_that_prints_no_nest),
     ('the map: the mark “Wikipedia” taken off a place of the legend', ('map',), f_maps_mark_off),
     ('the map: a stroke in the bird’s own rules', ('map',), f_maps_stroke),
     ('the map: a place of the list given another kind', ('map',), f_maps_list),
@@ -653,6 +759,9 @@ FAULTS = (
     ('a file put into the folder the site serves', ('files',), f_stray_file),
     ('a picture replaced by another', ('page',), f_picture_swapped),
     ('a name taken out of the row of names at the top', ('order',), f_row_of_names),
+    ('a name in the row of names for a part that is not written and shows the fixed line', ('order',), f_row_names_a_part_that_is_not_written),
+    ('a name of a part that stands taken out of the row, on a page that shows the fixed line in another part', ('order',),
+     f_row_lacks_a_part_that_stands_beside_one_that_is_not_written),
     ('the frame names another bird than the card', ('card',), f_another_birds_name),
     ('the style sheet the site serves given a rule for the site’s own page', ('markup',), f_style_sheet_reaches_the_site),
     ('the style sheet the site serves given the dark theme’s rules', ('markup',), f_dark_rules_served),
@@ -675,6 +784,9 @@ MEASURES = (
     ('a file asked for in a rule of such a map is named', any(w.endswith(': url') for w in check.map_style_problems('#map-eurasian-curlew-b #a-FRA{fill:url(https://example.org/x.svg#a)}'))),
     ('so is the word where a map’s id does not end', any(w.endswith(': url') for w in check.map_style_problems('#map-made-up-burl{fill:none}'))),
     ('and in a class of a rule', any(w.endswith(': url') for w in check.map_style_problems('.rangemap .curlew{fill:none}'))),
+    # ... and one that is asked of a page when the test runs: what the check must leave alone.
+    ('a page that shows the fixed line of a part that is not written, and does not name the part in its row of names, is not named for its row',
+     the_row_may_leave_out_a_part_that_is_not_written),
 )
 
 
@@ -683,7 +795,7 @@ def main(argv):
         for words, kinds, _ in FAULTS:
             print('%s  [%s]' % (words, ', '.join(kinds)))
         return 0
-    off = [words for words, right in MEASURES if not right]
+    off = [words for words, right in MEASURES if not (right() if callable(right) else right)]
     if off:
         print('test_check: a measure of the check is not what it should be:')
         for words in off:

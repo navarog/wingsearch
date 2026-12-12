@@ -70,6 +70,9 @@ SECOND_FIGURE = ': the words before a second figure'
 # How the first sentence of the box “About this map” begins, whoever's words fill the map.
 NO_BORDERS = 'This map draws no borders. '
 READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
+# How a section says that its part is not written: the mark on the section, beside its id (page/sections.py). Such a
+# section holds the part's heading and one fixed line, and the part has no name in the row of names at the page's top.
+NOT_WRITTEN = re.compile(r'\sdata-unwritten="[a-z]+"')
 
 # The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
 # framework's own cleaner, so this list is the gate: anything else stops the check.
@@ -325,6 +328,19 @@ class Check:
         bird.without_first_layout(name)
         return bird
 
+    def printed(self, card, entry, value):
+        """What a page shows for a value of the card: the card's own word, but for one case. A card of another kind than a
+        bird card (the site's data names the kind: a hummingbird card) prints no nest type at all, and the data has the
+        word “none” in that place, which on a page would read as a word about the bird. Since its fourth build the
+        generator says in fixed words of its own what such a card does (page/sections.py, CARD_PRINTS_NO_NEST), and this
+        check takes those words from there: for such a card, and for no other. A bird card whose nest is “none” (a
+        cuckoo's) prints that, and its page shows the card's word. A build that has no such words shows the card's word
+        on every page."""
+        fixed = getattr(self.sections, 'CARD_PRINTS_NO_NEST', None)
+        if fixed and entry == 'card:nest' and card.get('CardType', 'Bird') != 'Bird' and str(value).lower() == 'none':
+            return fixed
+        return str(value)
+
     def readings(self):
         repo, out = self.repo, []
         for rel in [READINGS] + [r for r in repo.files(READINGS_FOLDER) if r.endswith('.json')]:
@@ -500,8 +516,10 @@ class Check:
             elif kind == 'card':
                 card = cards.get(name)
                 value = {'card:nest': (card or {}).get('Nest type')}.get(r['entry'])
-                if card is None or value is None or str(value).lower() != r['shown'].lower():
-                    wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”' % (who, r['shown'], value))
+                printed = None if card is None or value is None else self.printed(card, r['entry'], value)
+                if printed is None or printed.lower() != r['shown'].lower():
+                    wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”%s' % (
+                        who, r['shown'], value, '' if printed in (None, str(value)) else ', and of such a card a page says “%s”' % printed))
             elif kind != 'none':
                 wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
         status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
@@ -534,12 +552,18 @@ class Check:
                 wrong('path', '%s holds a path of a machine: “%s”' % (where, text[max(0, m.start() - 30):m.end() + 30]))
 
         # the order, and the card
-        ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', part)
+        opened = re.findall(r'<section class="part[^"]*" id="([a-z]+)"([^>]*)>', part)
+        ids = [i for i, _ in opened]
         if not ids or ids[0] != 'lead' or ids[-1] != 'sources' or ids[:-1] != [k for k in sections.ORDER if k in ids]:
             wrong('order', 'the parts do not stand in the one order: %s' % ', '.join(ids))
+        # The row names the parts that stand. A part that is not written has its section in its place, with its heading
+        # and the one fixed line (the mark data-unwritten), and no name in the row: a name there would lead to a line
+        # that says that nothing is written. A part that is told with another (data-with on the part that tells it) has
+        # no section, and asks nothing here.
+        standing = [i for i, marks in opened[:-1] if not NOT_WRITTEN.search(marks)]
         jump = re.search(r'<nav class="sx-jump".*?</nav>', part, re.S)
-        if not jump or re.findall(r'<a href="#([a-z]+)" data-label>', jump.group(0)) != ids[:-1]:
-            wrong('order', 'the row of names at the top is not the parts')
+        if not jump or re.findall(r'<a href="#([a-z]+)" data-label>', jump.group(0)) != standing:
+            wrong('order', 'the row of names at the top is not the parts that stand')
         card = cards.get(name)
         common = [t for i, t in p.of('data-card') if i == 'common']
         if card is None:
