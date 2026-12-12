@@ -85,10 +85,10 @@
     }
 }
 
-// Five tiles are three across where the form is as narrow as it is in the sidebar: a fifth of
-// that width is narrower than a word under a tile.
-@container filters (max-width: 330px) {
-    .tiles.cols-5 {
+// Four tiles and five are three across where the form is as narrow as it is in the sidebar and
+// in a small phone's window: a quarter of that width is narrower than a word under a tile.
+@container filters (max-width: 359px) {
+    .tiles:not(.cols-3) {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }

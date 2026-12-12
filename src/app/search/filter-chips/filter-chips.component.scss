@@ -14,10 +14,6 @@
     align-items: center;
     gap: 6px var(--ws-s2);
     min-width: 0;
-
-    &:empty {
-        display: none;
-    }
 }
 
 // Where the filters stand beside the list (the form says so on this element): in the row's own line.
@@ -71,10 +67,12 @@
 .tag-words {
     min-width: 0;
     overflow-wrap: anywhere;
+}
 
-    &::first-letter {
-        text-transform: uppercase;
-    }
+// The sheet has a word in small letters or as a card prints it. A chip begins with a capital:
+// "not" where the chip has it, and its words otherwise.
+.tag > span:first-of-type::first-letter {
+    text-transform: uppercase;
 }
 
 .said,

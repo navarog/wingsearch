@@ -6,7 +6,8 @@
   } @empty {
     <span class="any" appWords="any"></span>
   }
-} @else {
+} @else if (set.length) {
+  <!-- A chip for each filter that is set: a group of its own, which is there while something is set. -->
   <div class="set" role="group" [attr.aria-label]="text('What is set')">
     @for (filter of set; track filter.id; let index = $index) {
       <button type="button" class="tag" [class.is-out]="filter.out" appCount="filter-chip" [attr.aria-label]="name(filter)"
