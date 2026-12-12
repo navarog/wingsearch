@@ -2704,7 +2704,8 @@ describe('SearchComponent, the filters\' frame', () => {
     it('take the band for scrolled away when the line that ends it has left the window at its top', () => {
       const form = made(false)
       const [watcher] = BandWatcher.made
-      expect(BandWatcher.made.length).toBe(1)
+      // Two lines are watched: the band's end, and the line above the filters.
+      expect(BandWatcher.made.length).toBe(2)
       expect(watcher.watched).toEqual([one('.band-end')])
       // The line stands before the search row, as the first thing of the form.
       expect(one('.band-end').nextElementSibling).toBe(one('.fieldrow'))
@@ -2719,6 +2720,36 @@ describe('SearchComponent, the filters\' frame', () => {
       // Out of the window at its lower edge: the band is still to come, and has not scrolled away.
       watcher.sees(false, 900)
       expect(form.docked()).toBe(false)
+
+      fixture.destroy()
+      expect(watcher.watched).toEqual([])
+    })
+
+    // Beside the list the wheel over the filters is theirs alone only once their whole box is in the
+    // window, which the stylesheet reads from the class (filters-frame.scss).
+    it('take the filters for held under the search row when the line above them has left the window at its top, and say so on them', () => {
+      const form = made(true)
+      const [, watcher] = BandWatcher.made
+      expect(watcher.watched).toEqual([one('.filters-line')])
+      // The line stands before what holds the filters and the list.
+      expect(one('.filters-line').nextElementSibling).toBe(one('.lay'))
+      expect(form.filtersHeld()).toBe(false)
+      expect(filters().classList.contains('is-held')).toBe(false)
+
+      watcher.sees(false, -1)
+      fixture.detectChanges()
+      expect(form.filtersHeld()).toBe(true)
+      expect(filters().classList.contains('is-held')).toBe(true)
+
+      watcher.sees(true, 0)
+      fixture.detectChanges()
+      expect(form.filtersHeld()).toBe(false)
+      expect(filters().classList.contains('is-held')).toBe(false)
+
+      // Out of the window at its lower edge: the page is not scrolled as far as the filters.
+      watcher.sees(false, 900)
+      fixture.detectChanges()
+      expect(filters().classList.contains('is-held')).toBe(false)
 
       fixture.destroy()
       expect(watcher.watched).toEqual([])

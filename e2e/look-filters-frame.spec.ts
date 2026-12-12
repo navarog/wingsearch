@@ -343,6 +343,72 @@ test.describe('for a visitor who has answered the cookie question', () => {
     await expect(list(page)).toHaveClass(/(^| )beside-filters( |$)/)
   })
 
+  // In a window 800px tall the filters' box ends under the window's lower edge while the page is at
+  // its top: the band and the two rows stand above it. The wheel over the filters goes on to the
+  // page when the filters have come to their own end, and the page brings the rest of them into the
+  // window. Once the search row holds them under itself their whole box is in the window, and from
+  // there the wheel over them is theirs alone. Kept to themselves at the page's top, the filters'
+  // last control and their foot could not be reached by the wheel while the pointer was over them.
+  test('the wheel over the filters beside the list brings their foot into the window, and is the filters\' alone once the search row holds them', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'a window this wide is tried in the desktop project')
+    test.slow()
+    await open(page)
+    await expect(filtersFrame(page)).toBeVisible()
+    const high = page.viewportSize().height
+    const frame = await box(filtersFrame(page))
+    expect(frame.y + frame.height, 'where the filters\' box ends with the page at its top').toBeGreaterThan(high)
+    await expect(filtersFrame(page)).not.toHaveClass(/(^| )is-held( |$)/)
+
+    const at = () => page.evaluate(() => {
+      const filters = document.querySelector('app-search aside.filters')
+      const foot = filters.querySelector('.dock').getBoundingClientRect()
+      return {
+        page: scrollY, own: filters.scrollTop, left: filters.scrollHeight - filters.clientHeight - filters.scrollTop,
+        ends: filters.getBoundingClientRect().bottom, foot: foot.bottom, held: filters.classList.contains('is-held'),
+      }
+    })
+    // A notch of the wheel with the pointer over the filters, and the page once it has come to rest:
+    // a wheel's scroll slides, and a browser keeps a run of notches with the box that took the first.
+    const notch = async () => {
+      await page.mouse.wheel(0, 100)
+      let last = await at()
+      await expect.poll(async () => {
+        await page.waitForTimeout(150)
+        const now = await at()
+        const rests = now.page === last.page && now.own === last.own
+        last = now
+        return rests
+      }, 'the page and the filters come to rest after a notch of the wheel').toBe(true)
+      return last
+    }
+    await page.mouse.move(frame.x + frame.width / 2, frame.y + 120)
+
+    // The filters scroll first, to their own end, and the page stands: their foot is still under
+    // the window's lower edge there.
+    let own = await at()
+    expect(own.left, 'how far the filters scroll by themselves').toBeGreaterThan(1)
+    let now = await notch()
+    for (let notches = 0; notches < 12 && now.page === 0 && now.own > own.own; notches++) [own, now] = [now, await notch()]
+    if (now.page === 0) own = now
+    expect(own.page, 'where the page stands while the filters scroll').toBe(0)
+    expect(own.left, 'what is left of the filters\' own scroll when the wheel goes on').toBeLessThanOrEqual(1)
+    expect(own.foot, 'where the filters\' foot ends at their own end, with the page at its top').toBeGreaterThan(high)
+
+    // The wheel goes on to the page, which brings the filters' whole box into the window.
+    for (let notches = 0; notches < 12 && !now.held; notches++) now = await notch()
+    expect(now.page, 'how far the wheel over the filters moved the page').toBeGreaterThan(0)
+    expect(now.held, 'the search row holds the filters').toBe(true)
+    expect(now.ends, 'where the filters\' box ends').toBeLessThanOrEqual(high)
+    expect(now.foot, 'where the filters\' foot ends').toBeLessThanOrEqual(high)
+    await expect(footReset(page)).toBeInViewport({ ratio: 1 })
+
+    // From there the wheel over the filters leaves the page where it stands.
+    const stood = now.page
+    for (let notches = 0; notches < 4; notches++) now = await notch()
+    expect(now.page, 'where the page stands after four more notches over the filters').toBe(stood)
+    expect(now.held).toBe(true)
+  })
+
   // The phone's own window, and in the desktop project the last width before the filters stand beside the list.
   test('in a narrower window the filters are closed when the page opens and stand in the list\'s place when they are open, with a foot that stays and shows the cards again', async ({ page, isMobile }) => {
     if (!isMobile) await page.setViewportSize({ width: FILTERS_BESIDE - 1, height: 800 })

@@ -56,6 +56,15 @@
     height: 0;
 }
 
+// The line the form watches for where the filters beside the list are held under the search row:
+// it stands above them by what the search row holds them under itself, so it leaves the window at
+// its top when they come to rest there.
+.filters-line {
+    position: relative;
+    top: calc(-1 * (var(--ws-field-h) + var(--ws-s3)));
+    height: 0;
+}
+
 .fieldrow {
     position: sticky;
     top: 0;
@@ -389,8 +398,16 @@
         // room at its sides, where it is drawn whole.
         overflow-x: hidden;
         overflow-y: auto;
-        overscroll-behavior: contain;
         scrollbar-width: thin;
+
+        // The wheel over the filters is theirs alone once the search row holds them under itself:
+        // from there their whole box is in the window. With the page nearer to its top the box
+        // begins lower, under the band and the two rows, and in a low window it ends under the
+        // window's lower edge. There the wheel goes on to the page when the filters have come to
+        // their own end, and the page brings the rest of them into the window.
+        &.is-held {
+            overscroll-behavior: contain;
+        }
     }
 
     // The list is beside the filters and needs no button to be shown.

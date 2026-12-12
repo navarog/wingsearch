@@ -90,6 +90,12 @@ export class SearchComponent implements OnInit, AfterViewInit {
   readonly beside = computed(() => this.filtersOpen() && this.wide())
   /** Whether the band above the form has scrolled away: the search row then holds the button "Filters". */
   readonly docked = signal(false)
+  /**
+   * Whether the page is scrolled as far as the search row holds the filters under itself. From there
+   * the whole box of the filters beside the list is in the window, and the wheel over them is theirs
+   * alone (filters-frame.scss).
+   */
+  readonly filtersHeld = signal(false)
   /** The button that opened the filters, which the keyboard is handed back to when Escape closes them. */
   private opener: HTMLElement | null = null
   /**
@@ -102,6 +108,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
   private settled?: ReturnType<typeof setTimeout>
 
   @ViewChild('bandEnd') private bandEnd: ElementRef<HTMLElement>
+  @ViewChild('filtersLine') private filtersLine: ElementRef<HTMLElement>
   @ViewChild('fieldRow') private fieldRow: ElementRef<HTMLElement>
   @ViewChild('foundRow') private foundRow: ElementRef<HTMLElement>
   @ViewChild('rowToggle') private rowToggle: ElementRef<HTMLElement>
@@ -149,9 +156,16 @@ export class SearchComponent implements OnInit, AfterViewInit {
     if (typeof IntersectionObserver === 'undefined') {
       return
     }
-    const band = new IntersectionObserver(([end]) => this.docked.set(!end.isIntersecting && end.boundingClientRect.top < 0))
+    const left = (line: IntersectionObserverEntry) => !line.isIntersecting && line.boundingClientRect.top < 0
+    const band = new IntersectionObserver(([end]) => this.docked.set(left(end)))
     band.observe(this.bandEnd.nativeElement)
-    this.destroyed.onDestroy(() => band.disconnect())
+    // The filters are held under the search row when the line that stands that far above them has left it too.
+    const filters = new IntersectionObserver(([line]) => this.filtersHeld.set(left(line)))
+    filters.observe(this.filtersLine.nativeElement)
+    this.destroyed.onDestroy(() => {
+      band.disconnect()
+      filters.disconnect()
+    })
   }
 
   /**
