@@ -45,7 +45,7 @@
       <!-- The beak mark: the printed card's direction, whatever picture the card is painted with.
            One element, the last of the column, under the eggs. -->
       @if (showBeakDirection) {
-        <span class="beak" [class.neither]="printedBeak.neither" [class.beside]="card['Egg limit'] > 4"
+        <span class="beak" [class.neither]="printedBeak.neither" [class.beside]="eggsFillColumn"
           [attr.title]="words('Beak direction')"><span class="icons" [innerHTML]="printedBeak.icons | iconize"></span></span>
       }
     </div>

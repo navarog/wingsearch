@@ -94,7 +94,8 @@ describe('a card\'s beak mark', () => {
   describe('on a card', () => {
     let store: MockStore<{ app: AppState }>
     type Card = typeof BirdCardComponent | typeof HummingbirdCardComponent
-    const draw = (component: Card, bird: BirdCard, assetPack: string, told?: boolean, app: Partial<AppState> = {}): ComponentFixture<unknown> => {
+    const draw = (component: Card, bird: BirdCard, assetPack: string, told?: boolean,
+                  app: Partial<AppState> = {}): ComponentFixture<unknown> => {
       TestBed.resetTestingModule()
       TestBed.configureTestingModule({
         declarations: [component, ...WORDS, IconizePipe, TranslatePipe],
@@ -124,9 +125,10 @@ describe('a card\'s beak mark', () => {
       const sentence = searched(query => query.main = 'birds facing left')
 
       for (const state of [filtered, sentence])
-        for (const display of [PLATES, SILHOUETTES])
-          expect(marks(draw(BirdCardComponent, withPlate, display, undefined, { query: state.query, understood: state.understood }).nativeElement))
-            .toEqual([])
+        for (const display of [PLATES, SILHOUETTES]) {
+          const searching = { query: state.query, understood: state.understood }
+          expect(marks(draw(BirdCardComponent, withPlate, display, undefined, searching).nativeElement)).toEqual([])
+        }
     })
 
     it('draws one mark when it is told to, with a plate and with a silhouette alike: the last thing of the left column', () => {
@@ -228,10 +230,11 @@ describe('a card\'s beak mark', () => {
       it('is not drawn on a card that is not told to, with a plate or a silhouette', () => {
         for (const display of [PLATES, SILHOUETTES])
           for (const bird of [plated, bare])
-            expect(marks(draw(HummingbirdCardComponent, bird, display).nativeElement)).withContext(`${bird['Common name']}, ${display}`).toEqual([])
+            expect(marks(draw(HummingbirdCardComponent, bird, display).nativeElement))
+              .withContext(`${bird['Common name']}, ${display}`).toEqual([])
       })
 
-      it('is drawn once on a card that is told to, with a plate and with a silhouette, and shows every hummingbird\'s printed direction', () => {
+      it('is drawn once on a card that is told to, with a plate and with a silhouette, and shows every hummingbird\'s direction', () => {
         for (const display of [PLATES, SILHOUETTES]) {
           const fixture = draw(HummingbirdCardComponent, hummingbirds[0], display, true)
           const el: HTMLElement = fixture.nativeElement

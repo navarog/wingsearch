@@ -162,6 +162,14 @@ export class BirdCardComponent implements OnInit, OnDestroy {
     return { icons: icons || '[beak_pointing_left][beak_pointing_right]', neither: !icons }
   }
 
+  /**
+   * Five or six eggs are three rows, which fill the left column of a card of the list: there the
+   * mark stands beside the last row of eggs and not under it (the stylesheet says where).
+   */
+  get eggsFillColumn(): boolean {
+    return this.card['Egg limit'] > 4
+  }
+
   displayName(card: BirdCard): string {
     const showBonusCardsMatchSymbols: boolean = this.parameters$['Show bonus cards match symbols'].Value as unknown as boolean
     let bonusIcons = ''
