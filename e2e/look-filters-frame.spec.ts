@@ -1,9 +1,8 @@
 import { Locator, Page } from '@playwright/test'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { contrast, onPictures, paintedTexts } from './contrast'
-import { QUESTION } from './count-lines'
 import { counted, leave } from './count-stand-in'
-import { test, expect, closeFilters, filtersButton, filtersFrame, openFilters, pressesMissed, searchBox, tiles } from './fixtures'
+import { test, expect, closeFilters, filtersButton, filtersFrame, firstPage, openFilters, pressesMissed, searchBox, tiles } from './fixtures'
 
 // The search row, the row under it and the filters' frame (src/app/search): the search field in a
 // row that stays at the window's top, the button that shows and hides the filters with the count
@@ -14,8 +13,8 @@ import { test, expect, closeFilters, filtersButton, filtersFrame, openFilters, p
 // that stays, with its button "Filters", and that nothing the keyboard comes to lies under it; the
 // heading; the frame at both widths with its foot, Escape and where the keyboard goes; a window
 // that crosses the width; that whether the filters are open is kept nowhere; the class the list
-// carries while the filters stand beside it; every control inside the frame; where the cookie
-// question of a first visit stands; the order of Tab; what the count is told; how each text
+// carries while the filters stand beside it; every control inside the frame; the list under the
+// row with the count on a first visit; the order of Tab; what the count is told; how each text
 // stands out from its ground; and the row in two languages.
 
 const row = (page: Page) => page.locator('app-search .fieldrow')
@@ -30,7 +29,6 @@ const list = (page: Page) => page.locator('app-display')
 const foot = (page: Page) => filtersFrame(page).locator('.dock')
 const showCards = (page: Page) => foot(page).locator('button.show-cards')
 const footReset = (page: Page) => foot(page).locator('button[aria-label="Reset all filters"]')
-const question = (page: Page) => page.getByRole('region', { name: QUESTION })
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 const sideways = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
 
@@ -78,14 +76,10 @@ async function open(page: Page, address = './') {
   await page.evaluate(() => document.fonts.ready)
 }
 
-test.describe('for a visitor who has answered the cookie question', () => {
-  test.beforeEach(async ({ context, baseURL }) => {
-    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  })
-
+test.describe('on the list\'s page', () => {
   test('the search field stands in a row of its own, in a search landmark, named and described; typing searches, and the button that clears it hands the keyboard back', async ({ page }) => {
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const everything = await counts(page)
     await expect(page.getByRole('search')).toHaveCount(1)
     await expect(page.getByRole('search').getByRole('textbox')).toHaveCount(1)
@@ -133,7 +127,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
 
   test('the search row stays at the window\'s top while the page scrolls, and holds the button "Filters" while the band is out of sight and the filters are closed', async ({ page }) => {
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await closeFilters(page)
     // With the band in view the row has no such button: the one of the row under it is there.
     await expect(inRow(page)).toBeHidden()
@@ -181,7 +175,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
 
   test('a card that Tab comes to after a scroll lies clear of the search row, through two rows of cards and back', async ({ page }) => {
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await closeFilters(page)
     await page.evaluate(() => scrollTo(0, 900))
     await expect(inRow(page)).toBeVisible()
@@ -207,14 +201,20 @@ test.describe('for a visitor who has answered the cookie question', () => {
         lying.push(`card ${at + 1}, ${way}: it begins at ${tile.y.toFixed(1)}, and the row ends at ${(stays.y + stays.height).toFixed(1)}`)
       if (tile.y + tile.height > page.viewportSize().height + 0.5) lying.push(`card ${at + 1}, ${way}: it ends under the window`)
     }
+    // A card that asks for hand-made art has its sign after it, a link of its own that the keyboard
+    // comes to between that card and the next: the walk goes on from it to the card.
+    const step = async (key: 'Tab' | 'Shift+Tab') => {
+      await page.keyboard.press(key)
+      if (await page.evaluate(() => !!document.activeElement?.closest('app-art-wanted'))) await page.keyboard.press(key)
+    }
     for (let at = start.first + 1; at <= start.first + walk; at++) {
-      await page.keyboard.press('Tab')
+      await step('Tab')
       await look(at, 'by Tab')
     }
     // Back up is where a row that stays lies over what the browser brings into view.
     await page.evaluate(() => scrollBy(0, 600))
     for (let at = start.first + walk - 1; at >= start.first; at--) {
-      await page.keyboard.press('Shift+Tab')
+      await step('Shift+Tab')
       await look(at, 'by Shift+Tab')
     }
     expect(lying, 'cards that had the keyboard under the search row or out of the window').toEqual([])
@@ -222,7 +222,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
 
   test('the row under the search row holds the button that shows and hides the filters, the count of cards as the page\'s one heading, and Reset', async ({ page }) => {
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     // Three things and no box between them: what is set will stand after the heading.
     expect(await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
       .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
@@ -284,7 +284,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
   test('from the width at which they stand beside the list the filters are a sidebar at the list\'s left, open when the page opens, and the list says so on itself', async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window this wide is tried in the desktop project')
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     await expect(filtersFrame(page)).toBeVisible()
     await expect(list(page)).toHaveClass(/(^| )beside-filters( |$)/)
@@ -413,7 +413,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
   test('in a narrower window the filters are closed when the page opens and stand in the list\'s place when they are open, with a foot that stays and shows the cards again', async ({ page, isMobile }) => {
     if (!isMobile) await page.setViewportSize({ width: FILTERS_BESIDE - 1, height: 800 })
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
     await expect(filtersFrame(page)).toBeHidden()
     await expect(list(page)).toBeVisible()
@@ -481,7 +481,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
   test('Escape closes the filters that stand in the list\'s place and hands the keyboard back to the button that opened them, after an open list of the form has had the key', async ({ page, isMobile }) => {
     if (!isMobile) await page.setViewportSize({ width: FILTERS_BESIDE - 1, height: 800 })
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     // Opened from the keyboard by the row's button.
     await filtersButton(page).focus()
     await page.keyboard.press('Enter')
@@ -565,7 +565,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
 
   test('whether the filters are open is kept nowhere: not in the address, not in a cookie, not in a store, and a page loaded again opens as a first one does', async ({ page, context }) => {
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const asOpened = beside(page)
     const kept = async () => ({
       address: page.url().replace(/^.*\/wingsearch\//, ''), cookies: (await context.cookies()).map(cookie => cookie.name).sort(),
@@ -678,7 +678,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
     }
     const load = async () => {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect.poll(() => told.arrived.map(address => new URL(address).searchParams.get('p')).slice(-1)[0], soon).toBe('language-shown-en')
     }
     await load()
@@ -831,56 +831,46 @@ test.describe('for a visitor who has answered the cookie question', () => {
   }
 })
 
-// A first visit: the cookie question is part of the page. It stands under the row with the count
-// and above the list, across the list's width, at every width, so that it is seen and answered
-// without a press on "Filters". (first-visit.spec.ts holds the line about a first visit's language
-// in the same box, with a list of languages of its own.)
+// A first visit: nothing is asked. Under the row with the count stands the box of the chips, which
+// holds the form's own row and nothing else, and under it the list, with a card on the first
+// screen. The controls of the search row and of the row under it take a press at their middle and
+// just inside either end, with the filters hidden and shown, and no cookie is written.
+// (first-visit.spec.ts holds the line about a first visit's language in the same box, with a list
+// of languages of its own, and consent-placement.spec.ts every control of the open filters.)
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]] as const) {
-  test(`on a first visit at ${width}x${height} the cookie question stands under the row with the count and above the list, outside the filters, and takes its own presses`, async ({ page, context, isMobile }) => {
+  test(`on a first visit at ${width}x${height} the list stands under the row with the count, with nothing of the shell's between them, and the two rows' controls take their own presses`, async ({ page, context, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'each size in the project that has its kind of screen')
+    await context.clearCookies()
     await page.setViewportSize({ width, height })
     await open(page)
-    await expect(tiles(page)).toHaveCount(18)
-    // In view as the page opens, with no press.
-    await expect(question(page)).toBeVisible()
-    await expect(question(page)).toBeInViewport({ ratio: 1 })
-    // In the box above the list, after the row of chips and the first visit's line, and not in the filters.
-    const where = await page.locator('app-search app-consent').evaluate(asked => ({
-      aboveTheList: !!asked.closest('section.results .below-panel'), inFilters: !!asked.closest('aside.filters'),
-      after: asked.previousElementSibling?.tagName.toLowerCase(), line: !!asked.parentElement.querySelector('app-understood app-first-visit'),
-      beforeList: !!(asked.compareDocumentPosition(document.querySelector('app-display')) & Node.DOCUMENT_POSITION_FOLLOWING),
+    await expect(tiles(page)).toHaveCount(firstPage(page))
+    await expect(page.locator('app-consent')).toHaveCount(0)
+    // The box above the list holds the row of chips, with the first visit's line in it, and nothing else.
+    const where = await page.locator('app-search section.results > .below-panel').evaluate(above => ({
+      holds: Array.from(above.children, part => part.tagName.toLowerCase()), inFilters: !!above.closest('aside.filters'),
+      line: !!above.querySelector('app-understood app-first-visit'),
+      beforeList: !!(above.compareDocumentPosition(document.querySelector('app-display')) & Node.DOCUMENT_POSITION_FOLLOWING),
     }))
-    expect(where).toEqual({ aboveTheList: true, inFilters: false, after: 'app-understood', line: true, beforeList: true })
-    const [asked, count, cards, results] = [await box(question(page)), await box(found(page)), await box(list(page)), await box(page.locator('app-search section.results'))]
-    expect(asked.y, 'the question begins under the row with the count').toBeGreaterThanOrEqual(count.y + count.height)
-    expect(cards.y, 'the list begins under the question').toBeGreaterThanOrEqual(asked.y + asked.height)
-    expect([asked.x >= results.x - 0.5, asked.x + asked.width <= results.x + results.width + 0.5], 'the question is inside the list\'s column').toEqual([true, true])
+    expect(where).toEqual({ holds: ['app-understood'], inFilters: false, line: true, beforeList: true })
+    const [count, cards] = [await box(found(page)), await box(list(page))]
+    expect(cards.y, 'the list begins under the row with the count').toBeGreaterThanOrEqual(count.y + count.height)
     expect((await box(tiles(page).first())).y, 'a card begins on the first screen').toBeLessThan(height)
-    if (width >= FILTERS_BESIDE) expect(apart(asked, await box(filtersFrame(page))), 'the question is clear of the filters beside the list').toBe(true)
-    const presses = await pressesMissed(page, 'app-consent .choice')
-    expect(presses.tried).toBe(6)
-    expect(presses.missed, 'presses on the question\'s buttons that would miss').toEqual([])
+    // The search field and the two buttons of the row under it, three presses each.
+    const CONTROLS = 'app-search .fieldrow input.main-field, app-search .found button'
+    const presses = await pressesMissed(page, CONTROLS)
+    expect(presses.tried).toBe(9)
+    expect(presses.missed, 'presses on the two rows\' controls that would miss').toEqual([])
     expect(await sideways(page), 'the page scrolls sideways by').toBe(0)
 
-    // The filters shown: beside the list the question stands on; in the list's place it is out of sight with the list, and back with it.
+    // The filters hidden and shown, or shown and hidden: the two rows' controls take their presses either way.
     await page.evaluate(() => scrollTo(0, 0))
-    if (width >= FILTERS_BESIDE) {
-      await closeFilters(page)
-      await expect(question(page)).toBeInViewport({ ratio: 1 })
-      await openFilters(page)
-      await expect(question(page)).toBeVisible()
-    } else {
-      await openFilters(page)
-      await expect(question(page)).toBeHidden()
-      await closeFilters(page)
-      await expect(question(page)).toBeVisible()
-    }
-    // Its answer is taken: the question leaves, the list goes up, and the answer is kept.
-    const before = (await box(tiles(page).first())).y + await page.evaluate(() => scrollY)
-    await question(page).getByRole('button', { name: 'Decline' }).click()
-    await expect(question(page)).toHaveCount(0)
+    if (width >= FILTERS_BESIDE) await closeFilters(page)
+    else await openFilters(page)
+    expect((await pressesMissed(page, CONTROLS)).missed, 'presses that would miss once the filters\' button was pressed').toEqual([])
+    if (width >= FILTERS_BESIDE) await openFilters(page)
+    else await closeFilters(page)
     await drawn(page)
-    expect((await box(tiles(page).first())).y + await page.evaluate(() => scrollY), 'where the first card begins once the question has left').toBeLessThan(before)
-    expect((await context.cookies()).find(cookie => cookie.name === 'consent')?.value).toBe('denied')
+    expect((await pressesMissed(page, CONTROLS)).missed, 'presses that would miss once the filters are as they were').toEqual([])
+    expect(await context.cookies(), 'cookies written on a first visit').toEqual([])
   })
 }
