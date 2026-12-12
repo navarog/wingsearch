@@ -45,10 +45,21 @@ every version in its file history, each with the uploader's words for it. A reco
 versions the page lists where there are more than one ("pageSays.versions"), and this script counts
 them on the fetched page: a record that says nothing of a second version, or another number than
 the page's, is refused. What a newer version changed is for a reader to judge from the entry's
-words; a plate whose current version is not the scan as it was made is held back, with those words
-in its line under "held". The count is here because nothing else made anyone read the history: a
+words. A plate whose current version is not the scan as it was made is shown only where its record
+quotes what the page says was changed ("pageSays.changed": the words, and where they stand), and
+this script finds the words in that place of the fetched page: in the file history's entry for the
+current version, which is the newest row of the list, or in the page's field "Other versions". A
+plate that is held back for such a file has those words in its line under "held", where they are
+found on the page as before. The count is here because nothing else made anyone read the history: a
 record was written for the pack that said nothing of versions while its page listed two, the
 current one with the words "higher resolution, color, brightness".
+
+The page of a file shows a table of the file's embedded data. A record can quote rows of it
+("pageSays.embedded", each by its name with its value): a row that names a holder of a copyright
+holds no plate back, and the import then asks for a ground that rests on the plate itself. This
+script finds each quoted row in the table of the fetched page. And it reads the table the other
+way: a row of it that speaks of a copyright has to be a row the record quotes, unless the plate is
+held back, so that the import's rule cannot be passed by leaving such a row out of the record.
 
 A page can state a licence in the words of the one who holds the copyright: "I, the copyright holder
 of this work, hereby publish it under the following license". Whom such a licence asks to be named is
@@ -141,6 +152,35 @@ def history_entries(raw):
     history = re.search(r'(?is)<table\b[^>]*\bclass="[^"]*\bfilehistory\b[^"]*"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
     rows = re.findall(r'(?is)<tr\b[^>]*>\s*(<td\b.*?)</tr\s*>', history.group(1)) if history else []
     return [html.unescape(re.sub(r'(?s)<[^>]*>', ' ', row)) for row in rows]
+
+
+def other_versions(raw):
+    """The words of the field "Other versions" of a file page of Wikimedia Commons, or None without the field."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    page = raw.decode('utf-8', 'replace')
+    label = re.search(r'(?is)<td\b[^>]*\bid="fileinfotpl(?:_|&#95;)ver"[^>]*>.*?</td\s*>', page)
+    if not label:
+        return None
+    # The field's own cell follows the cell that names it, and its row ends the field.
+    field = page[label.end():]
+    end = re.search(r'(?is)</tr\s*>', field)
+    return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', field[:end.start()] if end else field))
+
+
+# A row of a file's embedded data that speaks of a copyright, as the import reads it (COPYRIGHT_ROW there): by its name or by its value.
+COPYRIGHT_ROW = re.compile(r'copyright|\(c\)|©|rights reserved|usage terms', re.I)
+
+
+def embedded_rows(raw):
+    """The rows of the table of the file's embedded data on a file page of Wikimedia Commons: (name, value), each with single spaces."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    # The page writes the table's id with the underscore as a character reference.
+    table = re.search(r'(?is)<table\b[^>]*\bid="mw(?:_|&#95;)metadata"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    rows = re.findall(r'(?is)<tr\b[^>]*>\s*<th\b[^>]*>(.*?)</th\s*>\s*<td\b[^>]*>(.*?)</td\s*>\s*</tr\s*>', table.group(1)) if table else []
+    words = lambda cell: ' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', cell)).split())
+    return [(words(name), words(value)) for name, value in rows]
 
 
 def squash(words):
@@ -274,7 +314,8 @@ def main():
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
-    histories = 0
+    histories = quoted_changes = embedded_quoted = copyright_rows = 0
+    held = decisions.get('held', {})
     for key, record in records.items():
         address = record['fetched']['page']['address']
         if not address.startswith(COMMONS_FILE) or address not in by_address:
@@ -298,6 +339,47 @@ def main():
             if len(entries) != len(turned) or any(not squash(entry).endswith(squash(words)) for entry, words in zip(entries, turned)):
                 problems.append(f'{key} pageSays.turned: the file history of the fetched page does not end each entry after the first '
                                 f'with the words the record quotes for it, the newest first ({address})')
+
+        # A record that says the file was changed after the scan was made quotes what the page says was
+        # changed, and says where the page says it ("pageSays.changed"): the words stand in the file
+        # history's entry for the current version, the newest row, or in the page's field "Other versions".
+        changed = (record.get('pageSays') or {}).get('changed')
+        if isinstance(changed, dict):
+            words, where = squash(str(changed.get('words', ''))), changed.get('where')
+            if where == 'file history':
+                entries = history_entries(by_address[address].read_bytes())
+                place = squash(entries[0]) if entries else None
+            else:
+                place = other_versions(by_address[address].read_bytes()) if where == 'Other versions' else None
+                place = squash(place) if place is not None else None
+            quoted_changes += 1
+            if not words or place is None or words not in place:
+                problems.append(f'{key} pageSays.changed: the fetched page does not say {changed.get("words")!r} in '
+                                + ('the file history\'s entry for the current version' if where == 'file history' else
+                                   'its field "Other versions"' if where == 'Other versions' else f'{where!r}, which is no place this reads')
+                                + f' ({address})')
+        # The rows of the file's embedded data that a record quotes are rows of the table on the fetched page.
+        embedded = (record.get('pageSays') or {}).get('embedded')
+        table_rows = embedded_rows(by_address[address].read_bytes())
+        on_the_page = {(squash(name), squash(value)) for name, value in table_rows}
+        in_the_record = {(squash(str(name)), squash(str(value))) for name, value in embedded.items()} if isinstance(embedded, dict) else set()
+        if isinstance(embedded, dict):
+            for name, value in embedded.items():
+                embedded_quoted += 1
+                if (squash(str(name)), squash(str(value))) not in on_the_page:
+                    problems.append(f'{key} pageSays.embedded: the table of the file\'s embedded data on the fetched page has no row '
+                                    f'{name!r} that says {value!r} ({address})')
+        # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
+        # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
+        # reads no page, so a row that the record leaves out would never be held to that.
+        for name, value in table_rows:
+            if not (COPYRIGHT_ROW.search(name) or COPYRIGHT_ROW.search(value)):
+                continue
+            copyright_rows += 1
+            if key not in held and (squash(name), squash(value)) not in in_the_record:
+                problems.append(f'{key} pageSays.embedded: the table of the file\'s embedded data on the fetched page has a row that speaks of '
+                                f'a copyright, and the record does not quote it: {name!r}: {value!r}. Such a row holds no plate back where '
+                                f'the record quotes it and the plate stands on a ground of its own ({address})')
 
     # The artist field of a file page of Wikimedia Commons has a box for no more people than the record
     # accounts for: one where it says the field names one artist, as many as it has people where it
@@ -349,6 +431,9 @@ def main():
           f'{licensed} pages of plates under a licence were read for the words of a copyright holder\'s own licence, '
           f'and the {holders} that have them are quoted with them. '
           f'{fields} artist fields of file pages name no more people in a box of their own than their records account for. '
+          f'{quoted_changes} pages say what their records quote of a change of the file after the scan was made, where the records say it stands. '
+          f'{embedded_quoted} rows of embedded data that records quote are rows of the tables on their pages; {copyright_rows} rows of those '
+          f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.')
 
 
