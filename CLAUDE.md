@@ -9396,6 +9396,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the puzzle's own or the list's:
   the card a step leaves stands in the page a moment longer,
   and where the link led to the guessed bird itself it has the same name.
+  `e2e/count-controls.spec.ts` presses a ruling's source in its test of what is never in a name,
+  and waits until the counter has been told which kind of source it was before it leaves the page:
+  that name waits behind the cards' own names,
+  and a name that still waits when its page is left is lost.
 - **What a number of the counter is.**
   The counter counts a name once for one browser name behind one internet address in eight hours ("Sessions").
   So the number beside a name is how many such visitors sent it in a day, and never how often a thing was used.
