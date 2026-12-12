@@ -1,0 +1,560 @@
+{
+ "bird": "Nettapus pulchellus",
+ "slug": "green-pygmy-goose",
+ "name": "Green Pygmy-Goose",
+ "sources": {
+  "wikipedia": "Green_pygmy_goose",
+  "wikidata": "Q783165"
+ },
+ "why": [
+  "The lead is the name against the bird: it is called a goose and is a very small duck, and both the 1865 book and Wikipedia speak to that. The length stands on a ruler beside the old book’s measure; the wingspan and the days on the eggs are told in lines, because the article is short and only a few of its own words may be shown.",
+  "Food has no part: neither the article nor the book says what the bird eats. The map is filled from the article’s sentences, since the book names a coast, a harbour and a peninsula that the map cannot draw."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A duck called a goose",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is called a goose, but it is a small duck: one of the smallest kinds of duck there are.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book found its head very goose-like in shape, most of all the raised upper half of its bill.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its feet are webbed far across, and the book took that as a sign of a life spent wholly on the water.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its genus, Nettapus, holds three species: an unusual group of ducks, and a very old one.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "30–36",
+         "unit": "cm",
+         "as": "30 to 36 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1865 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "span1",
+      "say": "With its wings spread it is 48 to 60 cm from tip to tip.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "span1b",
+      "say": "Its body is compact and its bill is small.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In the breeding season the male’s back and neck are mostly dark green. The top of his head is dark grey, and his cheeks are white.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1865 book describes his chest as white, but with so many greenish-black rings, one inside another, that the white is almost lost.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Some small feathers of his wing, the secondary coverts, shine dark green. That shine goes when the breeding season is over, and the plumage turns duller.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The female’s neck is barred, not green. Young birds are less bright, and their heads are mottled with dark brown.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on lowland lagoons full of plants, and on other fresh waters that stay all year.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Gould’s 1865 handbook reports from the notes of Gilbert, who shot two of the birds at Port Essington: he first saw a pair on 16 January, swimming on a quiet, hidden lake closed in on every side by very high grass.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–12",
+        "unit": "eggs",
+        "as": "Eight to twelve eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "One nest in an 1865 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "contained six eggs",
+         "to": "contained six eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is in a hollow of a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Gould’s 1865 handbook reports a nest of another kind: Gilbert found one built up in long grass, about a foot above the water, with its bottom resting on the surface.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are sat on for 26 days.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The 1865 book says the eggs are white.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "By Gould’s 1865 account, the nest Gilbert found was made of long dried grasses, a little hollowed for the eggs, with no lining. One that local people brought him later was lined with feathers.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1865 book calls it extremely shy: at the slightest movement of anything near, it dives and stays under water a long time.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The male’s call is a high whistle. The female’s call is lower.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "the northern coast of Australia",
+       "to": "the northern coast of Australia"
+      },
+      "why": "the book names a coast of the land and no state; the map fills the three states that the article names, and not the land whole"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size1",
+       "from": "Port Essington",
+       "to": "Port Essington"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "size1",
+       "from": "the Peninsula",
+       "to": "the Peninsula"
+      },
+      "why": "the book does not say which peninsula; no area of the map’s set can be told from the word"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Queensland, the Northern Territory and Western Australia are each filled whole, though the article places the bird only across the north of Australia. The 1865 book names the northern coast of Australia, Port Essington and a peninsula; the map fills nothing for the book’s words.",
+    "on": [
+     "wp:Distribution/p1/s1",
+     "range2",
+     "size1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the north of Australia and in the south of New Guinea.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Australia it lives right across the north: in Queensland, in the Northern Territory and in Western Australia.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It commonly gets as far west as Timor-Leste. It is possible that it breeds there, at Lake Iralalara.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It mostly stays in the same region all year, but spreads out in the wet season.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Gould’s 1865 handbook counts the bird among the finds made when the northern coast of Australia was explored.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The handbook reports that Gilbert, who shot two at Port Essington, noted the birds as rare in the Peninsula: only one had been got before his.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone. Australia is filled in three of its states only, the ones the article names; the 1865 book speaks of the land’s northern coast, and its words fill nothing. Timor-Leste, which the article names as a land, is filled whole. New Guinea, named in the first line below, is an island that two lands share; the map leaves it plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Queensland"
+     }
+    },
+    {
+     "area": "AU-NT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Northern Territory"
+     }
+    },
+    {
+     "area": "AU-WA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Western Australia"
+     }
+    },
+    {
+     "area": "TLS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Timor-Leste"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1865 book says that some of its markings unite the two pygmy geese known before it, which differ a great deal from each other in those markings.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Gould, an ornithologist, first described the bird in 1842.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Gould’s 1865 handbook sets his name after the bird’s: Nettapus pulchellus, Gould.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Pulchellus, the second word of its scientific name, comes from the little form of the Latin word pulcher, which means pretty.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book lists two local names: Loon-byte, used by Aborigines of the northern coast of Australia, and Little Goose, used by residents at Port Essington.",
+      "on": [
+       "range1",
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The genus name Nettapus was given to the pygmy geese by Brandt of St. Petersburg, the same book says.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "No subspecies of it are counted.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "true, but nothing a child would repeat"
+  },
+  {
+   "say": "Gould’s 1865 handbook reports that Gilbert killed both birds of the pair with one shot.",
+   "on": [
+    "size1"
+   ],
+   "why": "a detail of the hunt, not a fact about the bird"
+  },
+  {
+   "say": "Gould’s 1865 handbook reports that Gilbert looked for the nest because the female he opened held an egg that was nearly ready.",
+   "on": [
+    "size2"
+   ],
+   "why": "it tells how the nest was found, not what the bird does; too grim for a fun fact"
+  },
+  {
+   "say": "The 1865 book gives the size of an egg in inches and eighths.",
+   "on": [
+    "size2"
+   ],
+   "why": "the measure is the book’s own, in inches and eighths, and no figure of the proved data; the page says only that the eggs are white"
+  },
+  {
+   "say": "The 1865 book gives the bill, the wing, the tail and the leg bone after the total length.",
+   "on": [
+    "size5"
+   ],
+   "why": "measures of one bird, of which only the total length is a number of the proved data"
+  },
+  {
+   "say": "The tail and the long outer wing feathers are black; the inner flight feathers are white.",
+   "on": [
+    "wp:Description/p1/s6",
+    "size3"
+   ],
+   "why": "the part has its four tiles; the green, the grey and the white cheeks tell the look"
+  },
+  {
+   "say": "Below, the bird is scalloped in pale grey and white.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the old book’s rings on the chest tell the same thing more plainly"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight of the grown bird that this page may show.",
+   "looked": "Wikipedia, “Green pygmy goose”, the revision of 11 October 2026: no sentence gives a weight. Wikidata, item Q783165: two weights of grown birds, each with no source but a work that this site links and never copies, and one weight marked as a birth weight. Gould, 1865, vol. 2, pp. 357–358: no weight."
+  }
+ ],
+ "doubts": [
+  "The nest: Wikipedia’s article puts it in hollows of trees, and the game card prints a cavity; the 1865 book reports Gilbert’s nest in long grass, its bottom on the water. The page shows the article’s line first and the book’s report under it, each with its source.",
+  "The clutch: the article gives a span of eight to twelve; the one nest of the 1865 book that held eggs held six. Wikidata’s count of eggs is 9.8, a number with a fraction, and is not shown.",
+  "The length: the article’s span and the old book’s 12½ inches (31.8 cm) agree; both stand on one ruler. The book does not say which bird was measured.",
+  "The wingspan is told in a line and not as a figure: the article has 310 words, so the page may show 15 of its own, and they are spent on the length, the clutch and the names in the map’s legend. Wikidata’s wingspan rests on a work this site links and never copies and is not shown.",
+  "Wikidata’s weights: the two of grown birds rest on a work this site links and never copies. The third, 30 gram, is marked as a birth weight; the page does not show it, because it cannot be told from the item whether a chick or an egg was weighed.",
+  "The head: the article gives the breeding male a dark grey crown; the 1865 book calls the male’s head brownish green with faint light brown bars. The page shows the article’s words.",
+  "Whose words the 1865 book’s line on the shy, diving bird is: it stands right after Gilbert’s notes, and the passage does not say that it is his. The page tells it as the book’s.",
+  "The map, Australia: the book names the northern coast of the land; the article names three states after the word “from” (Western Australia, Northern Territory, Queensland). The states are filled, each whole, and the land is not filled whole. The two outer states carry the clause “end”, the middle one “named”.",
+  "The map, New Guinea: the article says “southern New Guinea”, twice. The island is shared by two lands and the set has no area for it as one; it is not drawn, and the line under the map says so. For a decision.",
+  "The map, Timor-Leste: the article says the bird “commonly reaches” it and “possibly breeds” there. It is filled as “Lives” (not “Breeds”: the breeding is hedged), with the clause “named”. It was first drawn as the land’s main part; the second reader of the line under the map doubted that, because the sentence names only the land, and the land is now filled whole. It could be read as an end of the range that stands apart across the sea. For a decision."
+ ],
+ "status_read": []
+}

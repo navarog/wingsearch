@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calidris virgata",
+ "common": "Surfbird",
+ "card": {
+  "id": 594,
+  "common": "Surfbird",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 66,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Surfbirds breed in Alaska and the Yukon but winter as far south as the Strait of Magellan.",
+  "power": "All players draw 1 [card] from the deck. You may also trade a [card] from your hand with a [card] in the tray.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Calidris virgata.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 51,
+  "volumes_not_searched": 0,
+  "headings_found": 32,
+  "lines_to_read": 65,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. Two headings in volumes of the build are this bird’s. Coues’s Key (1903), vol. 2, leaf 264: “A. virgata … Surf-bird.”, a short entry of the Key: the plumage in summer and in winter, the measures, two lines of where it is found, and the words “Breeding unknown.” Audubon’s Birds of America (1840–1844), vol. 5, leaf 396: “Townsend’s Surf-bird. Aphriza Townsendi, Aud.”, where Audubon writes that nothing is known as to the habits or range of the species, gives a note of five sentences in the words of Townsend, who shot the one specimen, and then the plumage and the measures: a short entry in a book that gives other birds an account, and its one note on the living bird is another writer’s. Neither is cited. Further headings of the bird stand in texts that are no volumes of the build: catalogues by the list of held books (the British Museum’s Catalogue of Birds, vol. 24, leaf 224; Godman’s Biologia Centrali-Americana, leaf 362; the Reports of Explorations and Surveys, vol. 10 (1855), leaf 836, with four sentences under the heading on where its writer met the bird; Gray’s Genera of Birds), and Grinnell, Bryant and Storer’s Game Birds of California (1918), leaf 529, a book that is out. Every other line the look names is another bird’s heading (birds under other genera with the same species word: Accipiter, Trochalopterum, Sterna, Ciccaba, Automolus, Tephrodornis; other sandpipers under the genus’s older names, in Audubon the Knot, the Pectoral, Purple, Buff-breasted, Red-backed, Semipalmated and Little Sandpipers and the Sanderling) or a line of an index or of a list. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

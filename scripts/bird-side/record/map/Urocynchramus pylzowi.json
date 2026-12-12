@@ -1,0 +1,13 @@
+{
+ "bird": "Urocynchramus pylzowi",
+ "fills": [
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "central-west China",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

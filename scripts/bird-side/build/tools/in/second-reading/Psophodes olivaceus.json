@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line 'Sp. 182. PSOPHODES CREPITANS, Vig. and Horsf.' with the name in capitals; second line is set in a capital and small capitals, 'COACH-WHIP-BIRD.', which the words give as 'Coach-whip-bird.' (small capitals taken as type style). A pencil tick stands between the two lines; it is not print.",
+   "words": "Sp. 182. PSOPHODES CREPITANS, Vig. and Horsf. Coach-whip-bird."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Djou,' in italics.",
+   "words": "Djou, Aborigines of New South Wales."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "This picture is not a cut-out of the lines but nearly the whole page (running head 'BIRDS OF AUSTRALIA.', page figure cut to '12' at the left edge, left margin cropped). The words given are the last line of it: 'This bird, so renowned for the singularity of its note, is very'; the T of 'This' touches the left edge but is whole enough to read.",
+   "words": "This bird, so renowned for the singularity of its note, is very"
+  },
+  "voice1-2": {
+   "same": true,
+   "note": "'por-tion' divided at the line end.",
+   "words": "abundant in many parts of New South Wales, to which portion of the Australian continent it appears to be confined."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'Menura' in italics; 'cedar-brushes' and 'Coach-whip-bird' with hyphens, as in the words.",
+   "words": "It is to be found only in dense brushes, such as those at Maitland, Manning, Illawarra, and the cedar-brushes of the Liverpool range; in fact, the localities that are suitable to the Menura and the Wattled Talegalla are congenial to the habits of the Coach-whip-bird."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'con-siderable' divided at the line end; 'Menura' in italics.",
+   "words": "Its loud full note ending sharply like the cracking of a whip, with which the woods are constantly reverberating, appeared to me to be analogous to the peculiar call of the Menura; besides this peculiar whistle, it also gives utterance to a low inward song of considerable melody."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It is a shy and recluse species, rarely exposes itself to view, but generally keeps in the midst of the densest foliage and among the thickest climbing plants, frequenting alike those that have intertwined themselves with the branches of the tallest trees, and those that form almost impenetrable masses near the ground."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'Menura superba' in italics.",
+   "words": "The food consists of insects of various kinds, obtained almost entirely from the ground, and sought for by scratching up the leaves and turning over the small stones, precisely after the manner of the Menura superba."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'mark-ings' divided at the line end.",
+   "words": "In some specimens the markings assume the form of commas, small oblique dashes, and crooked Hebrew-like characters, reminding one somewhat of the markings of the eggs of the Buntings."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "'irre-gular' divided at the line end; hyphens in 'ear-coverts', 'tail-feathers' (twice), 'olive-green', 'olive-brown'; 'brownish red' and 'reddish brown' without hyphens, as in the words.",
+   "words": "The male has the head, ear-coverts, chin, and breast black; a large patch of white on each side of the neck, all the upper surface, wings, flanks, and base of the tail-feathers olive-green; the remaining portion of the tail-feathers black, except that the three lateral feathers on each side are tipped with white; under surface olive-brown, some of the feathers on the centre of the abdomen tipped with white, and forming a conspicuous irregular patch; irides brownish red; bill, inside and out, and base of the tongue black; feet reddish brown."
+  },
+  "eggs1-1": {
+   "same": true,
+   "note": "'de-scribed' divided at the line end; after 'described :—' the print begins a new paragraph with 'They are lengthened'. The cut-out begins with the end of the sentence before ('neighbourhood for four days afterwards.”'), which is not compared.",
+   "words": "More recently some eggs of this bird (which is said to lay two) have been sent to me from New South Wales, and may be thus described:— They are lengthened and elegant in form, about an inch and an eighth in length by thirteen-sixteenths of an inch in breadth, and are greenish white, sparingly dotted with black and greyish black, the latter colour appearing as if beneath the surface of the shell, and the spots being most numerous at the larger end."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes are much alike in colour, but may be readily distinguished by the more obscure plumage and smaller size of the female."
+  },
+  "young1-1": {
+   "same": true,
+   "words": "The young of the first year are of a much browner hue, a character of plumage that soon gives place to adult livery."
+  }
+ }
+}

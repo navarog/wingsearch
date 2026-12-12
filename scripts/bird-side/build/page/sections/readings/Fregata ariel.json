@@ -1,0 +1,983 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fregata ariel",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "No frigatebird is smaller than this one.",
+   "key_sha256": "7fb1d0597d3c19c5a8352c64822b06caf98ed852e2355fac623b187fcf34f97b",
+   "note": "\"it is the […]\" carries \"No frigatebird is smaller than this one.\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "An 1848 book says its smaller size tells it from all the other birds of its genus.",
+   "key_sha256": "6d759f075fed094d39cd512e746f06127fb895ae3aa71619cf96f16854a022c6",
+   "note": "Gould 1848: \"may be distinguished from all the other members of the genus by its smaller size\". Here \"may\" means \"can\", not a hedge, and the source kind and year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its length: 66–81 cm",
+   "key_sha256": "8825fc76a133d83f02a8bdf426a6523532ff9c48c3bea41186219b675034e7a4",
+   "note": "\"measures 66–81 cm ... in length\". The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "span",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wingtip to wingtip: 155–193 cm",
+   "key_sha256": "661b4b92a88ce3c246dadd1a0a89905b8cf8fe8dc456505de2a1f6667c78e6e8",
+   "note": "\"a wingspan of […]\". \"Wingtip to wingtip\" is the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It is lightly built, and its feathers are brownish black. The wings are long and narrow, and the tail is forked deep.",
+   "key_sha256": "70871f5e94c2ffe2c74e72133d71ba90b9372b2c704dc390ec2f43e2e1a1cb3e",
+   "note": "\"lightly built seabird […]\" is restated plainly.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "weight-m",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "A male: 625–875 g",
+   "key_sha256": "9b7d1c9d3001234e9458029c2b87e408f9004ad36f64ebdb27514820b501947a",
+   "note": "\"Male birds weight […]\" matches, and it is said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "weight-f",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "A female: 760–955 g",
+   "key_sha256": "799bdc12bb9fb8c94372ef206612242df8bce12bec9f706f2994a01df6475b30",
+   "note": "\"Female birds ... weight 760–955 grams\" matches, and it is said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The male is nearly all black. His flank has a white patch that runs on under the wing like a spur, and the upper wing has a pale bar.",
+   "key_sha256": "6990fc6ed37c4a8e86a56c8fc5f43d470bce65dc835e7e31373dce44dbe59554",
+   "note": "\"mostly all black […]\" and \"a pale bar […]\". \"Nearly\" keeps the hedge of \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "An 1848 book adds a green gloss on his head, a deep red throat pouch and a bluish, horn-coloured bill.",
+   "key_sha256": "522261afb0c5bf0680f847d042677862b860263cbd2ea17b3c04c9809a1c3c57",
+   "note": "Gould 1848: \"feathers of the head glossed with green\", \"gular pouch deep red\", \"bill bluish horn-colour\". This is said of the male.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the female, head and neck are black, collar and breast white; she has the spur under the wing too. A thin red ring runs round her eye.",
+   "key_sha256": "c341ab64f775ef17da1d9db3ad423d15635bd473df6b9a50a113fb1748c2915a",
+   "note": "\"black head and […]\" and \"a narrow, red […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "look-fb",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The 1848 book calls her browner than the male, without his coloured plumes on the back, and with a light brown mark along the wing.",
+   "key_sha256": "662053cf151b5b151b2c6171f4058927c83f35b0ad7db327989643b8b427aff0",
+   "note": "Gould 1848 says the female is 'browner', 'destitute of the coloured plumes on the back', and has wing-coverts and tertiaries 'edged with light brown, forming a mark along the wing'. The line carries these without adding anything.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "look-y",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Young birds are harder to tell apart. A good clue is the white spur in the armpit.",
+   "key_sha256": "fdf7cbb9b777af22fe01f314c04e139207a3dc9006fbc714aa57452af8f02cb0",
+   "note": "The grounds say juveniles are 'more difficult […]' and that 'the spurs of […]'. 'A good clue' is a plain rewording of that.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "look-yb",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "An 1848 book describes a nestling “clothed in white down”, with its first dark brown feathers just grown on the back.",
+   "key_sha256": "d76aa55cd7e38024c71a04e280c08c3324009174a0978ef64e1e3f98eccc789c",
+   "note": "Gould 1848 says the nestling is 'clothed in white down, except on the back and scapularies, where the dark brown coloured and perfect feathers have just been assumed'. Calling these feathers 'first' and 'just grown' fairly renders 'just been assumed'.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It lives over warm seas, in the tropics and the subtropics.",
+   "key_sha256": "b39471da562e8039db5ef2d0ac5c8c20b45561453d5afae1cbd7eea743b5fa7d",
+   "note": "The source says 'occurs over tropical […]'. 'Warm seas' only leaves out the oceans the source names.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "To breed it goes to remote islands.",
+   "key_sha256": "a44fe94ba864433bf5cc5349719933aaf28f595365fba96a1e415e1e884807f6",
+   "note": "The source says 'breeding on remote islands'.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "An 1848 book found it rather plentiful over the seas that wash the tropical shores of Australia.",
+   "key_sha256": "5222dcfc0cf261214afa8fbd942bdd3671174b20445ca634798aa05372feab5f",
+   "note": "Gould 1848 says 'rather abundantly dispersed over the seas washing the shores of the tropical parts of the Australian continent'. 'Rather plentiful' keeps the hedge of 'rather'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mostly it eats flying fish and squid, which it scoops off the top of the sea.",
+   "key_sha256": "2b0e2ce60202d84e3e0110696757db4f0b1eabfddbd4b5ddf90201f55e12abc7",
+   "note": "The source says the diet 'mainly consists of […]'. 'Mostly' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Frigatebirds catch their fish on the wing, at the surface of the ocean.",
+   "key_sha256": "e61d373fbc29043da04cccae8cfc6b2e435cdd0173b6b2299ae6c8f052c4834c",
+   "note": "The source says 'Frigatebirds feed on […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Frigatebirds also rob other seabirds. They chase boobies and tropicbirds flying home from the sea until the victim throws up its catch, then swoop and seize it before it can hit the sea.",
+   "key_sha256": "a0e72a699557c7b9fbdbac89d20359832a888c8fd74cd739fd408196f38c54a7",
+   "note": "The source says they 'harass other […]'. The 'probably' there qualifies only the origin of the name, not the robbing.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Females seem to do it more often. It probably brings in only a small part of what they eat.",
+   "key_sha256": "619748454a32520559f6eb385ce21780ee564982cf503cba06fc019f7607c96b",
+   "note": "The source says the practice 'seems to […]'. The line keeps both hedges, 'seem' and 'probably'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 eggs",
+   "key_sha256": "06914a4838d594e375022de7d7d46634a8b21a3dcf8004c74e30d7d131a149e0",
+   "note": "\"One egg is laid\" supports a clutch of 1. The plural \"eggs\" is only a wording slip, not a fault of fact.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Weeks until it hatches: 6–7 weeks",
+   "key_sha256": "ddc80f6e1ab82dc6b97cc89c863e3e8a54fa5978458a2eb4cb2079001a96f161",
+   "note": "\"takes 6–7 […]\" matches the figure, its span and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "On Christmas Island the nest is in a tree. Male and female both build it, and both sit on the egg and feed the young bird.",
+   "key_sha256": "cda07c7d50716cf582e1b0fdeaa34d31b95bf2bb31d3ef57262325164485ab69",
+   "note": "\"They nest in […]\". Because the line speaks of the same Christmas Island nest, it keeps the source's scope.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In the Australian region, May to December seems to be the season for breeding.",
+   "key_sha256": "2b97269154a1240b87c5bca2a690a975ff48be6a79dd00a25262270221d80dfb",
+   "note": "\"Breeding seems to […]\". The line keeps the hedge \"seems\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "After the egg hatches, the chick is not left by itself for about seven more weeks: other birds, other frigatebirds among them, might attack and eat it.",
+   "key_sha256": "e0ad36e632ab355ffd35aac7b08d2953be9750c038710b2fff87c610cce54a0a",
+   "note": "\"not left alone […]\". The hedges are kept as \"about\" and \"might\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It stays in the nest some six months more until it can fly, and its parents go on feeding it long after that.",
+   "key_sha256": "0d8fb7a98ef04f7b1bf77bee32eddb27ae7a2d076bf691e6db14cf189d518b49",
+   "note": "\"remain in the […]\". \"some six months\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Frigatebirds are made for the air: their skeleton is very light.",
+   "key_sha256": "eb1c251a4de0afdfb8f9944ebf5f9780e8953aea266d3fe131f3d8c1e2b10bfd",
+   "note": "\"Frigate birds are […]\" and \"They have a […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "They can climb about in the bushes and trees where they nest, but they cannot walk and they rarely swim.",
+   "key_sha256": "97f439c16a48fb21df50f32245c2a1a0df1683a595d35130a1fb1f257f9a5c61",
+   "note": "\"they rarely swim […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "To court a female, the male blows up the big red pouch on the front of his throat.",
+   "key_sha256": "6896874384c8626a8996639f63fc4b5b7f5e0cd54e3e880f1f0fab7890b52e9e",
+   "note": "\"large, red sac […]\" and \"which he inflates […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The display also has calls of several kinds, a rattling of the bill and a spreading of the wings.",
+   "key_sha256": "baba337146b1af9694f9718909cd64bbe6837482c598bcc1a6a418b3a7c76a06",
+   "note": "\"Courtship display also […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The 1848 book places the bird over the seas along the tropical shores of Australia, not on the land. The map can fill land only, and fills Australia whole for those words. Torres Strait, which the book names above all, is a water and is not drawn.",
+   "key_sha256": "568cfc426e4030494291a4fbca18e6ecd07378b1502dcb334a067e3a5c39647a",
+   "note": "The book has the bird 'dispersed over the seas washing the shores of the tropical parts of the Australian continent, particularly those of Torres' Straits'. The legend fills Australia for 'the tropical parts of the Australian continent', and T12 shows the whole land filled, which T4 and T11 allow. The map lists 'Torres' Straits' as 'not drawn'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It is found across the Indian Ocean and the Pacific, and also off Brazil, on the Atlantic side.",
+   "key_sha256": "67df5d0cf330670ab94e18298e80989141af231117d3ea5d6394a04ec67b8968",
+   "note": "The line keeps 'across the Indian […]'. Leaving out 'tropical and subtropical waters' is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "By report it is the commonest frigatebird in the seas round Australia, and the most widely spread.",
+   "key_sha256": "bde6f812b13aea2aade4c972b15e743c154138ae7fa72392ad18ea6d8337e3a3",
+   "note": "'By report' keeps the hedge 'is said to be'. But 'and the most widely spread', set after a comma, can be read as worldwide, while the source limits both 'most common and widespread' to 'in Australian seas'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "pairs-ald",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Aldabra Islands, at least: 6,000 pairs",
+   "key_sha256": "3bd747ac8b6422d1120467f7f00ef3088be6cd7b3b403ce52d84d052c5f01e15",
+   "note": "The sentence says 'At least 6,000 […]'. The number and the hedge match.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "pairs-aus",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Islands off northern Australia: 15,000 pairs",
+   "key_sha256": "fed3bd17bd77f458b63c8c1cb2f228ecc2f3b2aa000ba89009c45dc9d2013ce0",
+   "note": "The sentence says 'another 15,000 pairs […]'. The figure and the place match.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its biggest colonies lie in the middle of the Pacific, on the Line Islands and the Phoenix Islands.",
+   "key_sha256": "33f56a8ed577aa8fd21f925dab688de7be4d92f722f0a6d47a93b1c0dfad4fb3",
+   "note": "The sentence says 'The largest colonies […]'.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "A tiny group hangs on in the South Atlantic, on a rocky little islet beside Trindade: possibly fewer than 20 breeding pairs.",
+   "key_sha256": "62c94ffda2e8da78148e70a2ac1630ed1e53ff96fc14083cb59ab896de0da121",
+   "note": "'possibly numbering less […]' is kept. But the line puts the whole group on the islet, while the source says only that this 'effectively' restricts its 'known breeding […]'; that hedge is lost.",
+   "rests_on": [
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Within Brazil the bird is rated critically endangered.",
+   "key_sha256": "cfd51472b06ae337870378a8c5c321060874113ab14224e7dddb738987e0935c",
+   "note": "The sentence says 'In Brazil, it […]'.",
+   "rests_on": [
+    "wp:Status/p2/s14"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The whole world is thought to hold several hundred thousand of these birds.",
+   "key_sha256": "f892ef3b30ac8f77fbfe46a154905a98bb0968c97f22c696185c0485483260df",
+   "note": "'thought to hold' keeps the hedge of 'is estimated to […]'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Large numbers and a wide range are the reason given for its status.",
+   "key_sha256": "24ab0a5e4f05cc298aa72b20d3a964509d6de594b4d18bce4f4349faf81e4a54",
+   "note": "The sentence says 'Because of its […]'. The line names that same reason.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "con2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A nest on the ground is easy prey for animals that people brought in, such as cats gone wild.",
+   "key_sha256": "a5db212c5a97ba85d1a5258280f83e8e31751d5ec385a188571a19857ed5e102",
+   "note": "'very vulnerable to […]' is fairly put as easy prey for animals people brought in, such as cats gone wild.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "On three islands, Jarvis, Howland and Baker, the cats were removed; colonies then started again and grew.",
+   "key_sha256": "6f987b72f3453b1f2b0071e03feb2f9034dff07b423da164036f6bc3c7f72b20",
+   "note": "'elimination of cats […]' matches the line.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "From the mainland, the best chance of seeing one comes just before a tropical cyclone. Once the storm dies down, the birds are gone again.",
+   "key_sha256": "30d403b507bd49ff6f361f7925864faa809490fefeb78a5fc90e0eb5fa6ca5d4",
+   "note": "'most likely to […]' is kept, hedge included.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In 1965 not one of these birds nested on Baker Island. Around 1970 the island’s wild cats were removed and the birds came back; the count for 2002 was about 16,200.",
+   "key_sha256": "398ead6aedc678d0593415407315d4797970ccd2e7529a4b8a7927004964b61a",
+   "note": "The line keeps 'no nesting lesser […]', 'around 1970', the cats' removal, the birds' return and 'about 16,200' in 2002.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "George Gray, an English zoologist, first described it in 1845 and named it Atagen ariel. His bird had been collected on Raine Island, in Queensland, Australia.",
+   "key_sha256": "6022e337644ddfe9e77777889c22a8eb77179cf8542e8b95281e2a803bdc8f91",
+   "note": "'first described as […]' matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "An 1848 book calls it Attagen ariel, the Small Frigate Bird.",
+   "key_sha256": "8721209a0804bae9aa235ffbedf1da8f08a26f3d7f849080a02f1dc20248cfdf",
+   "note": "The ground is Gould's The Birds of Australia, vol. 7, 1848, which prints 'ATTAGEN ARIEL ... Small Frigate Bird'. The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Frigatebirds probably owe their name to the way they harass other seabirds for food.",
+   "key_sha256": "05f009174651e3d44b687713c259742630f1d65ebe44ea421a2281e0fe02be38",
+   "note": "The hedge 'probably derives' is kept, and harassing other sea birds for food sums up the ground.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Five closely related kinds of frigatebird make up the genus Fregata, and that genus has a family all to itself.",
+   "key_sha256": "117e6fd16951dc205cb7e24c9e3a03d8dd13fda8d4f2344b59a039fdbd23a775",
+   "note": "'one of five […]' and 'the only member […]' carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It is split into three subspecies. A study of 2017 advised counting the Atlantic one as a species by itself, Fregata trinitatis.",
+   "key_sha256": "c0faf1799e7e6f94918c146364c486503af1e682fc51053c155df5ea6bf92f04",
+   "note": "'Three subspecies are recognised' and 'a comprehensive study […])' carry the line.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Females are the heavier birds.",
+   "key_sha256": "d318e260d84726294fc2202bea7077c5cd69b60ec3816bbdd196422b0286f900",
+   "note": "'Female birds are heavier' is stated, with female 760–955 g against male 625–875 g.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The book names “the seas washing the shores”, and the map does not draw it: the open sea, not a land: the map fills land only.",
+   "key_sha256": "630f536ff08c3ad608de64de1f687e495c43883be7aa6ee037f25d381a0e1edb",
+   "note": "Gould says the bird is \"dispersed over the seas washing the shores\". That is open water, not a land the map can fill, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The book names “Torres’ Straits”, and the map does not draw it: a strait, a water between two lands; no area of the map’s set has that name.",
+   "key_sha256": "16c64a1765df814e89d98abfdddcbfc9210adbed8932431e033fe0ef71391cc8",
+   "note": "\"Torres' Straits\" is a strait, and no area of the map's set carries that name. Not drawing it states nothing false.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Australia is filled from an 1848 book, which speaks only of the seas along its tropical shores. Christmas Island is marked as a breeding place for a sentence of Wikipedia’s. The oceans named in the first line below cannot be filled, and neither can the Pacific island groups or the islet off Trindade. Brazil stays plain: its only birds are that tiny group far out at sea.",
+   "key_sha256": "854231d927ebda0cffb6bd14c6d24263429554957b0ec71e0b527df376649e7b",
+   "note": "The line truly reports that Australia is filled from Gould's \"seas washing the shores of the tropical parts\" and that Christmas Island is marked as breeding from the Wikipedia sentence. Leaving the Phoenix/Line Islands, the Trindade islet and Brazil plain fits T10 and T11; whether the Australia fill itself is right is judged under map-1.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Both numbers count pairs that breed there.",
+   "key_sha256": "2847485a52485a6060092a0177bc55a189e30783a498f84d1f40ed23300f366e",
+   "note": "The sentence reads \"At least 6,000 […]\". Both figures are breeding pairs.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "false",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the tropical parts of the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41e0345e59f268a48beca51c7cb2848d3ddb2aa4b47f72fe0a63d5011110ca35",
+   "note": "Gould puts the bird \"over the seas washing the shores of the tropical parts of the Australian continent\", not in the land itself. The filled area also holds Tasmania and Macquarie Island (T12), which \"tropical parts\" does not cover, so the whole fill under \"Lives\" is not carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Christmas Island” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Christmas Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "54550fa1e411c1f3a565b677ab5aed53ccd6e7de089a83d95c5d59ffb25fd51c",
+   "note": "The sentence says \"breeding on remote […] recent years\" is a time, not a hedge, and only Christmas Island is filled, not the rest of its territory (T13).",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "26d564f4ea2c8f85a853ab4fb235a069f1947d8b89003a6d529e73bab6406f4f",
+   "note": "The sentence states \"classified by the IUCN as being of […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "59475cecc43b2b241ba85c3486cfa1319aebd3d77504b5643f177ca603109140",
+   "note": "\"If recognized as […] ... qualifies as critically endangered\" speaks of a proposed split of the South Atlantic population. It is not a Red List status of this bird.",
+   "rests_on": [
+    "wp:Status/p2/s13"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "The smallest frigatebird",
+   "key_sha256": "b9f2c1e689002af2a089f097dead7e990f725c2eaff19f4b99103bc2e9d3543e",
+   "note": "Wikipedia says \"it is the […]\", which carries the title over the size and plumage lines beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "habitat1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "803ba44e9a7a23b0b519083571f2e20d5f574a850d7065d3cb4b807bd26ad29d",
+   "note": "Everything under the title gives weights and plumage of males, females, juveniles and a nestling. \"Size and look\" claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "size3",
+    "wp:Description/p1/s10",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The label \"On the game card, the nest is:\" stands over \"platform\", and the game card prints \"nest: platform\". The label claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "The 1848 book places the bird over the seas along the tropical shores of Australia, above all at Torres Strait. Those are waters, not lands, and the map can fill land only: nothing is filled from the book. Christmas Island is filled for a sentence of Wikipedia’s, which names it as a breeding place.",
+   "key_sha256": "512213bcb1da14eff11d2112ca790def0a011439b6d434e8baf0caedf2bab640",
+   "note": "The book says the bird is \"dispersed over the seas washing the shores of the tropical parts of the Australian continent, particularly those of Torres’ Straits\", so it names seas only, and the map draws nothing from it. Wikipedia's \"breeding on remote […]\" carries the Breeds fill, which the map shows.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "By report, no frigatebird of the seas round Australia is commoner there or found more widely there.",
+   "key_sha256": "1081b8bc736d1179a2f02ac7c4667e9e42111c42b02d6f48743df6754774f552",
+   "note": "The ground says it \"is said to […]\". \"By report\" keeps the hedge, and the rest is a plain rewording.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "doubt",
+   "line": "A tiny group hangs on in the South Atlantic: possibly fewer than 20 breeding pairs. The only place it is still known to breed is a rocky little islet beside Trindade.",
+   "key_sha256": "40b8e65207fc8a7084b4bafcf33d311562ab272bf461b4cd1b222fec57bb42d3",
+   "note": "The figure keeps its hedge (\"possibly numbering less […]\"). But the source says \"effectively restricting its […] the islet, and the line's flat \"The only place it is still known to breed\" drops \"effectively\".",
+   "rests_on": [
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "The book names “the tropical parts of the Australian continent”, and the map does not draw it: the book puts the bird over the seas along these shores, not on the land itself; the land is left plain.",
+   "key_sha256": "06ded6de07b8b305367adf5916805a045094762d6a74e762a3a599e4d14fc746",
+   "note": "The book puts the bird \"over the seas washing the shores of the tropical parts of the Australian continent\". The land is named only as the shore of those seas, and the map lists it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s: Christmas Island, a breeding place. An 1848 book names only seas, along the tropical shores of Australia, and no land is filled for them. The oceans in the first line below cannot be filled, and neither can the Pacific island groups or the islet beside Trindade. Brazil stays plain: the bird is found off its coast, not on its land.",
+   "key_sha256": "0862387662b548fe3e1043fd6460729b076f124421e788cb21b91cc446d7dde0",
+   "note": "The map's account shows Breeds: Christmas Island only, from \"breeding on remote […]\", and the book's seas are not drawn. The Phoenix and Line Islands are island groups, and the Trindade islet is a small part left unfilled (T10, T11); \"off the Atlantic […]\" carries no fill for Brazil.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "703",
+   "verdict": "true",
+   "line": "A tiny group hangs on in the South Atlantic: possibly fewer than 20 breeding pairs. Its known breeding range has shrunk, in effect, to one rocky little islet beside Trindade.",
+   "key_sha256": "6b23ce82e6deef49cfd24ca287224af126b46f86c4151479c54b57eeda8141e0",
+   "note": "The line matches the grounds: \"possibly numbering less […]\" and \"effectively restricting its […]. The hedges \"possibly\" and \"in effect\" are kept, and \"its\" refers to the South Atlantic group.",
+   "rests_on": [
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "703",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s: Christmas Island, a breeding place. An 1848 book names only seas, along the tropical shores of Australia, and no land is filled for them. The oceans in the first line below cannot be filled, and neither can the Pacific island groups or the islet beside Trindade. Brazil stays plain: the bird is found off its coast, not on its land.",
+   "key_sha256": "6f392891b28b6513bfeead9aec1b3003f9e6d1b225a0584816e26895a02a656e",
+   "note": "Christmas Island as a breeding place matches \"breeding on remote […]\", and the book's words are indeed not drawn (T7). But the grounds do not show the book's year (1848), and the book also names \"the tropical parts of the Australian continent\", not only seas. Saying the Pacific island groups and the Trindade islet \"cannot be filled\" claims more than T10/T11, which let a small part be left unfilled; \"not on its land\" for Brazil sits uneasily beside the islet off Trindade.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "704",
+   "verdict": "true",
+   "line": "Only Christmas Island is filled, as a breeding place, for a sentence of Wikipedia’s. The 1848 book places the bird over the seas along the tropical shores of Australia, not on the land, and nothing is filled from it. The oceans, the Pacific island groups and the islet beside Trindade, which the lines below name, are not drawn. Brazil is left plain: the first line names only the sea off its coast.",
+   "key_sha256": "22ceec10b99964a53fccd09fd5cf2dc7422c1f817de72e10c00805f2b8c47a95",
+   "note": "The note matches its grounds. The map fills only Christmas Island under Breeds, from \"breeding on remote […]\", and T12 confirms Cocos (Keeling) Islands is not filled with it. Gould 1848 has the bird \"dispersed over the seas washing the shores of the tropical parts of the Australian continent\", and the map lists those words as not drawn. The oceans, the Phoenix and Line Islands and the islet off Trindade are indeed not drawn, which T1 and T11 allow when the line says so. \"Off the Atlantic […]\" names only the sea, so Brazil left plain is stated rightly.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "705",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "578389bea17ce32ffb51388bb0ff63690b12d6c2bd6a8326732bd95beb35a6bb",
+   "note": "The grounds say \"One egg is […] carries a clutch of 1 egg. The sentence gives no hedge and no span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fregata ariel",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "711",
+   "verdict": "true",
+   "line": "Only Christmas Island is filled, as a breeding place, for a sentence of Wikipedia’s. The 1848 book places the bird over the seas along the tropical shores of Australia, not on the land, and nothing is filled from it. Australia is left plain, though one row below names islands off its north coast: the sentence gives the bird only those islands, a small part that the map cannot draw by itself. The oceans, the Pacific island groups and the islet beside Trindade, which the lines below name, are not drawn. Brazil is left plain: the first line names only the sea off its coast.",
+   "key_sha256": "4d1484df471f44f040dae13eeaefc885297ec352529839e66c875d42c8706f40",
+   "note": "The map shows 'Breeds: Christmas Island' only, which matches 'breeding on remote […]'. Gould's 1848 words, 'dispersed over the seas washing the shores of the tropical parts of the Australian continent', place the bird at sea, and the map leaves them not drawn. Leaving Australia plain for 'islands off the […]' and Brazil plain for 'off the Atlantic […]' and the Trindade islet is allowed by T10 and T11, since the line says which parts were left out.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "habitat1",
+    "habitat1",
+    "wp:Status/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s12"
+   ]
+  }
+ ]
+}

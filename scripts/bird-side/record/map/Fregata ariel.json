@@ -1,0 +1,29 @@
+{
+ "bird": "Fregata ariel",
+ "fills": [
+  {
+   "area": "su-CXR",
+   "kind": "breeds",
+   "words": "Christmas Island",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the seas washing the shores",
+   "why": "the open sea, not a land: the map fills land only",
+   "fact": "nd1"
+  },
+  {
+   "words": "the tropical parts of the Australian continent",
+   "why": "the book puts the bird over the seas along these shores, not on the land itself; the land is left plain",
+   "fact": "nd3"
+  },
+  {
+   "words": "Torres’ Straits",
+   "why": "a strait, a water between two lands; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

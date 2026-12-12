@@ -1,0 +1,78 @@
+{
+ "bird": "Acrocephalus palustris",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "first noticed in England as a spring-visitor",
+   "fact": "map1",
+   "why": "“several nests have since been found”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "the breeding-range of the Marsh-Warbler; while eastward it extends across Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "the bird wintering in many parts of Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "GEO",
+   "kind": "lives",
+   "words": "Georgia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Denmark, and Revel in Esthonia",
+   "why": "the book gives the two as limits: they “appear to be the northern limits” of where it breeds",
+   "fact": "nd1"
+  },
+  {
+   "words": "to South-western Siberia, Turkestan and Persia",
+   "why": "ends of the range (“eastward it extends … to”): the book says how far east it goes",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far south as Natal",
+   "why": "a limit (“as far south as”): the book says how far south in Africa it winters",
+   "fact": "nd3"
+  },
+  {
+   "words": "South of the Baltic it is generally distributed in suitable localities throughout Europe, except in the extreme west",
+   "why": "Europe with two parts taken out, each told by a direction (south of a sea, not the extreme west); the book names no single land of it here",
+   "fact": "nd4"
+  },
+  {
+   "words": "undoubtedly breeds in Picardy, and as far west as Normandy",
+   "why": "the book names the two to say how far west it breeds (“as far west as”), and names no country with them",
+   "fact": "nd5"
+  },
+  {
+   "words": "the Spanish Peninsula",
+   "why": "the book says that no specimens have yet come from there",
+   "fact": "nd6"
+  }
+ ]
+}

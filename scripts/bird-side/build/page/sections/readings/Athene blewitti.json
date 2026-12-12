@@ -1,0 +1,1011 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Athene blewitti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Nobody saw this small owl after 1884, and for many years people thought it had died out. In 1997 it was found again.",
+   "key_sha256": "a5201d31cc4c114116108768c5e1eb582302c7746976890293c17081e365b270",
+   "note": "'Not sighted after 1884', 'considered extinct for […]' and 'rediscovered' in 1997 are carried. The word 'small' is not in these grounds.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Until then, all that science had of it were seven specimens kept in museums.",
+   "key_sha256": "7157a6460596fdce45f519c71e5541a36b1308bdcedbbe15b6f9e7b129994571",
+   "note": "'Until 1997 was […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Ornithologists from America, working as a group, came upon it in November 1997 in the Satpura Range’s foothills.",
+   "key_sha256": "943d16ebf934ac6d5b1ec5ea5973e5388660b79937e398421236d9b86fb7700e",
+   "note": "'Rediscovered in November […]' matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Pamela Rasmussen is named as its rediscoverer.",
+   "key_sha256": "fc3549b8d9fe0a998e3746e99bca2b4ca6227815eacfdfb92dfe90945f71bd9d",
+   "note": "'It was rediscovered […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "How long: 23 cm",
+   "key_sha256": "5270d3ea5b2511864aa730b8c8e360dd72527de21fbbfb0a5178b6438c5b2e83",
+   "note": "The sentence gives 'small (23 cm)' without saying what the 23 cm measures. The name 'How long' claims it is a length, which the sentence does not state.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A small, stocky owl with a rather big skull and beak.",
+   "key_sha256": "4cfd36573cc474813401c21a5f7b69246af3bcc11b834070ac8bee75bc464b9a",
+   "note": "'Small (23 cm […]' and 'relatively large skull […]' match.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its eyes are yellow in a pale face; the upper side is dark grey-brown.",
+   "key_sha256": "609f295636b4a00fd6b8e96d839f0110943ddcc12f8dcccb17cf39cc0f1c9599",
+   "note": "'Facial disc is […]' and 'upperparts are dark […]' match.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "look2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wings and tail carry heavy bands and have white rear edges. A flying bird shows a dark patch on the underside of the wing.",
+   "key_sha256": "57d585fc48b2f091aebe8e16a9a67cf60e8c0af278aea8534a07dfbc9531cdf6",
+   "note": "'Heavily banded wings […]' and 'dark carpal patch […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "On crown and back it has fewer spots than the Spotted Owlet, and fainter ones.",
+   "key_sha256": "b6aa06b3706da4c24bf777698b15e94d3c6ae3dc0beb6188d351b3fe55b18b86",
+   "note": "'Unlike the spotted […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its home is deciduous forest, in some places dense and in others open.",
+   "key_sha256": "31ae37dfa54e90847bb4fcd4790af09d6d2ec9f9596b76e3ab2ddf655ca09edd",
+   "note": "'Harbour dense to […]' carries the line in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Four kinds of tree are named for these forests, among them Tectona grandis and Boswellia serrata.",
+   "key_sha256": "e027cdd07f70d63ae05065edd526e71d226650011c714e0f92624bb753867eed",
+   "note": "The ground names four trees: Tectona grandis, Lagerstroemia […]. The line names two of them as 'among them'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "For hunting, it was reported to prefer forest that people have disturbed, where there are more clearings.",
+   "key_sha256": "9f33424d6bde9ca9d7172bdf3788b9a8feb57d137bbd835e4707358a19ced5f5",
+   "note": "'It was reported […] ... were preferred for foraging.' The line keeps the 'reported' hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In Toranmal Reserve Forest it used places where the canopy is open and the undergrowth thick.",
+   "key_sha256": "d35dc9d09693b3671b1c3c0d74b5ff178f02d5d2b0809c184668bf1b6904fb0c",
+   "note": "'In Toranmal Reserve […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "prey-lizards",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Lizards and skinks: nearly 60%",
+   "key_sha256": "aa860d687dbfbec720a94ebcebf1e24027bc170623fb606786229d51c04e75ee",
+   "note": "'Lizards and skinks […].' The figure and the hedge 'nearly' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "prey-rodents",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Rodents: 15%",
+   "key_sha256": "76a67173d9bdba33830ecae098084d2cba09f01e79b1c66ad89cc23fbf113158",
+   "note": "'rodents 15%' of its prey.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "prey-birds",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Birds: 2%",
+   "key_sha256": "6f4a679813bf42c5b16b12e83f62c018f0394316947b398421447b001c62574e",
+   "note": "'birds 2%' of its prey.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It usually hunts from a perch: there it keeps still until prey comes by.",
+   "key_sha256": "4c71c1956d7ca48f423252e7520f23579460a13e5388aa5bc9177bdb4da998b0",
+   "note": "'typically hunts from […]'. 'Usually' keeps the hedge of 'typically'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A study in Madhya Pradesh’s forests found a generalist hunter that eats many kinds of small mammals.",
+   "key_sha256": "cde238b7adb8cb0e22d2453581fcece3fad2fcfcac7a18f44c79b14b60368761",
+   "note": "'A study conducted […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nest-height",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Height of nest holes: 5.0–8.0 m",
+   "key_sha256": "920aff4411c6ddb221808a0d13e7846265bfe7281e3a86097363540c3b672ad1",
+   "note": "'Nest cavities were […].' The number, unit and span match, and nest holes are the cavities.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Days as a nestling: 30–32 days",
+   "key_sha256": "4eb0497e2604a0d9712ae6f1329fe69a1ae64f4bac2ab3fc1140a9f46e4440f0",
+   "note": "'The nestlings fledge […].' This is the time spent as a nestling, with the same span.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The nest is in a hole of a tree, such as Soymida febrifuga.",
+   "key_sha256": "4ef5dde84a6f121ee11ece64ab783361fa4a29905b4fc88080a185b3ad6ed107",
+   "note": "The ground says 'Nest cavities were found ... in trees like […]'. The line keeps the tree hole and the example tree and leaves out the height.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Most areas had only young trees, without holes fit for a nest.",
+   "key_sha256": "90a903377dd6314751821d236f8e4e0a10070e03aa555bf0b20fd7d1021a557b",
+   "note": "The ground says 'In most areas […]'. The line puts this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Hunting is the male’s job at nesting time. He feeds his mate at the nest, and she feeds the young.",
+   "key_sha256": "efd764df7c60471fb0e5a56552aa7b04589ae86ff9983ec3c1f0dcb7d4dde0cc",
+   "note": "The ground says 'the male hunts […]'. The line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "January and February are the months when courting peaks.",
+   "key_sha256": "7607a8b8a3444527fabc3df0216459607c65d8c07dbecd87c7451bf74a649a63",
+   "note": "The ground says 'The peak courtship […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It seems to be very much a bird of the day, and often hunts in daylight. After ten in the morning it is not very active.",
+   "key_sha256": "dcef731e3a9b824027d1219541efa6520182ef5d58f9c8634dc80d8dc6582b3e",
+   "note": "The ground says 'appears to be […]'. The hedges 'appears' and 'often' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A perched bird flicks its tail quickly from one side to the other. During a chase after prey the flicking grows more excited.",
+   "key_sha256": "bc0c220f9d737d86863842ad29b865c3c0f052b1c3c4d9a5b5525d070cb2e875",
+   "note": "The ground says 'When perched, it […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its song is short and mellow, which sets it apart from most owls. Among its several calls is a short hiss.",
+   "key_sha256": "efdc97341f272cfd724ba72727732c8cf50f357840bc15b029c0423b992a7873",
+   "note": "The grounds say 'short and mellow […]' and 'several different calls […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In the courting months it answers readily when a mix of its song and territory calls is played to it.",
+   "key_sha256": "15c131109576c96cbf154edefb54e541802ca2947bf239653feb44d21c5d35c8",
+   "note": "The ground says that in the peak courtship season of January and February 'they are very […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Males have been seen eating their own young.",
+   "key_sha256": "978e7ba257fc015e7772bef61cbac62b2b21180ce14fbbabd01d5b934f63df29",
+   "note": "The ground says 'Filial cannibalism by […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "false",
+   "line": "The five states are filled whole, though the owl is placed at far fewer spots: a few inside Maharashtra’s Melghat Tiger Reserve, and Gujarat’s Purna Wildlife Sanctuary.",
+   "key_sha256": "caefe751fbe2e743fe19edf9ae0d7de97de4b817e79be5205d1d23f0bab77f1d",
+   "note": "The sentence names the five states themselves: 'was observed in […]'. The line wrongly says the source places the owl only at far fewer spots, Melghat and Purna, and gives no spots at all for Odisha, Chhattisgarh or Madhya Pradesh; under T5 these named lands are rightly filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Central India’s forests are its only home in the world.",
+   "key_sha256": "d29d78ff44de161e0e9d1b3903b7f3f9d4ef0d77bebd3585c4b85ba5bc680039",
+   "note": "\"endemic to the […]\" carries \"only home in the world\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It has been seen in five Indian states: Gujarat, Maharashtra, Madhya Pradesh, Chhattisgarh and Odisha.",
+   "key_sha256": "1c5f0bb5d0b1a94fc4fecbdbaccb0e37d4cdbada924dd9c1783715ffa009f14e",
+   "note": "\"observed in Odisha […]\" names the same five states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Outside protected areas, a 2011 survey met it at two places in Madhya Pradesh and Maharashtra.",
+   "key_sha256": "e9a284a699a99832d398c859bd4d5b4d74c729e7365e4a650a023cd157805fb8",
+   "note": "\"A survey in […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Purna Wildlife Sanctuary in Gujarat is one of its places, and Maharashtra’s Melghat Tiger Reserve has a few.",
+   "key_sha256": "cd50e06d69eac05730c8f37261b56f5e3d0a74b093143a35e859e6a066a4f4be",
+   "note": "Purna is carried by \"occurs in Purna […]\". But \"Melghat Tiger Reserve has a few\" can be read as a few birds, while the grounds say only that it \"was observed ... at a few locations\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The Thane district’s Tansa Wildlife Sanctuary had a sighting of one bird in 2014.",
+   "key_sha256": "aa9a08f37e95600a460dda10b1b0cbad97ccf3f8428aa11ecb650d51ed5ecdc1",
+   "note": "\"An individual was […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "it has stood on the Red List as Endangered from 2018 on.",
+   "key_sha256": "f5d4b90b82a6f8c181856acad2434f00485380237c634668b12131a3c7f1d5bd",
+   "note": "\"listed as Endangered […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mature birds, estimated: about 250 birds",
+   "key_sha256": "a15ef31677063adf8f032aa473b236d4efe0cec479c8857e1a07c249d9a48f8b",
+   "note": "\"a population estimate […]\": the number, the hedge and the name (mature birds) all match.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "con2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Wikipedia’s opening sets the number of mature birds below 1,000.",
+   "key_sha256": "37f3c0ed0f6be64c3792b9fd8c21f0359c999d08d8fb04440d307837a9d17c7b",
+   "note": "\"estimated at fewer […]\" carries the figure. The grounds do not show that this sentence stands in the article's opening, and the line drops \"estimated\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its greatest threat is the loss of forest.",
+   "key_sha256": "72fe207d527217819ddb560867b19efc661624260148be6168d0b9a4b96a5251",
+   "note": "\"threatened foremost by deforestation\" carries \"greatest threat is the loss of forest\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Forest is lost or damaged by illegal logging, by people moving in, by forest fires and by the building of dams for irrigation.",
+   "key_sha256": "42c9b6e46786cfe05953e6e0b2508af6194250f929e258ef8a33aabf4c6645c7",
+   "note": "\"loss and degradation […]\" matches the line in plainer words.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Searchers looked for the lost owl in the wrong place: the label on the last specimen named a false locality.",
+   "key_sha256": "dd0555f8f5f4367e9e82dd1149dc77777e0e716ed5da4b46be5d26cf20115ceb",
+   "note": "The grounds say searches in the locality on the last specimen's label failed and that the label bore false locality information. 'Looked in the wrong place' is a plain rewording of that.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Richard Meinertzhagen had stolen that specimen out of the British Museum and handed it in again under a false label.",
+   "key_sha256": "64ff30c3b6a9476405b9728d714163d5343b15c3366c5afc13305cc14c0c6287",
+   "note": "The grounds say the specimen was 'stolen from the […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "When a winter morning is cold, it suns itself at the top of a tall tree.",
+   "key_sha256": "69dc6b1e3c209867beccad9a9df441c6743367e80d0d3bd7761dcc23c7072bb9",
+   "note": "The grounds say 'On cold winter […].' The singular 'a tall tree' adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its first scientific name was Heteroglaux blewitti. Allan Octavian Hume proposed it in 1873.",
+   "key_sha256": "dae96f639084336e4e2cb86b55d27333fc800f27fe4818d60749b39b65ee3a6e",
+   "note": "The grounds say Heteroglaux blewitti was the name proposed by Hume in 1873 when he described the bird, so it is the original name.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "He described it from a female. Francis Robert Blewitt, who worked with him, had shot her in 1872 near Basna.",
+   "key_sha256": "4f27a2937fadf98119e9303423a494193ce5419353f644d8b1ff582134cdfcfa",
+   "note": "The grounds say Hume 'described a female […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Hume gave it a genus of its own, Heteroglaux: he noted a smaller head than other Athene owls have, and a stronger notch in the lower half of the bill.",
+   "key_sha256": "d0db33343f537ba1ea80bfefde4d1120215e69a78991f913eb1d9eb4205ab71c",
+   "note": "The grounds say the head is […], the lower mandible is more strongly notched, and Hume 'therefore placed it […]'. 'Lower half of the bill' is a plain wording of 'lower mandible'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A study published in 2018 indicates that it belongs to the Athene group after all.",
+   "key_sha256": "b74ba6230f872489f952e9de4070f75cc09b64457ce710df402e31679ea50366",
+   "note": "The grounds say a 'phylogenetic study […][s] that it is […]'. The line keeps the hedge 'indicates'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its family is Strigidae, the typical owls.",
+   "key_sha256": "43207df7098b5b68bbeae7ebcf3ab2d87fbd22353163aef51a4ea82391bf7ceb",
+   "note": "The grounds say 'a member of […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Forest owlet”, the revision of 1 December 2026: no sentence gives one. Wikidata, item Q62566317: no mass.",
+   "key_sha256": "eef3ebabf2a8840a3a1e66038149a87080c72c21b6833b5b374a79c1a58ccf30",
+   "note": "No sentence, caption or box row of the article gives a weight; the only size given is length (23 cm). The Wikidata statements include no P2067 mass."
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Forest owlet”, the revision of 1 December 2026: no sentence gives one. Wikidata, item Q62566317: no wingspan.",
+   "key_sha256": "74e545a773f3dd97d3d93859c6cecc84ebe2e786dd1167dd88f2e9bdcf012050",
+   "note": "No sentence, caption or box row of the article gives a wingspan. The Wikidata statements include no P2050 wingspan."
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a number of eggs in a clutch. Read for it: Wikipedia, “Forest owlet”, the revision of 1 December 2026: no sentence speaks of the eggs. Wikidata, item Q62566317: no clutch size.",
+   "key_sha256": "b14e625d26df4ce7a303226f98fabcbb3649afeb2753197d71976506d90be0b2",
+   "note": "No sentence, list, caption or box row of the article speaks of eggs or a clutch; it mentions only nest cavities and nestlings fledging after 30–32 days. The Wikidata statements read have no P7725 (litter size)."
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Each bar is a share of its prey. What is left over is invertebrates and frogs.",
+   "key_sha256": "7137e6dea96984f0466cc79a8770f22c54e24624271f4d62e84bf9923bf787cf",
+   "note": "The bars are shares of prey: \"Lizards and skinks […]%\". The sentence also says \"the remainder invertebrates […]\", which carries the line's leftover.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”. Lizards and skinks, the main prey, have no picture here.",
+   "key_sha256": "be5a3f02d7340c66df67ffcbb064e7dc222ad01d88192c2adaf87e27c161b60f",
+   "note": "The rat picture is held as a stand-in for \"rodents\". Lizards and skinks are \"nearly 60%\" of the prey, so they are the main prey, and no picture of them stands on the page.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names five states of India where the owl was observed. India is coloured in these five states only. The reserves and sanctuaries named in the lines below are not drawn.",
+   "key_sha256": "38a51d230899da8021f99413d4604d4e45e04ed2c0a94405b19fd2b255507dc9",
+   "note": "\"The forest owlet […]\" names five states. The map lists exactly these five under Lives and draws no reserve or sanctuary, so the line says nothing of the map that is not so (T1, T5).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The estimate belongs to the assessment of 2018.",
+   "key_sha256": "7d0be56c9f03e7a8d11571330655b88795fd3d5c71213c21d5ed387d05dcebfd",
+   "note": "\"In 2018, it […]\" ties the estimate to the 2018 assessment.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Gujarat” is filled and listed under “Lives”, for these words of Wikipedia’s: “Gujarat”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c8123a46e370b263bd1f4f8c88578f73c0bf3dd6ec7a54424b42a95b1c6526a1",
+   "note": "\"observed in ... Gujarat\" names the whole land as a place of the bird, without a hedge, and T5 says to fill a land named whole. \"In Gujarat, the […]\" agrees.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Maharashtra” is filled and listed under “Lives”, for these words of Wikipedia’s: “Maharashtra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e97e8a4028b01955bf7eb8b4ed554a0ad18e6247f72990310347ea86b5ecb5f6",
+   "note": "\"observed in ... Maharashtra\" names the land, and by T5 it is filled whole. The added \"a few locations […]\" does not narrow the plain naming of the state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Madhya Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Madhya Pradesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1114c2af455219337e150444493e11795871a41ac457def598d3c3058dbebe3c",
+   "note": "\"observed in ... Madhya Pradesh\" names the land without a hedge, so a fill under Lives is right by T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Chhattisgarh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chhattisgarh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aea6ddb1d15e131dee9131d49492d76ce94fde8fa5bd6f231321f01fd83ddc3c",
+   "note": "\"observed in ... Chhattisgarh\" names the land without a hedge, so a fill under Lives is right by T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Odisha” is filled and listed under “Lives”, for these words of Wikipedia’s: “Odisha”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a23cf53feeac7fef855b3c9b4b453d7a9e558bdfa00cd519408486643ca7a8cb",
+   "note": "\"observed in Odisha\" names the land plainly in this sentence. The hedged \"south-east Madhya […]\" stands in a different sentence and does not bear on this place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Lost, and found again",
+   "key_sha256": "0cf11f25ad40ed286d80669829124590c7327957d7cc48948641b236c96f9aa3",
+   "note": "The grounds say it was 'not […]', and was 'rediscovered' in 1997. 'Lost, and found again' claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Its length",
+   "key_sha256": "2ecd8a9ed4e582324528cb3b0f466e68cf80c5748a9f35692666b15057608244",
+   "note": "The sentence says only 'small (23 cm […]' and never names 23 cm as the length. The row name 'Its length' says more than the grounds state.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "65f54996395e579d06482b352e713183d67ff4fadc9607d13eea2969c88b4734",
+   "note": "Everything under the title is size (23 cm, small, stocky) or appearance (skull, beak, eyes, upperparts, banding, spots). 'Size and look' fits what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "What it hunts",
+   "key_sha256": "1fd6724e337f0fffd5f300f89d57572a34662c6b6a1b79ce511d2ac419ee887f",
+   "note": "Under the title stand the prey shares ('Lizards and skinks ... nearly 60% of […]%'), the generalist diet and how it hunts from perches. 'What it hunts' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label only introduces that printed value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Nobody saw this owl after 1884, and for many years people thought it had died out. In 1997 it was found again.",
+   "key_sha256": "4c9208fd9d9098db755724f23e9c602f97c5c811da1ce8f377c1f80dacf70328",
+   "note": "The line rests on \"not sighted after 1884\", \"considered extinct for […]\" and \"In 1997, it […]\". It adds nothing to these words.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "len",
+   "kind": "fig",
+   "round": "702",
+   "verdict": "true",
+   "line": "How small: 23 cm",
+   "key_sha256": "bfaffb9534a110827939e19dd3582cc922a8c022e4bd3832be2bbaab4fac345e",
+   "note": "The sentence says \"small (23 cm)\": the same number and unit with no hedge. \"How small\" matches the sentence's \"small\", which is all it says the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole: the sentence names every one of them as a land where the owl was observed.",
+   "key_sha256": "bb674a03f9d658ae532b46a2da3c43844b3783f7b841cd4ce5dc9bbff6d1295c",
+   "note": "\"was observed in […]\" names all five states as whole lands. Filling them whole agrees with the rulings T4 and T5 (\"where it names only the land, fill the whole land\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Purna Wildlife Sanctuary in Gujarat is one of its places. Inside Maharashtra’s Melghat Tiger Reserve it was observed at a few spots.",
+   "key_sha256": "08d6f6c5fb7d907e519d04c4be2cc13a264381b8bfcf1b2074c0e30ebcd973c1",
+   "note": "\"In Gujarat, the […]\" carry both sentences of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "con2",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "The number of mature birds has also been estimated at under 1,000.",
+   "key_sha256": "8af0ba2b2324c5aceeb36dac145c7e7045ac63f7da3e3505f4b14d9575112504",
+   "note": "The source says \"the population is […]\". The line keeps the hedge \"estimated\" and the figure.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names five states of India where the owl was observed. India is coloured in these five states only. The reserves and sanctuaries named in the lines below are not drawn.",
+   "key_sha256": "ce22bd9eae1cb2aefd52d33c879a15471d1e4a6444abecbba5a2cb36c5821f91",
+   "note": "The map's rule gives \"Lives: Gujarat, Maharashtra, Madhya Pradesh, Chhattisgarh, Odisha\", each from the \"was observed in …\" sentence, and the picture shows India. Purna and Melghat are not places of the map, so the note's \"not drawn\" holds as a statement about the map.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "Lost, and found again",
+   "key_sha256": "df0d3b5bc0d9b3bae2f4055ca92ddaad35b81852362c78e9e84e99f8600b4ded",
+   "note": "The grounds under the title say \"not sighted after 1884\", \"considered extinct for […]\" and \"rediscovered\" in 1997. \"Lost, and found again\" claims no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "Its size",
+   "key_sha256": "f064a1eda73c873f5e4b27e90bd724c62b09586dea7dacb2c491efb861019e01",
+   "note": "The row name \"Its size\" stands over \"23 cm\", which the sentence gives as the bird's size: \"small (23 cm)\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene blewitti",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "721",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”. Lizards and skinks, the main prey, have no picture here.",
+   "key_sha256": "58257c7e95b879961ef9e7e82cff82e0efe86ee96f8744fbe7a03b098a49f7e1",
+   "note": "The rodents picture (delapouite/rat) is a stand-in that reads as a mouse or rat. The sentence's \"Lizards and skinks […]\" carries \"the main prey\", and the page's pictures are only those for rodents and frogs.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  }
+ ]
+}

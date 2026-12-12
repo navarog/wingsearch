@@ -1,0 +1,522 @@
+{
+ "bird": "Megapodius reinwardt",
+ "slug": "orange-footed-scrubfowl",
+ "name": "Orange-Footed Scrubfowl",
+ "sources": {
+  "wikipedia": "Orange-footed_scrubfowl",
+  "wikidata": "Q1047217"
+ },
+ "why": [
+  "The lead is the mound: the article’s part on breeding tells of a nest heap that rotting plant matter warms, and gives the greatest height and width of such a heap. The page has no picture (the packet names no figure of the book), so it opens with that lead and a ruler of the two sizes.",
+  "The article is short, twelve sentences, and the page is thin with it: Behaviour is no part of its own (the one thing told of it, that the bird lives on the ground, stands under Size and look), the weights are Wikidata’s, and the count of eggs is a note of something not found. The 1865 book speaks of the Australian form alone, which it names Megapodius tumulus; each line that rests on it says so, and the map’s one fill, the mainland of Australia, is the book’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mound builder",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its nest is a great mound. Plant matter rots inside it, and the heat of the rotting incubates the eggs.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high a mound may get",
+        "stat": {
+         "id": "mound-h",
+         "fig": "4.5",
+         "unit": "m",
+         "as": "4.5 m",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "How wide it may get",
+        "other": true,
+        "stat": {
+         "id": "mound-w",
+         "fig": "9",
+         "unit": "m",
+         "as": "9 m",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Both are sizes that a mound may reach."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a megapode, a small one of the family Megapodiidae. Other megapodes nest in mounds as well.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1865 book tells of the Australian form of this bird. It promises that its habits “will be read with even greater interest” than those of Talegallus and Leipoa, novel and extraordinary as those may have seemed.",
+      "on": [
+       "notes1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "with": [
+    "behaviour"
+   ],
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A grown male weighs",
+       "stat": {
+        "id": "w-m",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "A grown female weighs",
+       "stat": {
+        "id": "w-f",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "w-f",
+        "label": "A grown female"
+       },
+       {
+        "label": "Weight at birth",
+        "other": true,
+        "stat": {
+         "id": "hatch",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s figures."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It lives on the ground and is as big as a farmyard chicken. It is dark in colour; its strong legs are orange, and a pointed crest stands at the back of its head.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1865 book describes the Australian form: head and crest a very deep cinnamon-brown, back and wings cinnamon-brown, the back of the neck and all the underside very dark grey, legs and feet bright orange.",
+      "on": [
+       "size17",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "By that book, the Australian form is about as big as a hen pheasant.",
+      "on": [
+       "hen1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Forest and scrub of several kinds are home to it.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the suburbs of Darwin it is plentiful in people’s gardens.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruit”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats seeds, fruit that has fallen to the ground, and invertebrates of the land, which are animals without a backbone.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest mound is made of sand, fallen leaves and other loose litter.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Building the mounds and keeping them up goes on all through the year.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the whole of the Cobourg Peninsula",
+       "to": "the Australian continent"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "New Guinea and the adjacent islands",
+       "to": "New Guinea and the adjacent islands"
+      },
+      "why": "the book names them as the nursery of the whole tribe of birds, not as a place of this bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "many of the islands lying off the east coast",
+       "to": "many of the islands lying off the east coast"
+      },
+      "why": "a guess of the book’s about what later research would find (“probably”), and islands told only by the coast they lie off: no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book knew the bird only from the Cobourg Peninsula on its north coast. New Guinea and the islands off the east coast, which the book also names, are not drawn; “About this map” says why.",
+    "on": [
+     "range2",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865 that speaks of the Australian form alone. The mainland of Australia is filled whole, though the book names only the Cobourg Peninsula on the north coast, and the first line below only Australia’s north. Not drawn: the Lesser Sunda Islands and New Guinea, of which the first line below names only parts (many islands of the one, the south of the other); and Indonesia, which “Its names” mentions only for a word used on Flores (a name is not a place).",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "nam2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the north of Australia, the south of New Guinea and many of the Lesser Sunda Islands.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "All over its range it has also spread to many small islands.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1865 book knew the Australian form from the Cobourg Peninsula, on Australia’s north coast: it was rather numerous all over the peninsula.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The book expected that later research would give it a much wider range, probably on many of the islands off the east coast.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "All in all, its numbers seem to be holding steady.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the gardens of Darwin’s suburbs, people have names of their own for it: bush chook, bush chicken and bush turkey. The one heard most is bush boiby.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book was not surprised that a species of Megapodius had been found in Australia: New Guinea and the islands near it, the book says, are “the great nursery” of this tribe of birds.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are orange-footed megapode and, for short, scrubfowl.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Kurrukurldanj is its name among the Kunwinjku, a people of the west of Arnhem Land in the north of Australia.",
+      "on": [
+       "wp:In_Aboriginal_language_and_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Wodon is what people on Flores, in Indonesia, call it.",
+      "on": [
+       "wp:In_Aboriginal_language_and_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book gives the Australian form a scientific name of its own, Megapodius tumulus, and calls it the Australian Megapode.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "It notes two more names of its day: Oooregoorgā, used by Aborigines of the Cobourg Peninsula, and Jungle-fowl, used by the colonists of Port Essington.",
+      "on": [
+       "native1",
+       "name8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its subspecies are not sorted alike by everyone. Some may be treated as species of their own, the Tanimbar scrubfowl among them.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Others may be put under a different species; one of them is sometimes counted with the dusky megapode.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article’s sentence counts five subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the article’s own box lists six names of subspecies; the page gives no count, and the doubts say so"
+  },
+  {
+   "say": "An 1865 book adds, of the Australian form: tail blackish brown, tail-coverts dark chestnut-brown, bill reddish brown with yellow edges, eyes generally dark brown.",
+   "on": [
+    "size17"
+   ],
+   "why": "finer than a child needs; the line on its colours keeps the main ones"
+  },
+  {
+   "say": "The subspecies that is sometimes counted with the dusky megapode is M. r. buruensis.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a scientific name that tells a child little; the small line says it without the name"
+  },
+  {
+   "say": "The 1865 book took its account of the habits from the notes of a man it calls Gilbert.",
+   "on": [
+    "notes1"
+   ],
+   "why": "the passages in hand do not say who Gilbert was, and the account itself is not among them"
+  },
+  {
+   "say": "The Tanimbar scrubfowl has the scientific name Megapodius tenimberensis.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the name of another bird; Its names has four tiles already"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs are in a clutch.",
+   "looked": "Wikipedia, “Orange-footed scrubfowl”, the revision of 23 November 2026: no sentence gives a number of eggs, and neither does its box, a list or a caption. Wikidata, item Q1047217, revision 2533950716: one “litter size”, 5.5, which is no whole number, so this page does not show it. Gould, 1865, vol. 2, pp. 167–177: the passages in hand give no number of eggs."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Orange-footed scrubfowl”, the revision of 23 November 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q1047217, revision 2533950716: no wingspan. Gould, 1865, vol. 2, pp. 167–177: the passages in hand give no spread of the wings."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “Orange-footed scrubfowl”, the revision of 23 November 2026: no sentence names a threat; one says that its numbers seem steady, which this page tells. Wikidata, item Q1047217, revision 2533950716: the status alone. Gould, 1865, vol. 2, pp. 167–177: the passages in hand name none."
+  }
+ ],
+ "doubts": [
+  "The book: Gould’s account of 1865 is of the Australian form, which it names Megapodius tumulus and treats as a species of its own. Every line that rests on it says that it speaks of the Australian form; what it tells of colour, size and range is not said of the birds of the islands.",
+  "That the book’s bird is a form of the card’s species rests on the packet’s mark on each passage. The article’s box lists a subspecies tumulus with Gould’s name beside it, but no sentence says so, and the page cites sentences alone.",
+  "The count of subspecies: one sentence of the article says five, and the article’s own box lists six names. The page gives no count; it tells only that some may be treated as species and others put under another species.",
+  "The size: the article likens the bird to a domestic chicken, the book likens the Australian form to a hen pheasant; both are shown. No source in hand gives a length or a wingspan in figures. The card prints a wingspan of 43 cm, which a page does not show.",
+  "The weights are Wikidata’s three, from a paper on the body sizes of birds: 1.098 kg for a grown male, 888 g for a grown female, and 129 g marked “birth weight”, which for a bird can only be the weight at hatching; the page keeps Wikidata’s word. The article gives no weight.",
+  "The clutch: Wikidata’s “litter size” is 5.5, no whole number, and is not shown; no other source in hand gives a number of eggs. A note in the sources says so.",
+  "Wikidata’s statement that the bird is endemic to Australia names no source and is at odds with the article, which has the bird on the Lesser Sunda Islands and on New Guinea too. It is not shown.",
+  "The mound’s two sizes are the greatest the sentence gives: it says a mound may reach them. The names of the two rows of the ruler carry that “may”, and so does the line under the ruler.",
+  "The map has one fill: the mainland of Australia (the area “Australia (main part)”), for the book’s words on the Cobourg Peninsula on the north coast of the continent. It is filled whole though both sources name only the north: a land of which a source names only a part that the map’s set does not have is filled whole, and the line under the map says so. An open case: the book’s peninsula is small beside the land, and such a land could as well be left plain; the fill is kept because the article too gives the bird the north of Australia, which is no small part and no area of the set either. The mainland was taken, not the whole land with Tasmania, because the book’s word is “continent”.",
+  "Not filled, and an open case: the Lesser Sunda Islands. The map’s set has no area of that name; it has the provinces Nusa Tenggara Barat and Nusa Tenggara Timur, Bali and East Timor, which make up most of the chain, and the sentence says only that the bird is on many of its islands. Drawn as the guide says (a name that no area has is not filled).",
+  "Not filled: New Guinea (the sentence’s words are “southern New Guinea”; an island that two lands share; the set has Papua New Guinea and two provinces of Indonesia, and the sentence names only the island’s south); Indonesia (the sentence’s words are “Flores in Indonesia”; named only in the sentence on a word used on Flores: a name the bird has somewhere, not a place); the islands off Australia’s east coast (the book’s guess).",
+  "The article’s sentence on Darwin ends without a full stop, and its last pet name is written “bush boiby”; the page keeps the word as written. The sentence on the Kunwinjku name writes the bird’s name with “food” for “footed”; the page reads it as this bird.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The food pictures: grain under “seeds” is a pair already read; the cherry under “fruit” is a pair that a reader of pictures, shown the picture before the word, held for this page alone (“fits”). The build has no picture for invertebrates; they are said in the line.",
+  "Behaviour is no part of its own: the article has no sentence on it beyond what Size and look, Habitat and Nesting tell. The one plain fact of behaviour, that the bird lives on the ground, stands in the first line of Size and look; that part names Behaviour as told with it, so the page shows no line saying that nothing was found for Behaviour."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

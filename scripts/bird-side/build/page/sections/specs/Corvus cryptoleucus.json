@@ -1,0 +1,508 @@
+{
+ "bird": "Corvus cryptoleucus",
+ "slug": "chihuahuan-raven",
+ "name": "Chihuahuan Raven",
+ "sources": {
+  "wikipedia": "Chihuahuan_raven",
+  "wikidata": "Q997604"
+ },
+ "why": [
+  "The article tells one thing that is this raven’s own and that a child can picture: whitish feathers low on the neck, which show in a strong wind and at no other time. So the lead is the hidden white, with the African raven it resembles for it and the two countries it is at home in.",
+  "The bird has no book and no picture: the page rests on a short article of twenty sentences, the item’s status, the card’s nest and two lines of AnAge’s row (the adult weight, the longest life on record). The one figure the page shows is the clutch, which also stands on a ruler; the article’s length is left out, since a second reader could not tell from its sentence whether it is this raven’s or a crow’s. The article has no word on threats or numbers, so Conservation is titled for people too: grain from fields and a nest in an old building; and for age, since AnAge’s longest life on record stands there. Habitat stands on the one thing the article says of the bird’s country, that it is drier, which it says in its sentence on the eggs. The voice is one line: the sound that the article writes out in letters is not shown. Its names has nothing to rest on and is left out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hidden white",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This raven looks black all over. But the feathers at the base of its neck are whitish, and that shows only when a strong wind ruffles them.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "That makes it look like the white-necked raven, a bird of east Africa.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a native of Mexico and of the United States, and belongs to the family Corvidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "Its shape is a common raven’s, with a heavy bill. In size it is about level with a carrion crow, or a little bigger than an American crow.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "It counts among the smaller ravens. The world’s biggest are the common raven and the thick-billed raven.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In good light its black feathers have a rich gloss of purple-blue.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its bill, its legs and its feet are black as well.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It looks like the Australian raven, but the irises of its eyes are dark brown and the bases of its feathers are whiter.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The surroundings these ravens live in are on the dry side.",
+      "on": [
+       "wp:Nesting/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a snake for “reptiles”; the reptiles it eats are small ones."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats cereal grain, small reptiles, and insects along with many other invertebrates.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also takes eggs and nestlings, the fruits of cactuses, and carrion (dead animals).",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–7",
+        "unit": "eggs",
+        "as": "usually 5–7 eggs",
+        "on": [
+         "wp:Nesting/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "A usual clutch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds its nest in a tree or in a large shrub.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "May is when it lays its eggs, which is rather late in the year. That way there are insects to feed the young.",
+      "on": [
+       "wp:Nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Male and female share the work: both sit on the eggs, both feed the young, and both go on guarding the area round the nest.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "par1b",
+      "say": "In rare cases they may let outsiders into their territory, to help defend it against possible predators.",
+      "on": [
+       "wp:Nesting/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its croaks are pitched slightly higher than a common raven’s, though the two birds sound alike.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "US-AZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Mexico"
+     }
+    },
+    {
+     "area": "US-CO",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colorado"
+     }
+    },
+    {
+     "area": "US-KS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Kansas"
+     }
+    },
+    {
+     "area": "US-OK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Oklahoma"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the six states is filled whole, though the sentence names only a part of it: the south-east of Arizona and of Colorado, the south of New Mexico, the west of Kansas and of Oklahoma, the south and west of Texas. Mexico is filled whole too, though the sentence says only its north.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. Of the United States, only the six states that the sentence names are filled, each of them whole, though it names just a part of each. Mexico is filled whole, though the sentence speaks of its north alone. The south-west and the Midwest of the first line below have no fill of their own: the six states stand for them. East Africa and California come up on this page with other ravens only, and are left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng2",
+     "lead2",
+     "ff3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in the south-west and the Midwest of the United States, and in the north of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "That takes in the south and west of Texas, the west of Oklahoma and of Kansas, the south-east of Arizona and of Colorado, and the south of New Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation, people and age",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Part of its food is cereal grain that people grow.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Sometimes it even nests in an old building.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Like all corvids, the birds of its family, it can copy sounds with its voice.",
+      "on": [
+       "wp:Voice/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In the wild that is rarely noted; most records are of birds in captivity.",
+      "on": [
+       "wp:Voice/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its nasal bristles reach about two-thirds of the way down the top of its bill. In no other species of Corvus do they go so far.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 2005 study of DNA found that Chihuahuan ravens sit inside the common ravens’ family tree, going by their mitochondrial DNA.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "By that DNA, common ravens of one group (the California clade) are closer to Chihuahuan ravens than to the common ravens of another group (the Holarctic clade).",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Other small ravens are the forest raven, the little raven, the fan-tailed raven and the Australian raven; the little and the fan-tailed are the smallest of all.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "a list of other birds; the page keeps the two biggest ravens for scale and leaves the rest"
+  },
+  {
+   "say": "The white-necked raven and the brown-necked raven are among the larger ravens too.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "about other birds; the white-necked raven already stands in the lead for its look"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Chihuahuan raven”, the revision of 19 August 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q997604, revision 2569599652: no wingspan."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Chihuahuan raven”, the revision of 19 August 2026: no sentence speaks of either. Wikidata, item Q997604, revision 2569599652: the status alone."
+  }
+ ],
+ "doubts": [
+  "The lead: the article does not say what the bird’s scientific name means, so the page does not either. The hidden white is taken from the one sentence on the neck feathers, which also likens the bird to an African raven for them.",
+  "The length: the article gives 44–51 cm in a bracket that stands right after the American crow’s name, in the sentence on this raven’s size. A first build showed it on a ruler as this raven’s length; a second reader in round 601 would not pass it, since the bracket can be read as the crow’s length. The figure is not shown, and the page tells the size by the two crows it is likened to. A length is no kind of note a page may carry among the things not found, so it is said here.",
+  "The card prints a wingspan of 112 cm; a page shows only the nest from the card. Neither the article nor the item gives a wingspan or a weight; the weight on the page is AnAge’s.",
+  "AnAge (Build 15, entry 00823) has five figures of this bird. Two stand on the page as AnAge’s lines: the adult weight of 534 g under Size and look, where no other source in hand gives a weight, and the longest life on record under Conservation, whose title now names age beside people. Its clutch of 5 eggs is not shown: the page has the article’s usual 5–7 as its figure. Its incubation of 21 days and its 1 clutch a year are not shown either: Nesting has its four tiles (the clutch, its ruler and two lines), and each of the two lines has its smaller line already.",
+  "Habitat: the article has no sentence on the bird’s habitat; its section on where the bird lives is one sentence of lands. The one thing it says of the country is in the sentence on the eggs, which calls the birds’ environment more arid. That is the one line of Habitat, and the small line under the nest, which carried it before, now ends with the insects for the young. The card’s habitat (grassland) is not shown: a page shows only the nest from the card.",
+  "Its names: the article gives no other name of the bird, no meaning of a name and nobody who named it; the item and the card give none either. The family Corvidae stands in the lead as what the bird is, not as a name of it.",
+  "The voice: the sentence leaves open whether the higher pitch is said of the croaks alone or of the sound it writes out in letters as well. The line says it of the croaks. The written-out sound is not shown, and no line of the page’s own stands in its place: the sentence says of it nothing but that the voice is like a common raven’s, which the line tells already.",
+  "The eyes: the article says irises; the line says the irises of its eyes. Carrion is explained in a bracket as dead animals, which is what the word means and not a thing the article adds.",
+  "Corvids: the article’s word for the birds it says can all mimic. The opening sentence puts the bird in the family Corvidae, so the line calls them the birds of its family and rests on both sentences.",
+  "The DNA: the first sentence has this raven nested within the common raven by one kind of DNA; the line says it sits inside the common ravens’ family tree. The second sentence names two clades and does not say whether there are more, so the line says one group and another group.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article speaks of a status, of a threat or of numbers; Conservation therefore has the status and one tile on what the bird takes from people (cultivated grain, old buildings as a nest site), and the note on threats stands among the things looked for and not found.",
+  "Wikidata’s other statement that the reader tool knows is a range map image, imported from Wikipedia with no source of its own, and a file of someone else’s: it is not shown and nothing is read from it.",
+  "The map rests on one sentence, which gives two regions of the United States, then northern Mexico, then six states with a part of each. Filled as “Lives” by the clause “part”: Arizona (its south-east), New Mexico (its south), Colorado (its south-east), Kansas (its west), Oklahoma (its west), Texas (its south and west) and Mexico (its north). Seven areas, one more than the guide’s about six: the sentence names the six states in one row and none of them is left out.",
+  "The map, the United States: the opening sentence names the land alone, and the sentence on the range names parts that the set has (states); by the ruling of 6 Dec 2026 the parts are filled and the land is not filled whole. The line under the map says so.",
+  "The map, the regions: the set has a Midwest of the United States as an area; the sentence’s Midwestern United States is not filled as that region, which would paint eleven more states for a bird the sentence places in western Kansas. The states the sentence goes on to name are the parts, and they are filled. The table of ruled words of 7 Dec 2026 draws a region of the United States named as a whole as the whole land; here the narrower ruling holds (parts where the sentence names parts). The south-west is no area of the set.",
+  "The map, Mexico: the sentence names its north, a part the set does not have as one area (it has the single states, and the sentence names none). The north is no small part of the land, so Mexico is filled whole by the clause “part”, and the line under the map says which part is named.",
+  "East Africa (the white-necked raven’s home) and California (the name of a clade of common ravens) are named on the page for other birds; neither is a place of this raven, and the line under the map says that they are left plain.",
+  "The food pictures: all three pairs of picture and word were read before for other pages (grains as a fit; a beetle for insects and a snake for reptiles as stand-ins). Eggs, nestlings, carrion and the fruits of cactuses have no picture and stand in a line."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coloeus dauuricus",
+ "common": "Daurian Jackdaw",
+ "card": {
+  "id": 455,
+  "common": "Daurian Jackdaw",
+  "set": "promoAsia",
+  "points": 4.0,
+  "wingspan_cm": 69,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Jackdaws are highly intelligent and have a reputation for pilfering coins and other small objects.",
+  "power": "Cache this round’s goal tile on this bird (score it as 1 cached food). Players score no goal at the end of this round; following rounds have 1 more turn than otherwise.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Coloeus dauuricus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 19,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, the lines the look names. No held book of accounts has a heading of this bird. The heading that carries the species word under another genus is another bird’s (“Cecropis daurica”, a swallow, in Gould’s Birds of Asia, volume 1, leaf 137); the headings under the genus Corvus are other birds’ (Corvus pusillus and Corvus samarensis in McGregor’s Manual; lines of older names in Gould’s Birds of Asia, volume 5). The line “C. dauricus. Add: Corvus morio Forst.” stands in Gray’s Genera, and the other lines in the British Museum’s Catalogue, both of which the list of held books marks as catalogues: a catalogue’s entry is no account. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

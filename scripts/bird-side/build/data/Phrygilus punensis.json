@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phrygilus punensis",
+ "common": "Peruvian Sierra-Finch",
+ "card": {
+  "id": 659,
+  "common": "Peruvian Sierra-Finch",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 25,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "These birds like shrubby cover on highland slopes.",
+  "power": "If at least 1 [bowl] bird is adjacent to this bird, lay 1 [egg] on this bird. If at least 3 [bowl] birds are adjacent to this bird, lay 1 additional [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Phrygilus punensis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 5,
+  "lines_to_read": 13,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, the lines the look names. No line of a held book of accounts has the bird’s name. Under the genus, Sclater and Hudson’s Argentine Ornithology (volume 1, leaves 90 to 92) heads other species (Phrygilus gayi, P. unicolor, P. caniceps, P. dorsalis, P. fruticeti, P. carbonarius), birds of Argentina; no held file shows that one of them is this bird of Peru and Bolivia, and nothing of them is used. The other lines stand in the British Museum’s Catalogue, which the list of held books marks as a catalogue: a catalogue’s entry is no account. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

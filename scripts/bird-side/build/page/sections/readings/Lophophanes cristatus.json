@@ -1,0 +1,1147 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Here is a tit that is easy to recognise. It has a crest that it can raise, and the crest’s tip is often curved back.",
+   "key_sha256": "a27bd5d56c3b7bc75e203ea7427f9f338b26fc23e5f329c56b87ccb91edf2b94",
+   "note": "'easy tit to recognise', 'erectile crest, the […]': 'can raise' renders erectile and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its gorget, the patch on its throat, and its collar mark it out as well.",
+   "key_sha256": "a70ff8a377541a7473cca86647c8333c0fbea5e7f0da56d22d8d49f14554af76",
+   "note": "'its gorget and […]'. The gloss 'the patch on its throat' only explains the word gorget and adds no claim.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the crest of the grown male: the feathers of the head are dull black with broad greyish-white edges, and so long that they make a crest that catches the eye.",
+   "key_sha256": "2eb9bb917d92f234e6db5738452c1b60d400b27455a04888bb627fb8f3025c35",
+   "note": "'In the adult male the feathers of the head are dull black, broadly edged with greyish-white, and prolonged into a conspicuous crest'. Saunders 1899 is a book, so the source and year are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male’s face: on either side a black streak runs from the eye to the back of the head; the two join and come down behind the cheeks, which are mottled black and white, till they meet the black throat and upper breast.",
+   "key_sha256": "ec98ae5e63e653c278569027160cfbc3e4e8e9eca951c2b21c13c2e2863f83f2",
+   "note": "'on either side a black streak runs from the eye to the back of the head; these join, and descend behind the cheeks (which are mottled with black and white) till they meet the black throat and upper breast'. The line matches this.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the grown male an olive-brown back and wings, hair-brown quills and tail, and a dull white belly that turns to buff on the flanks. Its bill is black, its feet and legs lead-coloured.",
+   "key_sha256": "80f047104aa396c2b8134cd4895d6813cb271dff4894932531728f1ee8d975fd",
+   "note": "'back and wings olive-brown; quills and tail hair-brown; abdomen dull white, turning to buff on the flanks; bill black; feet and legs lead-colour', all said of the adult male.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All over central and northern Europe its home is conifer forest. On the Iberian Peninsula and in France it lives in woods of deciduous trees.",
+   "key_sha256": "8bf9e51aa13ce15b0b4b99cdad6982b6ff2d5e0158467cc79fa47f9b3daffe7d",
+   "note": "'in coniferous forests […]'. Leaving out 'widespread and common […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that abroad it is by no means kept to conifers: in several districts of Holland it breeds, though sparingly, mainly in oak trees.",
+   "key_sha256": "4bceffd1f66df0a5772ed732a235a12484af2881807bc55d1da07c8385f00338",
+   "note": "'it breeds sparingly in several districts of Holland, principally in oak-trees, for abroad it is by no means restricted to conifers'. 'Sparingly' and 'principally' are kept as 'though sparingly' and 'mainly'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in Spain and the south of France it may often be seen among trees close by the sea. In Spain it breeds in the cork woods near Gibraltar, and on higher ground as well.",
+   "key_sha256": "a18263c1c2a831e559be0e471dbc459fbe7fd9522a1f24df759c2bfe0d1f6ee5",
+   "note": "'in the south of France, as well as in Spain, it may often be observed among trees close by the sea'. 'In the latter country' (Spain) 'it breeds in the cork-woods in the vicinity of Gibraltar, as well as on higher ground'.",
+   "rests_on": [
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects and seeds; caterpillars are among the insects.",
+   "key_sha256": "f181613510b5df2dfad971466ef296c5411676edc7853a88cd13214cb1765543",
+   "note": "'it feeds on […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often looks for its food low down in the trees.",
+   "key_sha256": "44b836c44dd416f0b3c3c753509b21a52e701e10fc21ff73599d8defbc94d17b",
+   "note": "'This bird often […]': the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made in a hole in a rotting stump.",
+   "key_sha256": "a9420553f965372454ccabd79a2b565f47dec050ffef94144a5ac5a79d30aba5",
+   "note": "Grounds: 'It makes a […].' The singular 'a rotting stump' is a general statement and claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in Scotland the nest is often in the rotten stump of a fir, in a hole bored two to eight feet above the ground.",
+   "key_sha256": "9450013c29a5f4b8164d775c12e28fb6e412af2aec781a523990a89392cf3170",
+   "note": "Saunders 1899: 'In Scotland, the nest ... is often placed in the rotten stump of a fir, a hole being bored in the tree, from two to eight feet above the ground.' The 'often', the place and the span are all kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says what the nest is made of: moss, deer’s hair, wool and fur, felted together.",
+   "key_sha256": "46a1f027df9e16dc61687108f7f07aeb20fca29b686215ed3766ac5af42680b5",
+   "note": "Saunders 1899: 'The materials are moss, deer’s hair, wool and fur, felted together.' The line matches.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs are white, with bold spots or a zone of light red. In Scotland they are usually laid at the end of April or early in May.",
+   "key_sha256": "6e1c634515d6c7bab989ba05e23abd5262dad2bb6f05c21b1ebd1860e63d3c32",
+   "note": "Saunders 1899: 'usually laid in Scotland at the end of April or early in May ... white, boldly spotted or zoned with light red.' The hedge 'usually' and the place are kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, the book adds, there are two broods in a season.",
+   "key_sha256": "3b2facf06105de05b38aee1fda07be034aa8d3f02d61bba462e4f0d0e819e8df",
+   "note": "Saunders 1899: 'Two broods are sometimes produced in the season.' The 'sometimes' is kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A talkative bird, as other tits are. The birds keep calling without a pause, with a sound like the one the coal tit makes.",
+   "key_sha256": "6dea8e40ff582922e083933f6991531276bb7ddade397ce4ddb1d906434a047d",
+   "note": "Grounds: 'like other tits […].' 'Without a pause' renders 'constant'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it will join flocks of tits, other species among them.",
+   "key_sha256": "af2eb7e27d6f104d3b6511864e5ded90509831434dc372eab491757e27e8725e",
+   "note": "Grounds: 'It will join […].' The line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in winter it may often be seen in company with tree-creepers, golden-crested wrens and tits.",
+   "key_sha256": "e8064f132b81ac9141e7f5e0c9be3d6f4a45a636b4c5c38238e1cda7c4cd8e4b",
+   "note": "Saunders 1899: 'it may often be seen during winter in company with Tree-Creepers, Golden-crested Wrens and Tits.' The hedge 'may often' is kept.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it very lively: it flits rapidly from one pine to another.",
+   "key_sha256": "e0c0570a4f01d5b4f8839418a7c5acb7fca03e67587a7e058f37c8b353904958",
+   "note": "Saunders 1899: 'very lively in its habits, flitting rapidly from one pine to another.' The line matches.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not shy. Even so, getting near it is not always easy.",
+   "key_sha256": "6bba2395da9ce92bbcb370e486e70ab8f54e457dc633960c917e5c07db66f6a1",
+   "note": "Grounds: 'although not shy […].' The line keeps 'not always'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book says less: of Scotland the old forests, of Holland several districts, of France the higher districts and the south, of Scandinavia and Russia the pine-forests up to about 64° N. and eastward as far as the valleys of the Don and the Volga. Scandinavia is drawn as Sweden and the main part of Norway, Holland as the Netherlands. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "ebf4e0e7a6f842f012bd8527b10af4f68481770e32c28036c5b963ee3289ebf5",
+   "note": "The book's words bear out each part named: 'old forests of Scotland', 'several districts of Holland', 'higher districts of France' and 'south of France', and 'pine-forests of Scandinavia and Russia up to about 64° N. lat.' traced 'as far as the valleys of the Don and the Volga'. The description of how the map draws these areas matches the legend's grounds.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds and stays all year across central and northern Europe; so it does on the Iberian Peninsula and in France. Most birds do not migrate.",
+   "key_sha256": "5e942150cd0069bc4ae4e9fa8436f2bf2886b0824b6a4fd921a4ca36bea9f998",
+   "note": "The source says 'resident breeder ... throughout central and […]'. Leaving out the forest types is only an omission.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Great Britain it keeps mainly to old pinewoods in Scotland, those of Strathspey and Inverness, and it seldom wanders far from them. England has seen a few vagrants.",
+   "key_sha256": "a2dc6af780fe60983a679074f7a9d7a401c8230712ad7d63437cab651a0bf185",
+   "note": "The source says 'mainly restricted to […]' and 'A few vagrant […]'. The line keeps the hedges 'mainly' and 'rarely'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird, and a widespread one, in the woods where it breeds.",
+   "key_sha256": "ca399e10bd0c2a77085072ee5c85071884529f9518ed6eeb9651997b7b931480",
+   "note": "The source says 'a widespread and […] ... and in deciduous woodland'. The line restates this in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book thought it probable that the bird had lived for ages in the old forests of Scotland. Those forests, it says, then survived mainly in the valley of the Spey.",
+   "key_sha256": "ed1e5fedcbefae281374eb5e4b240b1df2913258d851aa045e06d7cdffcdf2bb",
+   "note": "The book says 'It seems probable that the Crested Titmouse has been for ages a resident species in the old forests of Scotland, which now survive principally in the valley of the Spey'. The line keeps 'probable', and 'then' rightly renders 'now' for 1899.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Germany it also uses the deserted nests of magpies, crows and squirrels, an 1899 book says.",
+   "key_sha256": "7e9a6d47724c3bf37494e12e9a68639250da2b86196b844f04b4056db303b5c7",
+   "note": "The 1899 book says 'In Germany, the deserted nests of Magpies, Crows, and squirrels are also utilized'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An excellent observer, the book adds, saw it occupy nests built in bushes, apparently those of the wren and the long-tailed tit.",
+   "key_sha256": "a7d2ad8f9b945d0c63178a8c3c0d149ebfd5a2e1ad1a4aeefbf4e7159cad0c6f",
+   "note": "The book says 'seen by an excellent observer to occupy nests built in bushes, apparently those of the Wren and the Long-tailed Titmouse'. The line keeps the hedge 'apparently'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Scotland, says an 1899 book, its nest is sometimes in a gate-post or in the iron support of a fence.",
+   "key_sha256": "94106efcc48996904cf5fc67f21fd7f49d046cd23003663cbde2532ed3b50d56",
+   "note": "The book says 'sometimes in gate-posts, iron supports of fences', in a sentence that begins 'In Scotland'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both words of its scientific name speak of a crest. Lophophanes joins two Ancient Greek words, one for “crest” and one for “to show”; in Latin, cristatus means “crested”.",
+   "key_sha256": "9db49e1526004439a00e0eff49ef0d7e4c1dc62a6fb24c65f249a12baa9c06bb",
+   "note": "The grounds give 'Lophophanes, is from […]\"' and 'cristatus is Latin […]\"'. Both words therefore do speak of a crest.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the European crested tit.",
+   "key_sha256": "edd58bb9d34367a2814e64d35758c52c28f0c6688b777e16eeeb7f1bca5e2b35",
+   "note": "The source names it 'The crested tit […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758. He named it Parus cristatus.",
+   "key_sha256": "6cbaf4890adcd0a4655cb6faaf95055e23a7b3836bf23667204352bd8a32d200",
+   "note": "The ground says \"formally described in […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Crested Titmouse” and gives Linnaeus’s name, Parus cristatus.",
+   "key_sha256": "344b9ae28b759b97d3f21dea2a186e513079c5ac38d0b2ad06e60fcf7a82ab55",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899, p. 111: \"THE CRESTED TITMOUSE. Parus cristátus, Linnæus.\" The kind of source, the year, the heading and the name all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Lophophanes, which it shares with the grey-crested tit. Johann Jakob Kaup, a German naturalist, set that genus up in 1829.",
+   "key_sha256": "89c08a2506946d0fbb6ea8c1aa471366504766cc6e9a314d938053ffe5677321",
+   "note": "The ground says \"now placed together […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "subs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies recognised: 7 subspecies",
+   "key_sha256": "6440c321ba301c61e231482f6a15557bdfd807fa0a96d4131a4602002f7591b2",
+   "note": "The ground says \"Seven subspecies are recognised\". The figure 7 and its name match.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much a grown bird weighs. Read for it: Wikipedia, “Crested tit”, the revision of 18 November 2026: no sentence, list, table or caption gives a weight. Saunders, 1899, pp. 111–112: none. Wikidata, item Q207831, as it stood on 13 November 2026: one mass, 1.31 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "15194e293649cd183444cb365c4e08da5f354df364c5d7aef9334081e3cd593f",
+   "note": "No sentence, list, caption or box row of the article gives a weight. The book passages give length and wing but no weight. Wikidata's only mass is 1.31 gram, marked \"birth weight\", so none is of a grown bird."
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Caterpillars” is Wikipedia’s word; “insects”, “seeds” and “berries” are an 1899 book’s.",
+   "key_sha256": "2ce5f485c31c5bec480ec6132b010d5f9074e5807cb30816e6c885eba78582fe",
+   "note": "The picture held against \"insects\" is a scarab beetle marked \"stand-in\", so the line is right that a beetle stands for insects. \"Caterpillars\" comes from Wikipedia (\"insects (including caterpillars […]\"); \"insects\", \"seeds\" and \"berries\" are grounded in Saunders 1899 (\"insects and their larvæ, small seeds, and berries\").",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “should occasionally visit England”, and the map does not draw it: the book has the bird there only as an occasional visitor, a straggler.",
+   "key_sha256": "ca351ed165565f1d488491ef56f3466c67e65ae99c6f5f878ffc70fa802d9e94",
+   "note": "The book says only that the bird \"should occasionally visit England\", which is no residence or breeding in England. Calling it an occasional visitor or straggler is a plain rewording.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is resident in Normandy”, and the map does not draw it: no area of the map’s set has that name; France, of which it is a part, is filled for other words of the book.",
+   "key_sha256": "321fdfb7a7e59e27d1402f890d78d63eb33ac5fd2b30bb754f68d99dfa70def7",
+   "note": "Normandy is a region, not an area of the map's set. France is grounded elsewhere in the book (\"higher districts of France ... tolerably abundant\", \"in the south of France\").",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to about 64° N. lat.; and eastward it can be traced as far as the valleys of the Don and the Volga”, and the map does not draw it: limits of the range in the north and the east: a line of latitude and the valleys of two rivers; the map draws whole areas and no such line.",
+   "key_sha256": "317a6d760510c5d9f046047317b2afc16c0311f8c0a69e8cadbe549057e83dcc",
+   "note": "\"up to about 64° N. lat.\" and \"as far as the valleys of the Don and the Volga\" are limits, a latitude and river valleys, not whole areas. The line describes them correctly.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Jura, Alps, Carpathians, and other ranges down to the Balkans”, and the map does not draw it: ranges of mountains, and a limit (“down to”); no area of the map’s set has one of these names.",
+   "key_sha256": "c1ce20024094be94e1e07a1cbf1214de7b9f0a37a44c8206878ce3ab217e2182",
+   "note": "\"Jura, Alps, Carpathians, and other ranges down to the Balkans\" names mountain ranges and a limit (\"down to\"). None of these is an area of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it does not go far into Italy”, and the map does not draw it: a limit: the book says only that the range ends not far inside this land.",
+   "key_sha256": "2c067eccadb821656af604236e1dedf338bf03baf17c9a9cbb92993e7ce05e4a",
+   "note": "The book says \"though it does not go far into Italy\". That is a limit on the range, and the line rightly calls it one and leaves Italy undrawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In some parts of the Lower Pyrenees”, and the map does not draw it: a range of mountains; no area of the map’s set has that name.",
+   "key_sha256": "21ca1c77372fe1513d1479a8e1bd65acdd72bada36d1eb252bd966b9ba9d8abc",
+   "note": "\"In some parts of the Lower Pyrenees I found it common\" names a range of mountains, which the map's set cannot fill.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the vicinity of Gibraltar”, and the map does not draw it: the neighbourhood of one place, and no area of the map’s set has that name; Spain, the country the book speaks of there, is filled.",
+   "key_sha256": "c334087a988643f699d2ebde10ca9d19424d9b20ec56faeba367716ebbe18eea",
+   "note": "\"In the latter country it breeds in the cork-woods in the vicinity of Gibraltar\" follows \"as well as in Spain\", so the country is Spain. Gibraltar's vicinity is only a neighbourhood, and the map's list fills Spain.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, land by land: it fills only lands the book names, each area whole. A line below speaks of central and northern Europe as a whole, and of the Iberian Peninsula, which the map shows as Spain and Portugal. England, where another line has a few vagrants, is not filled.",
+   "key_sha256": "bafdab5aa73709780037ea956ae2485a596135ab6c8624073a62c65f6ba61669",
+   "note": "The map lists only lands the book names (Scotland, Holland, Scandinavia, Russia, Germany, France, Spain, Portugal) and leaves England undrawn. The lines below speak of \"throughout central and […] \"the Iberian Peninsula\", and of \"A few vagrant […]\".",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "range2",
+    "range3",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident species in the old forests of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6b2730348b231adc94658e13c00494c2a21555cd4dc968ec5fb706bbca642671",
+   "note": "\"has been for ages a resident species in the old forests of Scotland\": resident carries All year. The hedge \"It seems probable\" bears on \"for ages\", not on its being resident now. The book means only part of Scotland (\"principally in the valley of the Spey\"), which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in several districts of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dfd8ed13cdf4f2c39d758b4bd222374015fb52b93b6b0914e991f5333b850eee",
+   "note": "\"it breeds sparingly in several districts of Holland\": Holland is an older name for the Netherlands and the book says it breeds there. That this is only part of the land is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It inhabits the pine-forests of Scandinavia and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7624b6dacd39afab3780d370c22d0dd51a1cc138e64ad5da94f545ef62d4089",
+   "note": "The book says only \"the pine-forests of Scandinavia\". Scandinavia is a wider region, not Norway by an older or shorter name, so the words do not name this area.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It inhabits the pine-forests of Scandinavia and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6662747a522a6e949622d7f446e833acc8d48b91033704bb6cc3eff078846cd2",
+   "note": "The book says only \"the pine-forests of Scandinavia\". Scandinavia is a wider region, not Sweden by an older or shorter name, so the words do not name this area.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It inhabits the pine-forests of Scandinavia and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2fd67a762fe51ad2fac5f9b1da47168a12e85afff2a12b178f918a8c1d2faf2f",
+   "note": "\"It inhabits the pine-forests of Scandinavia and Russia\" names Russia and says the bird lives there. The book means only part of it (\"up to about 64° N. lat.\", \"as far as the valleys of the Don and the Volga\"), which is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Germany and in the higher districts of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b510931033cb94fef8d7de2f2a57d7494b16c8c4dbe952c89124d13e2ff62e3a",
+   "note": "\"In Germany ... it is tolerably abundant wherever firs are plentiful\" names Germany and says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Germany and in the higher districts of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "107efd649a926507e9b36c5d368b41b793c0febfa91c403f51481a6853fd953c",
+   "note": "The book says \"in the higher districts of France it is tolerably abundant\", so the bird is found in France and \"Lives\" fits. The book means only the higher districts, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3644bb6882fac7de01a082f017c6d45bc4e4cdaf879ab1126699f56b23ddaae0",
+   "note": "The book says \"as well as in Spain, it may often be observed among trees close by the sea\", so the bird is found in Spain. It means only the coastal woods, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is also frequent in Portugal”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "70b72ecccb5a98794a9ab925c4a6abd603e82b649f06dc9530d8c02519964977",
+   "note": "The book says \"it is also frequent in Portugal\", so the bird is found there and \"Lives\" fits.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crest",
+   "key_sha256": "fd0b02deff814e9230db52728a0df5393e83b66eafcd00a25b9b3247ebcfe5d9",
+   "note": "Under the title the page and the sources speak of the \"erectile crest\" and the \"conspicuous crest\" of the head. The title names the main mark and claims nothing more, though the part also covers the gorget, collar and face.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "89fb03770487577093347f01f12b5a64e555dcf4ec9db68dc773fef3bd8b39e4",
+   "note": "The book gives \"Length 4·5 in.\", which is 11.4 cm, so \"How long\" names that figure rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measure.",
+   "key_sha256": "0253a2f03234601b2adc82e6a3a7f4b4a4f352d0f305d0077b6fc6025886df11",
+   "note": "The figure is Saunders's \"Length 4·5 in.\" from the 1899 Manual, so \"An 1899 book's measure\" is right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "8760c45c5368c2711ba807788d73547e577b770f9a7d521c762fdbad4da68388",
+   "note": "Wikidata says \"wingspan: 18 centimetre\", and \"Wings spread\" names a wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "0b1c03445dc5b505bcfaa81f6940638ef11336708e1c686514af2f8b5a526bcc",
+   "note": "The 18 cm comes from Wikidata's item Q207831 (\"wingspan: 18 centimetre\"), so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, in an 1899 book",
+   "key_sha256": "4fcef4838ea7e1d51dba79c2fe744c0ca57e46cce4b723c7ffebd9b4f575b8d0",
+   "note": "The book gives \"Length 4·5 in.\" (11.4 cm) and is dated 1899, so the row name is right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing, in an 1899 book",
+   "key_sha256": "c137dd6650e9edc393409bbe196e21c777f11c1a061c09ff20f5c7fcc1523b8a",
+   "note": "The book gives \"wing to the tip of the 4th and longest primary, 2·5 in.\", which is 6.35 cm, shown as 6.3 cm. This is the wing and not the wingspan, as the row name says.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, from Wikidata",
+   "key_sha256": "82bd348eec7db2437b8153a3984b39fc77b9465616a3b009977f1b3bd14a9577",
+   "note": "Wikidata gives \"wingspan: 18 centimetre\", so the row name for the wingspan, from Wikidata, holds.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f9c3af3f75b3258dc8381ddac635dd1553c05e4154392539513c9ce9c51ee300",
+   "note": "The title stands over the length (4·5 in), the wingspan (18 cm), the wing (2·5 in) and the plumage description from the 1899 book, all of which are size or look.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "number2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6c157449c9bd2a3ef553fccdd99b6ab508bd60653f98d24f6c99e5e0bc8434ed",
+   "note": "The 1899 book says \"the eggs ... are from 5–8 in number\", which is the number laid in one nest, a clutch.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "09894e9874ec26accaa98634e83f78027f969baee06bd8e938b0ef7f7429b234",
+   "note": "The figure \"from 5–8 in number\" is quoted from Saunders' 1899 Illustrated Manual of British Birds, p. 112.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "6dae44f446192534be73534c1950648c1ad32885720ef9de3e8c76532beecb17",
+   "note": "Wikidata gives \"egg incubation period: 14 day\", which is the days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "a3082926f1e9c5f7e8ed4bb74ddb15197985b45cfacc0e2502eb7960c05f046d",
+   "note": "The 14 days comes from Wikidata's item Q207831, \"egg incubation period: 14 day\".",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sound the birds keep up, in Wikipedia’s words",
+   "key_sha256": "35fa49bd2b50b11f4d7c0e0392bbc4f7f006e4530b9b920407b0528651d1c248",
+   "note": "Wikipedia says \"birds keep up […]\", and the block quotes those words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-16",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b58750f0516c63b80b50ad6f45070648271d1575a24999f1fe8a0e471f8310a9",
+   "note": "The title stands over the talkative call, the winter flocks, the 1899 book's lively habits and the bird's tameness, all of which are behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "habitat4",
+    "habitat4",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book says less: of Scotland the old forests, of Holland several districts, of France the higher districts and the south, of Russia the pine-forests up to about 64° N. and eastward as far as the valleys of the Don and the Volga. Holland is drawn as the Netherlands. Scandinavia is not drawn: no area of the map has that name. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "28d3f557af2d426e09a4f0c2899ef86c2c3d6d9a8652ce26d0262fb0f5a17e9f",
+   "note": "The book's words match each limit the line gives: \"old forests of Scotland\", \"several districts of Holland\", \"higher districts of France\" and \"the south of France\", and \"pine-forests of Scandinavia and Russia up to about 64° N. lat.\" eastward to \"the Don and the Volga\". The legend draws Holland as Netherlands, and Scandinavia appears under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “the pine-forests of Scandinavia”, and the map does not draw it: no area of the map’s set has that name; it is a region of more than one land, and the book does not name the lands.",
+   "key_sha256": "0ebd5c6d754cd48152fea877ee2c60d3c8cb5d3571415a7115d3ad35f66b6ba9",
+   "note": "The book does write \"the pine-forests of Scandinavia\" without naming its lands. But this item's grounds do not show the map's set of areas, nor that Scandinavia is more than one land, so the reason the note gives is not carried by them.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, land by land: it fills only lands the book names, each area whole. A line below speaks of central and northern Europe as a whole; the map fills only the lands the book names there, and not Scandinavia, for which it has no area. The Iberian Peninsula of that line is shown as Spain and Portugal. England, where another line has a few vagrants, is not filled.",
+   "key_sha256": "43f0aa0ce11466df3c816470e18824a8979fe6122c46fb975b4cd623599fe08f",
+   "note": "The map is filled from the 1899 book with Russia, Germany, France, Spain, Portugal, Netherlands and Scotland. Scandinavia is listed as not drawn and England is not filled. The article line speaks of \"central and northern […] \"the Iberian Peninsula\", and of \"a few vagrant […]... in England\".",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "range2",
+    "range3",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “the pine-forests of Scandinavia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d4874d56589aa172b7d78a2e3c25f5fc35325da5a5063f382e5c18a403286e57",
+   "note": "Saunders 1899 does say \"It inhabits the pine-forests of Scandinavia and Russia\", so the book names the place as the line says. But the map's set of area names is not among the grounds, so whether no area of it is called \"Scandinavia\" cannot be checked from them.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “the pine-forests of Scandinavia”, and the map does not draw it: the book writes only “Scandinavia” here and does not name a country of it.",
+   "key_sha256": "dbf33709e6bc6783ee805ebc0cf853419346bcafd032ea47886166cc30a76e93",
+   "note": "The book says \"It inhabits the pine-forests of Scandinavia and Russia\". It writes only \"Scandinavia\" and names no country of it, so the note's reason for leaving it off the map matches the words.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book says less: of Scotland the old forests, of Holland several districts, of France the higher districts and the south, of Scandinavia and Russia the pine-forests up to about 64° N., and eastward as far as the valleys of the Don and the Volga. Holland is drawn as the Netherlands, and Scandinavia as Norway and Sweden. France, Spain, Portugal, the Netherlands and Norway are drawn as their main parts, for the book speaks of the bird in Europe and names none of their far parts. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "e576dbbe694d6912f8f70d17f09ee1195fae80b3c478148e7347a6aa2c0e1072",
+   "note": "The book's limits all match: 'old forests of Scotland', 'several districts of Holland', 'higher districts of France' and 'the south of France', 'pine-forests of Scandinavia and Russia up to about 64° N.' and 'as far as the valleys of the Don and the Volga'. The Scandinavia entry (T2) and main-part ruling (T7) bear out the rest, and the 'not drawn' list holds every place named but not drawn (England, Normandy, the ranges, Italy, the Lower Pyrenees, Gibraltar).",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, land by land: it fills only lands the book names, each area whole. France, Spain, Portugal, the Netherlands and Norway are drawn as their main parts, and the book’s Scandinavia as Norway and Sweden. A line below speaks of central and northern Europe as a whole; the map fills only the lands the book names there. The Iberian Peninsula of that line is shown as Spain and Portugal. England, where another line has a few vagrants, is not filled.",
+   "key_sha256": "8c0da3f304c88338803e3c9c6271319b295896a9462b17f3a687c2297b49a087",
+   "note": "The map fills only lands the book names (Holland as the Netherlands, Scandinavia as Norway and Sweden), with the main parts drawn per T7. The page line on 'central and northern […] 'the Iberian Peninsula' is described rightly, and England, which has 'a few vagrant […]', is unfilled.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "habitat3",
+    "range2",
+    "range3",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in several districts of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eadaf4d5b32e9a92f75431416028c45ce10dbf9ba0dd413e8d9ff6711167941e",
+   "note": "'it breeds sparingly in several districts of Holland': Holland is the old, shorter name of the Netherlands, and the bird nests there, so 'Breeds' fits. 'Sparingly' is no straggler (T3), and the book means only a part, which is no fault under the rule; the main part is drawn per T7 and T14.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the pine-forests of Scandinavia”. This place rests on an entry of the map’s list of ruled words, “Scandinavia”, and not on the rule of names. The source’s words name a peninsula that two lands share, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Norway's main part and Sweden”: the main part of Norway (without Svalbard and Jan Mayen) and Sweden are filled, each whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words, row 6). Judge the place by the entry.",
+   "key_sha256": "bee572b0a43f1c4e4fbf552da0a462ca5ecbb666d872f5a0bb014f032735e690",
+   "note": "'It inhabits the pine-forests of Scandinavia' gives Scandinavia as a place of the bird. The owner's entry (T2) draws it as Norway's main part and Sweden, under 'Lives'.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the pine-forests of Scandinavia”. This place rests on an entry of the map’s list of ruled words, “Scandinavia”, and not on the rule of names. The source’s words name a peninsula that two lands share, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Norway's main part and Sweden”: the main part of Norway (without Svalbard and Jan Mayen) and Sweden are filled, each whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words, row 6). Judge the place by the entry.",
+   "key_sha256": "21fb8fcd4924573eb584dc4fc00c3143bfa8a41cbca08bf67bfc665950c4185f",
+   "note": "'It inhabits the pine-forests of Scandinavia' gives Scandinavia as a place of the bird. The owner's entry (T2) fills Sweden whole, under 'Lives'.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Germany and in the higher districts of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f085e8d90e8eb3587e9da183e40a71d51b9110c19da105acf8d3a9da0a449205",
+   "note": "'in the higher districts of France it is tolerably abundant' says the bird is found in France. The book means only a part, but the rule and T12 let the land be filled whole, and the main part is drawn per T7 and T17.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "33940f6a65fcec2876ccc1a52c813f1ad757a03d2e4456ab5395ffd2f4fc0f15",
+   "note": "'in Spain, it may often be observed among trees' says the bird is found there, so 'Lives' fits. The main part is drawn per T7 and T18.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is also frequent in Portugal”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "03a0f00ca8993cf8c9eab4264090e9183e2795a0f6080ea74765f55347c2dd45",
+   "note": "'it is also frequent in Portugal' says the bird is found there, so 'Lives' fits. The main part is drawn per T7 and T19.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lophophanes cristatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "79cec0331523b7620b5716c1d28f076f174d5ba15bb61da9e719ed3b4372a7ad",
+   "note": "The title stands over a length ('Length 4·5 in.'), a wingspan (Wikidata's 18 cm), a wing length (2·5 in.), a weight (AnAge's 11.1 g) and the 1899 book's plumage description. All are size and look.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "number2",
+    "ds:anage:15:01110:Adult weight (g)",
+    "size2"
+   ]
+  }
+ ]
+}

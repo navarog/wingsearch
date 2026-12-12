@@ -1,0 +1,688 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passerina amoena",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This songbird of North America is named for a gemstone: lapis lazuli.",
+   "key_sha256": "219c50853ef958e9daf44030d4186b3a86e21b4a194cae49d12cd97aa2405477",
+   "note": "The grounds say \"a North American […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is easy to know. His head and back are bright blue, his breast is a light rusty colour and his belly white, and white bars stand out on his wings.",
+   "key_sha256": "651ed5cff6e305d6a9324807d62e8014bfae825e26ec9723db538e9396535942",
+   "note": "\"Easily recognized\", \"bright blue head […]\", \"conspicuous white wingbars\" and \"light rusty breast […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His blue is lighter than an indigo bunting’s. The two birds are close relatives.",
+   "key_sha256": "df999d0ab30e70aef7b8d06ecdc0bc01cb01900c7de3929fae12ba3a706a1ea9",
+   "note": "\"Lighter than the […]\" carries both the lighter blue and the close relation.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s names it the Lazuli Finch and calls it “one of the handsomest of its tribe”.",
+   "key_sha256": "14820093e7c88696355fda2d5351a75d9dff1efbf96098a5cf2101da4a80ba50",
+   "note": "Audubon's Birds of America, vol. 3, is dated 1840–44, so \"a book of the 1840s\" is right. Its words are \"LAZULI FINCH\" and \"one of the handsomest of its tribe\".",
+   "rests_on": [
+    "H:s",
+    "say1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–15 cm",
+   "key_sha256": "937b4c3a984e442367c73bae591b6a8ccce00fab969573c6000fcfd3aa9784fa",
+   "note": "The sentence gives \"13–15 cm […]\", so the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brown: greyer on top, warmer in colour underneath. Two thin, pale wingbars, and other details of her feathers, tell her from a female indigo bunting.",
+   "key_sha256": "303e73c4f1fb024e7d76b95049265e5dc779678b1bb5161984f2e25103d35bb9",
+   "note": "The line follows \"brown, grayer above […]\" closely.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of the 1840s her wing bar is brownish-white and narrower than the male’s, and her rump is greenish-blue, but only faintly.",
+   "key_sha256": "2d668c96a4c0ef42a07402a5bd2dc27de31118fbed89df3b236315e6bdc3a901",
+   "note": "The book says \"the transverse bar on the wing narrower than in the male, and brownish-white\" and \"the rump greenish-blue, but of a faint tint\". The line leaves out the hind part of the back, which is allowed.",
+   "rests_on": [
+    "female1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colours may remind you of the eastern and the western bluebird. But it is smaller, it has wingbars, and its bill is a bunting’s, short and cone-shaped: these quickly tell it apart.",
+   "key_sha256": "c0754148d9888c35d7932f58a2acbc0f01d853b34b8a78708e7cf9b0644f30a6",
+   "note": "The hedge \"may suggest\" is kept as \"may remind you\". \"Smaller size\", \"wingbars\" and \"short […]\" are all carried.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book has two bands across the wing: one white and easy to see, the other bluish-white and hard to make out.",
+   "key_sha256": "2f01753e0b47ff87cbfa3ff913a4fe7a73337b5c39896420b26cef208248d1fa",
+   "note": "The book has \"a conspicuous white band\" and \"an obscure band of bluish-white\" across the wing. The passage seems to describe the male, and the line names no sex.",
+   "rests_on": [
+    "male1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is seeds and insects.",
+   "key_sha256": "832a55e14d4fa27e3f3e0ffdf738ef78ed4a7dfe58b131ce39c2179bccc21841",
+   "note": "\"They eat mostly […]\": the line keeps the hedge \"mostly\" as \"most of\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may feed where it is easy to see, in bushes or down on the ground.",
+   "key_sha256": "224548b62a208b526aa5a1445f78d1471ba4d5fc0321af702cf1dd6cd9f8b5e3",
+   "note": "\"They may feed […]\": the line keeps the hedge \"may\", and \"easy to see\" is a plainer word for \"conspicuously\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue.",
+   "key_sha256": "b726c0267694cf3d5a53547265af5b1e99c6c4d7287579f35494100c0d217fa3",
+   "note": "\"It lays three […].\" The line leaves out the number, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a loose cup, built in a bush out of grass and small roots.",
+   "key_sha256": "bf59308d519d2cac5f2b55647b16535aee9232a97db7f2119834625914fd290d",
+   "note": "\"It makes a […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest in a book of the 1840s was fastened to a large fern, between its stem and two of its branches.",
+   "key_sha256": "2e302061dcbf74cdcbb4efe40f11b0193d1de2118aa9033eb16c17423e04a8f1",
+   "note": "Audubon, Birds of America vol. 3, 1840–44: the nest \"is fastened between the stem and two branches of a large fern\". The book and its 1840s date are named rightly.",
+   "rests_on": [
+    "nest9",
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says that nest was made of lichens, mosses, decayed leaves and grasses, coarse and roughly woven together, with a lining of finer fibres and a few horse-hairs.",
+   "key_sha256": "972bcbac59d24755e5a9af5702ae5ffb6650b39e9285ace84e3fdb8e568ee6a9",
+   "note": "\"composed of fibrous lichens, mosses, decayed leaves and grasses, of coarse texture and rudely interwoven ... lined with finer fibres and a few horse-hairs\". Dropping \"fibrous\" only leaves something out.",
+   "rests_on": [
+    "nest9",
+    "nest10",
+    "habitat3",
+    "lining1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings a warble that is high, fast and strident.",
+   "key_sha256": "64ca4a0cec4b18f4873d1d4c32f363089de4775fb9a65c43f203e77292dd00c9",
+   "note": "\"The song is […]\".",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is like an indigo bunting’s, only longer and with less repeating.",
+   "key_sha256": "84d6ba43ce8505134d18dbe6bd26b26e23f178d9d1e0dbd7ea0b21f4954c2bc2",
+   "note": "\"similar to that […]\".",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male that is singing in the treetops is often very hard to find.",
+   "key_sha256": "bb43a34134d3a6452ec6c4f81fe0254215d340647265f18ce3cd04943b22aad8",
+   "note": "\"singing males are […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California, Arizona, New Mexico and Texas are filled whole, though the sentence names them as the southern ends of the breeding range and means parts of them: southern California, northern Texas, the middle of New Mexico. Mexico, where the birds migrate to, is filled whole too.",
+   "key_sha256": "8436689ee401b726306514b27de35a19e0de2bf628c24a8af8640513086953d4",
+   "note": "The legend fills California, Arizona, New Mexico and Texas as Breeds and Mexico as Lives. The sentence gives \"northern Texas, central […]\" as the limits of the range and \"They migrate to […]\", so the line describes the map and its grounds rightly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds mostly west of the hundredth meridian. From southern Canada the breeding range reaches as far as southern California, northern Texas, and the middle of New Mexico and Arizona.",
+   "key_sha256": "2e99c80bb2919200c479a1d2dc72a377d986743d06ed618944275c038fe53806",
+   "note": "\"central New Mexico […]\" can be read as central New Mexico plus Arizona, or as the centre of both. The line commits to \"the middle of New Mexico and Arizona\", which the grounds may not carry.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific coast it breeds south as far as the far north-west of Baja California.",
+   "key_sha256": "638569fa342d2cf6d75e0b192e028582b98272ae4e0975bb62d4c15b86bf2d0f",
+   "note": "The ground says \"their breeding range […]\" on the Pacific coast; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates to south-eastern Arizona and to Mexico.",
+   "key_sha256": "103a5aa1228a85ac9c4ce2693dab651dd362549e9478e9a97de1eee0fea18e8f",
+   "note": "The ground says \"They migrate to […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s calls it “Migratory”, has it “From the Arkansas to the Columbia river”, and adds: “Never seen near the Atlantic coast.”",
+   "key_sha256": "30b90676a93e85c5d231dbc2adb07e2f713cdbe56db00d52bb438bde464e7637",
+   "note": "\"Migratory\", \"From the Arkansas to the Columbia river\" and \"Never seen near the Atlantic coast\" are quoted exactly. The book is Audubon's Birds of America, 1840–44, which is a book of the 1840s.",
+   "rests_on": [
+    "common1",
+    "habitat4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in brushy places and sometimes in weedy pastures, generally where there is plenty of water. Sometimes it lives in towns.",
+   "key_sha256": "e79edc3cbfcfafbf9bbc5cafed394e7f05b45ddb1b5b1ce0c688d1c80dd21af6",
+   "note": "The line keeps the ground's hedges: \"brushy areas and […].\" \"Plenty of water\" is a plainer word for \"well-watered\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s called it “Plentiful”.",
+   "key_sha256": "5f7892d626505a3c992929966db07b3eb67d87ae7171889096f3a06d11a43954",
+   "note": "\"Plentiful\" is quoted exactly from Audubon, 1840–44, p. 101.",
+   "rests_on": [
+    "common1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The author of an 1840s book wrote that the female had never been pictured before. He got a fine pair from a Mr. Townsend, who had shot them on the Columbia river on 3 June 1836, and so could show her as well as the male.",
+   "key_sha256": "81c2d8b77d1feae76f42dd19b9737175792b0e15829c801b44ae54e3a242751a",
+   "note": "The line follows the passage closely: \"a fine pair from Mr. Townsend, who shot them on the Columbia river, on the 3d of June, 1836\", and the female \"has not hitherto been figured, as well as the male.\"",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east and in the south of its range, this bird and the indigo bunting often interbreed: they hybridize.",
+   "key_sha256": "c3f5a179dea7fde3beb794cc76e66cf24fa4434471c0801a68fc3b1a6394b332",
+   "note": "The ground says \"In the eastern […]\". The line keeps \"often\" and the place.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Wikipedia’s article the bird is Passerina amoena, the lazuli bunting. A book of the 1840s heads its account “Lazuli Finch” and “Spiza Amœna, Say”.",
+   "key_sha256": "90b1a0b9ec5e5922834a988aaf929a207c0cfb255ea49f28b363b9c4a806bde4",
+   "note": "The article gives \"The lazuli bunting […])\" and the book heads its account \"LAZULI FINCH. Spiza Amœna, Say.\" The line reports both correctly.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book says the bird was “added to our Fauna by Thomas Say”, who got it during Long’s expedition.",
+   "key_sha256": "2470d0c194e56ea9a2cf967146f9d35eb93026846926a2bbe9470ef3aa8a7856",
+   "note": "The ground says the bird \"was added to our Fauna by Thomas Say, who procured it in the course of Long’s expedition\"; the quote and the paraphrase match.",
+   "rests_on": [
+    "say1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Lazuli bunting”, the revision of 17 October 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 3, pp. 100–102: the passages in hand give none. Wikidata, item Q786964, revision 2576271981: none.",
+   "key_sha256": "88e8b147bf80c8e51d69e055f7d14a486591ccfb5f872cf9527dc86c19b35c94",
+   "note": "The weight stands only in the list under Description (\"Weight: 0.5–0.6 oz (13–18 g)\"); no sentence gives it, and the revision date of 17 October 2026 matches. Wikidata has no P2067 statement, and none of the book's passages gives a weight."
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Lazuli bunting”, the revision of 17 October 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 3, pp. 100–102: the passages in hand give none. Wikidata, item Q786964, revision 2576271981: none.",
+   "key_sha256": "12d7fb9047820bf9aaf1c012da72e111ced884b6aafdd2a709a6b3abd4da3103",
+   "note": "The wingspan stands only in the list under Description (\"Wingspan: 8.7 in (22 cm)\"), after the line \"Measurements:\". No sentence gives it. The Wikidata item has no P2050 statement, and none of the Audubon passages gives a wingspan."
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Lazuli bunting”, the revision of 17 October 2026: no sentence speaks of either. Wikidata, item Q786964, revision 2576271981: the status alone. Audubon, 1840–44, vol. 3, pp. 100–102: the passages in hand call the bird plentiful, which this page tells, and name no threat.",
+   "key_sha256": "e87aae1cc5d23e7c8a8b55314da3e42ebfa52d085da345e2bbefda0fb5f9dabc",
+   "note": "No sentence of the article speaks of a threat or of a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has the status alone, and Audubon says only \"Plentiful. Migratory.\" and names no threat."
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The four states are where the breeding range of the first line below ends in the south. Southern Canada, where it begins, is left plain: it would stand apart from the other fills, because the lines name no land between. North America, named in the page’s first line, is filled only in these parts. Baja California has no fill of its own; it lies inside Mexico. The 1840s book’s words are limits (“From … to …”) and a coast where the bird was never seen: not drawn.",
+   "key_sha256": "623fbf8f064eccd3d6feaa948f7f85b6cadf955a32ddb149ea615069cd4d6a7c",
+   "note": "The breeding sentence runs \"from southern Canada […]\", so the four states are its southern ends. Mexico is filled from \"They migrate to ... Mexico\", and Baja California lies inside it. Audubon's \"From the Arkansas to the Columbia river\" is a limit and \"Never seen near the Atlantic coast\" is an absence, so neither is drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "common1",
+    "habitat4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Breeds”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "edc7018d0b383eb166f0620639e9361f10910f899dbc06ce932d2e44251abe32",
+   "note": "\"Lazuli buntings breed ... to ... southern California\" names California as a land the breeding range reaches, so the Breeds fill is carried. The sentence covers only the south of the state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "0ad96b5330909d58d51fe808becd193daa6ab6174b482574c4e460f8260f435d",
+   "note": "\"breed ... to ... central New Mexico […]\" names Arizona as a land the breeding range reaches, so the Breeds fill is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1513652ea0033b10f4e3d4c006df69c28c1b2095e40168019dd15a03f5ed98df",
+   "note": "\"breed ... to ... central New Mexico\" names New Mexico as a land the breeding range reaches, so the Breeds fill is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "bccc48aecf369907ed24d97f62790bd909018887e822ee366810fcf9e2503080",
+   "note": "\"breed ... from southern Canada […]\" names Texas as a land the breeding range reaches. The sentence covers only the north of the state, hedged by \"mostly west of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a56ed6167181add40f21d2db424b9e6d4b6a2fba18644be0603f71d89ba5f4fa",
+   "note": "\"They migrate to […]\" says, without a hedge, that the bird goes to Mexico. That carries the plain \"Lives\" fill, which claims no more than that it is found there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for a gemstone",
+   "key_sha256": "a1df3ce744dec536a423c7f4f9ec6504659a4cfc56fe610a49b3dc74aba97d73",
+   "note": "\"a North American […]\" carries the title \"Named for a gemstone\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "H:s",
+    "say1",
+    "male1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "868c2055d75198c9dc3edf17cb7b31977dd95b3e3febc05d486e5ef047d10afd",
+   "note": "\"the smaller size […])\" shows that the figure is a length.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fb818740cd2333aeb59ffc57f452736d53751d182022207b767c9826ffb6d700",
+   "note": "Everything under the title is about size or plumage: '13–15 cm', the female's brown colouring and wingbars, the comparison with bluebirds, and Audubon's descriptions of the female and the wing bands.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "female1",
+    "wp:Description/p2/s2",
+    "male1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0df12a525fa1e848aebb225032fa46155340bcc2b04103738ca3ee50d225e46e",
+   "note": "'It lays three […]' supports the name over the figure 'three or four'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d84608d6deb42395ce713f1b4efcb74c837d58f6ccf1046b2125ed13281f1d7c",
+   "note": "The items are the song ('high, rapid, strident warble', 'longer and with […]') and a behaviour ('singing males are […]'), which fits 'Behaviour and voice'.",
+   "rests_on": [
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "ba13479c0b97d9f1431647229be513943282d8692cfa4c2f4d85bf3ac9106275",
+   "note": "Everything under the title is about range or habitat: the breeding range ('breed mostly west […]', Audubon's 'From the Arkansas to the Columbia river', and 'brushy areas… sometimes in towns'. The title claims nothing more; whether the map's 'Lives: Mexico' fill is right is a matter for the map items, not this label.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "common1",
+    "habitat4",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds mostly west of the hundredth meridian. From southern Canada the breeding range reaches as far as southern California, Arizona, central New Mexico and northern Texas.",
+   "key_sha256": "cde8e3e74e621521061b87e4b6e2b9fd83169a224f036b02d8865dd6355c440e",
+   "note": "The source says \"breed mostly west […]\". The line keeps \"mostly\" and the same limits, only in a different order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The four states are where the breeding range of the first line below ends in the south. Southern Canada, where it begins, is left plain: it would stand apart from the other fills, because the lines name no land between. North America, named in the page’s first line, is filled only in these parts. Baja California has no fill of its own; it lies inside Mexico. The 1840s book’s words are limits (“From … to …”) and a coast where the bird was never seen: not drawn.",
+   "key_sha256": "d8f2fdd27611cc18499626121d35134565aa8b22700809786dfb1c1c4e459942",
+   "note": "The map fills only California, Arizona, New Mexico and Texas (from the \"to northern Texas […]\" sentence) and Mexico (from \"They migrate to […]\"); southern Canada is not filled. The 1840s book's \"From the Arkansas to the Columbia river\" is only a limit and \"Never seen near the Atlantic coast\" is a coast, and neither is drawn, so the note matches what stands beside it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "common1",
+    "habitat4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina amoena",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3d9450e11c07e1fbc4c90a6715a33ef8d097c7ce2f822df39a2c31a311611dfb",
+   "note": "Under the title stand the breeding range, the migration to \"southeastern Arizona […]\", the book's range words and the habitat (\"brushy areas and […]\"). \"Where it lives\" is a plain heading for these and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "common1",
+    "habitat4",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  }
+ ]
+}
