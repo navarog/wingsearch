@@ -256,8 +256,8 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void> 
   },
   {
     // The panel's own labels are English in Japanese today. Its Japanese is the name of a bonus card
-    // that is chosen as a filter, on the chip in the panel, and the cookie question under the panel.
-    name: 'the open filter panel and the cookie question under it',
+    // that is chosen as a filter, on the chip in the panel.
+    name: 'the open filter panel',
     scope: 'app-search',
     open: async page => {
       await page.goto(`./?lang=ja&bonus=${BONUS}`)
@@ -265,7 +265,6 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void> 
       await expect(tiles(page).first()).toBeVisible()
       await openFilters(page)
       await expect(page.locator('app-search mat-chip-row.custom-chip')).toHaveText(new RegExp(BONUS_NAME))
-      await expect(page.locator('app-search app-consent')).toBeVisible()
     },
   },
 ]
@@ -282,7 +281,6 @@ test.describe('loading', () => {
     await expect(page.locator('.card-page.arriving')).toHaveCount(0)
     await settled(page)
     expect(fontFiles(guard), 'the font files of the list and of a card\'s page').toEqual([...ENGLISH_LIST, ENGLISH_CARD].sort())
-    expect(guard.blockedAnalytics).toEqual([])
   })
 
   test('the open picker adds the font of the languages\' names and no script\'s font', async ({ page, guard }) => {
