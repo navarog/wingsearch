@@ -544,10 +544,10 @@
    "map_wikipedia": [
     {
      "area": [
-      "NLD",
+      "su-NLD",
       "DEU",
       "POL",
-      "UKR"
+      "su-UKR"
      ],
      "kind": "winters",
      "word": {
@@ -558,7 +558,7 @@
     }
    ],
    "map_note": {
-    "text": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands, the Netherlands, Germany, Poland and Ukraine, each filled whole. North America and Greenland, which the lines below name, are not drawn.",
+    "text": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands: Germany and Poland are filled whole, the Netherlands and Ukraine as their main parts. Among the lands that the lines below name, North America and Greenland are not drawn; Norway is drawn only in Svalbard, for the book’s Spitsbergen, and Russia only in its Asian part, for the book’s Siberia.",
     "of": [
      "map1",
      "map2",

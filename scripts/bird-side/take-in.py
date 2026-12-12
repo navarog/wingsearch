@@ -66,6 +66,7 @@ TAKE = (
     'build/page/test_sections.py', 'build/page/test_sections_fonts.py', 'build/page/red_run_sections.py',
     'build/page/red_run_ties.py',                     # the checker on changed copies of the pages of the birds the list of ties takes
     'build/page/page.css', 'build/page/page-fit.css', 'build/page/page-lines.css', 'build/page/sections.css',
+    'build/page/sections-unwritten.css',              # the look of the fixed line of a part that is not written: only a page that shows the line carries it
     'build/page/icons.json', 'build/page/icons/*', 'build/page/pictures-read.json',
     'build/page/pictures-read/*.json',                # a second reader's verdicts on the lines about a later bird's picture, a file a bird
     'build/page/wikidata-figures.json', 'build/page/wikidata-records.json',
@@ -77,6 +78,9 @@ TAKE = (
     'build/page/sections/landed/*.sha256',            # the SHA-256 of every page that has landed, a list a batch: the checker holds each page to it
     # the tools the generator, the checker and the map's tests load
     'build/tools/booktext.py', 'build/tools/map_rule.py', 'build/tools/overlap.py', 'build/tools/proof.py',
+    'build/tools/map_ruled.py',                       # the words of a book that the map fills by a ruling, read: the generator loads it
+    'build/tools/batch_landed.py',                    # what the fixed line of a part that is not written adds to a page: the checker loads it
+    'build/dataset/*',                                # the rows of an open data set (AnAge): the pin, the rule, the record's check, the patterns' readings
     'build/tools/lists.py',                           # the build's lists, each read as the shared list with what later birds added
     'build/tools/ties.py',                            # the list of ties, read and held: the generator builds a bird of the list by its row, the checker holds it
     'build/tools/wikidata_entity.py', 'build/tools/wikidata_figures.py', 'build/tools/wikidata_hold.py',
@@ -138,6 +142,8 @@ LEFT = (
     ('*.md', 'the hand-over’s reports'),
     ('REQUESTS.tsv', 'what the hand-over fetched'),
     ('TEXTS-TO-TRANSLATE.tsv', 'the texts for a translation, which is not in the repository yet'),
+    ('PARTS.tsv', 'the count of each page’s parts (those that stand, those that show the fixed line): a report'),
+    ('build/tools/not-on-a-page.txt', 'the words that the hand-over’s own check looks for beside sentences and paths (since the fourth build): read where a hand-over is made, by its name in NOT_ON_A_PAGE'),
     ('BIRDS-DONE.tsv', 'the table of a batch’s birds (statements, words, minutes): a report'),
     ('MAP-NAMED.tsv', 'the lines under the maps with the lands each names, as a batch reads them against the map’s rule: a report'),
     ('SET-ASIDE.tsv', 'the birds a batch set aside, each with the reason: a report'),

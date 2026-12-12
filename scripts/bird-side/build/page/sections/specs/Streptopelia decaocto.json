@@ -152,6 +152,7 @@
   {
    "part": "food",
    "title": "Food and habitat",
+   "with": ["habitat"],
    "tiles": [
     {
      "tiles": [

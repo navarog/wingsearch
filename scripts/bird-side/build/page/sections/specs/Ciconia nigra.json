@@ -19,6 +19,7 @@
   {
    "part": "lead",
    "title": "The shy stork",
+   "with": ["habitat"],
    "tiles": [
     {
      "line": {

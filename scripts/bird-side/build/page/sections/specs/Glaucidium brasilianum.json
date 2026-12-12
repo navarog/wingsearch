@@ -354,6 +354,7 @@
   {
    "part": "range",
    "title": "Where it lives",
+   "with": ["habitat"],
    "which": {
     "id": "which",
     "say": "The United States is left plain: Wikipedia’s sentence names only its south-west, and no state. In South America only the four countries that the sentence lists are filled.",
