@@ -1,16 +1,18 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { PNG } from 'pngjs'
 import { contrast } from './contrast'
 import { test, expect, tiles, drawsCard, expectPath, pressesMissed } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 
-// The list of cards as it looks (src/app/display/): the page's plain ground; a card on that ground
-// with a fine edge and no fill or shadow of a tile's own; how many cards stand in a row at each
-// width of window, and with the class that says the filters stand beside the list; the card's name
-// under the card on a narrow screen; the small line over the window's foot that says how many of
-// the cards found are shown, and the line after the last card; and the list's last row, which is
-// whole while cards are still to come.
+// The list of cards as it looks (src/app/display/): the page's plain ground, which the list has as
+// its own fill, so that its names and its last line stand on it and not on the band's picture; a
+// card on that ground with a fine edge and no fill or shadow of a tile's own; how many cards stand
+// in a row at each width of window, and with the class that says the filters stand beside the
+// list; the card's name under the card on a narrow screen; the small line over the window's foot
+// that says how many of the cards found are shown, and the line after the last card; and the
+// list's last row, which is whole while cards are still to come.
 //
 // The colours are read from the page: a rule of the list names a token of src/_tokens.scss, and a
 // test asks the browser what that token comes to, so no colour is written here a second time.
@@ -98,6 +100,7 @@ test('the page stands on a plain ground, in the page\'s ink, and on no picture',
   // What the list writes on the ground: the name under a card, where a card has one, and the line
   // after the last card. Each names its colour; a text further down the page than the window is
   // tall is not read by where `body` is drawn, so each is held to the ground's colour itself.
+  // That the ground is what is painted behind them is read from the pixels, in the tests after this one.
   await list(page, './?find=Belted%20Kingfisher')
   await expect(endLine(page)).toBeVisible()
   expect(contrast(numbers(await styleOf(page, 'app-display .list-end', 'color')), ground), 'the line after the last card, on the ground')
@@ -109,6 +112,81 @@ test('the page stands on a plain ground, in the page\'s ink, and on no picture',
     expect(contrast(numbers(await styleOf(page, '.wingsearch-title', 'color')), ground), 'the site\'s name, on the ground')
       .toBeGreaterThanOrEqual(3)
 })
+
+/**
+ * What the browser paints behind each text of `selector` that is in the window, with the letters
+ * made clear: the least contrast of the text's own colour on a pixel inside the boxes of its lines,
+ * and the share of those pixels that are under 4.5 to 1. The line over the window's foot is put
+ * away for the look: it lies over the list, and what is asked is what the list's texts stand on.
+ */
+async function behind(page: Page, selector: string) {
+  const texts = await page.evaluate(selector => [...document.querySelectorAll(selector)].map(element => {
+    const range = document.createRange()
+    range.selectNodeContents(element)
+    return {
+      text: element.textContent.trim(),
+      colour: getComputedStyle(element).color,
+      lines: Array.from(range.getClientRects(), box => ({ left: box.left, top: box.top, right: box.right, bottom: box.bottom })),
+    }
+  }), selector)
+  const clear = await page.addStyleTag({
+    content: `${selector} { color: transparent !important } app-display .shown-pill { visibility: hidden !important }`,
+  })
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+  const window = page.viewportSize()
+  const read: { text: string, least: number, under: number }[] = []
+  for (const { text, colour, lines } of texts) {
+    const ratios: number[] = []
+    for (const line of lines) {
+      // The whole pixels inside the line's box. A line that is not whole in the window is left out.
+      const clip = {
+        x: Math.ceil(line.left), y: Math.ceil(line.top),
+        width: Math.floor(line.right) - Math.ceil(line.left), height: Math.floor(line.bottom) - Math.ceil(line.top),
+      }
+      if (clip.width < 1 || clip.height < 1 || clip.x < 0 || clip.y < 0) continue
+      if (clip.x + clip.width > window.width || clip.y + clip.height > window.height) continue
+      const { data } = PNG.sync.read(await page.screenshot({ clip, scale: 'css' }))
+      for (let i = 0; i < data.length; i += 4) ratios.push(contrast(numbers(colour), [data[i], data[i + 1], data[i + 2]]))
+    }
+    if (!ratios.length) continue
+    read.push({
+      text,
+      least: ratios.reduce((least, ratio) => Math.min(least, ratio)),
+      under: ratios.filter(ratio => ratio < 4.5).length / ratios.length,
+    })
+  }
+  await clear.evaluate((style: Element) => style.remove())
+  return read
+}
+
+// The band above the list draws its bird as large as the window lets it, and that picture reaches
+// down behind the list: behind the names of the first row in a window 495 to 659px wide, where
+// three cards stand in a row, and behind the end of a short list there and in a tall window. The
+// list has the page's ground as its own fill, so its names and its last line stand on the ground
+// and not on the picture. The cookie question is answered, which is where the list stands highest.
+for (const [width, height, at, texts] of [
+  [640, 900, './', 3],
+  [560, 900, './', 3],
+  [600, 960, './?find=Belted%20Kingfisher', 2],
+  [560, 900, './?find=ospray', 2],
+  [1024, 1366, './?find=ospray', 1],
+] as const) {
+  const where = at === './' ? 'under the first rows of the whole list' : `in a list of one card (${at.slice(3)})`
+  const title = `a card's name and the line after the last card stand on the ground itself at ${width}x${height}, ${where}`
+  test(title, async ({ page, isMobile, baseURL }) => {
+    test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
+    await page.setViewportSize({ width, height })
+    await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    await list(page, at)
+    if (at !== './') await expect(endLine(page)).toBeVisible()
+
+    const read = await behind(page, 'app-display .card-name, app-display .list-end')
+    expect(read.length, 'the names and the lines that were looked at').toBeGreaterThanOrEqual(texts)
+    const faint = read.filter(text => text.least < 4.5).map(text => `"${text.text}": `
+      + `${(100 * text.under).toFixed(1)}% of what is painted behind it is under 4.5 to 1, the least ${text.least.toFixed(2)} to 1`)
+    expect(faint, 'texts of the list that do not stand on the ground').toEqual([])
+  })
+}
 
 test('a card stands on the ground with a fine edge, and its tile has no fill and no shadow of its own', async ({ page }) => {
   await list(page)

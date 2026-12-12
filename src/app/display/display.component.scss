@@ -64,7 +64,7 @@
     // contents want more room.
     grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: var(--ws-s3) 10px;
-    margin: 20px auto;
+    margin: 0 auto 20px;
     max-width: 1400px;
 }
 
@@ -191,7 +191,18 @@
     pointer-events: none;
 }
 
+// The room above the first row is the list's own margin and not the grid's: the list's box, and so
+// its fill, begins where the first row begins.
 :host {
     display: block;
+    margin-top: 20px;
     padding: 0 5px;
+}
+
+// The list has the page's ground as its own fill. The band above the list draws a picture as large
+// as the window lets it, and that picture reaches down behind the list: without a fill a card's name
+// and the line after the last card stood on the picture, and could not be read where it is dark.
+// A list that holds nothing paints nothing.
+:host:has(.card-grid > *) {
+    background-color: var(--ws-ground);
 }

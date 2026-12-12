@@ -839,6 +839,13 @@ Then the whole list is brought back and the same scroll must be told as `Scroll 
 [look-list.spec.ts](look-list.spec.ts) is about the list's look (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
 It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
 The page must stand on that ground and on no picture;
+a card's name and the line after the last card must stand on the ground itself:
+the band's bird is drawn as large as the window lets it and reaches down behind the list,
+so the test makes the letters clear,
+takes the pixels a browser paints inside the boxes of their lines,
+and fails on a pixel that the text's colour is under 4.5 to 1 on,
+under the first rows at 640x900 and 560x900 and in a list of one card at 600x960,
+560x900 and 1024x1366;
 a card must have its edge and its tile no fill and no shadow;
 the cards in a row must be what the window's width says,
 at sixteen widths,
