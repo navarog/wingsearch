@@ -230,7 +230,7 @@ test.describe('a tile of the filters', () => {
     // The sets a visitor switches are the visitor's own: the plain address is theirs, and says nothing of them.
     await addressIs(page, '')
     await expect(groupSays(page, 'expansions')).toHaveText('Base game, European expansion, Asia, Americas expansion')
-    expect(await chips(page)).toEqual(['Base game', 'European expansion', 'Asia', 'Americas expansion'])
+    await expect.poll(() => chips(page)).toEqual(['Base game', 'European expansion', 'Asia', 'Americas expansion'])
   })
 })
 
@@ -244,7 +244,7 @@ test.describe('the way a beak points', () => {
 
   test('is left, right or neither, and never two: the third tile is the birds whose beak points neither way, as the address always said them', async ({ page }) => {
     await start(page)
-    expect(await on(page)).toEqual([])
+    await expect.poll(() => on(page)).toEqual([])
     // The third tile has no picture: words stand in the picture's place.
     await expect(tile(page, 'Beak direction: Neither').locator('.tile-pic img')).toHaveCount(0)
     await expect(tile(page, 'Beak direction: Neither').locator('.tile-pic .tile-none')).toHaveText('no side')
@@ -253,44 +253,45 @@ test.describe('the way a beak points', () => {
     await tile(page, 'beak pointing left').click()
     await addressIs(page, '?beak=left')
     await lists(page, beakLeft, 'the birds whose beak points left')
-    expect(await on(page)).toEqual(['beak pointing left'])
+    await expect.poll(() => on(page)).toEqual(['beak pointing left'])
 
     // Another side takes the first one's place: left and right are never pressed together.
     await tile(page, 'beak pointing right').click()
     await addressIs(page, '?beak=right')
     await lists(page, beakRight, 'the birds whose beak points right')
-    expect(await on(page)).toEqual(['beak pointing right'])
+    await expect.poll(() => on(page)).toEqual(['beak pointing right'])
 
     // Neither way: both switches of the address off, which is what two presses on one beak used to reach.
     await tile(page, 'Beak direction: Neither').click()
     await addressIs(page, '?beak=')
     await lists(page, beakNeither, 'the birds whose beak points neither way')
-    expect(await on(page)).toEqual(['Beak direction: Neither'])
+    await expect.poll(() => on(page)).toEqual(['Beak direction: Neither'])
     await expect(tile(page, 'Beak direction: Neither')).toHaveAttribute('aria-label', 'Beak direction: Neither, on')
 
     // A press on the tile that is on takes the filter off: both ways again, and nothing in the address.
     await tile(page, 'Beak direction: Neither').click()
     await addressIs(page, '')
     await lists(page, everything, 'every card again')
-    expect(await on(page)).toEqual([])
+    await expect.poll(() => on(page)).toEqual([])
   })
 
   test('has one chip, exactly while a tile is on, and a press on the chip does what a press on that tile does', async ({ page }) => {
     await start(page)
-    expect(await chips(page)).toEqual([])
+    await expect.poll(() => chips(page)).toEqual([])
     await openFilters(page)
     for (const [name, chip, address] of [['beak pointing left', 'beak facing left', '?beak=left'], ['beak pointing right', 'beak facing right', '?beak=right'],
       ['Beak direction: Neither', 'Beak direction: Neither', '?beak=']]) {
       await tile(page, name).click()
       await addressIs(page, address)
-      expect(await chips(page), `the chips with "${name}" on`).toEqual([chip])
-      expect(await setNumber(page)).toBe(1)
+      // The address is written inside the click, and the chip is drawn in the page's next pass.
+      await expect.poll(() => chips(page), `the chips with "${name}" on`).toEqual([chip])
+      await expect.poll(() => setNumber(page)).toBe(1)
       await setChip(page, chip).click()
       await addressIs(page, '')
       await expect(setChips(page)).toHaveCount(0)
-      expect(await setNumber(page)).toBe(0)
+      await expect.poll(() => setNumber(page)).toBe(0)
       await openFilters(page)
-      expect(await on(page), `after the chip of "${name}" was pressed`).toEqual([])
+      await expect.poll(() => on(page), `after the chip of "${name}" was pressed`).toEqual([])
     }
   })
 
@@ -312,7 +313,7 @@ test.describe('the steps of the eggs and of the food cost', () => {
     await start(page)
     await expect(group(page, 'eggs').locator('button.step')).toHaveCount(7)
     await expect(group(page, 'cost').locator('button.step')).toHaveCount(4)
-    expect(await pressed(page, 'eggs')).toEqual([])
+    await expect.poll(() => pressed(page, 'eggs')).toEqual([])
     await expect(step(page, 'eggs', 1)).toHaveAttribute('aria-label', '1 egg')
     await expect(step(page, 'eggs', 4)).toHaveAttribute('aria-label', '4 eggs')
     await expect(step(page, 'cost', 3)).toHaveAttribute('aria-label', 'food cost 3')
@@ -321,7 +322,7 @@ test.describe('the steps of the eggs and of the food cost', () => {
     await step(page, 'eggs', 2).click()
     await addressIs(page, '?eggs=2')
     await lists(page, eggsOf(2), 'the birds that hold 2 eggs')
-    expect(await pressed(page, 'eggs')).toEqual([2])
+    await expect.poll(() => pressed(page, 'eggs')).toEqual([2])
     await expect(step(page, 'eggs', 2)).toHaveAttribute('aria-label', '2 eggs, on')
 
     // A number that does not stand beside it is added by itself: 2 and 4, and no bird of 3.
@@ -347,16 +348,16 @@ test.describe('the steps of the eggs and of the food cost', () => {
     for (const n of [2, 3, 4]) await step(page, 'eggs', n).click()
     await addressIs(page, '')
     await lists(page, everything, 'every card again')
-    expect(await pressed(page, 'eggs')).toEqual([])
-    expect(await chips(page)).toEqual([])
+    await expect.poll(() => pressed(page, 'eggs')).toEqual([])
+    await expect.poll(() => chips(page)).toEqual([])
   })
 
   test('open with the numbers of a range on for an address of before, and hold the list that range held', async ({ page }) => {
     await start(page, './?eggs=2-4&cost=1-2')
     await lists(page, all(eggsOf(2, 3, 4), costOf(1, 2)), 'the birds of 2 to 4 eggs that cost one or two')
-    expect(await pressed(page, 'eggs')).toEqual([2, 3, 4])
-    expect(await pressed(page, 'cost')).toEqual([1, 2])
-    expect(await chips(page)).toEqual(['2 to 4 eggs', 'cost 1 to 2'])
+    await expect.poll(() => pressed(page, 'eggs')).toEqual([2, 3, 4])
+    await expect.poll(() => pressed(page, 'cost')).toEqual([1, 2])
+    await expect.poll(() => chips(page)).toEqual(['2 to 4 eggs', 'cost 1 to 2'])
   })
 })
 
@@ -381,7 +382,7 @@ test.describe('a typed range', () => {
     await addressIs(page, '?wingspan=41-50,-flightless')
     await lists(page, wingspanIn(41, 50), 'the birds of 41 to 50 cm alone')
     await expect(star(page)).toHaveAttribute('aria-pressed', 'false')
-    expect(await chips(page)).toEqual(['wingspan 41 to 50 cm, without *'])
+    await expect.poll(() => chips(page)).toEqual(['wingspan 41 to 50 cm, without *'])
 
     // The cross empties the fields and says nothing more of the flightless birds.
     await openFilters(page)
@@ -395,8 +396,8 @@ test.describe('a typed range', () => {
     await addressIs(page, '?wingspan=flightless')
     await lists(page, starred, 'the flightless birds alone')
     await expect(star(page)).toHaveAttribute('aria-pressed', 'true')
-    expect(await chips(page)).toEqual(['wingspan * only'])
-    expect(await setNumber(page)).toBe(1)
+    await expect.poll(() => chips(page)).toEqual(['wingspan * only'])
+    await expect.poll(() => setNumber(page)).toBe(1)
   })
 
   test('of points is filled by a pill and emptied by a second press on it, and one end may stay open', async ({ page }) => {
@@ -480,7 +481,7 @@ test.describe('Reset', () => {
     await expect(rangeField(page, 'points', 'from')).toHaveValue('')
     await expect(star(page)).toHaveAttribute('aria-pressed', 'false')
     // What is left of what is set is the sets that are on.
-    expect(await chips(page)).toEqual(['Base game', 'European expansion', 'Asia', 'Americas expansion', 'Additional Asian Avians',
+    await expect.poll(() => chips(page)).toEqual(['Base game', 'European expansion', 'Asia', 'Americas expansion', 'Additional Asian Avians',
       'Birds of Canada', 'Birds of Continental Europe', 'Birds of New Zealand', 'Birds of U.S.A.'])
   })
 })
@@ -510,8 +511,9 @@ test.describe('what is set', () => {
     for (const [state, press, expected] of states) {
       await openFilters(page)
       await press()
+      // A press is drawn in the page's next pass, and a press can leave the number of chips as it was: the chips are waited for by what they say.
+      await expect.poll(() => chips(page), `the chips with ${state} set`).toEqual(expected)
       await expect.poll(() => setNumber(page), `the number on the button with ${state} set`).toBe(expected.length)
-      expect(await chips(page), `the chips with ${state} set`).toEqual(expected)
       // The number is said to a screen reader in words, after the button's own.
       if (expected.length)
         await expect(filtersButton(page)).toHaveAccessibleName(new RegExp(`^(Hide filters|Filters) ${expected.length} set$`))
@@ -535,7 +537,7 @@ test.describe('what is set', () => {
       await press()
       await expect.poll(() => search(page), `the address with ${what} set`).not.toBe('')
       await expect.poll(async () => (await shown(page)).birds, `the list with ${what} set`).toBeLessThan(BIRDS.length)
-      expect(await chips(page), `the chips with ${what} set`).toEqual([chip])
+      await expect.poll(() => chips(page), `the chips with ${what} set`).toEqual([chip])
       await setChip(page, chip).click()
       await addressIs(page, '')
       await lists(page, everything, `every card again, after the chip of ${what}`)
@@ -548,7 +550,7 @@ test.describe('what is set', () => {
     await showList(page)
     await expect(page.locator('app-understood button').first()).toBeVisible()
     await expect(setChips(page)).toHaveCount(0)
-    expect(await setNumber(page)).toBe(0)
+    await expect.poll(() => setNumber(page)).toBe(0)
     await openFilters(page)
     await expect(groupSays(page, 'habitat')).toHaveText('any')
   })
@@ -560,7 +562,7 @@ test.describe('what is set', () => {
     // No tile of the group is on: none is kept, and the list has no bird.
     expect(await group(page, 'power').locator('button.tile[aria-pressed="true"]').count()).toBe(0)
     await expect.poll(async () => (await shown(page)).birds).toBe(0)
-    expect(await chips(page)).toEqual(['not Power colour'])
+    await expect.poll(() => chips(page)).toEqual(['not Power colour'])
     await setChip(page, 'not Power colour').click()
     await addressIs(page, '')
     await lists(page, everything, 'every card again, after the chip of the group')
@@ -649,7 +651,7 @@ test.describe('what is set', () => {
       await expect(setChip(page, 'fish')).toBeHidden()
       await closeFilters(page)
       await expect(setChip(page, 'fish')).toBeVisible()
-      expect(await setNumber(page)).toBe(1)
+      await expect.poll(() => setNumber(page)).toBe(1)
     }
   })
 })
