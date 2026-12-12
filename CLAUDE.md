@@ -847,7 +847,10 @@ no `README.md` stands in `docs/` or in `.github/`;
 the pictures of `docs/readme` are the ones the README shows,
 each written by `scripts/readme/pictures.mjs` and under 400,000 bytes,
 and the README and the page of credits name the script's bird;
-and the part of the README that `scripts/images/pwa-icons.mjs` names for the sentence about the logo is there and speaks of the logo.
+the part of the README that `scripts/images/pwa-icons.mjs` names for the sentence about the logo is there and speaks of the logo;
+and the page of the plates counts the plates whose painted scene the cut left out,
+and those of them that were edited after that cut,
+as the credits the site serves have them.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -13567,6 +13570,15 @@ and the fonts.
   The list of the old books is in `docs/credits.md`, in one line, and `test/bird-side-books.test.mjs` reads it there.
   "What is counted" and "License" are in the README, every word as the tests of the count, of the plates, of the players' pictures and of the flags hold them.
   **So a change that brings plates changes three files**: the numbers in `docs/plates.md`, the share in `README.md`, and this file.
+- **A count on one of the two pages is counted from the repository's data, and never copied from an older text.**
+  The front README said "10 more plates stood in a painted scene" at a time when the cut had left the painted scene out of 12 plates of the pack: no test held the number.
+  `docs/plates.md` says how many such plates the pack has and how many of them were edited after that cut as well,
+  and `test/readme.test.mjs` holds both numbers to the credits the site serves (`scene`, and `edited` beside it, in `src/assets/data/plates.json`).
+  The reasons that page gives for the plates that are held back are the reasons a plate is held back for today,
+  by the list under `held` in `scripts/plates/decisions.json`;
+  no test holds that list of reasons,
+  so the change that takes the last plate of a reason out takes its clause out there,
+  as it does in the list of all credits.
 - **Two parts of the README are folded.**
   In "What is counted" everything from "The rest of this part is what exactly is sent." on,
   and in "License" the paragraphs that say what is not under the licence,

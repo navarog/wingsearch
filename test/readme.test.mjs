@@ -16,6 +16,9 @@
 // 5. The script that makes the logo's files says which part of the README has the sentence about the
 //    logo, by the heading's words, and the README has that heading.
 //
+// 6. A count that the page of the plates gives and that no other test holds is the pack's own: how many
+//    plates had their painted scene left out by the cut, and how many of those were edited after it.
+//
 // It reads files of the repository and nothing else: no browser is started and no request is made.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -154,4 +157,26 @@ test('the script that makes the logo\'s files names a part of the README that is
   const front = read(FRONT)
   const from = front.indexOf(`\n## ${named}\n`)
   assert.ok(from >= 0 && /\bthe site's logo\b/.test(front.slice(from, front.indexOf('\n## ', from + 1))), `the part "${named}" of README.md speaks of the site's logo`)
+})
+
+// The front README once said "10 more plates stood in a painted scene" while the pack had twelve: no test held
+// the number. The page of the plates has the sentence now, and its two numbers are counted here from the credits
+// the site serves: a credit says `scene` where the cut left a painted scene out, and `edited` where the plate
+// was edited after the cut.
+test('the page of the plates counts the plates whose painted scene was left out, and those edited after that cut, as the credits do', () => {
+  const credits = Object.values(JSON.parse(read('src/assets/data/plates.json')).plates)
+  const scene = credits.filter(credit => credit.scene)
+  const both = scene.filter(credit => credit.edited)
+  assert.ok(scene.length > 0, 'the pack has plates whose painted scene was left out: read this test again if it has none')
+  const page = read('docs/plates.md')
+  const said = /^(\d+) plates stood in a painted scene of sky, water or land, and the scene around the bird was left out as the plate was cut; [^\n]*$/m.exec(page)
+  assert.ok(said, 'docs/plates.md says how many plates stood in a painted scene that the cut left out, in a line that begins with the number')
+  assert.equal(Number(said[1]), scene.length, `docs/plates.md: ${scene.length} credits of src/assets/data/plates.json say that a painted scene was removed`)
+  const WORDS = ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve']
+  const after = /\."? (\w+) of the (\d+) (?:was|were) edited after that cut as well, and (?:its credit says|their credits say) both\.$/.exec(said[0])
+  if (both.length === 0) return assert.equal(after, null, 'docs/plates.md: no plate whose painted scene was left out was edited after that cut')
+  assert.ok(after, `docs/plates.md says, in the same line, how many of the ${scene.length} were edited after that cut as well`)
+  assert.equal(Number(after[2]), scene.length, 'docs/plates.md: the second sentence names the same number of plates')
+  assert.equal(WORDS.includes(after[1]) ? WORDS.indexOf(after[1]) : Number(after[1]), both.length,
+    `docs/plates.md: ${both.length} of the credits that say a painted scene was removed also say what an edit did`)
 })
