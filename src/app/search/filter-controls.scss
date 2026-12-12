@@ -98,6 +98,22 @@
     }
 }
 
+// In a form narrower than the sidebar's, which is a phone under about 340px, a third of the row is
+// narrower than the longest word under a tile ("Hummingbirds", heavy while its tile is on). There
+// a column takes what its tile's words need before the three share what is left, so that a word
+// is broken only where the row has no room for its words whole. A tile stays as wide as its
+// picture with the word on the picture's corner.
+@container filters (max-width: 287px) {
+    .tiles.cols-3,
+    .tiles:not(.cols-3) {
+        grid-template-columns: repeat(3, minmax(0, auto));
+
+        > .tile {
+            min-width: 64px;
+        }
+    }
+}
+
 // The steps of a number: one button a number. Seven of them are four across where the form is
 // narrow, which it is in the sidebar and on a phone.
 .steps {
