@@ -2522,7 +2522,6 @@ where each link takes its own presses and no cookie is written,
 that a press tells the count without cookies the forms' name and which form,
 once,
 and never a source,
-that a press tells Analytics nothing,
 the link's words in a German that has their row and in one that has not,
 the page on paper,
 which keeps its line and has no link,
@@ -6862,7 +6861,6 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and knows the link by its class,
   where it would otherwise take it for a link that leaves the site and count it as a source.
   The count is told nothing of the part or of the bird, and a press on this link and a press on the line after the part are one count.
-  Analytics hears nothing of it.
   Its words are `PART_WORDS` in `src/app/bird-side/part-words.ts`:
   "Propose this part" is a row of the `Other` sheets that `scripts/bird-side/add-labels.py` adds with the pages' fixed words,
   translated in no language,
@@ -8546,6 +8544,11 @@ Nothing was put in the question's place: a first visit is laid out as a visit af
 
 **What holds it.**
 `test/no-analytics.test.mjs` reads what the site is built from, its tools and its tests: no host of Google, no tag, no data layer, no id of a property, and no part of the app that served them.
+It also holds every file that a browser test imports to being a file of the repository:
+the runner loads every spec file before it starts one test,
+so a spec that imports a file that is gone,
+as one from another branch imported the tag's stand-in,
+keeps every browser test from running.
 `tools/card-pages/no-analytics.test.mjs`, part of `npm run test:pages`, reads the build for the same.
 In a browser a request to a host of Google Analytics fails any test (`GOOGLE` and `NO_GOOGLE` in `e2e/fixtures.ts`).
 `e2e/asks-nothing.spec.ts` opens every kind of page,

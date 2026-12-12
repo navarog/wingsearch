@@ -212,7 +212,6 @@ test('nothing asks: the cookie question\'s rows are retired, and no file of the 
 })
 
 // What the site sends of a game is a name for a guess, by its number and by whether it solved the
-// What the site sends of a game is a name for a guess, by its number and by whether it solved the
 // puzzle, and a name for how a game ended. What the counter makes of a name it is sent again is
 // the counter's own: it can count a visitor once for it. So the sentences say that guesses are
 // counted, and none says that every one is.

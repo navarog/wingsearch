@@ -131,3 +131,32 @@ test('a preference waits for nothing: the cookie service looks for no answer, an
   for (const handed of writes) assert.match(handed, /^[A-Za-z]+, '', -1, /, `the cleanup writes a cookie that has not run out: setCookie(${handed})`)
   assert.doesNotMatch(cleanup, /localStorage|sessionStorage|indexedDB|caches\b/, 'the cleanup touches a store')
 })
+
+// The browser tests' runner loads every spec file before it starts one test, so one file that
+// imports a file the repository does not have keeps every browser test from running. A spec that
+// came from another branch did: it imported the tag's stand-in, which is gone with the tag.
+// tsc is not run over e2e by the workflow, so this is where such an import is named first.
+test('every file a browser test imports is a file of the repository, the tag\'s stand-in among none of them', () => {
+  /**
+   * The files `file` imports by a path of its own (`./x`, `../x`) that are not there, as written.
+   * An import of the file itself begins a line; one that is indented is text of a script a test writes, and is not read.
+   */
+  const IMPORTS = /^(?:import\s+(?:[\w\s{},*$]+?\s+from\s+)?|export\s+(?:\*(?:\s+as\s+\w+)?|\{[\w\s,$]*\})\s*from\s+)['"](\.{1,2}\/[^'"]+)['"]/gm
+  const missing = (file, text) => [...text.matchAll(IMPORTS)]
+    .map(([, named]) => named)
+    .filter(named => {
+      const at = path.join(root, path.dirname(file), named)
+      return !['', '.ts', '.mjs', '.js', '.json', '/index.ts'].some(end => fs.existsSync(at + end) && fs.statSync(at + end).isFile())
+    })
+  // The reading, on the line that did it and on lines that name files that are there.
+  assert.deepEqual(missing('e2e/a.spec.ts', 'import { events, leave as leaveAnalytics, visitor } from \'./analytics-stand-in\''), ['./analytics-stand-in'])
+  assert.deepEqual(missing('e2e/a.spec.ts', 'import {\n  one,\n  two,\n} from \'../src/app/no-such-file\'\nimport \'./no-such-file.mjs\''), ['../src/app/no-such-file', './no-such-file.mjs'])
+  assert.deepEqual(missing('e2e/a.spec.ts', 'export { one } from \'./no-such-file\'\nexport * from \'./no-other-file\''), ['./no-such-file', './no-other-file'])
+  assert.deepEqual(missing('e2e/a.spec.ts', 'const script = `\n  import { run } from \'./scripts/no-such-tool.mjs\'\n`'), [])
+  assert.deepEqual(missing('e2e/a.spec.ts', 'export async function walk(page) {\n  await page.goto(\'./?find=cowbird\')\n}'), [])
+  assert.deepEqual(missing('e2e/a.spec.ts', 'import { test } from \'./fixtures\'\nimport { RULES_PAGE } from \'../src/app/store/rules-page\'\nimport { expect } from \'@playwright/test\''), [])
+  const files = filesUnder('e2e').filter(file => /\.(ts|mjs)$/.test(file))
+  assert.ok(files.length > 100, `${files.length} files of the browser tests were read`)
+  const gone = files.flatMap(file => missing(file, read(file)).map(named => `${file} imports ${named}`))
+  assert.deepEqual(gone, [], 'imports of the browser tests that name no file of the repository')
+})

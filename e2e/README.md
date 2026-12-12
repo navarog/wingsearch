@@ -4120,14 +4120,12 @@ shows where it is,
 and presses it with Enter;
 a first visit at 1280x800,
 1000x800 and 390x844,
-with the cookie question unanswered,
 where each link takes a press at its middle and just inside each end and no cookie is written;
 under the published name with the stand-in counter,
 that a press on the link tells the count the one name of a page's ways to a form and after it the correcting form,
 once however often it is pressed,
 with nothing of the form's address or of the bird in any request,
 and that a source of the same part pressed after it is told as a source;
-that Analytics is told nothing;
 a German that has the link's row and one that has not,
 with the same address;
 the page on paper,
