@@ -1972,7 +1972,9 @@ for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
       expect(guard.blockedAnalytics, 'requests to an analytics host').toEqual([])
       // Enough parts were on screen as they stood for that half of the walk to mean something.
       expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
-      expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
+      // (The floor was 40 while the walk also tried the beak mark of every card that shows a plate,
+      // some fifteen of them, which a card of the list no longer draws without a beak filter.)
+      expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(25)
       // One of the presses is the Fan Art toggle's, while the site has that filter.
       expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 20 : 19)
     })
