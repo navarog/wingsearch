@@ -1721,7 +1721,7 @@ a row here: `test/plates.test.mjs` fails on a record whose cut leaves a rectangl
 |---|---|
 | California Scrub-Jay (583) | the painter's three initials in the paint, beside the twig the jay stands on: the three rectangles lie side by side over them |
 | Plains-Wanderer (325) | one rectangle: a line of handwriting in the lower edge of the ground, under the forward bird |
-| Purple Heron (415) | one rectangle: the signature written into the water at the left, "Edwd Lear del." |
+| Purple Heron (415) | one rectangle: the signature written into the water at the left (Edwd Lear del.) |
 <!-- /rectangles -->
 
 **Every cut was judged against its scan** a second time, apart from the choosing of its settings,
@@ -2786,8 +2786,8 @@ beside its scan twice, the second time by a reader who had only the scan, the cu
 on record for the bird. A plate is here only where both looks took the cut for the whole bird
 and the plate for the card's bird; where a look found a fault, the plate was cut again with
 other settings of the same cutter and looked at again from the start, or left out. Then a script
-searched each of the seventeen pictures that were cut for the pack (the sixteen it shows and
-Pesquet's Parrot's) for paper kept as picture (opaque pixels of
+searched each of the seventeen pictures that were cut for the pack (the sixteen it showed then and
+Pesquet's Parrot's, which was held back then) for paper kept as picture (opaque pixels of
 the page's own colour), and every patch of 40 pixels and more was read against the scan,
 enlarged; for the Red Avadavat, which was searched later, every patch of 27 pixels and more. The
 Golden-Headed Manakin's picture, which came into the pack after the others, was looked at twice
