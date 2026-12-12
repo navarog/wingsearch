@@ -5828,6 +5828,7 @@ Such a language keeps what stands behind it in the list, its edition or the sent
 **A language's count is how many of its card texts are shown in English, and a language is shipped where that is at most 2 in 100.**
 A card text is a text of a card that is not its name and whose English text has a word, and it is shown in English where the language's built file has no text for it.
 A change of an English card text takes a translation run's line of that text out of the built file until the text is translated again,
+and a card text that is new in English has no line of a run until it is translated,
 so a language whose texts a run brought can come to stand past that line.
 Its line then says how many of how many card texts are shown in English, and which they are (`englishTexts`), and the language is only listed, with what stands behind it in the list kept.
 Where its cards hold it back as well, its line keeps its `heldBack`.
@@ -5877,7 +5878,7 @@ The other languages, in the order of the list:
   so a browser that asks for it gets the English site and no line;
   its files hold a machine's texts beside the printed ones,
   and it has a rulings file.
-  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries whose English words changed after its texts were made.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
 - Ukrainian (`uk`):
   only listed,
   with the publisher of its printed edition recorded,
