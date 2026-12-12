@@ -837,19 +837,20 @@ W, H = 620, 820
 BLOCK = (60, 60, 560, 760)      # the painted scene: a block with straight sides, on the page's paper
 
 
-def draw(folder):
+def draw(folder, lower=BLOCK[3]):
+    """The plate. lower: where the scene's lower side lies. At 820 the scene runs to the scan's own lower side."""
     folder = Path(folder)
     rng = np.random.default_rng(11)
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     img = np.ones((H, W, 3), np.float32) * np.array([236, 228, 205], np.float32) + rng.normal(0, 1.5, (H, W, 3))
-    x0, y0, x1, y1 = BLOCK
+    x0, y0, x1, y1 = BLOCK[:3] + (int(lower),)
     block = (xx >= x0) & (xx < x1) & (yy >= y0) & (yy < y1)
     sky = block & (yy < 470)
     img[sky] = np.array([120, 160, 170]) + rng.normal(0, 4, (int(sky.sum()), 3))
     water = block & (yy >= 470)
     img[water] = np.array([70, 105, 120]) + 12 * np.sin(yy[water] / 5)[:, None] + rng.normal(0, 4, (int(water.sum()), 3))
     # a post in the water, on which the bird stands: it runs down to 3 px above the block's lower side
-    post = (np.abs(xx - 300) < 16) & (yy >= 540) & (yy < 757)
+    post = (np.abs(xx - 300) < 16) & (yy >= 540) & (yy < y1 - 3)
     img[post] = np.array([120, 90, 60]) + rng.normal(0, 8, (int(post.sum()), 3))
     bird = ((xx - 300) / 105) ** 2 + ((yy - 400) / 150) ** 2 < 1
     img[bird] = np.array([70, 50, 40]) + 25 * np.sin(xx[bird] / 9)[:, None] + rng.normal(0, 6, (int(bird.sum()), 3))
@@ -903,11 +904,12 @@ const OVAL_LIMITS = { rim: 3, run: 34, shows: 0.05, step: 3 }
 const BOX = [70, 70, 550, 750]
 const oval = (box = BOX, more = {}) => ({ op: 'remove-background', keep: ['bird'], ground: { box, kind: 'oval' }, ...more })
 
-const madeUpPlate = () => {
+/** The made-up plate in a folder of its own. `lower`: where the scene's lower side lies, if not at 760. */
+const madeUpPlate = (...lower) => {
     const folder = mkdtempSync(join(tmpdir(), 'plate-style-oval-'))
     const record = join(folder, 'work', '7.json'), scan = join(folder, 'scan.png')
     const python_ = (...args) => spawnSync(python, ['-B', '-c', MADE_UP, ...args], quiet)
-    const drawn = python_('draw', folder)
+    const drawn = python_('draw', folder, ...lower)
     assert.equal(drawn.status, 0, drawn.stderr)
     const where = ['--pack-records', join(folder, 'records.json'), '--pack', join(folder, 'pack'), '--masks', join(folder, 'masks')]
     const withOps = ops => writeFileSync(record, JSON.stringify({ ...JSON.parse(readFileSync(record, 'utf8')), ops }, null, 2))
@@ -1002,6 +1004,23 @@ test('an oval whose box reaches past the cut\'s window is red', withTheTool, () 
     } finally {
         plate.close()
     }
+    // On that plate the scene's own side cuts such an oval as well. So the same on a plate whose scene runs down to
+    // the scan's lower side (820), past the cut's window, which ends at 804: the cutter leaves the scan's margin out.
+    // An oval that ends on the window's side is green. One that reaches 16 px past it is cut by that side where it
+    // shows next to nothing: its rim lies outside the window and is clear, no straight run is counted where it
+    // shows so little, and no bird is lowered. The window alone says that a side cuts the ellipse.
+    const toTheSide = madeUpPlate('820')
+    try {
+        const within = toTheSide.measure([oval([70, 70, 550, 804])])
+        assert.deepEqual(within.red, [])
+        assert.equal(within.ground.inside_the_window, true)
+        const past = toTheSide.measure([oval([70, 70, 550, 820])])
+        assert.deepEqual(past.red, ['ground'])
+        assert.deepEqual(past.ground, { kind: 'oval', grounds: 1, box: [70, 70, 550, 820], window: [13, 16, 607, 804], inside_the_window: false,
+            width_to_birds: 2.3, height_to_birds: 2.51, rim: 0, cut_by_a_side: { bottom: 0, top: 0, right: 0, left: 0 }, birds_lowered: 0, ok: false })
+    } finally {
+        toTheSide.close()
+    }
 })
 
 test('an oval whose rim is not clear is red: a scene left standing at the rim, and a sliver of opacity along it', withTheTool, () => {
@@ -1074,6 +1093,15 @@ test('an oval that lowers a bird\'s pixels is red, also where the whole-bird che
         assert.equal(faded.ground.ok, false)
         // Kept by its own mask the bird loses nothing, wherever in the oval it lies.
         assert.equal(plate.measure([oval()]).ground.birds_lowered, 0)
+        // Nor where it reaches out of the oval, as a swimming bird reaches out of its water: this oval begins at 380
+        // and the bird's head is at 250. Kept by its mask the bird crosses the rim whole, and the rim is clear beside it.
+        const swimming = plate.measure([oval([100, 380, 500, 700])])
+        assert.deepEqual(swimming.red, [])
+        assert.deepEqual([swimming.ground.rim, swimming.ground.birds_lowered], [0, 0])
+        // Without its mask the oval cuts that bird off: the whole-bird check says so as well.
+        const cutOff = plate.measure([{ op: 'remove-background', keep: [], ground: { box: [100, 380, 500, 700], kind: 'oval' } }])
+        assert.deepEqual(cutOff.red, ['whole_bird', 'ground'])
+        assert.ok(cutOff.ground.birds_lowered > 10000, `${cutOff.ground.birds_lowered} pixels of the bird are lowered`)
     } finally {
         plate.close()
     }
