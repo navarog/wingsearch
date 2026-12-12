@@ -1,0 +1,209 @@
+// The controls of the filters, group by group: the heads of the groups, the grids of tiles, the
+// steps, and the switches at the form's end. A tile, a typed range and the chips have stylesheets
+// of their own beside their components. Every colour, face, type size and corner is a token of the
+// new look (src/_tokens.scss); the measures are the form's own.
+
+.fgroup {
+    margin: 0;
+    padding: 10px 0 var(--ws-s3);
+    border-top: 1px solid var(--ws-line);
+
+    &:first-child {
+        padding-top: 2px;
+        border-top: 0;
+    }
+}
+
+// A group's head: its name, and at the line's end what the group has set.
+.fhead {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 6px;
+
+    h3 {
+        display: flex;
+        flex: none;
+        align-items: center;
+        gap: var(--ws-s2);
+        max-width: 100%;
+        margin: 0;
+        color: var(--ws-ink);
+        font: 600 var(--ws-t-body)/1.2 var(--ws-f-text);
+        letter-spacing: normal;
+
+        img {
+            height: 20px;
+            max-width: 52px;
+        }
+
+        .wide-mark {
+            height: 18px;
+            max-width: 90px;
+        }
+
+        // The sheet has some of the names in small letters.
+        span::first-letter {
+            text-transform: uppercase;
+        }
+    }
+}
+
+.now {
+    min-width: 0;
+    color: var(--ws-ink-2);
+    font: 400 var(--ws-t-fine)/1.2 var(--ws-f-text);
+    text-align: right;
+    overflow-wrap: anywhere;
+
+    &.is-set {
+        color: var(--ws-ink);
+        font-weight: 700;
+    }
+}
+
+.fhint {
+    margin: -2px 0 var(--ws-s2);
+    color: var(--ws-ink-2);
+    font: 400 var(--ws-t-fine)/1.25 var(--ws-f-text);
+    letter-spacing: normal;
+}
+
+// The tiles of a group, so many across.
+.tiles {
+    display: grid;
+    gap: var(--ws-s2) var(--ws-s1);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    &.cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    &.cols-5 {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+// The steps of a number: one button a number. Seven of them are four across where the form is
+// narrow, which it is in the sidebar and on a phone.
+.steps {
+    display: grid;
+    gap: var(--ws-s1);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    &.seven {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+}
+
+@container filters (max-width: 400px) {
+    .steps.seven {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: 46px;
+    margin: 0;
+    padding: var(--ws-s1) 0 3px;
+    border: 2px solid var(--ws-edge);
+    border-radius: 12px;
+    background: var(--ws-ground);
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small)/1 var(--ws-f-text);
+    letter-spacing: normal;
+    white-space: nowrap;
+    cursor: pointer;
+
+    img {
+        height: 20px;
+        max-width: 20px;
+    }
+
+    // On is said by a heavier edge, the number under a line, and the name.
+    &[aria-pressed="true"] {
+        border-width: 3px;
+        border-color: var(--ws-accent);
+        background: var(--ws-accent-soft);
+
+        .step-n {
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+}
+
+// What the groups have no place for: the two switches and the display of the birds.
+.more {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ws-s2) var(--ws-s3);
+}
+
+// A switch: a symbol, its words and its number. Off, its edge is thin and its ground the form's;
+// on, the edge is heavy and the words stand under a line, as on a step.
+.switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-sizing: border-box;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 var(--ws-s3);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-ground);
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    letter-spacing: normal;
+    cursor: pointer;
+
+    mat-icon {
+        flex: none;
+        width: 20px;
+        height: 20px;
+        font-size: 20px;
+    }
+
+    .switch-n {
+        color: var(--ws-ink-2);
+        font-weight: 400;
+    }
+
+    &[aria-checked="true"],
+    &[aria-pressed="true"] {
+        padding: 0 11px;
+        border-width: 3px;
+        border-color: var(--ws-accent);
+        background: var(--ws-accent-soft);
+
+        .switch-word {
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+}
+
+.fan-art-wrapper {
+    display: flex;
+}

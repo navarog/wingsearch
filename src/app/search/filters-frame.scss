@@ -1,6 +1,6 @@
 // The frame of the search form: the search row, which stays at the window's top, the row under it,
 // and the filters, beside the list or in its place. The controls inside the filters are styled by
-// search.component.scss, filter-rows.scss and keyboard.scss. Every colour, face, type size and
+// search.component.scss, filter-controls.scss and keyboard.scss. Every colour, face, type size and
 // corner here is a token of the new look (src/_tokens.scss); the widths and the steps of the
 // window are the frame's own.
 
@@ -245,6 +245,30 @@
     }
 }
 
+// How many filters are set, on a button that shows the filters.
+.badge {
+    display: inline-grid;
+    place-items: center;
+    box-sizing: border-box;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-accent);
+    color: var(--ws-on-accent);
+    font: 700 var(--ws-t-fine)/1 var(--ws-f-text);
+}
+
+.dockbtn .badge {
+    margin-left: 6px;
+}
+
+// The chips of what is set are not drawn while the filters stand in the list's place: the groups
+// of the filters say there what each has set.
+.found.in-place app-filter-chips {
+    display: none;
+}
+
 .fieldbtn:focus-visible,
 .dockbtn:focus-visible,
 .btn:focus-visible,
@@ -273,13 +297,6 @@
 
 .lay.is-open .filters {
     display: block;
-}
-
-// A slider learns its width when the filters are shown, and its handles go to their places then.
-// At once, for that moment: the slider's own slide, which is for a press on its track, took them
-// there from the start of the track in a third of a second, every time the filters were shown.
-.filters.settling ::ng-deep .ngx-slider * {
-    transition: none !important;
 }
 
 .filters-head {
@@ -393,9 +410,9 @@
         top: calc(var(--ws-field-h) + var(--ws-s3));
         max-height: calc(100vh - var(--ws-field-h) - var(--ws-s5));
         margin-bottom: 0;
-        // Up and down only: the form is as wide as the sidebar's inside, and a word that begins a
-        // little before its control (the first word under a slider) stands in the sidebar's own
-        // room at its sides, where it is drawn whole.
+        // Up and down only: the form is as wide as the sidebar's inside, and what begins a little
+        // before its control (the word on a tile's corner) stands in the sidebar's own room at its
+        // sides, where it is drawn whole.
         overflow-x: hidden;
         overflow-y: auto;
         scrollbar-width: thin;

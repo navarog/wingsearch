@@ -5,13 +5,13 @@ import {
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard, SearchQuery, Understood, englishOnly } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery, Understood, englishOnly, isBirdCard, isHummingbirdCard } from '../store/app.interfaces'
 import { stillTyped } from '../store/sentence-search'
-import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
-import { choose, everything, showsEverything } from '../store/filter-choice'
+import { AddressView, RANGE_STEPS, defaultQuery, stepsOf, stepsSet } from '../store/view-address'
+import { BeakSide, beakSide, choose, chooseBeak, chooseStep, showsEverything } from '../store/filter-choice'
+import { Held } from '../store/typed-range'
 import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
-import { LabelType, Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
 import { InputModalityDetector } from '@angular/cdk/a11y'
@@ -30,24 +30,32 @@ import { showsRow } from './understood/understood.component'
 import { FILTERS_BESIDE } from './filters-beside'
 import { enterOnce, stateLine } from './three-states'
 import { enterPressesOnce } from '../held-enter'
+import {
+  BEAK_TILES, EXPANSION_TILES, FOOD_TILES, HABITAT_TILES, KIND_TILES, NEST_TILES, PACK_TILES, POWER_TILES, Tile
+} from './filter-tiles'
+import { FilterGroup, SetFilter, whatIsSet } from './what-is-set'
 
 // How many cards the list holds, as the page's heading says it and as the button says it that
 // closes the filters and shows the list: a sentence for one card and one for any other number.
 const FOUND = { one: phrase('1 card'), many: phrase('{n} cards') }
 const SHOW = { one: phrase('Show 1 card'), many: phrase('Show {n} cards') }
 
-// The names of the habitats' counts (stats.component.html): what a press on one is told by.
-const HABITAT_NAMES = {
-  forest: phrase('forest birds'),
-  grassland: phrase('grassland birds'),
-  wetland: phrase('wetland birds'),
-}
+// How many filters are set, as a button that shows the filters says it to a screen reader.
+const SET = { one: phrase('1 set'), many: phrase('{n} set') }
+
+// What a step of the eggs and of the food cost is called, and the two texts that the name of the
+// beak that points neither way is made of.
+const EGGS = { one: phrase('1 egg'), many: phrase('{n} eggs') }
+const COST = phrase('food cost {n}')
+const BEAK = { heading: phrase('Beak direction'), neither: phrase('Neither') }
+
+const NOTHING_SET: SetFilter[] = []
 
 @Component({
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss', './filters-frame.scss', './filter-rows.scss', './keyboard.scss'],
+  styleUrls: ['./search.component.scss', './filters-frame.scss', './filter-controls.scss', './keyboard.scss'],
   // While the row of chips shows anything, the line of a first visit above it is no lower edge
   // (first-visit.component.scss). Escape closes the filters where they stand in the list's place.
   host: { '[class.with-chips]': 'showsRow()', '(keydown.escape)': 'onEscape($event)' },
@@ -98,15 +106,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
   readonly filtersHeld = signal(false)
   /** The button that opened the filters, which the keyboard is handed back to when Escape closes them. */
   private opener: HTMLElement | null = null
-  /**
-   * Whether the filters were shown a moment ago. While they are hidden they are not laid out, so a
-   * slider learns its width when they are shown and puts its handles in their places then. For that
-   * moment they go there at once (filters-frame.scss): left to itself the slider slides them there
-   * from the start of its track, as it slides a handle to a press on the track.
-   */
-  readonly settling = signal(false)
-  private settled?: ReturnType<typeof setTimeout>
-
   @ViewChild('bandEnd') private bandEnd: ElementRef<HTMLElement>
   @ViewChild('filtersLine') private filtersLine: ElementRef<HTMLElement>
   @ViewChild('fieldRow') private fieldRow: ElementRef<HTMLElement>
@@ -140,15 +139,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
     const crossed = (now: MediaQueryListEvent) => {
       this.wide.set(now.matches)
       this.filtersOpen.set(now.matches)
-      if (now.matches) {
-        this.settle()
-      }
     }
     this.besideFrom.addEventListener('change', crossed)
-    this.destroyed.onDestroy(() => {
-      this.besideFrom.removeEventListener('change', crossed)
-      clearTimeout(this.settled)
-    })
+    this.destroyed.onDestroy(() => this.besideFrom.removeEventListener('change', crossed))
   }
 
   ngAfterViewInit(): void {
@@ -201,13 +194,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.setFilters(false)
   }
 
-  /** The filters are being shown: for a fifth of a second their sliders put their handles in place at once. */
-  private settle() {
-    this.settling.set(true)
-    clearTimeout(this.settled)
-    this.settled = setTimeout(() => this.settling.set(false), 200)
-  }
-
   /**
    * Shows or hides the filters. In a narrow window the page is brought to the row under the search
    * row, which the filters or the list then follow. The keyboard goes with what a press took away:
@@ -220,7 +206,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.filtersOpen.set(open)
     if (open) {
       this.opener = by ?? null
-      this.settle()
     }
     afterNextRender(() => {
       if (narrow) {
@@ -305,15 +290,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
     return count === 1 ? this.words(words.one) : this.translate.transform(words.many, { n: count })
   }
 
-  // `display` is a text of the translators' sheet: the template hands it to the lookup.
-  readonly supportedExpansions = [
-    { value: 'core', display: phrase('Base game') },
-    { value: 'european', display: phrase('European expansion') },
-    { value: 'oceania', display: phrase('Oceania expansion') },
-    { value: 'asia', display: phrase('Asia') },
-    { value: 'americas', display: phrase('Americas expansion') },
-  ]
-
   // The "Bird display" select at the foot of the open panel. The template says each name with
   // `appWords`, which follows a language file that arrives after the select is drawn.
   readonly assetPacks = [
@@ -323,55 +299,15 @@ export class SearchComponent implements OnInit, AfterViewInit {
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
-  // The buttons of the filter rows, in the order they stand. `icon` is the file in assets/icons/png
-  // that draws the button, `name` what a screen reader calls it, and `eventLabel` what Analytics is
-  // told with a click: all of them as they were when each button was written out in the template
-  // (five of the promo packs have always sent an empty label). A `name` is a text of the
-  // translators' sheet: the template hands it to the lookup, and the button says whether the
-  // name it got is English.
-  readonly powerButtons = ['brown', 'pink', 'white', 'teal', 'yellow']
-
-  readonly powerNames: { [color: string]: string } = {
-    brown: phrase('brown power'),
-    pink: phrase('pink power'),
-    white: phrase('white power'),
-    teal: phrase('teal power'),
-    yellow: phrase('yellow power'),
-  }
-
-  readonly foodButtons = [
-    { food: 'invertebrate', icon: 'invertebrate', name: phrase('invertebrate'), eventLabel: 'invertebrate' },
-    { food: 'seed', icon: 'seed', name: phrase('seed'), eventLabel: 'seed' },
-    { food: 'fruit', icon: 'fruit', name: phrase('fruit'), eventLabel: 'fruit' },
-    { food: 'fish', icon: 'fish', name: phrase('fish'), eventLabel: 'fish' },
-    { food: 'rodent', icon: 'rodent', name: phrase('rodent'), eventLabel: 'rodent' },
-    { food: 'nectar', icon: 'nectar', name: phrase('nectar'), eventLabel: 'nectar' },
-    { food: 'wild (food)', icon: 'wild', name: phrase('wild (food)'), eventLabel: 'wild' },
-    { food: 'no-food', icon: 'no-food', name: phrase('no-food'), eventLabel: 'no-food' },
-  ]
-
-  readonly nestButtons = [
-    { nest: 'bowl', icon: 'bowl', name: phrase('bowl nest') },
-    { nest: 'cavity', icon: 'cavity', name: phrase('cavity nest') },
-    { nest: 'ground', icon: 'ground', name: phrase('ground nest') },
-    { nest: 'platform', icon: 'platform', name: phrase('platform nest') },
-    { nest: 'wild', icon: 'star', name: phrase('wild nest') },
-    { nest: 'none', icon: 'none', name: phrase('no nest') },
-  ]
-
-  readonly beakButtons = [
-    { beak: 'left', icon: 'beak_pointing_left', name: phrase('beak pointing left') },
-    { beak: 'right', icon: 'beak_pointing_right', name: phrase('beak pointing right') },
-  ]
-
-  readonly packButtons = [
-    { pack: 'promoAsia', icon: 'promo_asia', name: phrase('Additional Asian Avians'), eventLabel: 'promoAsia' },
-    { pack: 'promoUK', icon: 'promo_uk', name: phrase('British Birds'), eventLabel: '' },
-    { pack: 'promoCA', icon: 'promo_ca', name: phrase('Birds of Canada'), eventLabel: '' },
-    { pack: 'promoEurope', icon: 'promo_europe', name: phrase('Birds of Continental Europe'), eventLabel: '' },
-    { pack: 'promoNZ', icon: 'promo_nz', name: phrase('Birds of New Zealand'), eventLabel: '' },
-    { pack: 'promoUS', icon: 'promo_us', name: phrase('Birds of U.S.A.'), eventLabel: '' },
-  ]
+  // The tiles of the groups, in the order they stand (filter-tiles.ts), and the numbers that have a step.
+  readonly kindTiles = KIND_TILES
+  readonly habitatTiles = HABITAT_TILES
+  readonly nestTiles = NEST_TILES
+  readonly beakTiles = BEAK_TILES
+  readonly expansionTiles = EXPANSION_TILES
+  readonly packTiles = PACK_TILES
+  readonly eggSteps = RANGE_STEPS.eggs
+  readonly costSteps = RANGE_STEPS.foodCost
 
   // The form as a first visit shows it; the constructor puts the address's view in its place.
   query: SearchQuery = defaultQuery()
@@ -386,64 +322,25 @@ export class SearchComponent implements OnInit, AfterViewInit {
   understood: Observable<Understood>
   readonly showsRow = this.store.selectSignal(({ app }) => showsRow(app.understood))
 
-  // ariaLabel/ariaLabelHigh name the two handles of each range; without them ngx-slider names
-  // them "ngx-slider" and "ngx-slider-max". The slider takes its words as plain strings in its
-  // options, so each set of options is made again when the language changes, and only then: a new
-  // object makes the slider build itself again.
-  readonly eggOptions = computed<Options>(() => ({
-    showTicksValues: true,
-    ariaLabel: this.words('Fewest eggs'),
-    ariaLabelHigh: this.words('Most eggs'),
-    stepsArray: RANGE_STEPS.eggs.map(value => ({ value }))
-  }))
+  /** The numbers of the list's cards, which the tiles of the kinds and of the habitats show. */
+  private readonly stats = this.store.selectSignal(({ app }) => app.displayedStats)
 
-  readonly pointOptions = computed<Options>(() => ({
-    showTicksValues: true,
-    ariaLabel: this.words('Fewest points'),
-    ariaLabelHigh: this.words('Most points'),
-    stepsArray: RANGE_STEPS.points.map(value => ({ value }))
-  }))
-
-  // The two ends of the wingspan slider are words, and under the slider they stand in capitals.
-  // The capitals are made here and not by the stylesheet: a browser makes capitals by the rules of
-  // the language the page says it is in, and a word the language has no text for is English. On
-  // the Turkish site `text-transform: uppercase` set `min` as `MİN`. The slider draws a tick's
-  // text as plain text, so the tick cannot be marked as English the way an element of a template
-  // is; the word is set in the capitals of the language it is in instead. The handles read the
-  // word out as it is written.
-  readonly wingspanOptions = computed<Options>(() => {
-    const ends = new Map([[0, phrase('min')], [500, phrase('max')]].map(([value, text]: [number, string]) => {
-      const word = this.words(text)
-      return [value, { word, capitals: word.toLocaleUpperCase(this.translate.inEnglish(text) ? 'en' : this.translate.language()) }]
-    }))
-    return {
-      showTicksValues: true,
-      ariaLabel: this.words('Smallest wingspan'),
-      ariaLabelHigh: this.words('Largest wingspan'),
-      stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
-      translate: (value, label) => {
-        const end = ends.get(value)
-        if (!end) { return value.toString() }
-        return label === LabelType.TickValue ? end.capitals : end.word
-      }
+  /**
+   * What the site's birds hold, for the line under a typed range that says no card holds such a
+   * number: the lowest and the highest points and wingspan of a bird, and what the hummingbird
+   * cards hold. A wingspan printed as `*` is no number.
+   */
+  private readonly cards = this.store.selectSignal(({ app }) => app.birdCards)
+  readonly held = computed<{ points: Held, wingspan: Held }>(() => {
+    const of = (field: 'Victory points' | 'Wingspan'): Held => {
+      const birds = this.cards().filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
+      const hummingbird = this.cards().find(isHummingbirdCard)
+      return { lo: Math.min(...birds), hi: Math.max(...birds), hummingbirds: Number(hummingbird?.[field] ?? 0) }
     }
+    return { points: of('Victory points'), wingspan: of('Wingspan') }
   })
 
-  readonly foodCostOptions = computed<Options>(() => ({
-    showTicksValues: true,
-    ariaLabel: this.words('Lowest food cost'),
-    ariaLabelHigh: this.words('Highest food cost'),
-    stepsArray: RANGE_STEPS.foodCost.map(value => ({ value })),
-  }))
-
-  // What the sliders are bound to; copied into the query when a handle is let go.
-  eggs = { ...this.query.eggs }
-  points = { ...this.query.points }
-  wingspan = { ...this.query.wingspan }
-  foodCost = { ...this.query.foodCost }
-
   language = 'en'
-  selectedExpansions = ['core', 'european', 'oceania', 'asia', 'americas']
   assetPack = DEFAULT_ASSET_PACK
 
   @ViewChild(MatAutocompleteTrigger)
@@ -485,32 +382,91 @@ export class SearchComponent implements OnInit, AfterViewInit {
       || this.query.promoPack.promoNZ
   }
 
-  // The buttons a row shows: a power colour or a food that no switched-on set has is left out.
-  offeredPowers(): string[] {
-    return this.powerButtons.filter(color =>
-      (color !== 'teal' || this.tealColorEnabled()) && (color !== 'yellow' || this.yellowColorEnabled()))
+  // The tiles a group shows: a power colour or a food that no switched-on set has is left out.
+  offeredPowers(): Tile[] {
+    return POWER_TILES.filter(tile =>
+      (tile.value !== 'teal' || this.tealColorEnabled()) && (tile.value !== 'yellow' || this.yellowColorEnabled()))
   }
 
-  offeredFoods() {
-    return this.foodButtons.filter(button => button.food !== 'nectar' || this.nectarEnabled())
+  offeredFoods(): Tile[] {
+    return FOOD_TILES.filter(tile => tile.value !== 'nectar' || this.nectarEnabled())
   }
 
-  // Whether a row takes anything out of the list. Such a row marks what it keeps and shows the
-  // button that takes its filter away.
+  // Whether a group takes anything out of the list: then its tiles say which values it keeps.
   powerFilters(): boolean {
-    return !showsEverything(this.query.colors, this.offeredPowers())
+    return !showsEverything(this.query.colors, this.offeredPowers().map(tile => tile.value))
   }
 
   nestFilters(): boolean {
-    return !showsEverything(this.query.nest, this.nestButtons.map(button => button.nest))
+    return !showsEverything(this.query.nest, NEST_TILES.map(tile => tile.value))
   }
 
-  beakFilters(): boolean {
-    return !showsEverything(this.query.beak, this.beakButtons.map(button => button.beak))
+  /** How many cards of a kind the list holds, and how many birds of a habitat. */
+  kindCount(kind: string): number {
+    const stats = this.stats()
+    return kind === 'birds' ? stats.birdCards : kind === 'hummingbirds' ? stats.hummingbirdCards : stats.bonusCards
   }
 
-  foodFilters(): boolean {
-    return Object.values(this.query.food).some(state => state !== 0)
+  habitatCount(habitat: string): number {
+    return this.stats().habitat[habitat]
+  }
+
+  // ---- What is set ----
+  //
+  // One list says what the filters have set (what-is-set.ts). The chips over the list, the line at
+  // the head of each group and the number on the buttons that show the filters are made of it.
+  // It is made anew when the form's query changes, and when a bonus card gets another name.
+  private readonly asked = signal<SearchQuery>(this.query)
+  private readonly bonusNow = this.store.selectSignal(({ app }) => app.bonusCards)
+
+  readonly set = computed<SetFilter[]>(() => {
+    const query = this.asked()
+    return whatIsSet(query, {
+      powers: this.offeredPowers().map(tile => tile.value),
+      foods: this.offeredFoods().map(tile => tile.value),
+      fanArt: this.hasFanArtFilter,
+    }, this.bonusNow())
+  })
+
+  private readonly byGroup = computed(() => {
+    const groups: { [group in FilterGroup]?: SetFilter[] } = {}
+    this.set().forEach(filter => (groups[filter.group] ??= []).push(filter))
+    return groups
+  })
+
+  /** What one group has set. */
+  of(group: FilterGroup): SetFilter[] {
+    return this.byGroup()[group] ?? NOTHING_SET
+  }
+
+  /** How many filters are set, as a button that shows the filters says it to a screen reader. */
+  setLine(): string {
+    const n = this.set().length
+    return n === 1 ? this.words(SET.one) : this.translate.transform(SET.many, { n })
+  }
+
+  setEnglish(): boolean {
+    return this.english(this.set().length === 1 ? SET.one : SET.many)
+  }
+
+  /**
+   * A chip over the list was pressed: its filter is taken off. The chip is gone with it, so the
+   * keyboard goes to the chip that stands in its place now, or to the last one, or, with none
+   * left, to the button of the row that shows the filters.
+   */
+  unset(filter: SetFilter, index: number) {
+    const before = this.query
+    this.query = filter.without(this.query)
+    this.keepSets(before)
+    if (filter.group === 'bonus' || filter.group === 'expansions') {
+      this.onBonusChange()
+    }
+    this.onQueryChange('chips')
+    afterNextRender(() => {
+      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.found .tag')
+      const next = chips[Math.min(index, chips.length - 1)] ?? this.rowToggle?.nativeElement
+      next?.focus({ preventScroll: true })
+    }, { injector: this.injector })
   }
 
   ngOnInit(): void {
@@ -555,6 +511,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
       if (asText.length !== this.query.asText.length)
         this.query = { ...this.query, asText }
     }
+    this.asked.set({ ...this.query })
     this.store.dispatch(search(this.query))
     this.address.show({ query: this.query, language: this.language })
   }
@@ -562,11 +519,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
   /** Puts a view the address asks for into the form. */
   private take({ query, language }: AddressView) {
     this.query = query
-    this.eggs = { ...query.eggs }
-    this.points = { ...query.points }
-    this.wingspan = { ...query.wingspan }
-    this.foodCost = { ...query.foodCost }
-    this.selectedExpansions = Object.entries(query.expansion).reduce((acc, entry) => entry[1] ? [...acc, entry[0]] : acc, [])
+    this.asked.set({ ...query })
     this.language = language
   }
 
@@ -631,21 +584,24 @@ export class SearchComponent implements OnInit, AfterViewInit {
     }
   }
 
-  onStatsChange(stats) {
-    const was = this.query.stats.habitat
-    this.query.stats = stats
+  // The kinds of card are switches that are on from the start: a press takes a kind out of the list
+  // or puts it back.
+  toggleKind(kind: string) {
+    this.query = { ...this.query, stats: { ...this.query.stats, [kind]: !this.query.stats[kind] } }
     this.onQueryChange()
-    // A habitat's count has three states, like a food: a press on one is told.
-    const habitat = Object.keys(HABITAT_NAMES).find(name => stats.habitat[name] !== was[name])
-    if (habitat) {
-      this.tell(HABITAT_NAMES[habitat], stats.habitat[habitat])
-    }
   }
 
-  // The other stats toggles are the stats bar's own; this one lives in the filter form, so it
-  // goes through the same handler by hand.
+  // A habitat has three states, like a food: a press goes one further, and is told.
+  toggleHabitat(habitat: string) {
+    const state = (this.query.stats.habitat[habitat] + 1) % 3
+    this.query = { ...this.query, stats: { ...this.query.stats, habitat: { ...this.query.stats.habitat, [habitat]: state } } }
+    this.onQueryChange()
+    this.tell(HABITAT_TILES.find(tile => tile.value === habitat).name, state)
+  }
+
   toggleRulings() {
-    this.onStatsChange({ ...this.query.stats, rulings: !this.query.stats.rulings })
+    this.query = { ...this.query, stats: { ...this.query.stats, rulings: !this.query.stats.rulings } }
+    this.onQueryChange()
   }
 
   clearFilter() {
@@ -664,23 +620,35 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.onQueryChange()
   }
 
-  onEggsChange() {
-    this.query = { ...this.query, eggs: { ...this.eggs } }
+  // Eggs and food cost: one button a number, each pressed by itself (store/filter-choice.ts). With
+  // every number in the list no step is pressed, and a press keeps the one that was pressed.
+  stepOn(field: 'eggs' | 'foodCost', step: number): boolean {
+    const held = stepsOf(this.query[field], RANGE_STEPS[field])
+    return held.length < RANGE_STEPS[field].length && held.includes(step)
+  }
+
+  pressStep(field: 'eggs' | 'foodCost', step: number) {
+    const all = RANGE_STEPS[field]
+    this.query = { ...this.query, [field]: stepsSet(chooseStep(stepsOf(this.query[field], all), step, all), all) }
     this.onQueryChange()
   }
 
-  onPointsChange() {
-    this.query = { ...this.query, points: { ...this.points } }
-    this.onQueryChange()
+  /** A step's name for a screen reader: what it stands for, and that it is on. */
+  eggsName(step: number): string {
+    return this.named(step === 1 ? this.words(EGGS.one) : this.translate.transform(EGGS.many, { n: step }), this.stepOn('eggs', step))
   }
 
-  onWingspanChange() {
-    this.query = { ...this.query, wingspan: { ...this.wingspan } }
-    this.onQueryChange()
+  costName(step: number): string {
+    return this.named(this.translate.transform(COST, { n: step }), this.stepOn('foodCost', step))
   }
 
-  onFoodCostChange() {
-    this.query = { ...this.query, foodCost: { ...this.foodCost } }
+  private named(name: string, on: boolean): string {
+    return on ? `${name}, ${this.words('on')}` : name
+  }
+
+  /** A typed range of points or of wingspan, as its two fields and its pills say it (filter-range). */
+  setRange(field: 'points' | 'wingspan', range: SearchQuery['wingspan']) {
+    this.query = { ...this.query, [field]: range }
     this.onQueryChange()
   }
 
@@ -701,36 +669,57 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.autocomplete.openPanel()
   }
 
-  togglePack(promoPack: string) {
-    const on = !this.query.promoPack[promoPack]
-    this.query = {
-      ...this.query,
-      promoPack: {
-        ...this.query.promoPack, [promoPack]: on
-      }
-    }
-
-    // The cookies keep the visitor's own packs with this one switched, not the view's: when the
-    // view came from a link, its other packs are the link's and are not the visitor's to keep.
-    this.address.home.promoPack = { ...this.address.home.promoPack, [promoPack]: on }
-    Object.entries(this.address.home.promoPack).forEach(entry =>
-      this.cookies.setCookie(`expansion.${entry[0]}`, entry[1] ? '1' : '0', 365)
-    )
-
+  // The sets a player has: switches, each pressed by itself. With none of the expansions on the
+  // list has no card, as it had with none chosen in the list of expansions.
+  toggleExpansion(expansion: string) {
+    const before = this.query
+    this.query = { ...this.query, expansion: { ...this.query.expansion, [expansion]: !this.query.expansion[expansion] } }
+    this.keepSets(before)
+    this.onBonusChange()
     this.onQueryChange()
   }
 
-  // Power colour, nest type and beak: a bird has exactly one of each, and the row says which of them
-  // are in the list. With all of them in it, a click keeps the one that was clicked (filter-choice.ts).
+  togglePack(promoPack: string) {
+    const before = this.query
+    this.query = { ...this.query, promoPack: { ...this.query.promoPack, [promoPack]: !this.query.promoPack[promoPack] } }
+    this.keepSets(before)
+    this.onQueryChange()
+  }
+
+  /**
+   * The cookies keep the visitor's own sets with what they have just switched, not the view's: when
+   * the view came from a link, its other sets are the link's and are not the visitor's to keep.
+   */
+  private keepSets(before: SearchQuery) {
+    for (const group of ['expansion', 'promoPack'] as const) {
+      const switched = Object.keys(before[group]).filter(name => before[group][name] !== this.query[group][name])
+      if (!switched.length) {
+        continue
+      }
+      const own = { ...this.address.home[group] }
+      switched.forEach(name => own[name] = this.query[group][name])
+      // @ts-ignore
+      this.address.home[group] = own
+      Object.entries(own).forEach(entry => this.cookies.setCookie(`expansion.${entry[0]}`, entry[1] ? '1' : '0', 365))
+    }
+  }
+
+  /** A pack's name for a screen reader: one text with the pack's name in it. */
+  packName(name: string): string {
+    return this.translate.transform('{pack} promo pack', { pack: this.words(name) })
+  }
+
+  // Power colour and nest type: a bird has exactly one of each, and the group says which of them are
+  // in the list. With all of them in it, a press keeps the one that was pressed (filter-choice.ts).
   togglePower(color: string) {
-    this.query = { ...this.query, colors: choose(this.query.colors, color, this.offeredPowers()) }
+    this.query = { ...this.query, colors: choose(this.query.colors, color, this.offeredPowers().map(tile => tile.value)) }
     this.onQueryChange()
   }
 
   toggleFood(food: string) {
     this.query = { ...this.query, food: { ...this.query.food, [food]: (this.query.food[food] + 1) % 3 } }
     this.onQueryChange()
-    this.tell(this.foodButtons.find(button => button.food === food).name, this.query.food[food])
+    this.tell(FOOD_TILES.find(tile => tile.value === food).name, this.query.food[food])
   }
 
   /**
@@ -754,8 +743,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
     return stateLine(state)
   }
 
-  // The rulings switch is a real button, which Enter and Space press by themselves; a held Enter
-  // is one press, as on the buttons of the rows.
+  // A real button is pressed by Enter and Space by itself; a held Enter is one press.
   once(event: Event) {
     enterOnce(event)
   }
@@ -777,26 +765,24 @@ export class SearchComponent implements OnInit, AfterViewInit {
   }
 
   toggleNest(nest: string) {
-    this.query = { ...this.query, nest: choose(this.query.nest, nest, this.nestButtons.map(button => button.nest)) }
+    this.query = { ...this.query, nest: choose(this.query.nest, nest, NEST_TILES.map(tile => tile.value)) }
     this.onQueryChange()
   }
 
-  // The one row where switching off the last value does not bring everything back: neither left nor
-  // right is a list of its own, the birds whose beak points neither way.
-  toggleBeak(beak: string) {
-    this.query = { ...this.query, beak: choose(this.query.beak, beak, this.beakButtons.map(button => button.beak), 'nothing') }
+  // The way a beak points: left, right or neither way, and never two of them. A press on the one
+  // that is on takes the filter away (store/filter-choice.ts).
+  beakOn(): BeakSide | null {
+    return beakSide(this.query.beak)
+  }
+
+  pressBeak(side: string) {
+    this.query = { ...this.query, beak: chooseBeak(this.query.beak, side as BeakSide) }
     this.onQueryChange()
   }
 
-  /**
-   * Takes one row's filter away. The button that was pressed goes with it, so the focus moves to the
-   * row's first button: left on nothing, a keyboard would start again at the top of the page.
-   */
-  clearRow(row: 'colors' | 'food' | 'nest' | 'beak', event: Event) {
-    this.query = { ...this.query, [row]: row === 'food' ? defaultQuery().food : everything(this.query[row]) }
-    this.onQueryChange()
-    const first = (event.currentTarget as HTMLElement).closest('.filter-row')?.querySelector<HTMLElement>('[role="button"]')
-    first?.focus({ preventScroll: true })
+  /** The name of the tile for a beak that points neither way: the group's heading and the tile's word. */
+  neitherName(): string {
+    return `${this.words(BEAK.heading)}: ${this.words(BEAK.neither)}`
   }
 
   /**
@@ -825,17 +811,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
    */
   crossKey(key: KeyboardEvent) {
     enterPressesOnce(key, this.host.nativeElement.ownerDocument.defaultView, 'unheard')
-  }
-
-  // The buttons of the filter rows are spans, which a key does not press by itself. Enter and Space
-  // click the button, so that the keyboard does everything a click does (Analytics is told by a
-  // listener for clicks), once for each press: a key held down repeats.
-  press(event: Event) {
-    // Space would scroll the page, and goes on scrolling it while the key is held down.
-    event.preventDefault()
-    if (!(event as KeyboardEvent).repeat) {
-      (event.currentTarget as HTMLElement).click()
-    }
   }
 
   // Whether the form has the Fan Art Pack switch at all (store/fan-art-filter.ts).
@@ -913,37 +888,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
 
   readonly englishOnly = englishOnly
 
-  // The text alternative of an icon in the expansion choice: the same name the open list prints
-  // beside the icon.
-  expansionDisplay(value: string) {
-    return this.supportedExpansions.find(e => e.value === value)?.display ?? value
-  }
-
   currentAssetPackDisplay() {
     return this.assetPacks.find(a => a.value === this.assetPack).display
-  }
-
-  expansionChange(selectedExpansions: string[]) {
-    const before = this.query.expansion
-    this.query = {
-      ...this.query,
-      // @ts-ignore
-      expansion: {
-        ...Object.keys(this.query.expansion).reduce((acc, val) => ({ ...acc, [val]: false }), {}),
-        ...selectedExpansions.reduce((acc, val) => ({ ...acc, [val]: true }), {})
-      }
-    }
-
-    // As in togglePack: only what the visitor has just switched goes into what they keep.
-    const own = { ...this.address.home.expansion }
-    Object.keys(before).filter(name => before[name] !== this.query.expansion[name])
-      .forEach(name => own[name] = this.query.expansion[name])
-    this.address.home.expansion = own
-    Object.entries(own).forEach(entry =>
-      this.cookies.setCookie(`expansion.${entry[0]}`, entry[1] ? '1' : '0', 365)
-    )
-
-    this.onBonusChange()
-    this.onQueryChange()
   }
 }

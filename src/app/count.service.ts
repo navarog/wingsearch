@@ -131,6 +131,7 @@ export const CONTROL_NAMES = [
   'filter-packs',
   'filter-card-kinds',
   'filter-habitats',
+  'filter-chip',
   'filter-reset',
   'language-opened',
   'language-spreadsheet',

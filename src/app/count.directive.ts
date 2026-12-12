@@ -2,7 +2,6 @@ import { Directive, ElementRef, Input, NgZone, OnDestroy, OnInit, inject } from 
 import { MatAutocomplete } from '@angular/material/autocomplete'
 import { MatOption } from '@angular/material/core'
 import { MatExpansionPanelHeader } from '@angular/material/expansion'
-import { SliderComponent } from '@angular-slider/ngx-slider'
 import { Subscription } from 'rxjs'
 import { CountSearch } from './count-search'
 import { ControlName, CountService } from './count.service'
@@ -28,7 +27,6 @@ import { ControlName, CountService } from './count.service'
  *   - a text field (`input`, `textarea`): something was typed into it, which is the browser's
  *     `input` event. A text the page itself puts into the field is none. The search field's
  *     family is what the typing came to, which is known when it rests (`CountSearch`);
- *   - a slider (`ngx-slider`): the visitor moved a handle to another value (`userChange`);
  *   - the header of an expansion panel: the panel was opened. The header opens it on a click and
  *     on Enter and Space, and nothing else in the app opens one;
  *   - an option (`mat-option`): the visitor picked it, by a click or a key. A value the page sets
@@ -52,7 +50,6 @@ export class CountDirective implements OnInit, OnDestroy {
   private header = inject(MatExpansionPanelHeader, { self: true, optional: true })
   private option = inject(MatOption, { self: true, optional: true })
   private choices = inject(MatAutocomplete, { self: true, optional: true })
-  private slider = inject(SliderComponent, { self: true, optional: true })
   private searches = inject(CountSearch)
 
   /** The control's name: one of the service's list. */
@@ -76,7 +73,7 @@ export class CountDirective implements OnInit, OnDestroy {
     // A click and a typed letter are listened for from the start, before anything else on the
     // element listens: a link that takes its own page away at the click (a card's link on the
     // rules question page) takes with it every listener that has not run yet.
-    if (!this.header && !this.option && !this.choices && !this.slider) {
+    if (!this.header && !this.option && !this.choices) {
       this.listening = /^(INPUT|TEXTAREA)$/.test(this.host.tagName) ? 'input' : 'click'
       this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.heardOn()))
     }
@@ -89,8 +86,6 @@ export class CountDirective implements OnInit, OnDestroy {
       this.heard = this.option.onSelectionChange.subscribe(change => change.isUserInput && this.tell())
     else if (this.choices)
       this.heard = this.choices.optionSelected.subscribe(this.tell)
-    else if (this.slider)
-      this.heard = this.slider.userChange.subscribe(this.tell)
   }
 
   ngOnDestroy(): void {
