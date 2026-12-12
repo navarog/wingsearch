@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, DestroyRef, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
+import { AfterViewInit, Component, DestroyRef, ElementRef, Injector, OnInit, ViewChild, afterNextRender, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
@@ -9,6 +9,7 @@ import { artWanted } from '../art-wanted/art-wanted'
 import { Observable } from 'rxjs'
 import { distinctUntilChanged, filter, map } from 'rxjs/operators'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
+import { Overlay } from '@angular/cdk/overlay'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
@@ -42,6 +43,8 @@ export class DisplayComponent implements OnInit, AfterViewInit {
   private translate = inject(TranslatePipe)
   private destroyRef = inject(DestroyRef)
   private wayBack = inject(WayBackService)
+  private overlay = inject(Overlay)
+  private injector = inject(Injector)
   private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
@@ -232,14 +235,25 @@ export class DisplayComponent implements OnInit, AfterViewInit {
   private openPage(card: BirdCard | BonusCard, id: string, title?: string) {
     const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID, this.BONUS_DIALOG_ID]
     this.holdListWidth()
+    // What pins the list behind the page: the dialog's own way of it, made here so that it can be asked again.
+    const pin = this.overlay.scrollStrategies.block()
     // The list's page does not close itself (`leftByTheVisitor`): the address closes it.
     const page = this.dialog.open<unknown>(id === this.BONUS_DIALOG_ID ? BonusCardDetailComponent : BirdCardDetailComponent,
-      { ...cardPageDialog(id, { card }, title), disableClose: true })
+      { ...cardPageDialog(id, { card }, title), disableClose: true, scrollStrategy: pin })
     this.leftByTheVisitor(page)
+    let open = true
     page.afterClosed().subscribe(() => {
+      open = false
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
         this.releaseListWidth()
     })
+    // A dialog pins what is behind it only where that is taller than the window as the dialog opens. The router
+    // can come to a card's address before the list is drawn: from the daily puzzle, whose page stands in the
+    // list's place. In a window that the band, the two rows and the footer do not fill, the page is then no
+    // taller than the window, nothing is pinned, and the list grows under the open card. So the pin is asked
+    // for once more when the list has been drawn. It does nothing where the page is pinned already, and what
+    // it pins the dialog lets go of when it closes.
+    afterNextRender(() => { if (open) pin.enable() }, { injector: this.injector })
   }
 
   // While a page is open the window's scrollbar is the page's: the list gives its own up

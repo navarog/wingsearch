@@ -8,7 +8,7 @@ import { DisplayComponent, HOME_TITLE } from './display.component'
 import { selectCard } from '../store/router'
 import { tryRulesPage } from '../store/rules-page'
 import { RouterTestingModule } from '@angular/router/testing'
-import { ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ApplicationRef, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
@@ -29,7 +29,9 @@ class FakeCardDialog {
   closed = new Subject<void>()
   keys = new Subject<KeyboardEvent>()
   backdrop = new Subject<MouseEvent>()
-  constructor(public config: { id: string, data: unknown, disableClose?: boolean, closeOnNavigation?: boolean }) {}
+  constructor(public config: {
+    id: string, data: unknown, disableClose?: boolean, closeOnNavigation?: boolean, scrollStrategy?: { enable(): void }
+  }) {}
   afterClosed = () => this.closed
   keydownEvents = () => this.keys
   backdropClick = () => this.backdrop
@@ -184,6 +186,28 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
     close('1')
     expect(held()).toBe('')
   })
+
+  // A dialog pins what is behind it only where that is taller than the window as the dialog opens, and the
+  // router can come to a card's address before the list is drawn (from the daily puzzle). So the list hands
+  // the page a pin of its own, and asks it once more when the list has been drawn.
+  for (const [kind, card, id] of [['a bird\'s', osprey, '0'], ['a bonus card\'s', anatomist, '1']] as const) {
+    it(`is pinned once more behind ${kind} page when the list has been drawn, once, by the pin the page was opened with`, () => {
+      card$.next(card)
+      const pinned = spyOn(open.get(id).config.scrollStrategy, 'enable')
+      TestBed.inject(ApplicationRef).tick()
+      expect(pinned).toHaveBeenCalledTimes(1)
+      TestBed.inject(ApplicationRef).tick()
+      expect(pinned).withContext('a later pass asks nothing').toHaveBeenCalledTimes(1)
+    })
+
+    it(`is not pinned behind ${kind} page that has closed before the list was drawn`, () => {
+      card$.next(card)
+      const pinned = spyOn(open.get(id).config.scrollStrategy, 'enable')
+      close(id)
+      TestBed.inject(ApplicationRef).tick()
+      expect(pinned).not.toHaveBeenCalled()
+    })
+  }
 })
 
 // A card is open exactly while the address names it, and only the address closes it. So a card's
