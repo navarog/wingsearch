@@ -515,7 +515,7 @@ const CUT_ON_12_DECEMBER_CARD_37 = ['37']
 // The files told under "The plates that were edited on 11 and 12 December 2026" in the folder's README:
 // their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 5 and 11 December.
 const EDITED_ON_11_AND_12_DECEMBER = ['296', '436', '631', '668', '680', '684', '687', '695']
-// The files told under "The plate that was edited on 12 December 2026" in the folder's README:
+// The files told under "The plate that was edited on 12 December 2026: card 321" in the folder's README:
 // their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 11 December.
 const EDITED_ON_12_DECEMBER = ['321']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
@@ -5372,7 +5372,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_10_DECEMBER_CARDS_354_562_649, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARD_37, forBirdsWithoutAPlate), [], 'a plate of card 37 made on 12 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(EDITED_ON_11_AND_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plates that were edited on 11 and 12 December 2026" that is no file found by the bird\'s name')
-    assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026" that is no file found by the bird\'s name')
+    assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026: card 321" that is no file found by the bird\'s name')
     const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
@@ -5383,10 +5383,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(fetchedOfCard37CutOn12December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
         ['2026-12-12: Black-Crowned Night-Heron, page', '2026-12-12: Black-Crowned Night-Heron, rendition'],
         'the file whose picture was made on 12 December: these are the rows the fetch table has of it, each with its day')
-    // The files told under "The plate that was edited on 12 December 2026": what the table has of them that is not of 4 December is of 11 December, and of no other day.
+    // The files told under "The plate that was edited on 12 December 2026: card 321": what the table has of them that is not of 4 December is of 11 December, and of no other day.
     const filesOfEditedOn12December = commonsFiles.filter(row => EDITED_ON_12_DECEMBER.includes(row.card_id) && !row.log_time_utc.startsWith('2026-12-04T'))
     assert.deepEqual(filesOfEditedOn12December.filter(row => !/^2026-12-(?:11)T/.test(row.log_time_utc)).map(row => row.address), [],
-        'a file of a plate told under "The plate that was edited on 12 December 2026" that is of another day than 4 December or 11 December')
+        'a file of a plate told under "The plate that was edited on 12 December 2026: card 321" that is of another day than 4 December or 11 December')
     // The files of the plates whose pictures were cut on 10 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 9 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards354And562And649 = commonsFiles.filter(row => CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id))
@@ -5480,7 +5480,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 11 December[^()]*'
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December[^()]*'
-            + '; (\\w+) files on 11 December, of the (\\w+) plate told under "The plate that was edited on 12 December 2026" in the folder\'s README'
+            + '; (\\w+) files on 11 December, of the (\\w+) plate told under "The plate that was edited on 12 December 2026: card 321" in the folder\'s README'
             + '; (\\w+) file pages? and (\\w+) renditions? on 12 December, of the (\\w+) files? whose pictures? (?:was|were) made on 12 December, the Black-Crowned Night-Heron\'s\\),'),
             [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
                 fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length,
@@ -5500,7 +5500,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? on 11 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? on 10 December'
-            + ', and that of the (\\w+) plate told under "The plate that was edited on 12 December 2026" on 11 December'
+            + ', and that of the (\\w+) plate told under "The plate that was edited on 12 December 2026: card 321" on 11 December'
             + ', and (?:that|those) of (\\w+) more files?, the Black-Crowned Night-Heron\'s, on 12 December\\)'),
             [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],

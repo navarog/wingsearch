@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage, openFilters, pressesMissed } from './fixtures'
 
 // From 850px wide the chips of a search read as a sentence stand in the room under the closed
 // search panel. The site once asked a question in that room on a first visit, at the right, and on
@@ -42,7 +42,7 @@ const notes = (page: Page) => page.locator('app-understood .understood-note')
 
 async function firstVisit(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 }
 

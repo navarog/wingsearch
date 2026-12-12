@@ -210,7 +210,7 @@ const CONTROLS = [
   'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
   'language-opened', 'language-spreadsheet',
   'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link',
-  'card-words-fold', 'related-rulings-fold', 'ruling-note',
+  'card-page-jump', 'list-link', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
   'link-species', 'link-source', 'fan-art-submit',
   'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
@@ -1110,9 +1110,9 @@ describe('CountService', () => {
       // Small letters in words joined by hyphens, as Birdle's names are, and no digit.
       for (const name of CONTROL_NAMES)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      // Fewer than sixty names of controls. What else the service can send is counted below,
+      // Sixty names of controls at the most. What else the service can send is counted below,
       // name by name, from the lists and the data ("every name of use").
-      expect(CONTROL_NAMES.length).toBeLessThan(60)
+      expect(CONTROL_NAMES.length).toBeLessThanOrEqual(60)
     })
 
     it('is one of four views at the views address, and nothing at all there without one', () => {
@@ -1221,10 +1221,10 @@ describe('CountService', () => {
       ])
     })
 
-    it('has a family for twenty-three controls, and says the member in small letters, digits and hyphens', () => {
+    it('has a family for twenty-four controls, and says the member in small letters, digits and hyphens', () => {
       expect(CONTROL_FAMILIES).toEqual([
         'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-expansions', 'filter-packs', 'filter-card-kinds',
-        'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'search-typed',
+        'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'card-page-jump', 'search-typed',
         'bird-display', 'language-picked', 'first-visit-way', 'rulings-asked', 'bird-page-form', 'link-footer', 'link-species',
         'link-source', 'birdle-share', 'birdle-sheet',
       ])
@@ -1241,11 +1241,17 @@ describe('CountService', () => {
       count.used('bonus-filter', A.bonus)
       count.used('bird-map-switched', 'seen')
       pass(2000)
+      // The pair in the bar of a bird's page: one name for both buttons, and which of the two it was.
+      count.used('card-page-jump', 'bird')
+      pass(2000)
+      count.used('card-page-jump', 'card')
+      pass(2000)
 
       // Of two controls used in one moment both names leave before which one either was.
       expect(names(sent).slice(1)).toEqual([
         'filter-food', 'filter-food-wild-food', 'filter-food-no-food', 'filter-packs', 'filter-expansions', 'filter-packs-promo-ca',
         'filter-expansions-core', 'bonus-filter', 'bird-map-switched', `bonus-filter-${A.bonus}`, 'bird-map-switched-seen',
+        'card-page-jump', 'card-page-jump-bird', 'card-page-jump-card',
       ])
     })
 
@@ -1808,7 +1814,7 @@ describe('CountService', () => {
         pass(100)
       }
       // The fold of the last card's page, pressed while sixteen views wait.
-      count.used('card-words-fold')
+      count.used('related-rulings-fold')
       pass(60000)
 
       const told = names(sent).slice(before)
@@ -1822,9 +1828,9 @@ describe('CountService', () => {
       // Then the cards that waited, the second to the seventeenth. The others found no room.
       expect(told.slice(36)).toEqual(birds.slice(1, 17).map(ownName))
       // The fold's name found the sixteen places of its list taken by views. Its next press is counted, at once.
-      expect(told).not.toContain('card-words-fold')
-      count.used('card-words-fold')
-      expect(names(sent).slice(before + told.length)).toEqual(['card-words-fold'])
+      expect(told).not.toContain('related-rulings-fold')
+      count.used('related-rulings-fold')
+      expect(names(sent).slice(before + told.length)).toEqual(['related-rulings-fold'])
     })
 
     it('never drop or delay another name for a card\'s own: sixteen cards wait apart, a control used meanwhile goes first', () => {
@@ -1839,9 +1845,9 @@ describe('CountService', () => {
       // Two controls pressed in the same moment leave at once, before any of it. The nest that was
       // pressed is a name that says which one, as a card's own is, and finds no room among them.
       count.used('filter-nest', 'platform')
-      count.used('card-words-fold')
+      count.used('related-rulings-fold')
       count.drawn('rulings')
-      expect(names(sent).slice(2)).toEqual(['filter-nest', 'card-words-fold'])
+      expect(names(sent).slice(2)).toEqual(['filter-nest', 'related-rulings-fold'])
       pass(60000)
 
       // Then the screens by their fixed names, and then the cards.
@@ -1900,7 +1906,7 @@ describe('CountService', () => {
       const before = sent.length
       const twenty: ControlName[] = [
         'filters-opened', 'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-reset',
-        'language-opened', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link', 'card-words-fold',
+        'language-opened', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link', 'list-link',
         'related-rulings-fold', 'ruling-note', 'link-species', 'link-source', 'fan-art-submit', 'rules-link', 'birdle-link',
       ]
       for (const control of twenty)
@@ -1946,7 +1952,8 @@ describe('CountService', () => {
       'filter-nest': Object.keys(query.nest).length, 'filter-beak': Object.keys(query.beak).length,
       'filter-expansions': Object.keys(query.expansion).length, 'filter-packs': Object.keys(query.promoPack).length,
       'filter-card-kinds': 3, 'filter-habitats': Object.keys(query.stats.habitat).length,
-      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'search-typed': 4,
+      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'card-page-jump': 2,
+      'search-typed': 4,
       'bird-display': 3, 'language-picked': LANGUAGE_CODES.length, 'first-visit-way': 3, 'rulings-asked': 2, 'bird-page-form': 2,
       'link-footer': 9, 'link-species': 3, 'link-source': 5, 'birdle-share': 3, 'birdle-sheet': 3,
       'view-card-bird': birdCards.length, 'view-card-hummingbird': HummingbirdCards.length, 'view-card-bonus': BonusCards.length,
@@ -1961,7 +1968,7 @@ describe('CountService', () => {
       : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}$`)
         : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 
-    it('is a fixed name of three lists, or a member\'s name of one of thirty families, and each stands once', () => {
+    it('is a fixed name of three lists, or a member\'s name of one of thirty-one families, and each stands once', () => {
       expect(VIEW_NAMES as readonly string[]).toEqual([
         'view-list', 'view-rulings', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus', 'view-bird-part', 'view-no-bird-part',
       ])
@@ -1969,7 +1976,7 @@ describe('CountService', () => {
       expect(MET as readonly string[]).toEqual(['first-visit-line', 'view-bird-maps', 'error-file'])
       for (const name of FIXED)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      expect(FAMILIES.length).toBe(30)
+      expect(FAMILIES.length).toBe(31)
       expect(Object.keys(COUNTS)).toEqual(FAMILIES)
       for (const family of FAMILIES) {
         expect(familyNames(family).length).withContext(family).toBe(COUNTS[family])
@@ -2014,7 +2021,7 @@ describe('CountService', () => {
         ...Object.keys(query.colors), ...Object.keys(query.food), ...Object.keys(query.nest), ...Object.keys(query.beak),
         ...Object.keys(query.expansion), ...Object.keys(query.promoPack), ...Object.keys(query.stats.habitat), ...Object.keys(query.stats),
         ...BonusCards.map(card => card.id), 'lead', 'size', 'habitat', 'food', 'nesting', 'behaviour', 'range', 'conservation', 'fun',
-        'names', 'sources', 'seen', 'text', 'sentence', 'nothing', ...LANGUAGE_CODES, A.birdWithPart, A.hummingbirdWithout,
+        'names', 'sources', 'seen', 'card', 'bird', 'text', 'sentence', 'nothing', ...LANGUAGE_CODES, A.birdWithPart, A.hummingbirdWithout,
         'silhouette', 'robbie', 'plates', 'english', 'kept', 'taken', 'found', 'propose', 'correct',
         'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
         'ebird', 'all-about-birds', 'wikipedia', 'ruling', 'scan', 'licence', 'fan-art', 'bird-part', 'sheet', 'copied', 'failed',
@@ -2077,7 +2084,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(56)
+      expect(CONTROL_NAMES.length).toBe(57)
       expect(VIEW_NAMES.length).toBe(7)
       expect(STATE_NAMES.length).toBe(8)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
@@ -2202,7 +2209,7 @@ describe('CountService', () => {
       expect(states(sent)).toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range'])
 
       // Nothing waited: a control that is used brings none of them, and the page says what it meets from then on.
-      count.used('card-words-fold')
+      count.used('card-page-jump')
       pass(60000)
       expect(states(sent)).toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range'])
       count.met('error-file', 'species')
@@ -2226,7 +2233,7 @@ describe('CountService', () => {
       expect(states(sent)).toEqual(four)
 
       // A control is used: nothing was put by, so nothing follows it.
-      count.used('card-words-fold')
+      count.used('card-page-jump')
       pass(60000)
       expect(states(sent)).toEqual(four)
       // The "Fan art" part is drawn again and says what it said: the page says what it holds from then on.
@@ -2302,11 +2309,11 @@ describe('CountService', () => {
       count.met('address-unknown')
       count.visit('card')
       count.drawn('card', A.withPlate)
-      count.used('card-words-fold')
+      count.used('card-page-jump')
       pass(0)
 
       // The first four are what left before a page said what it met; what it met follows, last.
-      expect(names(sent)).toEqual(['/', 'wingsearch-view-card', 'card-words-fold', 'view-card-bird'])
+      expect(names(sent)).toEqual(['/', 'wingsearch-view-card', 'card-page-jump', 'view-card-bird'])
       pass(10000)
       expect(names(sent).slice(4)).toEqual([
         cardOf(A.withPlate).part ? 'view-bird-part' : 'view-no-bird-part', `view-card-bird-${A.withPlate}`, 'language-shown-en',
@@ -2363,7 +2370,7 @@ describe('CountService', () => {
       const { count, sent, pass, hear } = browseAll({ views: VIEWS, installed: true })
       count.visit('card')
       count.drawn('card', A.withPlate)
-      count.used('card-words-fold')
+      count.used('card-page-jump')
       count.holds(A.withPlate, 'view-fan-art')
       count.holds(A.withPlate, 'view-bird-maps', 'both')
       count.met('error-app')

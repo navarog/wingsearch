@@ -1,15 +1,17 @@
 import { Locator, Page, Request } from '@playwright/test'
-import { test, expect, expectPath, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, tabToBack, tiles } from './fixtures'
 import { type Frame, holdBack, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
-// a bar that stays at the top, and under it a sheet with the card, its name, what the card says
-// under one line, the appendix entry, the bonus cards, the rulings. back-forward.spec.ts,
-// keyboard-and-names.spec.ts and view-address.spec.ts hold what the dialog did before (the
-// address, Back and Forward, the focus, the view in the address); this file holds what the page
-// adds: the first request, the first screen, a phone, the bar and its cross, the keyboard.
-// way-back.spec.ts holds where the cross, Escape and Back lead from every place a card is opened
-// from, and card-page-sign.spec.ts the bar and the sheet of a page whose files are late.
+// a bar that stays at the top, and under it, on the page's ground, a sheet with the card's name
+// and two containers: "Card", with the card, what the card says in words, the appendix entry, the
+// bonus cards and the rulings, and "Bird", with what the site has of the bird itself.
+// back-forward.spec.ts, keyboard-and-names.spec.ts and view-address.spec.ts hold what the dialog
+// did before (the address, Back and Forward, the focus, the view in the address); this file holds
+// what the page adds: the first request, the first screen, a phone, the bar and its "Back", the
+// keyboard. way-back.spec.ts holds where "Back", Escape and the browser's Back lead from every
+// place a card is opened from, and card-page-sign.spec.ts the bar and the sheet of a page whose
+// files are late.
 
 const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
 const KINGFISHER = { id: 27, name: 'Belted Kingfisher' }
@@ -34,8 +36,16 @@ const dialog = (page: Page) => page.getByRole('dialog')
 const scroller = (page: Page) => page.locator('.card-page')
 const bar = (page: Page) => page.locator('.card-page app-card-page-bar')
 const sheet = (page: Page) => page.locator('.card-page .sheet')
-/** The bar's one control: the cross that leaves the card. */
-const cross = (page: Page) => bar(page).getByRole('button', { name: 'Close', exact: true })
+/** The bar's way out: "Back", which leaves the card. */
+const back = (page: Page) => bar(page).getByRole('button', { name: 'Back', exact: true })
+/** What the card says in words: open under its heading, beside the card or under it. */
+const inWords = (page: Page) => sheet(page).locator('.in-words')
+/** Its tiles, a label over every value, and last of them the power. */
+const wordTiles = (page: Page) => inWords(page).locator('app-card-tiles .tiles > .tile')
+/** From this width of window the bar begins with the link to the list. */
+const HAS_LINK = 860
+/** How tall the bar is with the pair in it, which a bird's page has, and without. */
+const BAR = { paired: 64, plain: 60 }
 
 // What the Acorn Woodpecker's tiles are drawn with, by the names of their symbols: points, habitat,
 // food cost, nest, egg limit, wingspan, beak direction and the continents on the card's map.
@@ -105,8 +115,8 @@ test('a card\'s address is answered with the card\'s own page, and the app then 
   await expect(page).toHaveTitle('Acorn Woodpecker – Wingspan bird card | Wingsearch')
   await expect(sheet(page).locator('h1')).toHaveText(WOODPECKER.name)
 
-  // The cross leads to the list, which a visitor who came by a link has not seen yet.
-  await cross(page).click()
+  // "Back" leads to the list, which a visitor who came by a link has not seen yet.
+  await back(page).click()
   await expect(dialog(page)).toHaveCount(0)
   await expectPath(page, '')
   await expect(tiles(page).first()).toBeVisible()
@@ -133,7 +143,7 @@ test('an address that names no card is answered as an unknown address, and shows
 // ---- a wide screen ----
 
 for (const [width, height] of [[1280, 800], [1920, 1080]]) {
-  test(`at ${width}x${height} the first screen holds the card, the name, the line the card's words are under and the start of the appendix entry`,
+  test(`at ${width}x${height} the first screen holds the name, the card in words, the start of the appendix entry and the card${height < 900 ? ' but for its foot' : ''}`,
     async ({ page, isMobile }) => {
       test.skip(isMobile, 'a wide screen')
       await page.setViewportSize({ width, height })
@@ -141,32 +151,30 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
 
       const card = await box(sheet(page).locator('.card-content'))
       const name = await box(sheet(page).locator('h1'))
-      const fold = sheet(page).locator('details.fold')
-      const numbers = await box(fold)
+      const words = inWords(page)
+      const said = await box(words.locator('app-card-tiles'))
       const entry = await box(sheet(page).locator('.note > div'))
-      for (const [what, part] of Object.entries({ card, name, fold: numbers }))
+      for (const [what, part] of Object.entries({ name, 'card in words': said }))
         expect(part.y + part.height, `the ${what} ends on the first screen`).toBeLessThanOrEqual(height)
       // The appendix entry has begun: its heading and three of its lines.
       const lineHeight = await sheet(page).locator('.note > div').evaluate(el => parseFloat(getComputedStyle(el).lineHeight))
       expect(entry.y + 3 * lineHeight, 'three lines of the appendix entry').toBeLessThanOrEqual(height)
 
-      // The card says its numbers and its power, so the page does not say them again beside it:
-      // they are under one line, closed when the page opens, and the power has no box of its own.
-      await expect(sheet(page).locator('details')).toHaveCount(1)
-      await expect(fold.locator('summary')).toHaveText('The card in words')
-      expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
-      expect(numbers.height, 'the closed fold is one line high').toBeLessThan(60)
+      // What the card says in words stands open under its heading, a label over every value and
+      // the power last: nothing of it is folded, and on a wide screen the page has no fold at all.
+      await expect(sheet(page).locator('details')).toHaveCount(0)
+      await expect(words.locator('> h3')).toHaveText('The card in words')
       await expect(sheet(page).locator('app-card-tiles')).toHaveCount(1)
-      await expect(sheet(page).locator('.head > app-card-tiles, .how .power')).toHaveCount(0)
-      for (const tile of await fold.locator('.tile').all()) await expect(tile).toBeHidden()
-      expect(await symbols(fold.locator('.tile'))).toEqual(WOODPECKER_TILES)
+      await expect(sheet(page).locator('.how .power, .sheet > .power')).toHaveCount(0)
+      for (const tile of await wordTiles(page).all()) await expect(tile).toBeVisible()
+      expect(await symbols(words.locator('.tile:not(.power)'))).toEqual(WOODPECKER_TILES)
 
       // The text is beside the card, in a column made for reading: wider than the 360px the dialog
       // gave it, and a line of the appendix entry is neither a newspaper column nor the width of
       // the window.
-      expect(numbers.x, 'the fold stands beside the card').toBeGreaterThan(card.x + card.width)
+      expect(said.x, 'the card in words stands beside the card').toBeGreaterThan(card.x + card.width)
       expect(entry.x, 'the appendix entry stands beside the card').toBeGreaterThan(card.x + card.width)
-      expect(entry.y, 'and under the fold').toBeGreaterThan(numbers.y + numbers.height)
+      expect(entry.y, 'and under the card in words').toBeGreaterThan(said.y + said.height)
       expect(entry.width).toBeGreaterThan(480)
       expect(entry.width).toBeLessThan(600)
       const lines = await lineLengths(sheet(page).locator('.note > div'))
@@ -177,28 +185,52 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
       expect(average, `characters to a line (${lines.join(', ')})`).toBeLessThanOrEqual(80)
 
       // The site has a historical plate for this bird, and its page shows the plate to every visitor,
-      // whatever they chose as "Bird display" (display-and-plate.spec.ts): the sheet has a third
-      // column for it, which begins beside the name, and the text column ends before it.
-      const columns = () => sheet(page).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
-      const paper = () => sheet(page).evaluate(el => {
-        const rect = el.getBoundingClientRect()
-        return { right: rect.right - parseFloat(getComputedStyle(el).paddingRight), width: rect.width }
+      // whatever they chose as "Bird display" (display-and-plate.spec.ts). The plate is no part of
+      // the container "Card", which is the same with a plate and without: the card, and beside it
+      // a column that reaches the container's right-hand edge. It stands in the container "Bird",
+      // which has a column of 320px for it at its right, beside the fan art.
+      const columns = (grid: string) =>
+        sheet(page).locator(grid).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
+      // Where a container's own room ends at its right: inside its edge and the room it keeps there.
+      const inside = (container: string) => sheet(page).locator(container).evaluate(el => {
+        const style = getComputedStyle(el)
+        return el.getBoundingClientRect().right - parseFloat(style.borderRightWidth) - parseFloat(style.paddingRight)
       })
-      const plate = await box(sheet(page).locator('app-page-plate'))
-      expect(await columns()).toBe(3)
-      expect(numbers.x + numbers.width, 'the fold ends before the plate\'s column').toBeLessThan(plate.x)
-      expect(plate.y, 'the plate begins beside the name').toBeLessThan(name.y + name.height)
-      expect(Math.abs(plate.x + plate.width - (await paper()).right), 'the plate reaches the sheet\'s right-hand edge').toBeLessThan(1)
-      expect((await paper()).width, 'the sheet').toBeLessThanOrEqual(width)
+      const plate = await box(sheet(page).locator('.bird-box > app-page-plate'))
+      const fanArt = await box(sheet(page).locator('.bird-box > app-fan-art'))
+      expect(await columns('.card-box > .cols')).toBe(2)
+      expect(await columns('.bird-box')).toBe(2)
+      expect(plate.width, 'the plate\'s column').toBe(320)
+      expect(Math.abs(said.x + said.width - await inside('.card-box')), 'the card in words reaches the container\'s right-hand edge')
+        .toBeLessThan(1)
+      expect(Math.abs(plate.y - fanArt.y), 'the plate begins beside the fan art').toBeLessThan(1)
+      expect(plate.x, 'and after it').toBeGreaterThanOrEqual(fanArt.x + fanArt.width)
+      expect(Math.abs(plate.x + plate.width - await inside('.bird-box')), 'the plate reaches the container\'s right-hand edge')
+        .toBeLessThan(1)
+      const paper = await box(sheet(page))
+      expect(paper.width, 'the sheet').toBeLessThanOrEqual(Math.min(width, 1180))
 
-      // A bird the site has no plate for has no column kept for one: the text column ends where
-      // the sheet's own padding begins.
+      // The card itself begins under the head, 400px wide and 624px tall. A window 900px tall or
+      // more has it whole on its first screen; one of 800px has all of it but its foot, the lowest
+      // eighth, where the card prints its flavor text.
+      expect(card.width, 'the card\'s width').toBe(400)
+      const seen = Math.min(height, card.y + card.height) - card.y
+      if (height >= 900) expect(seen, 'the card is whole on the first screen').toBe(card.height)
+      else expect(seen, 'pixels of the card\'s height on the first screen').toBeGreaterThanOrEqual(540)
+
+      // A bird the site has no plate for has no column kept for one: its fan art has the container
+      // "Bird" to itself, and the container "Card" is as it is on a page with a plate.
       await open(page, BOOBY)
       await expect(sheet(page).locator('app-page-plate')).toHaveCount(0)
-      expect(await columns()).toBe(2)
-      const alone = await box(sheet(page).locator('details.fold'))
-      expect(Math.abs(alone.x + alone.width - (await paper()).right), 'the fold reaches the sheet\'s right-hand edge').toBeLessThan(1)
-      expect((await paper()).width, 'the sheet').toBeLessThanOrEqual(width)
+      expect(await columns('.card-box > .cols')).toBe(2)
+      expect(await columns('.bird-box')).toBe(1)
+      const alone = await box(inWords(page).locator('app-card-tiles'))
+      expect(Math.abs(alone.x + alone.width - await inside('.card-box')), 'the card in words reaches the container\'s right-hand edge')
+        .toBeLessThan(1)
+      const lone = await box(sheet(page).locator('.bird-box > app-fan-art'))
+      expect(Math.abs(lone.x + lone.width - await inside('.bird-box')), 'the fan art reaches the container\'s right-hand edge')
+        .toBeLessThan(1)
+      expect((await box(sheet(page))).width, 'the sheet').toBeLessThanOrEqual(Math.min(width, 1180))
     })
 }
 
@@ -206,7 +238,7 @@ test('a hummingbird card has the same page: the card, its name, and its bonus ca
   await open(page, WOODSTAR)
   await expect(sheet(page).locator('app-hummingbird-card')).toHaveCount(1)
   await expect(sheet(page).locator('h1')).toHaveText(WOODSTAR.name)
-  // The card prints no number and no power, so the page has no tile, no fold and no power.
+  // The card prints no number and no power, so the page has no tile, no fold and no power in words.
   await expect(sheet(page).locator('app-card-tiles, details, .how')).toHaveCount(0)
   await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
   if (!isMobile) {
@@ -227,11 +259,21 @@ test('the card on the page takes its text colour from the dialog, not from the s
   expect(await colour('.card-page .sheet .note')).not.toBe(await colour('.card-page'))
 })
 
-test('a bonus card keeps its dialog', async ({ page }) => {
+// A bonus card opens as a page as well: the same bar, without the pair, its name as the page's
+// heading and the one container "Card". way-back.spec.ts holds how it is left, and
+// bonus-card-cross.spec.ts its "Back".
+test('a bonus card opens as a page too: the bar with "Back" and no pair, its name as the heading, and one container', async ({ page }) => {
   await page.goto(`card/${ANATOMIST.id}`)
   await expect(dialog(page)).toHaveAccessibleName(ANATOMIST.name)
-  await expect(page.locator('.card-page, app-card-page-bar')).toHaveCount(0)
-  await expect(page.locator('.card-detail-panel')).not.toHaveClass(/card-page-panel/)
+  await expect(page.locator('.card-detail-panel')).toHaveClass(/card-page-panel/)
+  await expect(scroller(page)).toHaveCount(1)
+  await expect(back(page)).toBeVisible()
+  await expect(bar(page).locator('.pair')).toHaveCount(0)
+  await expect(sheet(page).locator('h1')).toHaveText(ANATOMIST.name)
+  await expect(sheet(page).locator('section.box')).toHaveCount(1)
+  await expect(sheet(page).locator('.card-box .card-content app-bonus-card')).toHaveCount(1)
+  // No cross anywhere on it: "Back" is its way out.
+  await expect(dialog(page).getByRole('button', { name: 'Close', exact: true })).toHaveCount(0)
 })
 
 // ---- a phone ----
@@ -265,113 +307,81 @@ test('on a phone nothing reaches past the screen sideways, the bonus cards scrol
     expect(await page.evaluate(() => !!document.elementFromPoint(innerWidth / 2, 20)?.closest('app-card-page-bar'))).toBe(true)
   })
 
-// ---- what the card says, under one line ----
+// ---- what the card says, in words ----
 
-// At both sizes: on a phone the fold was always there, and on a wide screen the tiles stood open
-// beside the card until the power's box went.
-test('what the card says is under one line, which opens and closes from the keyboard: the tiles, and the power last', async ({ page }) => {
+// At both sizes: what the card says in words stands open under its heading, beside the card on a
+// wide screen and under it on a phone. It was under a fold, closed when the page opened.
+test('what the card says stands open under its heading: a label over every value, and the power last', async ({ page }) => {
   await open(page, WOODPECKER)
-  const fold = sheet(page).locator('details.fold')
-  const line = fold.locator('summary')
-  await expect(line).toHaveText('The card in words')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
-  await expect(fold.locator('.tile').first()).toBeHidden()
-  await expect(fold.locator('.power')).toBeHidden()
-  // Under the fold comes the appendix entry: the fold is one line high.
-  expect((await box(fold)).height).toBeLessThan(60)
+  const words = inWords(page)
+  await expect(words.locator('> h3')).toHaveText('The card in words')
+  // Nothing of it is folded, and nothing has to be pressed for it.
+  await expect(words.locator('details, summary, button')).toHaveCount(0)
+  const values = wordTiles(page).locator('dd')
+  expect(await symbols(words.locator('.tile:not(.power)'))).toEqual(WOODPECKER_TILES)
+  for (const tile of await wordTiles(page).all()) await expect(tile).toBeVisible()
+  await expect(values.nth(0)).toHaveText('5')
+  await expect(values.nth(5)).toHaveText('46 cm')
+  // A label over every value, in words: a tile is no longer symbols alone.
+  await expect(wordTiles(page).locator('dt')).toHaveText(['Points', 'Habitat', 'food cost', 'Nest', 'Egg limit', 'Wingspan',
+    'Beak direction', 'Continents (2)', 'brown power'])
+  for (const label of await wordTiles(page).locator('dt').all()) await expect(label).toBeVisible()
 
-  await line.focus()
-  await page.keyboard.press('Enter')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
-  expect(await symbols(fold.locator('.tile'))).toEqual(WOODPECKER_TILES)
-  for (const tile of await fold.locator('.tile').all()) await expect(tile).toBeVisible()
-  await expect(fold.locator('.tile').nth(0)).toHaveText('5')
-  await expect(fold.locator('.tile').nth(5)).toHaveText('46 cm')
-
-  // The power is the last row: under the two rows of tiles, as wide as the four of them, inside
-  // the fold's frame, and nothing of the fold comes after it.
-  const rows = fold.locator('.tiles > li')
+  // The power is the last tile: under the others, as wide as the list of them, and nothing of the
+  // list comes after it.
+  const rows = wordTiles(page)
   await expect(rows).toHaveCount(9)
   const power = rows.last()
-  await expect(power).toHaveClass('power')
+  await expect(power).toHaveClass(/(^| )power( |$)/)
   await expect(power).toBeVisible()
-  await expect(power).toHaveText('WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.')
-  // What a screen reader says first is the kind of the power, in the card's words.
+  await expect(power.locator('dd')).toHaveText('WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.')
+  // What a screen reader says first of the power's words is the kind of the power, in the card's words.
   await expect(power.locator('strong')).toHaveText('WHEN ACTIVATED:')
   expect(await symbols(power)).toEqual([['seed']])
-  const frame = await box(fold)
+  const frame = await box(words.locator('app-card-tiles .tiles'))
   const at = { row: await box(power), first: await box(rows.first()), last: await box(rows.nth(7)) }
   expect(at.row.y, 'the power is under the tiles').toBeGreaterThanOrEqual(at.last.y + at.last.height)
   expect(Math.abs(at.row.x - at.first.x), 'it begins where the first tile begins').toBeLessThan(1)
-  expect(Math.abs(at.row.x + at.row.width - (at.last.x + at.last.width)), 'and ends where the last tile ends').toBeLessThan(1)
-  expect(at.row.y + at.row.height, 'it ends inside the fold').toBeLessThanOrEqual(frame.y + frame.height + 0.5)
+  expect(Math.abs(at.row.x + at.row.width - (frame.x + frame.width)), 'and ends where the list of tiles ends').toBeLessThan(1)
+  expect(at.row.y + at.row.height, 'it ends inside the list').toBeLessThanOrEqual(frame.y + frame.height + 0.5)
   expect(frame.y + frame.height - (at.row.y + at.row.height), 'and is the last thing in it').toBeLessThan(3)
-  // Its words are set at a size made for reading, and none reaches past the row.
-  expect(await power.evaluate(el => parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThanOrEqual(17)
+  // Its words are set at a size made for reading, and none reaches past the tile.
+  expect(await power.locator('.power-text').evaluate(el => parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThanOrEqual(17)
   expect(await power.evaluate(el => el.scrollWidth - el.clientWidth)).toBe(0)
   expect(await scroller(page).evaluate(el => el.scrollWidth - el.clientWidth), 'nothing reaches sideways').toBe(0)
-
-  await page.keyboard.press('Space')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
-  await expect(power).toBeHidden()
 })
 
-// On a first visit a card is opened from a tile. The fold's line is a control at every width now (from 761px
-// the tiles stood open and there was no line to press), so at each size it has to take a press of
-// its own, at its middle and just inside both ends, and that press has to open it.
-// Under the fold's line the page of this bird has the line about the beak of its Fan Art Pack card,
-// which faces the other way (the line stood in the "Fan art" part until that part lost what has no
-// picture under it). It is words and no control, and it is tried like one because it is new at
-// this place: nothing may lie over it, and it may lie on nothing, with the fold closed and open.
-async function expectFoldTakesItsPress(page: Page) {
+// On a first visit a card is opened from a tile. Under the tiles of the card in words the page of this bird has
+// the line about the beak of its Fan Art Pack card, which faces the other way (the line stood in the
+// "Fan art" part until that part lost what has no picture under it). It is words and no control, and
+// it is tried like one: nothing may lie over it, and it may lie on nothing. And every link, button
+// and fold line of the page takes a press of its own.
+async function expectPageTakesItsPresses(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 
-  const fold = sheet(page).locator('details.fold')
-  await expect(fold.locator('summary')).toBeInViewport({ ratio: 1 })
-  const pressed = await misses(page, '.card-page details.fold summary')
-  expect(pressed.checked, 'the line of the fold').toBe(1)
-  expect(pressed.misses, 'a press the fold\'s line would miss').toEqual([])
-  // The beak of the Fan Art card: right under the fold's line, in the name's column, with the card's facts.
-  const beak = sheet(page).locator('.head > details.fold + app-pack-beak .pack-beak')
-  const BEAK = ['.pack-beak', '.beak-label', '.direction', '.beak-note'].map(one => `.card-page .head app-pack-beak ${one}`).join(', ')
-  const beakIsClear = async (when: string) => {
-    await beak.scrollIntoViewIfNeeded()
-    await expect(beak, `the beak's line is whole in the window, ${when}`).toBeInViewport({ ratio: 1 })
-    const [above, at] = [await box(fold), await box(beak)]
-    expect(at.y, `the beak's line begins under the fold, ${when}`).toBeGreaterThanOrEqual(above.y + above.height - 0.5)
-    const tried = await misses(page, BEAK)
-    expect(tried.checked, 'the beak\'s line and its four rows: the label, the two cards and the note').toBe(5)
-    expect(tried.misses, `something lies over the beak's line, ${when}`).toEqual([])
-    return at
-  }
+  // The beak of the Fan Art card: right under the tiles, in the column of the card in words, with the card's facts.
+  const said = inWords(page).locator('app-card-tiles')
+  const beak = sheet(page).locator('.in-words > app-card-tiles + app-pack-beak .pack-beak')
+  const BEAK = ['.pack-beak', '.beak-label', '.direction', '.beak-note'].map(one => `.card-page .in-words app-pack-beak ${one}`).join(', ')
+  await beak.scrollIntoViewIfNeeded()
+  await expect(beak, 'the beak\'s line is whole in the window').toBeInViewport({ ratio: 1 })
+  const [above, at] = [await box(said), await box(beak)]
+  expect(at.y, 'the beak\'s line begins under the tiles').toBeGreaterThanOrEqual(above.y + above.height - 0.5)
+  const tried = await misses(page, BEAK)
+  expect(tried.checked, 'the beak\'s line and its four rows: the label, the two cards and the note').toBe(5)
+  expect(tried.misses, 'something lies over the beak\'s line').toEqual([])
   await expect(beak.locator('.beak-label')).toHaveText('Beak direction')
   await expect(beak.locator('.direction')).toHaveText([/^Fan Art card/, /^Regular card/])
   await expect(beak.locator('.direction img')).toHaveCount(2)
   await expect(beak.locator('.beak-note')).toHaveText('The beak filter uses the regular card.')
-  const closed = await beakIsClear('with the fold closed')
-  await fold.locator('summary').scrollIntoViewIfNeeded()
-  const line = await box(fold.locator('summary'))
+  // The power in words stands open above it, as the last tile.
+  await expect(wordTiles(page).last().locator('dd')).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
 
-  // The press itself, where a mouse or a finger lands: the middle of the line.
-  await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
-  await expect(fold.locator('.tiles > li').last()).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
-  // Open, the line is where it was and closes the fold again.
-  expect((await misses(page, '.card-page details.fold summary')).misses, 'with the fold open').toEqual([])
-  // The beak's line went down with what the fold shows, and is as clear there.
-  const lower = await beakIsClear('with the fold open')
-  expect(lower.height).toBeCloseTo(closed.height, 0)
-  await fold.locator('summary').scrollIntoViewIfNeeded()
-  const again = await box(fold.locator('summary'))
-  await page.mouse.click(again.x + again.width / 2, again.y + again.height / 2)
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
-
-  // The power's box went from under the fold, and on a phone everything after it moved up by the
-  // box's height. Each link, button and fold line of the page, brought into view, still takes a
-  // press at its middle: on this card, and on one that has every part a page can have.
+  // Each link, button and fold line of the page, brought into view, takes a press at its middle:
+  // on this card, and on one that has every part a page can have.
   const booby = await missedInPage(page)
   expect(booby.checked, `links, buttons and fold lines of ${BOOBY.name}'s page`).toBeGreaterThanOrEqual(5)
   expect(booby.missed, `a press ${BOOBY.name}'s page would miss`).toEqual([])
@@ -404,79 +414,72 @@ function missedInPage(page: Page): Promise<{ checked: number, missed: string[] }
   })
 }
 
-test('on a first visit the line over what the card says takes its own press', async ({ page }) => {
-  await expectFoldTakesItsPress(page)
-})
+test('on a first visit nothing lies over the line about the pack card\'s beak, and every control takes its own press',
+  async ({ page }) => {
+    await expectPageTakesItsPresses(page)
+  })
 
-test.describe('the fold at 1000px wide', () => {
+test.describe('the page at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
   test.skip(({ isMobile }) => isMobile, 'a window\'s width, which the desktop has: the phone would only run the same again')
 
-  test('on a first visit the line over what the card says takes its own press', async ({ page }) => {
-    await expectFoldTakesItsPress(page)
-  })
+  test('on a first visit nothing lies over the line about the pack card\'s beak, and every control takes its own press',
+    async ({ page }) => {
+      await expectPageTakesItsPresses(page)
+    })
 })
 
 /** Where a card's page holds some words: each innermost element that has them, where it is, and whether it can be seen. */
 const whereItSays = (page: Page, words: string) => sheet(page).getByText(words).evaluateAll(holders => holders.map(el => ({
   onCard: !!el.closest('.card-content'),
-  lastRowOfFold: !!el.closest('details.fold') && el.closest('li') === el.closest('ul')?.lastElementChild
-    && el.closest('app-card-tiles') === el.closest('details.fold').lastElementChild,
+  lastTileInWords: !!el.closest('.in-words') && el.closest('.tile') === el.closest('.tiles')?.lastElementChild,
   seen: el.checkVisibility(),
 })))
 
 // The owner's page: the power stood on the drawn card and again in a box under "The card in words".
-// The box is gone. The words are the last row under the fold, for whoever opens it.
-test('a card\'s power is on its page once beside the drawn card: the last row under the closed fold, and no box', async ({ page }) => {
+// The box is gone. Beside the drawn card the words are on the page once: the last tile of the card
+// in words, which stands open.
+test('a card\'s power is on its page once beside the drawn card: the last tile of the card in words, and no box', async ({ page }) => {
   await open(page, BOOBY)
-  const ON_CARD = { onCard: true, lastRowOfFold: false, seen: true }
-  expect(await whereItSays(page, BOOBY_POWER), 'as the page opens').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: false }])
+  const ON_CARD = { onCard: true, lastTileInWords: false, seen: true }
+  expect(await whereItSays(page, BOOBY_POWER), 'as the page opens').toEqual([ON_CARD, { onCard: false, lastTileInWords: true, seen: true }])
   await expect(sheet(page).locator('.how .power, .sheet > .power')).toHaveCount(0)
-  // The reader sees the words once: on the card.
-  await expect(sheet(page).getByText(BOOBY_POWER).filter({ visible: true })).toHaveCount(1)
-
-  await sheet(page).locator('details.fold summary').click()
-  expect(await whereItSays(page, BOOBY_POWER), 'with the fold open').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: true }])
-  const row = sheet(page).locator('details.fold .tiles > li').last()
-  await expect(row).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
+  // The reader sees the words on the card, and once in words.
+  await expect(sheet(page).getByText(BOOBY_POWER).filter({ visible: true })).toHaveCount(2)
+  const row = wordTiles(page).last()
+  await expect(row.locator('dd')).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
   // The symbol that stands beside this power on the card stands before its words here.
   expect(await symbols(row.locator('.power-icons'))).toEqual([['bonus_cards']])
 
-  // A bird of a fan-designed pack is a bird: the same row, and no box.
+  // A bird of a fan-designed pack is a bird: the same tile, and no box.
   await page.goto(`card/${FLYCATCHER.id}`)
   await shown(page, FLYCATCHER)
   const said = (await sheet(page).locator('.card-content .power-row .text').innerText()).replace(/\s+/g, ' ').trim()
   expect(said.length, 'the power on the drawn card').toBeGreaterThan(40)
   await expect(sheet(page).locator('.how .power, .sheet > .power')).toHaveCount(0)
-  const fold = sheet(page).locator('details.fold')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
-  await expect(fold.locator('.tiles > li').last()).toHaveClass('power')
-  await expect(fold.locator('.tiles > li').last()).toBeHidden()
-  await fold.locator('summary').click()
-  expect((await fold.locator('.tiles > li').last().innerText()).replace(/\s+/g, ' ').trim().toLowerCase()).toBe(said.toLowerCase())
+  await expect(wordTiles(page).last()).toHaveClass(/(^| )power( |$)/)
+  await expect(wordTiles(page).last()).toBeVisible()
+  expect((await wordTiles(page).last().locator('.power-text').innerText()).replace(/\s+/g, ' ').trim().toLowerCase()).toBe(said.toLowerCase())
 
-  // A bird without a power has the eight tiles under the fold and no ninth row.
+  // A bird without a power has the eight tiles and no ninth.
   await page.goto(`card/${SWAN.id}`)
   await shown(page, SWAN)
-  await expect(sheet(page).locator('details.fold .tiles > li')).toHaveCount(8)
+  await expect(wordTiles(page)).toHaveCount(8)
   await expect(sheet(page).locator('.tiles .power, .how .power')).toHaveCount(0)
 })
 
-// In another language the row is in that language: the power's kind from the language's sheet, its
+// In another language the tile is in that language: the power's kind from the language's sheet, its
 // text from the language's card, as the drawn card has them.
-test('the power\'s row is in the reader\'s language', async ({ page, context, baseURL }) => {
+test('the power\'s tile is in the reader\'s language', async ({ page, context, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'de', url: baseURL }])
   await page.goto(`card/${WOODPECKER.id}`)
   await expect(sheet(page).locator('.card-content .title')).toHaveText('Eichelspecht')
-  const fold = sheet(page).locator('details.fold')
-  await expect(fold.locator('summary')).toHaveText('Die Karte in Worten')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
-  await fold.locator('summary').click()
-  const row = fold.locator('.tiles > li').last()
+  await expect(inWords(page).locator('> h3')).toHaveText('Die Karte in Worten')
+  const row = wordTiles(page).last()
   await expect(row.locator('strong')).toHaveText('Bei Aktivierung:')
   const onCard = (await sheet(page).locator('.card-content .power-row .text').innerText()).replace(/\s+/g, ' ').trim()
   expect(onCard).toMatch(/^bei aktivierung: \S/i)
-  expect((await row.innerText()).replace(/\s+/g, ' ').trim().toLowerCase()).toBe(onCard.toLowerCase())
+  expect((await row.locator('.power-text').innerText()).replace(/\s+/g, ' ').trim().toLowerCase()).toBe(onCard.toLowerCase())
   await expect(sheet(page).locator('.how .power')).toHaveCount(0)
 })
 
@@ -488,23 +491,25 @@ test('on a phone the related rulings are under their heading and their number, w
   const line = fold.locator('summary')
   // The line is the heading the part has on a wide screen, and how many rulings are under it.
   await expect(line).toHaveText('Additional related rulings (3)')
-  await expect(line.getByRole('heading', { level: 2 })).toHaveText('Additional related rulings')
+  await expect(line.getByRole('heading', { level: 3 })).toHaveText('Additional related rulings')
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
   await expect(fold.locator('.ruling').first()).toBeHidden()
   expect((await box(fold)).height).toBeLessThan(60)
-  // The card's own ruling stands open above the fold, and the heading of the fan art comes right under it.
+  // The card's own ruling stands open above the fold, and the fold, closed, is the last thing of the
+  // container "Card": the container ends right under it.
   await expect(sheet(page).locator('.rulings > .rules .ruling')).toHaveCount(1)
   await expect(sheet(page).locator('.rulings > .rules .ruling')).toBeVisible()
-  const closed = { fold: await box(fold), fanArt: await box(sheet(page).locator('app-fan-art h2')) }
-  expect(closed.fanArt.y - (closed.fold.y + closed.fold.height), 'from the fold to the fan art\'s heading').toBeLessThan(40)
+  const closed = { fold: await box(fold), container: await box(sheet(page).locator('.card-box')) }
+  expect(closed.container.y + closed.container.height - (closed.fold.y + closed.fold.height), 'from the fold to the container\'s end')
+    .toBeLessThan(40)
 
   await line.focus()
   await page.keyboard.press('Enter')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
+  await expect.poll(() => fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
   await expect(fold.locator('.ruling')).toHaveCount(3)
   for (const ruling of await fold.locator('.ruling').all()) await expect(ruling).toBeVisible()
   // Each general ruling under its own heading; two of these three share one.
-  await expect(fold.locator('.ruling h3')).toHaveText(['Caching', 'Rerolling dice', 'Rerolling dice'])
+  await expect(fold.locator('.ruling h4')).toHaveText(['Caching', 'Rerolling dice', 'Rerolling dice'])
   // Nothing in the open fold reaches past it.
   const frame = await box(fold)
   for (const ruling of await fold.locator('.ruling').all()) {
@@ -514,14 +519,14 @@ test('on a phone the related rulings are under their heading and their number, w
   }
 
   await page.keyboard.press('Space')
-  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await expect.poll(() => fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
 })
 
 test('on a wide screen the related rulings stand open under their heading', async ({ page, isMobile }) => {
   test.skip(isMobile, 'a wide screen')
   await open(page, WOODPECKER)
   await expect(sheet(page).locator('.rulings details')).toHaveCount(0)
-  await expect(sheet(page).locator('.rulings > h2')).toHaveText(['Official rulings', 'Additional related rulings'])
+  await expect(sheet(page).locator('.rulings > h3')).toHaveText(['Official rulings', 'Additional related rulings'])
   for (const ruling of await sheet(page).locator('.rulings .ruling').all()) await expect(ruling).toBeVisible()
   await expect(sheet(page).locator('.rulings .ruling')).toHaveCount(4)
 })
@@ -536,7 +541,7 @@ test('on a wide screen the related rulings stand open under their heading', asyn
 // every card the links, until the page shows what it holds. The page is held to three things:
 //
 // - While a symbol or a font is on its way, nothing of what the sheet holds is drawn. The bar's
-//   cross is: it is set in a font of the device. A symbol takes its room only when its file arrives and pushes what
+//   "Back" is: a word, in a box that is as wide whichever face draws it. A symbol takes its room only when its file arrives and pushes what
 //   stands beside it, and a text is set anew when its font comes, so what was drawn before would be
 //   seen moving. The page writes this down itself, frame by frame from when it came into the
 //   document, and no frame may show the sheet's content with a picture or a font outstanding. A
@@ -590,31 +595,26 @@ const twoFrames = (page: Page) =>
   page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
 /**
- * Opens the fold over what the card says and holds its last row, the power in words, to being whole
- * in the frame that first draws it: every symbol of the row is here, opening the fold asks for no
- * symbol and no font, and some frames later the row and everything in it are where they were.
+ * The power in words is the last tile of the card in words, which stands open. Its symbols are
+ * symbols of the sheet and were waited for with the rest, so on a page that is shown the tile is
+ * whole: every symbol of it is here, nothing more is asked for of symbols or fonts, and some frames
+ * later the tile and everything in it are where they were.
  */
-async function expectPowerRowWhole(page: Page, name: string) {
-  const fold = sheet(page).locator('details.fold')
-  await expect(fold.locator('summary')).toBeVisible()
-  // In the page, and not drawn: a fold without the row would otherwise be found only by what reads it below.
-  const underFold = fold.locator('.tiles > li.power')
-  await expect(underFold, `the power's row of ${name}, under its fold`).toHaveCount(1)
-  await expect(underFold, `the power's row of ${name} while its fold is closed`).toBeHidden()
+async function expectPowerTileWhole(page: Page, name: string) {
+  const tile = inWords(page).locator('.tiles > .tile.power')
+  await expect(tile, `the power's tile of ${name}`).toHaveCount(1)
+  await expect(tile, `the power's tile of ${name}, which nothing folds away`).toBeVisible()
   const asked: string[] = []
   const note = (request: Request) => {
     if (/\/assets\/icons\/|\/media\/[^/]+\.(woff2?|otf|ttf)$/.test(request.url())) asked.push(request.url())
   }
   page.on('request', note)
-  // Read in the page, on the next frame: after a press on the line that is the first frame with the row in it.
-  const read = (press: boolean) => fold.evaluate((el: HTMLDetailsElement, press) =>
-    new Promise<{ open: boolean, drawn: boolean, missing: string[], pictures: number, places: string[] }>(done => {
-      if (press) el.querySelector('summary').click()
+  // Read in the page, on a frame of its own.
+  const read = () => tile.evaluate(row =>
+    new Promise<{ drawn: boolean, missing: string[], pictures: number, places: string[] }>(done => {
       requestAnimationFrame(() => {
-        const row = el.querySelector('.tiles > li.power')
         const pictures = Array.from(row.querySelectorAll('img'))
         done({
-          open: el.open,
           drawn: row.checkVisibility({ visibilityProperty: true }),
           pictures: pictures.length,
           missing: pictures.filter(picture => !picture.complete || !picture.naturalWidth).map(picture => picture.alt),
@@ -624,18 +624,18 @@ async function expectPowerRowWhole(page: Page, name: string) {
           }),
         })
       })
-    }), press)
+    }))
 
-  const first = await read(true)
-  expect(first.open && first.drawn, `the power's row of ${name} is drawn once its fold is open`).toBe(true)
-  expect(first.pictures, `symbols in the power's row of ${name}`).toBeGreaterThan(0)
-  expect(first.missing, `symbols of the power's row of ${name} that are not here in its first frame`).toEqual([])
+  const first = await read()
+  expect(first.drawn, `the power's tile of ${name} is drawn`).toBe(true)
+  expect(first.pictures, `symbols in the power's tile of ${name}`).toBeGreaterThan(0)
+  expect(first.missing, `symbols of the power's tile of ${name} that are not here`).toEqual([])
   await page.waitForLoadState('networkidle')
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
-  const later = await read(false)
-  expect(later.places, `where the power's row of ${name} and its parts are, some frames after the first`).toEqual(first.places)
-  expect(asked, `symbols and fonts asked for once the fold of ${name} was open`).toEqual([])
+  const later = await read()
+  expect(later.places, `where the power's tile of ${name} and its parts are, some frames later`).toEqual(first.places)
+  expect(asked, `symbols and fonts asked for once the page of ${name} was shown`).toEqual([])
   page.off('request', note)
 }
 
@@ -673,8 +673,8 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       }, held)
       // The frames look at the sheet's parts. A part deeper in the sheet that made itself visible
       // again would be drawn through them, so while the page is held back nothing inside the sheet
-      // may be drawn at all. The cross of the bar is, all the while.
-      await expect(cross(page)).toBeVisible()
+      // may be drawn at all. "Back" in the bar is, all the while.
+      await expect(back(page)).toBeVisible()
       const through = await page.evaluate(() => {
         const page = document.querySelector('.card-page.arriving')
         return page && Array.from(page.querySelectorAll('.sheet *'))
@@ -687,7 +687,7 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       fonts.letGo()
       await expect(page.locator('.card-page.arriving')).toHaveCount(0)
       await expect(sheet(page).locator('.card-content')).toBeVisible()
-      await expect(cross(page)).toBeVisible()
+      await expect(back(page)).toBeVisible()
       await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
       // The dialog opens with an animation that scales it, and every place in it with it.
       await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => null))))
@@ -697,7 +697,7 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       expect(frames.filter(frame => frame.shown).length, `frames in which ${card.name} is shown`).toBeGreaterThan(0)
       expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
         `frames in which ${card.name} was shown while a symbol or a font was on its way`).toEqual([])
-      expect(frames.filter(frame => !frame.control).length, `frames in which the bar of ${card.name} had no cross`).toBe(0)
+      expect(frames.filter(frame => !frame.control).length, `frames in which the bar of ${card.name} had no "Back"`).toBe(0)
       const before = await places(page)
 
       links.letGo()
@@ -711,10 +711,10 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       expect(moved(before, await places(page)), `what moved in the page of ${card.name} when its links arrived`).toEqual([])
       const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
       expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
-      // The power in words is the last row under the line "The card in words", and that fold was
-      // closed through all of the above. Its symbols are symbols of the sheet and were waited for
-      // with the rest, so the row is whole from the frame that first draws it and stays where it is.
-      if (card === KINGFISHER || card === PIPIT) await expectPowerRowWhole(page, card.name)
+      // The power in words is the last tile of the card in words, which stood open through all of
+      // the above. Its symbols are symbols of the sheet and were waited for with the rest, so the
+      // tile is whole on the page that is shown and stays where it is.
+      if (card === KINGFISHER || card === PIPIT) await expectPowerTileWhole(page, card.name)
     }
   })
 }
@@ -740,11 +740,11 @@ test('a card opened from the list is not shown either while a font it asks for i
   await page.waitForFunction(() => (window as unknown as { frames: Frame[] }).frames.length > 4)
   fonts.letGo()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
-  await expect(cross(page)).toBeVisible()
+  await expect(back(page)).toBeVisible()
   await twoFrames(page)
   const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
   expect(frames.filter(frame => frame.shown).length, 'frames in which the page is shown').toBeGreaterThan(0)
-  expect(frames.filter(frame => !frame.control).length, 'frames in which the bar had no cross').toBe(0)
+  expect(frames.filter(frame => !frame.control).length, 'frames in which the bar had no "Back"').toBe(0)
   expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
     'frames in which the page was shown while a symbol or a font was on its way').toEqual([])
 
@@ -774,7 +774,7 @@ for (const [width, height] of [[390, 844], [1280, 800]]) {
     await page.goto(`card/${KINGFISHER.id}`, { waitUntil: 'commit' })
     await expect(name).toHaveText(KINGFISHER.name)
     await expect(page.locator('.card-page.arriving')).toHaveCount(0)
-    await expect(cross(page)).toBeVisible()
+    await expect(back(page)).toBeVisible()
     await twoFrames(page)
     // The page is shown, in English. From this frame on it has to stay.
     const since = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames.length)
@@ -805,7 +805,8 @@ for (const [width, height] of [[390, 844], [1280, 800]]) {
 
 // The links are a title and one line, whatever the width, so that the place held for them is theirs.
 // A line that is longer than the card is wide is set in smaller letters: the three links of most
-// birds on the narrowest cards, and in another language a "Wikipedia (English)" on wider ones too.
+// birds on the narrowest card, which a phone 320px wide has (253px; from 761px the card is as wide
+// as it gets, 400px), and in another language a "Wikipedia (English)" on wider ones too.
 for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]]) {
   test(`the species links are a title and one line of links under the card, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -836,7 +837,7 @@ for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]])
     const english = await measured()
     expect(english).toMatchObject(oneLine)
     // Smaller letters only where the card is too narrow for the line, and never unreadably small.
-    if (width === 320 || width === 761) expect(english.letters).toBeLessThan(english.full)
+    if (width === 320) expect(english.letters).toBeLessThan(english.full)
     else expect(english.letters).toBe(english.full)
     expect(english.letters).toBeGreaterThanOrEqual(13)
 
@@ -860,9 +861,8 @@ test('the bar names the card only while the page\'s own heading is out of view, 
 }) => {
   await open(page, VULTURE)
   const name = bar(page).locator('.bar-name')
-  // On a wide screen the heading is the page's own. On a phone the card carries the name, and the
-  // heading is the name printed on it.
-  const heading = isMobile ? sheet(page).locator('.card-content .title-border') : sheet(page).locator('h1')
+  // The heading is the page's own at every width: the card's name in the head of the sheet.
+  const heading = sheet(page).locator('h1')
   const places = () => bar(page).evaluate(el => [...el.children].map(child => {
     const rect = child.getBoundingClientRect()
     return [rect.left, rect.right, rect.top, rect.bottom]
@@ -873,11 +873,12 @@ test('the bar names the card only while the page\'s own heading is out of view, 
   await expect(name).toBeHidden()
   // A screen reader has the name from the heading; the bar's copy is for the eye.
   await expect(name).toHaveAttribute('aria-hidden', 'true')
-  // The name's place and the cross: the bar's two parts.
+  // The bar's four parts: the link to the list, "Back", the pair and the name's place.
   const atTop = await places()
-  expect(atTop).toHaveLength(2)
-  // The height the bar always had, with one control or with two.
-  expect((await box(bar(page))).height).toBe(isMobile ? 48 : 52)
+  expect(atTop).toHaveLength(4)
+  expect((await box(bar(page))).height, 'the bar of a bird\'s page, with the pair in it').toBe(BAR.paired)
+  // Neither button of the pair is marked while the page is at its top.
+  await expect(bar(page).locator('.pair [aria-current]')).toHaveCount(0)
 
   // The last four pixels of the heading still show under the bar: no name yet.
   const under = (await box(bar(page))).height
@@ -885,19 +886,34 @@ test('the bar names the card only while the page\'s own heading is out of view, 
   await scroller(page).evaluate((el, by) => el.scrollBy(0, by), at.y + at.height - under - 4)
   await frames()
   await expect(name).toBeHidden()
-  // Four pixels further the heading is gone, and the bar has the name.
+  await expect(name).not.toHaveClass(/shown/)
+  // Four pixels further the heading is gone, and the bar has the name, where the window has room
+  // for it beside "Back" and the pair: from 560px. In a narrower window the name has no place.
   await scroller(page).evaluate(el => el.scrollBy(0, 8))
-  await expect(name).toBeVisible()
+  await expect(name).toHaveClass(/shown/)
   await expect(name).toHaveCSS('opacity', '1')
+  if (isMobile) await expect(name).toBeHidden()
+  else await expect(name).toBeVisible()
   expect(await places(), 'nothing in the bar has moved').toEqual(atTop)
+
+  // Further down, with the container "Bird" at the bar's lower edge, its button of the pair is
+  // marked, which makes its word bold: nothing in the bar moves for that either.
+  await scroller(page).evaluate(el => {
+    const at = (part: string) => el.querySelector(part).getBoundingClientRect()
+    el.scrollBy(0, at('.bird-box').top - at('app-card-page-bar').bottom)
+  })
+  await expect(bar(page).locator('.pair [aria-current="true"]')).toHaveText('Bird')
+  expect(await places(), 'nothing in the bar has moved for the mark').toEqual(atTop)
 
   await scroller(page).evaluate(el => el.scrollTo(0, 0))
   await expect(name).toBeHidden()
+  await expect(name).not.toHaveClass(/shown/)
+  await expect(bar(page).locator('.pair [aria-current]')).toHaveCount(0)
   expect(await places()).toEqual(atTop)
 })
 
 test('for a visitor who asked for less motion the name comes into the bar at once and the page opens without an animation',
-  async ({ page }) => {
+  async ({ page, isMobile }) => {
     await open(page, VULTURE)
     const name = bar(page).locator('.bar-name')
     const durations = () => name.evaluate(el => getComputedStyle(el).transitionDuration.split(', ').map(parseFloat))
@@ -906,8 +922,10 @@ test('for a visitor who asked for less motion the name comes into the bar at onc
     await page.emulateMedia({ reducedMotion: 'reduce' })
     expect(Math.max(...await durations())).toBe(0)
     await scroller(page).evaluate(el => el.scrollTo(0, 600))
-    await expect(name).toBeVisible()
+    await expect(name).toHaveClass(/shown/)
     await expect(name).toHaveCSS('opacity', '1')
+    // In a window narrower than 560px the name has no place in the bar, with motion or without.
+    if (!isMobile) await expect(name).toBeVisible()
 
     // Opened anew with the setting on: the dialog itself opens without its animation, which is
     // Angular Material's doing.
@@ -916,64 +934,86 @@ test('for a visitor who asked for less motion the name comes into the bar at onc
     await expect(page.locator('mat-dialog-container')).toHaveClass(/_mat-animation-noopable/)
   })
 
-// The bar has one control, the cross at its right end, and beside it the card's name. Held at the
+// The bar has one way out, "Back", then the pair that leads to the page's two containers and the
+// card's name, and before them, in a window from 860px wide, the link to the list. Held at the
 // narrowest screen the page is laid out for, on a phone, in a window between the two layouts and
-// on a desktop: the cross is large enough for a finger, inside the window and inside the bar, and
-// the bar is as tall as it was with two controls in it.
+// on a desktop: "Back" is large enough for a finger, inside the window and inside the bar, and
+// a word, so that no file has to arrive for it.
 for (const [width, height] of [[320, 568], [390, 844], [1000, 800], [1280, 800]]) {
-  test(`the bar holds the card's name and one cross at its right end, ${width}px wide`, async ({ page, isMobile }) => {
+  test(`the bar holds "Back", the pair and the card's name, ${width}px wide`, async ({ page, isMobile }) => {
     test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
     await page.setViewportSize({ width, height })
     await open(page, VULTURE)
 
-    await expect(bar(page).locator('button, a, [role="button"], [tabindex]')).toHaveCount(1)
-    await expect(bar(page).getByRole('button')).toHaveCount(1)
-    await expect(cross(page)).toBeVisible()
+    // One way out, in words, which does not say where it leads; the pair; and the link to the list where the bar has room.
+    const controls = bar(page).locator(':is(button, a, [role="button"], [tabindex]):visible')
+    await expect(controls).toHaveCount(width >= HAS_LINK ? 4 : 3)
+    await expect(bar(page).getByRole('button')).toHaveText(['Back', 'Card', 'Bird'])
+    await expect(bar(page).getByRole('link')).toHaveCount(width >= HAS_LINK ? 1 : 0)
+    await expect(back(page)).toBeVisible()
     await expect(bar(page)).not.toContainText('All cards')
     await expect(bar(page)).not.toContainText('Back to the question')
+    // The pair is a group with a name, and each of its buttons names the container it leads to.
+    await expect(bar(page).getByRole('group', { name: 'Go to a part of this page' }).getByRole('button')).toHaveText(['Card', 'Bird'])
+    await expect(bar(page).locator('.pair button').nth(0)).toHaveAttribute('aria-controls', 'page-card')
+    await expect(bar(page).locator('.pair button').nth(1)).toHaveAttribute('aria-controls', 'page-bird')
+    await expect(sheet(page).locator('section#page-card, section#page-bird')).toHaveCount(2)
 
     const whole = await box(bar(page))
-    const at = await box(cross(page))
-    expect(whole.height, 'the bar\'s height').toBe(width <= 760 ? 48 : 52)
-    expect(Math.min(at.width, at.height), 'the cross\'s shorter side').toBeGreaterThanOrEqual(44)
+    const at = await box(back(page))
+    expect(whole.height, 'the bar\'s height').toBe(BAR.paired)
+    expect(Math.min(at.width, at.height), 'the shorter side of "Back"').toBeGreaterThanOrEqual(44)
     // And what it takes of presses is no less: every corner of a square of 44px about its middle.
-    expect(await cross(page).evaluate(el => {
+    expect(await back(page).evaluate(el => {
       const { left, top, width, height } = el.getBoundingClientRect()
       const middle = { x: left + width / 2, y: top + height / 2 }
       return [[-21.5, -21.5], [21.5, -21.5], [-21.5, 21.5], [21.5, 21.5]].filter(([x, y]) => {
         const hit = document.elementFromPoint(middle.x + x, middle.y + y)
         return !(hit && el.contains(hit))
       })
-    }), 'corners of the cross\'s 44px that would not take a press').toEqual([])
-    expect(at.y, 'the cross begins inside the bar').toBeGreaterThanOrEqual(whole.y)
-    expect(at.y + at.height, 'the cross ends inside the bar').toBeLessThanOrEqual(whole.y + whole.height)
-    expect(at.x + at.width, 'the cross ends inside the window').toBeLessThanOrEqual(width)
-    expect(width - (at.x + at.width), 'the room between the cross and the window\'s edge').toBeLessThanOrEqual(12)
+    }), 'corners of the 44px of "Back" that would not take a press').toEqual([])
+    expect(at.y, '"Back" begins inside the bar').toBeGreaterThanOrEqual(whole.y)
+    expect(at.y + at.height, '"Back" ends inside the bar').toBeLessThanOrEqual(whole.y + whole.height)
+    expect(at.x, '"Back" begins inside the window').toBeGreaterThanOrEqual(0)
+    expect(at.x + at.width, '"Back" ends inside the window').toBeLessThanOrEqual(width)
+    // Every control of the bar is inside the window, each after the one before, and a finger's height.
+    const all = await controls.evaluateAll(els => els.map(el => el.getBoundingClientRect())
+      .map(({ left, right, height }) => ({ left, right, height })))
+    all.forEach((control, i) => {
+      expect(control.height, 'a control\'s height').toBeGreaterThanOrEqual(44)
+      expect(control.left, 'a control begins after the one before it').toBeGreaterThanOrEqual(i ? all[i - 1].right : 0)
+      expect(control.right, 'a control ends inside the window').toBeLessThanOrEqual(width)
+    })
 
-    // A character of a font the device has, for the eye only: a screen reader is told "Close". Not
-    // an icon of the icon font, which is a file and can be late.
-    expect(await cross(page).locator('.cross').evaluate(el => {
-      const { fontFamily, fontSize } = getComputedStyle(el)
-      return { text: el.textContent, fontFamily, fontSize, hidden: el.getAttribute('aria-hidden') }
-    })).toEqual({ text: '×', fontFamily: 'system-ui, sans-serif', fontSize: '30px', hidden: 'true' })
+    // A word, in the face the bar's words are set in: a screen reader is told the word itself.
+    // Not an icon of the icon font, which is a file and can be late.
+    expect(await back(page).evaluate(el => ({ text: el.textContent.trim(), label: el.getAttribute('aria-label'), tag: el.tagName })))
+      .toEqual({ text: 'Back', label: null, tag: 'BUTTON' })
+    await expect(back(page)).toHaveAccessibleName('Back')
+    expect(await back(page).evaluate(el => parseFloat(getComputedStyle(el).fontSize)), 'the letters of "Back"').toBeGreaterThanOrEqual(15)
     await expect(bar(page).locator('mat-icon, .material-icons')).toHaveCount(0)
 
-    // With the card's name in the bar: the name and the cross stand side by side inside the window.
+    // With the card's name in the bar, where the window has room for it: the name stands after the
+    // pair, inside the window. In a window narrower than 560px the bar never names the card.
     await scroller(page).evaluate(el => el.scrollTo(0, 700))
     const name = bar(page).locator('.bar-name')
-    await expect(name).toBeVisible()
-    const named = await box(name)
-    expect(named.x, 'the name begins inside the window').toBeGreaterThanOrEqual(0)
-    expect(named.x + named.width, 'the name ends before the cross').toBeLessThanOrEqual(at.x)
-    expect(named.width, 'room for the name').toBeGreaterThanOrEqual(120)
-    expect(await box(cross(page)), 'the cross has not moved for the name').toEqual(at)
+    await expect(name).toHaveClass(/shown/)
+    if (width < 560) await expect(name).toBeHidden()
+    else {
+      await expect(name).toBeVisible()
+      const named = await box(name)
+      expect(named.x, 'the name begins after the pair').toBeGreaterThanOrEqual(all.at(-1).right)
+      expect(named.x + named.width, 'the name ends inside the window').toBeLessThanOrEqual(width)
+      expect(named.width, 'room for the name').toBeGreaterThanOrEqual(120)
+    }
+    expect(await box(back(page)), '"Back" has not moved for the name').toEqual(at)
     expect(await scroller(page).evaluate(el => el.scrollWidth - el.clientWidth), 'nothing reaches sideways').toBe(0)
   })
 }
 
 // ---- the keyboard ----
 
-test('the keyboard scrolls the page, reaches the cross with the first Tab, and Enter, Space and Escape each leave the card for its tile',
+test('the keyboard scrolls the page, reaches "Back" with the Tab key, and Enter, Space and Escape each leave the card for its tile',
   async ({ page }) => {
     await page.goto('./')
     await searchBox(page).fill(VULTURE.name)
@@ -1011,40 +1051,48 @@ test('the keyboard scrolls the page, reaches the cross with the first Tab, and E
       await shown(page, VULTURE)
       await expect(page.locator('mat-dialog-container')).toBeFocused()
     }
-    // The first stop of Tab is the cross, the bar's one control, and Enter on it leaves the card.
-    await page.keyboard.press('Tab')
-    await expect(cross(page)).toBeFocused()
+    // Tab goes from the dialog to "Back": the first stop in a narrow window, and in a wide one the
+    // second, after the bar's link to the list. Enter on it leaves the card.
+    await tabToBack(page)
     await page.keyboard.press('Enter')
-    await left('Enter on the cross')
+    await left('Enter on "Back"')
 
-    // Space on the cross does the same, and scrolls nothing on its way.
+    // Space on "Back" does the same, and scrolls nothing on its way.
     await again()
-    await page.keyboard.press('Tab')
-    await expect(cross(page)).toBeFocused()
+    await tabToBack(page)
     await page.keyboard.press('Space')
-    await left('Space on the cross')
+    await left('Space on "Back"')
 
-    // Escape, with the focus on the dialog and with the focus on the cross, and Back.
+    // Escape, with the focus on the dialog and with the focus on "Back", and the browser's Back.
     await again()
     await page.keyboard.press('Escape')
     await left('Escape')
     await again()
-    await page.keyboard.press('Tab')
-    await expect(cross(page)).toBeFocused()
+    await tabToBack(page)
     await page.keyboard.press('Escape')
-    await left('Escape on the cross')
+    await left('Escape on "Back"')
     await again()
     await page.goBack()
-    await left('Back')
+    await left('the browser\'s Back')
   })
 
-// The focus can be seen on the cross, and it goes round inside the page: Shift+Tab from the cross,
-// the first control, is the last one of the page and not something of the list behind it.
-test('the cross shows the keyboard focus, and Shift+Tab from it stays inside the page', async ({ page }) => {
+// The focus can be seen on "Back", and it goes round inside the page: Shift+Tab from the bar's
+// first control is the last one of the page and not something of the list behind it.
+test('"Back" shows the keyboard focus, and Shift+Tab from the bar\'s first control stays inside the page', async ({ page }) => {
   await open(page, VULTURE)
-  await page.keyboard.press('Tab')
-  await expect(cross(page)).toBeFocused()
-  expect(await cross(page).evaluate(el => el.matches(':focus-visible'))).toBe(true)
+  await expect(page.locator('mat-dialog-container')).toBeFocused()
+  await tabToBack(page)
+  expect(await back(page).evaluate(el => el.matches(':focus-visible'))).toBe(true)
+  // The ring the page's controls share: three pixels of the focus colour, two pixels off the button.
+  expect(await back(page).evaluate(el => {
+    const { outlineStyle, outlineWidth, outlineOffset } = getComputedStyle(el)
+    return `${outlineStyle} ${outlineWidth} ${outlineOffset}`
+  })).toBe('solid 3px 2px')
+  // Back to the bar's first control: "Back" itself in a narrow window, the link to the list before it in a wide one.
+  if (page.viewportSize().width >= HAS_LINK) {
+    await page.keyboard.press('Shift+Tab')
+    await expect(bar(page).getByRole('link')).toBeFocused()
+  }
   await page.keyboard.press('Shift+Tab')
   const focus = () => page.evaluate(() => {
     const at = document.activeElement
@@ -1052,8 +1100,8 @@ test('the cross shows the keyboard focus, and Shift+Tab from it stays inside the
     const inPage = at.closest('mat-dialog-container') && !at.closest('app-card-page-bar')
     return inPage ? 'in the page' : `${at.tagName.toLowerCase()}.${at.className}`
   })
-  // On a phone as well. The page's last link is one of its "Fan art" part, which every page has
-  // and which is never folded. While a page of one column ended with the fold of the related
+  // On a phone as well. The page's last link is one of its container "Bird", which every bird's
+  // page has and which is never folded. While a page of one column ended with the fold of the related
   // rulings, closed, the dialog handed the focus from its edge to a link inside the fold, which
   // cannot take it, and the focus rested on the dialog's edge, which is nothing to see.
   // Asked until it is so: the dialog hands the focus on once the page has come to rest.
@@ -1086,20 +1134,22 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
   }, selector)
 }
 
-// On a first visit the visitor opens a card from the list. The cross must take its own press, at
-// the middle and at both ends, and a press there leaves the card for the list, with nothing kept.
-async function expectCrossTakesItsPresses(page: Page, isMobile: boolean) {
+// On a first visit the visitor opens a card from the list. "Back" and every other control of the bar
+// must take its own press, at the middle and at both ends, and a press on "Back" leaves the card for
+// the list, with nothing kept.
+async function expectBackTakesItsPresses(page: Page, isMobile: boolean) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await tiles(page).first().locator('mat-card').click()
   await expect(dialog(page)).toHaveCount(1)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 
-  const pressed = await misses(page, '.card-page app-card-page-bar button')
-  expect(pressed.checked, 'the controls of the bar').toBe(1)
-  expect(pressed.misses, 'presses on the cross that would miss it').toEqual([])
+  // The first card of the list is a bird's: "Back", the two buttons of the pair, and the link to the list where the bar has it.
+  const pressed = await misses(page, '.card-page app-card-page-bar :is(a, button)')
+  expect(pressed.checked, 'the controls of the bar').toBe(page.viewportSize().width >= HAS_LINK ? 4 : 3)
+  expect(pressed.misses, 'presses on a control of the bar that would miss it').toEqual([])
 
-  const at = await box(cross(page))
+  const at = await box(back(page))
   const middle = { x: at.x + at.width / 2, y: at.y + at.height / 2 }
   if (isMobile) await page.touchscreen.tap(middle.x, middle.y)
   else await page.mouse.click(middle.x, middle.y)
@@ -1108,16 +1158,16 @@ async function expectCrossTakesItsPresses(page: Page, isMobile: boolean) {
   expect(await page.context().cookies(), 'cookies written on a first visit').toEqual([])
 }
 
-test('on a first visit the cross takes its own press and leaves the card', async ({ page, isMobile }) => {
-  await expectCrossTakesItsPresses(page, isMobile)
+test('on a first visit "Back" takes its own press and leaves the card', async ({ page, isMobile }) => {
+  await expectBackTakesItsPresses(page, isMobile)
 })
 
 test.describe('at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
 
-  test('on a first visit the cross takes its own press and leaves the card', async ({ page, isMobile }) => {
+  test('on a first visit "Back" takes its own press and leaves the card', async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window between the two layouts is a desktop\'s')
-    await expectCrossTakesItsPresses(page, isMobile)
+    await expectBackTakesItsPresses(page, isMobile)
   })
 })
 
@@ -1128,12 +1178,14 @@ test('a click beside the sheet leaves the card, and a selection dragged across t
   test.skip(isMobile, 'on a phone the sheet is as wide as the screen')
   await open(page, WOODPECKER)
   const paper = await box(sheet(page))
-  // The page of a bird with a plate has a wider sheet, for the plate's column: in a window 1280px
-  // wide the room beside it is the page's own margin, 24px. The presses beside the sheet are made
-  // in the middle of that room.
+  // The sheet is at most 1180px wide, with a plate or without, and from 761px of window the ground
+  // shows beside it, 20px or more: in a window 1280px wide, 50px. The presses beside the sheet are
+  // made in the middle of that room.
   expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(20)
   const beside = paper.x / 2
+  // The appendix entry stands beside the card and begins on the first screen.
   const entry = await box(sheet(page).locator('.note > div'))
+  expect(entry.y + 70, 'the lines of the appendix entry that are dragged over are in the window').toBeLessThan(page.viewportSize().height)
   const selected = () => page.evaluate(() => getSelection().toString().length)
   // A page that closes is not gone at once: it leaves after its animation, and the address follows.
   // So a look straight after the drag sees the page whether it is closing or not; this one waits.
@@ -1186,9 +1238,16 @@ test('the headings of a card\'s page come in order and none is empty', async ({ 
   expect(all.filter(heading => !heading.text), 'headings without a text').toEqual([])
   all.slice(1).forEach((heading, i) =>
     expect(heading.level - all[i].level, `"${heading.text}" after "${all[i].text}"`).toBeLessThanOrEqual(1))
-  const parts = headings.filter(heading => heading.level === 2).map(heading => heading.text.replace(/\s+/g, ' '))
-  expect(parts).toEqual(['Appendix entry', 'Compatible bonus cards (Best point value)', 'Official rulings', 'Additional related rulings',
-    'Fan art'])
+  const of = (level: number) => headings.filter(heading => heading.level === level).map(heading => heading.text.replace(/\s+/g, ' '))
+  // The page's two containers, and the fan art, whose heading is the part's own.
+  expect(of(2)).toEqual(['Card', 'Bird', 'Fan art'])
+  // What the container "Card" holds, each part under a heading of its own.
+  expect(of(3)).toEqual(['The card in words', 'Appendix entry', 'Compatible bonus cards (Best point value)', 'Official rulings',
+    'Additional related rulings'])
+  // The container "Bird" begins after everything the container "Card" holds.
+  const names = headings.map(heading => heading.text)
+  expect(names.indexOf('Bird'), 'the container "Bird" comes after the rulings').toBeGreaterThan(names.indexOf('Additional related rulings'))
+  expect(names.indexOf('Card'), 'the container "Card" comes right after the name').toBe(1)
   // The fan art is the last heading of the page's own: the bird has a card in the Fan Art Pack, of which
   // the site has no picture, and the part has no heading for it.
   expect(headings.at(-1)).toEqual({ level: 2, text: 'Fan art' })
@@ -1209,18 +1268,18 @@ test('a card reached from a ruling of another is drawn anew: its own eggs, its o
 
 // While the next card is held back, everything in the sheet is not shown, and what is not shown
 // cannot keep the keyboard focus: the browser hands it to the document, outside the page, where the
-// keys that scroll do nothing. The page gives it to the dialog for that time, and back. The cross of
+// keys that scroll do nothing. The page gives it to the dialog for that time, and back. "Back" in
 // the bar is never held back, and keeps the focus it has.
 test('the keyboard focus stays in the page when the page moves to another card', async ({ page }) => {
   await open(page, KINGFISHER)
   await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
   await shown(page, MOORHEN)
 
-  // On the cross of the bar, which every card has.
-  await cross(page).focus()
+  // On "Back" in the bar, which every card has.
+  await back(page).focus()
   await page.goBack()
   await shown(page, KINGFISHER)
-  await expect(cross(page)).toBeFocused()
+  await expect(back(page)).toBeFocused()
 
   // On a link in the sheet, which the next card may not have: on the link, or with the dialog.
   const link = sheet(page).locator('app-species-links a').first()

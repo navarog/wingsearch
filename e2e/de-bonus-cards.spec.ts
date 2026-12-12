@@ -3,14 +3,14 @@ import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
 // The German bonus cards of the Asia expansion (ids 1039 to 1049). In the German language file
 // the field a card draws as its points line held the card's entry in the German appendix, and the
-// field the dialog shows under "Appendix entry" was empty. A German visitor got a card with a
+// field the card's page shows under "Appendix entry" was empty. A German visitor got a card with a
 // paragraph in the place of its points, running out of the card's lower edge and over what is
 // under the card, no points, and the English entry under "Appendix entry".
 //
 // Three of the eleven are opened here, in German: the two whose points line was read on a German
 // card, and one of the nine that have no German line and show the English one in its place. Each
 // is opened the two ways a bonus card can be, from the list and at its own address (a bonus card
-// is a dialog either way), and held to four things:
+// has its page either way), and held to four things:
 //   - the card's points are the lines below, each number with the point symbol, and nothing else;
 //   - its condition is the card's, with a symbol where the card prints one;
 //   - under "Appendix entry" stands the German entry, the one the language file has for the card;
@@ -55,7 +55,7 @@ const CARDS: Card[] = [
   },
 ]
 
-// The card in the dialog, not the other bonus cards in the carousel beside it.
+// The card of the page, not the compatible bonus cards under it.
 const dialogCard = (page: Page) => page.locator('.card-detail-panel .card-content > app-bonus-card')
 const note = (page: Page) => page.locator('.card-detail-panel .note')
 
@@ -146,8 +146,8 @@ async function shown(page: Page, card: Card, how: string) {
 
   // Under "Appendix entry": the German entry, whole, as the language file the site served has it.
   await expect(note(page), `${how}: one appendix entry`).toHaveCount(1)
-  await expect(note(page).locator('> h2')).toHaveText('Appendix entry')
-  const entry = oneLine(await note(page).locator('> h2 + div').innerText())
+  await expect(note(page).locator('> h3')).toHaveText('Appendix entry')
+  const entry = oneLine(await note(page).locator('> h3 + div').innerText())
   expect(entry.startsWith(card.entry), `${how}: the entry begins "${entry.slice(0, 60)}"`).toBe(true)
   expect(entry, `${how}: the English entry`).not.toContain(card.english)
   const inTheFile = await page.evaluate(async id => {
@@ -161,9 +161,12 @@ async function shown(page: Page, card: Card, how: string) {
     return read
   }, card.id)
   expect(entry, `${how}: the entry of the language file`).toBe(oneLine(inTheFile))
-  // The entry is under the card and not on it.
+  // The entry is not on the card: it begins under the card, or beside it where the page has the card
+  // beside what it says (from 860px of window).
   const [cardBox, noteBox] = [await dialogCard(page).boundingBox(), await note(page).boundingBox()]
-  expect(noteBox.y, `${how}: the entry begins under the card`).toBeGreaterThanOrEqual(cardBox.y + cardBox.height - 1)
+  const under = noteBox.y >= cardBox.y + cardBox.height - 1, beside = noteBox.x >= cardBox.x + cardBox.width - 1
+  expect(under || beside, `${how}: the entry begins under the card or beside it (the card ${JSON.stringify(cardBox)}, the entry ${JSON.stringify(noteBox)})`).toBe(true)
+  expect(beside, `${how}: the entry stands beside the card exactly where the window is 860px wide or more`).toBe(page.viewportSize().width >= 860)
 
   // Nothing of the card outside the card.
   const outside = await outsideTheCard(page)

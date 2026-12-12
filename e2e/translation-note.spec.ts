@@ -100,6 +100,18 @@ const words = async (part: Locator) => (await part.textContent()).replace(/\s+/g
 /** A text of the card data as a page draws it: its symbols are pictures, and its markup is gone. */
 const drawn = (text: string) => text.replace(/\[[^\]]+\]/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
 
+/**
+ * The page scrolled until the mark stands near the page's bar, as far as the page goes. Under the
+ * mouse alone nothing is moved for the box, and a box that has no room under its mark is not shown:
+ * the mark ends what the card says in words, which is some way down the page. The mark keeps 60px
+ * free over itself where it is brought into view, so it is put further under the bar than that.
+ */
+const markUnderTheBar = (page: Page) => mark(page).evaluate(async el => {
+  const scroller = el.closest('.card-page')
+  scroller.scrollTop += el.getBoundingClientRect().top - scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom - 96
+  await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+})
+
 const formOf = (kind: Kind, found: Row) => ({
   at: FORM_ADDRESS, template: 'translation.yml', title: `[de] ${kind.english}`,
   language: 'de', card: String(kind.id), field: found.field, current: found.current,
@@ -112,8 +124,9 @@ async function open(page: Page, id: number, german_ = true, files = german(germa
   await page.goto(`./card/${id}?lang=de`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await expect(dialog(page)).toBeVisible()
-  // A bird's or a hummingbird's card opens as a page, which is in the document before it is drawn and marked as held back.
-  if (await dialog(page).locator('.card-page').count()) await drawsCard(page, id)
+  // A bird's or a hummingbird's page is in the document before it is drawn and marked as held back.
+  // A bonus card's page is not held back, and its card has no picture that names it.
+  if (!await dialog(page).locator('.card-page .card-content app-bonus-card').count()) await drawsCard(page, id)
   await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
 }
@@ -424,6 +437,7 @@ for (const [place, kind] of Object.entries({ 'a bird\'s page': BIRD, 'a bonus ca
   test(`${place}: the mouse over the mark shows the note, which stays while the mouse is in it and goes after`, async ({ page, isMobile }) => {
     test.skip(isMobile, 'a finger does not hover; the next test is its')
     await open(page, kind.id)
+    await markUnderTheBar(page)
     const before = await dialog(page).locator('.card-content').boundingBox()
 
     await mark(page).hover()
@@ -510,8 +524,9 @@ test.describe('at 1000px wide', () => {
   }
 })
 
-// From 761px the page has two columns, and up to 819px the column beside the card is narrower than
-// the box. The box keeps to that column: it lies over none of the drawn card, whose texts it names.
+// From 860px the card stands beside what it says, and up to 877px the column beside the card is
+// narrower than the box. The box keeps to that column: it lies over none of the drawn card, whose
+// texts it names.
 const overTheCard = (page: Page) => page.evaluate(() => {
   const box = document.querySelector('.cdk-overlay-container app-translation-note .box').getBoundingClientRect()
   const card = document.querySelector('.cdk-overlay-container .card-wrapper .card-content').getBoundingClientRect()
@@ -525,7 +540,7 @@ const BESIDE_THE_CARD = [
   'a hummingbird with a name from Wikidata',
 ]
 
-for (const [width, height] of [[761, 800], [768, 1024], [800, 800], [819, 800]]) {
+for (const [width, height] of [[860, 800], [864, 1024], [870, 800], [877, 800]]) {
   test.describe(`at ${width}x${height}, where the column beside the card is narrower than the box`, () => {
     test.use({ viewport: { width, height } })
     for (const name of BESIDE_THE_CARD) {
@@ -545,50 +560,43 @@ for (const [width, height] of [[761, 800], [768, 1024], [800, 800], [819, 800]])
   })
 }
 
-// From 1200px the page of a bird that has a historical plate has a third column, for the plate, and
-// from 1456px of window the room after the column of the card's texts is as wide as the box. That
-// room is the plate's column. In a window too low for the box under its mark the box does not go
-// there, beside its mark, where it lay over the plate and the plate's credit: it hangs under its
-// mark, and for a press or the keyboard the page is moved up by what the box lacks.
+// The plate of a bird's page stands in the page's second container, under everything the card
+// says, and nothing of the page stands beside the column of the card's texts but the card. So in a
+// window too low for the box under its mark the box has no room beside the mark to go to, where it
+// once lay over a plate's column: it hangs under its mark, and for a press or the keyboard the page
+// is moved up by what the box lacks. Under the mouse alone nothing is moved.
+const scrolled = (page: Page) => page.locator('.cdk-overlay-container .card-page').evaluate(el => el.scrollTop)
+/** How much of the plate's frame and of its credit is under the open box, where the page has a plate. */
 const overThePlate = (page: Page) => page.evaluate(() => {
   const box = document.querySelector('.cdk-overlay-container app-translation-note .box').getBoundingClientRect()
-  const plate = document.querySelector('.cdk-overlay-container app-page-plate')
-  /** How much of a part of the plate is under the box, in pixels of its width and of its height. */
-  const under = (part: string) => {
-    const at = plate.querySelector(part).getBoundingClientRect()
+  const under = (part: Element | null) => {
+    if (!part) return 'none'
+    const at = part.getBoundingClientRect()
     const wide = Math.min(box.right, at.right) - Math.max(box.left, at.left)
     const tall = Math.min(box.bottom, at.bottom) - Math.max(box.top, at.top)
     return wide > 0 && tall > 0 ? `${Math.round(wide)}x${Math.round(tall)}` : 'none'
   }
-  // The lines of the credit's links that are in sight under the page's bar, and those of them that take a press at their middle.
-  const bar = document.querySelector('.cdk-overlay-container app-card-page-bar').getBoundingClientRect().bottom
-  const lines = Array.from(plate.querySelectorAll('figcaption a'))
-    .flatMap(link => Array.from(link.getClientRects()).map(line => ({ link, line })))
-    .filter(({ line }) => line.width > 0 && line.top >= bar && line.bottom <= innerHeight)
-  return {
-    // By how much the box reaches into the plate's column, at whatever height.
-    intoTheColumn: Math.max(0, Math.round(box.right - plate.getBoundingClientRect().left)),
-    frame: under('.frame'),
-    credit: under('figcaption'),
-    plateCredits: under('figcaption button'),
-    linesInSight: lines.length,
-    linesPressed: lines.filter(({ link, line }) => link.contains(document.elementFromPoint(line.left + line.width / 2, line.top + line.height / 2))).length,
-  }
+  const plate = document.querySelector('.cdk-overlay-container app-page-plate')
+  return { frame: under(plate?.querySelector('.frame') ?? null), credit: under(plate?.querySelector('figcaption') ?? null) }
 })
-const scrolled = (page: Page) => page.locator('.cdk-overlay-container .card-page').evaluate(el => el.scrollTop)
 
 for (const [width, height] of [[1536, 730], [1920, 880]]) {
-  test.describe(`at ${width}x${height}, where the plate's column is as wide as the box and the window is too low for the box under its mark`, () => {
+  test.describe(`at ${width}x${height}, where the window is too low for the box under its mark`, () => {
     test.use({ viewport: { width, height } })
     for (const how of ['a press', 'the keyboard', 'the mouse alone']) {
-      test(`the bird with four such texts, its box opened by ${how}: the box lies over none of the plate, and the credit's link takes a press`, async ({
+      test(`the bird with four such texts, its box opened by ${how}: the box hangs under its mark, over none of the plate`, async ({
         page, isMobile,
       }) => {
         test.skip(isMobile, 'a window of this width is a desktop\'s')
         await open(page, KINDS['a bird none of whose four texts is printed, which is the longest box'].id)
         // The plate with its credit, which arrives after the page is drawn.
-        await expect(dialog(page).locator('app-page-plate figcaption a').first()).toBeVisible()
-        await expect(dialog(page).locator('app-page-plate figcaption button')).toBeVisible()
+        await expect(dialog(page).locator('app-page-plate figcaption a').first()).toBeAttached()
+        // The mark at the window's foot, with less than the box's room under it.
+        await mark(page).evaluate(async el => {
+          const scroller = el.closest('.card-page')
+          scroller.scrollTop += el.getBoundingClientRect().bottom - (innerHeight - 160)
+          await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+        })
         const before = await scrolled(page)
         if (how === 'a press') {
           await mark(page).click()
@@ -599,15 +607,12 @@ for (const [width, height] of [[1536, 730], [1920, 880]]) {
           await expect(mark(page)).toBeFocused()
         }
         await expect(box(page)).toBeVisible()
-        const over = await overThePlate(page)
-        expect(over.linesInSight, 'lines of the credit\'s links in sight').toBeGreaterThan(0)
-        expect(over).toEqual({
-          intoTheColumn: 0, frame: 'none', credit: 'none', plateCredits: 'none', linesInSight: over.linesInSight, linesPressed: over.linesInSight,
-        })
+        expect(await overThePlate(page)).toEqual({ frame: 'none', credit: 'none' })
         // Under its mark, in the column of the card's texts.
         const at = await box(page).boundingBox()
         const from = await mark(page).boundingBox()
         expect(at.y, 'the box begins under its mark').toBeGreaterThanOrEqual(from.y + from.height - 4)
+        expect(await overTheCard(page), 'pixels of the drawn card\'s width under the box').toBe(0)
         if (how === 'the mouse alone') {
           // Under the mouse alone nothing is moved: the box is cut to the room the window has under the mark.
           expect(await scrolled(page)).toBe(before)
@@ -624,24 +629,22 @@ for (const [width, height] of [[1536, 730], [1920, 880]]) {
   })
 }
 
-// Beside its mark is still where a bonus card's box stands in a window too low for it under the
-// mark: nothing of the dialog stands with what holds the card's texts, and nothing is moved.
-test.describe('at 1536x730, in a bonus card\'s dialog', () => {
+// A bonus card's page is laid out as a bird's: the rulings follow what holds the card's texts, in
+// the same column, and nothing stands beside it. In a window too low for the box under its mark the
+// box hangs under its mark there too, and a press moves the page up by what the box lacks.
+test.describe('at 1536x730, on a bonus card\'s page', () => {
   test.use({ viewport: { width: 1536, height: 730 } })
-  test('the open box stands beside what holds the card\'s texts, at the window\'s foot, and nothing is moved', async ({ page, isMobile }) => {
+  test('the open box hangs under its mark, whole inside the window, and over none of the card', async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window of this width is a desktop\'s')
     await open(page, BONUS.id)
-    // In a window this low the card with its texts is taller than the dialog lets it be and scrolls
-    // in its own box, with the mark at its foot: the mark whole in sight first, as a press brings it.
     await mark(page).scrollIntoViewIfNeeded()
-    const before = await mark(page).boundingBox()
     await mark(page).click()
     await expect(box(page)).toBeVisible()
     const at = await box(page).boundingBox()
-    const holder = await note(page).locator('xpath=..').boundingBox()
-    expect(at.x, 'the box begins where what holds the card\'s texts ends').toBeGreaterThanOrEqual(holder.x + holder.width - 0.5)
-    expect(Math.round(at.y + at.height), 'the box ends at the window\'s foot').toBe(730 - 8)
-    expect(await mark(page).boundingBox()).toEqual(before)
+    const from = await mark(page).boundingBox()
+    expect(at.y, 'the box begins under its mark').toBeGreaterThanOrEqual(from.y + from.height - 4)
+    expect(Math.abs(at.x + at.width - (from.x + from.width)), 'pixels between the box\'s far edge and its mark\'s').toBeLessThanOrEqual(8)
+    expect(await overTheCard(page), 'pixels of the drawn card\'s width under the box').toBe(0)
     expect(await placed(page)).toEqual({ inside: true, whole: true, over: [], sideways: 0 })
     for (const control of await box(page).getByRole('button').all()) {
       expect(await takesPress(control), `"${await words(control)}" takes a press at its middle`).toBe(true)
@@ -729,11 +732,11 @@ test.describe('at 1536x730, with the keyboard', () => {
   })
 })
 
-// A card's page has a bar that stays at its top, with the cross that leaves the card, and the box is
+// A card's page has a bar that stays at its top, with "Back", which leaves the card, and the box is
 // drawn over everything. An open box goes with its mark while the page is scrolled, never over the
-// bar, and closes when its mark goes under the bar. The cross then leaves the card.
+// bar, and closes when its mark goes under the bar. "Back" then leaves the card.
 for (const name of ['a bird whose name is Wikidata\'s and whose other texts are a machine\'s', 'a hummingbird with a name from Wikidata']) {
-  test(`${name}: the open box closes when the page is scrolled until its mark is under the page's bar, and the cross leaves the card`, async ({
+  test(`${name}: the open box closes when the page is scrolled until its mark is under the page's bar, and "Back" leaves the card`, async ({
     page, isMobile,
   }) => {
     await open(page, KINDS[name].id)
@@ -755,8 +758,8 @@ for (const name of ['a bird whose name is Wikidata\'s and whose other texts are 
         scroller.scrollTop += 12
         await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
         const bar = scroller.querySelector('app-card-page-bar').getBoundingClientRect()
-        const cross = scroller.querySelector('app-card-page-bar button')
-        const middle = cross.getBoundingClientRect()
+        const back = scroller.querySelector('app-card-page-bar button.back')
+        const middle = back.getBoundingClientRect()
         const box = el.closest('app-translation-note').querySelector('.box')
         const open = box.matches(':popover-open')
         return {
@@ -764,10 +767,10 @@ for (const name of ['a bird whose name is Wikidata\'s and whose other texts are 
           under: Math.round(bar.bottom - el.getBoundingClientRect().bottom),
           open,
           overTheBar: open ? Math.max(0, Math.round(bar.bottom - box.getBoundingClientRect().top)) : 0,
-          crossFree: cross.contains(document.elementFromPoint(middle.left + middle.width / 2, middle.top + middle.height / 2)),
+          backFree: back.contains(document.elementFromPoint(middle.left + middle.width / 2, middle.top + middle.height / 2)),
         }
       })
-      expect({ overTheBar: at.overTheBar, crossFree: at.crossFree }, `after ${step + 1} steps`).toEqual({ overTheBar: 0, crossFree: true })
+      expect({ overTheBar: at.overTheBar, backFree: at.backFree }, `after ${step + 1} steps`).toEqual({ overTheBar: 0, backFree: true })
       if (at.under > 0) expect(at.open, 'the box of a mark that has gone under the bar').toBe(false)
       if (at.under < -44) expect(at.open, 'the box of a mark that is whole under the bar\'s foot').toBe(true)
       gone = at.under > 20
@@ -775,9 +778,9 @@ for (const name of ['a bird whose name is Wikidata\'s and whose other texts are 
     expect(gone, 'the mark went under the bar').toBe(true)
     await expect(box(page)).toBeHidden()
     await expect(mark(page)).toHaveAttribute('aria-expanded', 'false')
-    const cross = await page.locator('app-card-page-bar button').boundingBox()
-    if (isMobile) await page.touchscreen.tap(cross.x + cross.width / 2, cross.y + cross.height / 2)
-    else await page.mouse.click(cross.x + cross.width / 2, cross.y + cross.height / 2)
+    const back = await page.locator('app-card-page-bar button.back').boundingBox()
+    if (isMobile) await page.touchscreen.tap(back.x + back.width / 2, back.y + back.height / 2)
+    else await page.mouse.click(back.x + back.width / 2, back.y + back.height / 2)
     await expect(page).not.toHaveURL(/\/card\//)
     await expect(page.locator('.card-page')).toHaveCount(0)
   })

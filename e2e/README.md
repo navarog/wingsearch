@@ -271,6 +271,11 @@ the second stands inside the part's element,
 where a link that leaves the site is counted as a source,
 and it is counted by its own element and not as a source;
 a source of the part that is pressed after it is told as one.
+One presses the two buttons of the pair in the bar of a bird's page,
+"Card" and "Bird",
+each after a load of its own,
+and requires the pair's name each time and after it which of the two it was,
+with the pair's name once for a load however often the pair is pressed.
 One presses Birdle's three buttons that open a sheet,
 "How to play",
 "Results" and "Your results" of a game that is over,
@@ -448,8 +453,11 @@ a request of the list a control's name waits in,
 so the views leave first,
 at least sixteen of them and fewer than fifty,
 no card's own name that waited leaves before the last of them,
-and the fold's name waits behind them or finds the sixteen places taken,
+and the name of the control that was pressed meanwhile,
+a button of the pair in the page's bar,
+waits behind them or finds the sixteen places taken,
 and is then counted at its next press.
+Which of the pair's two buttons it was is a name that says which one, as a card's own is: it leaves at most once and never before the pair's name.
 The last test holds the families of this file and of count-controls.spec.ts to the list of the families.
 **A test with two pages under the published name reads what each page told by itself.**
 Each page sends four requests a second by a count of its own, and nothing orders what two pages send: a name that waits for its turn in one page can arrive before the other page's visit or after it.
@@ -621,7 +629,9 @@ The file must be in no list that the worker fetches ahead.
 Then drawing, by the browser's own account of the fonts it painted with.
 In Japanese,
 on a tile of the list,
-on a card's page with its folds open and on the open filter panel,
+on a card's page,
+with the fold of the related rulings open on the phone,
+and on the open filter panel,
 every character of the script must be drawn by the script's family,
 and no other glyph by a font of the device,
 but for the words set in Material's own list of families,
@@ -697,10 +707,11 @@ and reads the mark from where the two differ:
 in the line of the Kea's page that the fault was reported on,
 in a text in another language with the same mark (of the build's languages the one whose appendix entries hold the most letters with that mark, and its first card that has one),
 and in a text that a page sets in italics,
-the appendix entry in a bonus card's dialog (again the language whose bonus cards' entries hold the most such letters, and its first bonus card that has one).
+the explanatory text on the card of a bonus card's page (again the language whose bonus cards' explanatory texts hold the most such letters, and its first bonus card that has one).
+It was the appendix entry of a bonus card while the card's dialog set that entry in italics; a bonus card's page sets the entry upright, as a bird's page does.
 In italics a letter leans out of its box and its mark with it, and the page's measure does not take the lean out as the canvas does.
 In that entry the bar of a right letter stood 0.08 em right of its box's middle when the test was written, with all of its ink over the box, and the bar of a wrong one had all of its ink after it.
-The test fails, and says so, when the entry is no longer set in italics.
+The test fails, and says so, when the text is no longer set in italics.
 The browser must also say that it drew each of the three texts with no font of the device.
 One kind of letter is still drawn wrong, and the tests hold it to that: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress.
 No file can hold such a letter whole.
@@ -715,11 +726,11 @@ drawn from the site's Material Icons file,
 the letters of a listed name written backwards,
 as a control,
 must not come out as one glyph.
-A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, a bonus card's dialog and a bird's page.
-The dialog draws its close button and the mark of the note beside each ruling, and the page that mark alone.
-The bar of a bird's page must draw none: its cross is a character of a font the device has.
+A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, a bonus card's page and a bird's page.
+Each page draws the mark of the note beside each ruling and no other icon of the font.
+The bar of either page must draw none: its way out is the word "Back".
 
-[logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws: it is the tab's icon and the icons of the installed app.
+[logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws whole: it is the tab's icon and the icons of the installed app.
 Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `scripts/images/logo.svg`, and that script reads the drawing's shapes and draws them itself.
 The picture that a shared link shows holds the logo's mark as well and is no subject of this spec:
 `tools/card-pages/share-picture.test.mjs` holds it on the build,
@@ -837,7 +848,7 @@ the page of a bird that has a plate must ask for the two files,
 get neither,
 and be the page of a bird without a plate:
 no place for one,
-two columns at 1280px,
+the container "Bird" in one column at 1280px,
 no larger picture asked for and no picture broken,
 beside a card that is painted with the plate,
 which the worker has from the list.
@@ -876,8 +887,8 @@ follows a link in one of its rulings to another card and walks the history:
 bird to bird,
 bird to bonus card,
 from a card opened straight from its address,
-and after the cards were left by their cross:
-the cross of the second card must lead to the first and the cross of the first to the list,
+and after the cards were left by "Back" in their bar:
+"Back" of the second card must lead to the first and "Back" of the first to the list,
 and Forward must then lead onto both again.
 At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
@@ -911,44 +922,83 @@ to the top and to the end again must take nothing,
 because a list that shows every card it has does not listen for a scroll.
 Then the whole list is brought back and the same scroll must bring the next cards, so the scroll was heard.
 
+[look-list.spec.ts](look-list.spec.ts) is about the list's look (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
+It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
+The page must stand on that ground and on no picture;
+a card's name and the line after the last card must stand on the ground itself:
+the bird's picture behind the page's head is drawn as large as the window lets it and reaches down behind the list,
+so the test makes the letters clear,
+takes the pixels a browser paints inside the boxes of their lines,
+and fails on a pixel that the text's colour is under 4.5 to 1 on,
+under the first rows at 640x900 and 560x900 and in a list of one card at 600x960,
+560x900 and 1024x1366;
+a card must have its edge and its tile no fill and no shadow;
+the cards in a row must be what the window's width says,
+at sixteen widths,
+and four or five with the class `beside-filters` set by the test on the list's element;
+under 660px every tile must have its name under its card,
+the name its button says,
+hidden from a screen reader and inside what a press opens,
+and from 660px none;
+the sign that asks for hand-made art must keep to its card where a name stands under the card and where none does:
+at eight widths its room is 26% to 49% of the card's height down and never of the tile's,
+the sign ends above the card's middle and a press at the middle is the card's,
+on the bird and on the hummingbird with the longest names of those that carry the sign;
+the line over the window's foot must say how many of the cards are shown,
+and the line after the last card that every card is;
+and while cards are still to come the last row must be whole,
+after each of two scrolls at six sizes of window and after a change of the window's width.
+**A test that waits for the list's first page waits for `firstPage(page)` cards** ([fixtures.ts](fixtures.ts)):
+18,
+and 20 in a window 660 to 989px wide,
+where four or five cards stand in a row and the list makes its page up to a whole row.
+On a first visit at 1280x800,
+1000x800 and 390x844,
+with the line about the browser's language on the page,
+the line over the window's foot must lie apart from every control above the list and from the footer's,
+a press at that line must find the list's own,
+each card of the first row must take a press at its middle and just inside its four corners wherever the window shows them,
+and no cookie may be written.
+
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
 summary and title included,
 before the app starts,
 and with scripts switched off the summary is what stays;
 an address of no card gets `404.html` and the list.
-At 1280x800 and 1920x1080 the first screen must hold the card,
-the name,
-the closed fold over what the card says and the first lines of the appendix entry,
+At 1280x800 and 1920x1080 the first screen must hold the name,
+the card in words,
+open under its heading,
+and the first lines of the appendix entry,
 with the text beside the card and no more than 80 characters to a line.
-A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
-At both sizes the fold over what the card says must be closed when the page opens and must open and close from the keyboard;
-open,
-it must hold the eight tiles and under them,
-as its last row,
-the power in words.
+The card is 400px wide and begins under the page's head: a window 1080px tall must have it whole on its first screen, and one of 800px all of it but its foot (540px or more of its height).
+There the container "Card" has two columns and no fold,
+and the plate of a bird that has one must stand in the container "Bird",
+in a column of 320px at the container's right-hand edge,
+beside the fan art,
+where the container of a bird without a plate has one column ([display-and-plate.spec.ts](display-and-plate.spec.ts) holds that plate for each visitor, by what they chose).
+A hummingbird card gets the same page without the numbers.
+A bonus card opens as a page too: the bar with "Back" and no pair, its name as the page's heading, one container and no cross.
+At both sizes what the card says in words must stand open under its heading, with nothing to press: the eight tiles, a label over every value, and after them, as the last tile, the power in words.
 The power must be on the page once beside the drawn card,
-in that row and out of sight until the fold is opened,
+in that tile and in sight,
 with no box of its own,
 on a bird of a fan-designed pack as well,
-and in German the row must say what the German card says.
+and in German the tile must say what the German card says.
 On a first visit,
 with a card opened from the list,
-the fold's line must take a press at its middle and just inside each end,
 at 1280,
 1000 and 390px,
-and the press must open it;
 the card that is opened has a card in the Fan Art Pack whose beak faces the other way,
-and the line that says so must stand under the fold's line,
+and the line that says so must stand under the tiles of the card in words,
 whole in the window once it is brought there,
-with nothing lying over its middle or over the middle of any of its rows,
-with the fold closed and with it open;
+with nothing lying over its middle or over the middle of any of its rows;
 every link,
 button and fold line of the page,
 brought into view,
 must take a press at its middle too.
 On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself and the bar must stay at the top.
-The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
+The related rulings are under a fold there, the page's one fold, whose line is their heading and their number and which opens and closes from the keyboard; on a wide screen they stand open.
 Nothing inside the page may move while it loads,
 at 320,
 360,
@@ -967,18 +1017,19 @@ in no frame may anything of what the sheet holds be drawn while a symbol or a fo
 and frames later than that are not held to this rule:
 what moves then is found by the next two);
 while the page is held back nothing inside the sheet may be drawn at all;
-the bar must have its cross in every frame,
+the bar must have "Back" in every frame,
 held back or shown;
 once the page shows what it holds,
 every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
-At the end of each load of a bird that has a power the test opens the fold over what the card says:
-the symbols of the power's row were waited for with the rest while the fold was closed,
-so every one of them must be there in the frame that first draws the row,
+At the end of each load of a bird that has a power the test reads the power's tile,
+the last of the card in words:
+its symbols were waited for with the rest,
+so every one of them must be there on the page that is shown,
 nothing may be asked for a symbol or a font after that,
-and the row and its parts must be in the same place some frames later.
+and the tile and its parts must be in the same place some frames later.
 The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
 A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
 the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
@@ -989,60 +1040,136 @@ when the language file has arrived:
 with a card's address opened in Polish,
 the language file held back until the page is shown and the faces the Polish words ask for held back after it,
 no frame may be without the sheet's content once the page is shown.
-When an open page moves to another card, the focus that was on the cross must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
+When an open page moves to another card, the focus that was on "Back" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
-The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
-The bar must hold the card's name and one control,
-the cross at its right end,
+The bar names the card only once the page's heading has left the screen,
+which is the page's own `h1` at every width,
+and only in a window from 560px wide,
+without moving anything,
+and without a transition when reduced motion is asked for.
+Neither button of the bar's pair is marked while the page is at its top, and the mark of "Bird", once its container has reached the bar, moves nothing in the bar either.
+The bar must hold "Back",
+the pair "Card" and "Bird" and the card's name,
+and before them,
+in a window from 860px wide,
+the link to the list,
 at 320,
 390,
 1000 and 1280px wide:
-one button,
-named "Close",
+three buttons and,
+where the window has it,
+one link;
+the pair a group named "Go to a part of this page",
+each of its buttons naming the container it leads to;
+"Back" a button whose name is its own word,
+in letters of 15px or more,
 whose box is at least 44px each way and takes a press at every corner of a 44px square about its middle,
-inside the bar and no more than 12px from the window's edge;
-the cross is the character `×` in a font of the device (`system-ui`) at 30px,
-hidden from a screen reader,
-and nothing in the bar is drawn with the icon font;
-no way back in words stands in the bar;
-the bar is 52px tall,
-and 48px up to 760px,
-as it was with two controls;
+inside the bar and inside the window;
+every control of the bar 44px high or more,
+each after the one before;
+nothing in the bar is drawn with the icon font;
+no way back that says where it leads ("All cards", "Back to the question") stands in the bar;
+the bar is 64px tall with the pair in it;
 and the card's name,
 once it shows,
-stands beside the cross inside the window,
-and the cross does not move for it.
+stands after the pair inside the window,
+with 120px or more for it,
+and "Back" does not move for it.
 From the keyboard,
 Space,
 Shift+Space,
 End,
 Home and the arrows scroll the page,
-the first Tab is the cross,
+Tab comes to "Back",
+as the first stop in a window narrower than 860px and as the second,
+after the bar's link to the list,
+in a wider one,
 and Enter there,
 Space there,
-Escape (with the focus on the dialog and on the cross) and Back each leave the card for the list,
+Escape (with the focus on the dialog and on "Back") and Back each leave the card for the list,
 with its search and with the focus on the tile.
 The dialog takes the focus a moment after its page is shown, so the test waits for that before each Tab: a Tab pressed sooner is a Tab in the list.
-The cross must show the keyboard's ring (`:focus-visible`).
-Shift+Tab from it must stay inside the page, on a phone too: the page's last link is one of its "Fan art" part, which every page has and which is never folded.
+"Back" must show the keyboard's ring (`:focus-visible`): three pixels of the focus colour, two pixels off the button.
+Shift+Tab from the bar's first control must stay inside the page, on a phone too: the page's last link is one of its container "Bird", which every bird's page has and which is never folded.
 A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
-On a first visit the cross must take its own press,
+On a first visit every control of the bar must take its own press,
 at the middle and just inside each end,
 at 1280,
 1000 and 390px wide,
-and a press at its middle must leave the card for the list with the question still there to answer.
+and a press at the middle of "Back" must leave the card for the list with no cookie written.
 A click beside the sheet leaves the card, and a selection dragged across the sheet's edge does not, whether it began on the text or beside the sheet.
-The headings must come in order,
-a ruling's link must draw the next card anew,
-and the page of a bird that has a historical plate must hold the plate on its first screen at both sizes,
-in a third column beside what the card says,
-where the page of a bird without one has two columns ([display-and-plate.spec.ts](display-and-plate.spec.ts) holds that plate for each visitor, by what they chose).
+The headings must come in order, the card's name first, then the two containers "Card" and "Bird" with the headings of their parts under them, and a ruling's link must draw the next card anew.
+
+[look-card-page.spec.ts](look-card-page.spec.ts) holds the look of a card's page: a bar, a head and one or two containers on the page's ground.
+One look reads a page and names what is not so:
+the ground behind the page with no picture on it and a sheet no wider than 1180px;
+the bar at the top in the band's colour,
+60px tall or more,
+with "Back",
+on a bird's page the pair "Card" and "Bird" in a named group,
+no cross,
+no icon and every button 44px high or more;
+the head with the kind of card,
+the mark and the name of its set,
+the name as the page's one heading of the first rank,
+the scientific name and the native name where the card has one;
+the container "Card" with the card,
+no wider than 400px,
+what the card says beside it from 860px and under it in a narrower window,
+the card in words open with a label and a value in every tile,
+and no fold but the related rulings';
+and the container "Bird" with its parts in their order,
+each once,
+and the plate beside the fan art from 860px and under it below.
+The cards are found by what the build has of them:
+a bird with the part about the bird and a plate,
+a bird with neither,
+a bird of a fan-designed pack with a native name,
+a bird whose beak faces neither way,
+whose tile of the beak says "Neither" in a word that is not drawn,
+a hummingbird and a bonus card,
+each opened by its address and from the list,
+where "Back" must lead to the list as it was.
+Neither button of the pair is marked when a page opens.
+A press on one,
+by a pointer or a finger,
+must bring the head of its container to within 8px under the bar,
+give the container the focus and mark the button,
+with nothing of the page hidden for it;
+Enter and Space on a button do the same,
+and the next Tab stops inside the container and not under the bar.
+The marks must follow the page as it is scrolled:
+neither at the page's head,
+"Card" from where its container reaches the bar,
+"Bird" from where its own does,
+and the marked button bold and underlined.
+A page that goes on to another card by a ruling's link must have neither button marked again and stand at its top.
+Tab through the whole page, down and up again, must never leave the keyboard on a control that is under the bar.
+The bar must stay at the window's top,
+name the card once the page's heading is out of view,
+in a window from 560px wide and never to a screen reader,
+and have its link to the list from 860px:
+at 559,
+560,
+859 and 860px.
+That link must leave the card for the list as the visitor has it, with the card the entry before it.
+The last test plants faults in an open page and requires the look to name each:
+a button of the pair that is marked when the page opens,
+the fan art taken out,
+the card in words taken out,
+a cross beside "Back",
+a picture behind the page,
+and a word of a tile that is taken out of the flow and laid out against the dialog around the page,
+which then holds more than it shows.
+A bird that has a map of its recorded sightings and no part about the bird has the part's element for the map alone,
+the last of the container "Bird";
+the look reads the build's list of sightings for that.
 
 [way-back.spec.ts](way-back.spec.ts) holds where a card leads when the visitor leaves it: back to where they came from.
 There is one test for each place a card is opened from,
-and each walks every way out (the cross, Escape, Back and, for a page on a screen with room beside the sheet, a click there) and holds all of them to the same place:
+and each walks every way out ("Back" in the page's bar, Escape, Back and, for a page on a screen with room beside the sheet, a click there) and holds all of them to the same place:
 the list (its address with the search and a filter, the same cards and count, the place it was scrolled to and the focus on the tile),
-for a bird's page and for a bonus card's dialog;
+for a bird's page and for a bonus card's;
 a rules question (the question in the box and in the address, its rulings, the focus on the link that was followed);
 the daily puzzle,
 where the card is open over the puzzle (the board, the letters typed in the box, what the browser keeps, the place, the focus on the row's button),
@@ -1051,17 +1178,17 @@ a card that a ruling in the puzzle's card links to,
 which must lead back to the puzzle with the first card open over it,
 and that one to the puzzle (the puzzle was drawn anew on the way back, so it is at its top: its guesses must be as they were, and its place the same after each way out);
 another card's page,
-and a bonus card's dialog a bird was reached from.
+and a bonus card's page a bird was reached from.
 After each way out the history must have as many entries as it had with the card open,
 and one step back from the list's row,
 the question's and the puzzle's must be the place before them and never the card that was left.
 A card the visit started on is the other case:
-its cross and Escape must put the list in the card's place,
+its "Back" and Escape must put the list in the card's place,
 as a first visit shows it or with the view the card's address held,
 with no entry added,
 and Back must leave the site (the test's blank first page stands for the site the visitor came from).
 A card opened in a new tab must be left for the list while the first tab keeps its question.
-From a card the visit started on to a second card, the cross must lead to the first card and then to the list.
+From a card the visit started on to a second card, "Back" must lead to the first card and then to the list.
 A card that is loaded again must still lead where it led:
 to the list with its search,
 to the rules question,
@@ -1076,14 +1203,14 @@ and so is the note beside a ruling:
 the page must stay,
 on the entry of the history it was on,
 and each way out must then lead to the list or the puzzle as it was.
-With a box or a note still open the cross and Back must leave the card in one step.
+With a box or a note still open "Back" in the bar and Back must leave the card in one step.
 A click beside the sheet must close an open box of the part and leave the page, and the next one must leave the card; with a note open the one click must do both.
 The note is tried in a bonus card's dialog too, and beside the result of a rules question before the card is opened from it.
 With the historical plates chosen the list of plate credits is opened over the page:
 Escape must close the list alone,
 Back with the list open must close both in one step,
 and Forward must show the card without the list.
-A place of the part about the bird that is opened by its address (`card/417#range`) must be left by the cross and by Escape for the list at the list's own address,
+A place of the part about the bird that is opened by its address (`card/417#range`) must be left by "Back" and by Escape for the list at the list's own address,
 in the card's place,
 and a name of the row opened in a tab of its own from a card over the puzzle must be that bird's page,
 left for the list,
@@ -1102,36 +1229,37 @@ a card over the puzzle,
 opened and left by each way out,
 must count nothing either.
 And one wish must be one step, from the second of two cards, where a step too many ends at the list behind the first.
-The second press of a double press of the cross is made once the first has led to the first card,
+The second press of a double press of "Back" is made once the first has led to the first card,
 and as a browser counts it (its click says 2):
 made sooner,
 it is left out for the step that is still under way,
 and the rule for a double press is not asked.
-An Escape that is held, and Enter and Space held on the cross, must each be one step as well, and so must Enter held with Shift, also when Shift is let go before it.
+An Escape that is held, and Enter and Space held on "Back", must each be one step as well, and so must Enter held with Shift, also when Shift is let go before it.
 A press of its own after each must then lead to the list.
-The cross of a bonus card's dialog has the same rule:
+A bonus card's page has the same bar,
+and its "Back" the same rule:
 Enter held on it for a second,
 with a repeat every 40 ms,
 must lead from the second of two bonus cards to the first,
 and from a bonus card that was reached from a bird's page to that page.
-There the dialog keeps the keyboard on its cross only while it fades out,
+There the dialog keeps the keyboard on its "Back" only while it fades out,
 so the page itself also sends a repeat of the key at the moment the dialog begins to close,
 and the test requires that one to have been cancelled:
 a browser clicks at a repeat that is not.
 Over the puzzle,
-an Enter that is held on the cross must leave the card and not open it again from the guess's row,
+an Enter that is held on "Back" must leave the card and not open it again from the guess's row,
 which has the keyboard back while the key still repeats;
 let go and pressed again,
 the key must open it.
 The same is required of Enter held with Shift, with Shift let go while Enter is still down.
-From the second of two cards the repeats land on the cross of the first, which takes them for itself, so that test passes whatever ends the rule of the cross that was pressed.
+From the second of two cards the repeats land on "Back" of the first, which takes them for itself, so that test passes whatever ends the rule of the "Back" that was pressed.
 Over the puzzle they land on the row's button, which has no rule of its own: there the card is opened again if any key but Enter ends the rule.
 
 [card-page-sign.spec.ts](card-page-sign.spec.ts) holds a page whose files are late.
 It holds the card's symbols back,
 reads every frame the page draws ([page-watch.ts](page-watch.ts)),
 and requires:
-the cross in the bar in every frame from the bar's first;
+"Back" in the bar in every frame from the bar's first;
 no sign in a frame less than half a second after the first frame in which the page can be seen,
 by the browser's clock and by the clock of the sign's own animation (a page is in the document a frame before it is seen, and the half second must not count from that one);
 then the card's name and "Loading…" over the empty sheet,
@@ -1140,8 +1268,8 @@ taking no room and no press;
 a screen reader's line that is empty until the sign begins to show and then says "Loading…" once,
 without the card's name;
 and no sign in any frame that shows the page.
-An open page that moves to a card whose symbols are late must keep its cross all the while and show that card's sign.
-A page that waits must be left by the cross and by Escape while its sign is up.
+An open page that moves to a card whose symbols are late must keep "Back" all the while and show that card's sign.
+A page that waits must be left by "Back" and by Escape while its sign is up.
 A page that is shown within the half second must show no sign and tell a screen reader nothing.
 The test loads four pages and holds each that was shown within the half second to that; a load that took longer is held to the rules above only, and the test fails when none of the four was that fast.
 With less motion asked for the sign must not fade: it is there, whole, when the half second is over.
@@ -1169,10 +1297,10 @@ The bird with a card in the Fan Art Pack must say "No fan art for this bird yet.
 because the site has no picture of the pack's cards and nothing in the part may stand under no picture;
 the beak of its pack card,
 which faces the other way,
-must be told under the fold over what the card says.
+must be told under the tiles of the card in words.
 The same must hold when the choice is changed in the select during the visit.
 A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape, and no heading or credit of its card in the Fan Art Pack.
-A hummingbird's page must have the part and a bonus card's dialog must not.
+A hummingbird's page must have the part and a bonus card's page must not.
 A player's name that is written as markup must be shown as the letters it is.
 A made-up picture that is shown by its artist's permission must be credited with the name and the sentence that says so, and with no name of a licence and no link to one.
 The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
@@ -1249,7 +1377,9 @@ saying which kind,
 where the build has none.
 A bird without the part whose name has an apostrophe and whose page has no plate,
 one whose name has a letter outside the plain Latin ones and whose page has a plate,
-and a hummingbird must each have the block after what the card says and before the fan art:
+and a hummingbird must each have the block under the container of what the card says,
+first in the container "Bird" under its heading,
+and before the fan art:
 the part's heading,
 the sentence,
 one link and the line under it,
@@ -1262,7 +1392,7 @@ and no other parameter;
 it must open a tab of its own,
 tell the other site nothing of the page,
 and be named for a screen reader with what it does.
-The block must stand inside the sheet's margins and clear of the plate, the page must not scroll sideways, and the link must be 44px tall.
+The block must stand inside the edge of the container "Bird" and the room it keeps at its sides, and clear of the plate, the page must not scroll sideways, and the link must be 44px tall.
 After the block come the fan art,
 the plate where the page has one,
 and where the bird has a map of recorded sightings the map alone,
@@ -1306,19 +1436,18 @@ the page's,
 at the window's edge,
 and the list behind must be exactly as wide as it was;
 after Escape the list must be at the same place with its scrollbar back and the focus on the tile.
-The same must hold for a page reached from a bonus card's dialog through a ruling's link:
-Escape there is a step back to that dialog,
-with the list no longer held at a width,
-and one more Escape is the list as wide as it was.
-A bonus card's dialog must leave the list's scrollbar standing as every dialog did.
+A bonus card opens as a page as well, and its page is held to the same: one scrollbar, and the list behind it at the width it had.
+The same must hold for a page reached from a bonus card's page through a ruling's link:
+Escape there is a step back to the bonus card's page,
+with the list still held at its width under it,
+and one more Escape is the list as wide as it was,
+held no longer.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
-in English,
-at both sizes (with the fold over what the card says open, and on the phone the related rulings' fold too).
+[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with the fold of the related rulings open).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
 a bonus card's place,
-the power's row,
+the power's tile,
 the appendix entry,
 the rulings and their fold,
 the links under the card,
@@ -1346,9 +1475,10 @@ The rule reads the whole part, the `app-fan-art` element, and not only the secti
 One test plants such a credit in a copy of two pages' parts, beside the lines, inside them, after their section and, with a small heading, before it, and requires the rule to name each.
 The line about the beak of a Fan Art Pack card must be on the page of exactly the birds whose pack card has a beak that counts another way,
 which the test reads from the card data's two codes,
-under the fold's line and in sight,
+under the tiles of the card in words and in sight,
 with both cards and what the beak filter uses.
-The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
+The card in words must hold its eight tiles, each with a label.
+The power the drawn card shows must be in words once beside the card, as the last tile of the card in words, saying what the card says; a card without a power has no such tile.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
 A page that ends with the part about the bird itself is looked at with the part there and its pictures loaded: they are asked for when their places come near, so the test scrolls to each.
 Then,
@@ -1360,10 +1490,10 @@ the hummingbird cards are translated in no language.
 And at 320,
 360,
 761,
+859,
+860,
 900,
-1024,
-1199,
-1200 and 1920px wide,
+1024 and 1920px wide,
 the cards with the widest food cost,
 three habitats,
 the longest wingspan,
@@ -1385,10 +1515,10 @@ in English at both sizes,
 and the plates with the longest credits at 320,
 360,
 761,
+859,
+860,
 1024,
-1199,
-1200,
-1423,
+1280,
 1424 and 1920px.
 On a page with a plate,
 on every walk,
@@ -1441,7 +1571,7 @@ the tests of a rules question in [view-address.spec.ts](view-address.spec.ts);
 and the test of [chips-and-links.spec.ts](chips-and-links.spec.ts) that puts the two links one under the other.
 Other tests go on without the page:
 the walks of [count.spec.ts](count.spec.ts) leave the page out and hold its address to being counted as the list,
-[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) measures the one other cross,
+[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) measures "Back" of a bird's page and no cross,
 and the tests of the row of links hold the links the site has.
 The skipped tests were run with the flag set, on a build made that way, when the flag was added.
 
@@ -1849,6 +1979,24 @@ and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
 
+[egg-rows.spec.ts](egg-rows.spec.ts) holds a bird's card to laying its eggs two to a row.
+A card draws one egg for each egg its bird can hold, and the card's stylesheet gives an egg two fifths of a row with its margins, so a third has no room.
+The test takes, for each number of eggs from three to six, the first two birds of the build's card data that hold that many, by their card numbers, and names no bird itself.
+It finds each card's tile by typing the bird's name into the search field and opens the card's page with a press on the tile.
+In both places the card has to draw as many eggs as the bird holds,
+no row may hold more than two (eggs whose tops are within 2px of each other are a row),
+no egg may lie over another,
+and none may reach out of the card.
+An egg takes no room until its picture is there, so the test waits for the eggs' pictures and two frames before it reads their boxes.
+A card that is wrong in the list is read on its page all the same, so one run names both places.
+Its last test holds the reading itself to made-up boxes:
+a third egg in a row,
+also one that stands a pixel lower than its row,
+an egg over another,
+an egg out of the card,
+an egg too few and an egg that takes no room.
+A build whose card gives an egg 18% of the row in the place of 30% fails every test of it but the last, on both screens.
+
 [room-on-a-bonus-card.spec.ts](room-on-a-bonus-card.spec.ts) holds every bonus card to holding its texts: no text of a card lies on another text of it, and none leaves the card.
 A card's texts are its title,
 its condition,
@@ -1919,8 +2067,10 @@ the part of its card's height that the stylesheet asks for (5.2%, or 4.5% where 
 and the lines it had,
 so a change of the fit that moves an English condition fails there.
 **The record holds no px**, because the px of a condition are its card's, and a card's are its place's.
-On a bird's page at 1280px a card is 209px wide where the bird has a historical plate and 189px wide where it has none,
+On a bird's page at 1280px a card was 209px wide where the bird had a historical plate and 189px wide where it had none,
 and its condition 16.94 and 15.31px (read on 64 birds' pages, 9 Dec 2026; no card had other lines on the narrower page).
+That was while the plate had a column beside the card's texts.
+A card of that row is 196.8px wide there now, with a plate and without, and its condition 15.96px (read on four birds' pages, 11 Dec 2026).
 Held in px, a card's line was the px of the bird's page the test read it on first, and a plate more or less, or other birds read, made the test red with nothing of the fit changed.
 **When a test says that a condition is not drawn as its line of the record has it, the message says whose doing it is.**
 "Made ...px by the fit": the fit moved an English condition, which is what the record is there to find, and the fit is put right.
@@ -2037,48 +2187,64 @@ which the page of every bird that has a plate opens.
 The bird's page they open is the Osprey's, which has a plate: the lines of the credit under it are read with the page, each on the sheet's paper.
 The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden).
 No test does today.
-On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
+On a bird's page the test opens the fold of the related rulings, which a phone has, and the power in words, the last tile of the card in words, is on plain paper and is read like any other text.
 The footer's text is not looked at.
 The reader follows a text's own ancestors,
 so it does not see a ground that something else darkens:
 the layer Material lays over a chip while the keyboard is on it,
 or the shadow of an open list on what lies beside it.
 The faces of the cards are left out, because they follow the printed cards.
-One place is known to be under 3 to 1 and is not in the test: the site's name over the background.
-The cross that closes a bonus card was the other; it stands on a disc of its own now, and the test of the bonus card reads it like any symbol.
+One place was known to be under 3 to 1 and is still not in the test:
+the site's name,
+which is in the page's ink now,
+10.8 to 1 on the page's plain ground by the two colours;
+to the reader it still stands on a picture,
+the bird's behind the page's head,
+so it is not judged;
+[look-list.spec.ts](look-list.spec.ts) holds the name's colour against the ground's token,
+at 3 to 1,
+where the name is drawn,
+and not the pixels behind it;
+where the tips of the bird's wing feathers reach the name is told in "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md).
+The cross that closed a bonus card was the other: a bonus card opens as a page now, and its way out is the word "Back" in the page's bar.
 
-[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) holds that cross, from the pixels a browser paints.
-A bonus card's dialog has no surface of its own, so the cross stands on whatever lies behind the dialog, and it was white at half strength: 1.54 to 1 over the dimmed search panel at 390x844.
-It is white on a dark disc with a white rim.
+[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) holds what leaves a bonus card, "Back" in the bar of its page, from the pixels a browser paints.
+A bonus card's dialog had no surface of its own,
+so the cross that closed it stood on whatever lay behind the dialog,
+and it was once white at half strength:
+1.54 to 1 over the dimmed search panel at 390x844.
+The bar of a card's page is opaque, so "Back" stands on the bar whatever the list behind it shows, and it is held to the lines the cross was held to.
 The test puts the list behind the open card at its top,
 at a card's coloured band and at the background between two rows of cards (it opens the card over the list as it stands, the way Forward does),
-and requires the cross to be 3 to 1 on its disc and every pixel of the three CSS pixels round the disc to be 3 to 1 from the disc's face or from its rim;
-it also works out that no grey from black to white is a ground on which both are lost.
-A second test puts the keyboard on the cross:
-the rim is thicker,
-by the pixels just inside it,
-and the cross and the disc keep their lines under the layer Material lays over a button that has the keyboard.
-A third puts the mouse's pointer on the cross and then holds a press on it:
-under each the disc's face is lighter,
-by the layer Material lays over it,
-and the cross and the disc keep their lines;
-let go,
-the press leaves the card.
-A fourth,
-on a first visit at 1280x800,
-1000x800 and 390x844,
-holds the cross to one button named "Close",
-42px or more each way,
-that takes a press at its middle and at the corners of a square about it;
-the press leaves the card.
-A fifth is about the card under the disc,
+and requires the word of "Back" to be 4.5 to 1 on its fill,
+its edge to be 3 to 1 on every pixel of the three CSS pixels round the button,
+and those pixels to be the bar's one colour.
+A second test puts the keyboard on "Back": a ring shows round it, 3 to 1 on the bar, and the word, the fill and the edge are what they were.
+A third puts the mouse's pointer on "Back" and then holds a press on it: under each the word and the edge keep their lines; let go, the press leaves the card.
+A fourth is about the page under the bar,
 on a phone 320,
 360 and 390px wide:
-the disc reaches into the card's corner on a narrow phone,
-and over the card's edge on each of the three once the card is scrolled under it.
-As the card opens and with the card scrolled by 40px, every point of the disc takes the press, every pixel of the rim's ring is white and every pixel of the ring just inside it is the disc's face.
-The last measures the other crosses that close a dialog, a bird's page's and, while the site has that page, the rules question page's, against every pixel under them.
-[way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
+as the card opens and with the page scrolled by 300px under the bar,
+"Back" is whole inside the window and 44px high or more,
+every point of it takes the press,
+every pixel of the middle of its edge has the edge's colour and every pixel just inside the edge its fill.
+A fifth,
+on a first visit at 1280x800,
+1000x800 and 390x844,
+holds "Back" to one button named by its own word,
+the bar's only button,
+with no button named "Close" on the page,
+44px or more each way,
+that takes a press at its middle and at the corners of a square of 44px about it;
+the press leaves the card.
+The last measures the other ways out of a dialog that stand on a ground of their own:
+"Back" of a bird's page,
+in a bar that also holds the pair,
+by the same lines,
+and,
+while the site has that page,
+the cross of the rules question page against every pixel under it.
+[way-back.spec.ts](way-back.spec.ts) holds where "Back" leads.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
 which are the last option of the "Bird display" select and what a visitor who has chosen nothing is shown;
@@ -2140,14 +2306,18 @@ at 390,
 1200,
 1280,
 1424 and 1920px.
-From 1200px the plate has a column of its own and the page holds the room of the longest credit there,
+From 860px the plate has a column of its own,
+in the page's container "Bird",
+and the page holds the room of the longest credit there,
 so the longest credits are opened in every language that has words for them,
-in a column 270px and 320px wide,
+in that column,
+which is 320px wide,
+at 860px and at 1424px of window,
 and none may be taller than that room.
 That is a test a language.
 Its first card is loaded from the card's address,
 the page then goes on to each next card the way Back and Forward do,
-and every card is looked at in both columns,
+and every card is looked at in both windows,
 the second in the same page with the window made the other size.
 [open-page.ts](open-page.ts) is that road, and says what was measured before these tests took it: the credit's room, its height and its width are the same on it as on a page loaded for every look.
 On a phone the page's plate is put in only when its place comes into view, and its file is asked for once, for the card.
@@ -2238,6 +2408,8 @@ the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
 its first link to a licence's text and Close,
 and the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit.
+A card of the list is painted once it has been near the screen, and on the phone a visit begins with some cards of the first page far from it.
+So the walk brings the cards that still wait near once, by a scroll to the eighteenth, and puts the page back to its top, where the first eighteen stand as they stood.
 For each part it asks the browser what a press would land on,
 at the part's middle,
 4px inside its left end,
@@ -2334,7 +2506,7 @@ whose address is read from its link,
 beside the ground of the plate itself.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
-at 1200 and 1424px:
+at 860 and 1424px:
 nothing may move,
 and the credit may not be taller than the room held for it.
 On a first visit, with nothing chosen, at 1280, 1000 and 390px, a press at the middle of the licence's link lands on it, under the plate and in the list, and no cookie was written.
@@ -2392,7 +2564,10 @@ the plate must be there with its credit,
 line for line as the build's file of credits gives it,
 with the link to the scan's page opening a tab of its own and the button "Plate credits";
 the card on the page must be painted as the visitor's display has it,
-and the plate must stand beside the card at 1280px and under it on a phone.
+and the plate must stand under the card,
+in the page's container "Bird":
+at 1280px in a column of its own to the right of the fan art,
+and on a phone after the fan art.
 For the three whose display is the plates (the two who chose nothing and the one whose stored pack is gone) the card is painted with the plate and prints its beak direction,
 the list behind the page paints its cards with plates,
 and every picture of the pack that was asked for is the picture of a bird that has a plate.
@@ -2402,7 +2577,7 @@ the boxes and that one picture,
 and the list behind it must paint no card with a plate and ask for nothing more.
 Nothing may be kept for a visitor who comes for the first time, a stored choice of the silhouettes or of Robbie's birds must still be stored, and a stored pack that is gone must be taken away.
 The page of Abbott's Booby and of a hummingbird card without a plate must have no plate,
-two columns at 1280px,
+one column in its container "Bird" at 1280px,
 and no request to the pack for that page,
 for a visitor who chose nothing and for one who chose the silhouettes.
 With the file of credits answered with a 404 the Greater Roadrunner's page must be the page of a bird without a plate,
@@ -2410,8 +2585,9 @@ with no picture of the pack asked for by a visitor who chose the silhouettes and
 and the next page must ask for the file again and show its plate.
 With the request for the credits failing only once the page is shown,
 a page that ends with its plate must first have the plate's place without a credit and then give it up:
-at 1280px the sheet goes from three columns to two and the card and the text beside it grow wider,
-and on a phone everything above the plate stays where it was.
+at 1280px the container "Bird" goes from two columns to one,
+on a phone it has one column before and after,
+and at both sizes every other part of the sheet stays where it was and the card and the text beside it stay as wide as they were.
 That move is in sight, and the test pins it as what the page does today: the place cannot be kept for a credit that never comes.
 Its page is looked up and not named, because more birds get the part about the bird with every batch: the first card of the card data that has a plate and no such part.
 When no such card is left the test fails and says so.
@@ -2460,7 +2636,7 @@ for a visitor who chose the silhouettes:
 the card of the first has its beak icon under the eggs,
 the card of the second has none,
 both credits say the sentence,
-and the second page says the direction under its fold,
+and the second page says the direction among the tiles of the card in words,
 in words for a screen reader.
 For a visitor who chose nothing the second bird's card must print both icons, struck through, under its picture.
 For a visitor who chose the silhouettes the credit speaks of an icon that such a page does not draw:
@@ -2523,6 +2699,117 @@ and no picture may be asked for twice.
 A visitor who chose the silhouettes must be asked to wait the same way and must be sent no plate.
 And a page that is told it goes to paper (`beforeprint`) must paint every card that still waits, without a scroll.
 A test of another spec that reads the picture of a tile brings the tile near first.
+
+[art-wanted.spec.ts](art-wanted.spec.ts) is about the sign that asks for hand-made art (`src/app/art-wanted`):
+a link on the silhouette of a bird for which no free painted plate was found,
+for a visitor whose display is the historical plates.
+No test names a bird for being on the list or for having no plate:
+each takes the first card of its kind by the list (`src/app/art-wanted/art-wanted.json`) and by the files of the build,
+and the tests that go over every card that carries the sign read the list when the tests are listed.
+A bird and a hummingbird of the list that have no plate must carry the sign in the list:
+one link to the bird-art form with the card's English name and its id,
+which opens a tab of its own and is named by its words,
+the bird's name and "(opens GitHub in a new tab)".
+It must stand in the tile after the card's control, and no card's control may hold a link.
+A bird without a plate that is not on the list and a bird with a plate must carry none, in the list and on their pages.
+The tile of each and the card's place on its page must be no positioned box:
+only the box of a card that carries the sign is one,
+and a browser paints such a box in a later pass,
+which on a bird's page put the card's shadow over the line under the card.
+**For a bird of the list that has a plate the test brings a list of its own.**
+The build holds the list in its script and has no door for another,
+so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
+which it finds by its ids as the build wrote them,
+and it fails where it does not find the list exactly once.
+The list it writes has one bird more that has a plate, which must carry no sign, and one bird more that has none, which must carry it: that the second does shows that the page went by the test's list.
+On a bird's page the sign must follow the card in the card's place, and the one other link to the form on the page must be the "Fan art" part's, to the same address.
+With a made-up player's picture of the bird the page's card must have no sign, the next bird of the list on the same open page must have its own, and the bird's tile in the list must keep its sign.
+With the silhouettes or Robbie's birds stored as the visitor's choice no card may carry a sign, in the list or on a page, and a choice made in the panel must take the sign away and bring it back.
+**The test that presses the sign for real opens a browser profile of its own**, in which every address of another host is answered by the test with an empty page, and a host of the counter is refused.
+A press on the sign and Enter on it must each open the form's address in a new tab that cannot reach the page it came from,
+with the list left at its address and no card opened;
+a press on the card as a whole,
+which lands at the card's middle,
+must open the bird's page,
+and so must a press on the card inside the sign's room,
+beside the sign;
+and a press on the sign of that page must open the form and leave the page open.
+The requests that left the site must be those three, to the form's address, and nothing else.
+Tab from the card must come to its sign, which must show a ring, Shift+Tab must go back to the card, and Enter on the card must open its page.
+**Where the sign lies is read on every card that carries it**,
+in the list at 1280x800 and 990x800 in the desktop project and at 390x844,
+330x640 and 990x800 in the phone project (990 and 330px have the smallest cards the list draws),
+and on the card's page at 1280x800,
+1000x800,
+390x844 and 320x568.
+The sign's box,
+made 5px larger on every side for the ring the keyboard draws round it,
+must lie on none of the card's marks (each of its pictures, each run of its letters, and the boxes of its name, its habitats, its power and its foot);
+the sign must not lie on the card's middle or within a pixel of it,
+where a press on the card as a whole lands;
+the sign must be inside the card,
+44px wide or more,
+44px high or more in the phone project and 24px in the desktop project,
+with letters of 11px or more and none of its words cut off.
+**The phone project's 990x800 is a finger in a wide window**,
+as on a tablet:
+the list draws six cards in a row there,
+151.7px wide,
+and the sign is a finger's 44px tall all the same,
+so that is the size at which a sign comes nearest to its card's middle (2.6px above it on a hummingbird card, measured on 12 Dec 2026).
+A test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
+The cards are gone through in halves,
+a test a half:
+in the list by typing each card's name into the search box,
+and on the page by opening the first card by its address and going on to every next one inside the open page (`open-page.ts`).
+That road was measured for what these tests read (11 Dec 2026):
+the sign's box,
+the room it stands in,
+the size of its letters,
+their lines and the distance to the nearest mark were read on a page loaded from the card's address and on a page that had gone on to the card,
+for every card that carried the sign,
+at the four sizes,
+and no number differed.
+Those tests say a limit of 60 s: on a busy machine a load took 2 s and a look half a second at the most, which is 12 s for the longest of them.
+The sign's words must stand out from their ground by 4.5 to 1 (`contrast.ts`), on a ground of their own and on no picture.
+In German,
+which has no words for the sign,
+the words must be the English ones and say that they are English on their own element,
+and the link's name must hold the bird's German name;
+the address must still hold the English name.
+With a long made-up translation the sign must stay on its card and off the card's marks and its middle,
+of a size for a mouse or a finger,
+in the list and on the page,
+at the sizes of the list's tests but for 320x568 in the place of 330x640;
+its words may then be cut off.
+On a first visit,
+at 1280x800,
+1000x800 and 390x844,
+every sign among the first cards of the list and the sign of a bird's page must take a press at its middle and 4px inside either end,
+and no cookie may be written.
+A first visit must ask for the same files with signs on its first screen as with an empty list in the site's script, and for none with `art-wanted` in its name.
+The build must hold no file of the list,
+hold the list's ids once in its scripts,
+and neither the names the file has for them nor what the file says of itself,
+and the page written at build time for the bird must not hold the sign.
+Under the published name,
+with the counter answered by the tests' stand-in,
+a press and Enter on the sign,
+kept from going anywhere,
+must tell the count without cookies nothing:
+the card beside the sign is pressed after it,
+and the card's name must be the one name of a control that was sent,
+with nothing of the form's address in any request.
+And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
+**A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign on its card.
+A second test plays the first day whose bird carries no sign,
+guesses a bird that carries the sign and one that has a plate,
+and opens each from its row:
+the first page must have the sign after the card in the card's place,
+with that bird's own address of the form,
+and the second none,
+with no sign in any row before,
+under or after either page and the address the puzzle's throughout.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
@@ -2640,7 +2927,7 @@ the card on its page,
 the list of credits and the daily puzzle must ask for the card's pictures only,
 and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
 On a first visit that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
-The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in both widths of the plate's column.
+The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in the plate's column at 860px and at 1424px of window.
 Which plates a language opens is found in English,
 so a language is no test of its own:
 a test is the English pass and then four languages at the most,
@@ -3124,7 +3411,12 @@ the solved page,
 the results sheet and its question),
 and each state's controls must be exactly the ones the test names,
 so a control added to the page fails here until it is named.
-A row's button and the reveal's card are among them, and with a card open over the puzzle the two buttons of its bar are hit as well.
+A row's button and the reveal's card are among them,
+and with a card open over the puzzle the controls of its bar are hit as well:
+"Back",
+the two buttons of the pair and,
+where the window is no phone's,
+the link to the list.
 
 
 The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts.
@@ -3166,7 +3458,12 @@ which holds the bird's picture and is named "Open the card of" and the bird;
 a tap or click on the picture,
 a click on the name,
 Enter and Space each open the page the list opens for that bird,
-with the one cross in its bar and no way back in words,
+with one way out in its bar,
+the word "Back",
+beside the pair "Card" and "Bird" and,
+in a window from 860px wide,
+the link to the list,
+and with nothing in the bar that names the puzzle,
 and the address stays `/birdle`.
 The button must be at least 44px high and reach the row's edge,
 show a ring inside its box with the keyboard on it,
@@ -3176,7 +3473,7 @@ at 320,
 768,
 1280 and 1920px the test takes the button out of the layout (`display: contents`) and requires every box of every row to be where it was,
 which is how "the button takes no room" is held without a second build.
-Every way out (Back, Escape, the cross of the bar by a press, by Enter and by Space and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
+Every way out (the browser's Back, Escape, "Back" in the bar by a press, by Enter and by Space and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
 which the test reads from the browser's Navigation API (the entry's index and how many entries there are),
 with the game,
 the letters typed in the box,
@@ -3207,8 +3504,8 @@ and after them otherwise,
 and the same card on two days then differed by that order and nothing else.
 A ruling's link in the card to another card leaves for that card's address,
 where the list's page shows it with the same bar and the window held once;
-Back,
-the cross and Escape each return from it to the card over the puzzle,
+the browser's Back,
+"Back" in the bar and Escape each return from it to the card over the puzzle,
 on that card's own history entry,
 and Back again to the puzzle,
 with nothing held.
@@ -3255,7 +3552,7 @@ A finished game that is loaded again shows the same reveal, there at once.
 
 [daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in German, a language that has none of its sentences yet.
 The tests answer the request for the German file themselves, with the build's own file and every row of the puzzle empty, so that they stay what they are on the day a translation arrives.
-The row of the cross of a card's page, "Close", is emptied with them.
+The row of the way out of a card's page, "Back", is emptied with them.
 Everything the page says in English must say that it is English (`lang="en" dir="ltr"`): "How to play", the board, a row with its seven tiles, the results and the solved page.
 The test walks every run of text on the page and allows only these to be unmarked: the puzzle's name, a bird's German name, the Latin name, the German sentence about the bird and the score.
 A bird the German file does not name is listed and shown by its English name, which says so.
@@ -3266,16 +3563,19 @@ named "Open the card of" and the bird's German name,
 carries no mark,
 because it holds the card.
 A row's button holds a picture and no word, so it says the language of its name.
-A guessed bird's card is opened over the puzzle from its row: its bar has one control, the cross, and the cross's name, "Close", says that it is English.
+A guessed bird's card is opened over the puzzle from its row:
+its bar's buttons are "Back" and the pair "Card" and "Bird",
+nothing in the bar names the puzzle,
+and the word "Back" says that it is English.
 The text to share is read from the box the page shows when the browser will not copy (the test takes the clipboard away):
 the puzzle's name,
 figures,
 squares and the address,
 in a box that is named in English and says so.
 A second test fills four of the puzzle's rows in,
-and the row of the cross's name:
+and the row of the word "Back":
 those are shown in German and unmarked,
-the name of the cross of a guessed bird's card among them,
+the word "Back" in the bar of a guessed bird's card among them,
 the text's one line of words,
 about a hint,
 is the German one,
@@ -3359,18 +3659,18 @@ its button to the form takes a press,
 and the box goes 300 ms after the mouse has left it and turned away.
 A mouse that rests on that way is not waited for.
 The page's clock is the test's for this, so that the page has the time the test says however busy the machine is.
-A card's page has a bar that stays at its top, with the cross that leaves the card, and a note's box is drawn over everything.
+A card's page has a bar that stays at its top, with "Back", which leaves the card, and a note's box is drawn over everything.
 At 320x568,
 360x740,
 390x844,
 768x1024,
 1000x800 and 1280x800 each translated ruling of a bird's page is put at eight places under the window's top,
-from 60 to 300px down,
+from 72 to 312px down,
 with its English text closed and open,
 and its note is opened:
-the box never begins over the bar's foot and the cross is what a press at its middle meets,
+the box never begins over the bar's foot and "Back" is what a press at its middle meets,
 and with a note open that press leaves the card.
-At the same sizes each translated ruling is put every 20px from 60 to 300px down with its English text open:
+At the same sizes each translated ruling is put every 20px from 72 to 312px down with its English text open:
 near the bar the window can lack the room for a box that is clear of "English original" as a whole,
 and the box then stands under the button,
 so the button takes a press at its middle wherever it is in sight,
@@ -3379,7 +3679,7 @@ At the same sizes an open note is scrolled with its page,
 12px a step:
 the box is never over the bar,
 it is open while its mark is whole under the bar's foot and closed once the mark is under the bar,
-and the cross then leaves the card;
+and "Back" then leaves the card;
 a test for a ruling that is shown in translation and one for a ruling that is shown in English.
 For these the test gives the page a window's height more at its end, as a longer card's page has, so that every ruling can be scrolled up to the bar.
 On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
@@ -3404,25 +3704,24 @@ Escape closes the note and not the card,
 the mouse shows the note and may cross to it,
 and a finger's press opens it on a mark that takes 44px.
 On a first visit the mark and every button of its box take a press at their middle at the two usual sizes and at 1000px wide, with no cookie written.
-At 761x800,
-768x1024,
-800x800 and 819x800 a bird's page has two columns and the column beside the card is narrower than the box:
+At 860x800,
+864x1024,
+870x800 and 877x800 the card of a bird's page stands beside what it says and the column beside the card is narrower than the box:
 there the open box of a bird with three such texts,
 of the bird with four and of a hummingbird lies over none of the drawn card,
 is whole and inside the window,
 and its buttons take a press.
-At 1536x730 and at 1920x880 the page of a bird that has a historical plate has the plate's column beside the card's texts,
-as wide as the box,
-and the window is too low for the box of the bird with four such texts under its mark:
+At 1536x730 and at 1920x880 the mark of the bird with four such texts,
+whose page has a historical plate,
+is put at the window's foot,
+where the window is too low for the box under its mark:
 opened by a press,
 by the keyboard and under the mouse alone,
-the box hangs under its mark and reaches into none of the plate's column,
-over none of the plate's frame,
-of its credit or of "Plate credits",
-and every line of the credit's links that is in sight takes a press at its middle;
+the box hangs under its mark,
+over none of the drawn card and over none of the plate's frame or of its credit;
 a press moves the page up for the box,
 and under the mouse alone nothing moves.
-In a bonus card's dialog at 1536x730 the box stands beside what holds the card's texts, at the window's foot, and the mark stays where it is.
+On a bonus card's page at 1536x730 the open box hangs under its mark, its far edge at the mark's, whole inside the window and over none of the drawn card, and its buttons take a press.
 At 1536x730 Tab comes to the mark of a hummingbird's page after the links under the card, for which the page has scrolled: the mark is whole under the page's bar, in the window, and its box opens.
 Two tests hold that, because the browser brings the mark back in one of two ways.
 On a page that goes on with the part about the bird,
@@ -3433,11 +3732,7 @@ On a page that ends before that part the scroll for the links stops at the page'
 The second test takes the first hummingbird of the build whose page has no such part, by the build's own list, and gives it the name from Wikidata that the stand-in's hummingbird has.
 Where the browser has not left the mark half under the bar, also on the day no hummingbird is left without the part, that test moves the page there itself, as a wheel moves it.
 Neither test goes by what a named card's page holds: the pages of the part come in batches.
-On a bird's page and on a hummingbird's the open box is scrolled with its page,
-12px a step:
-it is never over the page's bar,
-it closes once its mark is under the bar,
-and the cross then leaves the card.
+On a bird's page and on a hummingbird's the open box is scrolled with its page, 12px a step: it is never over the page's bar, it closes once its mark is under the bar, and "Back" then leaves the card.
 The footer's sentence is there in a language with a machine's text and not in English, and its button opens the form with the language alone.
 One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
 
@@ -3463,7 +3758,8 @@ In a bonus card's dialog the button is held inside the note's line,
 with the card above the line and the rulings under it:
 at the project's size,
 and in a window 850px wide,
-where the button's words take two lines and the dialog's column is full (the test says of a bonus card's name that a machine wrote it).
+where the button's words are one line,
+as they are at every width on a bonus card's page (the test says of a bonus card's name that a machine wrote it).
 With the keyboard,
 Tab goes from the note's mark through the buttons of its open box to the button,
 and from the picker's search field through the rows to it;
@@ -3502,7 +3798,9 @@ a ruling of the rules question page with the note beside it,
 whose mark holds an icon and no word,
 so that its name says its language;
 a bird's page with the line about the beak of its Fan Art Pack card,
-the power in words under the fold and the "Fan art" part,
+the power in words,
+which is the last tile of the card in words,
+and the "Fan art" part,
 once for a bird nobody has drawn and once for the credit of Robbie's drawing;
 a German bonus card of the Asia expansion that shows the English points line,
 which is marked,
@@ -3601,7 +3899,7 @@ With a box open Escape must close the box and leave the page;
 then one way out must take the page away and leave the list,
 at the list's address and under the list's title:
 Escape,
-the bar's cross or a click beside the sheet,
+"Back" in the page's bar or a click beside the sheet,
 each bird by one of them in turn (on a phone the sheet is as wide as the screen, so there are two),
 and two birds that follow each other in the list by the same one,
 one from each of the two roads to a page.
@@ -3786,13 +4084,14 @@ the room is the one the loaded page held before its credit came,
 the credit's lines end inside it,
 and the credit's box is exactly as tall as it.
 So in another language the arrival itself is watched for one bird of every twenty, where it was watched for every bird until the test was a load a language.
-The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
+The credit must be inside the room the page held for it, and below 860px that room must be the room the plate's column has from 860px, with the credit no narrower than it is on a screen 320px wide.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
 With the part's file held back until the page is shown and at rest,
 every element drawn before must be where it was and as wide once the part is there;
 only the sheet,
-and under 1200px the plate with its credit,
+its container "Bird",
+and under 860px the plate with its credit,
 may be taller,
 and the browser may report no layout shift inside the page.
 Every text of the part,
@@ -3881,7 +4180,7 @@ the arrows at 1440,
 1280,
 1000 and 761px,
 on a bird whose page has a plate and on one whose page has none,
-because the sheet's margin differs with both (in the sheet's margin, beside the views and not over them, going round);
+because a page with a plate has a column for it above the part from 860px (the arrows inside the sheet, beside the views and not over them, going round);
 an arrow at the middle of the lower of the bird's two maps in either view,
 at 1440,
 1000,
@@ -3952,8 +4251,8 @@ Each was changed where it stands, and as little as makes it true.
 In `bird-side.spec.ts`,
 the test of every bird's page against its record reads the words of the range map (`svg.rangemap:not(.seenmap) > title`) and counts the range maps,
 because the map of sightings is drawn on the same base and its words are no text of the part's record (the tool's check holds them to their own);
-`layoutFaults()` holds an arrow of the frame and its sign to the sheet itself,
-because from 761px the arrows stand in the sheet's margin,
+`layoutFaults()` holds an arrow of the frame and its sign to the container "Bird" itself,
+because from 761px the arrows stand in the room the container keeps at its sides,
 and does not take the frame's line for a screen reader,
 which is drawn in one pixel,
 for a text that is cut;

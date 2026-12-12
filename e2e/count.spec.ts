@@ -163,7 +163,7 @@ test.describe('what is sent', () => {
     await tiles(page).first().click()
     await expect(page).toHaveURL(/\/card\/\d+$/)
     await expect.poll(told.plain).toEqual([visit, view('list'), view('card')])
-    await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+    await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
     await expect(page.getByRole('dialog')).toHaveCount(0)
     // Another card counts again, and so does the first one when Forward opens it once more.
     await tiles(page).nth(1).click()
@@ -243,7 +243,7 @@ test.describe('what is sent', () => {
       await expect.poll(told.plain).toEqual(begins)
       if (kind === 'card') {
         // Closing the card the visit began on shows the list it was drawn over: no view.
-        await told.page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+        await told.page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
         await expect(told.page.getByRole('dialog')).toHaveCount(0)
       }
       await settled(told)
@@ -362,7 +362,7 @@ test.describe(`the build as it is (${STATE})`, () => {
     await expect(page).toHaveURL(/\/card\/\d+/)
     const first = cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
     expect(first.number, 'the first tile is not the bird this test guesses on Birdle').not.toBe(OSPREY)
-    await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+    await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
     if (RULES_PAGE) {
       await page.getByRole('link', { name: /Rules question\?/ }).click()
       await page.getByRole('dialog', { name: 'Rules questions' }).getByRole('button', { name: 'Close', exact: true }).click()
@@ -520,7 +520,7 @@ test.describe('where nothing is counted', () => {
     await expect(tiles(page)).toHaveCount(1)
     await tiles(page).first().click()
     await expect(page.getByRole('dialog')).toBeVisible()
-    await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+    await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
     await page.goto('birdle')
     await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
     await page.locator('#daily-guess').fill('Osprey')
@@ -636,8 +636,8 @@ test.describe('where nothing is counted', () => {
     expect(told.plain()).toEqual([visit, view('card')])
     expect(told.uses().length, 'the language, the two names of the card\'s screen and the card\'s own').toBe(4)
     // A control that is used once the page has been seen is counted as on any page.
-    await told.page.getByRole('dialog').locator('details.fold > summary').click()
-    await expect.poll(told.controls).toEqual(['card-words-fold'])
+    await told.page.getByRole('dialog').locator('app-card-page-bar').getByRole('button', { name: 'Bird', exact: true }).click()
+    await expect.poll(told.controls).toEqual(['card-page-jump'])
     await leave(told)
   })
 })
@@ -816,7 +816,7 @@ test.describe('a counter that fails', () => {
       await expect(page.getByRole('dialog')).toBeVisible()
       await expect(page).toHaveURL(/\/card\/\d+/)
       const card = cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
-      await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+      await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
       await searchBox(page).fill('osprey')
       await expect(tiles(page)).toHaveCount(1)
       // What the typing came to is told once it has rested, and is the last request of the walk.

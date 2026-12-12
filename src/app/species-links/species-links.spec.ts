@@ -11,6 +11,7 @@ import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { BIRD_SIDES } from '../bird-side/bird-side.service'
 import { BirdSightingsService } from '../bird-sightings/bird-sightings.service'
+import { fakeCommunityArt } from '../fan-art/community-art.fake'
 import { CommunityArtService } from '../fan-art/community-art.service'
 import { PagePlates } from '../page-plate/page-plates.service'
 import { initialState } from '../store/app.reducer'
@@ -124,7 +125,7 @@ describe('species links', () => {
           TranslatePipe,
           // The page also asks for the file of the players' pictures before it shows itself, which is
           // not what is under test here: the only request these specs expect is the one for the links.
-          { provide: CommunityArtService, useValue: { art: () => of({ pictures: {} }) } },
+          { provide: CommunityArtService, useValue: fakeCommunityArt(of({ pictures: {} })) },
           // So is the list of the birds that have a map of recorded sightings, which a card's page asks for.
           { provide: BirdSightingsService, useValue: { seenOf: () => of(null) } },
           // Nor is the bird's historical plate, which the page shows where the site has one and then
