@@ -441,7 +441,8 @@ form is written in a small part of YAML and the reader refuses the rest.
 can be run again on a newer `master`: it adds the row `Loading…` (the line of the sign a page shows
 while it waits for its pictures and fonts) to the `Other` sheet of `i18n/template.xlsx`, takes the
 row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
-page has one control, its cross, and nothing reads that row any more), has
+page had one control then, its cross, and nothing read that row any more; its way out is the one
+word `Back` now, a row of the new look), has
 `transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
 JSON. It was the first script here that takes a row out (`bird-display/strings.py` is the
 second, by this one's function): the others only add, and the sync never
