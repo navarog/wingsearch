@@ -72,8 +72,9 @@ async function start(page: Page, address = './') {
 }
 
 /**
- * The chips of what is set are in the row with the count, and not drawn while the open filters
- * stand in the list's place: there the list is shown first, as a visitor shows it to see what was found.
+ * The chips of what is set stand under the row with the count, at the head of the list's column,
+ * and are not drawn while the open filters stand in the list's place: there the list is shown
+ * first, as a visitor shows it to see what was found.
  */
 async function chips(page: Page) {
   await showList(page)
@@ -550,6 +551,92 @@ test.describe('what is set', () => {
     expect(await setNumber(page)).toBe(0)
     await openFilters(page)
     await expect(groupSays(page, 'habitat')).toHaveText('any')
+  })
+
+  test('says of a group with nothing kept that it holds none: an address without a power colour opens with one chip, and a press on it shows everything again', async ({ page }) => {
+    await start(page, './?power=')
+    await expect.poll(() => setNumber(page)).toBe(1)
+    await expect(groupSays(page, 'power')).toHaveText('not any')
+    // No tile of the group is on: none is kept, and the list has no bird.
+    expect(await group(page, 'power').locator('button.tile[aria-pressed="true"]').count()).toBe(0)
+    await expect.poll(async () => (await shown(page)).birds).toBe(0)
+    expect(await chips(page)).toEqual(['not Power colour'])
+    await setChip(page, 'not Power colour').click()
+    await addressIs(page, '')
+    await lists(page, everything, 'every card again, after the chip of the group')
+    await expect(setChips(page)).toHaveCount(0)
+    await openFilters(page)
+    await expect(groupSays(page, 'power')).toHaveText('any')
+  })
+
+  // A filter that is set moves nothing that a visitor is pressing. The chips stand in the list's
+  // column and not in the row with the count, the number stands on the corner of its button and
+  // takes no room of that row, and a group's head is one line whatever the group has set.
+  /** Where every tile, step and pill of the form stands, and how tall the row with the count is, with nothing scrolled. */
+  const stands = (page: Page) => page.evaluate(() => {
+    const filters = document.querySelector('app-search aside.filters')
+    scrollTo({ top: 0, behavior: 'instant' })
+    filters.scrollTop = 0
+    return {
+      row: document.querySelector('app-search .found').getBoundingClientRect().height,
+      controls: Array.from(filters.querySelectorAll('button.tile, button.step, button.pill')).map((el, i) => {
+        const box = el.getBoundingClientRect()
+        return `${i} ${el.className.split(' ')[0]} ${Math.round(box.left * 10) / 10} ${Math.round(box.top * 10) / 10}`
+      }),
+    }
+  })
+
+  test('moves no control of the filters beside the list: with seven chips in the list\'s column every tile, step and pill stands where it stood, and the row with the count is as tall', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'the filters stand beside the list in a wide window')
+    await start(page)
+    const before = await stands(page)
+    expect(before.controls.length).toBeGreaterThan(50)
+    // A promo pack switched off is a chip for each of the five that are on, and two nests are two more.
+    for (const [name, chips] of [['Birds of U.S.A. promo pack', 5], ['bowl nest', 6], ['platform nest', 7]] as const) {
+      await tile(page, name).click()
+      await expect.poll(() => setNumber(page), `the number after ${name}`).toBe(chips)
+      await expect(setChips(page)).toHaveCount(chips)
+      expect(await stands(page), `after ${name}, with ${chips} set`).toEqual(before)
+    }
+    // The chips took more than one line of the list's column, and the list begins under them.
+    const [first, last] = [await setChips(page).first().boundingBox(), await setChips(page).last().boundingBox()]
+    expect(last.y, 'the last chip stands on a later line than the first').toBeGreaterThan(first.y + first.height - 1)
+    const card = await tiles(page).first().boundingBox()
+    expect(card.y, 'the first card begins under the chips').toBeGreaterThanOrEqual(last.y + last.height)
+  })
+
+  test('moves no control of the filters on a phone 320px wide: the first filter set leaves the row with the count as tall, with the number on the button\'s corner inside the window', async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'a phone\'s width in the phone project')
+    await page.setViewportSize({ width: 320, height: 640 })
+    await start(page)
+    const before = await stands(page)
+    await tile(page, 'fish').click()
+    await expect.poll(() => setNumber(page)).toBe(1)
+    expect(await stands(page), 'with one filter set').toEqual(before)
+    for (const name of ['seed', 'bowl nest', 'pink power', 'Birds of U.S.A. promo pack']) await tile(page, name).click()
+    await expect.poll(() => setNumber(page)).toBeGreaterThanOrEqual(5)
+    expect(await stands(page), 'with a pack switched off, which is a chip for each pack that is on').toEqual(before)
+    const badge = await page.locator('app-search .found .filters-toggle .badge').boundingBox()
+    expect(badge.x, 'the number begins inside the window').toBeGreaterThanOrEqual(0)
+    expect(badge.x + badge.width, 'the number ends inside the window').toBeLessThanOrEqual(320)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), 'the page is no wider than its window').toBeLessThanOrEqual(320)
+  })
+
+  test('keeps the head of a group one line whatever the group has set: five foods named leave the head as tall as with none', async ({ page }) => {
+    await start(page)
+    const head = group(page, 'food').locator('.fhead')
+    const tall = () => head.evaluate(el => el.getBoundingClientRect().height)
+    const before = await tall()
+    for (const food of ['invertebrate', 'seed', 'fruit', 'fish', 'rodent']) await tile(page, food).click()
+    await expect(groupSays(page, 'food')).toHaveText('invertebrate, seed, fruit, fish, rodent')
+    expect(await tall(), 'the head with five foods named').toBe(before)
+    // The line is inside the head, and ends in an ellipsis where the head has no room for all of it.
+    const line = await groupSays(page, 'food').evaluate(el => {
+      const [own, held] = [el.getBoundingClientRect(), el.closest('.fhead').getBoundingClientRect()]
+      return { inside: own.left >= held.left - 0.5 && own.right <= held.right + 0.5, cut: el.scrollWidth > el.clientWidth, ends: getComputedStyle(el).textOverflow }
+    })
+    expect(line.inside, 'the line is inside the head').toBe(true)
+    if (line.cut) expect(line.ends).toBe('ellipsis')
   })
 
   test('is not drawn while the filters stand in the list\'s place, where the number stays on the button', async ({ page }) => {
