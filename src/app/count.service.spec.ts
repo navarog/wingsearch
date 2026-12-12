@@ -1223,7 +1223,8 @@ describe('CountService', () => {
 
     it('has a family for twenty-five controls, and says the member in small letters, digits and hyphens', () => {
       expect(CONTROL_FAMILIES).toEqual([
-        'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-points', 'filter-wingspan', 'filter-expansions', 'filter-packs',
+        'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-points', 'filter-wingspan',
+        'filter-expansions', 'filter-packs',
         'filter-card-kinds',
         'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'search-typed',
         'bird-display', 'language-picked', 'first-visit-way', 'rulings-asked', 'bird-page-form', 'link-footer', 'link-species',
@@ -1329,7 +1330,7 @@ describe('CountService', () => {
       expect(said().slice(11)).toEqual([told('filter-food-fish'), told('filter-nest-platform')])
     })
 
-    it('takes no member for a control that has no family: a slider\'s name is all a slider says', () => {
+    it('takes no member for a control that has no family: the name of a step is all a step says', () => {
       const { count, said, pass } = browse()
       count.visit('list')
 
@@ -2003,7 +2004,8 @@ describe('CountService', () => {
       const numbers = new Set([...birdCards, ...HummingbirdCards, ...BonusCards].map(card => String(card.id)))
       // The pills under the two typed ranges, each by its own fixed label: the numbers are the pill's, never a typed one.
       const pills = [
-        ...RANGE_PILLS.points.map(pill => `filter-points-${pill.label}`), ...RANGE_PILLS.wingspan.map(pill => `filter-wingspan-${pill.label}`),
+        ...RANGE_PILLS.points.map(pill => `filter-points-${pill.label}`),
+        ...RANGE_PILLS.wingspan.map(pill => `filter-wingspan-${pill.label}`),
       ]
       expect(pills).toEqual([
         'filter-points-0-2', 'filter-points-3-4', 'filter-points-5-6', 'filter-points-7-9',
@@ -2038,7 +2040,7 @@ describe('CountService', () => {
         'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
         'ebird', 'all-about-birds', 'wikipedia', 'ruling', 'scan', 'licence', 'fan-art', 'bird-part', 'sheet', 'copied', 'failed',
         'how-to-play', 'results', 'your-results', 'shown', 'offered', 'both', 'sightings', 'none', 'language', 'species', 'rulings',
-        'birdle',
+        'birdle', 'neither', ...RANGE_PILLS.points.map(pill => pill.label), ...RANGE_PILLS.wingspan.map(pill => pill.label), 'flightless',
         ...(NO_MEMBERS as (string | number)[]),
       ])]
       for (const control of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES, ...NO_CONTROLS])

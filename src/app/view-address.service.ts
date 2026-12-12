@@ -327,6 +327,15 @@ export class ViewAddressService {
     this.write(step && !sameRun ? 'push' : 'replace')
   }
 
+  /**
+   * Ends a run of changes to one continuous control: the change before this and the change after
+   * it are steps of their own. A press on a button that sets a typed range (a pill, the button for
+   * the flightless birds) is a choice like a press on a tile, and no letter of what is typed.
+   */
+  endRun() {
+    this.lastControl = null
+  }
+
   private read() {
     const before = this.view
     this.view = fromParams(this.bar.search(), this.home)

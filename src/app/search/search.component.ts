@@ -647,10 +647,20 @@ export class SearchComponent implements OnInit, AfterViewInit {
     return on ? `${name}, ${this.words('on')}` : name
   }
 
-  /** A typed range of points or of wingspan, as its two fields and its pills say it (filter-range). */
-  setRange(field: 'points' | 'wingspan', range: SearchQuery['wingspan']) {
+  /**
+   * A typed range of points or of wingspan, as its two fields and its pills say it (filter-range).
+   * The letters of one range are one step back, as the letters of the search are. A press on a
+   * pill, on the button for the flightless birds or on the range's cross is a step of its own.
+   */
+  setRange(field: 'points' | 'wingspan', range: SearchQuery['wingspan'], pressed = false) {
     this.query = { ...this.query, [field]: range }
+    if (pressed) {
+      this.address.endRun()
+    }
     this.onQueryChange()
+    if (pressed) {
+      this.address.endRun()
+    }
   }
 
   addBonus(event: MatAutocompleteSelectedEvent) {

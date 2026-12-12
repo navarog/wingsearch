@@ -131,7 +131,7 @@ const rangeLabel = (kind: RangeKind, text: string): LabelPart[] =>
  * The size words use the game's own lines where it draws one: a small bird is the Passerine Specialist's
  * `30 cm or less`, a large one the Large Bird Specialist's `over 65 cm`, a low score the Backyard Birder's
  * `less than 4 points`, and expensive the Diet Specialist's `3 food`. `cheap` (at most 1 food), `huge` (100 cm
- * and up, the top step of the wingspan slider) and `high point` (7 and up) have no such line and are a
+ * and up) and `high point` (7 and up) have no such line and are a
  * judgement; the chip says which numbers were used.
  */
 const TERMS: { say: string, label: string, filter: Filter, titles?: string[], show?: LabelPart[] }[] = [

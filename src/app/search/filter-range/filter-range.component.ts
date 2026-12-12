@@ -55,7 +55,8 @@ export class FilterRangeComponent implements OnChanges {
   @Input({ required: true }) value: Range
   /** What the site's birds hold, for the line that says so. */
   @Input({ required: true }) held: Held
-  @Output() changed = new EventEmitter<Range>()
+  /** The range the fields say now, and whether a button set it: a pill, the star, the cross, the swap. Typing is no press. */
+  @Output() changed = new EventEmitter<{ range: Range, pressed: boolean }>()
 
   readonly fields = signal<TypedFields>({ from: '', to: '', star: null })
 
@@ -80,7 +81,7 @@ export class FilterRangeComponent implements OnChanges {
   /** Something was typed into a field. */
   type(end: 'from' | 'to', text: string) {
     this.used()
-    this.set({ ...this.fields(), [end]: text })
+    this.set({ ...this.fields(), [end]: text }, false)
   }
 
   /** A pill fills both fields with its range; pressed again, it empties them. */
@@ -116,11 +117,11 @@ export class FilterRangeComponent implements OnChanges {
     first.focus({ preventScroll: true })
   }
 
-  private set(fields: TypedFields) {
+  private set(fields: TypedFields, pressed = true) {
     this.fields.set(fields)
     const range = toQuery(this.key, fields)
     if (!same(range, this.value))
-      this.changed.emit(range)
+      this.changed.emit({ range, pressed })
   }
 
   /** The count is told which of the two ranges was used, and of a pill its fixed label. Nothing typed. */

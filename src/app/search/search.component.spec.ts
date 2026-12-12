@@ -38,7 +38,7 @@ import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 
 // The component's state handling only: it is built in an injection context rather than rendered, so the
-// template's Material, slider and chip dependencies stay out of it.
+// template's Material and chip dependencies stay out of it.
 describe('SearchComponent', () => {
   let store: MockStore
   let cookies: jasmine.SpyObj<CookiesService>
@@ -812,13 +812,6 @@ describe('SearchComponent template', () => {
       .map(button => button.getAttribute('aria-label') ?? button.classList.item(button.classList.length - 1))
   /** Whether the filters are open, as the button that shows and hides them says it. */
   const filtersOpen = () => fixture.nativeElement.querySelector('.filters-toggle').getAttribute('aria-expanded') === 'true'
-  /** Shows the filters, as a press on their button does, where they are closed: what is not drawn takes no focus. */
-  const showFilters = () => {
-    if (!filtersOpen()) {
-      fixture.nativeElement.querySelector('.filters-toggle').click()
-      fixture.detectChanges()
-    }
-  }
 
   /** The form drawn anew, with the Fan Art Pack filter shown or hidden (store/fan-art-filter.ts). */
   const drawnWithFilter = (shown: boolean) => {
@@ -873,7 +866,7 @@ describe('SearchComponent template', () => {
 
     // Reset stands in the foot of the filters, which follows the form: the select is the form's last control.
     // After the groups stand the rulings switch, this switch and the select, in that order.
-    it('stands after the promo packs, between the rulings switch and the "Bird display" select, which ends the form above Reset, and is a stop for Tab', () => {
+    it('stands after the promo packs, between the rulings switch and the "Bird display" select, and is a stop for Tab', () => {
       const wrapper: HTMLElement = fixture.nativeElement.querySelector('.fan-art-wrapper')
 
       expect(wrapper.parentElement.previousElementSibling.querySelector('[aria-label="Birds of U.S.A. promo pack, on"]')).not.toBeNull()
@@ -918,8 +911,9 @@ describe('SearchComponent template', () => {
       expect(form().querySelector('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toBeNull()
       expect(form().querySelector('[appanalyticsevent="Toggle fan art"]')).toBeNull()
       // The tiles, the steps and the pills of the filters say whether they are pressed. Nothing else in the form does.
-      expect(Array.from(form().querySelectorAll('[aria-pressed]')).filter(button => !button.matches('button.tile, button.step, button.pill')))
-        .toEqual([])
+      const others = Array.from(form().querySelectorAll('[aria-pressed]'))
+        .filter(button => !button.matches('button.tile, button.step, button.pill'))
+      expect(others).toEqual([])
     })
 
     it('says nothing of the pack, to the eye or to a screen reader', () => {
@@ -935,11 +929,12 @@ describe('SearchComponent template', () => {
     // After the promo packs stand the rulings switch and the "Bird display" select: where the Fan
     // Art Pack's switch stood between the two there is nothing. Reset is in the foot of the filters,
     // which follows the form, after the button that shows the list.
-    it('has the rulings switch and the "Bird display" select after the promo packs and then, in the foot of the filters, Reset, and nothing else', () => {
+    it('has the rulings switch and the "Bird display" select after the promo packs and then, in the foot, Reset alone', () => {
       const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack, on"]').closest('section')
       const after = packs.nextElementSibling
 
-      expect(Array.from(after.children).map(child => child.classList.item(child.classList.length - 1))).toEqual(['rulings-toggle', 'assetPack-wrapper'])
+      expect(Array.from(after.children).map(child => child.classList.item(child.classList.length - 1)))
+        .toEqual(['rulings-toggle', 'assetPack-wrapper'])
       expect(endsTheForm(after.lastElementChild)).toBe(true)
       expect(footOfTheFilters()).toEqual(['show-cards', 'Reset all filters'])
       // The six packs are buttons, each a stop for Tab. Their group holds no other stop.
@@ -1452,7 +1447,10 @@ describe('SearchComponent template', () => {
 
     const component = () => fixture.componentInstance
     const tiles = () => Array.from(fixture.nativeElement.querySelectorAll('.filters-form button.tile')) as HTMLElement[]
-    /** A tile by its name, whatever it is set to: the name as it is, with ", on" after it, or of a habitat without its number and left out. */
+    /**
+     * A tile by its name, whatever it is set to: the name as it is, with ", on" after it,
+     * or of a habitat without its number and left out.
+     */
     const tile = (name: string) => tiles().find(each => {
       const label = each.getAttribute('aria-label')
       return label === name || label === `${name}, on` || label === `${name.replace(/^0 /, '')} excluded`
@@ -1665,7 +1663,8 @@ describe('SearchComponent template', () => {
       expect(pressed(EXPANSIONS)).toEqual(EXPANSIONS.filter(name => name !== 'Oceania expansion'))
       expect(cookies.setCookie).toHaveBeenCalledWith('expansion.oceania', '0', 365)
       expect(cookies.setCookie).toHaveBeenCalledWith('expansion.core', '1', 365)
-      const bonus = (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0]).filter(action => action.type === bonusCardSearch.type)
+      const bonus = (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
+        .filter(action => action.type === bonusCardSearch.type)
       expect(bonus.length).toBe(1)
       expect(bonus[0].expansion.oceania).toBe(false)
 
@@ -1719,7 +1718,8 @@ describe('SearchComponent template', () => {
     // A tile is a real button: the browser clicks it at Enter and at Space by itself, so neither is
     // cancelled. It also clicks at every repeat of an Enter that is held, and those are.
     it('leave Enter and Space to the browser, and cancel the repeats of an Enter that is held', () => {
-      for (const name of ['yellow power', 'fish', 'ground nest', 'beak pointing left', 'British Birds promo pack', '0 birds', '0 forest birds']) {
+      const names = ['yellow power', 'fish', 'ground nest', 'beak pointing left', 'British Birds promo pack', '0 birds', '0 forest birds']
+      for (const name of names) {
         expect(key(tile(name), 'Enter').defaultPrevented).withContext(name).toBe(false)
         expect(key(tile(name), ' ').defaultPrevented).withContext(name).toBe(false)
         expect(key(tile(name), 'Enter', { repeat: true }).defaultPrevented).withContext(name).toBe(true)
@@ -1785,16 +1785,18 @@ describe('SearchComponent template', () => {
       expect(says(named('fish excluded').querySelector('.tile-badge'))).toEqual(['en', 'ltr'])
       // The headings and the lines of the groups.
       for (const text of ['Card kind', 'Power colour', 'Press once for cards with it, twice for cards without it.']) {
-        const element = Array.from(fixture.nativeElement.querySelectorAll('.filters-form h3, .filters-form h3 span, .filters-form .fhint') as
-          NodeListOf<HTMLElement>).find(each => each.textContent === text && !each.children.length)
+        const lines = '.filters-form h3, .filters-form h3 span, .filters-form .fhint'
+        const element = Array.from(fixture.nativeElement.querySelectorAll(lines) as NodeListOf<HTMLElement>)
+          .find(each => each.textContent === text && !each.children.length)
         expect(says(element)).withContext(text).toEqual(['en', 'ltr'])
       }
     })
 
     it('are the language\'s where it has them, and then say nothing of a language', () => {
       speak({
-        'brown power': 'braune Fähigkeit', brown: 'braun', fish: 'Fisch', '{food} excluded': '{food} ausgeschlossen', 'ground nest': 'Bodennest',
-        'beak pointing left': 'Schnabel nach links', '{pack} promo pack': 'Promo-Set {pack}', on: 'an', not: 'nicht', Habitat: 'Lebensraum',
+        'brown power': 'braune Fähigkeit', brown: 'braun', fish: 'Fisch', '{food} excluded': '{food} ausgeschlossen',
+        'ground nest': 'Bodennest', 'beak pointing left': 'Schnabel nach links', '{pack} promo pack': 'Promo-Set {pack}',
+        on: 'an', not: 'nicht', Habitat: 'Lebensraum',
       })
 
       for (const name of ['braune Fähigkeit', 'Fisch', 'Bodennest', 'Schnabel nach links', 'Promo-Set Birds of Canada, an']) {
@@ -1821,7 +1823,532 @@ describe('SearchComponent template', () => {
     })
 
     it('say nothing of a language on the English site', () => {
-      expect(fixture.nativeElement.querySelectorAll('.filters-form section.fgroup [lang], .filters-form section.fgroup [dir]').length).toBe(0)
+      const marked = '.filters-form section.fgroup [lang], .filters-form section.fgroup [dir]'
+      expect(fixture.nativeElement.querySelectorAll(marked).length).toBe(0)
+    })
+  })
+
+  // Eggs and food cost: one button a number, each pressed by itself.
+  describe('the steps of the filters', () => {
+    const component = () => fixture.componentInstance
+    const steps = (group: 'eggs' | 'cost') =>
+      Array.from(fixture.nativeElement.querySelectorAll(`section[aria-labelledby="fg-${group}"] button.step`)) as HTMLButtonElement[]
+    const press = (group: 'eggs' | 'cost', ...numbers: number[]) => numbers.forEach(number => {
+      steps(group)[number].click()
+      fixture.detectChanges()
+    })
+    const pressed = (group: 'eggs' | 'cost') => steps(group)
+      .map((step, number) => step.getAttribute('aria-pressed') === 'true' ? number : null)
+      .filter(number => number !== null)
+    const names = (group: 'eggs' | 'cost') => steps(group).map(step => step.getAttribute('aria-label'))
+
+    it('are a button for each number, named by what the number counts, and none is on at first', () => {
+      expect(steps('eggs').map(step => step.querySelector('.step-n').textContent)).toEqual(['0', '1', '2', '3', '4', '5', '6'])
+      expect(steps('cost').map(step => step.querySelector('.step-n').textContent)).toEqual(['0', '1', '2', '3'])
+      expect(names('eggs')).toEqual(['0 eggs', '1 egg', '2 eggs', '3 eggs', '4 eggs', '5 eggs', '6 eggs'])
+      expect(names('cost')).toEqual(['food cost 0', 'food cost 1', 'food cost 2', 'food cost 3'])
+      for (const step of [...steps('eggs'), ...steps('cost')]) {
+        expect(step.type).toBe('button')
+        expect(step.getAttribute('aria-pressed')).toBe('false')
+      }
+      // The egg on a step says nothing a second time.
+      expect(steps('eggs').every(step => step.querySelector('img').getAttribute('alt') === '')).toBe(true)
+    })
+
+    it('keep the number that was pressed, and say so to a screen reader as pressed and in the name', () => {
+      press('eggs', 3)
+
+      expect(component().query.eggs).toEqual({ min: 3, max: 3 })
+      expect(pressed('eggs')).toEqual([3])
+      expect(names('eggs')[3]).toBe('3 eggs, on')
+      expect(names('eggs')[2]).toBe('2 eggs')
+      // The other filter of steps is as it was.
+      expect(component().query.foodCost).toEqual(defaultQuery().foodCost)
+      expect(pressed('cost')).toEqual([])
+    })
+
+    it('add a number with the next press, beside the first or not, and take one away with a press on one that is on', () => {
+      press('eggs', 2, 5)
+      expect(component().query.eggs).toEqual({ min: 2, max: 5, only: [2, 5] })
+      expect(pressed('eggs')).toEqual([2, 5])
+
+      press('eggs', 3, 4)
+      expect(component().query.eggs).toEqual({ min: 2, max: 5 })
+      expect(pressed('eggs')).toEqual([2, 3, 4, 5])
+
+      press('eggs', 3)
+      expect(component().query.eggs).toEqual({ min: 2, max: 5, only: [2, 4, 5] })
+      expect(pressed('eggs')).toEqual([2, 4, 5])
+    })
+
+    it('show every number again when the last one is switched off, and when the last missing one is added', () => {
+      press('cost', 1, 1)
+      expect(component().query.foodCost).toEqual(defaultQuery().foodCost)
+      expect(pressed('cost')).toEqual([])
+
+      press('cost', 0, 1, 2, 3)
+      expect(component().query.foodCost).toEqual(defaultQuery().foodCost)
+      expect(pressed('cost')).toEqual([])
+    })
+
+    it('write a set to the address the least new way: a run as the range it always was, any other as its numbers', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      press('eggs', 2)
+      expect(bar.search()).toBe('?eggs=2')
+      press('eggs', 4)
+      expect(bar.search()).toBe('?eggs=2,4')
+      press('eggs', 3)
+      expect(bar.search()).toBe('?eggs=2-4')
+      press('cost', 0, 3)
+      expect(bar.search()).toBe('?eggs=2-4&cost=0,3')
+
+      // Each press is a step back of its own.
+      bar.back()
+      fixture.detectChanges()
+      expect(pressed('cost')).toEqual([0])
+      expect(pressed('eggs')).toEqual([2, 3, 4])
+    })
+
+    it('leave Enter and Space to the browser, and cancel the repeats of an Enter that is held', () => {
+      const key = (init: KeyboardEventInit) => {
+        const event = new KeyboardEvent('keydown', { cancelable: true, bubbles: true, ...init })
+        steps('eggs')[2].dispatchEvent(event)
+        return event.defaultPrevented
+      }
+
+      expect(key({ key: 'Enter' })).toBe(false)
+      expect(key({ key: ' ' })).toBe(false)
+      expect(key({ key: 'Enter', repeat: true })).toBe(true)
+    })
+
+    it('are counted by the names the two sliders had, and tell Analytics nothing', () => {
+      expect([...new Set(steps('eggs').map(step => step.getAttribute('appCount')))]).toEqual(['filter-eggs'])
+      expect([...new Set(steps('cost').map(step => step.getAttribute('appCount')))]).toEqual(['filter-food-cost'])
+      // A step hands the count no number: its name is the control's alone.
+      expect(steps('eggs').some(step => step.hasAttribute('countOf') || step.hasAttribute('ng-reflect-count-of'))).toBe(false)
+
+      press('eggs', 2)
+      press('cost', 1)
+      expect(sendEvent).not.toHaveBeenCalled()
+    })
+
+    it('say their names in the language where it has them', () => {
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, language: 'de',
+        translatedContent: {
+          '{n} eggs': { Translated: '{n} Eier' }, '1 egg': { Translated: '1 Ei' }, 'food cost {n}': { Translated: 'Futterkosten {n}' },
+        },
+      } })
+      fixture.detectChanges()
+
+      expect(names('eggs').slice(0, 3)).toEqual(['0 Eier', '1 Ei', '2 Eier'])
+      expect(names('cost')[3]).toBe('Futterkosten 3')
+    })
+  })
+
+  // The two typed ranges in the form: what their fields say goes into the query, the address and
+  // the list, and nowhere else. (filter-range.component.spec.ts holds the fields, the pills and
+  // the button for the flightless birds.)
+  describe('the typed ranges of the filters', () => {
+    const component = () => fixture.componentInstance
+    const field = (id: string) => fixture.nativeElement.querySelector(`#${id}`) as HTMLInputElement
+    const type = (id: string, text: string) => {
+      field(id).value = text
+      field(id).dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+    }
+    const star = () => fixture.nativeElement.querySelector('app-filter-range button.pill.star') as HTMLButtonElement
+
+    it('stand in the groups "Points" and "Wingspan", each with its two fields', () => {
+      expect(field('points-from').closest('section').getAttribute('aria-labelledby')).toBe('fg-points')
+      expect(field('wingspan-to').closest('section').getAttribute('aria-labelledby')).toBe('fg-wingspan')
+      expect(fixture.nativeElement.querySelectorAll('app-filter-range').length).toBe(2)
+    })
+
+    it('search with what is typed, at every letter, and write it to the address as one step back', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      const before = bar.entries.length
+      type('points-from', '3')
+      type('points-to', '5')
+
+      expect(component().query.points).toEqual({ min: 3, max: 5 })
+      expect(bar.search()).toBe('?points=3-5')
+      // The letters of one range are one step, as the moves of one slider were.
+      expect(bar.entries.length).toBe(before + 1)
+
+      type('wingspan-from', '4')
+      type('wingspan-from', '41')
+      expect(bar.search()).toBe('?points=3-5&wingspan=41-500')
+      expect(bar.entries.length).toBe(before + 2)
+    })
+
+    it('write a press on a pill, on the button for the flightless birds and on the cross as a step back of its own each', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      const pill = (word: string) => (Array.from(fixture.nativeElement.querySelectorAll('app-filter-range button.pill')) as HTMLElement[])
+        .find(each => each.textContent.trim() === word)
+      const press = (button: HTMLElement) => {
+        button.click()
+        fixture.detectChanges()
+      }
+      type('wingspan-from', '4')
+      press(pill('41–50'))
+      press(pill('51–65'))
+      press(star())
+      type('wingspan-to', '6')
+      type('wingspan-to', '60')
+      press(fixture.nativeElement.querySelector('section[aria-labelledby="fg-wingspan"] button.rng-clear'))
+
+      expect(bar.entries).toEqual([
+        '', '?wingspan=4-500', '?wingspan=41-50', '?wingspan=51-65', '?wingspan=51-65,-flightless', '?wingspan=51-60,-flightless', '',
+      ])
+    })
+
+    it('write the flightless birds to the address only where they are said the other way round', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      star().click()
+      fixture.detectChanges()
+      expect(bar.search()).toBe('?wingspan=flightless')
+
+      type('wingspan-from', '31')
+      type('wingspan-to', '40')
+      // Pressed on, beside a range: as a range has them by itself.
+      expect(bar.search()).toBe('?wingspan=31-40')
+
+      star().click()
+      fixture.detectChanges()
+      expect(bar.search()).toBe('?wingspan=31-40,-flightless')
+      expect(component().query.wingspan).toEqual({ min: 31, max: 40, flightless: 'out' })
+    })
+
+    it('are filled by Back and Forward, and emptied by Reset', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      type('points-from', '7')
+      type('wingspan-to', '30')
+
+      bar.back()
+      fixture.detectChanges()
+      expect([field('points-from').value, field('wingspan-to').value]).toEqual(['7', ''])
+
+      bar.forward()
+      fixture.detectChanges()
+      expect([field('points-from').value, field('wingspan-to').value]).toEqual(['7', '30'])
+
+      component().clearFilter()
+      fixture.detectChanges()
+      expect(['points-from', 'points-to', 'wingspan-from', 'wingspan-to'].map(id => field(id).value)).toEqual(['', '', '', ''])
+      expect(component().query).toEqual(defaultQuery())
+    })
+
+    it('tell Analytics nothing', () => {
+      type('points-from', '3')
+      star().click()
+
+      expect(sendEvent).not.toHaveBeenCalled()
+    })
+  })
+
+  // A chip over the list for each filter that is set, the same in words at the head of its group,
+  // and their number on the two buttons that show the filters.
+  describe('what is set', () => {
+    const component = () => fixture.componentInstance
+    const row = () => fixture.nativeElement.querySelector('.found') as HTMLElement
+    const chips = () => Array.from(row().querySelectorAll('button.tag')) as HTMLButtonElement[]
+    /** What each chip says: its symbol where it has no picture, "not" where its birds are left out, and its words. Not its cross. */
+    const words = () => chips().map(chip => Array.from(chip.children).filter(part => !part.matches('img, .tag-off'))
+      .map(part => part.textContent.trim()).join(' '))
+    const tile = (name: string) => (Array.from(fixture.nativeElement.querySelectorAll('.filters-form button.tile')) as HTMLElement[])
+      .find(each => [name, `${name}, on`].includes(each.getAttribute('aria-label')))
+    const press = (...names: string[]) => names.forEach(name => {
+      tile(name).click()
+      fixture.detectChanges()
+    })
+    const head = (group: string) => fixture.nativeElement.querySelector(`section[aria-labelledby="fg-${group}"] .now`) as HTMLElement
+    const number = (button: string) => {
+      const badge = fixture.nativeElement.querySelector(`${button} .badge`) as HTMLElement
+      return badge ? [badge.textContent, badge.getAttribute('aria-hidden'), badge.nextElementSibling.textContent] : null
+    }
+
+    it('is nothing at first: no chip, no number, and "any" at the head of every group', () => {
+      expect(chips()).toEqual([])
+      expect(number('.filters-toggle')).toBeNull()
+      expect(number('.dockbtn')).toBeNull()
+      const groups = [
+        'kind', 'habitat', 'food', 'nest', 'power', 'eggs', 'points', 'wingspan', 'cost', 'beak', 'bonus', 'expansions', 'packs',
+      ]
+      for (const group of groups) {
+        expect(head(group).textContent.trim()).withContext(group).toBe('any')
+        expect(head(group).classList.contains('is-set')).withContext(group).toBe(false)
+      }
+      // The language is no filter: its group says nothing of what is set.
+      expect(head('language')).toBeNull()
+    })
+
+    it('is a chip for each filter that is set, in a group named "What is set", after Reset in the row with the count', () => {
+      press('fish', 'ground nest', 'yellow power')
+
+      expect(words()).toEqual(['fish', 'ground nest', 'yellow power'])
+      const group = chips()[0].parentElement
+      expect(group.getAttribute('role')).toBe('group')
+      expect(group.getAttribute('aria-label')).toBe('What is set')
+      expect(group.closest('.found')).toBe(row())
+      expect(row().querySelector('.row-reset').compareDocumentPosition(group) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+      // They are not the chips of a search read as a sentence, which stand elsewhere under another name.
+      expect(group.closest('app-understood')).toBeNull()
+      expect(chips().some(chip => chip.classList.contains('understood-chip'))).toBe(false)
+    })
+
+    it('is a button that says what it is and what a press does, with its picture and a cross kept from a screen reader', () => {
+      press('fish')
+      const [chip] = chips()
+
+      expect(chip.type).toBe('button')
+      expect(chip.getAttribute('aria-label')).toBe('fish. Remove.')
+      expect(chip.querySelector('img').getAttribute('src')).toBe('assets/icons/png/fish.webp')
+      expect(chip.querySelector('img').getAttribute('alt')).toBe('')
+      expect(chip.querySelector('mat-icon.tag-off').textContent).toBe('cancel')
+      expect(chip.querySelector('mat-icon.tag-off').getAttribute('aria-hidden')).toBe('true')
+    })
+
+    it('says "not" before a filter whose birds are left out, in words and not by its looks alone', () => {
+      press('fish', 'fish')
+
+      expect(words()).toEqual(['not fish'])
+      expect(chips()[0].getAttribute('aria-label')).toBe('not fish. Remove.')
+      expect(chips()[0].classList.contains('is-out')).toBe(true)
+      expect(head('food').textContent.replace(/\s+/g, ' ').trim()).toBe('not fish')
+    })
+
+    it('says the same at the head of each group, and marks the head as set', () => {
+      press('fish', 'seed', 'ground nest', 'beak pointing left')
+      fixture.nativeElement.querySelectorAll('section[aria-labelledby="fg-eggs"] button.step')[2].click()
+      fixture.detectChanges()
+
+      expect(head('food').textContent.replace(/\s+/g, ' ').trim()).toBe('seed, fish')
+      expect(head('nest').textContent.trim()).toBe('ground nest')
+      expect(head('beak').textContent.trim()).toBe('left')
+      expect(head('eggs').textContent.trim()).toBe('2 eggs')
+      expect(head('food').classList.contains('is-set')).toBe(true)
+      expect(head('power').textContent.trim()).toBe('any')
+      expect(head('power').classList.contains('is-set')).toBe(false)
+      // A head holds words and no button.
+      expect(head('food').querySelector('button')).toBeNull()
+    })
+
+    it('counts the chips on the two buttons that show the filters, and says the number to a screen reader in words', () => {
+      press('fish')
+      expect(number('.filters-toggle')).toEqual(['1', 'true', '1 set'])
+      expect(number('.dockbtn')).toEqual(['1', 'true', '1 set'])
+
+      press('ground nest', 'platform nest', 'yellow power')
+      expect(chips().length).toBe(4)
+      expect(number('.filters-toggle')).toEqual(['4', 'true', '4 set'])
+      expect(number('.dockbtn')).toEqual(['4', 'true', '4 set'])
+      expect(fixture.nativeElement.querySelector('.filters-toggle .badge + span').classList.contains('visually-hidden')).toBe(true)
+    })
+
+    it('has one chip for a typed range, for the flightless birds alone, for a set of steps and for the way a beak points', () => {
+      const type = (id: string, text: string) => {
+        const field = fixture.nativeElement.querySelector(`#${id}`) as HTMLInputElement
+        field.value = text
+        field.dispatchEvent(new Event('input'))
+        fixture.detectChanges()
+      }
+      type('points-from', '3')
+      type('points-to', '5')
+      expect(words()).toEqual(['points 3 to 5'])
+
+      type('wingspan-from', '41')
+      type('wingspan-to', '50')
+      expect(words()).toEqual(['points 3 to 5', 'wingspan 41 to 50 cm, and *'])
+
+      component().setRange('wingspan', { min: 0, max: 500, flightless: 'only' })
+      fixture.detectChanges()
+      expect(words()).toEqual(['points 3 to 5', 'wingspan * only'])
+
+      const steps = fixture.nativeElement.querySelectorAll('section[aria-labelledby="fg-eggs"] button.step')
+      steps[0].click()
+      steps[2].click()
+      fixture.detectChanges()
+      press('Beak direction: Neither')
+      expect(words()).toEqual(['0, 2 eggs', 'points 3 to 5', 'wingspan * only', 'Beak direction: Neither'])
+      expect(number('.filters-toggle')[0]).toBe('4')
+    })
+
+    it('has no chip for the kinds, the expansions and the packs while every switch is on, and one a switch once one is off', () => {
+      press('0 bonus cards')
+      expect(words()).toEqual(['birds', 'hummingbirds'])
+
+      press('Oceania expansion', 'British Birds promo pack')
+      expect(words()).toEqual([
+        'birds', 'hummingbirds', 'Base game', 'European expansion', 'Asia', 'Americas expansion',
+        'Additional Asian Avians', 'Birds of Canada', 'Birds of Continental Europe', 'Birds of New Zealand', 'Birds of U.S.A.',
+      ])
+      expect(number('.filters-toggle')[0]).toBe('11')
+    })
+
+    it('has a chip for the rulings, with the switch\'s symbol, which switches them off again', () => {
+      fixture.nativeElement.querySelector('.rulings-toggle').click()
+      fixture.detectChanges()
+
+      expect(words()).toEqual(['gavel Official rulings'])
+      expect(chips()[0].getAttribute('aria-label')).toBe('Official rulings. Remove.')
+
+      chips()[0].click()
+      fixture.detectChanges()
+      expect(component().query.stats.rulings).toBe(false)
+      expect(fixture.nativeElement.querySelector('.rulings-toggle').getAttribute('aria-checked')).toBe('false')
+    })
+
+    it('takes its filter off at a press, and leaves the others as they are', () => {
+      press('fish', 'ground nest', 'yellow power')
+
+      chips()[1].click()
+      fixture.detectChanges()
+
+      expect(words()).toEqual(['fish', 'yellow power'])
+      expect(component().query.nest).toEqual(defaultQuery().nest)
+      expect(component().query.food.fish).toBe(1)
+      expect(component().query.colors.yellow).toBe(true)
+      expect(tile('ground nest').getAttribute('aria-pressed')).toBe('false')
+      expect(number('.filters-toggle')[0]).toBe('2')
+    })
+
+    it('does at a press on the beak\'s chip what a press on the tile that is on does: both ways are in the list again', () => {
+      for (const name of ['beak pointing left', 'beak pointing right', 'Beak direction: Neither']) {
+        press(name)
+        expect(chips().length).withContext(name).toBe(1)
+
+        chips()[0].click()
+        fixture.detectChanges()
+
+        expect(component().query.beak).withContext(name).toEqual({ left: true, right: true })
+        expect(chips()).withContext(name).toEqual([])
+      }
+    })
+
+    it('keeps for the visitor what a chip of an expansion or of a promo pack switched, and looks for the bonus cards again', () => {
+      const store = TestBed.inject(MockStore)
+      press('Oceania expansion')
+      spyOn(store, 'dispatch').and.callThrough()
+      cookies.setCookie.calls.reset()
+
+      // The chip of an expansion that is on: a press switches it off.
+      chips().find(chip => chip.getAttribute('aria-label') === 'Asia. Remove.').click()
+      fixture.detectChanges()
+
+      expect(component().query.expansion).toEqual({ core: true, european: true, oceania: false, asia: false, americas: true })
+      expect(cookies.setCookie).toHaveBeenCalledWith('expansion.asia', '0', 365)
+      expect((store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0].type)).toContain(bonusCardSearch.type)
+    })
+
+    it('hands the keyboard to the chip in its place, to the last one, and with none left to the filters\' button', async () => {
+      const settle = async () => {
+        fixture.detectChanges()
+        await fixture.whenStable()
+        fixture.detectChanges()
+      }
+      press('fish', 'ground nest', 'yellow power')
+      await settle()
+
+      chips()[1].focus()
+      chips()[1].click()
+      await settle()
+      expect(document.activeElement).toBe(chips()[1])
+      expect(words()).toEqual(['fish', 'yellow power'])
+
+      chips()[1].click()
+      await settle()
+      expect(document.activeElement).toBe(chips()[0])
+
+      chips()[0].click()
+      await settle()
+      expect(chips()).toEqual([])
+      expect(document.activeElement).toBe(row().querySelector('.filters-toggle'))
+    })
+
+    it('writes each chip that is pressed to the address as a step of its own', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      press('fish', 'ground nest')
+      expect(bar.search()).toBe('?food=fish&nest=ground')
+
+      chips()[0].click()
+      fixture.detectChanges()
+      expect(bar.search()).toBe('?nest=ground')
+
+      bar.back()
+      fixture.detectChanges()
+      expect(words()).toEqual(['fish', 'ground nest'])
+    })
+
+    it('is taken off whole by Reset, but for the expansions and promo packs, whose chips stay', () => {
+      press('fish', 'ground nest', 'Oceania expansion')
+      expect(chips().length).toBe(6)
+
+      row().querySelector<HTMLElement>('.row-reset').click()
+      fixture.detectChanges()
+
+      expect(words()).toEqual(['Base game', 'European expansion', 'Asia', 'Americas expansion'])
+      expect(component().query.expansion.oceania).toBe(false)
+      expect(number('.filters-toggle')[0]).toBe('4')
+    })
+
+    it('is told to the count by one name for every chip, and to Analytics by none', () => {
+      press('fish', 'ground nest')
+
+      expect(chips().map(chip => chip.getAttribute('appCount'))).toEqual(['filter-chip', 'filter-chip'])
+      chips()[0].click()
+      expect(sendEvent).not.toHaveBeenCalled()
+    })
+
+    it('is not drawn while the filters stand in the list\'s place, and says so on the row', () => {
+      const width = windowWidth()
+      width.is(false)
+      fixture.destroy()
+      fixture = TestBed.createComponent(SearchComponent)
+      fixture.detectChanges()
+      press('fish')
+      expect(row().classList.contains('in-place')).toBe(false)
+      expect(getComputedStyle(chips()[0]).display).not.toBe('none')
+
+      row().querySelector<HTMLElement>('.filters-toggle').click()
+      fixture.detectChanges()
+      expect(row().classList.contains('in-place')).toBe(true)
+      expect(chips()[0].offsetParent).toBeNull()
+      // The number stays on the button, which now hides the filters.
+      expect(number('.filters-toggle')).toEqual(['1', 'true', '1 set'])
+
+      // Beside the list they are drawn with the filters open.
+      width.becomes(true)
+      fixture.detectChanges()
+      expect(row().classList.contains('in-place')).toBe(false)
+    })
+
+    it('says its words in the language where it has them, and that they are English where not', () => {
+      const speak = (translated: { [text: string]: string }) => {
+        const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
+        TestBed.inject(MockStore).setState({ app: {
+          activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent, language: 'de',
+        } })
+        fixture.detectChanges()
+      }
+      const says = (element: Element) => [element.textContent.trim(), element.getAttribute('lang'), element.getAttribute('dir')]
+      press('fish', 'fish', 'ground nest')
+
+      speak({})
+      expect(says(chips()[0].querySelector('.tag-words'))).toEqual(['fish', 'en', 'ltr'])
+      expect(says(fixture.nativeElement.querySelector('.filters-toggle .badge + span'))).toEqual(['2 set', 'en', 'ltr'])
+      expect(says(head('power').querySelector('.any'))).toEqual(['any', 'en', 'ltr'])
+
+      speak({
+        fish: 'Fisch', not: 'nicht', Remove: 'Entfernen', 'What is set': 'Was gesetzt ist', '{n} set': '{n} gesetzt', any: 'beliebig',
+      })
+      expect(says(chips()[0].querySelector('.tag-words'))).toEqual(['Fisch', null, null])
+      expect(chips()[0].getAttribute('aria-label')).toBe('nicht Fisch. Entfernen.')
+      expect(chips()[0].parentElement.getAttribute('aria-label')).toBe('Was gesetzt ist')
+      expect(says(fixture.nativeElement.querySelector('.filters-toggle .badge + span'))).toEqual(['2 gesetzt', null, null])
+      expect(says(head('power').querySelector('.any'))).toEqual(['beliebig', null, null])
+      // A word the language lacks stays English beside them, and says so.
+      expect(says(chips()[1].querySelector('.tag-words'))).toEqual(['ground nest', 'en', 'ltr'])
     })
   })
 

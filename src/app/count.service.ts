@@ -104,7 +104,7 @@ export type GameEnd = keyof typeof END_NAMES
  * Some controls have a family as well (count-families.ts): beside the fixed name, which says that
  * the control was used, a second name says which one of the site's own things it was, the food of
  * the row of foods or the section of a bird's part. A member comes from a list of the site and
- * never from the visitor: nothing that was typed, no value a slider or a field was set to, no
+ * never from the visitor: nothing that was typed, no number a field or a step was set to, no
  * ruling, no bird of a game of Birdle and no day is in any name.
  *
  * What each name is sent by is the table of the guide ("The count without cookies"), which
@@ -282,7 +282,7 @@ enum Turn { Pressed, Drawn, Which, Shown, Met }
  * what a page met without a press, the first time after a page has loaded: a bird's page with a
  * historical plate or without one, a list that shows no card, an address the app has no page for,
  * a file that did not arrive, by its kind, an error the app did not catch (`STATE_NAMES` and the
- * three families beside it). No name holds anything typed, a value of a slider, a ruling, a bird
+ * three families beside it). No name holds anything typed, a number of a field or a step, a ruling, a bird
  * or a number of Birdle, a day, an error's text or an address.
  * With a views address set, one more for each page that is opened (`wingsearch-view-list`,
  * `-card`, `-rulings`, `-birdle`), which goes to that address and is all that does.

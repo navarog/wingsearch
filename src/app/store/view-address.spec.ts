@@ -590,9 +590,10 @@ describe('the view in the address', () => {
             // The flightless birds, said the other way round: taken out of a range, or alone without one.
             // A range whose first number is the higher takes them out by itself.
             const { min, max } = query.wingspan
-            if (min > max || chance(0.1))
+            const said = next()
+            if (min > max || said < 0.1)
                 query.wingspan = { min, max, flightless: 'out' }
-            else if (min === 0 && max === 500 && chance(0.1))
+            else if (min === 0 && max === 500 && said < 0.2)
                 query.wingspan = { min, max, flightless: 'only' }
             if (chance(0.25))
                 query.bonus = Array.from(new Set(Array.from({ length: 1 + Math.floor(next() * 4) }, () => pick(bonusIds))))

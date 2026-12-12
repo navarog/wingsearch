@@ -164,14 +164,14 @@
             <h3 id="fg-points"><img src="assets/icons/png/point.webp" alt=""><span appWords="Points"></span></h3>
             <span class="now" [class.is-set]="of('points').length"><app-filter-chips [line]="true" [set]="of('points')"></app-filter-chips></span>
           </div>
-          <app-filter-range key="points" [value]="query.points" [held]="held().points" (changed)="setRange('points', $event)"></app-filter-range>
+          <app-filter-range key="points" [value]="query.points" [held]="held().points" (changed)="setRange('points', $event.range, $event.pressed)"></app-filter-range>
         </section>
         <section class="fgroup" aria-labelledby="fg-wingspan">
           <div class="fhead">
             <h3 id="fg-wingspan"><img class="wide-mark" src="assets/icons/png/wingspan.webp" alt=""><span appWords="Wingspan"></span></h3>
             <span class="now" [class.is-set]="of('wingspan').length"><app-filter-chips [line]="true" [set]="of('wingspan')"></app-filter-chips></span>
           </div>
-          <app-filter-range key="wingspan" [value]="query.wingspan" [held]="held().wingspan" (changed)="setRange('wingspan', $event)"></app-filter-range>
+          <app-filter-range key="wingspan" [value]="query.wingspan" [held]="held().wingspan" (changed)="setRange('wingspan', $event.range, $event.pressed)"></app-filter-range>
         </section>
         <section class="fgroup" aria-labelledby="fg-cost">
           <div class="fhead">
