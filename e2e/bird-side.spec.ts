@@ -1350,7 +1350,8 @@ test('on a device that asks for a dark page the part is as light as the page aro
   const colours = () => page.evaluate(() => {
     const of = (selector: string) => getComputedStyle(document.querySelector(selector))
     return {
-      sheet: of('.card-page .sheet').backgroundColor, text: of('app-bird-side [data-fact]').color,
+      // The paper the part stands on is its container's: the sheet around the containers has no ground of its own.
+      paper: of('.card-page #page-bird').backgroundColor, text: of('app-bird-side [data-fact]').color,
       sea: of('app-bird-side svg.rangemap:not(.seenmap)').backgroundColor, land: of('app-bird-side svg.rangemap:not(.seenmap) .coast path').fill,
     }
   })
@@ -1371,7 +1372,7 @@ test('on a device that asks for a dark page the part is as light as the page aro
   await hideBox(page, boxes[0])
   // Light: the text is darker than the paper it stands on.
   const sum = (css: string) => css.match(/[\d.]+/g).slice(0, 3).reduce((all, n) => all + Number(n), 0)
-  expect(sum(lightColours.sheet)).toBeGreaterThan(600)
+  expect(sum(lightColours.paper)).toBeGreaterThan(600)
   expect(sum(lightColours.text)).toBeLessThan(300)
 })
 

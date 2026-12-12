@@ -192,9 +192,12 @@ $measure: 540px;
         grid-row: 3;
     }
 
+    // The plate is as tall as what it holds and no taller: stretched over its rows, its box ended
+    // lower while the container had room to spare, and higher once the part about the bird came.
     .with-plate .bird-box > .hero {
         grid-column: 2;
         grid-row: 2 / 5;
+        align-self: start;
         max-width: none;
         margin: 0;
     }

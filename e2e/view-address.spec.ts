@@ -896,11 +896,16 @@ test.describe('what Analytics is told', () => {
 
     await tile.click()
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
-    // The keys that scroll, which bring the card's name into the bar.
+    // The keys that scroll, which from 560px of window bring the card's name into the bar: a
+    // narrower bar has no room for the name, and the page is held to having moved there.
+    const named = told.page.viewportSize().width >= 560
+    const scrolled = () => cardPage.evaluate(page => page.scrollTop)
     await expect(told.page.locator('mat-dialog-container')).toBeFocused()
     await told.page.keyboard.press('Space')
-    await expect(cardPage.locator('.bar-name')).toBeVisible()
+    await expect.poll(scrolled, 'how far Space moved the page').toBeGreaterThan(0)
+    if (named) await expect(cardPage.locator('.bar-name')).toBeVisible()
     await told.page.keyboard.press('Home')
+    await expect.poll(scrolled, 'how far down the page is after Home').toBe(0)
     await expect(cardPage.locator('.bar-name')).toBeHidden()
     // The pair of the bar, which leads to the page's two containers, the card in words, which stands
     // open, and where the page has it (a phone) the fold over the related rulings.
