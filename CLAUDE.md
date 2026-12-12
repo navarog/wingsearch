@@ -889,6 +889,10 @@ the part of the README that `scripts/images/pwa-icons.mjs` names for the sentenc
 and the page of the plates counts the plates whose painted scene the cut left out,
 and those of them that were edited after that cut,
 as the credits the site serves have them;
+and the page of the plates gives a reason for each plate that is held back today,
+and no reason that holds no plate,
+as the list of the plates that are held back has them,
+which it tries on that list without a reason's plates and with a plate of a reason more;
 and the page of credits counts the cards that have a map of recorded sightings,
 and those that have none,
 as the list of the maps that the site serves has them.
@@ -13857,10 +13861,13 @@ and the fonts.
   `docs/plates.md` says how many such plates the pack has and how many of them were edited after that cut as well,
   and `test/readme.test.mjs` holds both numbers to the credits the site serves (`scene`, and `edited` beside it, in `src/assets/data/plates.json`).
   The reasons that page gives for the plates that are held back are the reasons a plate is held back for today,
-  by the list under `held` in `scripts/plates/decisions.json`;
-  no test holds that list of reasons,
-  so the change that takes the last plate of a reason out takes its clause out there,
-  as it does in the list of all credits.
+  by the list under `held` in `scripts/plates/decisions.json`,
+  and `test/readme.test.mjs` holds the page's sentence to that list:
+  a clause for each reason that holds a plate back and none for a reason that holds none.
+  So the change that takes the last plate of a reason out takes its clause out there,
+  as it does in the list of all credits,
+  and the change that holds the first plate back for a reason brings its clause.
+  The page first lacked the clause of a plate that is held back to be looked at again: no test held the list then.
 - **Two parts of the README are folded.**
   In "What is counted" everything from "The rest of this part is what exactly is sent." on,
   and in "License" the paragraphs that say what is not under the licence,

@@ -297,3 +297,57 @@ test('the page of credits counts the maps of recorded sightings as the list the 
   for (const [, others] of page.matchAll(/^The other (\d+) have none\b/gm))
     assert.equal(Number(others), cards - maps, `docs/credits.md: ${cards - maps} cards have no map of recorded sightings`)
 })
+
+// The reasons the page of the plates gives for the plates that are held back. A plate's line under `held` in
+// scripts/plates/decisions.json begins with its reason; the page has a clause for each reason that holds a plate back
+// today, in this order, and none for a reason that holds none. The page lacked the clause of a plate that is held
+// back to be looked at again on the day the first such plate came, and no test said so.
+// A row is how a line of that reason begins, the page's clause for it, and a line of that reason made up for this test.
+const HELD_FOR = [
+  [/^The file is not the scan as it was made\./, 'because the file was changed after the scan was made',
+    'The file is not the scan as it was made. For this test.'],
+  [/^The file's embedded data names .* copyright/, 'because it carries a copyright notice',
+    'The file\'s embedded data names a library as the holder of a copyright. For this test.'],
+  [/^The page states a licence without saying clearly whom it asks to be named\./, 'because its page states a licence without saying clearly whom to credit',
+    'The page states a licence without saying clearly whom it asks to be named. For this test.'],
+  [/^The page states a licence that asks for credit, and the record does not hold the credit yet:/, 'because its page states a licence that its record does not credit yet',
+    'The page states a licence that asks for credit, and the record does not hold the credit yet: for this test.'],
+  [/^The plate shows another bird than the card's\./, 'because its page says that the plate shows another bird',
+    'The plate shows another bird than the card\'s. For this test.'],
+  [/^The cut loses the bird\./, 'because cutting the plate to the card loses a pale bird with the paper',
+    'The cut loses the bird. For this test.'],
+  [/^The plate is a painted scene, and its bird cannot be taken out of it whole\./, 'because the bird cannot be taken out of its painted scene whole',
+    'The plate is a painted scene, and its bird cannot be taken out of it whole. For this test.'],
+  [/^The plate is a painted scene, and the cut that leaves its scene out is not in the pack yet/, 'because the cut that leaves its painted scene out is not in the pack yet',
+    'The plate is a painted scene, and the cut that leaves its scene out is not in the pack yet. For this test.'],
+  [/^The plate is to be looked at again\./, 'because the plate is to be looked at again',
+    'The plate is to be looked at again. For this test.'],
+]
+/** The clauses the page has to give for these held plates: "because …, because …, or because …". */
+const heldFor = held => {
+  const clauses = HELD_FOR.filter(([why]) => held.some(entry => why.test(entry.why))).map(([, words]) => words)
+  return clauses.length < 2 ? clauses.join('') : `${clauses.slice(0, -1).join(', ')}, or ${clauses.at(-1)}`
+}
+
+test('the page of the plates gives a reason for each plate that is held back today, and no reason that holds no plate', () => {
+  const held = Object.entries(JSON.parse(read('scripts/plates/decisions.json')).held).filter(([id]) => /^\d+$/.test(id)).map(([id, entry]) => ({ id, ...entry }))
+  assert.ok(held.length > 0, 'plates are held back: read this test again on the day none is')
+  const without = held.filter(entry => !HELD_FOR.some(([why]) => why.test(entry.why)))
+  assert.deepEqual(without.map(entry => `${entry.id} ${entry.bird}: ${entry.why.slice(0, 60)}`), [],
+    'a plate is held back for a reason this test has no clause for: give the reason its words in HELD_FOR and on docs/plates.md')
+  const said = /A further \d+ plates? (?:has|have) a record and (?:is|are) held back, ([^\n]*)\.$/m.exec(read('docs/plates.md'))
+  assert.ok(said, 'docs/plates.md says why plates are held back, in the sentence that counts them, which ends its line')
+  assert.equal(said[1], heldFor(held), 'docs/plates.md, why plates are held back: a clause for each reason that holds a plate back today (scripts/plates/decisions.json, "held"), in this order, and for no other')
+  // And it can fail, both ways: a reason that lost its last plate keeps no clause, and a plate brings its clause.
+  for (const [why, words, line] of HELD_FOR) {
+    assert.deepEqual(HELD_FOR.filter(([other]) => other.test(line)).map(([, clause]) => clause), [words], 'a made-up line is of its own reason and of no other')
+    const rest = held.filter(entry => !why.test(entry.why))
+    assert.ok(!heldFor(rest).includes(words), `without its plates the reason has no clause: ${words}`)
+    assert.ok(heldFor([...rest, { why: line }]).includes(words), `one plate brings the clause: ${words}`)
+    const other = rest.length < held.length ? rest : [...held, { why: line }]
+    assert.notEqual(heldFor(other), said[1], `the page's sentence is not the sentence of a list that is held back for another set of reasons (${words})`)
+  }
+  assert.equal(heldFor([]), '')
+  assert.equal(heldFor([{ why: HELD_FOR[5][2] }]), 'because cutting the plate to the card loses a pale bird with the paper')
+  assert.equal(heldFor([{ why: HELD_FOR[8][2] }, { why: HELD_FOR[0][2] }]), 'because the file was changed after the scan was made, or because the plate is to be looked at again')
+})
