@@ -1914,7 +1914,13 @@ the banner's buttons and the doors of the band never lie over one another and th
 at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
-the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
+the groups of tiles among the filters (`e2e/filter-buttons.spec.ts`:
+a newcomer's clicks against the card data,
+every group,
+the chip that is the way back,
+the keyboard,
+what a screen reader is told,
+old addresses),
 the search row,
 the row under it and the filters with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
 Tab to every control in the order of the screen,

@@ -266,14 +266,16 @@ a test of count-controls.spec.ts presses each of them after a load of its own,
 and `test/count.test.mjs` has the list of those templates with the number of such elements in each.
 **An element that joins one of them fails there.**
 That test reads no press, so its list is changed only once the element is pressed after a load of its own.
-A row has one name:
-a test for each place in a row presses the button that every row of the panel has at that place,
-with the handle of each slider,
-the count chip of each kind and the set that stand there,
+A group of the filters has one name:
+a test for each place in a group presses the tile that every group has at that place,
+with the step of the eggs and of the food cost,
+the pill of each typed range,
+the tile of a kind of card and of a habitat with its count and the set that stand there,
 after one load,
-and requires the row's name each time,
-and after it which button it was,
-by the name the site's data has for it.
+and requires the group's name each time,
+and after it which one it was,
+by the name the site's data has for it;
+a step says its group's name alone.
 The tests are as many as the longest row has buttons, eight.
 They were two, the places 1 and 2 and the places 3 to 8, and the second took 24 to 28 s of the 30 s every test has, because the names of a load leave four a second.
 One test presses the eleven links to a source that share a template with another,
@@ -340,14 +342,14 @@ the rules question,
 Birdle's guess box;
 while the site has no rules question page the word comes as a question in that page's old address,
 which shows the list),
-moves a slider,
+types a number into a field of a range,
 opens a card by its German name,
 presses a ruling's link to a card,
 presses a ruling's source and picks a language,
 and looks in every request to the counter,
 address and headers,
 for the word,
-the value the slider was set to,
+the number that was typed,
 the card's names,
 the ruling's id,
 the host of its source and the language's name.
@@ -650,8 +652,10 @@ which it has as a list,
 and never a count of answers.
 The list's files are read with the filters shown.
 In a window narrower than 1080px the filters are not laid out until they are shown,
-so there the list first has to have asked for every file but the face of the six counts (Pangolin),
-and for that face once the filters are shown.
+so there the list first has to have asked for its files while they are hidden,
+and for no file more once they are shown:
+the filters are set in the faces the list has.
+A card's page adds two files, Jost's italic face and Pangolin, the face of the names in its row of bonus cards.
 The open picker,
 which shows every language's own name,
 may add one file,
@@ -1744,63 +1748,67 @@ on the paragraphs in it,
 on its picture,
 on the counter's name and on the footer's three sentences.
 
-[filter-buttons.spec.ts](filter-buttons.spec.ts) is about the rows of buttons among the filters (power colours, foods, nests, beaks, promo packs).
+[filter-buttons.spec.ts](filter-buttons.spec.ts) is about the groups of tiles among the filters (power colours, foods, nests, beaks, promo packs).
 It makes the clicks of a player who has not seen the filters before and compares the list with the card data of the build under test:
 one click on yellow lists the birds with a yellow power and no others;
 yellow and the ground nest;
 pink,
 the platform nest and the wetland;
-teal and the wingspan slider.
+teal and a lowest wingspan typed into the wingspan's first field.
 The birds are read from the list.
 In a window narrower than 1080px the open filters stand in the list's place and the list is not drawn,
 so there the test hides the filters before it reads the list,
 as a visitor does to see what was found,
 and shows them again for the next press among them.
-Beside the list a press on a button low among the filters scrolls the page for it,
+Beside the list a press on a tile low among the filters scrolls the page for it,
 and the list takes its second page of cards at that scroll:
 the test of the beaks reads the list to its last bird after such a press,
 which a list that took no more cards after a filter did not let it do.
-It clicks every button of the rows where a bird has one value (the first click keeps what was clicked,
+It clicks every tile of the groups where a bird has one value (the first click keeps what was clicked,
 the next ones add and take away,
 the last one off shows everything,
-and the beaks with neither list the birds whose beak points neither way),
+and the beaks' third tile lists the birds whose beak points neither way),
 walks a food through its three states,
 and switches a promo pack off and on with one click each.
-It checks what a row shows (a mark under what is picked, the rest faint, the packs marked from the start, and the mark still there in a forced-colours mode),
-the way back at the end of each filtering row and that it moves nothing,
-the keyboard (Tab to every button, Space and Enter, the focus after the way back),
-what a screen reader is told (a named group, each button's name, and "pressed" of the buttons that carry the mark and of a food that is excluded, so of none in a row that shows everything),
+It checks what a group shows (a word on the corner of what is picked,
+with a heavier edge and an underlined name,
+the head of the group naming what is picked,
+the packs saying "on" from the start,
+and all of it still there in a forced-colours mode),
+the chip of what is set as the way back to everything,
+that nothing among the filters moves when a tile is pressed,
+when the head of its group says so or when a chip comes or goes,
+the keyboard (Tab to every tile and step, Space and Enter, and the keyboard handed on by a chip that is removed),
+what a screen reader is told (a group named by its heading, each tile's name, and "pressed" of the tiles that filter and of a food that is excluded, so of none in a group that shows everything),
 and the address:
 what the clicks write,
 a reload,
 Back and Forward,
-and addresses as the site wrote them before the click changed,
-which must open the lists they opened then.
-It taps twice at the places two buttons had when the filters opened (on the phone with a touch) and expects both filters:
-the count chips stand above the rows,
-at the head of the filters,
-and the rows must not move when the first tap makes the list short.
-At widths from 320px to 599px it holds the chips to one height and every row button to its place under the full list, a short one and one without a bird.
-At 1079, 1000, 700 and 500px it takes the room under the promo packs' marks away and gives those pixels back to what had them before: the filters and every other control must stand where they stood.
-Those are windows in which the form is wider than 412px inside, which is where the room is taken from a margin.
+and addresses as the site wrote them before the filters were tiles,
+which must open the lists they opened then:
+one colour switched off,
+several filters,
+no colour at all,
+which is one chip for the group,
+and neither beak.
+It taps twice at the places two tiles had when the first tap was made (on the phone with a touch) and expects both filters: the tiles must not move when the first tap makes the list short.
+At widths from 320px to 599px it holds every tile and step to its place under the full list, a short one and one without a bird.
+At 1079, 1000, 700 and 500px it holds the word on a tile's corner to its room: nothing lies over it, it stays inside the form, and no control stands elsewhere than without the words.
 1079px is the widest window with the filters in the list's place: from 1080px they stand beside the list, where the form is 288px wide inside and laid out as on a narrow phone.
-At 1280x800 it moves a mouse from a button of one row down to a button of another,
+At 1280x800 it moves a mouse from a tile of one group down to a tile of another,
 10px at a time,
-and presses both (yellow and the ground nest, pink and the platform nest, fish and the ground nest):
-a tooltip stands under the control it is on,
-which in the form's one column is on the control below,
-and a tooltip of the form takes no press,
-so a press where one lies is the button's under it.
-While a tooltip took the clicks where it lay, a row's tooltip stood on the row, as wide as its column, so as not to lie over the buttons the mouse was on its way to.
-It also checks that the way back shows its own tooltip and never the row's beside it.
+and presses both (the ground nest and yellow, the platform nest and pink, fish and the ground nest):
+a tile has no tooltip,
+so none may be up when the mouse arrives,
+and the second press has to be the tile's.
 The last group is a first visit with the cookie banner unanswered:
 at 1280x800,
 1000x800 and 390x844,
 and then at widths from 320px to 1400px,
 1079 and 1080px among them,
-the middle of every button and of every way back must belong to it,
-and no way back may lie over the middle of another control.
-Beside the filters the banner stays in sight while the buttons are pressed.
+the middle of every tile and of every chip of what is set must belong to it,
+and no chip may lie over the middle of another control.
+Beside the filters the banner stays in sight while the tiles are pressed.
 Where the filters stand in the list's place it is out of sight with the list, and has to be back, unanswered, once they are hidden.
 The filters are opened again after every change of width, because a window that becomes too narrow for them beside the list closes them.
 
@@ -1945,10 +1953,10 @@ Reset ends the foot of the filters,
 on one line with the button that shows the cards,
 and takes a press at its middle,
 the page is no wider than its window,
-and the "Bird display" field keeps its 144px;
-Tab from the Expansions list goes through the promo packs,
-which are buttons,
-to the "Bird display" select and then to the foot of the filters,
+and the "Bird display" field keeps its 176px;
+Tab from the last expansion goes through the promo packs,
+which are tiles,
+to the rulings switch and the "Bird display" select and then to the foot of the filters,
 which is Reset and,
 before it where the filters stand in the list's place,
 the button that shows the cards,
@@ -1957,7 +1965,7 @@ and Reset is the last stop of the filters;
 a link that asks for the filter opens as the same list as without it,
 and its address is put right where it stands,
 with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
-the rest of a long link is kept (the text, the sets, a slider, a nest, the language) and nothing of it is stored;
+the rest of a long link is kept (the text, the sets, the steps of the eggs, a nest, the language) and nothing of it is stored;
 a card's link opens the card,
 and closing it shows the list without the filter;
 Back and Forward to entries made while the site had the switch show those views without the filter and put the entries right,
@@ -1973,8 +1981,12 @@ from a reload too;
 Reset and the counts at the head of the filters are those of the list without the filter;
 and on a first visit,
 with the cookie banner unanswered,
-every control of the form's right-hand column,
-every slider handle and the Reset in the foot of the filters takes a press at its middle,
+every step,
+every pill and field of the typed ranges,
+every tile of the beaks,
+of the expansions and of the promo packs,
+the rulings switch,
+the "Bird display" field and the Reset in the foot of the filters takes a press at its middle,
 at 1280x800,
 1000x800 and 390x844,
 with the banner in sight beside the filters,
@@ -1983,7 +1995,7 @@ where it has to be back,
 unanswered,
 once they are hidden.
 Shown:
-the switch stands among the filters with the count 255 and is the Tab stop between the promo packs and the "Bird display" select,
+the switch stands among the filters with the count 255 and is the Tab stop between the rulings switch and the "Bird display" select,
 pressing it narrows the list to those birds and writes `fanart=on`,
 a reload keeps it and Reset clears it,
 and `fan art` typed is the filter under a chip that can be removed.
@@ -2005,9 +2017,9 @@ Each time the dialog must take the focus and be named after the card, Escape mus
 It also checks the tile's focus ring (shown for the keyboard, not after a click) and the names of the controls that show only an icon:
 the language and expansion choices,
 the bonus-card field,
-the eight slider handles and the rulings' source links,
+the four fields of the typed ranges and the rulings' source links,
 in the dialogs and in the rulings view.
-The pictures and the sliders are read among the filters.
+The pictures and the fields are read among the filters.
 The rulings switch stands there too, so where the filters stand in the list's place the test hides them before it looks at the rulings in the list.
 
 [enter-in-search.spec.ts](enter-in-search.spec.ts) is about the search field, which stands in a row of its own at the window's top, with the button that clears it.
@@ -2254,10 +2266,10 @@ with the band,
 the search row,
 the row under it with the number of cards and,
 where the filters stand beside the list,
-the filters with their six counts),
+the filters with the six tiles that carry a count),
 a search that finds nothing,
-the filters with their switches off and on (also at 720px wide, where they stand in the list's place with the six counts at their head),
-the list of expansions with one switched off,
+the filters with their tiles and their switches off and on (also at 720px wide, where they stand in the list's place with those six tiles at their head),
+the expansions' tiles with one switched off,
 a bonus card,
 a bird's page,
 and the page of a bird whose Fan Art Pack card faces another way (the line about that beak must be in the page's ink and its note in the page's soft brown),
@@ -2961,7 +2973,9 @@ The browsers with other device pixels are contexts the tests open themselves, wh
 In Ukrainian it types the first word of three names,
 the second word of one of them,
 four letters from inside that word and both words,
-and after each reads the three figures of the stats bar and the names of the tiles:
+and after each reads the three figures of the kinds of card,
+from their tiles among the filters,
+and the names of the tiles of the list:
 every bird whose name has what was typed,
 and no card whose name and text are both without it.
 The second word has the Cyrillic о in it, which the search used to take for the Latin letter o: it listed 692 birds, 38 of the 40 hummingbirds and every bonus card but one.
@@ -3156,7 +3170,7 @@ which says it is English,
 in English ones;
 `innerText` is the text as it is drawn,
 capitals included.
-The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
+The word under a tile of the filters that the Turkish file does not have, `invertebrate`, whose first letter the stylesheet makes a capital, begins with an English capital there too.
 
 [language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button among the filters and the panel it opens.
 The site's own list has twelve languages and the picker is made for sixty and more, so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)).
@@ -3216,7 +3230,7 @@ and under it in a window 1400px tall (beside the list the button stands some 900
 and,
 with the cookie question unanswered,
 the button,
-the beaks and the Expansions field beside it and every part of the open picker taking a press at their middle at 1280x800,
+the field of the bonus cards and the expansions' tiles beside it and every part of the open picker taking a press at their middle at 1280x800,
 1000x800 and 390x844.
 Beside the list the question is in sight all the while.
 Where the filters stand in the list's place it is out of sight with the list while they are shown, and it and the search field take their presses once they are hidden.
@@ -3229,7 +3243,7 @@ the row under it holds the button that shows and hides the filters,
 which says which of the two it will do,
 and Reset;
 and neither they nor the band hold anything of the language.
-The picker stands after the beaks and before the Expansions field, inside the filters, with the flag and the name of the language in use on its button.
+The picker stands in a group of its own after the bonus cards and before the expansions, inside the filters, with the flag and the name of the language in use on its button.
 One test presses the filters' button twenty times in a row at each of four places (its middle, just inside its left end, just inside its right end and just inside its lower edge),
 with the mouse at 1280x800 and with a finger at 390x844,
 and every press has to show or hide the filters.
@@ -3260,11 +3274,15 @@ A pick by its row shows the page in that language and its flag on the button, an
 
 [search-row-counts.spec.ts](search-row-counts.spec.ts) is about the six counts of the list and the search row.
 The search row holds the search field and stays at the window's top.
-The counts are one row at the head of the filters' form, at every width of window: the three kinds of card, and at the row's end the three habitats, one under the other.
+The counts are the tiles of the first two groups at the head of the filters' form,
+at every width of window:
+the three kinds of card side by side,
+and under them the three habitats side by side,
+each with its number as a small line under its word.
 The form's inside is 288px wide while the filters stand beside the list,
 which they do in a window from 1080px (`FILTERS_BESIDE` in `src/app/search/filters-beside.ts`, which the tests read),
 and in a narrower window it is as wide as the page leaves it.
-The counts used to stand in the header of a filter panel where that header had room for them, and inside the panel, in two lines, where it had not.
+The counts used to be a row of numbers with pictures at the form's head, and before that they stood in the header of a filter panel where that header had room for them.
 At 320,
 360,
 390,
@@ -3274,8 +3292,10 @@ At 320,
 at 1920px,
 at the width the filters come to stand beside the list at and at the one before it,
 a test a width,
-the six counts have to be one row,
+the six counts have to be two rows of three,
+the habitats under the kinds,
 no count may be cut off or reach out of the form,
+no number may be wider than its tile,
 the element at each count's middle has to be the count,
 the search row has to hold its field,
 the page may not be wider than its window,
@@ -3284,18 +3304,19 @@ and a press at the middle of the button that shows the filters has to show them 
 with a mouse and,
 in the phone project,
 with a finger.
-[search-row.ts](search-row.ts) is the measure of these tests: where the search field, the button, the counts and their row lie, and what is wrong with a count's place.
-One test loads the page a pixel under that width and makes the window wider and narrower: the counts are the same row at the head of the filters at each.
-The numbers of the whole list are not the widest the counts can show (their face draws `20` wider than `61`),
+[search-row.ts](search-row.ts) is the measure of these tests: where the search field, the button, the counts and their two rows lie, and what is wrong with a count's place.
+One test loads the page a pixel under that width and makes the window wider and narrower: the counts are the same two rows at the head of the filters at each.
+The numbers of the whole list need not be the widest the counts can show (a face can draw `20` wider than `61`),
 so at 320,
 360 and 390px,
-at that width and at 1280px a test puts the widest number each count can show into its place and asks the same of the row;
+at that width and at 1280px a test puts the widest number each count can show into its place and asks the same of the tiles;
 which number that is,
-it measures in the count's own font.
+it measures in the number's own font.
 A press on each of the six counts has to change that count and leave the filters open.
-A count's state is read from its classes without the ones the CDK puts on whatever has the focus: a count is a button, and the one that was pressed has the focus.
-At 640 and at 1280px the counts have to take the same room,
-and every filter button under them the same place,
+A count's state is read from what its tile says of itself: whether it is pressed, and which of its states it is in.
+At 640 and at 1280px the two groups of the counts have to take the same room,
+and every tile,
+step and pill under them the same place,
 under the whole list,
 a short one and one without a bird;
 [filter-buttons.spec.ts](filter-buttons.spec.ts) holds that from 320 to 599px.
@@ -3303,7 +3324,7 @@ And on a first visit at 620,
 700 and 1280px,
 with the cookie question unanswered,
 the button shows the filters where they are closed,
-a press on the first count there switches the bonus cards off and leaves the filters open,
+a press on the first count there switches that kind of card off and leaves the filters open,
 the question's two choices take a press at their middle once the list is back,
 and no cookie is written.
 
@@ -3499,7 +3520,7 @@ with no language in any address.
 It filters the list and reloads;
 opens the copied address in a second browser profile and compares the figures and the cards in order;
 walks Back and Forward through filters,
-a search (one step however many letters) and a slider (one step however far it moves);
+a search (one step however many letters) and a typed range (one step however many letters, whichever of its two numbers is typed);
 goes Back from the first view and must be out of the site;
 opens a card from a filtered list,
 reloads on it,
@@ -4156,17 +4177,18 @@ the footer's line about the count and its link on a first visit,
 first in a German that has the first two and lacks the words of the link,
 and then in a German that lacks all three.
 The test of the count is skipped on a build that counts nothing, which says nothing of a count.
-Two views came with the rows of filter buttons and the larger pictures of the plates.
-The open filter panel:
-a button whose name the German of the test has says nothing of a language,
-one whose name is English says so,
+Two views came with the filters' controls and the larger pictures of the plates.
+The open filters:
+a tile is named in the language where the language has the name and in English where not,
+and its name can say no language,
+because it is a label on a button that holds words of its own;
+the word under its picture carries no mark where the language has it and says that it is English where not,
 a pack's name stands in a sentence the language has,
-a food that must not be there is the language's word in an English sentence,
-which is marked,
-the way back of a row that filters is marked by its name,
-and a group of buttons,
-which holds its buttons,
-says nothing.
+with the pack's own name under its picture English,
+the heading of a group and the word "any" at its head say their language as any text does,
+a food that is asked for and one that must not be there each say so in a word on the picture,
+which says its own language,
+and the line at a group's head says what is set in the language's words where it has them.
 And a plate that the test says is upscaled (the build's file of credits is answered with one plate's `large` changed, as [plate-large.spec.ts](plate-large.spec.ts) does it),
 on a screen with two device pixels to a CSS pixel:
 "Upscaled for Wingsearch" is marked under the plate and in the plate's row of the list of credits.
