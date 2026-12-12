@@ -1999,7 +1999,18 @@ so it does not see a ground that something else darkens:
 the layer Material lays over a chip while the keyboard is on it,
 or the shadow of an open list on what lies beside it.
 The faces of the cards are left out, because they follow the printed cards.
-One place is known to be under 3 to 1 and is not in the test: the site's name over the background.
+One place was known to be under 3 to 1 and is still not in the test:
+the site's name,
+which is in the page's ink now,
+10.8 to 1 on the page's plain ground by the two colours;
+to the reader it still stands on a picture,
+the bird's behind the page's head,
+so it is not judged;
+[look-list.spec.ts](look-list.spec.ts) holds the name's colour against the ground's token,
+at 3 to 1,
+where the name is drawn,
+and not the pixels behind it;
+where the tips of the bird's wing feathers reach the name is told in "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md).
 The cross that closes a bonus card was the other; it stands on a disc of its own now, and the test of the bonus card reads it like any symbol.
 
 [bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) holds that cross, from the pixels a browser paints.

@@ -19,8 +19,12 @@ import { QUESTION } from './count-lines'
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. The cookie question stood on a picture until it became one line; its ground is one plain
 // colour now, and it is read like any other text. The footer's text is on a picture and is not
-// looked at. The page itself stands on a plain ground, and what stands on that is read like any
-// other text: the site's name among it, which was under 3 to 1 while the page stood on a picture.
+// looked at. The site's name was under 3 to 1 while the page stood on a picture; it is in the
+// page's ink now, 10.8 to 1 on the page's plain ground by the two colours, and is still not read
+// here: to this measure it stands on a picture, the bird's behind the page's head;
+// look-list.spec.ts holds its colour against the ground's token, at 3 to 1, where the name is
+// drawn, and not the pixels behind it; where the tips of the bird's wing feathers reach the name
+// is told in CLAUDE.md, "The list on the page's ground".
 // The cross that closes a bonus card was the other thing known to be under its line, white at half
 // strength over the dimmed list; it stands on a disc of its own now and is read here like any
 // symbol (bonus-card-cross.spec.ts holds the disc).

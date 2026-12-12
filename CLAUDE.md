@@ -8167,7 +8167,17 @@ So:
   and it is held to the line like any other text.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  The site's name was under 3 to 1 over the picture the page stood on; it is in the page's ink on the page's plain ground now, and is read like any other text.
+  The site's name was under 3 to 1 over the picture the page stood on;
+  it is in the page's ink now,
+  which is 10.8 to 1 on the page's plain ground by the two colours,
+  and the spec still does not read it:
+  to its measure the name stands on a picture,
+  the bird's behind the page's head;
+  `e2e/look-list.spec.ts` holds the name's colour against the ground's token,
+  at 3 to 1,
+  where the name is drawn,
+  and not the pixels behind it;
+  where the tips of the bird's wing feathers reach the name is told in "The list on the page's ground".
 - **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
   A bonus card's dialog has no surface,
   so its cross stands on whatever lies behind the dialog:
