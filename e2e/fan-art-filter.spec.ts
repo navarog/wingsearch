@@ -137,6 +137,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       const last = await filters.locator('.fgroup.more').evaluate(edges)
       const held = await filters.locator('.fgroup.more').evaluate(more => Array.from(more.children).map(el =>
         ['switch', 'fan-art-wrapper', 'assetPack-wrapper'].find(name => el.classList.contains(name)) ?? el.className))
+      // What the group keeps between two of its lines: "right under it" is that far and no further.
+      const lines = await filters.locator('.fgroup.more').evaluate(more => parseFloat(getComputedStyle(more).rowGap) || 0)
       const rule = await rulings(page).evaluate(edges)
       const field = await page.locator('.assetPack-wrapper').evaluate(edges)
       const foot = await filters.locator('.dock').evaluate(edges)
@@ -146,7 +148,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       expect(held, 'what follows the promo packs').toEqual(['switch', 'assetPack-wrapper'])
       expect(last.top - packs.bottom, 'from the promo packs down to what follows them').toBeCloseTo(packs.top - sets.bottom, 0)
       expect(last.top - packs.bottom, 'what follows the promo packs is not over them').toBeGreaterThanOrEqual(-0.5)
-      expect(field.top - rule.bottom, 'from the rulings switch down to the "Bird display" field').toBeLessThanOrEqual(8.5)
+      expect(lines, 'what the group keeps between two of its lines').toBeLessThanOrEqual(8)
+      expect(field.top - rule.bottom, 'from the rulings switch down to the "Bird display" field').toBeLessThanOrEqual(lines + 0.5)
       expect(field.bottom, 'the "Bird display" field is not above the rulings switch').toBeGreaterThan(rule.top)
       expect(foot.top - last.bottom, 'from what follows the promo packs down to the foot of the filters').toBeLessThanOrEqual(4.5)
       expect(foot.top - field.bottom, 'the foot of the filters is not over the "Bird display" field').toBeGreaterThanOrEqual(-0.5)

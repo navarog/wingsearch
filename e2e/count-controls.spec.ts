@@ -103,7 +103,8 @@ async function expectOnlyNames(told: Counted) {
     expect(count.fields, count.url).toEqual({ p: name, e: 'true', b: '153' })
     if (!isMember(name)) expect(name, 'a fixed name is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
     else if (isCard(name) || name.startsWith('bonus-filter-')) expect(name, 'a card by its number').toMatch(/^[a-z]+(-[a-z]+)+-[1-9][0-9]*$/)
-    else if (PILL.test(name)) expect(isMember(name), `${name} is a pill the site has`).toBe(true)
+    // Which one it was, where it is no card: a member the site's data has. A digit in it is a pill's fixed label and nothing else.
+    else if (/[0-9]/.test(name)) expect(name, `${name} holds a digit and is no card's name: the fixed label of a pill`).toMatch(PILL)
     else expect(name, 'which one it was is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
   }
 }

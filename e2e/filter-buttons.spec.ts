@@ -932,13 +932,12 @@ test.describe('an address from before', () => {
     expect(await figure(page, 'birds')).toBe(0)
     expect(await figure(page, 'bonus cards')).toBeGreaterThan(0)
     await expect.poll(() => pressed(page, POWER_NAMES)).toEqual([])
-    // No colour is in the list. The filters have to say that it is the colours that leave the list
-    // without a bird, at the head of their group, and a chip has to offer the way back, as for
-    // every group that filters. Both are looked at, and the click after them is made whatever
-    // they say.
-    await expect.soft(groupSays(page, 'power'), 'the head of the colours\' group says that no colour is in the list').not.toHaveText('any')
+    // No colour is in the list. The filters say that it is the colours that leave the list
+    // without a bird, at the head of their group, and one chip offers the way back, as for every
+    // group that filters.
+    await expect(groupSays(page, 'power'), 'the head of the colours\' group says that no colour is in the list').toHaveText('not any')
     await showList(page)
-    await expect.soft(setChips(page), 'a chip is the way back to every colour').not.toHaveCount(0)
+    await expect.poll(() => chipsSay(page), { message: 'one chip is the way back to every colour' }).toEqual(['not Power colour'])
     await openFilters(page)
 
     await tile(page, 'teal power').click()
