@@ -192,9 +192,10 @@ its line told to a screen reader once,
 and its name and its line saying when they are English.
 `search.component.spec.ts` also renders the real search template,
 to cover the keys in the search row,
-the six counts in their one row at the head of the form,
-and the rows of filter buttons,
-with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
+the six counts as the tiles of the first two groups of the filters,
+and the tiles,
+the steps and what is set,
+with the words of the tiles in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a press on a tile or a step does (see "The filters: tiles, steps, typed ranges and what is set").
 It holds the rulings switch to being a button with a name and to saying whether it is on,
 a food to the line that describes each of its three states,
@@ -245,13 +246,9 @@ at a card's address,
 on the rules question page and at that page's address while the site has no such page,
 what the count is handed,
 and its words in a stand-in language that has some of them.
-`src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
-a count of a kind of card to saying whether it is pressed,
-a habitat's count to its three states,
-its name in the third,
-which leaves its number out,
-and the line of each,
-and a click and a held Enter on a count to being the count's alone (see "Every control of the panel takes the keyboard").
+`src/app/search/filter-range/filter-range.component.spec.ts` holds a typed range of the filters (see "The filters: tiles, steps, typed ranges and what is set").
+`src/app/store/typed-range.spec.ts` holds the rules of a typed range to the cards the site ships.
+`src/app/search/what-is-set.spec.ts` holds the list of what is set, which the chips, the lines at the heads of the groups and the number on the buttons are drawn from.
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
@@ -325,7 +322,6 @@ something typed into a text field,
 a panel's header when the panel is opened,
 an option that the visitor picks,
 an option of an autocomplete,
-a slider's handle moved to another value,
 nothing while the page is drawn or for a value the page sets itself,
 a control that takes itself away at its click,
 which is counted because the directive hears the click first,
@@ -5205,16 +5201,10 @@ There is no compile-time locale build.
   A ruling is English unless the language has a translation of it,
   which none has yet,
   and its element asks `[appEnglish]="rulingTexts.inEnglish(ruling.text)"` (see "The translation memory, and the files built from it").
-  Three things cannot carry the mark and are said in English without it:
+  Two things cannot carry the mark and are said in English without it:
   a tooltip (Material draws it in a layer of its own that takes a class and nothing else, so it gets the class `words-in-english`, which holds it left to right),
-  an `aria-label` on an element with content of its own (`lang` there would be the language of everything inside it),
-  and the names the sliders read out.
-  A fourth is drawn by a library as plain text: the two words under the wingspan slider, `min` and `max`, which stand in capitals.
-  For those the capitals are made in the code (`wingspanOptions` in `search.component.ts`),
-  by the rules of the language each word is in,
-  and not by `text-transform`:
-  the stylesheet's capitals follow the page's language,
-  and on the Turkish site they set `min` as `MİN`.
+  and an `aria-label` on an element with content of its own (`lang` there would be the language of everything inside it),
+  which the name of a tile of the filters is.
 - **The page says which language it is shown in.**
   `PageLanguage` ([src/app/page-language.ts](src/app/page-language.ts)), started with the app, sets `<html lang>` and `<html dir>` from `AppState.language`, and again whenever that changes.
   It is the language whose texts are on screen, not the one that was asked for: the page says `en` until a language's file has arrived, and goes on saying it when the file cannot be fetched.
@@ -7517,7 +7507,7 @@ The look was made by a language model from the run's pictures and tables; no per
   The view of sightings is the bird's piece: its heading, its map, its legend, its lines and its credit.
   A bird without sightings has no frame, no chip and no arrow, and its part is the part as it was, node for node.
 - **The controls.**
-  Two chips above the frame, real buttons in a group named "Map" that say which is on with `aria-pressed`, as the rows of filter buttons do.
+  Two chips above the frame, real buttons in a group named "Map" that say which is on with `aria-pressed`, as the tiles of the filters do.
   They are not tabs: tabs promise that the arrow keys go from one to the other and that one stop of the Tab key holds them all, and no other control of the site works so.
   From 761px an arrow stands at either side, in the sheet's margin, so that a view is as wide with them as without: buttons named "Previous map" and "Next map", which go round the two views.
   They stand at the middle of the lower of the bird's two maps, at one height whichever view is on, so that the arrow that was pressed stays under the pointer.
@@ -7718,7 +7708,8 @@ Nothing is added for it on screen.
 
 - **[src/app/store/view-address.ts](src/app/store/view-address.ts) writes and reads it** (pure functions; `view-address.spec.ts` holds a round trip per field and over random views with a fixed seed).
   Defaults are left out; a list names what is switched on (empty means none), and in `habitat` and `food` a name means "must have" and `-name` "must not".
-  Unknown or broken parameters are ignored; a number a slider does not have goes to its nearest tick, so one past the end is held at the end.
+  Unknown or broken parameters are ignored; a number of eggs or of food cost that has no step goes to the nearest step, so one past the end is held at the end.
+  A number of points or of wingspan is read as it is written, because a visitor types those.
   Parameters that are not the view's (a campaign tag) are kept as written.
   **The search text is `find`, not `q`.**
   Where an Analytics property has "Site search" switched on,
@@ -7733,7 +7724,8 @@ Nothing is added for it on screen.
   **A new field of `SearchQuery` needs an entry there**: the spec walks the query and fails until every value has a place in the address.
 - **[src/app/view-address.service.ts](src/app/view-address.service.ts) decides when.**
   Every filter change is a Back step.
-  Typing is one step (the first letter adds an entry, the rest replace it), and so are consecutive moves of one slider, because a slider reports every arrow key.
+  Typing is one step (the first letter adds an entry, the rest replace it), and so are the letters typed into the two fields of one range.
+  A press on a pill under those fields, on the flightless birds' button or on the cross that empties them is a step of its own (`endRun()`).
   Back, Forward and a card opened or closed end such a run.
   Back and Forward put the entry's view into the form (`SearchComponent.onMoved`) without searching again when the view is the same,
   which is what keeps the list as it was when a card is closed with Back.
@@ -10834,8 +10826,11 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   (1) `ngsw-config.json` has a `first-screen-fonts` group,
   `prefetch`,
   placed before the lazy `/media/**` group,
-  naming the seven fonts the first screen of the English home page loads (193 kB) and the one a card's dialog adds,
-  Jost italic (31 kB).
+  naming the six fonts the first screen of the English home page loads (125 kB),
+  the one a card's dialog adds,
+  Jost italic (31 kB),
+  and the one a bonus card adds,
+  Pangolin (75 kB).
   The worker fetches those itself with every version of the site.
   That is what a visitor who already has the worker needs:
   the first visit after a deploy still runs the old version while the worker downloads the new one,
@@ -10843,16 +10838,14 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   so without the group the next visit,
   if it was offline,
   had the new stylesheet and none of the fonts it asks for.
-  A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group).
-  The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's.
-  **In a window narrower than 1080px one of the seven is the worker's download as well,
-  or the visitor's when the filters are first shown**:
-  Pangolin (75 kB),
-  the face of the six counts and of the filters' labels.
-  The filters are closed there when the page opens and are not laid out while they are closed (see "The band, the search row and the filters' frame"),
-  and a browser asks for a face only when a text set in it is laid out.
-  While the filters were a panel their closed form was laid out, and every first screen asked for the face.
-  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks,
+  A new visitor's browser already has the first six in its cache when the worker installs, so those cost them nothing.
+  The other two are downloads the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's, and a bonus card its name.
+  **Pangolin is the worker's download on every first visit**: it is the face of a bonus card's name and of the suggestions of the bonus cards field, and the list's first cards are birds.
+  Until December 2026 it was the face of the six counts and of the filters' labels as well,
+  and a first screen that showed the filters asked for it;
+  the filters are set in the faces of the list's page now.
+  `e2e/offline-fonts.spec.ts` fails if the first screen,
+  the first card's dialog or a bonus card starts to load a font the group lacks,
   or the group names one they no longer load;
   it shows the filters before it reads the first screen's fonts.
   It also holds what a page shows of a letter whose file the group does not name: Jost's long vowels are such letters (see "What it costs" above).
@@ -10864,7 +10857,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   the answers come from the browser's cache and the worker keeps them.
   It collects them with a `PerformanceObserver`, not `performance.getEntriesByType('resource')`, because that list stops at 250 entries.
   The pictures are kept in the same two ways (see the next section).
-  Putting every font in the `prefetch` group instead would have every visitor download every subset: 722 kB of fonts, where a first visit to the English home page uses 193 kB.
+  Putting every font in the `prefetch` group instead would have every visitor download every subset: 722 kB of fonts, where a first visit to the English home page uses 125 kB.
   What is left open: a visitor who already has the worker and reads the site in another language gets that language's subsets only on the first online visit that runs the new version.
 - **The licence texts are served with the fonts.**
   The Open Font License and the Apache License both ask that a copy of the licence goes wherever the font goes,
