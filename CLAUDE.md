@@ -6723,7 +6723,12 @@ and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says wh
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have fewer, because their sources say nothing for a section: most of those have nine, and a few have eight or seven.
+Some have fewer that stand, because their sources say nothing for a part: most of those have nine, and a few have eight or seven.
+Such a page says so in the part's place,
+with the part's heading and one fixed line,
+or tells the part as one with another under a title of the two,
+as a Range titled "Where it lives" tells the habitat,
+and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
 A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 556 of the birds that have the part have one.
@@ -6740,7 +6745,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   Wikipedia's own words stand only in a block marked "Wikipedia · CC BY-SA 4.0";
   the conservation status is Wikidata's;
   a book's words are the book's own,
-  proved letter for letter against its scan.
+  proved letter for letter against its scan;
+  a figure of an open data set (AnAge, CC BY 3.0) is the number of one cell of its row,
+  set into a fixed pattern of this site's words that names the data set,
+  and no page has such a line yet.
   What comes into the repository is a hand-over: the build, the pages, each bird's list for the map, the map base and the record.
   **`python3 -I scripts/bird-side/take-in.py <hand-over>` is the one way in**,
   and no file it writes is changed by hand:
@@ -6790,7 +6798,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   of a card of another kind than a bird card whose nest is none,
   a page says "The game card prints no nest type.",
   which the check takes from the build's page module (`sections.CARD_PRINTS_NO_NEST`) and never writes itself.
-  The build that the repository holds has no such sentence yet, so no page says it, and the check holds every such fact to the card's own word until a hand-over brings the sentence.
+  Pages of hummingbird cards say it, and the check holds every other such fact to the card's own word.
   A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
   by the build's own module of it:
   which fact stands in which part,
@@ -6847,7 +6855,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
-  `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
+  `assets/bird-side/part.css` (35 kB, 6 kB gzipped),
   as a `<link>`.
   A part is never drawn without its sheet.
   When either cannot be had the page is the page without the part, and the next page opened asks again.
@@ -7003,8 +7011,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A page of the build can show a part of which the bird's free sources say nothing as its heading and one fixed line, "Not written yet: no free source was found for this part."
   The section is marked `data-unwritten` with the part's name, names a form in `data-propose`, and has no name in the row at the top: the check holds that row to the parts that stand.
   The line is the page's own, a fixed word of the build's list.
-  **No page of the repository marks a part that way yet**, and the build's list does not hold the line: both come with the hand-over that brings such pages.
-  Until then a part of which a bird's sources say nothing is left out of its page, as before, and the frame's link is tried on a made-up part.
+  Pages of the repository mark parts that way, and the build's list holds the line: `test/part-proposals.test.mjs` says how many pages mark how many parts when it runs.
+  A part that a page tells as one with another is no such part: the section that tells it says which (`data-with`), under a title of the two, and the page shows no line and gets no link for it.
+  The frame's link is tried on those pages and on a made-up part.
   **The link under it is the site's**: "Propose this part", which the frame puts after the line, inside the section, in the step that draws the part (`proposals()` in `BirdSideComponent`).
   It leads to the form that corrects a page, by the address the line after the part has (`correctPageUrl`): the card's English name and its id, and nothing of the part or of the visitor.
   It opens a tab of its own with `rel="noopener noreferrer"`, and its name for a screen reader names the part and says that it opens GitHub in a new tab.
@@ -7362,8 +7371,12 @@ The look was made by a language model from the run's pictures and tables; no per
 **The browser tests of other files that spoke of a bird's page as it was without a map say what is so with one**: `e2e/README.md` names them, after the frame's own tests.
 [scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
 
-- **GBIF's counts are a fifth kind of source.**
-  The part "The bird" rests on old books, Wikipedia, Wikidata and the card; a map of sightings rests on a file of counts by half-degree square that the site's owner downloads from GBIF.
+- **GBIF's counts are a sixth kind of source.**
+  The part "The bird" rests on old books,
+  Wikipedia,
+  Wikidata,
+  the card and a row of an open data set;
+  a map of sightings rests on a file of counts by half-degree square that the site's owner downloads from GBIF.
   A bird's record (`scripts/bird-side/sightings/record/<bird>.json`) keeps the DOI of the download,
   its date,
   its licence,
@@ -7528,7 +7541,8 @@ The look was made by a language model from the run's pictures and tables; no per
   a group of islands that stands apart from it in the sea,
   the frame cut for that part together with its country,
   and gives that frame to no other box.
-  The build that the repository holds has no such step yet and its map base no such frame, so on today's base the step gives no box another frame: it is there for the base of a later hand-over.
+  The build that the repository holds has that step, and the map's list of frames has frames of that kind.
+  No map of recorded sightings that the repository holds lies in one of them: every piece was what its record makes before those frames came and is so with them.
 - **Which bird gets a map is the tool's rule, and the site reads the outcome.**
   A bird has a map when at least eight hexagons are drawn and they hold at least fifty records (`MIN_HEXAGONS` and `MIN_RECORDS` in `sightings_rule.py`, each written once).
   The site knows no number: a bird has the view exactly when the list names it.
@@ -7625,10 +7639,10 @@ The look was made by a language model from the run's pictures and tables; no per
   the component hands them to the translation as it does a part's `labels`.
   Each is a row of the `Other` sheet and of every language file, as a part's fixed words are: `scripts/bird-side/add-labels.py` reads the pages' list and then this one.
   None is translated today, so every language shows them in English, inside the part's `lang="en"`; a word that a language has says that language (`relabel()`).
-  **One line of the list is no row yet**: the legend's line of a name that is joined for a region, "records filed under T. guttata, Australia only", the last line of the list.
-  It is a bird's name and a place's, no language file has it, and every language shows it as it is written.
+  **One line of the list is a bird's name and a place's**: the legend's line of a name that is joined for a region, "records filed under T. guttata, Australia only", the last line of the list.
+  `add-labels.py` makes a row of the sheets of it as of every line of the list, for a translator who wants the place's name in the language.
+  No language has translated it, and every language shows it as it is written.
   `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for, and holds them to being exactly the lines that the table's rows with a region make.
-  The next run of `add-labels.py` makes it a row of the sheets like the others, for a translator who wants the place's name in the language.
 - **On paper** the frame is the view that is on, with its lands, without chips and arrows.
 - **Offline.**
   No file of the sightings is in a list of the service worker:
@@ -7678,8 +7692,8 @@ a template or a language file.
   and nothing of the Cornell Lab's sites but links.
   The last of these is in the words of the pages' own rules (`scripts/bird-side/RULES-SECTIONS.md`).
   **The forms take one kind of source that those rules do not know**: another page that is in the public domain or under CC0, CC BY or CC BY-SA.
-  The rules say that a page rests on four kinds of source and on nothing else: an old book, Wikipedia, Wikidata and the game card.
-  So a fact that names such a page is material like any other, and becomes a line of a page only where one of the four has it, or once the rules know a fifth kind.
+  The rules say that a page rests on five kinds of source and on nothing else: an old book, Wikipedia, Wikidata, the game card and a row of an open data set.
+  So a fact that names such a page is material like any other, and becomes a line of a page only where one of the five has it, or once the rules know a sixth kind.
   An optional box takes an old plate or painting with what a credit needs:
   the picture's address,
   who painted it,

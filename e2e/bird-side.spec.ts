@@ -465,9 +465,10 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
     expect(card('scientific'), where).toBe(the(slug).bird)
 
-    // The parts in their order, the row of their names at the top, the sources at the end; one range map. A page has the
-    // parts its record has statements of, and no other: the build leaves out a part of which the bird's sources
-    // say nothing and puts no line in its place, so most pages have the ten, some nine, and a few seven or eight.
+    // The parts in their order, the row of their names at the top, the sources at the end; one range map. The parts
+    // that stand are the parts the record has statements of, and no other: a part of which the bird's sources say
+    // nothing is not written, and its section shows one fixed line without the mark of a part that stands (or the
+    // part is told as one with another), so most pages have the ten, some nine, and a few seven or eight.
     const parts = PARTS.filter(part => lines.some(row => row.part === part))
     expect(on.tops, `${where}: the parts the record has statements of, in the page’s order`).toEqual(['bird', ...parts, 'sources'])
     expect(on.jumps, `${where}: the row of names leads to the parts`).toEqual(parts)
