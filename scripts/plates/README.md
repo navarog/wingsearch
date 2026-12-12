@@ -1990,7 +1990,7 @@ farther from the scan in brightness than the card's picture is, and the 27 that 
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 76 kB, so the pack has room for about seventy-one more.
+**When the 40 MB are full.** A larger picture is about 76 kB, so the pack has room for about seventy-two more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for

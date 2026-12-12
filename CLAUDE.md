@@ -1518,6 +1518,11 @@ the upscaler's script reads its weights as numbers only and reaches nothing but 
 nothing but the plate of a card's page names a larger picture;
 no preload and no list of the service worker names one;
 and the numbers this file and the folder's README give for them are the records'.
+It holds the guide's one sentence on the room that is left under the 40 MB to the pack's two numbers:
+what a larger picture weighs,
+the pack's mean rounded to a kilobyte,
+and how many more of that weight the bound has room for,
+rounded to a whole picture.
 It runs the import on changed copies:
 a picture without a record,
 a record without its picture,
