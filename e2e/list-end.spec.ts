@@ -194,14 +194,13 @@ for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, he
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(firstPage(page))
 
-    // The list takes its second page: at a small scroll beside the filters, where eighteen cards
-    // end in the window, and at the page's end on a phone.
-    if (width >= FILTERS_BESIDE) await page.evaluate(() => window.scrollTo(0, 120))
-    else await toTheEnd(page)
+    // The list takes its second page, at the page's end. (While six small cards stood in a row
+    // beside the filters, eighteen cards ended in the window there, and a small scroll took it.)
+    await toTheEnd(page)
     await expect(tiles(page)).toHaveCount(2 * firstPage(page))
 
-    // A letter typed into the search field, which stays at the window's top: eighteen cards again,
-    // of some hundred, with nothing above the list that is taller for it. The list goes on.
+    // A letter typed into the search field, which stays at the window's top: a first page of cards
+    // again, of some hundred, with nothing above the list that is taller for it. The list goes on.
     const all = await said(page)
     await searchBox(page).fill('a')
     await expect.poll(() => said(page), 'the count of cards with a letter typed').toBeLessThan(all)
@@ -215,7 +214,7 @@ for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, he
     await searchBox(page).fill('')
     await expect.poll(() => said(page), 'the count of cards with the field emptied').toBe(all)
 
-    // A filter: eighteen cards again, of a list that holds some hundred.
+    // A filter: a first page of cards again, of a list that holds some hundred.
     await pressFilter(page, 'brown power')
     const brown = await said(page)
     expect(brown, 'cards with a brown power').toBeGreaterThan(5 * firstPage(page))
@@ -395,6 +394,7 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * firstPage(page))
     await expect(searchBox(page)).toBeFocused()
     const result = await expectFromItsFirstCard(page, 'a letter typed')
-    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(firstPage(page))
+    // A page of cards at the least: 18 with the filters hidden, where two or six cards stand in a row.
+    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(18)
   })
 }
