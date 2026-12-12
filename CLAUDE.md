@@ -7579,6 +7579,11 @@ Birdle's page has no band and is as it was.
   **While the band has scrolled away and the filters are closed, the row holds a button "Filters"** (`.dockbtn`), so that the filters are one press away from anywhere down the list.
   The form knows that the band has scrolled away from an `IntersectionObserver` on a line of no height at the band's end (`docked`).
   The button is in the page at every moment and drawn only then, so that the keyboard can be handed back to it.
+  It takes its room from the field:
+  beside it the field's own words are whole from 360px of window,
+  by 1px there,
+  and in a narrower window they are longer than the field (by 39px at 320px) and end in an ellipsis.
+  At the page's top they are whole from 320px.
   From 1024px the field stands under the doors, in the middle one of three columns that the band has as well.
 - **A control that takes the keyboard is never under the row.**
   The row lies over the page's top, and a browser that brings a focused control into view stops as soon as the control is inside the window.
@@ -7631,6 +7636,15 @@ Birdle's page has no band and is as it was.
     and never while they are closed or stand in the list's place.
     The list then has less of the window's width, and its own stylesheet can set fewer cards across by that class.
     Nothing reads the class yet: beside the filters the list has the columns the window's width gives it.
+    Those are six across from 990px, so beside the filters a tile is 103px wide at 1080px, 137px at 1280px and 177px at 1920px, where a tile of the list across the page is 144px wide or more.
+    On tiles that small one bonus card's explanation lies on its share of cards (card 1007, in seven languages, at 1280px),
+    and no browser test holds the bonus cards' tiles beside the filters:
+    `e2e/room-on-a-bonus-card.spec.ts` hides the filters and reads the list across the page.
+  - **The list stands inside the page's frame**, which keeps 12px at the window's sides, 8px in a window narrower than 360px and 20px from 700px.
+    The list used to stand 5px from the window's sides.
+    So with the filters closed a tile is 3 to 7.5px narrower than it was in a window narrower than 1440px (175px where it was 182px at 390px, 193px where it was 198px at 1280px),
+    and as wide as it was from 1440px,
+    where the list is 1400px wide.
 - **Inside the frame is the form as it was**, with the six counts of the list in one row at its head (`.counts-row`): the three kinds of card side by side and the three habitats one under the other.
   The counts stood in the panel's header where it had room for them,
   from 706px of window,
@@ -7650,6 +7664,13 @@ Birdle's page has no band and is as it was.
   48px less.
   A place or a height that such a section gives for the open panel at a window's size was measured while the form stood in the panel, and was not measured again in the frame.
   In a window narrower than 360px the page keeps 8px at its sides and not 12px, so that the form is as wide as the six counts with the widest numbers they can show.
+  The row under the search row has 8px between its three things there,
+  and not 14px,
+  so that it is one line with the longest count the list has:
+  "Hide filters",
+  "808 cards" and Reset were 2px wider than the page at 320px,
+  and a row that took a second line for the whole list gave it up when a filter made the count shorter,
+  which moved every control of the open filters up by 52px under a finger.
 - **The parts of a first visit stand under the row with the count and above the list, across the list's width, at every width.**
   The form lays them out in one box above the list (`.below-panel`):
   the line of a first visit about its language,
@@ -7864,20 +7885,27 @@ The three kinds:
   up to 620px the slot is 14px wide,
   which is what the power pictures give up on a phone.
   The beaks' one stands before them, since the row is centred and has no room after.
-- **A row's tooltip is on the row, not on its group of buttons.**
-  A Material tooltip stands under the middle of what it is on, stays while the mouse is on the tooltip itself, and takes the clicks where it lies.
-  The row is as wide as its column, so its tooltip stands where it always stood.
-  On the group it stood under the middle of the buttons, over the buttons of the row below, and a mouse moved from yellow down to the ground nest pressed the tooltip and not the nest.
+- **A row's tooltip is on the row, and no tooltip of the form takes a press.**
+  A Material tooltip stands under the middle of what it is on, and left to itself it stays while the mouse is on the tooltip and takes the clicks where it lies.
+  The form is one column wherever it stands,
+  and 288px wide beside the list,
+  so a control's tooltip lies on the control under it:
+  a mouse moved from yellow down to the ground nest crossed the row of foods,
+  whose tooltip lay on the nests,
+  and pressed the tooltip and not the nest.
+  So the form's own view has Material's setting for a tooltip that lets presses through (`disableTooltipInteractivity`, in the `viewProviders` of `SearchComponent`):
+  a tooltip of the form goes when the mouse leaves what it is on,
+  and a press where it lies is a press on what is under it.
+  The setting is the form's alone.
+  The list and the cookie question, which the shell hands to the form, and every other part of the site have tooltips that stay under the mouse.
+  **What it costs**: a tooltip of the form cannot be kept by bringing the mouse onto it.
+  The tooltip is on the row and not on the row's group of buttons from the time the filters were a panel of two columns,
+  where a row was as wide as its column and its tooltip stood clear of most buttons of the row below.
   The way back is inside the row and has a tooltip of its own,
   so it puts the row's away while the mouse is on it (`(mouseenter)="powerTip.hide(0)"`),
   or the two would show together;
   the row's comes back when the mouse has left the row and entered it again.
-  Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
-  Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
-  A promo pack's tooltip lies the same way on what stands under the packs from 461px, which is the "Bird display" field: on its top 24px, and on its top 40px where the pack's name takes two lines.
-  With the mouse brought straight down from "Birds of Continental Europe" a press at the field's middle lands on that tooltip and the list stays shut until the mouse has left the tooltip;
-  from the five other packs the list opens (read with a mouse at 1280, 1000, 860, 700 and 500px wide).
-  While the field was hidden the same tooltips lay on Reset, which stood in that place.
+  A promo pack's tooltip lies the same way on the "Bird display" field under the packs, and a press on the field under it opens the field's list.
 - **The names are texts of the translators' sheet**, like every other name in this panel (the tooltips, the sliders' handles; see "Internationalization").
   A button's `name` in the component's lists is marked `phrase()` and the template hands it to `appLabel`,
   so the button says the name in the visitor's language,
