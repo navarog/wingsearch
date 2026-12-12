@@ -24,7 +24,9 @@
 // It reads files of the repository and nothing else: no browser is started and no request is made.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readdirSync, readFileSync, statSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { mkdtempSync, readdirSync, readFileSync, rmdirSync, statSync, symlinkSync, unlinkSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { anchor, check, checkFile, FILES, headingsOf, SHARPEST, TAGS, treeAt } from '../scripts/readme/check.mjs'
@@ -35,13 +37,29 @@ const FRONT = 'README.md'
 const PICTURES = 'docs/readme'
 const tree = treeAt(root)
 
-test('the front README and its two pages keep to what GitHub is known to show, and to the files of the repository', () => {
+test('the front README and its two pages keep to what GitHub is known to show, and to the files of the repository', t => {
   assert.deepEqual(FILES, [FRONT, 'docs/plates.md', 'docs/credits.md'])
   const { faults, counted } = check(root)
   assert.deepEqual(faults, [])
   // It read something: the README has its headings, its links and its pictures, and each page its links.
   assert.ok(counted[FRONT].headings >= 5 && counted[FRONT].links >= 20 && counted[FRONT].pictures >= 2, JSON.stringify(counted[FRONT]))
   for (const page of FILES.slice(1)) assert.ok(counted[page].headings >= 3 && counted[page].relative >= 3, `${page}: ${JSON.stringify(counted[page])}`)
+
+  // From the command line it says what it counted in each file and that it found no fault.
+  const says = new RegExp(`^${FILES.map(file => `${file.replaceAll('.', '\\.')}: \\d+ lines, \\d+ headings, [^\\n]*\\n`).join('')}no fault$`, 'm')
+  const run = spawnSync(process.execPath, [join(root, 'scripts/readme/check.mjs')], { encoding: 'utf8' })
+  assert.equal(run.status, 0, run.stderr)
+  assert.match(run.stdout, says)
+  // Started by a path that has a link in it, it checks as well: a check that did nothing would end without a word and without a fault.
+  const linked = mkdtempSync(join(tmpdir(), 'readme-linked-'))
+  symlinkSync(root, join(linked, 'tree'), 'dir')
+  t.after(() => {
+    unlinkSync(join(linked, 'tree'))
+    rmdirSync(linked)
+  })
+  const byLink = spawnSync(process.execPath, [join(linked, 'tree', 'scripts', 'readme', 'check.mjs')], { encoding: 'utf8' })
+  assert.equal(byLink.status, 0, byLink.stderr)
+  assert.match(byLink.stdout, says, 'started by a path with a link in it, the script says what it counted')
 })
 
 test('the check names a fault of each kind it says it finds', () => {

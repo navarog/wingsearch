@@ -829,7 +829,10 @@ It tries its reading of the head without each line, with each line twice and wit
 It starts no browser.
 `test/readme.test.mjs` holds the front README and the two pages it sends its readers to,
 `docs/plates.md` and `docs/credits.md` (see "The front README and its two pages"):
-the three files pass `scripts/readme/check.mjs` as they are;
+the three files pass `scripts/readme/check.mjs` as they are,
+and the script says what it counted when it is started from the command line,
+also by a path that has a link in it,
+where a check that did nothing would end without a word and without a fault;
 the check is tried on the README with one fault each (a tag and an attribute that are not in its list,
 an HTML comment,
 a picture that is no file of the repository,

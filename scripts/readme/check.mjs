@@ -20,7 +20,7 @@
 //
 // It reads files of the repository and nothing else: no request is made. `npm run test:data` runs it
 // (test/readme.test.mjs), on the files as they are and on copies with one fault each.
-import { existsSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, readFileSync, realpathSync, statSync } from 'node:fs'
 import { dirname, join, normalize } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -204,7 +204,16 @@ export function check(root, files = FILES, tree = treeAt(root)) {
   return { faults, counted }
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === normalize(process.argv[1])) {
+/** Whether the script was started as a command: also by a path that has a link in it, which Node resolves for the script and not for the argument. */
+function startedAsCommand() {
+  try {
+    return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))
+  } catch {
+    return false
+  }
+}
+
+if (process.argv[1] && startedAsCommand()) {
   const named = process.argv.slice(2)
   const root = named.length ? process.cwd() : join(dirname(fileURLToPath(import.meta.url)), '..', '..')
   const { faults, counted } = check(root, named.length ? named : FILES)
