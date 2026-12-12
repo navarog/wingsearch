@@ -11659,7 +11659,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
   It asks for one year that was read, not a span and not "c."; twelve plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
-  One of the eleven is a file of Wikimedia Commons,
+  One of the twelve is a file of Wikimedia Commons,
   the Bananaquit's (card 606):
   its year is quoted from the date field of the file's page,
   which names its author without his years and states the public domain by a box of Project Gutenberg,
