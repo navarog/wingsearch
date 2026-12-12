@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""sections_scrub.py [--check]: the working notes of the specs without rows of Wikipedia's words.
+"""sections_scrub.py: the working notes of the specs without rows of Wikipedia's words. It checks, unless told to write.
 
 A spec holds, beside the statements of its page, notes for the people who keep it: why the page is laid out so (why),
 what was weighed and not shown (candidates), what the writer was unsure of (doubts), why a sentence that speaks of a
@@ -8,8 +8,13 @@ hold a sentence of Wikipedia's (ruled 5 Dec 2026), so every row of five words or
 pinned article has too is cut in these notes to its first three words and a mark, as in a reader's note
 (tools/sections_readings.py: cut_short). The statements of the page are not touched: they are measured by the generator.
 
-    python3 -I tools/sections_scrub.py [name…]          writes the specs again where a note changes (all, or the birds named)
-    python3 -I tools/sections_scrub.py --check [name…]  says what would change, and exits 1 when something would
+    python3 -I -B tools/sections_scrub.py ["<Scientific name>" …]           says what would change (all specs, or the birds named),
+                                                                         and ends with 1 when something would; writes nothing
+    python3 -I -B tools/sections_scrub.py --write ["<Scientific name>" …]   writes the specs again where a note changes
+    python3 -I -B tools/sections_scrub.py --help                            this text
+
+`--check` may be written and is the same as no flag. Any other word that begins with a dash, and a name that no spec of
+the build has, is refused with this text and 2: nothing is read as a bird's name that is none.
 """
 import json
 import os
@@ -60,5 +65,23 @@ def main(check, only=()):
     return 1 if check and changed else 0
 
 
+def run(args):
+    """The command line: (the exit code, what to say on the way out)."""
+    if '--help' in args or '-h' in args:
+        print(__doc__.strip())
+        return 0
+    flags = [a for a in args if a.startswith('-')]
+    names = [a for a in args if not a.startswith('-')]
+    unknown = [a for a in flags if a not in ('--check', '--write')]
+    if unknown or ('--check' in flags and '--write' in flags):
+        sys.stderr.write('%s\n\n%s\n' % ('no such flag: ' + ', '.join(unknown) if unknown else '--check and --write: one of the two', __doc__.strip()))
+        return 2
+    no_spec = [n for n in names if not os.path.isfile(os.path.join(sections.SPECS, n + '.json'))]
+    if no_spec:
+        sys.stderr.write('no spec in the build of that name: %s (a bird is named as its spec is: "Genus species")\n\n%s\n' % (', '.join(no_spec), __doc__.strip()))
+        return 2
+    return main('--write' not in flags, names)
+
+
 if __name__ == '__main__':
-    raise SystemExit(main('--check' in sys.argv, [a for a in sys.argv[1:] if a != '--check']))
+    raise SystemExit(run(sys.argv[1:]))

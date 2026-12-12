@@ -1,8 +1,8 @@
 # Recorded sightings: what a map rests on, and what it may say
 
-The part "The bird" of a bird's page rests on four kinds of source: old books, Wikipedia, Wikidata and the
-game card (`scripts/bird-side/RULES-SECTIONS.md`, section 2). The map of recorded sightings rests on a
-**fifth: counts of records that GBIF gives out as a download.** These are its rules. Where a rule is held
+The part "The bird" of a bird's page rests on five kinds of source: old books, Wikipedia, Wikidata, the
+game card and a row of an open data set (`scripts/bird-side/RULES-SECTIONS.md`, section 2). The map of
+recorded sightings rests on a **sixth: counts of records that GBIF gives out as a download.** These are its rules. Where a rule is held
 by code the line says by which: **I** the way in refuses the run (`sightings_take_in.py`), **C** the check
 is red (`sightings_check.py`, which `npm run test:data` runs), **T** a test of the tool or of the site.
 

@@ -4497,6 +4497,21 @@
     "The beak filter uses the regular card.": {
       "Translated": null
     },
+    "May we count your visit?": {
+      "Translated": "\u00bfPodemos contar tu visita?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Si aceptas, Google Analytics cuenta las visitas y qu\u00e9 funciones se usan. Tus ajustes de idioma y expansiones se guardan en cookies en este dispositivo en cualquier caso."
+    },
+    "Accept": {
+      "Translated": "Aceptar"
+    },
+    "Decline": {
+      "Translated": "Rechazar"
+    },
+    "Cookie settings": {
+      "Translated": "Configuraci\u00f3n de cookies"
+    },
     "No card matches": {
       "Translated": null
     },
@@ -4873,6 +4888,12 @@
       "Translated": null
     },
     "Guesses per win": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
+      "Translated": null
+    },
+    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
       "Translated": null
     },
     "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
@@ -6189,6 +6210,9 @@
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     },
+    "May Google Analytics count your visit?": {
+      "Translated": "\u00bfPuede Google Analytics contar tu visita?"
+    },
     "Visits are counted with GoatCounter, no cookies.": {
       "Translated": "Las visitas se cuentan con GoatCounter, sin cookies."
     },
@@ -6222,7 +6246,37 @@
     "The plate shows the female.": {
       "Translated": null
     },
-    "Your results and streak are kept in this browser.": {
+    "Not written yet: no free source was found for this part.": {
+      "Translated": null
+    },
+    "AnAge": {
+      "Translated": null
+    },
+    "AnAge cites the references for this entry by number. This site has not read them.": {
+      "Translated": null
+    },
+    "AnAge\u2019s entry": {
+      "Translated": null
+    },
+    "See AnAge": {
+      "Translated": null
+    },
+    "clutch": {
+      "Translated": null
+    },
+    "clutches": {
+      "Translated": null
+    },
+    "day": {
+      "Translated": null
+    },
+    "year": {
+      "Translated": null
+    },
+    "records filed under T. guttata, Australia only": {
+      "Translated": null
+    },
+    "Propose this part": {
       "Translated": null
     }
   },

@@ -54,7 +54,7 @@ The page of some birds ends with a part about the bird itself, "The bird": what 
 
 ### Proposing or correcting a bird's page
 
-Anyone can propose the part for a bird that has none, with the ["Propose a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page.yml), or say what is wrong or missing in one that is there, with the ["Correct or add to a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page-correction.yml). A bird's page on Wingsearch links to the form that fits it, with the bird filled in. Either form opens an issue, so it needs a GitHub account, and everything in it is public.
+Anyone can propose the part for a bird that has none, with the ["Propose a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page.yml), or say what is wrong or missing in one that is there, with the ["Correct or add to a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page-correction.yml). A bird's page on Wingsearch links to the form that fits it, with the bird filled in; a page that has the part and says of one of its ten parts that it is not written yet links to the correcting form there as well. Either form opens an issue, so it needs a GitHub account, and everything in it is public.
 
 The proposing form asks for:
 

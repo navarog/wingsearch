@@ -1033,6 +1033,19 @@
    "rests_on": [
     "wp:Behaviour_and_ecology/p1/s1"
    ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Balearic Islands, Spain (main part), Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal (main part), San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Southern and South-western Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "73da2979f18f7afb2b42a6a74ddd4d52088e4183daacccb8387138b6d43e9aa2",
+   "note": "The 1895 Blanford book gives \"Southern and South-western Europe\" as part of the bird's range, which says the bird is found there and carries \"Lives\". The words name the area Southern Europe, so filling it whole follows the page's rule and T4. Spain and Portugal drawn as their main parts follows T6.",
+   "rests_on": [
+    "range1"
+   ]
   }
  ]
 }

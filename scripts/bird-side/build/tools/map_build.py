@@ -467,6 +467,10 @@ def norm_x(x):
     return (x + PERIOD / 2) % PERIOD - PERIOD / 2
 
 
+LAND_FRAME_SHARE = 0.05     # a part of a country that is at most this share of the country's land, and
+LAND_FRAME_SPAN = 300.0     # stands at most so far off that the two together are no wider or higher than this (30 degrees)
+
+
 def union(boxes):
     """The smallest box that holds them all. X is periodic: of the ways to lay the boxes out, the one with
     the smallest width. A box is (x0, y0, x1, y1) with x0 in [-1800, 1800); x1 may pass 1800."""
@@ -513,6 +517,45 @@ def touches(a, b, slack=10.0):
         if a[0] - slack <= b[2] + k * PERIOD and b[0] + k * PERIOD <= a[2] + slack:
             return True
     return False
+
+
+def crosses(box, ring, scale=10.0):
+    """Does a ring of the base pass through a frame's box [x, y, width, height]? The ring is in tenths of a unit, as
+    the base is written; X is periodic. A ring passes through where one of its steps has a point in the box."""
+    x0, y0, x1, y1 = box[0] * scale, box[1] * scale, (box[0] + box[2]) * scale, (box[1] + box[3]) * scale
+    n = len(ring)
+    for k in (-1, 0, 1):
+        s = k * PERIOD * scale
+        for i in range(n):
+            (ax, ay), (bx, by) = ring[i], ring[(i + 1) % n]
+            ax, bx = ax + s, bx + s
+            if max(ax, bx) < x0 or min(ax, bx) > x1 or max(ay, by) < y0 or min(ay, by) > y1:
+                continue
+            t0, t1, dx, dy = 0.0, 1.0, bx - ax, by - ay
+            for p, q in ((-dx, ax - x0), (dx, x1 - ax), (-dy, ay - y0), (dy, y1 - ay)):     # the step cut to the box
+                if p == 0:
+                    if q < 0:
+                        t0, t1 = 1.0, 0.0
+                elif p < 0:
+                    t0 = max(t0, q / p)
+                else:
+                    t1 = min(t1, q / p)
+            if t0 <= t1:
+                return True
+    return False
+
+
+def other_land(box, own, land_rings, scale=10.0, slack=1.0):
+    """The ids of the land paths of which a ring passes through a frame's box and is not one of the part's own
+    polygons. `own` are the boxes of the part's polygons, the smallest too; a ring is one of them when its box is
+    the polygon's, give or take a tenth of a degree (the same island, written once for the country and once for
+    the part) and whole turns of the periodic axis."""
+    def is_own(ring):
+        xs, ys = [p[0] for p in ring], [p[1] for p in ring]
+        b = (min(xs) / scale, min(ys) / scale, max(xs) / scale, max(ys) / scale)
+        return any(abs(b[1] - o[1]) <= slack and abs(b[3] - o[3]) <= slack and
+                   any(abs(b[0] + k * PERIOD - o[0]) <= slack and abs(b[2] + k * PERIOD - o[2]) <= slack for k in (-1, 0, 1)) for o in own)
+    return sorted(lid for lid, rings in land_rings.items() if any(crosses(box, ring, scale) and not is_own(ring) for ring in rings))
 
 
 def frame_box(ext):
@@ -822,15 +865,23 @@ def build():
     # members of the groups: a country whose subunits all lie in one continent (sub-region) is a member as a
     # whole; otherwise each subunit is a member by itself. A part that borders.json joined to the country goes
     # where the country goes: the country stays filed as it was.
+    # A sub-region lies in one continent. Where the source files every part of a country under one sub-region
+    # and the continents divide them (Spain and Portugal under "Southern Europe", with the Canary Islands and
+    # Madeira in Africa and the Azores in no continent), the country is a member of the sub-region by its parts
+    # in the country's own continent, each by itself, and the far parts are members of no sub-region: a fill of
+    # "Southern Europe" does not colour islands off Africa (the fourth build of the tools, 8 Dec 2026).
     def group_members(field):
         groups = collections.defaultdict(list)
         for code in sorted(countries):
             sus = subunits.get(code, [])
             values = {su[field] for su in sus if not su['joined']} or {countries[code][field]}
-            if len(values) == 1:
+            divided = field == 'subregion' and len(values) == 1 and len({su['continent'] for su in sus if not su['joined']}) > 1
+            if len(values) == 1 and not divided:
                 groups[values.pop()].append(('country', code))
             else:
                 for su in sus:
+                    if divided and su['continent'] != countries[code]['continent']:
+                        continue
                     groups[su[field]].append(('subunit', su['code'], code))
         groups.pop(None, None)          # a part that borders.json files under no sub-region
         return groups
@@ -996,6 +1047,30 @@ def build():
             u = union([areas[c]['extent'], areas[rid]['extent'], st['extent']])
             frames[fid] = {'name': '%s and %s' % (areas[c]['name'], areas[rid]['name']), 'box': frame_box(u), 'of': [c, rid], 'cut_for': ext1(u)}
             moved += 1
+    # ---- and one per small part of a country that stands apart from the country's own extent (a group of islands), with
+    # that country: a map that fills nothing but such a part is drawn in this frame, so that a reader can place the
+    # islands (map_rule.pick_frame, rule 0). Small: at most LAND_FRAME_SHARE of the country's land. Near: the two together
+    # are at most LAND_FRAME_SPAN wide and high (30 degrees). Alone in the sea: the frame cut for the part itself shows no
+    # other land (where it does, as Corsica's shows the coasts of France and Italy, a reader can place the part there, and
+    # that frame is kept). No other list is given such a frame (`for_a_part_alone`).
+    with_their_land = 0
+    for sid in sorted(areas):
+        a = areas[sid]
+        lands = [p for p in a['parents'] if areas[p]['level'] == 'country'] if a['level'] == 'subunit' else []
+        if not lands or not a['extent'] or not areas[lands[0]]['extent']:
+            continue
+        e, ce = a['extent'], areas[lands[0]]['extent']
+        if not (e[2] < ce[0] or ce[2] < e[0] or e[3] < ce[1] or ce[3] < e[1]):
+            continue                    # it lies in or at the country's own extent: the country's frame shows it
+        u = union([ce, e])
+        if a['km2'] > LAND_FRAME_SHARE * areas[lands[0]]['km2'] or max(u[2] - u[0], u[3] - u[1]) > LAND_FRAME_SPAN:
+            continue
+        own = [p['box'] for sus in subunits.values() for su in sus if su['id'] == sid for p in su['parts']]
+        if sid not in frames or not own or other_land(frames[sid]['box'], own, land_rings):
+            continue                    # its own frame shows other land
+        frames['land-' + sid] = {'name': '%s and %s' % (areas[lands[0]]['name'], a['name']), 'box': frame_box(u), 'of': [lands[0], sid],
+                                 'cut_for': ext1(u), 'for_a_part_alone': sid}
+        with_their_land += 1
     for fid, fr in frames.items():
         fr['lonlat'] = lonlat_of_box(fr['box'])
         fr['width_to_height'] = round(fr['box'][2] / fr['box'][3], 3)
@@ -1039,7 +1114,9 @@ def build():
         f.write('\n')
     fmeta = {
         'what': 'The fixed list of frames. A frame is a box in the units of base.svg: [x, y, width, height].',
-        'rule': 'A map takes the frame of this list that was cut for exactly the union of the extents of the filled areas '
+        'rule': 'Where everything filled lies in one small part of a country that stands apart from it (for_a_part_alone), a map '
+                'takes the frame cut for that part with its country; such a frame is given to no other map. Else a map takes the '
+                'frame of this list that was cut for exactly the union of the extents of the filled areas '
                 '(cut_for), if there is one; else the smallest frame that holds that union and whose own extent (cut_for) holds '
                 'the middle of it; of frames of one size the one whose middle is nearest the middle of the union; then the '
                 'lesser id. A frame is picked from the extent alone; its name is printed only when the areas it was cut for '
@@ -1048,7 +1125,10 @@ def build():
         'made': 'One frame per area, and one per two neighbours (countries, or the parts of a country that lies in two continents, '
                 'that share a border): the extent, 6% more on every side, at least 14 degrees of longitude wide, and grown to a '
                 'width to height between 1 and 2. Also one per two sub-regions and per two continents whose extents meet, unless it would be wider than half the way round. '
-                'Also one per area that borders.json made of the land of a state, with the group of states that state was in. Three frames '
+                'Also one per area that borders.json made of the land of a state, with the group of states that state was in. '
+                'Also one per part of a country that stands apart from the country\'s own extent, is at most 5% of its land, with it '
+                'is at most 30 degrees wide and high, and shows no other land in the frame cut for it alone (a group of islands '
+                'alone in the sea): that part with its country. Three frames '
                 'of the world are fixed. No frame is cut for the two areas "Seven seas (open ocean)" nor for an area that goes '
                 'all the way round (Antarctica). cut_for is the extent a frame was cut for.',
         'frames': frames,
@@ -1072,6 +1152,7 @@ def build():
         'areas': dict(levels), 'frames': len(frames), 'frames_of_two_neighbours': pairs,
         'frames_of_two_sub_regions_or_continents_that_meet': wide,
         'frames_of_an_area_of_borders_json_and_the_group_its_state_was_in': moved,
+        'frames_of_a_small_part_of_a_country_with_that_country': with_their_land,
         'frames_that_cross_the_cut': sorted(k for k, f in frames.items() if f['crosses_the_cut']),
         'bytes': {n: dict(zip(('raw', 'gzip'), size(n))) for n in ('base.svg', 'areas.json', 'frames.json')},
         'states_left_out': left_out, 'stitched': notes,

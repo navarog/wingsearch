@@ -238,8 +238,9 @@ test('the frame’s words are the first lines of the sightings’ approved list,
 // bird's in one region alone ("records filed under T. guttata, Australia only"). It is a bird's name and a
 // region's: this test makes the line of every row of the table of names that has a region (the first letter
 // of the name, its other words, and the region's short word as sightings_region.py has it) and holds the
-// list's lines of that shape to being exactly those. No language file has such a line as a row yet, and a
-// map shows it as it is written, in every language.
+// list's lines of that shape to being exactly those. Such a line may be a row of a language file (the script
+// that adds the rows makes one of every line of the list); no language has translated it, and a map shows it
+// as it is written, in every language.
 const FILED_UNDER = /^records filed under [A-Z]\. [a-z-]+(?: [a-z-]+)*, [A-Z][A-Za-z ]* only$/
 test('the fixed words of the sightings are rows of every language file, and the script that adds them reads their list', () => {
   const lines = read(`${HERE}/labels-approved.txt`).split('\n').filter(line => line)

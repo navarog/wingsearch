@@ -275,8 +275,12 @@ for (const bird of BOTH) {
     const range = order.indexOf('range')
     expect(range, 'the Range section is one of the part’s sections').toBeGreaterThan(0)
     expect(Object.keys(after)).toEqual(order)
-    const change = (name: string) => after[name].map((n, k) => Math.round(n - above[name][k])).join(' ')
-    const taller = Math.round(after['range'][3] - above['range'][3])
+    // The measures are tenths of a pixel. A change that ends on a half rounds up for one box and down for the next,
+    // so a change that is the Range's own, to a quarter of a pixel, is said in the Range's whole number.
+    const grew = after['range'][3] - above['range'][3]
+    const taller = Math.round(grew)
+    const whole = (n: number) => Math.abs(n - grew) < 0.25 ? taller : Math.round(n)
+    const change = (name: string) => after[name].map((n, k) => whole(n - above[name][k])).join(' ')
     // Above it only what holds the section changed, the grid of the part's sections, and only in its height.
     expect(order.slice(0, range).filter(name => change(name) !== '0 0 0 0').map(name => `${name}: ${change(name)}`)).toEqual(taller ? [`div.sx-grid: 0 0 0 ${taller}`] : [])
     expect(change('range')).toBe(`0 0 0 ${taller}`)

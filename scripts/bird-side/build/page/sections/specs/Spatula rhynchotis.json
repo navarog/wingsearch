@@ -120,6 +120,7 @@
   {
    "part": "habitat",
    "title": "Its waters and its food",
+   "with": ["food"],
    "tiles": [
     {
      "line": {

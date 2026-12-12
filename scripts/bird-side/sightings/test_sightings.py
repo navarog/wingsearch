@@ -485,6 +485,34 @@ class TheFrame(unittest.TestCase):
         self.assertGreater(len(apart), 150, 'the boxes asked for are of many kinds')
         self.assertEqual(sightings_words.frame_edges(dict(LAND.frames['NZL'], id='NZL')), map_rule.frame_edges(LAND.frames['NZL']))
 
+    def test_a_frame_for_a_part_alone_is_given_to_a_box_in_that_part_and_to_no_other(self):
+        # The filled maps' rule can have frames for one small part of a country alone (a group of islands that stands
+        # apart from it in the sea), each cut for the part together with its country. Whether the list of this
+        # repository has such a frame depends on the build that was taken in, so the step is tried on a list made up
+        # here: the frames of the repository, and one more for a part whose box is made up.
+        frames = {fid: dict(f) for fid, f in LAND.frames.items() if not f.get('for_a_part_alone')}
+        world = frames['world-antarctica']['box']
+        part = [world[0] + 40.0, world[1] + world[3] / 2.0, world[0] + 46.0, world[1] + world[3] / 2.0 + 5.0]
+        with_its_land = [part[0] - 60.0, part[1] - 30.0, 120.0, 70.0]
+        frames['land-made-up'] = {'box': with_its_land, 'of': ['a land', 'a part'], 'cut_for': [part[0] - 50.0, part[1] - 20.0, part[2], part[3]],
+                                  'for_a_part_alone': 'a part', 'the_part_alone': part}
+        inside = (part[0] + 1.0, part[1] + 1.0, part[2] - 1.0, part[3] - 1.0)
+        self.assertEqual(sightings_rule.frame_for(inside, frames)['id'], 'land-made-up')
+        self.assertEqual(sightings_rule.frame_for((part[0] - 0.5, part[1] - 0.5, part[2] + 0.5, part[3] + 0.5), frames)['id'], 'land-made-up')
+        # a box that reaches out of the part is given another frame, though the frame of the part holds it and is about it
+        beyond = (part[0] - 30.0, part[1] - 10.0, part[2] - 1.0, part[3] - 1.0)
+        without = {fid: f for fid, f in frames.items() if fid != 'land-made-up'}
+        self.assertNotEqual(sightings_rule.frame_for(beyond, frames)['id'], 'land-made-up')
+        self.assertEqual(sightings_rule.frame_for(beyond, frames)['id'], sightings_rule.frame_for(beyond, without)['id'])
+        # not even the very box the frame was cut for
+        cut_for = tuple(frames['land-made-up']['cut_for'])
+        self.assertEqual(sightings_rule.frame_for(cut_for, frames)['id'], sightings_rule.frame_for(cut_for, without)['id'])
+        # and a list without such a frame is read as it was
+        self.assertEqual(sightings_rule.frame_for(inside, without)['id'], sightings_rule.frame_for(inside, {fid: dict(f) for fid, f in without.items()})['id'])
+        # the land's own reading gives each such frame of the repository the box of its part
+        for fid, frame in LAND.frames.items():
+            self.assertEqual(frame.get('the_part_alone'), list(LAND.areas[frame['for_a_part_alone']]['extent']) if frame.get('for_a_part_alone') else None, fid)
+
     def test_the_frame_holds_every_drawn_hexagon_and_the_width_fits_the_frame(self):
         got, plans = plans_of_five()
         seen = 0
