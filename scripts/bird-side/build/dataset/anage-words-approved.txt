@@ -1,0 +1,33 @@
+ © {holder}.
+(about {figure} kg)
+({figure} {unit})
+AnAge
+AnAge cites the references for this entry by number. This site has not read them.
+AnAge lists a clutch of {figure} {unit}.
+AnAge lists an adult weight of {figure} g{also}.
+AnAge lists an incubation of {figure} {unit}.
+AnAge lists maturity at {figure} {unit}{also} for females and at {figure2} {unit2}{also2} for males.
+AnAge lists maturity at {figure} {unit}{also} for females.
+AnAge lists maturity at {figure} {unit}{also} for males.
+AnAge lists maturity at {figure} {unit}{also}, for females and for males.
+AnAge lists the longest life on record as at least {figure} {unit}, in captivity.
+AnAge lists the longest life on record as at least {figure} {unit}, in the wild.
+AnAge lists the longest life on record as at least {figure} {unit}.
+AnAge lists the longest life on record as {figure} {unit}, in captivity.
+AnAge lists the longest life on record as {figure} {unit}, in the wild.
+AnAge lists the longest life on record as {figure} {unit}.
+AnAge lists {figure} {unit} a year.
+AnAge, Build {build} ({day}), a database of the {body} ({body_short}). Data under {licence}. The figures are AnAge’s own numbers; a figure in brackets is the same number in a second unit, worked out by this site.
+AnAge, Build {build}, entry {key} ({name}): {cells}.
+AnAge, Build {build}, released on {day}. AnAge’s data is under {licence}.
+AnAge’s entry
+See AnAge
+The licence
+clutch
+clutches
+day
+days
+egg
+eggs
+year
+years

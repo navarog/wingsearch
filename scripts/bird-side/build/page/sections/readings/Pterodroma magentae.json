@@ -661,6 +661,36 @@
     "wp:lead/p1/s2",
     "wp:lead/p1/s1"
    ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "which",
+   "kind": "say",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "The map’s area “Chatham Islands” is filled whole, though the sentence names Chatham Island alone. New Zealand, named in the same sentence, is not filled as a whole: the sentence says where in New Zealand the bird is found.",
+   "key_sha256": "694c8d86e7fcb6b4dc6bd1a92b115f264b4eabc0b90ea02083cf9dd6479a7919",
+   "note": "The sentence says \"Found exclusively on […]\", and the legend maps \"Chatham Island\" to the area Chatham Islands, filled whole. That fits T11 (a land is filled whole for a named part), and T5/T12 keep the rest of New Zealand unfilled because the sentence names a part.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s. Of New Zealand it fills the Chatham Islands alone, and those whole, though the lines below put the bird on Chatham Island only, and today in the Tuku Valley in its south-west. South America, named below for a spot out at sea, is not filled.",
+   "key_sha256": "bacaf4632dc820c0bb8fb8166677820fe968ff7c1dcb42e93466de93a754bbbc",
+   "note": "The map lists only \"Lives: Chatham Islands\", drawn from the one sentence \"Found exclusively on […]\". The lines say \"Chatham Island … and nowhere else\" and \"now confined to […]\". South America is named only as \"midway between New […]\" for the first specimen and is not filled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wd:P183",
+    "wp:Conservation/p1/s1",
+    "wp:History/p2/s1"
+   ]
   }
  ]
 }

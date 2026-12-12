@@ -881,6 +881,33 @@
     "wp:Feeding/p1/s3",
     "wp:Feeding/p1/s3"
    ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "carry5-3",
+   "verdict": "true",
+   "line": "One of its calls has a burr in it, and another is rough. The bird can be heard calling the whole year through.",
+   "key_sha256": "c4de9b59e31968608817569245686ed2c6571dc7adcaa99e68d691b6f4e457ff",
+   "note": "The grounds give 'a burry kabrick […]'. Whether 'year-round' covers both calls or only the second, the bird is heard calling all year, so the line holds.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "carry5-3",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "0fac36e5418b7adb2dc1f00eebe54e5ab9546bd286aca2cdef1b9e6431ade954",
+   "note": "The title 'Its voice' stands over lines about its calls ('separated ... by its calls', 'kabrick', 'prrt or wheer'). It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s1"
+   ]
   }
  ]
 }
