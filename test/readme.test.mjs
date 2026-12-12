@@ -192,6 +192,7 @@ test('the check names a fault of each kind it says it finds', () => {
   named(faultsWith(text => after(text, `Words \` that begin code\nwhich ends \` here ${REMOTE} \` and more.`)), /a backtick that opens code which does not end on its line/)
   each(faultsWith(text => after(text, `Words \\\` ${REMOTE} \\\` more.`)), [/a backtick after a backslash/, /a backtick after a backslash/, seen])
   named(faultsWith(text => after(text, `Words <b title="\`">bold</b> ${REMOTE} <b title="\`">bold</b>.`)).slice(0, 2), /a backtick inside a tag \(<b title="`">\)/, 2)
+  each(faultsWith(text => after(text, `Write to <1\`a@example.org> ${REMOTE} or <2\`b@example.org>.`)), [/a backtick inside a tag \(<1`a@example\.org>\)/, /a backtick inside a tag \(<2`b@example\.org>\)/, seen])
   named(faultsWith(text => after(text, `~~~\n${REMOTE}\n~~~`)), /a block of code that is opened by "~~~"/)
   named(faultsWith(text => after(text, `\`\`\`\`\n\`\`\`\n${REMOTE}\n\`\`\`\``)), /a block of code that is opened by "````"/)
   named(faultsWith(text => after(text, `    \`\`\`\n${REMOTE}\n    \`\`\``)), /a block of code that is opened by "```": write three backticks at the line's start/)

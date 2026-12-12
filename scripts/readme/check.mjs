@@ -98,7 +98,8 @@ function fencesOf(text, odd = () => {}) {
 const TAG = /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)((?:\s[^<>]*)?)\/?>/g
 const POINTED = /<([a-zA-Z][a-zA-Z0-9+.-]{1,31}:[^\s<>]*)>/g
 const TAG_HERE = new RegExp(TAG.source, 'y')
-const POINTED_HERE = new RegExp(POINTED.source, 'y')
+/** Anything between `<` and `>` without a space in it: a tag without attributes, or an address, a letter's too, which Markdown makes a link of. */
+const POINTED_HERE = /<[^\s<>]+>/y
 /** The tag, or the address between `<` and `>`, that begins at a place of a line. */
 function tagAt(line, at) {
   TAG_HERE.lastIndex = POINTED_HERE.lastIndex = at
