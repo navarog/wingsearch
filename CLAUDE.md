@@ -8971,13 +8971,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   sixteen names of a guess,
   the two ends,
   the two paths,
-  the 64 names of controls,
+  the 65 names of controls,
   the 7 names of screens,
-  the 8 names of what a page meets and a name for every member of the 30 families),
+  the 8 names of what a page meets and a name for every member of the 32 families),
   and holds the service to it whatever it is handed.
-  **No name holds anything typed, a value a slider or a field was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
+  **No name holds anything typed, a number a field or a step was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
   **Nor an error's text, an address, a file's name, the browser's own languages, or anything that is kept in the browser.**
-  A digit stands in a name in two places: as the number of a guess, and as the number of a card whose page is drawn or that is picked as a bonus filter.
+  A digit stands in a name in three places:
+  as the number of a guess,
+  as the number of a card whose page is drawn or that is picked as a bonus filter,
+  and in the fixed label of a pill under the fields of a typed range (`filter-wingspan-41-50`),
+  which names the pill's own range and never a number that was typed.
   With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
   Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
   The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
@@ -9026,9 +9030,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 64 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 65 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
-  **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no value a slider or a field was set to, no bird and no day.
+  **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no number a field or a step was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
   The service keeps the names it has sent in memory, and nothing is stored.
   A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
@@ -9049,8 +9053,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The two directives know nothing of each other: Google Analytics hears what it heard, with the same names and labels, for a visitor who accepted, and this count is for every visitor.
   What a use is follows the kind of control:
   something typed for a text field (the browser's `input` event),
-  a handle moved to another value for a slider (`userChange`),
-  an option that the visitor picks for the Expansions list and for the list of the bonus field (Material says which change is the visitor's),
+  an option that the visitor picks for the list of the bonus field (Material says which change is the visitor's),
   and a click for everything else,
   which is also what a browser makes of Enter and Space on a button,
   a link and a fold's line,
@@ -9080,9 +9083,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   on a binding or a value put together in the place of a written name,
   on a name of the list that nothing hands over,
   and on a row of the table below that is not the list's.
-  **A row of buttons has one name, and a family beside it.**
-  The eight foods are `filter-food`, which counts every use of the row, and the button that was pressed says which food with a name of the family (`filter-food-fish`).
-  The four sliders have a name each and no family: where a handle was moved to is a value, and is never told.
+  **A group of tiles has one name, and a family beside it.**
+  The eight foods are `filter-food`, which counts every use of the group, and the tile that was pressed says which food with a name of the family (`filter-food-fish`).
+  The third tile of the beaks, for a beak that points neither way, is a member of the beak's family that the query has no key for (`filter-beak-neither`).
+  **The steps of the eggs and of the food cost have a name each and no family**: which number was pressed is a value, and is never told.
+  They are the names the two sliders had.
+  **A typed range of points or of wingspan has its name and a family of the pills under its fields.**
+  The range's component tells the count itself (`FilterRangeComponent`): a field that is typed into says the range's name and nothing of what was typed,
+  a pill says the name and after it which pill it was, by the pill's fixed label (`filter-points-3-4`, `filter-wingspan-up-to-30`),
+  and the button for the flightless birds is a member of the wingspan's family (`filter-wingspan-flightless`).
+  The cross that empties the fields and the button that swaps two numbers say nothing.
+  **A chip of what is set says one name, `filter-chip`, whichever filter it takes off.**
   **A link that leaves the site is counted by its kind**:
   `link-species` for the bird on another site,
   `link-source` for where a ruling,
@@ -9105,7 +9116,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **Not counted**,
   each because of what it is:
   the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
-  the button that clears the bonus cards field and the buttons that put a row back,
+  the button that clears the bonus cards field,
+  the cross that empties the two fields of a typed range and the button that swaps its two numbers,
   and the cross of a chosen bonus card's chip,
   which undo a control that is counted (the button that clears the search field has a name of its own, `search-cleared`);
   Escape,
@@ -9114,8 +9126,6 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   Enter in the search field,
   and what is typed into the bonus field,
   which only narrows the list a card is picked from;
-  the Expansions list as it is opened,
-  since the pick is what is counted of it;
   of the language picker its cross,
   and what is typed into its field while it finds no language;
   a chip of a search read as a sentence;
@@ -9195,8 +9205,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   And `filters-opened` is sent less from a wide window, where the filters stand open when the page opens and a press that shows them follows one that hid them.
   **The list of fixed names is to stay short.**
   `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under seventy and write the names of screens and of what a page meets out.
-  **The list has 64 names.**
+  **The list has 65 names.**
   The limit was sixty while the list had 59, and was raised to seventy, on purpose and in both tests, when the band's two links and the three buttons of the filters' frame got their names.
+  The sixty-fifth is the chip of what is set.
   The next time the list meets the limit, the limit is raised on purpose again, in both, or a name is given up.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
@@ -9227,7 +9238,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the list hears that a card was picked and the option says which card it was,
   so the test the list names for them picks a card and holds the field's name and the card's number after it.
 - **A family says which one of the site's own things it was.**
-  A family is a fixed name and the values the site's data has for it, 30 families in [src/app/count-families.ts](src/app/count-families.ts) (the last table below).
+  A family is a fixed name and the values the site's data has for it, 32 families in [src/app/count-families.ts](src/app/count-families.ts) (the last table below).
   A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
   **A member comes from a list of the site and never from the visitor**:
   the keys the search form's own query has,
@@ -9257,7 +9268,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   on one beside a control that has no family,
   on a written value the data does not have,
   and on a list written in code that is not the data's.
-  **What a member of a row of buttons says is which button was pressed, not what the row then filters by.**
+  **What a member of a group of tiles says is which tile was pressed, not what the group then filters by.**
   A food has three states and a press goes to the next: the first press on a food after a page has loaded is counted, which from the form as a first visit shows it is "must have".
   Whether a food is excluded, and whether a set, a pack or a kind of card was switched on or off, is not told.
   **A typed search is told by what it came to**, a family of `search-typed`: cards the text found (`text`), the closest names in their place (`names`), a reading as a sentence (`sentence`), or nothing.
@@ -9266,7 +9277,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   Of the text it reads whether there is any; of a search that an address or Back brings nothing is told at all, no name of the family and not the member `nothing`.
   **The one thing that plays a tab's part is the frame of a bird's two maps**, and its family is the view that was turned to (`seen`, `range`).
   **No family**:
-  the sliders,
+  the steps,
   for the reason above;
   a ruling,
   whose id is never told;
@@ -9755,19 +9766,20 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `filters-hidden` | A press on the same button of the row under the search row while the filters are open, where it says "Hide filters" | The row under the search row | `src/app/search/search.component.ts` |
 | `filters-show-cards` | The button "Show {n} cards", which closes the filters and shows the list | The foot of the filters, in a window narrower than 1080px | `src/app/search/search.component.html` |
 | `bonus-filter` | A bonus card picked from the list of the field "Search birds by applicable bonus cards" | The filter panel | `src/app/search/search.component.html` |
-| `filter-power` | A button of the row of power colours | The filter panel | `src/app/search/search.component.html` |
-| `filter-food` | A button of the row of foods | The filter panel | `src/app/search/search.component.html` |
-| `filter-nest` | A button of the row of nest types | The filter panel | `src/app/search/search.component.html` |
-| `filter-beak` | One of the two beak buttons | The filter panel | `src/app/search/search.component.html` |
-| `filter-eggs` | A handle of the eggs slider moved to another value | The filter panel | `src/app/search/search.component.html` |
-| `filter-points` | A handle of the points slider moved to another value | The filter panel | `src/app/search/search.component.html` |
-| `filter-wingspan` | A handle of the wingspan slider moved to another value | The filter panel | `src/app/search/search.component.html` |
-| `filter-food-cost` | A handle of the food cost slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-power` | A tile of the power colours | The filter panel | `src/app/search/search.component.html` |
+| `filter-food` | A tile of the foods | The filter panel | `src/app/search/search.component.html` |
+| `filter-nest` | A tile of the nest types | The filter panel | `src/app/search/search.component.html` |
+| `filter-beak` | One of the three tiles of the way a beak points: left, right or neither way | The filter panel | `src/app/search/search.component.html` |
+| `filter-eggs` | A step of the eggs: a button for a number, pressed | The filter panel | `src/app/search/search.component.html` |
+| `filter-points` | Something typed into a field of the points, or a pill under the fields pressed | The filter panel | `src/app/search/filter-range/filter-range.component.ts` |
+| `filter-wingspan` | Something typed into a field of the wingspan, or a pill under the fields or the button for the flightless birds pressed | The filter panel | `src/app/search/filter-range/filter-range.component.ts` |
+| `filter-food-cost` | A step of the food cost: a button for a number, pressed | The filter panel | `src/app/search/search.component.html` |
 | `filter-rulings` | The switch that shows the rulings among the cards | The filter panel | `src/app/search/search.component.html` |
-| `filter-expansions` | A set switched on or off in the Expansions list | The filter panel | `src/app/search/search.component.html` |
-| `filter-packs` | A button of the row of promo packs | The filter panel | `src/app/search/search.component.html` |
-| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The head of the filter panel | `src/app/stats/stats.component.html` |
-| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The head of the filter panel | `src/app/stats/stats.component.html` |
+| `filter-expansions` | A tile of the expansions, which switches a set on or off | The filter panel | `src/app/search/search.component.html` |
+| `filter-packs` | A tile of the promo packs | The filter panel | `src/app/search/search.component.html` |
+| `filter-card-kinds` | A tile of a kind of card, with its count: birds, hummingbirds or bonus cards | The head of the filter panel | `src/app/search/search.component.html` |
+| `filter-habitats` | A tile of a habitat, with its count: forest, grassland or wetland | The head of the filter panel | `src/app/search/search.component.html` |
+| `filter-chip` | A chip of what is set, which takes its filter off | The row under the search row | `src/app/search/filter-chips/filter-chips.component.html` |
 | `filter-reset` | A Reset button: the one of the row under the search row, or the one at the foot of the filters | The row under the search row, and the filter panel | `src/app/search/search.component.html` |
 | `language-opened` | The button of the language picker, which opens the picker | The filter panel | `src/app/language-picker/language-picker.component.html` |
 | `language-spreadsheet` | The button "All texts in this language as a spreadsheet", which fetches the texts of the language the site is shown in as a file | The foot of the language picker on a page that is not English; and the note on a card's texts that are not printed and the line under the footer's sentence about them, which no language of the site has today | `src/app/language-sheet/language-sheet.component.html` |
@@ -9840,10 +9852,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `filter-power-<colour>` | 5: `brown`, `pink`, `white`, `teal`, `yellow` | The keys of `colors` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-power` |
 | `filter-food-<food>` | 8: `invertebrate`, `seed`, `fruit`, `fish`, `rodent`, `nectar`, `no-food`, `wild-food` | The keys of `food` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-food` |
 | `filter-nest-<nest>` | 6: `bowl`, `cavity`, `ground`, `none`, `platform`, `wild` | The keys of `nest` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-nest` |
-| `filter-beak-<side>` | 2: `left`, `right` | The keys of `beak` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-beak` |
+| `filter-beak-<side>` | 3: `left`, `right`, `neither` | The keys of `beak` in `defaultQuery()` of `src/app/store/view-address.ts`, and `BEAK_NEITHER` in `src/app/count-families.ts` for a beak that points neither way | `filter-beak` |
+| `filter-points-<pill>` | 4: `0-2`, `3-4`, `5-6`, `7-9` | The labels of the pills of the points in `RANGE_PILLS` of `src/app/store/typed-range.ts` | `filter-points` |
+| `filter-wingspan-<pill>` | 8: `up-to-30`, `31-40`, `41-50`, `51-65`, `66-75`, `76-100`, `over-100`, `flightless` | The labels of the pills of the wingspan in `RANGE_PILLS` of `src/app/store/typed-range.ts`, and `FLIGHTLESS_PRESSED` there for the button of the flightless birds | `filter-wingspan` |
 | `filter-expansions-<set>` | 5: `core`, `european`, `oceania`, `asia`, `americas` | The keys of `expansion` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-expansions` |
 | `filter-packs-<pack>` | 6: `promo-asia`, `promo-ca`, `promo-europe`, `promo-nz`, `promo-uk`, `promo-us` | The keys of `promoPack` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-packs` |
-| `filter-card-kinds-<kind>` | 3: `birds`, `hummingbirds`, `bonuses` | The switches of `stats` in `defaultQuery()` of `src/app/store/view-address.ts` that a count chip has | `filter-card-kinds` |
+| `filter-card-kinds-<kind>` | 3: `birds`, `hummingbirds`, `bonuses` | The switches of `stats` in `defaultQuery()` of `src/app/store/view-address.ts` that a tile of the card kinds has | `filter-card-kinds` |
 | `filter-habitats-<habitat>` | 3: `forest`, `grassland`, `wetland` | The keys of `stats.habitat` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-habitats` |
 | `bonus-filter-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `bonus-filter` |
 | `bird-part-jump-<section>` | 10: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names` | The sections the row of names leads to in the files of `src/assets/data/bird-side/` | `bird-part-jump` |
