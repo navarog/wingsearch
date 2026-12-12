@@ -2212,20 +2212,31 @@ test('the Great Potoo\'s plate is held back while its record names the people of
 
 // The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
 // such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
-// other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.
+// other plate is. A plate of such a list whose bird has a record since that is held back is named there as one whose
+// bird got a record later that is held back: the pack has no picture of that bird, whatever the record is held back
+// for, so the sentence does not say that its plate came in.
 const IN_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 const notTakenProblems = (guide, records = everything, lines = held) => {
-    const cameIn = id => id in records && (!(id in lines) || /^The plate is to be looked at again\./.test(lines[id].why))
+    const cameIn = id => id in records && !(id in lines)
+    const heldSince = id => id in records && id in lines
     const lists = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)]
     return lists.flatMap(([, head, list]) => {
-        const later = [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].filter(([, , id]) => cameIn(id)).map(([, bird]) => bird).sort()
-        const said = head.replace(/\s+/g, ' ').match(/\((\w+) of them, ([^()]*?), came into the pack later/)
+        const birds = [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)]
+        const later = birds.filter(([, , id]) => cameIn(id)).map(([, bird]) => bird).sort()
+        const kept = birds.filter(([, , id]) => heldSince(id)).map(([, bird]) => bird).sort()
+        const flat = head.replace(/\s+/g, ' ')
+        const said = flat.match(/\((\w+) of them, ([^()]*?), came into the pack later/)
         const named = said ? [...said[2].matchAll(/the (.+?)'s(?:,| and|$)/g)].map(([, bird]) => bird).sort() : []
-        const start = head.replace(/\s+/g, ' ').trim().slice(0, 50)
+        const saidHeld = flat.match(/the birds? of (\w+) of them, ([^()]*?), got a record later, [^()]*?held back/)
+        const namedHeld = saidHeld ? [...saidHeld[2].matchAll(/the (.+?)(?:,| and|$)/g)].map(([, bird]) => bird).sort() : []
+        const start = flat.trim().slice(0, 50)
         return [
             ...difference(later, named).map(bird => `"${start} …": the ${bird}'s plate is in the list and came into the pack later, and the sentence does not say so`),
             ...difference(named, later).map(bird => `"${start} …": the sentence says that the ${bird}'s plate came into the pack later, and it did not`),
             ...(said && said[1] !== IN_WORDS[later.length] ? [`"${start} …": "${said[1]} of them" came into the pack later, and ${later.length} did`] : []),
+            ...difference(kept, namedHeld).map(bird => `"${start} …": the ${bird}'s plate is in the list and its bird got a record later that is held back, and the sentence does not say so`),
+            ...difference(namedHeld, kept).map(bird => `"${start} …": the sentence says that the ${bird} got a record later that is held back, and it did not`),
+            ...(saidHeld && saidHeld[1] !== IN_WORDS[kept.length] ? [`"${start} …": the birds of "${saidHeld[1]} of them" got a record that is held back, and those of ${kept.length} did`] : []),
         ]
     }).concat(lists.length >= 2 ? [] : [`the guide has ${lists.length} lists of plates that were not taken with their batch, and it had two`])
 }
@@ -2244,12 +2255,34 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
         /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
     assert.match(notTakenProblems(guide.replace('(three of them, the California Scrub-Jay', '(four of them, the California Scrub-Jay')).join('\n'), /"four of them" came into the pack later, and 3 did/)
-    // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
-    // another reason did not.
-    const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
-    assert.deepEqual(notTakenProblems(guide, everything, again), [])
-    const other = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The cut loses the bird. Its ground.' } }
-    assert.match(notTakenProblems(guide, everything, other).join('\n'), /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
+    // A plate whose record is held back did not come into the pack, whatever it is held back for: to be looked at
+    // again, or for another reason. The sentence has to say that its bird got a record that is held back.
+    for (const why of ['The plate is to be looked at again. Its ground.', 'The cut loses the bird. Its ground.']) {
+        const told = notTakenProblems(guide, everything, { ...held, 325: { bird: 'Plains-Wanderer', why } }).join('\n')
+        assert.match(told, /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
+        assert.match(told, /the Plains-Wanderer's plate is in the list and its bird got a record later that is held back, and the sentence does not say so/)
+        assert.match(told, /"three of them" came into the pack later, and 2 did/)
+    }
+    // The Black-Crowned Night-Heron's record (card 37) is of another print than the one its list names, and is held
+    // back to be looked at again: the sentence as it once stood said that the plate came into the pack.
+    assert.ok('37' in everything && '37' in held, 'this part of the test is about a record that is held back: card 37')
+    const cameInWords = guide.replace(/\(the bird of one of them, the Black-Crowned Night-Heron, got a record later, [^()]*\)/,
+        "(one of them, the Black-Crowned Night-Heron's, came into the pack later, by another print of the bird, as its line says)")
+    assert.notEqual(cameInWords, guide)
+    assert.deepEqual(notTakenProblems(cameInWords).map(problem => problem.replace(/^"[^"]*": /, '')), [
+        "the sentence says that the Black-Crowned Night-Heron's plate came into the pack later, and it did not",
+        '"one of them" came into the pack later, and 0 did',
+        "the Black-Crowned Night-Heron's plate is in the list and its bird got a record later that is held back, and the sentence does not say so",
+    ])
+    // And with the plate in the pack the sentence about a record that is held back is the one that is untrue.
+    const { 37: _, ...without } = held
+    assert.deepEqual(notTakenProblems(guide, everything, without).map(problem => problem.replace(/^"[^"]*": /, '')), [
+        "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
+        'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
+        'the birds of "one of them" got a record that is held back, and those of 0 did',
+    ])
+    assert.match(notTakenProblems(guide.replace('(the bird of one of them, the Black-Crowned', '(the bird of two of them, the Black-Crowned')).join('\n'),
+        /the birds of "two of them" got a record that is held back, and those of 1 did/)
 })
 
 // The notes count the plates that are held back for their painted scene, in the sentence after the one that counts
