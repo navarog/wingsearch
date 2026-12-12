@@ -100,11 +100,15 @@
     background: none;
     color: var(--ws-accent);
     font: 600 var(--ws-t-body)/1 var(--ws-f-text);
+    // The field's own words are longer than the field while the row's button to the filters
+    // stands beside it in a window narrower than 360px: they end in an ellipsis there.
+    text-overflow: ellipsis;
 
     &::placeholder {
         color: var(--ws-ink-3);
         font-weight: 400;
         opacity: 1;
+        text-overflow: ellipsis;
     }
 
     &:focus-visible {
@@ -316,6 +320,14 @@
         padding-left: var(--ws-s2);
         padding-right: var(--ws-s2);
     }
+
+    // The row under the search row is one line with the longest count the list has: "Hide
+    // filters", "808 cards" and Reset are 2px wider than the page there with 14px between them, and
+    // a row that takes a second line for the whole list gives it up under a finger when a filter
+    // makes the count shorter.
+    .found {
+        column-gap: var(--ws-s2);
+    }
 }
 
 @media (min-width: 700px) {
@@ -365,6 +377,10 @@
         top: calc(var(--ws-field-h) + var(--ws-s3));
         max-height: calc(100vh - var(--ws-field-h) - var(--ws-s5));
         margin-bottom: 0;
+        // Up and down only: the form is as wide as the sidebar's inside, and a word that begins a
+        // little before its control (the first word under a slider) stands in the sidebar's own
+        // room at its sides, where it is drawn whole.
+        overflow-x: hidden;
         overflow-y: auto;
         overscroll-behavior: contain;
         scrollbar-width: thin;

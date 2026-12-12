@@ -19,6 +19,7 @@ import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
+import { MAT_TOOLTIP_DEFAULT_OPTIONS } from '@angular/material/tooltip'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
 import { CountService } from '../count.service'
@@ -49,7 +50,15 @@ const HABITAT_NAMES = {
   styleUrls: ['./search.component.scss', './filters-frame.scss', './filter-rows.scss', './keyboard.scss'],
   // While the row of chips shows anything, the line of a first visit above it is no lower edge
   // (first-visit.component.scss). Escape closes the filters where they stand in the list's place.
-  host: { '[class.with-chips]': 'showsRow()', '(keydown.escape)': 'onEscape($event)' }
+  host: { '[class.with-chips]': 'showsRow()', '(keydown.escape)': 'onEscape($event)' },
+  // A tooltip of the form takes no press. The form is one column wherever it stands, so a
+  // control's tooltip, which stands under the control, lies on the control below it, and a mouse
+  // that went on to that control pressed the tooltip. The other values are Material's own. For the
+  // form's own view and not for what is handed to it: the list and the cookie question.
+  viewProviders: [{
+    provide: MAT_TOOLTIP_DEFAULT_OPTIONS,
+    useValue: { showDelay: 0, hideDelay: 0, touchendHideDelay: 1500, disableTooltipInteractivity: true },
+  }],
 })
 export class SearchComponent implements OnInit, AfterViewInit {
   private store = inject<Store<{
