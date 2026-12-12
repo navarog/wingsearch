@@ -334,6 +334,53 @@ describe('FilterRangeComponent', () => {
     })
   })
 
+  // A press is drawn in the page's next pass, and the range the form holds reaches this component
+  // with that pass. A second press, or a second letter, can come before it: on a slow device, or
+  // from a finger that is quick. It is held against what the form was told, not against what the
+  // form had handed in before the first, or a press that takes the first one back is lost.
+  describe('two changes before the page has drawn the first', () => {
+    it('are two changes: the flightless birds pressed on and off again list every bird', () => {
+      star().click()
+      star().click()
+      fixture.detectChanges()
+
+      expect(form().changes.map(([, range]) => range)).toEqual([{ min: 0, max: 500, flightless: 'only' }, { min: 0, max: 500 }])
+      expect(form().wingspan()).toEqual({ min: 0, max: 500 })
+      expect(star().getAttribute('aria-pressed')).toBe('false')
+    })
+
+    it('are two changes: a pill pressed and pressed again leaves both fields empty', () => {
+      pill('points', '3–4').click()
+      pill('points', '3–4').click()
+      fixture.detectChanges()
+
+      expect(form().points()).toEqual({ min: 0, max: 9 })
+      expect([field('points', 'from').value, field('points', 'to').value]).toEqual(['', ''])
+      expect(pressed('points')).toEqual([])
+    })
+
+    it('are two changes: a number typed and deleted again leaves the field empty and the range open', () => {
+      for (const text of ['4', '']) {
+        field('wingspan', 'from').value = text
+        field('wingspan', 'from').dispatchEvent(new Event('input'))
+      }
+      fixture.detectChanges()
+
+      expect(form().wingspan()).toEqual({ min: 0, max: 500 })
+      expect(field('wingspan', 'from').value).toBe('')
+    })
+
+    it('tell the form nothing for a second change that says what the first said', () => {
+      for (const text of ['4', '4.0']) {
+        field('points', 'from').value = text
+        field('points', 'from').dispatchEvent(new Event('input'))
+      }
+      fixture.detectChanges()
+
+      expect(form().changes).toEqual([['points', { min: 4, max: 9 }, false]])
+    })
+  })
+
   // The form's Reset empties the fields whatever they hold (`empty()`): the form hands in the
   // range that filters nothing, which a field that holds no number says already.
   describe('emptied by the form', () => {
@@ -374,6 +421,22 @@ describe('FilterRangeComponent', () => {
       used.calls.reset()
       empty()
       expect(used).not.toHaveBeenCalled()
+    })
+
+    it('is what a letter that follows it, before the page is drawn again, is held against', () => {
+      type('wingspan', 'from', '41')
+      form().changes = []
+      // The form's Reset: the query has no range any more, and the fields are emptied in the same turn.
+      form().wingspan.set({ min: 0, max: 500 })
+      for (const each of fixture.debugElement.queryAll(By.directive(FilterRangeComponent)))
+        (each.componentInstance as FilterRangeComponent).empty()
+      // The same number typed again at once is a range the form does not hold any more.
+      field('wingspan', 'from').value = '41'
+      field('wingspan', 'from').dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+
+      expect(form().changes).toEqual([['wingspan', { min: 41, max: 500 }, false]])
+      expect(field('wingspan', 'from').value).toBe('41')
     })
   })
 

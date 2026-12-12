@@ -64,8 +64,16 @@ export class FilterRangeComponent implements OnChanges {
   @Output() changed = new EventEmitter<{ range: Range, pressed: boolean }>()
 
   readonly fields = signal<TypedFields>({ from: '', to: '', star: null })
+  /**
+   * The range the form holds as far as this component knows: the one it was last handed, or the
+   * one it has told the form since. `value` follows the form only at the page's next pass, and a
+   * second press or letter can come before that pass: held against `value`, a press that takes
+   * back what the press before it set was a press that changed nothing, and was lost.
+   */
+  private told: Range | null = null
 
   ngOnChanges(): void {
+    this.told = this.value
     if (!same(toQuery(this.key, this.fields()), this.value))
       this.fields.set(toFields(this.key, this.value))
   }
@@ -127,15 +135,19 @@ export class FilterRangeComponent implements OnChanges {
    * out of its query already, so nothing is told. What was typed and is no number goes too.
    */
   empty() {
-    this.fields.set({ from: '', to: '', star: null })
+    const fields: TypedFields = { from: '', to: '', star: null }
+    this.fields.set(fields)
+    this.told = toQuery(this.key, fields)
   }
 
   private set(typed: TypedFields, pressed = true) {
     const fields = settled(this.key, typed)
     this.fields.set(fields)
     const range = toQuery(this.key, fields)
-    if (!same(range, this.value))
+    if (!same(range, this.told ?? this.value)) {
+      this.told = range
       this.changed.emit({ range, pressed })
+    }
   }
 
   /** The count is told which of the two ranges was used, and of a pill its fixed label. Nothing typed. */
