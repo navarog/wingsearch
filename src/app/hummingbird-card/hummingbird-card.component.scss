@@ -29,7 +29,10 @@
     position: relative;
 }
 
-// Under the benefit box, in the card's bottom margin, the size the bird card draws it.
+// Under the benefit box, in the card's bottom margin: a hummingbird's card has no eggs for the
+// mark to stand under. Its size is its own, a share of the card's width, where a bird's card
+// draws its mark as a share of the card's height in the list (2.7%) and at the page's text size
+// on a page: in the list a hummingbird's mark is the larger of the two.
 .beak {
     position: absolute;
     left: 8.5cqw;

@@ -159,7 +159,13 @@
     // the left column, directly under the eggs, small. On a bird's page it has no size of its
     // own: its picture is the page's text size there, 16px, as it always was, and a link's
     // preview picture, which copies that card with the text size it inherits, draws it the same.
-    // What a card of the list does with it is at the end of this file.
+    // What a card of the list does with it, and a low card of a page, is at the end of this file.
+    // Its two icons, of a bird that faces both ways, stay on one line: they are wider than the
+    // column of a narrow card (36.5px in a column of 33 to 36px on a card under 281px wide), and
+    // on a second line the mark reached into the power band.
+    .beak {
+        white-space: nowrap;
+    }
 
     // A bird that faces neither way: both icons, faded, with a stroke through them. The stroke is
     // not faded with them and is at least 2px thick: on a card of the list a thin, faded one could
@@ -434,6 +440,22 @@
 // 69.7%).
 @container (max-height: 400px) {
     :host-context(.card-tile) .beak.beside {
+        position: relative;
+        left: 115%;
+        margin-top: -4.845cqh;
+    }
+}
+
+// The card of a bird's page (`.card-page` is the page's scroller) draws the mark at the page's
+// text size, 16px, however high the card is, and the card is 395 to 593px high. Under three rows
+// of eggs the mark ends at or above the power band, to half a pixel, only on a card over 480px
+// high (0.57px above it at 480.2px, 1.18px on the 491px card of a phone 390px wide, and inside
+// the band by 0.33px at 464px and by 4px at 395px: a window under 382px wide, or one of 761 to
+// 970px). So on a lower card the mark of a bird with five or six eggs stands beside the last row
+// of eggs, as on a card of the list: one row of eggs higher, which puts its icons on that row's
+// own line, and right of the column. A link's preview picture copies a card of 570px.
+@container (max-height: 480px) {
+    :host-context(.card-page) .beak.beside {
         position: relative;
         left: 115%;
         margin-top: -4.845cqh;
