@@ -37,8 +37,6 @@ import { RulingCardComponent } from './ruling-card/ruling-card.component'
 import { IconizePipe } from './iconize.pipe'
 import { StatsComponent } from './stats/stats.component'
 import { CookiesService } from './cookies.service'
-import { AnalyticsService } from './analytics.service'
-import { ConsentComponent } from './consent/consent.component'
 import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-detail.component'
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AppEffects } from './store/app.effects'
@@ -47,7 +45,6 @@ import { WordsModule } from './words.directive'
 import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
-import { AnalyticsEventDirective } from './analytics-event.directive'
 import { COUNTED_ERRORS, COUNTED_FILES } from './count-errors'
 import { CountShown } from './count-shown'
 import { CountDirective } from './count.directive'
@@ -97,13 +94,11 @@ import { SitePlatformLocation } from './browser-history'
     RulingCardComponent,
     IconizePipe,
     StatsComponent,
-    ConsentComponent,
     BirdCardDetailComponent,
     BonusCardDetailComponent,
     TranslatePipe,
     LanguageDialogComponent,
     AssetPackDialogComponent,
-    AnalyticsEventDirective,
     ApplinkDirective,
     PressToOpenDirective,
     RulingSourcePipe,
@@ -161,7 +156,6 @@ import { SitePlatformLocation } from './browser-history'
     EffectsModule.forRoot([AppEffects]),
   ],
   providers: [
-    AnalyticsService,
     CookiesService,
     TranslatePipe,
     // HttpClientModule is gone; the effects layer fetches the i18n files with HttpClient.

@@ -5,7 +5,6 @@ import { Actions, ROOT_EFFECTS_INIT } from '@ngrx/effects'
 import { Router } from '@angular/router'
 import { NEVER, ReplaySubject, firstValueFrom } from 'rxjs'
 import { AppEffects } from './app.effects'
-import { AnalyticsService } from '../analytics.service'
 import { CookiesService } from '../cookies.service'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
@@ -37,7 +36,6 @@ describe('AppEffects', () => {
         { provide: Actions, useValue: actions$ },
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: Router, useValue: { events: NEVER } },
-        { provide: AnalyticsService, useValue: { pageAddress: () => {} } },
         provideHttpClient(),
         provideHttpClientTesting(),
       ]
@@ -45,7 +43,6 @@ describe('AppEffects', () => {
 
     const cookies = TestBed.inject(CookiesService)
     spyOn(cookies, 'getCookie').and.callFake((name: string) => cookieJar[name] || '')
-    spyOn(cookies, 'hasConsent').and.callFake(() => cookieJar.consent === '1')
 
     http = TestBed.inject(HttpTestingController)
   })
@@ -65,12 +62,15 @@ describe('AppEffects', () => {
     expect(await firstValueFrom(effects.loadLanguage$)).toEqual({ type: '[App] English' })
   })
 
-  it('ignores a language cookie that was stored without consent', async () => {
+  // A kept language is read whatever else the browser holds: nothing is asked first.
+  it('reads the language cookie with nothing else stored', async () => {
     cookieJar.language = 'de'
     const effects = TestBed.inject(AppEffects)
+    const dispatched = firstValueFrom(effects.loadLanguage$)
     actions$.next({ type: ROOT_EFFECTS_INIT })
 
-    expect(await firstValueFrom(effects.loadLanguage$)).toEqual({ type: '[App] English' })
+    http.expectOne('assets/data/i18n/de.json').flush({ birds: {} })
+    expect((await dispatched as { type: string, language: string }).language).toBe('de')
   })
 
   it('fetches the i18n file named by the language cookie on init', async () => {

@@ -1,12 +1,10 @@
 import { test, expect, pressesMissed, searchBox, tiles } from './fixtures'
-import { QUESTION } from './count-lines'
 
 // What a visitor who comes for the first time is shown: the historical plates on the cards of the
 // birds that have one, with nothing opened to say so and nothing stored, and in the footer one
 // line that says what the painted birds are, which ends with the way to the list of every plate's
 // credit. That line and its button are new on the page, so they are tried where a first visit has
-// them: with the cookie question unanswered, at 1280x800, at a width between 850 and 1100px where
-// the question stands under the closed panel, and on a phone. A press at the middle of the button
+// them: at 1280x800, at a width between 850 and 1100px, and on a phone. A press at the middle of the button
 // and just inside either end has to land on it, a press at the middle of each line of the sentence
 // on the sentence, and then the button is pressed.
 //
@@ -24,7 +22,7 @@ const PICTURES = process.env.E2E_PICTURES
 
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`a first visit shows the plates, opens nothing and stores nothing, and the footer's line about them takes its presses, at ${width}x${height}`,
-    async ({ page, context, hasTouch, isMobile, guard }) => {
+    async ({ page, context, hasTouch, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
       await page.setViewportSize({ width, height })
       // Every dialog that is put into the page is counted, from before the page's first script:
@@ -46,8 +44,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
 
       // The first card is on the first screen and is painted, some of the cards with a plate. Nothing has opened.
       await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]').first()).toBeVisible()
@@ -104,9 +100,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       // The list of credits was the one dialog of the visit.
       expect(await page.evaluate(() => (window as unknown as { dialogsPutIn: () => number }).dialogsPutIn()), 'dialogs put into the page in the whole visit').toBe(1)
 
-      // The question is still there to answer, nothing was stored, and nobody was told.
-      await expect(page.locator('app-consent button')).toHaveCount(2)
+      // Nothing was stored. (That no other host was asked for anything is the guard's, for every test.)
       expect(await context.cookies()).toEqual([])
-      expect(guard.blockedAnalytics, 'requests to an analytics host').toEqual([])
     })
 }

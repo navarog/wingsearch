@@ -19,7 +19,6 @@ import { CookiesService } from '../cookies.service'
 import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
-import { AnalyticsService } from '../analytics.service'
 import { CountService } from '../count.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
@@ -51,7 +50,6 @@ export class SearchComponent implements OnInit {
 }>>(Store)
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
-  private analytics = inject(AnalyticsService)
   private count = inject(CountService)
   private host: ElementRef<HTMLElement> = inject(ElementRef)
   private injector = inject(Injector)
@@ -96,11 +94,9 @@ export class SearchComponent implements OnInit {
   ]
 
   // The buttons of the filter rows, in the order they stand. `icon` is the file in assets/icons/png
-  // that draws the button, `name` what a screen reader calls it, and `eventLabel` what Analytics is
-  // told with a click: all of them as they were when each button was written out in the template
-  // (five of the promo packs have always sent an empty label). A `name` is a text of the
-  // translators' sheet: the template hands it to the lookup, and the button says whether the
-  // name it got is English.
+  // that draws the button and `name` what a screen reader calls it: as they were when each button
+  // was written out in the template. A `name` is a text of the translators' sheet: the template
+  // hands it to the lookup, and the button says whether the name it got is English.
   readonly powerButtons = ['brown', 'pink', 'white', 'teal', 'yellow']
 
   readonly powerNames: { [color: string]: string } = {
@@ -112,14 +108,14 @@ export class SearchComponent implements OnInit {
   }
 
   readonly foodButtons = [
-    { food: 'invertebrate', icon: 'invertebrate', name: phrase('invertebrate'), eventLabel: 'invertebrate' },
-    { food: 'seed', icon: 'seed', name: phrase('seed'), eventLabel: 'seed' },
-    { food: 'fruit', icon: 'fruit', name: phrase('fruit'), eventLabel: 'fruit' },
-    { food: 'fish', icon: 'fish', name: phrase('fish'), eventLabel: 'fish' },
-    { food: 'rodent', icon: 'rodent', name: phrase('rodent'), eventLabel: 'rodent' },
-    { food: 'nectar', icon: 'nectar', name: phrase('nectar'), eventLabel: 'nectar' },
-    { food: 'wild (food)', icon: 'wild', name: phrase('wild (food)'), eventLabel: 'wild' },
-    { food: 'no-food', icon: 'no-food', name: phrase('no-food'), eventLabel: 'no-food' },
+    { food: 'invertebrate', icon: 'invertebrate', name: phrase('invertebrate') },
+    { food: 'seed', icon: 'seed', name: phrase('seed') },
+    { food: 'fruit', icon: 'fruit', name: phrase('fruit') },
+    { food: 'fish', icon: 'fish', name: phrase('fish') },
+    { food: 'rodent', icon: 'rodent', name: phrase('rodent') },
+    { food: 'nectar', icon: 'nectar', name: phrase('nectar') },
+    { food: 'wild (food)', icon: 'wild', name: phrase('wild (food)') },
+    { food: 'no-food', icon: 'no-food', name: phrase('no-food') },
   ]
 
   readonly nestButtons = [
@@ -137,12 +133,12 @@ export class SearchComponent implements OnInit {
   ]
 
   readonly packButtons = [
-    { pack: 'promoAsia', icon: 'promo_asia', name: phrase('Additional Asian Avians'), eventLabel: 'promoAsia' },
-    { pack: 'promoUK', icon: 'promo_uk', name: phrase('British Birds'), eventLabel: '' },
-    { pack: 'promoCA', icon: 'promo_ca', name: phrase('Birds of Canada'), eventLabel: '' },
-    { pack: 'promoEurope', icon: 'promo_europe', name: phrase('Birds of Continental Europe'), eventLabel: '' },
-    { pack: 'promoNZ', icon: 'promo_nz', name: phrase('Birds of New Zealand'), eventLabel: '' },
-    { pack: 'promoUS', icon: 'promo_us', name: phrase('Birds of U.S.A.'), eventLabel: '' },
+    { pack: 'promoAsia', icon: 'promo_asia', name: phrase('Additional Asian Avians') },
+    { pack: 'promoUK', icon: 'promo_uk', name: phrase('British Birds') },
+    { pack: 'promoCA', icon: 'promo_ca', name: phrase('Birds of Canada') },
+    { pack: 'promoEurope', icon: 'promo_europe', name: phrase('Birds of Continental Europe') },
+    { pack: 'promoNZ', icon: 'promo_nz', name: phrase('Birds of New Zealand') },
+    { pack: 'promoUS', icon: 'promo_us', name: phrase('Birds of U.S.A.') },
   ]
 
   // The form as a first visit shows it; the constructor puts the address's view in its place.
@@ -301,11 +297,11 @@ export class SearchComponent implements OnInit {
   // only a local build has now. The visitor is back on the default display, in the store as well,
   // and the choice is taken away. The select wrote it on the folder of the list's address, which
   // is the base path; a visit that starts at a card's address is in another folder, so the cookie
-  // is deleted on both. Taking a stored value away needs no answer to the cookie question.
+  // is deleted on both.
   private forgetAssetPack() {
     const base = new URL('.', document.baseURI).pathname.replace(/(.)\/$/, '$1')
-    this.cookies.deleteCookie('assetPack', true)
-    this.cookies.setCookie('assetPack', '', -1, true, base)
+    this.cookies.deleteCookie('assetPack')
+    this.cookies.setCookie('assetPack', '', -1, base)
     this.store.dispatch(changeAssetPack({ assetPack: this.assetPack }))
   }
 
@@ -600,7 +596,7 @@ export class SearchComponent implements OnInit {
   }
 
   // The buttons of the filter rows are spans, which a key does not press by itself. Enter and Space
-  // click the button, so that the keyboard does everything a click does (Analytics is told by a
+  // click the button, so that the keyboard does everything a click does (the count is told by a
   // listener for clicks), once for each press: a key held down repeats.
   press(event: Event) {
     // Space would scroll the page, and goes on scrolling it while the key is held down.
@@ -625,8 +621,7 @@ export class SearchComponent implements OnInit {
 
   /**
    * The visitor picked a language: in the picker, or with a button of the first visit's line.
-   * English is a choice like any other. It is kept where the cookie question has an answer, and
-   * carried by the address until then (ViewAddressService.choose).
+   * English is a choice like any other. It is kept from this moment (ViewAddressService.choose).
    */
   languageChange(language: string) {
     // The visitor's own choice from here on, and not a step that Back should undo.
@@ -637,7 +632,6 @@ export class SearchComponent implements OnInit {
       this.showLanguage(language)
     }
 
-    this.analytics.setLanguage(language)
     // The count without cookies is told the pick, by the site's code for the language: a row of the
     // picker, or a button of a first visit's line, which also says which button it was.
     this.count.used('language-picked', language)
@@ -648,8 +642,7 @@ export class SearchComponent implements OnInit {
   // Only a choice that differs from the default is stored, so the default can change later for
   // everyone who never chose.
   // A choice is stored when it is not what a visitor who chose nothing sees, the silhouettes among
-  // them, and once the cookie question is answered; choosing that default again takes the stored
-  // choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:
+  // them; choosing that default again takes the stored choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:
   // the display every visitor starts with is no pack somebody "just selected".
   assetPackChange(assetPack: string) {
     this.assetPack = assetPack
