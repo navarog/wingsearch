@@ -163,8 +163,7 @@ async function behind(page: Page, selector: string) {
 // picture reaches down behind the list: behind the names of the first row in a window 495 to 659px
 // wide, where three cards stand in a row, and behind the end of a short list there and in a tall
 // window. The list has the page's ground as its own fill, so its names and its last line stand on
-// the ground and not on the picture. The cookie question is answered, which is where the list
-// stands highest.
+// the ground and not on the picture.
 for (const [width, height, at, texts] of [
   [640, 900, './', 3],
   [560, 900, './', 3],
@@ -174,10 +173,9 @@ for (const [width, height, at, texts] of [
 ] as const) {
   const where = at === './' ? 'under the first rows of the whole list' : `in a list of one card (${at.slice(3)})`
   const title = `a card's name and the line after the last card stand on the ground itself at ${width}x${height}, ${where}`
-  test(title, async ({ page, isMobile, baseURL }) => {
+  test(title, async ({ page, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
     await page.setViewportSize({ width, height })
-    await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     await list(page, at)
     if (at !== './') await expect(endLine(page)).toBeVisible()
 
@@ -605,16 +603,55 @@ test('at the list\'s end the last row holds what is left, and the line and the p
   expect(stands.inLastRow, 'cards in the last row').toBe(all % stands.across || stands.across)
 })
 
-// The pill lies over the list alone. With the cookie question unanswered, what stands above the
-// list and under it takes its own presses, and the pill's box reaches none of them.
+// The pill lies over the list alone. On a first visit what stands above the list and under it
+// takes its own presses and the pill's box reaches none of them, and nothing lies over the pill or
+// over the first row of cards: what a press at the pill finds is the list's own, and each card of
+// the first row takes a press wherever it is in the window.
 const boxesOf = (page: Page, selector: string) => page.evaluate(selector =>
   [...document.querySelectorAll(selector)].map(element => element.getBoundingClientRect())
     .filter(box => box.width > 0).map(box => ({ left: box.left, right: box.right, top: box.top, bottom: box.bottom })), selector)
 const apart = (one: { left: number, right: number, top: number, bottom: number }, other: typeof one) =>
   one.right <= other.left || other.right <= one.left || one.bottom <= other.top || other.bottom <= one.top
 
+/**
+ * What lies over the pill and over the first row of cards. The pill takes no press, so a press at
+ * a point of it finds what is under it, which has to be the list's own; a point of a card of the
+ * first row, at its middle and just inside its four corners where the window shows them, has to
+ * find that card's tile.
+ */
+const over = (page: Page) => page.evaluate(() => {
+  const named = (element: Element | null) => element
+    ? `${element.localName}${typeof element.className === 'string' && element.className ? '.' + element.className.trim().split(/\s+/).join('.') : ''}`
+    : 'nothing'
+  const list = document.querySelector('app-display')
+  const lying: string[] = []
+  let pillPoints = 0
+  const pill = document.querySelector('app-display .shown-pill').getBoundingClientRect()
+  for (const x of [pill.left + 3, (pill.left + pill.right) / 2, pill.right - 3]) {
+    const found = document.elementFromPoint(x, (pill.top + pill.bottom) / 2)
+    pillPoints++
+    if (!found || !list.contains(found)) lying.push(`over the pill at ${Math.round(x)}px: ${named(found)}`)
+  }
+  const tiles = [...document.querySelectorAll('.card-grid .card-tile')]
+  const top = Math.min(...tiles.map(tile => tile.getBoundingClientRect().top))
+  const row = tiles.filter(tile => Math.abs(tile.getBoundingClientRect().top - top) < 1)
+  let cardPoints = 0
+  for (const [n, tile] of row.entries()) {
+    const box = tile.getBoundingClientRect()
+    const points = [[(box.left + box.right) / 2, (box.top + box.bottom) / 2], [box.left + 6, box.top + 6], [box.right - 6, box.top + 6],
+      [box.left + 6, box.bottom - 6], [box.right - 6, box.bottom - 6]]
+    for (const [x, y] of points) {
+      if (x < 0 || y < 0 || x >= innerWidth || y >= innerHeight) continue
+      cardPoints++
+      const found = document.elementFromPoint(x, y)
+      if (!found || !tile.contains(found)) lying.push(`over card ${n + 1} of the first row at ${Math.round(x)}, ${Math.round(y)}: ${named(found)}`)
+    }
+  }
+  return { lying, pillPoints, cardPoints, across: row.length }
+})
+
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
-  test(`with the cookie question unanswered the pill lies over no control at ${width}x${height}`, async ({ page, isMobile }) => {
+  test(`on a first visit the pill lies over no control, and nothing lies over the pill and the first row, at ${width}x${height}`, async ({ page, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the desktop\'s in the desktop project')
     await page.setViewportSize({ width, height })
     // A browser the site shows German by itself, so that the line about the language is there too.
@@ -623,16 +660,24 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     await list(page)
     expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
     await expect(page.locator('app-first-visit .first-visit')).toBeVisible()
-    await expect(page.locator('app-consent mat-card')).toBeVisible()
     await expect(pill(page)).toBeVisible()
 
-    const controls = 'app-first-visit .way, app-consent button, .list-links a'
+    const controls = 'app-first-visit .way, .list-links a'
     const [where] = await boxesOf(page, 'app-display .shown-pill')
     for (const control of await boxesOf(page, controls))
       expect(apart(where, control), `the pill (${JSON.stringify(where)}) and a control above the list (${JSON.stringify(control)}) lie apart`).toBe(true)
     const presses = await pressesMissed(page, controls)
-    expect(presses.tried).toBeGreaterThanOrEqual(3 * 4)
+    expect(presses.tried).toBeGreaterThanOrEqual(3 * 3)
     expect(presses.missed).toEqual([])
+
+    // Nothing lies over the pill or over the first row: with the page at its top, as it opened.
+    await page.evaluate(() => scrollTo(0, 0))
+    const lies = await over(page)
+    expect(lies.pillPoints, 'points of the pill that were tried').toBe(3)
+    expect(lies.cardPoints, 'points of the first row\'s cards that were tried').toBeGreaterThanOrEqual(3 * lies.across)
+    expect(lies.lying, 'what lies over the pill or over a card of the first row').toEqual([])
+    // And nothing was stored for it.
+    expect((await page.context().cookies()).map(cookie => cookie.name)).toEqual([])
 
     // The page's foot: the pill rests in the list, over the footer's links never.
     await page.goto('./?find=heron')
@@ -644,28 +689,5 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     for (const control of footer)
       expect(apart(rests, control), `the pill (${JSON.stringify(rests)}) and a control of the footer (${JSON.stringify(control)}) lie apart`).toBe(true)
     expect((await pressesMissed(page, 'footer a, footer button')).missed).toEqual([])
-
-    // The question asked again from the footer floats over the window's corner, and over the pill:
-    // its two buttons take their presses with the pill under them or beside them.
-    // (The footer's button is pressed by a script: a pointer would first have to scroll to the
-    // footer, where the list takes its next cards and the footer goes further down.)
-    await page.goto('./')
-    await expect(tiles(page).first()).toBeVisible()
-    await page.evaluate(() => document.querySelector<HTMLElement>('.cookie-settings').click())
-    await expect(page.locator('app-consent.floating mat-card')).toBeVisible()
-    await expect(pill(page)).toBeVisible()
-    const foot = await pill(page).boundingBox()
-    expect(foot.y + foot.height, 'the pill stays over the window\'s foot under the floating question').toBeCloseTo(height - 10, 0)
-    const floating = await page.evaluate(() => {
-      const points: boolean[] = []
-      for (const button of document.querySelectorAll('app-consent.floating button')) {
-        const box = button.getBoundingClientRect()
-        for (const x of [box.left + 3, (box.left + box.right) / 2, box.right - 3])
-          points.push(button.contains(document.elementFromPoint(x, (box.top + box.bottom) / 2)))
-      }
-      return points
-    })
-    expect(floating.length, 'points of the floating question\'s buttons that were tried').toBe(6)
-    expect(floating, 'each point of the floating question\'s buttons is the button\'s own').toEqual(Array(6).fill(true))
   })
 }
