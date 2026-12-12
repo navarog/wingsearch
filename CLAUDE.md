@@ -9210,7 +9210,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **The name says which maps the page drew,
   not which the bird has**:
   where the file of a bird's part does not arrive,
-  a bird that has the part says `view-bird-maps-none`,
+  a bird that has the part says `view-bird-maps-sightings`,
+  or `-none` where it has no map of sightings,
   beside `view-bird-part` and `error-file-bird-part`.
   **They are sent only where the card's own number is sent.**
   A card that is open over Birdle,
