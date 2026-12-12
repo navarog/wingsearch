@@ -9201,8 +9201,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `-range`,
   `-sightings` or `-none`.
   The range map is read from the part's own markup and the map of sightings from the answer the page waits for, so that name is sent once both are known (`mapsOf()` in `src/app/count-part.ts`).
-  No bird has a map of sightings today, so `-both` and `-sightings` are sent by no page of the site as it is.
-  So today `-range` and `-none` say on nearly every bird what `view-bird-part` and `view-no-bird-part` say, and they say more once birds have maps of sightings.
+  Most birds have a map of sightings,
+  so pages of the site as it is send each of the four:
+  `-both` and `-sightings` for a bird that has one,
+  with the part's range map and without,
+  and `-range` and `-none` for a bird that has none.
+  So what the name says beyond `view-bird-part` and `view-no-bird-part` is, on nearly every bird, whether the bird has a map of sightings.
   **The name says which maps the page drew,
   not which the bird has**:
   where the file of a bird's part does not arrive,
@@ -9369,15 +9373,22 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   where no card,
   no bird and no word of the result is in any request.
   It brings a list of languages of its own for the first visit's line,
-  a German of its own for the texts that are not printed,
-  a made-up language's texts of the part about the bird,
+  a German of its own for the texts that are not printed and a made-up language's texts of the part about the bird,
+  because the site as it is shows none of the three,
   and made-up maps of sightings,
-  because the site as it is shows none of the four.
-  The made-up counts name one card for the sightings alone, and that card has the part about the bird on the site.
-  So the test of the maps shows it as a card without the part is shown:
+  so that a page of each of the four kinds of maps is there whatever the data holds.
+  **A test of that file takes a bird by what the repository's data says of it, and none by its name.**
+  `e2e/count-names.ts` reads the files the app reads (the cards, the list of the parts and each part's markup, the packs' index, the plates' credits, the list of the sightings and the species links),
+  and what a page is expected to say is asked of the same data.
+  So the next bird that gets a map, a plate or the part changes which bird a test takes, and no test.
+  One test opens a bird of each kind of maps that the data has, on the build as it is.
+  Another makes all four kinds up:
+  the sightings' files are answered with the made-up maps,
+  and a bird that is to have no part is shown as a card without the part is shown:
   the site's script is answered without that card's entry of the list of the cards that have the part,
   and is asked of the tests' own server by its local address,
   because the page is shown under the published name.
+  The bird whose page meets the least, one without a plate, a picture of fan art and the part, is made up in that way too where the data has no such bird.
   `e2e/count-more.ts` lists the names that file sends, for the two tests that hold every name of the service's lists to being sent by some test.
   `e2e/count-usage.spec.ts` follows a ruling's link in a card over Birdle with Back and Forward,
   and waits at each step for the card that the step ends at,

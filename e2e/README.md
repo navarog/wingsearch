@@ -552,9 +552,10 @@ which say nothing;
 a result of Birdle that goes out by the device's sheet,
 by the clipboard and by neither,
 and a sheet that the visitor closes;
-a bird's two maps,
-with made-up maps (made-up-sightings.ts),
-where the card the made-up counts name for the sightings alone is shown as a card without the part about the bird is;
+the maps a bird's page has,
+for a bird of each kind the data has on the build as it is,
+and for each of the four kinds with made-up maps (made-up-sightings.ts),
+where a bird that is to have no part is shown as a card without the part about the bird is;
 a page that was never in sight,
 which says nothing;
 the build under another host's name and inside a frame of another site,
@@ -569,8 +570,16 @@ for that test and for the two tests of count-controls.spec.ts and count-usage.sp
 The pages of this file are shown under the published name,
 so the address of a page's own request is the published site's,
 and a handler that asked for it as it stands (`fromOwnServer(route)`, or `withoutItsPart()` of made-up-sightings.ts) would ask the published site wherever the machine lets a request out.
-The test of a bird's two maps takes one card's entry out of the list of the cards that have the part about the bird, which is in the site's script.
+The test of the maps with made-up maps takes two cards' entries out of the list of the cards that have the part about the bird, which is in the site's script.
 Its handler hands `fromOwnServer` the local address of the same file, as count-stand-in.ts does for every file of the site, and the test fails if the stand-in saw a request to any other host.
+**A test of this file takes a bird by what the repository's data says of it, and none by its name.**
+For that count-names.ts reads the files the app reads: the cards, the list of the parts and each part's markup, the packs' index, the plates' credits, the list of the sightings and the species links.
+A test asks it for the first bird of a kind (a bird with everything a test presses on a bird's page, a bird of each kind of maps, a bird without a plate, a picture and the part),
+and for what the page of that bird is expected to say,
+also where a file of the page does not arrive.
+So a bird that gets a map, a plate or the part changes which bird a test takes, and no line of a test.
+Where the data has no bird of a kind the page is made up: the four kinds of maps with the made-up maps of sightings, and a bird without the part by its entry taken out of the site's script.
+For the bird with everything the file stops with a sentence that names what the data lacks.
 **The stand-in for the installed app answers one media query.**
 A test's browser is no installed app,
 and the browser's debugging interface was not found to make it one,
