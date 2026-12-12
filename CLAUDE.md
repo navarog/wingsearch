@@ -12030,7 +12030,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
   for 43 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
-  and a second book for eighteen cards).
+  and a second book for nineteen cards).
   Cassin's Finch's plate (65) prints no name of a bird,
   only its number and `Fig. I`:
   the list of illustrations gives that figure as *Carpodacus cassinii*,
@@ -12039,10 +12039,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The fifteen are cards 305,
-  395 and 466 and the twelve whose plate the British Museum's *Catalogue of the Birds* enters by book,
-  volume and plate number (55, 70, 98, 119, 138, 316, 385, 660, 665, 673, 693 and 708).
-  Seven of the twelve stand there under the card's scientific name.
+  The nineteen are cards 151,
+  305,
+  395,
+  466 and 479 and the fourteen whose plate the British Museum's *Catalogue of the Birds* enters by book,
+  volume and plate number (55, 70, 98, 119, 138, 316, 385, 442, 491, 660, 665, 673, 693 and 708).
+  Nine of the fourteen stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
   The Yellow-Headed Caracara's (708),
   whose plate in Spix is lettered *Milvago ochrocephalus*,
