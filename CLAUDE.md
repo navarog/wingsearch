@@ -10765,6 +10765,10 @@ Two consequences that have already bitten once each:
 which have no copy under `assets/` because of the exclusion above,
 and 10 pictures that only stylesheets reference (268,264 bytes).
 Two of the ten were the cookie question's, which draws no picture since it became one line, so `media/` no longer has them (111,684 bytes less).
+A third was the page's background,
+`background.webp`:
+no stylesheet draws it since the page and a card's page stand on a plain ground,
+so `media/` no longer has it and the worker's list does not name it.
 The pictures' `assets/` twins still ship,
 unrequested;
 that is ~270 kB of artifact and no download,
@@ -11166,7 +11170,7 @@ Two things keep the pictures now, the same two as for the fonts:
   the two card backs the filter panel shows,
   the footer's picture in both sizes,
   the installed app's icon that the bar of a card's page shows the logo's bird from,
-  and the stylesheets' pictures in `media/` (the page and footer backgrounds, the five power colours):
+  and the stylesheets' pictures in `media/` (the footer's background and the five power colours, and the page's background while a stylesheet drew it):
   115 files,
   769 kB,
   on the build that first had the group.
@@ -11783,7 +11787,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
 - **The page has a ground and an ink, and no picture.**
   `body` in `src/styles.scss` is `--ws-ground` with the text colour `--ws-ink`, which is 10.8 to 1 on it.
   Until then the page stood on a picture, `assets/background.webp`, in the browser's own black.
-  The file is still there: the backdrop of a card's page draws it, and the footer has a picture of its own.
+  The file is still there and nothing draws it: the backdrop of a card's page is the page's ground as well, and the footer has a picture of its own.
   **A text that names no colour of its own takes the page's ink now**, wherever it stands on the page: the footer's plain words do, which were black.
   The cards do not (next point).
   The site's name above the search panel is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.

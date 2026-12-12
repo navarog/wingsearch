@@ -36,7 +36,6 @@
       "installMode": "prefetch",
       "resources": {
         "files": [
-          "/media/background.webp",
           "/media/flycatcher.webp",
           "/media/footer-background.webp",
           "/media/brown.webp",
