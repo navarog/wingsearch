@@ -12,7 +12,6 @@
     278,
     293,
     295,
-    296,
     435,
     439,
     491,
@@ -34,13 +33,11 @@
     660,
     672,
     676,
-    684,
     693,
     696,
     697,
     698,
     704,
-    708,
     2005
   ],
   "birds": {
@@ -55,7 +52,6 @@
     "278": "Brown Falcon",
     "293": "Grey Teal",
     "295": "Grey-Headed Mannikin",
-    "296": "Horsfield's Bronze-Cuckoo",
     "435": "Sri Lanka Frogmouth",
     "439": "Verditer Flycatcher",
     "491": "Qupanuaq",
@@ -77,13 +73,11 @@
     "660": "Plain Chachalaca",
     "672": "Rufous-Naped Wren",
     "676": "Screaming Piha",
-    "684": "Spotted Nothura",
     "693": "Tropical Kingbird",
     "696": "Turquoise-Browed Motmot",
     "697": "Ultramarine Grosbeak",
     "698": "Vampire Ground-Finch",
     "704": "White-Browed Tit-Spinetail",
-    "708": "Yellow-Headed Caracara",
     "2005": "Short-Tailed Woodstar"
   }
 }
