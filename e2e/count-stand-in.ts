@@ -1,6 +1,6 @@
 import { Browser, BrowserContext, BrowserContextOptions, Page, Route } from '@playwright/test'
 import { STAND_IN, TAG, device } from './analytics-stand-in'
-import { CONTROL_NAMES, isCard, isControl, isLanguage, isMember, isUse, isView } from './count-names'
+import { CONTROL_NAMES, isCard, isControl, isLanguage, isMember, isMet, isUse, isView } from './count-names'
 import { ANALYTICS, COUNTER, expect } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -14,12 +14,15 @@ import { fromOwnServer } from './own-server'
 //
 // The names of use are kept apart from the rest: the controls a visitor used (`controls()`), the
 // screens that were drawn (`views()`), which one of the site's own things it was (`members()`),
-// the cards whose pages were drawn (`cards()`) and the language (`languages()`). A test of the
-// visit, of the views address or of a game presses tiles, links and buttons on its way, and what
-// it lists (`said()`, `plain()`, `inOrder()`) is what the visit, the pages and the game say. What
-// the names of use say is held by count-controls.spec.ts and count-usage.spec.ts, and by every
-// test that ends with `leave()`: no name of use twice between two visits, and none at the views
-// address.
+// the cards whose pages were drawn (`cards()`) and the language (`languages()`). What a page met
+// without a press is a list of its own (`met()`): a plate on a bird's page, an empty list, a file
+// that did not arrive. `uses()` is the first five together, as it was before a page said what it
+// met, so a test that lists the names of a walk lists what a visitor did and what was drawn for
+// it. A test of the visit, of the views address or of a game presses tiles, links and buttons on
+// its way, and what it lists (`said()`, `plain()`, `inOrder()`) is what the visit, the pages and
+// the game say. What the names of use say is held by count-controls.spec.ts, count-usage.spec.ts
+// and count-met.spec.ts, and by every test that ends with `leave()`: no name of use twice
+// between two visits, and none at the views address, what a page met among them.
 // So none of these lists says where a name of use stands among the rest. One test of
 // count-controls.spec.ts reads `arrived` whole for that: a visit, Birdle's line, the language, a
 // control's name and a guess, in the order they were made.
@@ -102,6 +105,8 @@ export interface Counted {
   languages(): string[]
   /** Every name of use, of each of those kinds, in that order. */
   uses(): string[]
+  /** What the pages met without a press, in that order: the fixed names of states and the members of their three families. */
+  met(): string[]
 }
 
 export interface Visit {
@@ -155,10 +160,11 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
     plain: () => told.said().map(count => count.replace(/ b=153$/, '')),
     controls: () => named().filter(isControl),
     views: () => named().filter(isView),
-    members: () => named().filter(name => isMember(name) && !isCard(name) && !isLanguage(name)),
+    members: () => named().filter(name => isMember(name) && !isCard(name) && !isLanguage(name) && !isMet(name)),
     cards: () => named().filter(isCard),
     languages: () => named().filter(isLanguage),
-    uses: () => named().filter(isUse),
+    uses: () => named().filter(name => isUse(name) && !isMet(name)),
+    met: () => named().filter(isMet),
   }
   /** The name of every request, in the order the browser made them. */
   const named = () => told.arrived.map(address => new URL(address).searchParams.get('p'))

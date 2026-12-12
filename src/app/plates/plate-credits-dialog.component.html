@@ -23,17 +23,17 @@
           }
           @if (row.scan) {
             <span class="source" [appEnglish]="scanInEnglish">{{scanLead(row)}}<a
-              [href]="row.page" target="_blank" rel="noopener noreferrer" appCount="link-source"
+              [href]="row.page" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="scan"
               >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{scan(row)[1]}}</span>
           } @else {
-            <span class="source" [appEnglish]="english('Source')">{{sourceLead}}<a [href]="row.page" target="_blank" rel="noopener noreferrer" appCount="link-source"
+            <span class="source" [appEnglish]="english('Source')">{{sourceLead}}<a [href]="row.page" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="scan"
               >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
           }
           @if (row.licence; as licence) {
             <span class="licence" [class.whole-names]="!!licence.offered" [appEnglish]="licenceInEnglish(row)">{{licenceLine(row).before}}<a
-              [href]="licence.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
+              [href]="licence.url" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="licence"
               >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row).after}}@if (licence.offered; as offered) {<a
-              class="offered" [href]="offered.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
+              class="offered" [href]="offered.url" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="licence"
               >{{licenceName(offered)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>}{{licenceLine(row).end}}</span>
           }
           @if (edited(row); as line) {

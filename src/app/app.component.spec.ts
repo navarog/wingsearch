@@ -340,7 +340,9 @@ describe('AppComponent and the count without cookies', () => {
 
   function startAt(path: string, countsVisits = true, countsViews = false, language = 'en', translated: Record<string, string> = {}) {
     const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
-    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'guessed', 'ended'], { countsVisits, countsViews })
+    // `met` and `listShows` are what the shell tells of an address it has no page for and of a list that shows no card.
+    const methods = ['visit', 'page', 'drawn', 'guessed', 'ended', 'met', 'listShows']
+    const count = jasmine.createSpyObj('CountService', methods, { countsVisits, countsViews })
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
@@ -384,6 +386,25 @@ describe('AppComponent and the count without cookies', () => {
       const { count } = startAt(path)
 
       expect(count.visit.calls.allArgs()).toEqual([[kind]])
+    })
+
+  it('tells the count that an address is one the app has no page for, at the start and on the way, and never the address', async () => {
+    const { count, router } = startAt(`/${WORD}?find=${WORD}`)
+    expect(count.met.calls.allArgs()).toEqual([['address-unknown']])
+    count.met.calls.reset()
+
+    // A card's address with a number that no card has shows the list, and is such an address too.
+    for (const url of ['/', '/card/182', '/card/9999', '/birdle', `/card/${WORD}`, '/rulings', '/'])
+      await router.navigateByUrl(url)
+
+    expect(count.met.calls.allArgs()).toEqual([['address-unknown'], ['address-unknown']])
+  })
+
+  for (const path of ['', `/?find=${WORD}`, '/card/182', `/card/182?find=${WORD}#${WORD}`, `/rulings?ask=${WORD}`, '/birdle'])
+    it(`tells the count nothing of an address the app has a page for (${path || '/'})`, () => {
+      const { count } = startAt(path)
+
+      expect(count.met).not.toHaveBeenCalled()
     })
 
   it('tells the count the kind of each page the router arrives at', async () => {
