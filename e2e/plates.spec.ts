@@ -253,9 +253,9 @@ const LIST_ABOUT = [
     + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
     + 'and nothing else of the site changes licence with it.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
-    + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
-    + 'where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird '
-    + 'with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.',
+    + 'where the file carries a recent copyright notice, where its page says that the plate shows another bird, '
+    + 'where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its '
+    + 'painted scene whole, or where a painted scene is not removed yet.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 
