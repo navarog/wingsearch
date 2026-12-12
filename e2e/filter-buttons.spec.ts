@@ -256,12 +256,6 @@ test('the beaks keep the one that was clicked, and with neither switched on list
   const neither = BIRDS.filter(bird => bird['Beak direction'] === 'N')
   expect(neither.length).toBe(29)
   await openPanel(page)
-  // Beside the list the filters scroll by themselves, and in a window 800px tall the beaks stand
-  // under its lower edge until they do. They are brought in sight that way, as the wheel over the
-  // filters brings them, so that the page stays at its top. A page that is scrolled takes the
-  // list's next cards, and a list that has taken them once and is then made shorter by a filter
-  // takes no more at its end, as it took none before the filters stood beside the list.
-  await filtersFrame(page).evaluate(filters => filters.scrollTo(0, filters.scrollHeight))
 
   await button(page, 'beak pointing left').click()
   await expect.poll(() => pressed(page, BEAKS)).toEqual(['beak pointing left'])

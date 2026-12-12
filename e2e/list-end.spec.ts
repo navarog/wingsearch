@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
+import { test, expect, closeFilters, openFilters, searchBox, tiles } from './fixtures'
 import { events, leave, visitor } from './analytics-stand-in'
 
 // The list's end. The list shows 18 cards and takes 18 more when a visitor comes near the page's
@@ -154,5 +155,77 @@ for (const { finds, text, cards } of [
     await expect(tiles(page)).toHaveCount(2 * PAGE_OF_CARDS)
     await expect.poll(() => events(told)).toEqual(['page_view', 'Scroll cards'])
     await leave(told)
+  })
+}
+
+// A list that begins anew takes cards anew. The library that tells of a scroll near the list's end
+// takes a page of cards once for each height the list has had. A filter leaves eighteen cards
+// again, a list as tall as it was when it took its first page, and nothing above the list is taller
+// for a filter: the filters stand beside the list, or are closed again. Such a list took no more
+// cards at any scroll, the page's end included, whatever was filtered after it. The walk is the
+// ordinary one: scroll a little, press a filter, scroll on. The list's end is made anew for every
+// result (display.component.html).
+const heading = (page: Page) => page.getByRole('heading', { level: 1 })
+/** How many cards the page's heading says the list holds. */
+const said = async (page: Page) => Number(/^(\d+) cards?$/.exec((await heading(page).textContent()).trim())?.[1])
+
+/** Up to the page's top and down to its end, as it is then, with a frame between the two. */
+const downAgain = (page: Page) => page.evaluate(() => new Promise<void>(done => {
+  window.scrollTo(0, 0)
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    window.scrollTo(0, document.documentElement.scrollHeight)
+    done()
+  }))
+}))
+
+/** Presses a button of the filters: beside the list where they stand there, and otherwise in the list's place, which they leave again. */
+async function pressFilter(page: Page, name: string) {
+  const beside = page.viewportSize().width >= FILTERS_BESIDE
+  if (!beside) await openFilters(page)
+  const before = await said(page)
+  await page.locator('app-search aside.filters').getByRole('button', { name, exact: true }).click()
+  await expect.poll(() => said(page), `the count of cards after "${name}"`).toBeLessThan(before)
+  if (!beside) await closeFilters(page)
+}
+
+for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, height: 1080 }, { width: 390, height: 844 }]) {
+  test(`${width}x${height}: a filter pressed once the list has taken a page leaves a list that takes its next pages, to its last card`,
+  async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
+    test.slow()
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    await page.setViewportSize({ width, height })
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
+
+    // The list takes its second page: at a small scroll beside the filters, where eighteen cards
+    // end in the window, and at the page's end on a phone.
+    if (width >= FILTERS_BESIDE) await page.evaluate(() => window.scrollTo(0, 120))
+    else await toTheEnd(page)
+    await expect(tiles(page)).toHaveCount(2 * PAGE_OF_CARDS)
+
+    // A filter: eighteen cards again, of a list that holds some hundred.
+    await pressFilter(page, 'brown power')
+    const brown = await said(page)
+    expect(brown, 'cards with a brown power').toBeGreaterThan(5 * PAGE_OF_CARDS)
+
+    // The list goes on: a page of cards at each arrival at the page's end.
+    for (const pages of [2, 3, 4]) {
+      await downAgain(page)
+      await expect.poll(() => tiles(page).count(), `cards in the list after ${pages - 1} more scrolls to the page's end`)
+        .toBeGreaterThanOrEqual(pages * PAGE_OF_CARDS)
+    }
+
+    // Two filters more, and the list is read to its last card.
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await pressFilter(page, 'fish')
+    await pressFilter(page, 'platform nest')
+    const left = await said(page)
+    expect(left, 'cards that are left').toBeGreaterThan(PAGE_OF_CARDS)
+    expect(left, 'cards that are left').toBeLessThan(brown)
+    await expect.poll(async () => {
+      await downAgain(page)
+      return tiles(page).count()
+    }, { message: 'cards in the list once it is scrolled to its end', timeout: 30_000 }).toBe(left)
   })
 }

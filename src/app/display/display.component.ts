@@ -43,6 +43,8 @@ export class DisplayComponent implements OnInit {
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
   scrollDisabled$: Observable<boolean>
+  // What the list's end is made anew for (display.component.html): the counts of a result.
+  result$: Observable<unknown>
   suggestionsFor$: Observable<string | null>
 
   /**
@@ -69,6 +71,7 @@ export class DisplayComponent implements OnInit {
   constructor() {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
+    this.result$ = this.store.select(({ app }) => app.displayedStats)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
     this.selectedCard$ = this.store.select(selectCard)
     // While a dialog is open the page is pinned (MatDialog's block scroll strategy) and reads as
