@@ -1590,6 +1590,19 @@
     "food1",
     "wp:Food_and_feeding/p1/s1"
    ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Balearic Islands, Spain (main part), Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal (main part), San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “well known on passage throughout Central and Southern Europe, ranging as far west as the Canaries and Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7c309798e2531f2b5f788896e500bdc4e34c9793b6a27ecb422063fafe237917",
+   "note": "The book's words \"well known on passage throughout Central and Southern Europe\" name Southern Europe and say the bird is found there, \"throughout\" it. A passage visitor's land is filled under T3, which leaves the legend's word for passage open, so \"Lives\" is no fault; Spain and Portugal drawn as their main parts follow T6. \"As far west as the Canaries and Azores\" is a limit and does not bear on this fill.",
+   "rests_on": [
+    "habits1"
+   ]
   }
  ]
 }

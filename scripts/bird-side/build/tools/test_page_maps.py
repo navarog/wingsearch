@@ -11,8 +11,9 @@
     PAGE_MAPS_NO_BROWSER=1                    only what can be read without a browser
 
 Lines (read from the pages; no browser):
-  - a page holds one map, and it is, byte for byte, what map_rule.render makes today of one of the lists;
-    every list has its page;
+  - a page holds one map, and it is, byte for byte, what map_rule.render makes today of the list of its own bird
+    (the list that bears the scientific name the page gives its bird); two birds may have the same map, and a page
+    with the map of another bird's list is named; every list has its page, and no two pages name one bird;
   - the base inside a page is base.svg's, byte for byte;
   - the only paths of a page's map that a stroke can reach are the coast's: by no rule of any style sheet in
     the page, the map's own or the page's, and by no attribute;
@@ -53,6 +54,14 @@ _without = []     # pages that hold no map at all: a page in sections whose arti
                   # with lines and none (the checker of those pages holds that it may; here it is left out and named)
 
 
+def bird_of(path):
+    """The scientific name a page gives its bird (the one element marked data-card="scientific"): the name of the bird's
+    own list of the map. None when the page has no such element, or more than one."""
+    with open(path, encoding='utf-8') as f:
+        names = re.findall(r'<[a-z0-9]+\b[^>]*\bdata-card="scientific"[^>]*>([^<]*)<', f.read())
+    return names[0].strip() if len(names) == 1 else None
+
+
 def pages():
     if not _pages and not _without:
         for f in page_maps.page_files():
@@ -60,7 +69,7 @@ def pages():
                 if not re.search(r'<svg\b[^>]*\bclass="rangemap"', page.read()):
                     _without.append(os.path.basename(f)[:-5])
                     continue
-            _pages[os.path.basename(f)[:-5]] = page_maps.read_page(f)
+            _pages[os.path.basename(f)[:-5]] = dict(page_maps.read_page(f), bird=bird_of(f))
         if _without:
             sys.stderr.write('without a map, and left out of this measure: %s\n' % ', '.join(_without))
     return _pages
@@ -89,16 +98,23 @@ class Lines(unittest.TestCase):
                     lists[n[:-5]] = json.load(f)
         bad, used = [], {}
         for slug, page in pages().items():
-            mine = [n for n, bm in lists.items() if map_rule.render(bm, page['uid']) == page['svg']]
-            if len(mine) != 1:
-                bad.append('%s: the map in the page is what the rule makes of %d lists, not of one' % (slug, len(mine)))
-            for n in mine:
-                used.setdefault(n, []).append(slug)
+            # held against the list of the page's own bird, and no other: two birds may live in the same lands
+            bird = page['bird']
+            if bird is None:
+                bad.append('%s: the page does not name its bird once (data-card="scientific")' % slug)
+            elif bird not in lists:
+                bad.append('%s: there is no list of the page’s own bird, %s' % (slug, bird))
+            elif map_rule.render(lists[bird], page['uid']) != page['svg']:
+                others = [n for n, bm in lists.items() if n != bird and map_rule.render(bm, page['uid']) == page['svg']]
+                bad.append('%s: the map in the page is not what the rule makes of the list of its own bird, %s%s' % (
+                    slug, bird, ('; it is the map of the list of %s' % ', '.join(others)) if others else ''))
+            if bird is not None:
+                used.setdefault(bird, []).append(slug)
             if page['uid'] != 'map-' + slug:
                 bad.append('%s: the map has the id %s' % (slug, page['uid']))
         if not os.environ.get('PAGE_MAPS_ONLY'):
             bad += ['the list %s has no page' % n for n in lists if n not in used]
-        bad += ['the list %s is the map of %d pages' % (n, len(s)) for n, s in used.items() if len(s) > 1]
+        bad += ['%d pages name the bird %s: %s' % (len(s), n, ', '.join(s)) for n, s in used.items() if len(s) > 1]
         self.none(bad, 'a page whose map is not made by the rule from its list')
 
     def test_only_the_coast_can_get_a_stroke(self):

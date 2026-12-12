@@ -4026,6 +4026,20 @@ At two of three places a map can stand it then began a row before the map or a r
 the measure reckoned the coast a row from where the picture had it,
 and Kea's map had a pixel of the coast's line where the measure looks,
 once an appendix entry above the part had moved the map by a part of a pixel (`mapPicture()` in the spec has the numbers).
+A bird whose page draws no map is in none of the maps' tests.
+Where no sentence of a bird's article names a land that the map has,
+the page shows a note in the map's place and the record has no list for the map,
+so the tests go by the birds of the index that have a list (`WITH_A_MAP`),
+the per-bird test asks for one map or for none by the same list,
+and the two helpers that wait for a map's lands (`allArrives`, `picturesLost`) wait only where the part draws a map.
+No page was such a page on 12 Dec 2026.
+The rule was tried on a made-up entry, in a copy of the repository and of a build: one bird's file with the note in its map's place, its record following it and its list taken away.
+The maps' tests as they were failed there,
+waiting for a map that is not on the page,
+and so did the per-bird test,
+waiting for a map's lands;
+with the list they leave the bird out,
+and the per-bird test passes on it.
 That is a test for every five birds at the desktop's size and for every four at the phone's,
 in the order of the part's index,
 with the maps dealt evenly over the tests of a size (four or five maps a test at the desktop's size, three or four at the phone's),
@@ -4411,6 +4425,47 @@ the late credit of a plate in every other language (`bird-side.spec.ts`),
 and the cards with the longest strings of each language (`every-card.spec.ts`).
 The German test of `bird-side.spec.ts` is not one of them: it answers German's file without the list of the birds whose part has texts, so it goes on holding a language that has none.
 [part-layout.ts](part-layout.ts) is the look for things of the part that reach past their box, which `bird-side.spec.ts` and this file share.
+
+[part-proposals.spec.ts](part-proposals.spec.ts) is about a part of "The bird" that is not written:
+a page of the build can show such a part as its heading and one fixed line,
+and the site's frame puts the link "Propose this part" under the line,
+to the form that corrects a page.
+The spec finds its pages by the files of the build under test: the pages that mark a section `data-unwritten`, one with one such part, the one with the most, and one whose parts all stand.
+**While no page of the build shows such a part, the tests of such pages are skipped and say so.**
+Its tests:
+the link after the page's line,
+inside the part's section,
+with the form's address read letter for letter,
+its name for a screen reader and a finger's height;
+every such page,
+five pages a test,
+so that a batch adds tests and no test grows;
+no link on a page whose parts all stand;
+the keyboard,
+which reaches the link in the order of the page,
+shows where it is,
+and presses it with Enter;
+a first visit at 1280x800,
+1000x800 and 390x844,
+with the cookie question unanswered,
+where each link takes a press at its middle and just inside each end and no cookie is written;
+under the published name with the stand-in counter,
+that a press on the link tells the count the one name of a page's ways to a form and after it the correcting form,
+once however often it is pressed,
+with nothing of the form's address or of the bird in any request,
+and that a source of the same part pressed after it is told as a source;
+that Analytics is told nothing;
+a German that has the link's row and one that has not,
+with the same address;
+the page on paper,
+which keeps its line and has no link;
+and a made-up part,
+answered in a bird's file,
+with a link in each of two sections that are not written and none in one that names another form.
+No test follows the link: the form's address is read and never opened.
+`bird-side.spec.ts` lays the site's part beside the passed page element for element,
+and the link's line is the one thing the frame adds inside a part:
+that test takes the line out before it measures (`sideBySide`).
 
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,

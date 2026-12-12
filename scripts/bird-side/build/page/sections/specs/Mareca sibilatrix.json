@@ -158,6 +158,7 @@
   {
    "part": "habitat",
    "title": "Home and food",
+   "with": ["food"],
    "tiles": [
     {
      "line": {

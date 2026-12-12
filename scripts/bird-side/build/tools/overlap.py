@@ -28,6 +28,7 @@ sentence is the second of "Behaviour" in the Sri Lanka Frogmouth's article). Sma
 by any two sentences, so the limit is high and holds only for lines of eight words or more; on the three pages
 the two lines at 0.70 and over were written again and the next stood at 0.67.
 """
+import html.parser
 import re
 
 RUN_LIMIT = 5        # a shared row of this many words, or more, makes a line close
@@ -35,6 +36,8 @@ SHARE_RUN = 3        # rows of at least this many words count towards the share
 SHARE_LIMIT = 0.6    # this part of the line's words inside such rows, or more, makes a line close
 IN_ORDER_FROM = 8    # lines of at least this many words are held to the third measure
 IN_ORDER_LIMIT = 0.7 # this part of the line's words in one sentence, in the sentence's order, or more, makes a line close
+
+A_SENTENCE_FROM = 5  # a sentence of an article with this many words or more is looked for whole on its bird's page
 
 
 def words(text):
@@ -97,3 +100,61 @@ def measure(line, sentences):
     best['close'] = best['run'] >= RUN_LIMIT or best['share'] >= SHARE_LIMIT or (len(a) >= IN_ORDER_FROM and best['in_order'] >= IN_ORDER_LIMIT)
     best['words'] = len(a)
     return best
+
+
+def sentences_from(sentences, at_least=A_SENTENCE_FROM):
+    """The places of the sentences of an article (wikipedia_read.read: 'sentences') that have this many words or more, in
+    the article's order: the ones the checker looks for whole on the bird's page. The pin says how many there are."""
+    return [sid for sid, s in sentences.items() if len(words(s['text'])) >= at_least]
+
+
+class _Plain(html.parser.HTMLParser):
+    """The text of a piece of HTML as a parser reads it: what stands between the tags, entities read. A tag ends where
+    the markup ends it, not at the first “>” (an attribute may hold one: <abbr title="a > b">). What a <sup>, a <style>
+    or a <script> holds is left out, to the end tag that closes it."""
+    LEFT_OUT = ('sup', 'style', 'script')
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.text, self.left_out, self.depth = [], None, 0
+
+    def handle_starttag(self, tag, attrs):
+        if self.left_out is None and tag in self.LEFT_OUT:
+            self.left_out, self.depth = tag, 1
+        elif tag == self.left_out:
+            self.depth += 1
+
+    def handle_startendtag(self, tag, attrs):          # <sup/>: it holds nothing
+        pass
+
+    def handle_endtag(self, tag):
+        if tag == self.left_out:
+            self.depth -= 1
+            if not self.depth:
+                self.left_out = None
+
+    def handle_data(self, data):
+        if self.left_out is None:
+            self.text.append(data)
+
+
+def one_space(text):
+    return re.sub(r'\s+', ' ', text.replace('\u00a0', ' ')).strip()
+
+
+def plain(markup):
+    """The words of a piece of HTML, as a reader of the bytes finds them without the reader of articles
+    (wikipedia_read.py): notes of references and what is hidden taken out, tags dropped, entities read, spaces made
+    one. The markup is read by a parser, not by a pattern."""
+    p = _Plain()
+    p.feed(markup)
+    p.close()
+    return one_space(''.join(p.text))
+
+
+def stands_plain(sentence, plain_words):
+    """Does a sentence, as the reader of articles gives it, stand in the plain words of the pinned bytes (plain)? It does
+    not where that reader took something out of its middle: a pronunciation, a sound to listen to, a raised figure. Such
+    a sentence is not offered to a writer, the generator refuses a line that rests on it, and the checker holds both."""
+    return one_space(sentence) in plain_words
+

@@ -168,6 +168,7 @@
   {
    "part": "habitat",
    "title": "Habitat and food",
+   "with": ["food"],
    "tiles": [
     {
      "line": {

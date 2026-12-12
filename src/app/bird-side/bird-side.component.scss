@@ -84,6 +84,36 @@
     color: transparent;
 }
 
+// The way to propose a part that is not written: one small line under the page's fixed line, with the
+// link to the form (the frame writes both: `proposals` in the component). The part's own sheet knows
+// nothing of the two, so what they need is said here, of classes of their own, and nothing of the
+// part's own is set: the heading and the line above stand as on the page that was handed over.
+:host:not(.no-frame):not(.no-sheet) ::ng-deep .part-proposal {
+    margin: 0;
+    padding: 0;
+    font: 400 0.9375rem/1.45 var(--text);
+    letter-spacing: normal;
+    // A long word of a translation breaks before it makes the page wider than its window.
+    overflow-wrap: anywhere;
+}
+
+:host:not(.no-frame):not(.no-sheet) ::ng-deep .part-proposal-link {
+    // Tall enough for a finger, as the link of the line after the part is, which leads to the same form.
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--link);
+    // Underlined, as the links of the part's sources are: the line has no other mark of a link.
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    border-radius: 2px;
+
+    &:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(51, 98, 122, .45);
+    }
+}
+
 // The part on paper.
 @media print {
     // The page around it. A card's page is a dialog the size of the window with its own scroller, so
@@ -171,9 +201,11 @@
         print-color-adjust: exact;
     }
 
-    // The small "i" opens a box, which paper cannot; nor can paper follow the row of part names.
+    // The small "i" opens a box, which paper cannot; nor can paper follow the row of part names, or
+    // the way to a form.
     :host ::ng-deep .tie,
-    :host ::ng-deep .sx-jump {
+    :host ::ng-deep .sx-jump,
+    :host ::ng-deep .part-proposal {
         display: none !important;
     }
 }
