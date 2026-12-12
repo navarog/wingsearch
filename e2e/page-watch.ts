@@ -18,7 +18,7 @@ export type Frame = {
    * in which it is not seen: its dialog fades in from the frame after.
    */
   barSeen: number,
-  /** Whether the bar's cross is drawn: the character, in the bar, with a box. */
+  /** Whether the bar's way out is drawn: the button "Back", with its word, in the bar, with a box. */
   control: boolean,
   /** How strongly the sign of a page that waits is seen, from 0 to 1. 0 when the page has no sign. */
   sign: number,
@@ -68,11 +68,15 @@ export const watchThePage = () => {
     watcher.disconnect()
     // From here on, frame by frame: whether a part of the sheet is drawn, how many pictures of the
     // sheet have not arrived, whether a font is on its way and how many have come; and whether the
-    // bar has its cross, how strongly the sign of a page that waits is seen, and what it has told.
+    // bar has its way out, the word "Back", how strongly the sign of a page that waits is seen, and what it has told.
     const look = () => {
       const page = document.querySelector('.card-page')
       if (!page || frames.length === 600) return
-      const cross = page.querySelector('app-card-page-bar .close .cross')
+      const back = page.querySelector('app-card-page-bar button.back')
+      // Its word: "Back" wherever the button says that it is English (on the English site, and in a
+      // language that has no word for it), and the language's own word otherwise.
+      const word = back?.textContent.trim() ?? ''
+      const saysBack = back?.closest('[lang]')?.getAttribute('lang') === 'en' ? word === 'Back' : word.length > 0
       const sign = document.querySelector('app-card-page-sign .sign')
       let barSeen = page.querySelector('app-card-page-bar') ? 1 : 0
       for (let el = page.querySelector('app-card-page-bar'); el; el = el.parentElement)
@@ -88,8 +92,8 @@ export const watchThePage = () => {
           .filter(picture => !picture.complete && !picture.closest('app-fan-art .piece')).length,
         fonts: document.fonts.status === 'loading',
         faces: Array.from(document.fonts).filter(face => face.status === 'loaded').length,
-        control: !!cross && cross.textContent.trim() === '×' && cross.checkVisibility({ visibilityProperty: true })
-          && cross.getBoundingClientRect().width > 0,
+        control: !!back && saysBack && back.checkVisibility({ visibilityProperty: true })
+          && back.getBoundingClientRect().width > 0,
         sign: sign ? Number(getComputedStyle(sign).opacity) : 0,
         signClock: sign ? (sign.getAnimations()[0]?.currentTime as number ?? null) : null,
         told: document.querySelector('app-card-page-sign [role="status"]')?.textContent ?? '',

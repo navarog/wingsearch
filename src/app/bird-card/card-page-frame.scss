@@ -1,0 +1,225 @@
+// The frame of a card's page, for every kind of card: what scrolls, the bar that stays at its top,
+// the page on the ground, at most 1180px wide, and the page's containers. The page of a bird or a
+// hummingbird card and the page of a bonus card both list this file before their own.
+
+// The dialog's pane is the size of the window, and every box down to the page has to pass that height
+// on: a host element is `display: inline` by default, which passes on nothing.
+:host {
+    display: block;
+    height: 100%;
+}
+
+// What the empty page says while it waits (`app-card-page-sign`) is placed in this box, so the box
+// is a positioned one for as long as the page is held back, and no longer. A browser draws what is
+// inside a positioned box in another pass: left positioned on a page that is shown, a phone's
+// browser drew some hundred pixels at the edges of the card's pictures a shade off, with nothing in
+// another place.
+:host:has(> .arriving) {
+    position: relative;
+}
+
+// The page itself is what scrolls. The pane around it lets clicks through (`.card-detail-panel`), and
+// the page takes them back: the wheel has to work over the ground beside the page as well.
+//
+// The three measures say how far a container's content stands from the window's edge: the ground
+// beside the page, the container's edge and the room inside it. They are 16px together up to 760px
+// and 58px from 761px, which is what the part about the bird is laid out for at every width
+// (`SHEET_TAKES_MORE` in scripts/bird-side/pieces.py; test/bird-side.test.mjs reads them here).
+.card-page.detail-container {
+    --page-side: 6px;
+    --box-edge: 2px;
+    --box-side: 8px;
+    display: block;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    pointer-events: auto;
+    background-color: var(--ws-ground);
+    // What takes the keyboard is brought into view under the bar, and never behind it.
+    scroll-padding-top: calc(var(--ws-bar-h) + var(--ws-s2));
+}
+
+@media (min-width: 761px) {
+    .card-page.detail-container {
+        --page-side: 20px;
+        --box-side: 36px;
+    }
+}
+
+// ---- the bar ----
+
+.page-bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+// ---- the page ----
+
+// No text colour here. The card takes the colour of some of its text from what is around it, and
+// has to get what the dialog gave it; the parts with text of their own set theirs.
+.sheet {
+    box-sizing: border-box;
+    max-width: calc(1180px + 2 * var(--page-side));
+    margin: 0 auto;
+    padding: var(--ws-s4) var(--page-side) var(--ws-s6);
+}
+
+// From 761px the room beside the page is the ground's own and no part of the page: a click there
+// leaves the card. On a narrower screen the page is as wide as the screen, and nothing is beside it.
+@media (min-width: 761px) {
+    .sheet {
+        max-width: min(1180px, calc(100% - 2 * var(--page-side)));
+        padding-right: 0;
+        padding-left: 0;
+    }
+}
+
+// Until the card's symbols and the page's fonts are here the page is its ground with nothing on it.
+// Its content is laid out all the same and has its room: what arrives changes places inside the
+// page, and none of that is seen. `visibility`, not `display`: the fonts are only asked for by a
+// text that is laid out. The bar is shown at once.
+.arriving .sheet > * {
+    visibility: hidden;
+}
+
+// The head stands on the ground, in line with what the containers hold.
+.sheet > .head {
+    padding: 0 calc(var(--box-edge) + var(--box-side)) var(--ws-s1);
+}
+
+// ---- the containers ----
+
+.box {
+    box-sizing: border-box;
+    margin-top: var(--ws-s4);
+    padding: var(--ws-s4) var(--box-side) var(--ws-s5);
+    border: var(--box-edge) solid var(--ws-edge);
+    border-radius: var(--ws-r-panel);
+    background-color: var(--ws-surface);
+
+    // A container takes the focus when its button in the bar is pressed. It is no control, and
+    // shows the ring only where the keyboard brought the focus.
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+}
+
+.box-title {
+    margin: 0 0 var(--ws-s3);
+    font-family: var(--ws-f-head);
+    font-size: var(--ws-t-h3);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ws-ink);
+}
+
+// The card, and what stands with it: one column, and from 860px the card beside the rest.
+.cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--ws-s5);
+}
+
+.rest {
+    min-width: 0;
+}
+
+@media (min-width: 860px) {
+    .cols {
+        grid-template-columns: clamp(260px, 38%, 400px) minmax(0, 1fr);
+        column-gap: var(--ws-s6);
+        align-items: start;
+    }
+}
+
+// ---- the card ----
+
+.card-wrapper {
+    width: min(88%, 400px);
+    margin: 0 auto;
+    padding: 0;
+    // The wrapper is not a surface of its own on the page: the container is, and the card casts the
+    // shadow.
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    --mat-card-elevated-container-color: transparent;
+    --mat-card-elevated-container-elevation: none;
+}
+
+.card-content {
+    width: 100%;
+    // The shape the card has everywhere on its own page. The card component fills this box and
+    // sizes everything in it from the box's height, so the height must not come from the content.
+    aspect-ratio: 400 / 624;
+    flex-shrink: 0;
+    border-radius: var(--ws-r-card);
+    overflow: hidden;
+    background-color: var(--ws-print-paper);
+    box-shadow: var(--ws-shadow-drop);
+}
+
+@media (min-width: 860px) {
+    .card-wrapper {
+        width: 100%;
+    }
+}
+
+// ---- the parts with a heading and running text ----
+
+h3 {
+    margin: 0 0 var(--ws-s2);
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-lead);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: normal;
+    color: var(--ws-ink);
+}
+
+.note,
+.rulings {
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-body);
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: normal;
+    color: var(--ws-ink);
+
+    ::ng-deep a,
+    ::ng-deep [applink] {
+        color: var(--ws-accent);
+    }
+}
+
+.rulings {
+    padding-top: var(--ws-s5);
+
+    .ruling {
+        break-inside: avoid;
+        padding-bottom: var(--ws-s4);
+
+        a {
+            margin-left: 6px;
+
+            mat-icon {
+                width: 12px;
+                height: 12px;
+            }
+        }
+
+        // The source's icon and the note's mark go to the next line together, or not at all.
+        .marks {
+            white-space: nowrap;
+        }
+    }
+}

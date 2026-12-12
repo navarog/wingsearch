@@ -7,12 +7,12 @@ import { VIEWS, VISITS, counted, leave as endVisit } from './count-stand-in'
 import { test, expect, expectPath, birdCount, birdTile, searchBox, tiles } from './fixtures'
 
 // Where a card leads when it is closed: back to where the visitor came from. A card's page has one
-// control for it, the cross in its bar, and a bonus card's dialog has its close button; Escape does
+// control for it, "Back" in its bar, and so has a bonus card's page; Escape does
 // the same, and so does a click beside the card where the screen has room for one. All of them are
 // the browser's own step back for a card that was opened on the site, so they end where Back ends:
 // at the list, the rules question, the daily puzzle or the card before, as it was left, and with no
 // entry added, so that Back from there never comes to the card that was just closed. A card the
-// visit started on (a link from elsewhere, a new tab) has nothing of the site behind it: the cross
+// visit started on (a link from elsewhere, a new tab) has nothing of the site behind it: "Back"
 // and Escape put the list in its place, and Back does what the browser does.
 //
 // One test for each place a card is opened from. Each walks every way out and holds all of them to
@@ -39,8 +39,8 @@ const QUESTION = 'Can the Bronzed Cowbird hold any eggs?'
 const dialog = (page: Page) => page.getByRole('dialog')
 const cardPage = (page: Page) => page.locator('.card-page')
 const sheet = (page: Page) => page.locator('.card-page .sheet')
-/** What closes a card: the cross in the bar of a page, the button of a bonus card's dialog. Both are named "Close". */
-const close = (page: Page) => page.locator('mat-dialog-container').getByRole('button', { name: 'Close', exact: true })
+/** What closes a card: "Back" in the bar of its page, on every kind of card. */
+const close = (page: Page) => page.locator('mat-dialog-container').getByRole('button', { name: 'Back', exact: true })
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 const entries = (page: Page) => page.evaluate(() => history.length)
 /** Which entry of the tab's history the browser is on, by the browser's own account (the Navigation API). */
@@ -56,7 +56,7 @@ const result = (page: Page, card: { name: string }) =>
 type Leave = (page: Page) => Promise<unknown>
 /** The ways out that every screen has. */
 const WAYS: [string, Leave][] = [
-  ['the cross', page => close(page).click()],
+  ['"Back" in the bar', page => close(page).click()],
   ['Escape', page => page.keyboard.press('Escape')],
   ['Back', page => page.goBack()],
 ]
@@ -74,7 +74,7 @@ const waysOfAPage = (isMobile: boolean) => isMobile ? WAYS : [...WAYS, BESIDE]
 
 /**
  * The one dialog that is open is the card's of this name. Where a card of another kind takes a
- * card's place (a bird's page for a bonus card's dialog, and on the way back the other way round)
+ * card's place (a bird's page for a bonus card's page, and on the way back the other way round)
  * the one closes while the other opens, and for a moment both are in the document. So the dialog
  * that is wanted is looked for by its name first, and only then is it required to be the only one:
  * a count of one alone is also true of the card that is on its way out, and a locator that finds
@@ -155,8 +155,8 @@ test('a card opened from the list is left for the list as it was: its search, it
   await expect(dialog(page)).toHaveCount(1)
 })
 
-test('a bonus card opened from the list is left for the list by its cross, by Escape, by a click beside it and by Back',
-  async ({ page }) => {
+test('a bonus card opened from the list is left for the list by "Back" in its bar, by Escape, by a click beside it and by Back',
+  async ({ page, isMobile }) => {
     await page.goto('./')
     await searchBox(page).fill(ANATOMIST.name)
     const tile = tiles(page).filter({ has: page.locator('app-bonus-card') }).first().locator('mat-card')
@@ -166,13 +166,9 @@ test('a bonus card opened from the list is left for the list by its cross, by Es
     const before = await list(page)
     expect(before.address).toBe('?find=Anatomist')
 
-    const ways: [string, Leave][] = [...WAYS, ['a click beside the card', async page => {
-      // The dialog has no surface of its own: beside the card a click reaches the backdrop. The
-      // card is four fifths of the window wide at the most, in the middle of it.
-      await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
-      await page.mouse.click(page.viewportSize().width * 0.04, 400)
-    }]]
-    for (const [way, leave] of ways) {
+    // A bonus card's page is a page like a bird's: on a phone it is as wide as the screen, with
+    // nothing beside it, and on a desk a click on the ground beside it leaves the card.
+    for (const [way, leave] of waysOfAPage(isMobile)) {
       await tile.click()
       await expect(dialog(page)).toHaveAccessibleName(ANATOMIST.name)
       await expectPath(page, `card/${ANATOMIST.id}`)
@@ -242,7 +238,7 @@ test('a card opened from a rules question is left for the question as it was: it
 
 // A card over the puzzle has no address of its own: the puzzle opens it over itself, on one more
 // entry of the history at the puzzle's address, and hands the page its way out. The bar is the same
-// bar, and the cross, Escape and Back are the same step back. daily-card.spec.ts holds that entry,
+// bar, and "Back" in the bar, Escape and Back are the same step back. daily-card.spec.ts holds that entry,
 // the game and the keyboard in full; here the three ways are held to one place, like every other row.
 const overPuzzle = (page: Page) => page.locator('.card-page-panel')
 const rowButton = (page: Page, bird: string) => rows(page).getByRole('button', { name: `Open the card of ${bird}`, exact: true })
@@ -417,9 +413,9 @@ test('a card reached from another card\'s page is left for that card, and that c
     await expect(tile).toBeFocused()
   })
 
-// A card of another kind: the dialog of the first closes and the page of the second opens, and on
+// A card of another kind: the page of the first closes and the page of the second opens, and on
 // the way back the other way round.
-test('a bird reached from a bonus card\'s dialog is left for that dialog, and the dialog for the list', async ({ page }) => {
+test('a bird reached from a bonus card\'s page is left for that page, and the page for the list', async ({ page }) => {
   await page.goto('./')
   await searchBox(page).fill(ANATOMIST.name)
   const tile = tiles(page).filter({ has: page.locator('app-bonus-card') }).first().locator('mat-card')
@@ -433,9 +429,11 @@ test('a bird reached from a bonus card\'s dialog is left for that dialog, and th
 
     await leave(page)
     await expectPath(page, `card/${ANATOMIST.id}`)
-    // The page closes and the dialog opens: for a moment both are there.
+    // The bird's page closes and the bonus card's opens: for a moment both are there.
     await only(page, ANATOMIST.name, ` after ${way}`)
-    await expect(cardPage(page)).toHaveCount(0)
+    await expect(cardPage(page)).toHaveCount(1)
+    await expect(cardPage(page).locator('.card-content app-bonus-card')).toHaveCount(1)
+    await expect(cardPage(page).locator('.card-content app-bird-card')).toHaveCount(0)
     expect(await entries(page), `entries of the history after ${way}`).toBe(open)
   }
 
@@ -621,18 +619,18 @@ test('a card over the puzzle that is loaded again is still left for the puzzle a
 // history. So they change nothing in where a card leads: whatever was opened and closed on a page,
 // each way out is one step to where the card was opened from, and Back from there is not the card.
 // What is open over a page takes Escape for itself: the box or the list closes, the page stays, and
-// the next Escape leaves the card. The cross and Back leave the card with a box still open.
+// the next Escape leaves the card. "Back" in the bar and Back leave the card with a box still open.
 
 /** A bird whose page has all of it: the part about the bird, a ruling of its own with its note, and a plate. */
 const JUNGLEFOWL = { id: 417, name: 'Red Junglefowl' }
 const side = (page: Page) => page.locator('app-bird-side')
-/** A box of the part about the bird that is open. Its own button is named "Close" too, so the bar's cross is asked for by the bar. */
+/** A box of the part about the bird that is open, and the bar's "Back", asked for by the bar. */
 const sideBox = (page: Page) => side(page).locator(':popover-open')
-const cross = (page: Page) => page.locator('app-card-page-bar').getByRole('button', { name: 'Close', exact: true })
+const cross = (page: Page) => page.locator('app-card-page-bar').getByRole('button', { name: 'Back', exact: true })
 const noteMark = (within: Locator) => within.getByRole('button', { name: 'About this text' }).first()
 const note = (page: Page) => page.locator('app-ruling-note .box:popover-open')
-/** The ways out with something still open over the page: the cross and Back. Escape is the open thing's own then. */
-const PAST_A_BOX: [string, Leave][] = [['the cross', page => cross(page).click()], ['Back', page => page.goBack()]]
+/** The ways out with something still open over the page: "Back" in the bar and Back. Escape is the open thing's own then. */
+const PAST_A_BOX: [string, Leave][] = [['"Back" in the bar', page => cross(page).click()], ['Back', page => page.goBack()]]
 
 /** The entry of the history the tab is on, and how many it has. */
 const entry = async (page: Page) => ({ at: await entryAt(page), of: await entries(page) })
@@ -689,7 +687,7 @@ test('a page with the part about the bird: a name of its row and a box behind a 
       await leftForTheList(page, tile, before, was, way)
     }
 
-    // With a box open the cross and Back leave the card all the same, in one step.
+    // With a box open "Back" in the bar and Back leave the card all the same, in one step.
     for (const [way, leave] of PAST_A_BOX) {
       const was = await open()
       await side(page).locator('button.i').first().click()
@@ -842,7 +840,7 @@ test('the note beside a ruling on a bird\'s page is no step: Escape closes it an
       await leftForTheList(page, tile, before, was, way)
     }
 
-    // With the note open, the cross and Back leave the card in one step. So does a click beside the
+    // With the note open, "Back" in the bar and Back leave the card in one step. So does a click beside the
     // sheet: a press anywhere else closes a note, and the same press is the click on the background.
     for (const [way, leave] of isMobile ? PAST_A_BOX : [...PAST_A_BOX, BESIDE]) {
       const was = await open()
@@ -884,7 +882,7 @@ test('the note beside a ruling in a bonus card\'s dialog takes Escape first, and
     await leave(page)
     await leftForTheList(page, tile, before, was, way)
   }
-  // With the note open the dialog's cross and Back leave the card in one step.
+  // With the note open the page's "Back" and Back leave the card in one step.
   for (const [way, leave] of [WAYS[0], WAYS[2]]) {
     const was = await open()
     await leave(page)
@@ -1001,7 +999,7 @@ test('every link of a page that leaves the site opens a tab of its own, so none 
 
 // The count is told the kind of page that takes the screen (count.spec.ts holds the count itself).
 // A step back from the second of two cards shows the card before it, so it is one more view of a
-// card, by the cross and by Escape as by Back: the three are the same step. Leaving a card for the
+// card, by "Back" in the bar and by Escape as by Back: the three are the same step. Leaving a card for the
 // list it was opened over is none, because the list never left. The build ships without a views
 // address and sends none of this; the test hands the page one.
 test('with a views address, each way out of the second of two cards counts the card before it once, and the list counts nothing',
@@ -1069,7 +1067,7 @@ test('with a views address, a card over the puzzle that is opened and left by ea
 
 // ---- one wish, one step ----
 
-// A step from the second of two cards ends at the first, whose cross stands in the same place and
+// A step from the second of two cards ends at the first, whose "Back" stands in the same place and
 // has the keyboard where the second's had it. What comes then and is still the wish the first press
 // was must go no further: the second press of a double press, the repeats of a key that is held.
 // Each of them comes here as it comes from a person, after the first has led to the first card: a
@@ -1109,17 +1107,17 @@ async function press(page: Page, at: { x: number, y: number }, count = 1) {
   await page.mouse.up({ clickCount: count })
 }
 
-test('the second press of a double press of the cross is no step of its own', async ({ page }) => {
+test('the second press of a double press of "Back" is no step of its own', async ({ page }) => {
   await twoCardsDeep(page)
   const cross = await close(page).boundingBox()
   const middle = { x: cross.x + cross.width / 2, y: cross.y + cross.height / 2 }
 
   await press(page, middle)
   await shown(page, KINGFISHER)
-  // The pair's second press, on the first card's cross, with no step under way that could swallow it.
+  // The double press's second press, on the first card's "Back", with no step under way that could swallow it.
   await press(page, middle, 2)
   await stays(page)
-  // It was on the cross: a press of its own at the same place is a step, to the list.
+  // It was on "Back": a press of its own at the same place is a step, to the list.
   await press(page, middle)
   await theList(page)
 })
@@ -1138,14 +1136,14 @@ test('an Escape that is held is one step', async ({ page }) => {
 })
 
 // A browser clicks the button that has the keyboard at every repeat of Enter, and such a click says
-// nothing of the key it came from. An Enter that pressed the cross presses nothing else while it is
-// held: not the cross of the card before, which has the keyboard after the step.
-test('Enter that is held on the cross is one step', async ({ page }) => {
+// nothing of the key it came from. An Enter that pressed "Back" presses nothing else while it is
+// held: not the "Back" of the card before, which has the keyboard after the step.
+test('Enter that is held on "Back" is one step', async ({ page }) => {
   await twoCardsDeep(page)
   await close(page).focus()
   await page.keyboard.down('Enter')
   await shown(page, KINGFISHER)
-  await expect(close(page), 'the cross of the first card').toBeFocused()
+  await expect(close(page), '"Back" of the first card').toBeFocused()
   await page.keyboard.down('Enter')
   await page.keyboard.down('Enter')
   await page.keyboard.up('Enter')
@@ -1156,13 +1154,13 @@ test('Enter that is held on the cross is one step', async ({ page }) => {
 
 // A browser clicks at Enter with Shift held as it does at Enter alone. Shift can be let go first,
 // and Enter still repeats then.
-test('Enter that is held with Shift on the cross is one step, also once Shift is let go before it', async ({ page }) => {
+test('Enter that is held with Shift on "Back" is one step, also once Shift is let go before it', async ({ page }) => {
   await twoCardsDeep(page)
   await close(page).focus()
   await page.keyboard.down('Shift')
   await page.keyboard.down('Enter')
   await shown(page, KINGFISHER)
-  await expect(close(page), 'the cross of the first card').toBeFocused()
+  await expect(close(page), '"Back" of the first card').toBeFocused()
   await page.keyboard.down('Enter')
   await page.keyboard.up('Shift')
   await page.keyboard.down('Enter')
@@ -1182,10 +1180,10 @@ async function held(page: Page, key: string) {
   await page.keyboard.up(key)
 }
 
-// A bonus card's dialog has no bar: its cross is in its corner, and has the same rule. From the
-// second of two bonus cards the dialog stays and shows the first, with the keyboard on the same
-// cross, where the repeats of the key land.
-test('Enter that is held on the cross of a bonus card\'s dialog is one step: to the bonus card before it', async ({ page }) => {
+// A bonus card's page has the same bar, and its "Back" the same rule. From the
+// second of two bonus cards the page stays and shows the first, with the keyboard on the same
+// "Back", where the repeats of the key land.
+test('Enter that is held on "Back" of a bonus card\'s page is one step: to the bonus card before it', async ({ page }) => {
   await page.goto('./')
   await searchBox(page).fill(BANDER.name)
   await tiles(page).getByRole('button', { name: BANDER.name, exact: true }).click()
@@ -1202,19 +1200,19 @@ test('Enter that is held on the cross of a bonus card\'s dialog is one step: to 
     await page.waitForTimeout(400)
   }
   // Let go and pressed again, the key is a step: to the list.
-  await expect(close(page), 'the dialog\'s cross').toBeFocused()
+  await expect(close(page), 'the page\'s "Back"').toBeFocused()
   await page.keyboard.press('Enter')
   await expect(dialog(page)).toHaveCount(0)
   await expect.poll(() => address(page)).toBe(`?find=${encodeURIComponent(BANDER.name)}`)
 })
 
 // From a bonus card that was reached from a bird's page the dialog closes and the page opens again.
-// The dialog is in the document, with the keyboard on its cross, until it has faded out: a repeat
-// of the key that comes meanwhile pressed the cross once more, and the visitor was at the list.
+// The dialog is in the document, with the keyboard on its "Back", until it has faded out: a repeat
+// of the key that comes meanwhile pressed "Back" once more, and the visitor was at the list.
 // The moment is short, and how soon a keyboard repeats is its owner's setting. So the page itself
 // also sends a repeat of the key at the moment the dialog begins to close, to what has the keyboard
 // then, and the test reads whether that one was cancelled: a browser clicks at one that is not.
-test('Enter that is held on the cross of a bonus card reached from a bird\'s page is one step: to that page', async ({ page }) => {
+test('Enter that is held on "Back" of a bonus card reached from a bird\'s page is one step: to that page', async ({ page }) => {
   await page.goto('./')
   await searchBox(page).fill(CROW.name)
   await tiles(page).filter({ has: page.locator('.title', { hasText: CROW.name }) }).locator('mat-card').click()
@@ -1234,14 +1232,14 @@ test('Enter that is held on the cross of a bonus card reached from a bird\'s pag
       const repeat = new KeyboardEvent('keydown', { key: 'Enter', repeat: true, bubbles: true, cancelable: true })
       on.dispatchEvent(repeat)
       Object.assign(window, {
-        repeatWhileClosing: { on: on.getAttribute('aria-label'), ofTheDialog: closing.contains(on), cancelled: repeat.defaultPrevented },
+        repeatWhileClosing: { on: on.textContent.trim(), ofTheDialog: closing.contains(on), cancelled: repeat.defaultPrevented },
       })
     }).observe(closing, { attributeFilter: ['class'] })
   })
   await held(page, 'Enter')
   await shown(page, CROW)
   expect(await page.evaluate(() => (window as unknown as { repeatWhileClosing: unknown }).repeatWhileClosing),
-    'a repeat of the key that comes while the dialog closes').toEqual({ on: 'Close', ofTheDialog: true, cancelled: true })
+    'a repeat of the key that comes while the dialog closes').toEqual({ on: 'Back', ofTheDialog: true, cancelled: true })
   await page.waitForTimeout(400)
   await shown(page, CROW)
   await page.keyboard.press('Escape')
@@ -1252,7 +1250,7 @@ test('Enter that is held on the cross of a bonus card reached from a bird\'s pag
 // And not the button the card was opened with. Over the puzzle that is a real button, the one of
 // the guess's row, and it has the keyboard again when the card is left: the repeats of the Enter
 // that left the card opened the card again.
-test('Enter that is held on the cross of a card over the puzzle does not open the card again from the row it gives the keyboard back to',
+test('Enter that is held on "Back" of a card over the puzzle does not open the card again from the row it gives the keyboard back to',
   async ({ page }) => {
     await openDaily(page)
     const [bird] = wrongGuesses(1)
@@ -1279,9 +1277,9 @@ test('Enter that is held on the cross of a card over the puzzle does not open th
   })
 
 // With Shift held as well, and let go while Enter is still down. On the list the repeats land on the
-// cross of the card before, which takes them for itself; here they land on the row's button, which
-// has no such rule, so only the rule of the cross that was pressed keeps the card closed.
-test('Enter that is held with Shift on the cross of a card over the puzzle does not open the card again once Shift is let go',
+// "Back" of the card before, which takes them for itself; here they land on the row's button, which
+// has no such rule, so only the rule of the "Back" that was pressed keeps the card closed.
+test('Enter that is held with Shift on "Back" of a card over the puzzle does not open the card again once Shift is let go',
   async ({ page }) => {
     await openDaily(page)
     const [bird] = wrongGuesses(1)
@@ -1311,7 +1309,7 @@ test('Enter that is held with Shift on the cross of a card over the puzzle does 
   })
 
 // Space clicks a button once, when the key is let go, however long it was down.
-test('Space that is held on the cross is one step', async ({ page }) => {
+test('Space that is held on "Back" is one step', async ({ page }) => {
   await twoCardsDeep(page)
   await close(page).focus()
   await page.keyboard.down('Space')
@@ -1319,7 +1317,7 @@ test('Space that is held on the cross is one step', async ({ page }) => {
   await page.keyboard.down('Space')
   await page.keyboard.up('Space')
   await stays(page)
-  await expect(close(page), 'the cross of the first card').toBeFocused()
+  await expect(close(page), '"Back" of the first card').toBeFocused()
   await page.keyboard.press('Space')
   await theList(page)
 })

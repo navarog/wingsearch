@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { expect, tiles } from './fixtures'
+import { expect, tiles, firstPage } from './fixtures'
 
 // The search row as a browser has laid it out, for search-row-counts.spec.ts and
 // search-row-scrollbar.spec.ts: where the search field, the six counts and the arrow lie, and what
@@ -40,7 +40,7 @@ export const header = (page: Page) => page.locator('mat-expansion-panel-header')
 /** The list as a visitor who has answered the cookie question gets it, with its fonts. */
 export async function start(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 }
 

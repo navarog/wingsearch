@@ -54,7 +54,7 @@ const escaped = (text: string) => encodeURIComponent(text).replace(/[!'()*]/g, c
 const corrects = (card: { id: number, name: string }) =>
   `${FORMS}?template=${CORRECT_TEMPLATE}&title=${escaped('Bird page correction: ' + card.name)}&bird=${escaped(card.name)}&card=${card.id}`
 
-const side = (page: Page) => page.locator('.card-page .sheet > app-bird-side')
+const side = (page: Page) => page.locator('.card-page .sheet app-bird-side')
 const links = (page: Page) => side(page).locator(`a.${PROPOSE_LINK}`)
 const part = (page: Page, key: string) => side(page).locator(`section[data-unwritten="${key}"]`)
 

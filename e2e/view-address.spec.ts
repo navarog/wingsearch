@@ -219,13 +219,13 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
 
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?find=osprey&food=fish')
   expect(await list(page)).toEqual(filtered)
   await expect(searchBox(page)).toHaveValue('osprey')
 
-  // The cross was a step back, so the card is the entry Forward leads to. Forward and Back between
+  // "Back" in the bar was a step back, so the card is the entry Forward leads to. Forward and Back between
   // the list and the card, as before the view was in the address.
   await page.goForward()
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
@@ -248,7 +248,7 @@ test('a link to a card with a view opens the card over the filtered list', async
   const behind = await figures(page)
   expect(behind).not.toEqual(everything)
 
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?habitat=wetland&nest=platform')
   expect(await figures(page)).toEqual(behind)
@@ -268,7 +268,7 @@ test('the card page the build wrote opens the same way with a view after its add
   await expect(page).toHaveTitle(/Osprey/)
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?habitat=wetland&nest=platform`)
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await settled(page, '?habitat=wetland&nest=platform')
 })
 

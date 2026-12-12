@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Makes the two pictures of the site that the front README shows, from a build of the site:
 //
-//   docs/readme/card-and-plate.png   the top of a bird's page: its card, what the card says, and the
-//                                    bird's plate from an old book with the credit under it
+//   docs/readme/card-and-plate.png   the top of a bird's page: its head, its card, painted with the
+//                                    bird's plate from an old book, and what the card says
 //   docs/readme/sightings-map.png    the same page further down: the map of recorded sightings, with
 //                                    its legend and its credit
 //
@@ -29,12 +29,15 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 
 /** The bird whose page is shown: one with a plate, the part "The bird" and a map of recorded sightings. */
 export const BIRD = 'American Crow'
-/** The window the page is drawn in, in CSS pixels. From 1200 pixels of width the plate has a column of its own. */
-const WINDOW = { width: 1200, height: 1000 }
+/**
+ * The window the page is drawn in, in CSS pixels. From 860 pixels of width the card stands beside
+ * what it says, and the page keeps 20 pixels of the ground at either side of its sheet.
+ */
+const WINDOW = { width: 1192, height: 1000 }
 /**
  * Device pixels to a CSS pixel. The page's sheet is 1,152 CSS pixels wide in that window, so a picture
  * is 1,344 pixels wide, and the README shows it 672 wide. (At 1,440 pixels the first picture was 437,653
- * bytes; the README's pictures are kept under 400,000 each.)
+ * bytes on the page as it was before its new look; the README's pictures are kept under 400,000 each.)
  */
 const SCALE = 7 / 6
 /** No picture is wider than this, in pixels: the README shows each at half its width or less. */
@@ -94,19 +97,22 @@ try {
   }
 
   await page.goto(`${origin}/wingsearch/card/${card.id}`)
-  // The page shows what it holds once it is whole; the plate's picture comes with its credit.
+  // The page shows what it holds once it is whole.
   await page.locator('.card-page:not(.arriving)').waitFor()
-  await page.locator('app-page-plate figure img').waitFor()
-  await page.locator('app-page-plate figcaption a').first().waitFor()
   await settled()
   const name = (await page.locator('.card-page h1').first().innerText()).trim()
   if (name.toLowerCase() !== BIRD.toLowerCase()) fail(`card ${card.id} opened the page of "${name}", not of ${BIRD}`)
-  // From the top of the card to the end of the links under it, or of the plate's credit, whichever ends lower.
-  // (The plate's own box is taller than its credit: the page holds room there for the longest credit.)
+  // The card of a visitor who has chosen nothing is painted with the bird's plate, cut to the card.
+  // (The plate whole, with its credit under it, stands further down the page, in its part about the bird.)
+  const painted = await page.locator('.card-page .card-content').first().evaluate(holder =>
+    [holder, ...holder.querySelectorAll('*')].map(element => getComputedStyle(element).backgroundImage).filter(image => image.includes('/birds-plates/')))
+  if (!painted.some(image => image.includes(`/birds-plates/${card.id}.webp`))) fail(`the card on the page of ${BIRD} is not painted with the bird's plate`)
+  // From the top of the page's head to the end of the card with the links under it, or of what the
+  // card says beside it, whichever ends lower.
+  const head = await boxOf('.card-page app-card-page-head')
   const rail = await boxOf('.card-page .rail')
-  const plate = await boxOf('app-page-plate figure')
-  const credit = await boxOf('app-page-plate figcaption > :last-child')
-  await save('card-and-plate.png', Math.min(rail.y, plate.y), Math.max(rail.y + rail.height, credit.y + credit.height))
+  const rest = await boxOf('.card-page .rest')
+  await save('card-and-plate.png', head.y, Math.max(rail.y + rail.height, rest.y + rest.height))
 
   // Further down: the frame of the bird's two maps, with the sightings shown first. The lands of
   // the map are asked for when the frame comes near.

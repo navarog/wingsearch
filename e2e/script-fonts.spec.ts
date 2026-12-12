@@ -252,9 +252,9 @@ const VIEWS: { name: string, scope: string, least: number, open: (page: Page) =>
       await expect(page.locator('.card-page.arriving')).toHaveCount(0)
       // The plate's credit, which arrives after the page, in Japanese where the language has the words.
       await expect(page.locator('app-page-plate figcaption .credit')).toBeVisible()
-      // What the page folds away is text of the page too: the card in words, and on a phone the related rulings.
+      // What the page folds away is text of the page too: on a phone the related rulings. The card in words stands open.
       await page.evaluate(() => document.querySelectorAll<HTMLDetailsElement>('.card-page .sheet details').forEach(fold => fold.open = true))
-      await expect(page.locator('.card-page details.fold .power')).toBeVisible()
+      await expect(page.locator('.card-page .in-words .power')).toBeVisible()
     },
   },
   {

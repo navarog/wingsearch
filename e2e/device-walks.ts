@@ -53,7 +53,7 @@ async function list(told: Counted, path = './') {
 }
 
 async function closeCard(told: Counted) {
-  await told.page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+  await told.page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
   await expect(told.page.getByRole('dialog')).toHaveCount(0)
 }
 

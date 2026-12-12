@@ -239,10 +239,11 @@ for (const bird of ALONE) {
     await visitor(context, baseURL)
     const slug = SEEN[bird.scientific]
     await open(page, bird.id)
-    // The last thing on the sheet, under a small heading, with no chip and no arrow: there is no second map.
+    // The last thing on the page, under a small heading, with no chip and no arrow: there is no second map.
+    // It is the last part of the container "Bird", which is the sheet's last.
     await expect(frame(page)).toHaveCount(1)
     await expect(frame(page)).toHaveClass(/mf-alone/)
-    expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
+    expect(await page.locator('.card-page .sheet > .bird-box:last-child').evaluate(box => box.lastElementChild.localName)).toBe('app-bird-side')
     await expect(side(page).locator('.mf-chips, .mf-chip, .mf-arrow, .mf-said, .mf-range')).toHaveCount(0)
     await expect(side(page).locator(RANGE_MAP)).toHaveCount(0)
     await expect(side(page).locator('main.bird > section')).toHaveCount(1)
