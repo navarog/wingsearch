@@ -5,8 +5,8 @@ export class CookiesService {
 
   constructor() { }
 
-  public deleteCookie(name, ignoreConsent = false) {
-    this.setCookie(name, '', -1, ignoreConsent)
+  public deleteCookie(name: string) {
+    this.setCookie(name, '', -1)
   }
 
   public getCookie(name: string) {
@@ -17,8 +17,8 @@ export class CookiesService {
    * Every value stored under `name`, most specific path first (the order the browser lists them).
    *
    * There can be more than one: a cookie written without a `path` lands on the directory of the
-   * page it was written from, so a banner answered on `/wingsearch/card/12` stored its cookie
-   * under `/wingsearch/card` and one answered on the front page under `/wingsearch`.
+   * page it was written from, so one written on `/wingsearch/card/12` is stored under
+   * `/wingsearch/card` and one written on the front page under `/wingsearch`.
    */
   public getCookies(name: string): string[] {
     const cookieName = `${name}=`
@@ -28,8 +28,12 @@ export class CookiesService {
       .map(c => c.substring(cookieName.length))
   }
 
-  public setCookie(name: string, value: string, expireDays: number, ignoreConsent = false, path: string = '', domain: string = '') {
-    if (!ignoreConsent && !this.hasConsent()) return
+  /**
+   * Stores a preference the visitor has just set: a picked language, an expansion switched on or
+   * off, a display. It is kept from the moment it is set. Nothing is written for a visitor who
+   * sets nothing.
+   */
+  public setCookie(name: string, value: string, expireDays: number, path: string = '', domain: string = '') {
     const d: Date = new Date()
     d.setTime(d.getTime() + expireDays * 24 * 60 * 60 * 1000)
     const expires = `expires=${d.toUTCString()}`
@@ -40,16 +44,6 @@ export class CookiesService {
     } catch {
       // A sandboxed document throws on cookie access instead of ignoring it. Nothing to store then.
     }
-  }
-
-  /**
-   * Whether the visitor has answered the cookie banner, either way, so preferences (language,
-   * expansions, asset pack) may be remembered. This is deliberately not the analytics decision:
-   * a visitor who declines analytics still gets their filter settings saved, as the banner says.
-   * `'1'` is what the old one-button banner stored; see AnalyticsService for what it means there.
-   */
-  public hasConsent(): boolean {
-    return this.getCookies('consent').some(v => v === '1' || v === 'granted' || v === 'denied')
   }
 
   private readDocumentCookie(): string {

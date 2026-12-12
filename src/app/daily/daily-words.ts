@@ -107,11 +107,7 @@ export const WORDS = {
   streak: 'Streak',
   bestStreak: 'Best streak',
   guessesPerWin: 'Guesses per win',
-  keptHere: 'Your results and streak are kept in this browser, whatever you answered about cookies.',
-  // What Analytics is told, for a visitor who accepted: the six events of daily-page.component.ts.
-  // An event or a parameter more makes this sentence untrue; change the two together.
-  counted: 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
-    + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.',
+  keptHere: 'Your results and streak are kept in this browser.',
   // What the count without cookies is told of a game, for every visitor: what CountService sends
   // for a guess and for a game that ends unsolved. Shown wherever visits are counted (see
   // count.service.ts). A name or a field more makes this sentence untrue; change the two together.

@@ -3,8 +3,6 @@ import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { MatTooltip, MatTooltipModule } from '@angular/material/tooltip'
 import { By } from '@angular/platform-browser'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { AnalyticsEventDirective } from '../analytics-event.directive'
-import { AnalyticsService } from '../analytics.service'
 import { THREE_STATES } from '../search/three-states'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
@@ -42,7 +40,6 @@ class PageComponent {
 
 describe('StatsComponent', () => {
   let fixture: ComponentFixture<PageComponent>
-  let sendEvent: jasmine.Spy
 
   const rows = (translated: Record<string, string>) =>
     Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
@@ -80,14 +77,12 @@ describe('StatsComponent', () => {
     fixture.debugElement.queryAll(By.css('.stats-entry')).find(each => each.nativeElement === button).injector.get(MatTooltip)
 
   beforeEach(() => {
-    sendEvent = jasmine.createSpy('sendEvent')
     TestBed.configureTestingModule({
       imports: [MatTooltipModule],
-      declarations: [StatsComponent, PageComponent, AnalyticsEventDirective, ...WORDS],
+      declarations: [StatsComponent, PageComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: state('en') }),
         TranslatePipe,
-        { provide: AnalyticsService, useValue: { sendEvent } },
       ],
     })
     fixture = TestBed.createComponent(PageComponent)
@@ -218,14 +213,6 @@ describe('StatsComponent', () => {
     expect(key(named('403 forest birds'), 'Enter', { repeat: true }).defaultPrevented).toBe(true)
     // The keys themselves go on to the header's title, which is where the header's own are stopped.
     expect(page().reached).toEqual(['Enter', ' ', 'Enter', 'Enter'])
-  })
-
-  it('tells Analytics what a click on a count always told it', () => {
-    click('707 birds')
-    click('318 wetland birds')
-
-    expect(sendEvent.calls.allArgs().map(([event, parameters]) => `${event}/${parameters.event_label}`))
-      .toEqual(['Toggle birds/', 'Toggle habitat/wetland'])
   })
 
   describe('in another language', () => {
