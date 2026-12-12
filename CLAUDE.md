@@ -11036,13 +11036,14 @@ It is shown to a visitor whose display is the historical plates, in the list and
 - **The page's "Fan art" part is as it was.**
   It says that there is no fan art of the bird yet, and has the link "Submit your art" to the same address.
   At 1280x800 and at 390x844 the two do not stand in one window:
-  on every page that carried the sign when that was measured (11 Dec 2026),
+  on every page that carried the sign when that was measured (12 Dec 2026),
   the part's link ends 1053px or more below the sign's top at 390x844,
   and 1129px or more at 1280x800.
   At 1920x1080 they stand in one window on none of those pages either.
   In a taller window they can.
-  At 2560x1440 the sign and the link are both in sight as the page opens on two of the 42 pages, and a scroll brings both into sight on six.
+  At 2560x1440 the sign and the link are both in sight as the page opens on two of the 42 pages, and a scroll brings both into sight on eight.
   At 1920x1200 a scroll brings both into sight on two pages, and at 768x1024 on one.
+  Those counts go up as birds of the list get the part "The bird": a page that has the part has no block above its fan art that offers to propose one, and its link is that much nearer to the sign.
 - **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
   No language has the row translated,
   so every other language shows it in English,
