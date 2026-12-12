@@ -12,7 +12,9 @@
 //    whose address stands in a list of references or on another line, and a tag that is broken over
 //    two lines, none of which it found at first.
 // 3. The credits and the account of the plates that the README once held in long paragraphs are one
-//    click away: the README links to both pages, and each page leads back.
+//    click away: the README links to both pages, and each page leads back. docs/ holds those pages and
+//    the README's pictures and nothing else: the build the site was once published from was committed
+//    into a folder of that name, and no build is committed again.
 // 4. The pictures of the site that the README shows are the files of docs/readme, each written by
 //    scripts/readme/pictures.mjs and each under 400,000 bytes.
 // 5. The script that makes the logo's files says which part of the README has the sentence about the
@@ -212,6 +214,15 @@ test('the account of the plates and the credits are one click from the README, a
   }
   // The README is the root's alone: a README in docs/ or in .github/ would be one more candidate for the page GitHub shows first.
   for (const other of ['docs/README.md', '.github/README.md']) assert.equal(tree.kind(other), null, `${other} must not be there`)
+  // docs/ once held the build the site was published from, and no build is committed again: the folder holds
+  // pages, each one a file the check holds, and the README's pictures in docs/readme.
+  for (const entry of readdirSync(join(root, 'docs'))) {
+    if (entry === 'readme') assert.equal(tree.kind(`docs/${entry}`), 'folder', 'docs/readme is the folder of the README\'s pictures')
+    else {
+      assert.ok(entry.endsWith('.md') && tree.kind(`docs/${entry}`) === 'file', `docs/${entry}: docs/ holds Markdown pages and the folder readme and nothing else; a build is never committed there again`)
+      assert.ok(FILES.includes(`docs/${entry}`), `docs/${entry} is a page that scripts/readme/check.mjs does not hold: add it to FILES there`)
+    }
+  }
 })
 
 test('the pictures of the site that the README shows are the files of docs/readme, each written by the script and each under 400,000 bytes', () => {

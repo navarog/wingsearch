@@ -865,6 +865,10 @@ a tag between backticks in a block of HTML and a block of code straight after a 
 it holds the check to passing the same things as plain text and as code;
 the README links to both pages and each page leads back;
 no `README.md` stands in `docs/` or in `.github/`;
+`docs/` holds Markdown pages,
+each one a file the check holds,
+and the folder of the README's pictures and nothing else,
+so that no build is committed there again;
 the pictures of `docs/readme` are the ones the README shows,
 each written by `scripts/readme/pictures.mjs` and under 400,000 bytes,
 and the README and the page of credits name the script's bird;
@@ -3806,7 +3810,11 @@ Note `npm run preview` serves with http-server, which answers an unknown path un
 
 The site used to be published by committing a production build into `docs/` (`npm run build-prod` + a "Publish changes" commit) and pointing Pages at that directory.
 Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build artifact.
-Old commits still contain `docs/`, so `git log`/`git blame` over that path will turn up ~2300 files of generated output; ignore them.
+A folder `docs/` is there again since 12 Dec 2026,
+and it holds no build:
+it holds the two pages the front README links to and the pictures that README shows (see "The front README and its two pages").
+`test/readme.test.mjs` fails on anything else in it.
+Commits from before that deploy hold the build under `docs/`, so `git log`/`git blame` over that path will turn up ~2300 files of generated output; ignore them.
 
 ## Architecture
 
@@ -13688,6 +13696,9 @@ and the fonts.
   by GitHub's documentation a repository's front page is the README of `.github`,
   then the root's,
   then the one of `docs`.
+- **`docs/` holds pages and the README's pictures, and no build.**
+  The site was once published from a build that was committed into a folder of that name (see "Deployment"), and no build is committed again.
+  The test fails on an entry of `docs/` that is neither a Markdown page nor the folder `readme`, and on a page there that is not one of the check's `FILES`.
 - **A page of `docs/` begins with one line that says what it is and a link back to the README.**
   Its links to files of the repository begin with `../`.
 
